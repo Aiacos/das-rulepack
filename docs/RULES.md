@@ -63,13 +63,6 @@ Published as an official Foundry VTT module (`dnd-players-handbook`).
 | Glorious Defense (Glory 15) | Feature | p.115 | The paladin is offered this reaction on a hit against itself or a seen creature within 10 feet; the attack loses its Charisma modifier. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The weapon attack on the attacker after a resulting miss is left to the player. | table | Played |
 | Relentless Avenger (Vengeance 7) | Feature | p.117 | An Opportunity Attack of the paladin that hits puts the feature's Speed 0 effect on the creature hit. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The paladin's own move of half their Speed within the same Reaction is made by hand. | table | Played |
 | Thought Shield (Great Old One 10) | Feature | p.163 | The bearer resists Psychic damage, and whoever deals it some takes as much as the bearer took. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Shielding thoughts from telepathy is left to the GM. | table | Played |
-| Zone of Truth | Spell | p.343 | The 15-foot sphere is laid, and a creature coming in or beginning its turn there saves again, once per turn. Not covered on ddb-importer: its save is a second, special activity after a utility cast; the replay is bound to one origin. Partial: 1 expectation left to the table (out-of-combat 1). | table, partial | Validated |
-
-Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
-
-| Held rule | Kind | Page | Status |
-|---|---|---|---|
-| Control Water | Spell | p.256 | Held: review disagrees |
 
 ### EFA · Eberron: Forge of the Artificer (2025)
 
@@ -333,7 +326,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-114 rules: 94 played, 20 validated. 9 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 23 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 108 more held for a person, not shipped (changes the engine's reading: a person decides 12, the engine already does it 70, its identifier would drop engine behaviour 2, review disagrees 23, reviewer unsure 1).
+113 rules: 94 played, 19 validated. 9 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 22 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 107 more held for a person, not shipped (changes the engine's reading: a person decides 12, the engine already does it 70, its identifier would drop engine behaviour 2, review disagrees 22, reviewer unsure 1).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell
