@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Aligned with DAS · Core 0.296.0. Zone of Truth and Control Water are withdrawn from the pack: since DAS · Core 0.295.0 the
+  engine itself replays their save on entering the area and on each turn, under the same identifiers, and a pack rule there
+  would patch the engine's own entry. On an older DAS · Core these two spells are no longer helped by the pack (Zone of Truth
+  was a validated rule, never played; Control Water was held for review and never registered). 113 rules.
 - A rule can now bind one creature's feature even when many creatures share its item id (an `<actor id>.<item id>` source,
   which DAS · Core now accepts); on an older DAS · Core those rules are not registered and the console says how many. No
   rule of this kind ships yet.
