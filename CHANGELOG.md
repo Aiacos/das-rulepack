@@ -1,7 +1,11 @@
 # 📝 Changelog
 
-## Unreleased
+## 0.7.0 — 2026-11-30 (beta)
 
+- **Fix:** Booming Blade and Green-Flame Blade no longer read Foundry's deprecated `teleport` update option, which logged a
+  compatibility warning at every token move (reported on dnd5e-combat issue #295). They read the movement Foundry records.
+- 113 rules from 11 rulebooks (0.6.0 had 24): 94 played in a running world, 19 validated by the engine. The README lists each
+  one with its status.
 - Pipeline rule agreed with the maintainer of DAS · Core (his answer on issue #243): the pack registers nothing under an
   identifier the engine ships rule keys for or handles in code. An engine entry that only repairs an item's data
   (`dataFixes`, `spellFixes`) no longer blocks a pack rule for that item, and a pack rule under an engine identifier may
