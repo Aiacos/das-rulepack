@@ -18,7 +18,7 @@ import { excludeReprint, resolveItem, ResolveError, RESOLVABLE } from "./resolve
 import { undefinedWords } from "./definitions.mjs";
 import { loadCore } from "./core.mjs";
 import { engineComparison, engineReading, officialItemOf, readingEvidence } from "./engine-reading.mjs";
-import { engineIdentifiers, quotationCheck, ruleProse, runGates } from "./gates.mjs";
+import { quotationCheck, ruleIdentifiers, ruleProse, runGates } from "./gates.mjs";
 import { generate, shippedHeld } from "./generate.mjs";
 import {
   autoTriage, choiceOptions, clip, corePrepass, engineReadingPrepass, ingest, ingestSecond, ingestThird, isReaderHandle,
@@ -769,7 +769,7 @@ async function batchCommand([stage, book, ...rest]) {
     embedded = embeddedIndex(actors);
     // The records the unique gate would fail whatever is drafted (an identifier DAS · Core handles, in its table, its code or
     // by leaving it to the system; one shared with another record).
-    const clashes = identifierClashReasons(every, engineIdentifiers(core));
+    const clashes = identifierClashReasons(every, ruleIdentifiers(core));
     const textOf = (r) => (r.text && hasText(textDir, r.text.sha256) ? readText(textDir, r.text.sha256) : null);
     // A monster feature the engine reads something of goes to a reread first, unless one found it goes beyond the reading.
     const readingOf = monsters ? memoByKey(readingFor(officialMonsterDocuments(dumpsDir, found.book), core)) : undefined;

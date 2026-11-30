@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Pipeline rule agreed with the maintainer of DAS · Core (his answer on issue #243): the pack registers nothing under an
+  identifier the engine ships rule keys for or handles in code. An engine entry that only repairs an item's data
+  (`dataFixes`, `spellFixes`) no longer blocks a pack rule for that item, and a pack rule under an engine identifier may
+  never carry those two keys. No shipped rule changes.
 - Aligned with DAS · Core 0.296.0. Zone of Truth and Control Water are withdrawn from the pack: since DAS · Core 0.295.0 the
   engine itself replays their save on entering the area and on each turn, under the same identifiers, and a pack rule there
   would patch the engine's own entry. On an older DAS · Core these two spells are no longer helped by the pack (Zone of Truth

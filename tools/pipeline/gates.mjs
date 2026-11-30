@@ -13,6 +13,7 @@ import {
   canonical, emittedFingerprint, evidenceIsCurrent, gatedItems, hasLegacyStanding, legacyProblem, ruleFingerprint, validateRecord
 } from "./registry.mjs";
 import { GATE_NAMES, isEngineered } from "./schema.mjs";
+import { FIX_KEYS } from "./core.mjs";
 import { hasText, readText, splitWords } from "./text.mjs";
 import { sourceProblems } from "./settle.mjs";
 import {
@@ -512,6 +513,38 @@ const handledMessage = (record, id) => `unique: ${record.key}: ${id} is handled 
  */
 export const engineIdentifiers = (core) => core?.handled ?? core?.identifiers;
 
+/**
+ * Ruling R50 (the maintainer's answer on issue #243 of dnd5e-combat): the identifiers a rule may not register without
+ * `rule.inCore`. Those of engineIdentifiers, less the table identifiers whose entry holds data fixes only (`core.fixOnly`):
+ * such an entry does not mean the item is done, and a pack may add rule keys under it. One the engine also handles in code,
+ * or leaves to the system, stays held. A core without `fixOnly` (a test double) holds them all, as before.
+ */
+export function ruleIdentifiers(core) {
+  const held = engineIdentifiers(core);
+  if (!held || !(core?.fixOnly instanceof Set) || !core.fixOnly.size) return held;
+  const inCode = (id) => Boolean(core.runtimeIdentifiers?.has?.(id) || core.systemHandled?.has?.(id));
+  return new Set([...held].filter((id) => !core.fixOnly.has(id) || inCode(id)));
+}
+
+const fixKeyMessage = (record, id, keys) => `unique: ${record.key}: the rule carries ${keys.join(" and ")} under the DAS · Core`
+  + ` identifier ${id}: those keys replace the engine's own list (bring the fix to the engine instead)`;
+
+/**
+ * Ruling R50: a rule registered under an identifier of the engine's table may never carry `dataFixes` or `spellFixes`. Those
+ * keys merge as "replace": the pack's list would remove the engine's. Held whatever `rule.inCore` says. `[record, message, id]`.
+ */
+export function fixKeyClashes(records, core, registers = hasRule) {
+  const out = [];
+  if (!core?.identifiers?.size) return out;
+  for (const record of records) {
+    if (!isObject(record) || !registers(record) || !isObject(record.rule?.entry)) continue;
+    const keys = FIX_KEYS.filter((k) => k in record.rule.entry);
+    if (!keys.length) continue;
+    for (const id of registeredBy(record)) if (core.identifiers.has(id)) out.push([record, fixKeyMessage(record, id, keys), id]);
+  }
+  return out;
+}
+
 // A registered table is merged over the engine's entries identifier by identifier: a rule under one of the engine's
 // identifiers patches the engine's entry, allowed only for its own identifier with `rule.inCore: true` (set by a person). A
 // rule under one the engine handles in code, or leaves to the system, would stack on that behaviour: held the same way.
@@ -598,7 +631,8 @@ export const gateUnique = (records, { core } = {}) => [
   ...sourceClashes(records).map(([key, group]) => sourceMessage(key, group)),
   ...identifierTwins(records).shared.map(([id, group]) => uniqueMessage(id, group)),
   ...identifierTwins(records).later.map(([id, record, first]) => editionMessage(id, record, first)),
-  ...coreCollisions(records, engineIdentifiers(core), hasRule, core?.identifiers).map(([, m]) => m),
+  ...coreCollisions(records, ruleIdentifiers(core), hasRule, core?.identifiers).map(([, m]) => m),
+  ...fixKeyClashes(records, core).map(([, m]) => m),
   ...rebindingClashes(records, engineIdentifiers(core) ?? new Set()).map(([, m]) => m)
 ];
 
@@ -608,7 +642,8 @@ const uniqueFailuresByKey = (records, core) => {
   const { shared, later } = identifierTwins(records);
   for (const [id, group] of shared) for (const { key } of group) add(key, uniqueMessage(id, group));
   for (const [id, record, first] of later) add(record.key, editionMessage(id, record, first));
-  for (const [record, m] of coreCollisions(records, engineIdentifiers(core), hasRule, core?.identifiers)) add(record.key, m);
+  for (const [record, m] of coreCollisions(records, ruleIdentifiers(core), hasRule, core?.identifiers)) add(record.key, m);
+  for (const [record, m] of fixKeyClashes(records, core)) add(record.key, m);
   for (const [record, m] of rebindingClashes(records, engineIdentifiers(core) ?? new Set())) add(record.key, m);
   for (const [key, group] of sourceClashes(records)) for (const r of group) add(r.key, sourceMessage(key, group));
   return byKey;

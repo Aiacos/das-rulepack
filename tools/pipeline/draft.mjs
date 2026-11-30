@@ -6,7 +6,8 @@ import { BY, ORIGINS, ORIGIN_MAX, draftedForPerson, isReaderHandle } from "./sch
 import { isPlainLine } from "./assert.mjs";
 import { checkDraftKeys } from "./draft-keys.mjs";
 import {
-  RULE_QUOTE_WORDS, checkIds, checkText, engineIdentifiers, gateSchema, gateValidator, quotationCheck, ruleProse
+  RULE_QUOTE_WORDS, checkIds, checkText, engineIdentifiers, gateSchema, gateValidator, quotationCheck, ruleIdentifiers,
+  ruleProse
 } from "./gates.mjs";
 import { identifierClashReasons, redraftable, reofferable } from "./batch.mjs";
 import { ACTOR_ITEM_REFUSED, DDB_MONSTER_UNCOVERED, SHARED_EMBEDDED, aliasFor, monsterIdentifier } from "./identifiers.mjs";
@@ -430,7 +431,7 @@ function takeResult(result, ctx) {
   // The unique gate would fail it whatever a drafter writes (a DAS · Core identifier, one shared with another record that
   // has a rule or the verdict entry): a person decides (batch.mjs identifierClashReasons, the gate's own functions).
   const others = ctx.out.map((r) => (r === record ? drafted.record : r));
-  const clash = identifierClashReasons(others, engineIdentifiers(core), { pending: new Set([result.key]) }).get(result.key);
+  const clash = identifierClashReasons(others, ruleIdentifiers(core), { pending: new Set([result.key]) }).get(result.key);
   if (clash) return entry(clash, result.rule);
   if (result.confidence < QUEUE_THRESHOLD) return entry("low-confidence", result.rule);
   if (ctx.againstReviews) {
