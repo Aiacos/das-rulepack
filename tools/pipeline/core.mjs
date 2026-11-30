@@ -223,6 +223,30 @@ export function saveAutoFailOf({ entryKeys, validateEntry, creatureTypes } = {})
   }
 }
 
+// Ruling R50 (the maintainer's answer on issue #243 of dnd5e-combat, 2026-11-30): an engine entry made only of these keys fixes
+// the item's data and says nothing about its rules.
+export const FIX_KEYS = Object.freeze(["dataFixes", "spellFixes"]);
+
+const isFixOnly = (entry) => {
+  const keys = entry && typeof entry === "object" ? Object.keys(entry) : [];
+  return keys.length > 0 && keys.every((k) => FIX_KEYS.includes(k));
+};
+
+/**
+ * Ruling R50: the identifiers of the engine's table whose entry holds data fixes only (`dataFixes`, `spellFixes`). An alias
+ * pair joins them when every entry the table has for the two names is such an entry. A pack may add rule keys under one of
+ * them (never those two keys: gates.mjs fixKeyClashes), unless the engine also handles it in code (gates.mjs ruleIdentifiers).
+ */
+export function fixOnlyIdentifiers(shipped = {}, aliases = {}) {
+  const out = new Set(Object.keys(shipped).filter((id) => isFixOnly(shipped[id])));
+  for (const [alias, id] of Object.entries(aliases)) {
+    const entries = [alias, id].filter((name) => name in shipped);
+    if (entries.length && entries.every((name) => out.has(name))) { out.add(alias); out.add(id); }
+    else { out.delete(alias); out.delete(id); }
+  }
+  return out;
+}
+
 export async function loadCore(dir) {
   const files = [
     "core/content.mjs", "core/content/enums.mjs", "core/triggers.mjs", "core/data-fixes.mjs", "content/index.mjs",
@@ -358,6 +382,8 @@ export async function loadCore(dir) {
     actorItemSources: actorItemSourcesOf(validateSources),
     // Ruling R37: the engine knows the entry key `saveAutoFail` (saveAutoFailOf).
     saveAutoFail: saveAutoFailOf({ entryKeys, validateEntry, creatureTypes: lists.creatureTypes }),
+    // Ruling R50: the table identifiers that carry data fixes only.
+    fixOnly: fixOnlyIdentifiers(SHIPPED, aliases),
     get runtimeIdentifiers() { return scanned().runtimeIdentifiers; },
     get systemHandled() { return scanned().systemHandled; },
     get handled() { return scanned().handled; },

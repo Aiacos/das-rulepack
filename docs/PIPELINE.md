@@ -110,6 +110,17 @@ The numbers 1, 2, 4, 7 are the stage numbers of the design
        rule under an identifier the engine handles in code, or leaves to the system, would stack on that behaviour, so it
        fails `unique` unless a person sets `rule.inCore`, with its own message, and the entry is left out of draft batches
        ("identifier is DAS · Core's: a person decides inCore").
+
+       **Data-fix-only entries (Ruling R50, the maintainer's answer on issue #243 of dnd5e-combat, 2026-11-30).** The rule
+       agreed with the engine's maintainer: a companion pack registers nothing under an identifier the engine ships rule
+       keys for, or handles in code; a gap there goes upstream as an issue or a pull request. An engine entry that holds
+       only `dataFixes` or `spellFixes` does not mean the item is done: it repaired the item's data, nothing more. So such
+       an identifier (`core.fixOnly`, core.mjs `fixOnlyIdentifiers`) is not held by `unique` (gates.mjs `ruleIdentifiers`),
+       unless the engine also handles it in code or leaves it to the system. In return, a rule under any identifier of the
+       engine's table may never carry `dataFixes` or `spellFixes` (gates.mjs `fixKeyClashes`, whatever `rule.inCore` says):
+       those keys merge as "replace", and the pack's list would remove the engine's. The triage pre-pass is unchanged for
+       now: it still gives `core` to an entry whose identifier is in the engine's table, data-fix-only or not, so those
+       entries wait for a reader to look at them again.
      - **No text in the dataset** (`text: null`): a species whose traits are records of their own is left alone (its traits
        describe it); a record with a matched or ambiguous item in some origin is `unverifiable` ("the rulebook entry has no
        text of its own"); a record of kind spell, feat, option, feature, background or item with no item in any origin (a

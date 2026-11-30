@@ -7,7 +7,7 @@
 // `drafted` until `npm run gates` passes on it, then `gated` (held: "not-played") until a play is recorded.
 import { DDB_MONSTER_UNCOVERED } from "./identifiers.mjs";
 import { ENGINEERED_FIELDS, isEngineerHandle } from "./schema.mjs";
-import { checkIds, checkText, engineIdentifiers, gateSchema, gateValidator } from "./gates.mjs";
+import { checkIds, checkText, ruleIdentifiers, gateSchema, gateValidator } from "./gates.mjs";
 import { identifierClashReasons } from "./batch.mjs";
 import { ruledRecord } from "./draft.mjs";
 import { cachedText, clip, clipEchoes, echo, forbiddenKeyIn, unknownFields, whyProblem, whyQuotes } from "./intake.mjs";
@@ -138,7 +138,7 @@ function takeResult(result, ctx) {
   // The unique gate would fail it (a DAS · Core identifier, one shared with another record of its edition...): an engineered
   // rule has no queue to wait in, so it is rejected with the gate's reason.
   const all = ctx.out.map((r) => (r === record ? candidate : r));
-  const clash = identifierClashReasons(all, engineIdentifiers(core), { pending: new Set([record.key]) }).get(record.key);
+  const clash = identifierClashReasons(all, ruleIdentifiers(core), { pending: new Set([record.key]) }).get(record.key);
   if (clash) return { reject: `unique: ${clash}` };
   return { apply: { record, next: candidate } };
 }
