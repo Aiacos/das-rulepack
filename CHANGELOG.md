@@ -1,5 +1,11 @@
 # 📝 Changelog
 
+## Unreleased
+
+- Checked against DAS · Core 0.297.1: the engine reads the 1,404 swept entries exactly as 0.296.0 did; no rule changes.
+- New test: the engine's item verdict (on its main after 0.297.1) and the pack's own comparison with the engine's reading
+  agree; what the pack registers has no key the verdict calls redundant.
+
 ## 0.7.0 — 2026-11-30 (beta)
 
 - **Fix:** Booming Blade and Green-Flame Blade no longer read Foundry's deprecated `teleport` update option, which logged a
