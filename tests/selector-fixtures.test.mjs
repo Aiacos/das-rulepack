@@ -50,8 +50,8 @@ describe("selector fixtures", () => {
       const effects = new Set(item.effects.map(e => e.id));
       for ( const a of item.activities ) for ( const id of a.effects ) expect(effects.has(id), `${identifier} ${a.id}`).toBe(true);
       for ( const [selector, id] of Object.entries(item.expects) ) {
-        expect(selector).toMatch(/^@[a-z]+(:[a-z0-9-]+)?$/);
-        if ( id !== null ) expect((selector.startsWith("@effect") ? effects : activities).has(id), `${identifier} ${selector}`).toBe(true);
+        expect(selector).toMatch(/^@[a-z]+(:[a-z0-9-]+)*(\/effect(:[a-z0-9-]+)?)?$/);
+        if ( id !== null ) expect((/^@effect|\/effect/.test(selector) ? effects : activities).has(id), `${identifier} ${selector}`).toBe(true);
       }
     }
   });

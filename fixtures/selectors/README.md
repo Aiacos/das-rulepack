@@ -12,12 +12,23 @@ The files hold document ids, activity and effect types, and the data a selector 
 damage types, attack type and classification, statuses). No name, no description, nothing from the books.
 
 `expects` gives, for each selector, the id it must resolve to on that origin; `null` means it must not resolve there (no
-match, or several). Every item asks the same selectors on every origin. How the pack read the selectors:
+match, or several). Every item asks the same selectors on every origin. The grammar is the maintainer's (2026-12-01):
 
-- `@type` — the only activity of that type; `@effect` — the only effect.
-- `@type:N` — the Nth activity of that type in sheet order (`sort`, then data order).
-- `@save:abi`, `@check:abi` — the only save or check activity asking that ability.
-- `@effect:status` — the only effect carrying that status.
+`@head[:word…][:rank][/effect[:status]]`
+
+- **head** — an activity type, `any` (every type) or `effect`.
+- **words** — what the activity must show, all of them: the ability of a save or check (`@save:wis`), a damage type from its
+  damage parts or the healing type of a heal (`@damage:thunder`, `@save:fire`, `@any:force`), the attack kind and
+  classification (`@attack:ranged`, `@attack:melee:spell`).
+- **rank** — always the last segment (`@save:2`, `@save:wis:2`): the Nth match in sheet order (`sort`, then data order).
+- **no rank** — resolves only when exactly one activity or effect matches.
+- **`/effect`** — the effect that activity applies: the only one (`@save/effect`) or the only one carrying a status
+  (`@save/effect:prone`).
+- **`@effect`**, `@effect:status` — the same over the item's own effects.
+
+Words are read from the stored data. One consequence shows in `produce-flame`: the official module leaves the attack's
+classification empty (dnd5e fills it in when it prepares a spell), so `@attack:spell` is expected not to resolve there. If the
+engine reads prepared data, that expectation is the one to change.
 
 Arrays are in data order; each row carries its `sort`. Only the 2024 version of each item is present: items are keyed by
-identifier, so one file cannot hold two editions of the same spell.
+identifier, so one file cannot hold two editions of the same spell. The 2014 items will come as files of their own.
