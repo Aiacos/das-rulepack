@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { inventory } from "../../tools/pipeline/inventory.mjs";
-import { ruleFromRecord } from "../../tools/pipeline/generate.mjs";
+import { emissionOf, ruleFromRecord } from "../../tools/pipeline/generate.mjs";
 import { emittedFingerprint, loadBook, ruleFingerprint, saveBook, validateRecord } from "../../tools/pipeline/registry.mjs";
 import { ASSERT } from "./fixtures/assert.mjs";
 
@@ -74,7 +74,7 @@ describe("inventory of the other kinds", () => {
     expect(validateRecord({ ...records[0], page: 0 })).toContain("page: must be a positive integer or null");
   });
 
-  it("generate refuses to emit a rule whose record has no page, naming the key", () => {
+  it("generate holds a rule whose record has no page instead of emitting it (Ruling R51)", () => {
     const rule = { handledIn: "code", assert: ASSERT, adds: "x", origins: [] };
     const gated = (page) => {
       const r = { ...run().records[0], page, verdict: "code", rule, identifier: "moss-stride" };
@@ -83,7 +83,9 @@ describe("inventory of the other kinds", () => {
       return { ...r, evidence: { gates, reviewed: { by: "r", at: "t", agrees: true, rule: gates.rule, confidence: 0.9 } } };
     };
     expect(ruleFromRecord(gated(31)).page).toBe(31);
-    expect(() => ruleFromRecord(gated(null))).toThrow(/tst:feat:moss-stride.*no page/);
+    expect(emissionOf(gated(31))).toEqual({ emitted: true, because: "reviewed" });
+    expect(emissionOf(gated(null))).toEqual({ emitted: false, because: "no-page" });
+    expect(ruleFromRecord(gated(null))).toBeNull();
   });
 
   it("skips a feature without an owner and counts it", () => {

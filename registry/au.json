@@ -10615,10 +10615,37 @@
           "confidence": 0.75,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reread-w14-01",
+            "at": "2026-12-01T11:04:49.908Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "6b29a9246498b2aafb187b34eed10b67de7abbc2e59965a4679ee8fb55ccc4ac"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "isHit",
+                  "activity": "attack"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 0.5
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Existing trigger on being hit only uses the activity; halving the damage while on the ground is not carried.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -10808,10 +10835,37 @@
           "confidence": 0.75,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reread-w14-01",
+            "at": "2026-12-01T11:04:49.908Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "6b29a9246498b2aafb187b34eed10b67de7abbc2e59965a4679ee8fb55ccc4ac"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "isHit",
+                  "activity": "attack"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 0.5
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Existing trigger on being hit only uses the activity; halving the damage while on the ground is not carried.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -10954,10 +11008,37 @@
           "confidence": 0.75,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reread-w14-01",
+            "at": "2026-12-01T11:04:49.908Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "6b29a9246498b2aafb187b34eed10b67de7abbc2e59965a4679ee8fb55ccc4ac"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "isHit",
+                  "activity": "attack"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 0.5
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Existing trigger on being hit only uses the activity; halving the damage while on the ground is not carried.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -15158,10 +15239,25 @@
             "by": "triage-w14s-09",
             "confidence": 0.65
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reread-w14-01",
+            "at": "2026-12-01T11:04:49.908Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "dc7b5bbbdc04741b32ed95665ad2bc62db2a2c8aea979a6aecee35359d3cd9ba"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key",
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Save, restrained status and its end are read by the engine; the ban on taking the Magic action while restrained is a restriction nothing carries.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {

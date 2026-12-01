@@ -63,7 +63,8 @@ export const HELD_REASONS = Object.freeze({
   unexpressed: "reviewer could not express it",
   queued: "waits for a person",
   "not-played": "engineered (Ruling R43): no recorded play yet",
-  "play-stale": "engineered (Ruling R43): its play is about an older rule"
+  "play-stale": "engineered (Ruling R43): its play is about an older rule",
+  "no-page": "the source gives no page: a person supplies it"
 });
 
 const isObject = (v) => v !== null && typeof v === "object" && !Array.isArray(v);
@@ -101,7 +102,17 @@ function comparisonHeld(entry) {
  * engine's reading (`evidence.reading`): `engine-text` (none current), `engine-changes`, `engine-already`, `engine-rebinding`.
  * An engineered rule (Ruling R43) is emitted as `played` only, or held as `not-played` / `play-stale`; reviews are not read.
  */
-export function emissionOf(record, { legacy, queue, monsterRules = false, unplayed = false } = {}) {
+export function emissionOf(record, options = {}) {
+  const emission = emissionBeforePage(record, options);
+  // Ruling R51: a book read from its Foundry package may give no page. A rule that would otherwise be emitted is held for a
+  // person to supply the page (a rule is never published without its source); every other outcome keeps its own reason.
+  if (emission?.emitted === true && (record.page === null || record.page === undefined)) {
+    return { emitted: false, because: "no-page" };
+  }
+  return emission;
+}
+
+function emissionBeforePage(record, { legacy, queue, monsterRules = false, unplayed = false } = {}) {
   if (!isObject(record) || !record.rule || !RULE_VERDICTS.includes(record.verdict)) return null;
   if (record.legacy === true) return hasLegacyStanding(record, legacy) ? { emitted: true, because: "legacy" } : null;
   // Rulings R28 and R29: DAS · Core derives entries for monster features from their English text by itself (its "text"

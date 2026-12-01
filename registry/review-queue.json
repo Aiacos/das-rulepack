@@ -1,5 +1,628 @@
 [
   {
+    "key": "au:feature:wizard/enchanter/3/hypnotic-presence",
+    "reason": "endsWhen",
+    "by": "reviewer-w14-01",
+    "why": "Failed save charms and incapacitates; ends when damaged; speed and distance parts not sayable.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w14-16",
+      "rule": "5ac1682b34810cd4aae76eeeb5e7d1381fbed87a086939df27a3a5424e682467",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "charmed"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "incapacitated"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "isDamaged"
+          },
+          "because": "no-key"
+        },
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        },
+        {
+          "unexpressed": "table-ruling",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "5ac1682b34810cd4aae76eeeb5e7d1381fbed87a086939df27a3a5424e682467",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "charmed"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "incapacitated"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "isDamaged"
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": [],
+      "left": [
+        {
+          "leaves": "expect.ends=isDamaged;given.roll=failedSave",
+          "review": "expect.ends=isDamaged;given.roll=failedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "au:item:bellows-of-strangulation",
+    "reason": "disagreement",
+    "by": "reviewer-w14-01",
+    "why": "Failed save incapacitates; charges, spell and repeat saves not sayable.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w14-15",
+      "rule": "4a26bd6fe8c13fddc2cfb914751cbe1e0ba1d8c4daf54995ced985cb8026d808",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "incapacitated"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "endOfTurn"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=savedSave;given.roll=failedSave"
+      ]
+    },
+    "review": {
+      "rule": "4a26bd6fe8c13fddc2cfb914751cbe1e0ba1d8c4daf54995ced985cb8026d808",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "incapacitated"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=endOfTurn;given.roll=failedSave",
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "au:monster:baelnorn/legendary/overwhelming-radiance",
+    "reason": "disagreement",
+    "by": "reviewer-w14-01",
+    "why": "Full radiant on fail, half on save, undead save at disadvantage.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-w14-17",
+      "rule": "66647434398038f30f6bc4de2b9b8da81d7d4f696324daafe5bf995e3cc03710",
+      "assert": [
+        {
+          "given": {
+            "targetType": "undead"
+          },
+          "expect": {
+            "roll": {
+              "mode": "disadvantage",
+              "on": "save",
+              "for": "target"
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.roll.for=target;expect.roll.mode=disadvantage;expect.roll.on=save;given.targetType=undead"
+      ]
+    },
+    "review": {
+      "rule": "66647434398038f30f6bc4de2b9b8da81d7d4f696324daafe5bf995e3cc03710",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "radiant"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "radiant"
+            }
+          }
+        },
+        {
+          "given": {
+            "targetType": "undead"
+          },
+          "expect": {
+            "roll": {
+              "mode": "disadvantage",
+              "on": "save",
+              "for": "target"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;expect.damage.type=radiant;given.roll=savedSave"
+      ],
+      "baseline": [
+        "expect.damage.fraction=1;expect.damage.type=radiant;given.roll=failedSave"
+      ],
+      "detail": []
+    }
+  },
+  {
+    "key": "au:option:beguiling-shot",
+    "reason": "disagreement",
+    "by": "reviewer-w14-01",
+    "why": "Extra psychic damage regardless of save; failed save charms until user's next turn start.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w14-14",
+      "rule": "23795b84e5ca9d3003ca4f2fc5291397ff3d7a63dc0b6bca657c9c7af57d761a",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "charmed"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=casterTurnStart;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "use-time-choice",
+          "count": 1
+        },
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "23795b84e5ca9d3003ca4f2fc5291397ff3d7a63dc0b6bca657c9c7af57d761a",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "psychic"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "psychic"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "charmed"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=psychic;given.roll=savedSave"
+      ],
+      "baseline": [
+        "expect.damage.fraction=1;expect.damage.type=psychic;given.roll=failedSave"
+      ],
+      "detail": []
+    }
+  },
+  {
+    "key": "au:option:grasping-shot",
+    "reason": "actionEnds",
+    "by": "reviewer-w14-01",
+    "why": "Extra slashing damage regardless of save; failed save restrains.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w14-14",
+      "rule": "fa0efa3dc4d3f2bd334f8ecad2ca044a63bbe78143a125115e5e883bb9a0edf5",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 2
+        }
+      ]
+    },
+    "review": {
+      "rule": "fa0efa3dc4d3f2bd334f8ecad2ca044a63bbe78143a125115e5e883bb9a0edf5",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "slashing"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "slashing"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=slashing;given.roll=savedSave"
+      ],
+      "baseline": [
+        "expect.damage.fraction=1;expect.damage.type=slashing;given.roll=failedSave"
+      ],
+      "detail": []
+    }
+  },
+  {
+    "key": "au:spell:catnap",
+    "reason": "actionEnds",
+    "by": "reviewer-w14-01",
+    "why": "Unconscious applied, ends on damage; waking by action and rest benefit not sayable.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w14-11",
+      "rule": "5ac53914fed3f78be761c58e3446b4e083abc773fe9a1abf8e5fe9dbfc8308cb",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "condition": {
+              "applied": "unconscious"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "given": {},
+          "expect": {
+            "ends": "isDamaged"
+          },
+          "because": "no-key"
+        },
+        {
+          "unexpressed": "out-of-combat",
+          "count": 1
+        },
+        {
+          "unexpressed": "immunity-after-save",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "5ac53914fed3f78be761c58e3446b4e083abc773fe9a1abf8e5fe9dbfc8308cb",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "condition": {
+              "applied": "unconscious"
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "isDamaged"
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": [],
+      "left": [
+        {
+          "leaves": "expect.ends=isDamaged",
+          "review": "expect.ends=isDamaged"
+        }
+      ]
+    }
+  },
+  {
+    "key": "au:spell:inflict-doubt",
+    "reason": "disagreement",
+    "by": "reviewer-w14-01",
+    "why": "Failed save gives disadvantage on all d20 tests; repeat save not sayable.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-w14-11",
+      "rule": "a890d5e50324d098c055b5bd14f7700c06a4372d9e1817ede8e6bbac0b7e46a8",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "roll": {
+              "mode": "disadvantage",
+              "on": "attack",
+              "for": "target"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "roll": {
+              "mode": "disadvantage",
+              "on": "save",
+              "for": "target"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "roll": {
+              "mode": "disadvantage",
+              "on": "check",
+              "for": "target"
+            }
+          }
+        },
+        {
+          "given": {
+            "moment": "endOfTurn"
+          },
+          "expect": {
+            "ends": "savedSave"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=savedSave;given.roll=failedSave"
+      ]
+    },
+    "review": {
+      "rule": "a890d5e50324d098c055b5bd14f7700c06a4372d9e1817ede8e6bbac0b7e46a8",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "roll": {
+              "mode": "disadvantage",
+              "on": "attack",
+              "for": "target"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "roll": {
+              "mode": "disadvantage",
+              "on": "save",
+              "for": "target"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "roll": {
+              "mode": "disadvantage",
+              "on": "check",
+              "for": "target"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=savedSave;given.moment=endOfTurn",
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "au:spell:uncertain-footing",
+    "reason": "unexpressed",
+    "by": "reviewer-w14-01",
+    "why": "Only movement halving and Dash denial, which the vocabulary cannot say.",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w14-12",
+      "rule": "9c399549f93ad83275ff75ad06a44becd54bc92af876a18ce5ebb59c9818a010",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "savedSave"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "9c399549f93ad83275ff75ad06a44becd54bc92af876a18ce5ebb59c9818a010",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
     "key": "efa:feature:artificer/cartographer/9/ingenious-movement",
     "reason": "teleport",
     "by": "reviewer-w13-02",
@@ -3050,6 +3673,248 @@
     }
   },
   {
+    "key": "rhw:monster:aberrant-deaths-head/trait/flyby",
+    "reason": "noOpportunity",
+    "by": "reviewer-w14-06",
+    "why": "Moving out of reach provokes no opportunity attacks.",
+    "confidence": 0.9,
+    "draft": {
+      "by": "drafter-w14-05",
+      "rule": "6462b57c50e5deeba6dea2ecacd32db3ddf80e50ec56f3b284b150c3d1915516",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "6462b57c50e5deeba6dea2ecacd32db3ddf80e50ec56f3b284b150c3d1915516",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "rhw:monster:azalin-rex/legendary/forbidden-knowledge",
+    "reason": "disagreement",
+    "by": "reviewer-w14-06",
+    "why": "Failed save damages and stuns until user's next turn end; success halves.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-w14-05",
+      "rule": "b4e167c23688a660c6746b9cd5ba8ad3fdae11af10972ee0e3bd6e77be9b74b6",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "stunned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=casterTurnEnd;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "use-limit",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "b4e167c23688a660c6746b9cd5ba8ad3fdae11af10972ee0e3bd6e77be9b74b6",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "stunned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;given.roll=savedSave"
+      ],
+      "baseline": [
+        "expect.damage.fraction=1;given.roll=failedSave"
+      ],
+      "detail": []
+    }
+  },
+  {
+    "key": "rhw:monster:swarm-of-infesting-insects/trait/swarm",
+    "reason": "blocksTempHp",
+    "by": "reviewer-w14-06",
+    "why": "No healing and no temporary hit points for the swarm.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-w14-09",
+      "rule": "9a2d2c326477e292e3c3e05a7d1dffff5d5e12df618b85f92cde85d16842a614",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "healing"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "denies": "tempHp"
+          }
+        }
+      ],
+      "implied": [
+        "expect.denies=healing",
+        "expect.denies=tempHp"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "9a2d2c326477e292e3c3e05a7d1dffff5d5e12df618b85f92cde85d16842a614",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "healing"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "denies": "tempHp"
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "rhw:monster:swarm-of-zombie-limbs/trait/swarm",
+    "reason": "blocksTempHp",
+    "by": "reviewer-w14-06",
+    "why": "No healing and no temporary hit points for the swarm.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-w14-09",
+      "rule": "272cd49e4aa0e1de9d0a7a5abeccb95ba519aff1e0d2900049db6e44dcb8003d",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "healing"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "denies": "tempHp"
+          }
+        }
+      ],
+      "implied": [
+        "expect.denies=healing",
+        "expect.denies=tempHp"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "272cd49e4aa0e1de9d0a7a5abeccb95ba519aff1e0d2900049db6e44dcb8003d",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "healing"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "denies": "tempHp"
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
     "key": "tce:feature:barbarian/beast/10/infectious-fury",
     "reason": "low-confidence",
     "by": "reviewer-w13-11",
@@ -3721,6 +4586,1847 @@
           "given": {},
           "expect": {
             "chooses": "oneEffect"
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:feat:arathi-heritage",
+    "reason": "saveAdvantage",
+    "by": "reviewer-w14-08",
+    "why": "Only a save advantage limited to one condition; vocabulary cannot scope a save to a condition, so unconditioned advantage would overstate it.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w14-21",
+      "rule": "ddb042d6d4793fa5993cb27111bdb497cafde49555b3d86b727bb8e231f003da",
+      "assert": [
+        {
+          "given": {
+            "free": "a save against the charmed condition"
+          },
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "ddb042d6d4793fa5993cb27111bdb497cafde49555b3d86b727bb8e231f003da",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=advantage;expect.roll.on=save;given.free=*"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:item:ashbringer",
+    "reason": "disagreement",
+    "by": "reviewer-w14-11",
+    "why": "Fire rider on hits, bigger against undead; exploding corpse blinds until the victim's next turn end.",
+    "confidence": 0.72,
+    "draft": {
+      "by": "drafter-w14-24",
+      "rule": "ec5302ab9bc8f882ea21adc6b6e498ca5a251e5b41f4c2260069415b9eaf98db",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "blinded"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnEnd"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=bearerTurnEnd;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "death-trigger",
+          "count": 2
+        },
+        {
+          "unexpressed": "table-ruling",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "ec5302ab9bc8f882ea21adc6b6e498ca5a251e5b41f4c2260069415b9eaf98db",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "hit",
+            "targetType": "undead"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "affects": "enemies"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "blinded"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnEnd"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.affects=enemies",
+        "expect.damage.fraction=1;expect.damage.type=fire;given.roll=hit;given.targetType=undead"
+      ],
+      "baseline": [
+        "expect.damage.fraction=1;expect.damage.type=fire;given.roll=hit"
+      ],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:item:twin-blades-of-azzinoth",
+    "reason": "ignoresResistance",
+    "by": "reviewer-w14-11",
+    "why": "Psychic rider against fiends; double hit forces a save, failure stuns until its next turn ends.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w14-24",
+      "rule": "3445f67f96dc641d862a577d06952895b1fe11f3d0513b3e96dde1975de2efe2",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "stunned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnEnd"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=bearerTurnEnd;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        },
+        {
+          "unexpressed": "ongoing-effect",
+          "count": 1
+        },
+        {
+          "unexpressed": "use-limit",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "3445f67f96dc641d862a577d06952895b1fe11f3d0513b3e96dde1975de2efe2",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit",
+            "targetType": "fiend"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "psychic"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "stunned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnEnd"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=psychic;given.roll=hit;given.targetType=fiend"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:monster:abomination/trait/reeking-corpse",
+    "reason": "disagreement",
+    "by": "reviewer-w14-13",
+    "why": "Aura hits creatures starting turn inside; failed save takes damage.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-w14-27",
+      "rule": "799474fec27bc34182447eb5aa8a597e9d5044fe35ef6c5b980f9b21241a5672",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "poison"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.subjected=activity;given.moment=turnStart"
+      ]
+    },
+    "review": {
+      "rule": "799474fec27bc34182447eb5aa8a597e9d5044fe35ef6c5b980f9b21241a5672",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.damage.fraction=0;given.roll=savedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=1;expect.damage.type=poison;given.roll=failedSave",
+          "review": "expect.damage.fraction=1;given.roll=failedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "wow:monster:edwin-vancleef/bonus/shadowstep",
+    "reason": "teleport",
+    "by": "reviewer-w14-13",
+    "why": "Teleport; advantage on next melee attack vs a creature within 5 feet of arrival.",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w14-28",
+      "rule": "888e20ea0df92b6aec479b73f05d3a0523ee7ec1e45c86f57b777ffbaf87e96d",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "teleports": "self"
+          }
+        }
+      ],
+      "implied": [
+        "expect.teleports=self"
+      ],
+      "leaves": [
+        {
+          "given": {
+            "activity": "melee"
+          },
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "attack",
+              "for": "self"
+            }
+          },
+          "because": "no-key"
+        }
+      ]
+    },
+    "review": {
+      "rule": "888e20ea0df92b6aec479b73f05d3a0523ee7ec1e45c86f57b777ffbaf87e96d",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "teleports": "self"
+          }
+        },
+        {
+          "given": {
+            "activity": "melee",
+            "targetWithin": 5
+          },
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "attack",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.roll.for=self;expect.roll.mode=advantage;expect.roll.on=attack;given.activity=melee;given.targetWithin=5"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:monster:felguard/trait/fiendish-devotion",
+    "reason": "saveAdvantage",
+    "by": "reviewer-w14-13",
+    "why": "Save advantage limited to two conditions; no word names the condition a save resists.",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w14-29",
+      "rule": "1a55179154ab53fb50eabad898ac96e1645fc32c8e024650bc4920bb9e1d0921",
+      "assert": [
+        {
+          "given": {
+            "free": "a save against charm or fear"
+          },
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "1a55179154ab53fb50eabad898ac96e1645fc32c8e024650bc4920bb9e1d0921",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=advantage;expect.roll.on=save;given.free=*"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:monster:ghamoo-ra/action/shell-spin",
+    "reason": "disagreement",
+    "by": "reviewer-w14-13",
+    "why": "Save for damage/half; move; grapples end and prone on grappled creatures.",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w14-29",
+      "rule": "b15809fd4b8d7185eacc84eb276163947050c6fb04611d9020942e6620ecd125",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=casterTurnEnd"
+      ],
+      "leaves": [
+        {
+          "given": {
+            "targetStatus": "grappled"
+          },
+          "expect": {
+            "condition": {
+              "ended": "grappled"
+            }
+          },
+          "because": "target-state"
+        },
+        {
+          "given": {
+            "targetStatus": "grappled"
+          },
+          "expect": {
+            "condition": {
+              "applied": "prone"
+            }
+          },
+          "because": "target-state"
+        },
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "b15809fd4b8d7185eacc84eb276163947050c6fb04611d9020942e6620ecd125",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "condition": {
+              "ended": "grappled"
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "condition": {
+              "applied": "prone"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=casterTurnEnd"
+      ],
+      "onlyReview": [
+        "expect.condition.applied=prone",
+        "expect.condition.ended=grappled",
+        "expect.damage.fraction=0.5;given.roll=savedSave",
+        "expect.denies=opportunityAttacks"
+      ],
+      "baseline": [
+        "expect.damage.fraction=1;given.roll=failedSave"
+      ],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:monster:high-inquisitor-sally-whitemane/trait/spirit-guardians",
+    "reason": "disagreement",
+    "by": "reviewer-w14-13",
+    "why": "Aura on enemies starting turn inside; save for half damage.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w14-30",
+      "rule": "cc907b2a5c0e31dea428715fa15c41f43803b1f50546f043f80a152168c6c475",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.affects=enemies;given.moment=turnStart",
+        "expect.subjected=activity;given.moment=turnStart"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 2
+        }
+      ]
+    },
+    "review": {
+      "rule": "cc907b2a5c0e31dea428715fa15c41f43803b1f50546f043f80a152168c6c475",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "affects": "enemies"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.affects=enemies;given.moment=turnStart"
+      ],
+      "onlyReview": [
+        "expect.affects=enemies",
+        "expect.damage.fraction=1;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:monster:jaina-proudmoore/action/ice-prison",
+    "reason": "disagreement",
+    "by": "reviewer-w14-13",
+    "why": "Failed save petrifies until user's next turn end; fire damage thaws and is nullified.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w14-30",
+      "rule": "e8c8dec2fbcc3296444720134a3fa7cfca8d0771c4d22492995c69ac3d732c44",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "petrified"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=casterTurnEnd;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "e8c8dec2fbcc3296444720134a3fa7cfca8d0771c4d22492995c69ac3d732c44",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "petrified"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "targetStatus": "petrified",
+            "damageType": "fire"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        },
+        {
+          "given": {
+            "targetStatus": "petrified",
+            "damageType": "fire"
+          },
+          "expect": {
+            "condition": {
+              "ended": "petrified"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.condition.ended=petrified;given.damageType=fire;given.targetStatus=petrified",
+        "expect.damage.fraction=0;given.damageType=fire;given.targetStatus=petrified"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:option:mortal-strike",
+    "reason": "disagreement",
+    "by": "reviewer-w14-09",
+    "why": "A hit stops the target regaining hit points until the user's next turn ends.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-w14-22",
+      "rule": "2dba91b865393ff31a5e2b9ccc6a52dc762883e58226ef560b06e8390a558863",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "healing"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        }
+      ],
+      "implied": [
+        "expect.denies=healing",
+        "expect.ends=casterTurnEnd"
+      ]
+    },
+    "review": {
+      "rule": "2dba91b865393ff31a5e2b9ccc6a52dc762883e58226ef560b06e8390a558863",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "denies": "healing"
+          }
+        },
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.denies=healing",
+        "expect.ends=casterTurnEnd"
+      ],
+      "onlyReview": [
+        "expect.denies=healing;given.roll=hit",
+        "expect.ends=casterTurnEnd;given.roll=hit"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:species:earthen/earthen-resilience",
+    "reason": "saveAdvantage",
+    "by": "reviewer-w14-10",
+    "why": "Poison damage is halved; the condition-limited save advantage cannot be limited in the vocabulary so it is left out.",
+    "confidence": 0.65,
+    "draft": {
+      "by": "drafter-w14-23",
+      "rule": "be94b178102acb72ddc44ffe5b7910d7683fdf1aafe9e62c464706dee0dcd0ee",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "be94b178102acb72ddc44ffe5b7910d7683fdf1aafe9e62c464706dee0dcd0ee",
+      "assert": [
+        {
+          "given": {
+            "damageType": "poison"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "poison"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=advantage;expect.roll.on=save"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;expect.damage.type=poison;given.damageType=poison"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:species:forsaken/will-of-the-forsaken",
+    "reason": "saveAdvantage",
+    "by": "reviewer-w14-10",
+    "why": "Save advantage limited to two named conditions; the vocabulary has no way to name the condition a save is against.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w14-23",
+      "rule": "edecab773e06d77600afeb1337663c40c9b92764c51b30588a9e1f107bb0ec45",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "edecab773e06d77600afeb1337663c40c9b92764c51b30588a9e1f107bb0ec45",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=advantage;expect.roll.on=save"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:species:mechagnome/mechanical-nature",
+    "reason": "saveAdvantage",
+    "by": "reviewer-w14-10",
+    "why": "Poison damage is halved; the condition-limited save advantage cannot be limited in the vocabulary so it is left out.",
+    "confidence": 0.65,
+    "draft": {
+      "by": "drafter-w14-23",
+      "rule": "75380e5d814d74663432b2a782415044667c0a673a7cab6104c91486657050ce",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "75380e5d814d74663432b2a782415044667c0a673a7cab6104c91486657050ce",
+      "assert": [
+        {
+          "given": {
+            "damageType": "poison"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "poison"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=advantage;expect.roll.on=save"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;expect.damage.type=poison;given.damageType=poison"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:spell:death-and-decay",
+    "reason": "disagreement",
+    "by": "reviewer-w14-07",
+    "why": "Failed save deals full necrotic; success halves",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w14-19",
+      "rule": "466b27de57d06ce948f16da21d01fd469ba9ef5e45dae076b77a7159d8229189",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=casterTurnEnd;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "target-state",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "466b27de57d06ce948f16da21d01fd469ba9ef5e45dae076b77a7159d8229189",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "necrotic"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "necrotic"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=casterTurnEnd;given.roll=failedSave"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;expect.damage.type=necrotic;given.roll=savedSave"
+      ],
+      "baseline": [
+        "expect.damage.fraction=1;expect.damage.type=necrotic;given.roll=failedSave"
+      ],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:spell:ebon-might",
+    "reason": "disagreement",
+    "by": "reviewer-w14-07",
+    "why": "Chosen creatures in the emanation are the beneficiaries",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w14-19",
+      "rule": "1ac6ec6b4480f6191995d0dabdef6999f085bd5ed9975a710de88afca3a8e111",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=casterTurnEnd"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "use-time-choice",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "1ac6ec6b4480f6191995d0dabdef6999f085bd5ed9975a710de88afca3a8e111",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "affects": "allies"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=casterTurnEnd"
+      ],
+      "onlyReview": [
+        "expect.affects=allies"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:spell:fel-rush",
+    "reason": "disagreement",
+    "by": "reviewer-w14-07",
+    "why": "No opportunity attacks; save for full or half fire damage",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w14-19",
+      "rule": "ca7e2197dcdd1e2f17d8a864c34e6d75631cfb21fc8039c24528ccdf0be68106",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "ends": "currentTurnEnd"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        }
+      ],
+      "implied": [
+        "expect.denies=opportunityAttacks",
+        "expect.ends=currentTurnEnd"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "table-ruling",
+          "count": 1
+        },
+        {
+          "unexpressed": "use-limit",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "ca7e2197dcdd1e2f17d8a864c34e6d75631cfb21fc8039c24528ccdf0be68106",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "fire"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=currentTurnEnd"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;expect.damage.type=fire;given.roll=savedSave"
+      ],
+      "baseline": [
+        "expect.damage.fraction=1;expect.damage.type=fire;given.roll=failedSave"
+      ],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:spell:feral-prowl",
+    "reason": "breaksOn",
+    "by": "reviewer-w14-07",
+    "why": "Caster becomes invisible",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w14-19",
+      "rule": "81aea03f90a5d7fdc7ce14eb67e9734158fe29e2670fd22e7fc9fd9f787841fb",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "condition": {
+              "applied": "invisible"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "form-change",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "81aea03f90a5d7fdc7ce14eb67e9734158fe29e2670fd22e7fc9fd9f787841fb",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "condition": {
+              "applied": "invisible"
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "affects": "self"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.affects=self"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:spell:fiery-brand",
+    "reason": "disagreement",
+    "by": "reviewer-w14-07",
+    "why": "Failed save full fire damage; success halves",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w14-19",
+      "rule": "266c31542ce15d4f70d724c27b61e1d40026c11fdf7a1fc6b60a1b256be45976",
+      "assert": [
+        {
+          "given": {
+            "moment": "endOfTurn"
+          },
+          "expect": {
+            "ends": "savedSave"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "target-state",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "266c31542ce15d4f70d724c27b61e1d40026c11fdf7a1fc6b60a1b256be45976",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "fire"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=savedSave;given.moment=endOfTurn",
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;expect.damage.type=fire;given.roll=savedSave"
+      ],
+      "baseline": [
+        "expect.damage.fraction=1;expect.damage.type=fire;given.roll=failedSave"
+      ],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:spell:infernal-strike",
+    "reason": "selfZone",
+    "by": "reviewer-w14-07",
+    "why": "No opportunity attacks; save for full or half fire",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w14-20",
+      "rule": "f503e7496094094bffa16a4dca12404af9922b44d945c1686b612edb590c718f",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "teleports": "self"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=casterTurnStart;given.roll=failedSave",
+        "expect.teleports=self"
+      ],
+      "leaves": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "roll": {
+              "mode": "disadvantage",
+              "on": "attack",
+              "for": "target"
+            }
+          },
+          "because": "no-key"
+        }
+      ]
+    },
+    "review": {
+      "rule": "f503e7496094094bffa16a4dca12404af9922b44d945c1686b612edb590c718f",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "fire"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=casterTurnStart;given.roll=failedSave",
+        "expect.teleports=self"
+      ],
+      "onlyReview": [
+        "expect.denies=opportunityAttacks"
+      ],
+      "baseline": [
+        "expect.damage.fraction=1;expect.damage.type=fire;given.roll=failedSave"
+      ],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0.5;given.roll=savedSave",
+          "review": "expect.damage.fraction=0.5;expect.damage.type=fire;given.roll=savedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "wow:spell:moonfire",
+    "reason": "light",
+    "by": "reviewer-w14-07",
+    "why": "Failed save full radiant; success halves initial",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w14-20",
+      "rule": "4ef6558dd5e12ab44ac93a984801b19db539b305158549b1d6610e2c211a1a06",
+      "assert": [
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "sheds": "light"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=bearerTurnEnd;given.roll=failedSave",
+        "expect.sheds=light;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "4ef6558dd5e12ab44ac93a984801b19db539b305158549b1d6610e2c211a1a06",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "radiant"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "radiant"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=bearerTurnEnd;given.roll=failedSave",
+        "expect.sheds=light;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [
+        "expect.damage.fraction=1;expect.damage.type=radiant;given.roll=failedSave"
+      ],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0.5;given.roll=savedSave",
+          "review": "expect.damage.fraction=0.5;expect.damage.type=radiant;given.roll=savedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "wow:spell:psychic-horror",
+    "reason": "disagreement",
+    "by": "reviewer-w14-07",
+    "why": "Failed save: damage and frightened; success halves",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w14-20",
+      "rule": "4960dc6785b7fbd6ebc062152073b3ededee345ae924421b34404907d988c4fa",
+      "assert": [
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "frightened"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "stunned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "endOfTurn"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=casterTurnEnd;given.roll=failedSave",
+        "expect.ends=savedSave"
+      ]
+    },
+    "review": {
+      "rule": "4960dc6785b7fbd6ebc062152073b3ededee345ae924421b34404907d988c4fa",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "psychic"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "frightened"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "psychic"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.condition.applied=stunned;given.roll=failedSave",
+        "expect.ends=casterTurnEnd;given.roll=failedSave",
+        "expect.ends=endOfTurn;given.roll=failedSave",
+        "expect.ends=savedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [
+        "expect.damage.fraction=1;expect.damage.type=psychic;given.roll=failedSave"
+      ],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0.5;given.roll=savedSave",
+          "review": "expect.damage.fraction=0.5;expect.damage.type=psychic;given.roll=savedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "wow:spell:rune-strike",
+    "reason": "triggers",
+    "by": "reviewer-w14-07",
+    "why": "Extra necrotic damage to the target",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w14-20",
+      "rule": "2bf2e6259faa61911fb9d675bcc93c5f0ccccc84b2711eced467e6031b99b514",
+      "assert": [
+        {
+          "given": {
+            "targetType": "celestial"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "necrotic"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "2bf2e6259faa61911fb9d675bcc93c5f0ccccc84b2711eced467e6031b99b514",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "necrotic"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.damage.fraction=1;expect.damage.type=necrotic;given.targetType=celestial"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=necrotic"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:spell:scourge-strike",
+    "reason": "disagreement",
+    "by": "reviewer-w14-07",
+    "why": "Extra necrotic; failed save poisons",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w14-20",
+      "rule": "791d7eac0b50c485bd69b201fc621fb3ffd23a04f52dc5fd1da00297f49d31c7",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "endOfTurn"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=savedSave;given.roll=failedSave"
+      ]
+    },
+    "review": {
+      "rule": "791d7eac0b50c485bd69b201fc621fb3ffd23a04f52dc5fd1da00297f49d31c7",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "necrotic"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=endOfTurn;given.roll=failedSave",
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=necrotic"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:spell:serpent-sting",
+    "reason": "disagreement",
+    "by": "reviewer-w14-07",
+    "why": "Hit adds poison damage and poisons",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w14-20",
+      "rule": "b37ca4a1c91265347b75e5f399c89a81596aa7d3b1b388b60e1162897c5bd5f7",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "ends": "endOfTurn"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=savedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "ongoing-effect",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "b37ca4a1c91265347b75e5f399c89a81596aa7d3b1b388b60e1162897c5bd5f7",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "poison"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=endOfTurn",
+        "expect.ends=savedSave"
+      ],
+      "onlyReview": [
+        "expect.condition.applied=poisoned;given.roll=hit",
+        "expect.damage.fraction=1;expect.damage.type=poison;given.roll=hit"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:spell:shadow-word-pain",
+    "reason": "disagreement",
+    "by": "reviewer-w14-07",
+    "why": "Failed save full psychic; success halves",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w14-20",
+      "rule": "c15c1911a621fc8e45d741539aff90a75888f259b8ee652122d2e2ecb76f6b12",
+      "assert": [
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "endOfTurn"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "ongoing-effect",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "c15c1911a621fc8e45d741539aff90a75888f259b8ee652122d2e2ecb76f6b12",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "psychic"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "psychic"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=endOfTurn;given.roll=failedSave",
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [
+        "expect.damage.fraction=1;expect.damage.type=psychic;given.roll=failedSave"
+      ],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0.5;given.roll=savedSave",
+          "review": "expect.damage.fraction=0.5;expect.damage.type=psychic;given.roll=savedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "wow:spell:tranquility",
+    "reason": "aura",
+    "by": "reviewer-w14-07",
+    "why": "Chosen allies in emanation benefit",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w14-20",
+      "rule": "802fff78431e5648e288da8c4f8dafa7fc41dc53f4b938a581f0f2724b4f79e5",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "affects": "allies"
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "802fff78431e5648e288da8c4f8dafa7fc41dc53f4b938a581f0f2724b4f79e5",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "affects": "allies"
           }
         }
       ],

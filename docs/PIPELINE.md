@@ -2584,7 +2584,9 @@ Notes on what inventory does with each kind:
   feature, `owner` to that of a species trait; an item's `rarity` and a `copyOf` are recorded, never keyed. Two entries with
   one key are not merged: the second gets no record, both are listed under `collisions` and the command exits 1 unless
   `--allow-collisions` is given. A feature whose owner cannot be named is counted in `skipped`.
-- An entry with no page gets `page: null` and is listed under `noPage`; `generate` refuses to emit a rule for such a record.
+- An entry with no page gets `page: null` and is listed under `noPage`; a rule of such a record that would otherwise be
+  emitted is held (`HELD_REASONS` `no-page`: "the source gives no page: a person supplies it"), listed in `docs/RULES.md`
+  like any held rule, and generation goes on.
   An entry with no text gets `text: null` and no cache file.
 - Matching looks at the Foundry document types of the kind (a species matches a `race` document, its traits `feat`
   documents). Names compare by slug (apostrophes alike, a leading "The" ignored); a trailing parenthesised group and a
@@ -2677,7 +2679,7 @@ keys, text cache, triage, batches and gates are the same:
   (a fallback copy of another book's creature). Folders, journals, tables, scenes, adventures, facilities, feats of other
   types (supernatural gifts, monster features outside an actor, an empty type), vehicles and groups are not read.
 - Limits: the text is the package's own item description, which may be shorter than the book's and is what readers and
-  gates quote; many documents carry no page (`noPage`), and `generate` refuses to emit a rule for a record with no page
+  gates quote; many documents carry no page (`noPage`), and a rule of a record with no page is held (`no-page`), never emitted
   until a person sets one.
 
 ## 🤝 Settling matches, sources and reprints

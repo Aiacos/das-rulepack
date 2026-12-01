@@ -64,7 +64,7 @@ describe("emissionOf (Ruling R27): one function decides what is registered with 
   it("closes the reasons a rule is held, each with its label", () => {
     expect(Object.keys(HELD_REASONS).sort()).toEqual(
       ["disagreement", "engine-already", "engine-changes", "engine-rebinding", "engine-text", "free-text", "low-confidence",
-        "not-played", "not-reviewed", "play-stale", "queued", "review-stale", "unexpressed"]);
+        "no-page", "not-played", "not-reviewed", "play-stale", "queued", "review-stale", "unexpressed"]);
     expect(HELD_REASONS["engine-rebinding"]).toBe("its identifier would drop engine behaviour");
     expect(HELD_REASONS["engine-changes"]).toBe("changes the engine's reading: a person decides");
     expect(HELD_REASONS["engine-already"]).toBe("the engine already does it");
@@ -89,6 +89,10 @@ describe("emissionOf (Ruling R27): one function decides what is registered with 
     expect(emissionOf(r, { queue: [] })).toEqual({ emitted: false, because: "not-reviewed" });
     expect(ruleFromRecord(r, { queue: [] })).toBeNull();
     expect(bookModuleSource("TST", [r], undefined, { queue: [] })).toBeNull();
+  });
+
+  it("names the reason a rule without a page is held (Ruling R51; the decision is tested in inventory-kinds.test.mjs)", () => {
+    expect(HELD_REASONS["no-page"]).toBe("the source gives no page: a person supplies it");
   });
 
   it("emits a rule whose current review agrees: an agent's, exact or tolerated, or an owner's review-accept", () => {

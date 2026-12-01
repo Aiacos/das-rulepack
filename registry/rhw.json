@@ -6651,6 +6651,13 @@
           "core": "0.297.1",
           "rule": "68d3e855237030126fec1dbd6f6cfd2ddf9732ffd48c449082f561427c08c483"
         },
+        "reviewed": {
+          "by": "reviewer-w14-06",
+          "at": "2026-12-01T11:04:44.083Z",
+          "agrees": true,
+          "rule": "68d3e855237030126fec1dbd6f6cfd2ddf9732ffd48c449082f561427c08c483",
+          "confidence": 0.85
+        },
         "reading": {
           "at": "2026-12-01T11:00:45.354Z",
           "core": "0.297.1",
@@ -6727,7 +6734,7 @@
         ],
         "origin": "Azalin Rex"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "rhw:monster:azalin-rex/action/spellcasting",
@@ -7778,10 +7785,37 @@
             "by": "triage-w14s-03",
             "confidence": 0.65
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "404966f9b6eccee3253e4c49213e7f6ca8920dc6709feac125c6b450c526a363"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "hit",
+                  "targetSizeAtMost": "med"
+                },
+                "expect": {
+                  "condition": {
+                    "applied": "grappled"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Official data and engine read give the turn-start damage and conditions; missing the one-grapple-at-a-time limit, the size cap and the no-reuse restriction.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -8744,10 +8778,25 @@
           "first": {
             "by": "triage-w14-07",
             "confidence": 0.65
+          },
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.72,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "6a2755ec9fa170c8ef421baf59b733ed3dbe38c386763e2a24c79a39c3434da5"
+            },
+            "covered": false,
+            "unexpressed": [
+              "ongoing-effect",
+              "use-limit"
+            ]
           }
         }
       },
       "why": "Turn-start damage is engine-read; the wound ending on healing, staunching or after a minute, and the one-wound limit, are missing.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -9870,6 +9919,13 @@
           "core": "0.297.1",
           "rule": "be689edc2143c9e114f3065a976d5493a89f0ed6e9f9d43da908456f36712ec0"
         },
+        "reviewed": {
+          "by": "reviewer-w14-06",
+          "at": "2026-12-01T11:04:44.083Z",
+          "agrees": true,
+          "rule": "be689edc2143c9e114f3065a976d5493a89f0ed6e9f9d43da908456f36712ec0",
+          "confidence": 0.85
+        },
         "reading": {
           "at": "2026-12-01T11:00:45.357Z",
           "core": "0.297.1",
@@ -9936,7 +9992,7 @@
         ],
         "origin": "Cthulhu"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "rhw:monster:cthulhu/trait/legendary-resistance",
@@ -10589,10 +10645,25 @@
             "by": "triage-w14s-03",
             "confidence": 0.65
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "54792044a662ae166e83739f0757827f197981b94991d2a7d4f7fb776324e85f"
+            },
+            "covered": false,
+            "unexpressed": [
+              "death-trigger",
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Kill engine-read, but the raised head is a summon controlled by the attacker with a cap of seven; missing from data.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -10722,10 +10793,24 @@
           "first": {
             "by": "triage-w14-07",
             "confidence": 0.65
+          },
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "4c7dca5b104b8b7f50895343642a5a7ae4785010d6a6049561a7e474d7eb3103"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
           }
         }
       },
       "why": "Engine reads the effect end at the caster's turn start; the restriction to non-Construct, non-Undead creatures is missing.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -11882,10 +11967,39 @@
         "triaged": {
           "by": "triage-w14-08",
           "at": "2026-12-01T10:51:46.295Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.7,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "dbe40c8b56f662092a7af31cd45baf6b0a21eeda72d75cf5993b18d72b63bbc9"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "roll": {
+                    "mode": "advantage",
+                    "on": "attack",
+                    "for": "target"
+                  }
+                }
+              },
+              {
+                "given": {},
+                "expect": {
+                  "ends": "bearerTurnEnd"
+                }
+              }
+            ]
+          }
         }
       },
       "why": "Choice of next-attack advantage or resistances until next turn end; the advantage effect carries no change in data.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -11942,10 +12056,25 @@
         "triaged": {
           "by": "triage-w14-08",
           "at": "2026-12-01T10:51:46.295Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "dbe40c8b56f662092a7af31cd45baf6b0a21eeda72d75cf5993b18d72b63bbc9"
+            },
+            "covered": false,
+            "unexpressed": [
+              "ongoing-effect",
+              "death-trigger"
+            ]
+          }
         }
       },
       "why": "Chosen vulnerability curse that ends if reused and lets a new target be cursed after 0 HP; one-at-a-time limit missing.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -12093,10 +12222,24 @@
             "by": "triage-w14s-03",
             "confidence": 0.66
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "985bb6ff447408dcbfee7228fcf52a87fcaa3b70b2f3b83a9f9b9f1f4f4c880a"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Resave is engine-read, but the extra rider barring spells with a Verbal component while frightened is not carried.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -12364,11 +12507,34 @@
         "triaged": {
           "by": "triage-w14-08",
           "at": "2026-12-01T10:51:46.295Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "ec9513862b72cec89a86ff72e86d5ce38aaf183c20adf2a8d5a4c54c99322bc9"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "failedSave",
+                  "targetType": "undead"
+                },
+                "expect": {
+                  "condition": {
+                    "applied": "stunned"
+                  }
+                }
+              }
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Stun applies only to Undead targets; data applies it to every failure though the end is read.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -12886,10 +13052,24 @@
             "by": "triage-w14s-03",
             "confidence": 0.62
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "2e9f24c74510b50cf1546c60550ceef2eb839cbfd66bd2f5d88ba0b911a2200e"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Teleport is engine-read, but the attack that follows it on a legendary action is not chained.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -13388,10 +13568,50 @@
             "by": "triage-w14s-03",
             "confidence": 0.63
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "88772acf72389f4bb5a51730b01f0854a4fab31875e1fa0b8d211ad4ff7c40b5"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "failedSave",
+                  "targetStatus": "grappled",
+                  "targetSizeAtMost": "med"
+                },
+                "expect": {
+                  "condition": {
+                    "applied": "restrained"
+                  }
+                }
+              },
+              {
+                "given": {
+                  "roll": "failedSave"
+                },
+                "expect": {
+                  "condition": {
+                    "ended": "grappled"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "use-limit",
+              "ongoing-effect",
+              "death-trigger"
+            ]
+          }
         }
       },
       "why": "Engine-read start-of-turn damage covers part of it; the four-creature cap, escape and release on death are missing.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -13817,6 +14037,25 @@
           "core": "0.297.1",
           "rule": "3d6819c4ea70963b46fcb474ce4b2d73c1e2316fd3782328355c8836ffd335a0"
         },
+        "reviewed": {
+          "by": "reviewer-w14-06",
+          "at": "2026-12-01T11:04:44.083Z",
+          "agrees": true,
+          "rule": "3d6819c4ea70963b46fcb474ce4b2d73c1e2316fd3782328355c8836ffd335a0",
+          "confidence": 0.75,
+          "tolerated": {
+            "baseline": [
+              "expect.damage.fraction=1;given.roll=failedSave"
+            ],
+            "detail": [],
+            "left": [
+              [
+                "expect.roll.for=target;expect.roll.mode=autoFail;expect.roll.on=save;given.targetStatus=charmed",
+                "expect.roll.for=target;expect.roll.mode=autoFail;expect.roll.on=save;given.targetStatus=charmed"
+              ]
+            ]
+          }
+        },
         "reading": {
           "at": "2026-12-01T11:00:45.359Z",
           "core": "0.297.1",
@@ -13833,10 +14072,10 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-01T11:00:45.359Z",
+          "at": "2026-12-01T11:04:58.242Z",
           "core": "0.297.1",
           "rule": "3d6819c4ea70963b46fcb474ce4b2d73c1e2316fd3782328355c8836ffd335a0",
-          "emits": "d948a216bc03b1f33c2bb8ef16743a0a01d9894b8db9a0cf8422986fb6dd0bd2",
+          "emits": "79b485d1d73d12bbd7805e5f72afa35f937110fc69312909592b290b5ae91004",
           "passed": [
             "schema",
             "validator",
@@ -13900,7 +14139,7 @@
         ],
         "origin": "Harkon Lukas"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "rhw:monster:harkon-lukas/legendary/pounce",
@@ -14873,10 +15112,24 @@
           "first": {
             "by": "triage-w14-10",
             "confidence": 0.6
+          },
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "062b670e2e5869fe3464fbb846cfe6c43bbfa6b952b992756f1eb03903a09866"
+            },
+            "covered": false,
+            "unexpressed": [
+              "target-state"
+            ]
           }
         }
       },
       "why": "Frightened end is engine-read; the extra crit damage applies only against shape-shifted targets, which data lacks.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -15025,10 +15278,24 @@
           "first": {
             "by": "triage-w14-10",
             "confidence": 0.6
+          },
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "9d608b97310ecece25505d0e3233845fcd9faa01dbb938c052e62c6a67e0887c"
+            },
+            "covered": false,
+            "unexpressed": [
+              "target-state"
+            ]
           }
         }
       },
       "why": "Frightened end is engine-read and teleport after attack too; the crit damage against shape-shifted targets only is not carried.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -16618,11 +16885,24 @@
           "confidence": 0.75,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "021fca19dc9a6c80cbd85b90df3005110929f8a84ddb0c6c704171f96b0c9b25"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Reaction reduces the triggering damage by a roll; engine reads the trigger but the activity carries no reduction",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -18343,6 +18623,19 @@
           "core": "0.297.1",
           "rule": "6851d5068fe54bfa8ce61ac84c2c6d9966873de833953f4d658afa2832892c36"
         },
+        "reviewed": {
+          "by": "reviewer-w14-06",
+          "at": "2026-12-01T11:04:44.083Z",
+          "agrees": true,
+          "rule": "6851d5068fe54bfa8ce61ac84c2c6d9966873de833953f4d658afa2832892c36",
+          "confidence": 0.85,
+          "tolerated": {
+            "baseline": [
+              "expect.damage.fraction=1;given.roll=failedSave"
+            ],
+            "detail": []
+          }
+        },
         "reading": {
           "at": "2026-12-01T11:00:45.361Z",
           "core": "0.297.1",
@@ -18359,10 +18652,10 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-01T11:00:45.361Z",
+          "at": "2026-12-01T11:04:58.245Z",
           "core": "0.297.1",
           "rule": "6851d5068fe54bfa8ce61ac84c2c6d9966873de833953f4d658afa2832892c36",
-          "emits": "06d44e85477b22929f16a7cd253c0a13dfdfc203241e9d977d7803fbedd5f6cc",
+          "emits": "ef89d3125f05493a2b5e01aec31c4a3793203ee1be4b1e43c27dea0502ba2d56",
           "passed": [
             "schema",
             "validator",
@@ -18423,7 +18716,7 @@
         ],
         "origin": "Madam Eva"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "rhw:monster:madam-eva/action/cursed-dagger",
@@ -18568,6 +18861,13 @@
           "core": "0.297.1",
           "rule": "6c1f4872f70a5cca8b8d30fdb410214d1fe0af9f098d9797d2f16b0bb0ea16ab"
         },
+        "reviewed": {
+          "by": "reviewer-w14-06",
+          "at": "2026-12-01T11:04:44.083Z",
+          "agrees": true,
+          "rule": "6c1f4872f70a5cca8b8d30fdb410214d1fe0af9f098d9797d2f16b0bb0ea16ab",
+          "confidence": 0.85
+        },
         "reading": {
           "at": "2026-12-01T11:00:45.362Z",
           "core": "0.297.1",
@@ -18638,7 +18938,7 @@
         ],
         "origin": "Madam Eva"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "rhw:monster:madam-eva/action/spellcasting",
@@ -19561,6 +19861,13 @@
           "core": "0.297.1",
           "rule": "df1de05af801581cd4dd6a08a786960595c21c1e38bc49e8ccfdcea2fe1174e3"
         },
+        "reviewed": {
+          "by": "reviewer-w14-06",
+          "at": "2026-12-01T11:04:44.083Z",
+          "agrees": true,
+          "rule": "df1de05af801581cd4dd6a08a786960595c21c1e38bc49e8ccfdcea2fe1174e3",
+          "confidence": 0.8
+        },
         "reading": {
           "at": "2026-12-01T11:00:45.363Z",
           "core": "0.297.1",
@@ -19644,7 +19951,7 @@
         ],
         "origin": "Mist Wanderer"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "rhw:monster:mist-wanderer/action/multiattack",
@@ -20161,10 +20468,24 @@
           "first": {
             "by": "triage-w14-12",
             "confidence": 0.65
+          },
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.7,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "475acc9109b4e65c2773e0bc9b016cb250baa67ac5a482d38226a1abfbf74613"
+            },
+            "covered": false,
+            "unexpressed": [
+              "ongoing-effect"
+            ]
           }
         }
       },
       "why": "Engine reads the lightning absorption, but the temporary speed boost to the end of next turn is not carried (effect is permanent transfer).",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -20500,10 +20821,25 @@
           "first": {
             "by": "triage-w14-12",
             "confidence": 0.65
+          },
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "a21440049ee0371d4dad3e64882e4abc6d2a5a40bc8c66e315691f4f58ad0da1"
+            },
+            "covered": false,
+            "unexpressed": [
+              "table-ruling",
+              "form-change"
+            ]
           }
         }
       },
       "why": "Form lasts 8 hours and reverts at a hit point threshold, then a emanation save frightens with save disadvantage; construct and undead immune.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -20800,10 +21136,39 @@
             "by": "triage-w14s-04",
             "confidence": 0.6
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "7e02e4760e96a8a8bc6f9560d31bdb44d545498b00a3d9b49ade22b5379b60e0"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "failedSave",
+                  "targetHp": "bloodied"
+                },
+                "expect": {
+                  "condition": {
+                    "applied": "incapacitated"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "ongoing-effect",
+              "death-trigger",
+              "immunity-after-save"
+            ]
+          }
         }
       },
       "why": "Possession on failed save with end conditions and control of the body; engine reads immunity marks but not the possession lifecycle.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -22138,10 +22503,39 @@
           "confidence": 0.7,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.72,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "a21440049ee0371d4dad3e64882e4abc6d2a5a40bc8c66e315691f4f58ad0da1"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "failedSave"
+                },
+                "expect": {
+                  "roll": {
+                    "mode": "disadvantage",
+                    "on": "save",
+                    "for": "target"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "table-ruling",
+              "ongoing-effect"
+            ]
+          }
         }
       },
       "why": "Disguise with a duration ending on an HP threshold or another action, check disadvantage, and a fear burst whose effect lacks the save disadvantage.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -22285,6 +22679,19 @@
           "core": "0.297.1",
           "rule": "884c1828b165245c993deb2af67fd3059a6ed466c60728e38278bbcf3920eace"
         },
+        "reviewed": {
+          "by": "reviewer-w14-06",
+          "at": "2026-12-01T11:04:44.083Z",
+          "agrees": true,
+          "rule": "884c1828b165245c993deb2af67fd3059a6ed466c60728e38278bbcf3920eace",
+          "confidence": 0.75,
+          "tolerated": {
+            "baseline": [
+              "expect.damage.fraction=1;given.roll=failedSave"
+            ],
+            "detail": []
+          }
+        },
         "reading": {
           "at": "2026-12-01T11:00:45.365Z",
           "core": "0.297.1",
@@ -22301,10 +22708,10 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-01T11:00:45.365Z",
+          "at": "2026-12-01T11:04:58.251Z",
           "core": "0.297.1",
           "rule": "884c1828b165245c993deb2af67fd3059a6ed466c60728e38278bbcf3920eace",
-          "emits": "c516a5ca269279b32b77399e1157522d9a80d68bd45166449fc2a31b834b8a82",
+          "emits": "46ccb761096504747968aa293afd20787589074408553a2a5873f4ef835d5d35",
           "passed": [
             "schema",
             "validator",
@@ -22361,7 +22768,7 @@
         ],
         "origin": "Ramya Vasavadan"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "rhw:monster:ramya-vasavadan/reaction/parry",
@@ -24758,10 +25165,41 @@
         "triaged": {
           "by": "triage-w14-14",
           "at": "2026-12-01T10:51:49.684Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.78,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "ddc1a1921d6c995c88cbf24a4ad16219f861607d9070f2acfc20a4f076ba1eef"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "failedSave"
+                },
+                "expect": {
+                  "condition": {
+                    "ended": "grappled"
+                  }
+                }
+              },
+              {
+                "given": {
+                  "roll": "failedSave"
+                },
+                "expect": {
+                  "ends": "bearerTurnEnd"
+                }
+              }
+            ]
+          }
         }
       },
       "why": "Save damage and stun status present and push read, but removal of grappled condition is missing.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -24813,10 +25251,24 @@
             "by": "triage-w14s-04",
             "confidence": 0.62
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "c968c8f0f4da73de22675f646202cf0fba263de161e8ba02c2b1e52385de3dad"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Reaction trigger on cold damage is read by the engine, but the advantage on the follow-up attack is not carried.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -25834,11 +26286,25 @@
         "triaged": {
           "by": "triage-w14-15",
           "at": "2026-12-01T10:51:50.238Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "f460e8705030a412da699848dc9b9330434620ea600d0140377080cb1bd419cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "trigger-filter",
+              "table-ruling"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Running-water end-of-turn damage, stake paralysis and entry restriction go beyond the engine's sunlight reading.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -26089,10 +26555,43 @@
         "triaged": {
           "by": "triage-w14-15",
           "at": "2026-12-01T10:51:50.238Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "fd8a1ba8b3fe73ee69e2f09c04a89821f6865f491b9dc85744a60ac80f92ca84"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "enter"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              },
+              {
+                "given": {
+                  "moment": "turnEnd"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key",
+              "ongoing-effect"
+            ]
+          }
         }
       },
       "why": "Aura-like swarm with a once-per-turn save on entering or ending turn, concentration and timed poison; needs a rule.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -26232,10 +26731,25 @@
             "by": "triage-w14s-04",
             "confidence": 0.65
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.7,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "ab7dfe17550548f605085a61110561061d0e038f359a245bea72927025e071fe"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key",
+              "out-of-combat"
+            ]
+          }
         }
       },
       "why": "Delayed save after an hour, a random outcome among blinding, hit point maximum loss or exhaustion, ending with the poison; engine reads drain only.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -27431,10 +27945,24 @@
         "triaged": {
           "by": "triage-w14-15",
           "at": "2026-12-01T10:51:50.238Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "f460e8705030a412da699848dc9b9330434620ea600d0140377080cb1bd419cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Start-of-turn sunlight damage is not carried by engine reading nor data amount; disadvantage already read.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -27846,10 +28374,24 @@
           "confidence": 0.7,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "f460e8705030a412da699848dc9b9330434620ea600d0140377080cb1bd419cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Engine reads the disadvantage parts; start-of-turn damage only when in sunlight is not carried",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -28004,10 +28546,25 @@
           "first": {
             "by": "triage-w14-16",
             "confidence": 0.65
+          },
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "f051ce2e31618905a8ead3d520748ae04acf6c343957b3f4a236d5da277d404a"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-time-choice",
+              "ongoing-effect"
+            ]
           }
         }
       },
       "why": "Repeat save at end of each turn plus start-of-turn damage chosen per serum and extra effects (no healing, speed loss, concentration disadvantage).",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -28616,10 +29173,25 @@
           "confidence": 0.7,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "01bddf2c870363f28aa34010abd54774da1ba6f270088eba2defda4daf823a69"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action",
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Attack followed by saves for the target's allies, with repeat restriction; no attack activity chains to the save",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -29688,10 +30260,31 @@
           "confidence": 0.75,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "dc8f5f178a60c7bd18d523c5171d61e8327751128a33e4582423b84de52709ae"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "turnEnd"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              }
+            ]
+          }
         }
       },
       "why": "Turn-end area trigger with repeated save and one-minute limit; data holds it only as an action save",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -30408,10 +31001,37 @@
           "first": {
             "by": "triage-w14-17",
             "confidence": 0.65
+          },
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "d15ee3f148d9183a2790adc4fdeb3dbc21ec31a44f0b95f8f5aa994941734d19"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "failedSave",
+                  "targetSizeAtMost": "lg"
+                },
+                "expect": {
+                  "condition": {
+                    "applied": "restrained"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "ongoing-effect"
+            ]
           }
         }
       },
       "why": "Entombed target: restrained with total cover, damage each turn (engine reads), and release when the flesh is destroyed; end event missing.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -30602,11 +31222,31 @@
         "triaged": {
           "by": "triage-w14-17",
           "at": "2026-12-01T10:51:51.356Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reread-w14-02",
+            "at": "2026-12-01T11:04:50.629Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "79952301d000cf87de247bcbe5e65cb0e96d98985c6be31260b52fc990163602"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "turnStart"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              }
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Aura damaging creatures starting their turn in the emanation; only the effect end is read, not the aura trigger.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -30896,11 +31536,34 @@
         "triaged": {
           "by": "triage-w14-17",
           "at": "2026-12-01T10:51:51.356Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reread-w14-03",
+            "at": "2026-12-01T11:04:51.345Z",
+            "confidence": 0.85,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "ad6808f56d337e0d132c67067435e5a0f6fae81cb2b8a9e8340540f8e88529b6"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "turnStart"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              }
+            ],
+            "unexpressed": [
+              "immunity-after-save"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Aura at start of turn with a 24-hour immunity on success; healing block is read but the aura and immunity are not.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {

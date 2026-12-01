@@ -14,6 +14,10 @@
   Faerûn, Adventures in Faerûn, Forge of the Artificer, Player's Handbook 2024, Monster Manual 2025): 83 drafted, 21
   shipped after a blind review agreed (134 rules now, the new ones validated by the engine's own checker, not yet played),
   the others held for a person. 573 more entries are recorded as not sayable with today's rule vocabulary.
+- Three books that exist only as official Foundry packages are now in the pipeline, read from the packages' own
+  documents: Ravenloft: The Horrors Within, Arcana Unleashed and World of Warcraft (1,996 entries). Triaged by reader
+  agents, 61 rules drafted, 18 shipped after a blind review agreed (152 rules now; the new ones are validated by the
+  engine's checker and not played). A rule whose record has no page is held, never emitted.
 
 ## 0.7.0 — 2026-11-30 (beta)
 

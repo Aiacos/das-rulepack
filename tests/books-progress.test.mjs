@@ -133,9 +133,9 @@ describe("progress by rulebook", () => {
       expect(block).toContain(`<summary><b>${x.code}</b>`);
       expect(block).toContain(`${x.code}; version ${x.version}, ${x.source}, ${x.measured}`);
     }
-    expect(figures(book("RHW"))).toMatchObject({ total: 132, core: 71, pack: 0, monsters: 69, resolved: 37 });
-    expect(figures(book("AU"))).toMatchObject({ total: 238, core: 20, pack: 0, monsters: 38, resolved: 20 });
-    expect(figures(book("WOW"))).toMatchObject({ total: 405, core: 73, pack: 0, monsters: 125, resolved: 69 });
+    expect(figures(book("RHW"))).toMatchObject({ total: 132, core: 71, monsters: 69, resolved: 37 });
+    expect(figures(book("AU"))).toMatchObject({ total: 238, core: 20, monsters: 38, resolved: 20 });
+    expect(figures(book("WOW"))).toMatchObject({ total: 405, core: 73, monsters: 125, resolved: 69 });
     expect(parts(book("WOW")).map(part => part.kind)).toContain("trait");
     expect(parts(book("AU")).map(part => part.kind)).not.toContain("trait");
     expect(block).not.toMatch(/not measured|declares/);

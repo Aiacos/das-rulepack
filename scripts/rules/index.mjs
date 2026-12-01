@@ -5,20 +5,23 @@
  * The rules live in registry/<book>.json; `npm run build:rules` writes the modules of ./books/ and this list.
  */
 import * as ai from "./books/ai.mjs";
+import * as au from "./books/au.mjs";
 import * as efa from "./books/efa.mjs";
 import * as fraif from "./books/fraif.mjs";
 import * as frhof from "./books/frhof.mjs";
 import * as ftd from "./books/ftd.mjs";
 import * as mpmm from "./books/mpmm.mjs";
 import * as phb from "./books/phb.mjs";
+import * as rhw from "./books/rhw.mjs";
 import * as tce from "./books/tce.mjs";
+import * as wow from "./books/wow.mjs";
 import * as xdmg from "./books/xdmg.mjs";
 import * as xge from "./books/xge.mjs";
 import * as xmm from "./books/xmm.mjs";
 import * as xphb from "./books/xphb.mjs";
 
 /** The book modules, each `{ BOOK, RULES }`. */
-export const BOOKS = Object.freeze([ai, efa, fraif, frhof, ftd, mpmm, phb, tce, xdmg, xge, xmm, xphb]);
+export const BOOKS = Object.freeze([ai, au, efa, fraif, frhof, ftd, mpmm, phb, rhw, tce, wow, xdmg, xge, xmm, xphb]);
 
 /** Every rule of the pack, with its book, page, kind and status. @type {readonly import("./book.mjs").Rule[]} */
 export const RULES = Object.freeze(BOOKS.flatMap(module => module.RULES));
@@ -42,18 +45,28 @@ export const TABLE = Object.freeze(Object.fromEntries(RULES.filter(rule => rule.
 
 /** Document id → identifier, for the items of the rules above whose own identifier is not theirs; passed as `sources`. */
 export const SOURCES = Object.freeze({
+  "0lF8tksd8h6IQUZF": "rhw-azalin-rex-paralyzing-touch",
+  "1G7xSKb2xyQeKvAr": "rhw-cthulhu-impossible-geometry",
   "3YYshLRIcL7GvBG2": "xmm-graveyard-revenant-suffocate",
   "5LN8JEIko2tgE2WO": "xmm-ettin-morningstar",
+  "6Mn6lfwtfxCcBX4D": "wow-scarlet-commander-mograine-consecrated-aura",
   "7KKFzKVpY8zdlXDx": "fraif-ancient-deep-dragon-spore-salvo",
+  "9hMLmUYDpCYTnDqh": "wow-prince-tortheldrin-fel-rush",
   "AlMz4GXpKYXJSgXC": "fraif-sammaster-lich-form-deathly-teleport",
   "DXSZEBm7EZIT7A9Z": "xmm-darkmantle-darkness-aura",
+  "E8PPeyu2tELy7gMR": "wow-gelihast-intercept",
+  "GL2hgRPKSrSpjeIn": "rhw-madam-eva-apocalyptic-visions",
+  "HfmMNxpUmLmKc9Tl": "wow-anubarak-swarm-aura",
   "M3leroGml4qttnv0": "fraif-adult-spirit-dragon-unearth-ruins",
   "Ml3peAqEgqgm95nj": "xmm-dracolich-terrifying-presence",
   "WcutGghv3XelsrRx": "fraif-karas-chembryl-withdraw",
   "cWEx0aUNtgAiphWk": "xmm-warrior-commander-greatsword",
+  "fcPBMuApJiupWczg": "rhw-ramya-vasavadan-words-of-silence",
   "ga8EjLxOh3HQeKuj": "xmm-octopus-ink-cloud",
+  "gfaFpB35VhOCHPHh": "wow-pandarian-dragon-turtle-bite",
   "h4PpieYYQErpsC9S": "efa-emerald-claw-commander-flail",
   "lqG4KueiyzdOy01v": "xmm-treant-animate-trees",
+  "mWuoG9mckIW3cYUv": "wow-bloodmage-thalnos-spirit-gale",
   "mmAberrantGround": "xmm-gibbering-mouther-aberrant-ground",
   "mmAdultGoldDrago.mmBanish00000000": "xmm-adult-gold-dragon-banish",
   "mmAim00000000000": "xmm-scout-captain-aim",
@@ -113,7 +126,11 @@ export const SOURCES = Object.freeze({
   "phbmobConstructS.phbaoiHeatedBody": "xphb-construct-spirit-heated-body-metal-only",
   "uEkousO3ok15K08A": "fraif-ancient-spirit-dragon-unearth-ruins",
   "ukpJitjhpfxQc6Yb": "efa-emerald-claw-knight-flail",
+  "wdhERFZD4X83blLM": "rhw-harkon-lukas-crushing-insult",
   "weesRRRRRIPhFffD": "fraif-adult-deep-dragon-spore-salvo",
+  "wowOldIronbarkFP.kwigRFC6PMQmwLTt": "wow-old-ironbark-natures-fury",
+  "xR40nLg2AqiCMkI1": "wow-pustulant-monstrosity-pestilent-pustules",
   "yDu5v2Fj4bPhdXgS": "xmm-death-slaad-chaos-blade",
-  "yO5Jxg4POQGRLlXI": "xmm-flumph-stench-spray"
+  "yO5Jxg4POQGRLlXI": "xmm-flumph-stench-spray",
+  "zdZZLWIhuMX5bYvn": "rhw-madam-eva-radiant-flame"
 });
