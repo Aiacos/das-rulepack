@@ -32,7 +32,9 @@ export function grantIndex(docs) {
         : { race: doc.name };
     for (const adv of Object.values(sys.advancement ?? {})) {
       if (adv?.type !== "ItemGrant") continue;
-      for (const item of adv.configuration?.items ?? []) {
+      // dnd5e may keep the granted items as an object keyed by id rather than an array: read its values.
+      const items = adv.configuration?.items;
+      for (const item of Array.isArray(items) ? items : Object.values(items ?? {})) {
         const id = String(item?.uuid ?? "").split(".").pop();
         if (id) add(id, { ...owner, ...(Number.isInteger(adv.level) ? { level: adv.level } : {}) });
       }
