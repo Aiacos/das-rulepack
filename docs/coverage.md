@@ -12,11 +12,11 @@ what an entry needs, not that it is done, and only the last column counts rules 
 | Entries | 21,139 |
 | Joined to an item of the official Foundry module | 6,772 |
 | Joined to an item imported by DDB Importer (spells and items only) | 6,646 |
-| Verdict `core` · `none` · `data` | 1,121 · 2,710 · 2,534 |
-| Verdict `entry` (a rule is needed and not written yet) | 2,782 |
-| Verdict `unverifiable` (no text) | 350 |
-| Waiting for a person in `registry/queue.json` | 119 |
-| No verdict yet | 11,517 |
+| Verdict `core` · `none` · `data` | 1,121 · 3,168 · 3,080 |
+| Verdict `entry` (a rule is needed and not written yet) | 3,298 |
+| Verdict `unverifiable` (no text) | 361 |
+| Waiting for a person in `registry/queue.json` | 474 |
+| No verdict yet | 9,630 |
 | Rules the module registers | 303 |
 
 Books published in or after 2024, and Tasha's and Xanathar's, were read entry by entry by reader agents
@@ -30,9 +30,9 @@ for spells and items only. How far one reading can be trusted: `docs/reader-agre
 
 | Book | Year | Entries | Official item | DDB item | `core` | `none` | `data` | `entry` | no text | Queued | No verdict | Rules shipped |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Arcana Unleashed (`AU`) | 2026 | 369 | 369 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 369 | 0 |
-| Ravenloft: The Horrors Within (`RHW`) | 2026 | 599 | 599 | 139 | 12 | 0 | 0 | 0 | 0 | 0 | 587 | 0 |
-| Dungeons & Dragons: World of Warcraft (`WOW`) | 2026 | 1,028 | 1,028 | 0 | 2 | 0 | 0 | 0 | 78 | 0 | 948 | 0 |
+| Arcana Unleashed (`AU`) | 2026 | 369 | 369 | 0 | 0 | 75 | 98 | 97 | 0 | 86 | 13 | 0 |
+| Ravenloft: The Horrors Within (`RHW`) | 2026 | 599 | 599 | 139 | 12 | 183 | 154 | 146 | 7 | 94 | 2 | 0 |
+| Dungeons & Dragons: World of Warcraft (`WOW`) | 2026 | 1,028 | 1,028 | 0 | 2 | 200 | 294 | 273 | 82 | 175 | 2 | 0 |
 | Astarion's Book of Hungers (`ABH`) | 2025 | 60 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 58 | 0 |
 | Eberron: Forge of the Artificer (`EFA`) | 2025 | 258 | 236 | 23 | 13 | 66 | 83 | 89 | 0 | 2 | 5 | 16 |
 | Forgotten Realms: Adventures in Faerûn (`FRAIF`) | 2025 | 277 | 262 | 84 | 27 | 62 | 100 | 83 | 0 | 5 | 0 | 34 |
