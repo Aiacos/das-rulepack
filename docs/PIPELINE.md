@@ -15,7 +15,7 @@ text itself lives in a local cache outside the repository.
 
 | Variable | What it points at |
 |---|---|
-| `RULEPACK_DATASET` | the 5etools `data/` folder |
+| `RULEPACK_DATASET` | the 5etools `data/` folder (not needed for a book that exists only as a Foundry package, Ruling R51) |
 | `RULEPACK_DUMPS` | a folder of `<package>.<pack>.json` dumps, each a JSON array of Foundry documents |
 | `RULEPACK_TEXT` | the text cache: files `<sha256>.txt`, one per entry text |
 | `DAS_CORE` | a clone of the DAS · Core engine (read only) |
@@ -34,7 +34,7 @@ excepted.
 
 | # | Stage | Command | Needs | Who runs it |
 |---|---|---|---|---|
-| 1 | Inventory | `npm run inventory -- <BOOK> <kind|all> [--allow-collisions]` | `RULEPACK_DATASET`, `RULEPACK_DUMPS`, `RULEPACK_TEXT` | a person |
+| 1 | Inventory | `npm run inventory -- <BOOK> <kind|all> [--allow-collisions]` | `RULEPACK_DATASET` (not for a Ruling R51 book), `RULEPACK_DUMPS`, `RULEPACK_TEXT` | a person |
 | 1b | Settle a match | `npm run resolve -- <key> <origin> --doc <docId> --because "<one line>"` (see "Settling matches") | `RULEPACK_DUMPS` (`--doc`) | a person |
 | 2a | Triage by rule | `npm run triage -- <BOOK> [--redo-rule \| --core-prepass [--report <file>]]` | `DAS_CORE`, `RULEPACK_TEXT` (`RULEPACK_DUMPS`: a feature's options) | a person |
 | 2a' | Engine reading | `npm run triage -- <BOOK> --engine-reading [--report <file>]` | `DAS_CORE`, `RULEPACK_DUMPS` | a person |
@@ -2647,6 +2647,38 @@ Notes on what inventory does with each kind:
   Whenever a record that has a verdict gets another text, inventory dates it in `textChangedAt` (cleared when a verdict is
   written again). A creature's identity includes its book.
 - A re-run keeps every key; a record that has a `rule` keeps its `identifier` (the official one stays on the official item).
+
+**Books that exist only as a Foundry package (Ruling R51).** A book of `docs/books.json` `outsideCatalogue.measured`
+(`group: null`; today RHW, AU and WOW) has no entry in the 5etools dataset. Inventory reads it from its official package's own
+documents in `RULEPACK_DUMPS` (`<package>.<pack>.json`; `tools/pipeline/module-dataset.mjs`) and does not need
+`RULEPACK_DATASET`; every other book is read from the dataset as before. The entries have the dataset's shape, so the records,
+keys, text cache, triage, batches and gates are the same:
+
+- `spell`: `spell` documents (`level`, `school` as dnd5e writes them); `feat`: `feat` documents of feat type `feat`;
+  `feature`: `feat` documents of feat type `class`, owned by the class or subclass whose ItemGrant advancement grants them
+  (`Class/Subclass`, the level of the grant; the class's name is read from a `class` document of that identifier, the
+  package's own or, failing that, the one name the other non-DDB dumps give it), else by a `system.requirements` that is
+  exactly a class or subclass of the package, optionally followed by a level; a feature whose owner cannot be named comes
+  back without one and is counted in `skipped`. `option`: a `class` feat of an optional-feature subtype (invocation,
+  maneuver, metamagic, rune, arcane shot, fighting style, infusion, elemental discipline, pact boon) that nothing grants;
+  granted, it is a feature. `species`: `race` documents, and their traits (`race` feats) granted by one race or whose
+  requirements are its name; a trait of no nameable species is left out. `background`: `background` documents. `item`:
+  the physical item types, with `rarity`. `monster`: every `npc` actor's embedded feats and attacking weapons (spells,
+  armour and gear are not stat-block features), `owner` the actor, `section` the first of action, bonus, reaction,
+  legendary, mythic its activities are activated as, else `trait`, with the base-name, key-name and repeat-number rules above.
+- Each entry is read from one document and that document is its official item (`docId`; the same id, a fitting type and
+  the same name): same-name documents of the package never make it ambiguous. DDB Importer is matched as for any book.
+- `text` is the document's `system.description.value` as plain words (`text.mjs` `htmlText`: markup dropped, entities
+  decoded, `@UUID[...]{label}`, `[[/r ...]]` and `&Reference[...]` reduced to what a reader sees); `text.source` is the package
+  id. `page` is `system.source.page` when it is a number or a string of digits, else `null`. `edition` is the document's
+  `system.source.rules` ("2014" or "2024"), else the book's (`edition.mjs`). `srd` is false.
+- Only the package's documents of the book count: one whose `system.source.book` names another book is a re-shipped
+  document and is left out, and so is an actor that names no book and has the name of an actor of another official package
+  (a fallback copy of another book's creature). Folders, journals, tables, scenes, adventures, facilities, feats of other
+  types (supernatural gifts, monster features outside an actor, an empty type), vehicles and groups are not read.
+- Limits: the text is the package's own item description, which may be shorter than the book's and is what readers and
+  gates quote; many documents carry no page (`noPage`), and `generate` refuses to emit a rule for a record with no page
+  until a person sets one.
 
 ## 🤝 Settling matches, sources and reprints
 
