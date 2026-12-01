@@ -259,3 +259,19 @@ function matchNamed(entry, named) {
   if (item.rules === undefined && entry.edition) differences.push("edition-unknown");
   return { match: "matched", item, ...(differences.length ? { differences } : {}), ...also };
 }
+
+/**
+ * The official item of an entry read from a package's own document (`entry.docId`, module-dataset.mjs): that document, by
+ * construction, never another of its name. Only a candidate with the id, a type that fits the entry and the entry's name is
+ * it (a package may give one id to documents of other types or names). `absent` when there is none; `ambiguous` only when
+ * several such documents differ in their data. The differences are those differencesOf records (rarity, edition).
+ */
+export function matchOwnDocument(entry, candidates) {
+  const types = fittingDocTypes(entry);
+  const own = distinct(candidates).filter((c) => c.docId === entry.docId && types.includes(c.type)
+    && matchName(c.name).full === matchName(entry.name).full);
+  if (!own.length) return { match: "absent" };
+  if (own.length > 1) return { match: "ambiguous", candidates: own, differences: [] };
+  const differences = differencesOf(entry, own[0]);
+  return { match: "matched", item: own[0], ...(differences.length ? { differences } : {}) };
+}

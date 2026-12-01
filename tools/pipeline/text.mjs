@@ -1,4 +1,4 @@
-// Plain text of 5etools entries, and the content-addressed text cache (files <sha256>.txt).
+// Plain text of 5etools entries and of Foundry descriptions, and the content-addressed text cache (files <sha256>.txt).
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -86,6 +86,43 @@ export function textFields(entries) {
   const text = plainText(entries);
   const textV1 = plainTextV1(entries);
   return textV1 === text ? { text } : { text, textV1 };
+}
+
+const ENTITIES = {
+  amp: "&", lt: "<", gt: ">", quot: "\"", apos: "'", nbsp: " ", rsquo: "’", lsquo: "‘", rdquo: "”",
+  ldquo: "“", mdash: "—", ndash: "–", hellip: "…", times: "×", minus: "−", deg: "°"
+};
+const decodeEntities = (s) => s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (whole, name) => {
+  if (name[0] === "#") {
+    const code = name[1] === "x" || name[1] === "X" ? parseInt(name.slice(2), 16) : Number(name.slice(1));
+    return Number.isInteger(code) && code > 0 && code <= 0x10ffff ? String.fromCodePoint(code) : " ";
+  }
+  return ENTITIES[name.toLowerCase()] ?? whole;
+});
+// `condition=blinded`, `dex`, `blinded-condition`: the readable words of an enricher's argument.
+const readable = (arg) => String(arg).split(/\s+/).filter((t) => t && !/^(?:average|extended|format=)/i.test(t))
+  .map((t) => t.split("=").pop().replace(/[-_]/g, " ")).join(" ").trim();
+
+/**
+ * The plain words of a Foundry description (`system.description.value`): markup dropped, entities decoded, and the dnd5e and
+ * Foundry enrichers reduced to what a reader sees: `@UUID[...]{label}` and `[[/r 1d6]]{label}` to their label, a labelless
+ * `@UUID[...]` to the name `nameOf(id)` gives (nothing when it gives none), `[[/r 2d6]]` and `[[2d6]]` to their formula,
+ * `&Reference[condition=blinded]` to "blinded". Pass the result to textFields.
+ */
+export function htmlText(html, { nameOf = () => "" } = {}) {
+  if (typeof html !== "string") return "";
+  return decodeEntities(html
+    .replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, " ")
+    .replace(/<[^>]*>/g, " ")
+    .replace(/@(\w+)\[[^\]]*\]\{([^}]*)\}/g, "$2")
+    .replace(/&Reference\[[^\]]*\]\{([^}]*)\}/g, "$1")
+    .replace(/\[\[[^\]]*\]\]\{([^}]*)\}/g, "$1")
+    .replace(/@UUID\[([^\]]*)\]/g, (_, uuid) => nameOf(String(uuid).split(".").pop()) ?? "")
+    .replace(/@Embed\[[^\]]*\]/g, " ")
+    .replace(/@\w+\[([^\]]*)\]/g, (_, arg) => readable(arg))
+    .replace(/&Reference\[([^\]]*)\]/g, (_, arg) => readable(arg))
+    .replace(/\[\[(?:\/\w+\s*)?([^\]]*)\]\]/g, (_, arg) => readable(arg)))
+    .replace(/\s+/g, " ").trim();
 }
 
 export const textFingerprint = (text) => createHash("sha256").update(text, "utf8").digest("hex");
