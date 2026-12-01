@@ -385,6 +385,94 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Toxic Escape (Yochlol) | Monster feature | p.341 | Held: the engine already does it |
 | Slowing Breath (Young Copper Dragon) | Monster feature | p.78 | Held: the engine already does it |
 
+### AU · Arcana Unleashed (2026)
+
+Published as an official Foundry VTT module (`dnd-arcana-unleashed`).
+
+Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
+
+| Held rule | Kind | Page | Status |
+|---|---|---|---|
+| Hypnotic Presence (Enchanter 3) | Feature | p.null | Held: not reviewed yet |
+| Bellows of Strangulation | Item | p.116 | Held: not reviewed yet |
+| Overwhelming Radiance (Baelnorn) | Monster feature | p.141 | Held: not reviewed yet |
+| Beguiling Shot | Option | p.null | Held: not reviewed yet |
+| Grasping Shot | Option | p.null | Held: not reviewed yet |
+| Catnap | Spell | p.37 | Held: not reviewed yet |
+| Inflict Doubt | Spell | p.40 | Held: not reviewed yet |
+| Uncertain Footing | Spell | p.44 | Held: not reviewed yet |
+
+### RHW · Ravenloft: The Horrors Within (2026)
+
+Published as an official Foundry VTT module (`dnd-ravenloft-horrors-within`).
+
+Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
+
+| Held rule | Kind | Page | Status |
+|---|---|---|---|
+| Flyby | Monster feature | p.243 | Held: the engine already does it |
+| Paralyzing Touch (Azalin Rex) | Monster feature | p.62 | Held: not reviewed yet |
+| Forbidden Knowledge (Azalin Rex) | Monster feature | p.62 | Held: the engine already does it |
+| Impossible Geometry (Cthulhu) | Monster feature | p.106 | Held: not reviewed yet |
+| Crushing Insult (Harkon Lukas) | Monster feature | p.124 | Held: not reviewed yet |
+| Apocalyptic Visions (Madam Eva) | Monster feature | p.253 | Held: not reviewed yet |
+| Radiant Flame (Madam Eva) | Monster feature | p.253 | Held: not reviewed yet |
+| Death Curse (Mist Wanderer) | Monster feature | p.256 | Held: the engine already does it |
+| Words of Silence (Ramya Vasavadan) | Monster feature | p.116 | Held: not reviewed yet |
+| Swarm (Swarm of Infesting Insects) | Monster feature | p.271 | Held: the engine already does it |
+| Swarm (Swarm of Zombie Limbs) | Monster feature | p.282 | Held: the engine already does it |
+
+### WOW · Dungeons & Dragons: World of Warcraft (2026)
+
+Published as an official Foundry VTT module (`dnd-world-warcraft`).
+
+Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
+
+| Held rule | Kind | Page | Status |
+|---|---|---|---|
+| Arathi Heritage | Feat | p.null | Held: not reviewed yet |
+| Intoxicated Frenzy (Warrior of Mystic Brews 17) | Feature | p.null | Held: not reviewed yet |
+| Ashbringer | Item | p.null | Held: not reviewed yet |
+| Crown of the Ogre King | Item | p.null | Held: not reviewed yet |
+| Twin Blades of Azzinoth | Item | p.113 | Held: not reviewed yet |
+| Reeking Corpse (Abomination) | Monster feature | p.216 | Held: not reviewed yet |
+| Swarm Aura | Monster feature | p.171 | Held: not reviewed yet |
+| Spirit Gale (Bloodmage Thalnos) | Monster feature | p.202 | Held: not reviewed yet |
+| Shadowstep (Edwin VanCleef) | Monster feature | p.183 | Held: not reviewed yet |
+| Fiendish Devotion (Felguard) | Monster feature | p.227 | Held: not reviewed yet |
+| Intercept (Gelihast) | Monster feature | p.176 | Held: not reviewed yet |
+| Shell Spin (Ghamoo-Ra) | Monster feature | p.175 | Held: not reviewed yet |
+| Spirit Guardians (High Inquisitor Sally Whitemane) | Monster feature | p.205 | Held: not reviewed yet |
+| Ice Prison (Jaina Proudmoore) | Monster feature | p.234 | Held: not reviewed yet |
+| Nature’s Fury (Old Ironbark) | Monster feature | p.189 | Held: not reviewed yet |
+| Bite (Pandarian Dragon Turtle) | Monster feature | p.104 | Held: not reviewed yet |
+| Fel Rush (Prince Tortheldrin) | Monster feature | p.193 | Held: not reviewed yet |
+| Pestilent Pustules (Pustulant Monstrosity) | Monster feature | p.213 | Held: not reviewed yet |
+| Fire Aura (Ragnaros) | Monster feature | p.249 | Held: changes the engine's reading: a person decides |
+| Consecrated Aura (Scarlet Commander Mograine) | Monster feature | p.205 | Held: not reviewed yet |
+| Reactive (Shivarra) | Monster feature | p.253 | Held: the engine already does it |
+| Mortal Strike | Option | p.null | Held: not reviewed yet |
+| Earthen Resilience (Earthen) | Species trait | p.null | Held: not reviewed yet |
+| Will of the Forsaken (Forsaken) | Species trait | p.null | Held: not reviewed yet |
+| Mechanical Nature (Mechagnome) | Species trait | p.null | Held: not reviewed yet |
+| Breath of Eons | Spell | p.null | Held: not reviewed yet |
+| Death and Decay | Spell | p.14 | Held: not reviewed yet |
+| Dream Flight | Spell | p.31 | Held: not reviewed yet |
+| Ebon Might | Spell | p.32 | Held: not reviewed yet |
+| Fel Rush | Spell | p.20 | Held: not reviewed yet |
+| Feral Prowl | Spell | p.26 | Held: not reviewed yet |
+| Fiery Brand | Spell | p.null | Held: not reviewed yet |
+| Hand of Gul'dan | Spell | p.65 | Held: not reviewed yet |
+| Infernal Strike | Spell | p.20 | Held: not reviewed yet |
+| Moonfire | Spell | p.26 | Held: not reviewed yet |
+| Psychic Horror | Spell | p.55 | Held: not reviewed yet |
+| Rain of Fire | Spell | p.65 | Held: not reviewed yet |
+| Rune Strike | Spell | p.15 | Held: not reviewed yet |
+| Scourge Strike | Spell | p.15 | Held: not reviewed yet |
+| Serpent Sting | Spell | p.37 | Held: not reviewed yet |
+| Shadow Word: Pain | Spell | p.55 | Held: not reviewed yet |
+| Tranquility | Spell | p.27 | Held: not reviewed yet |
+
 ### PHB · Player's Handbook (2014)
 
 Not published on Foundry.
@@ -436,7 +524,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-134 rules: 95 played, 39 validated. 11 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 42 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 169 more held for a person, not shipped (changes the engine's reading: a person decides 15, the engine already does it 77, its identifier would drop engine behaviour 4, not reviewed yet 3, review disagrees 49, reviewer unsure 4, reviewer could not express it 17).
+134 rules: 95 played, 39 validated. 11 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 42 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 230 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 57, review disagrees 49, reviewer unsure 4, reviewer could not express it 17).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

@@ -894,9 +894,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-01",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-03",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-01",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Companion option choice made at creation; no combat effect resolved by this feature itself; options are not listed in the text.",
+      "state": "triaged"
     },
     {
       "key": "rhw:feature:artificer/reanimator/9/improved-reanimation",
@@ -975,9 +991,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-01",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-03",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-01",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Only raises the number of companion options chosen at creation and widens the list; a build-time choice, nothing to resolve.",
+      "state": "triaged"
     },
     {
       "key": "rhw:feature:bard/college-of-spirits/14/mystical-connection",
@@ -1098,9 +1130,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "code",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-01",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-03",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-01",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Random spirit table of twelve effects channeled then unleashed with saves; activities only cover channeling and cost, not the table.",
+      "state": "triaged"
     },
     {
       "key": "rhw:feature:bard/college-of-spirits/6/empowered-channeling",
@@ -1839,9 +1887,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-01",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-03",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-01",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Reaction activity consumes the trinket count; the rest is tiny trinket objects and rest refill, outside combat resolution.",
+      "state": "triaged"
     },
     {
       "key": "rhw:feature:rogue/phantom/9/voice-of-death",
@@ -1924,9 +1988,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-01",
+          "at": "2026-12-01T10:59:59.004Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-03",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Bonus action teleport only, restricted to dim light or darkness; movement with no roll or effect; the activity exists.",
+      "state": "triaged"
     },
     {
       "key": "rhw:feature:sorcerer/shadow-sorcery/18/umbral-form",
@@ -3881,9 +3956,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-02",
+          "at": "2026-12-01T10:59:59.565Z",
+          "confidence": 0.72,
+          "first": {
+            "by": "triage-w14-04",
+            "confidence": 0.6
+          }
+        }
+      },
+      "why": "Passive +1 to checks and saves is carried by the effect; the curse and werewolf control are DM-side, not combat resolution.",
+      "state": "triaged"
     },
     {
       "key": "rhw:item:jeweled-mask",
@@ -4730,9 +4816,23 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-02",
+          "at": "2026-12-01T10:59:59.565Z",
+          "confidence": 0.7,
+          "keys": [
+            "triggers"
+          ],
+          "first": {
+            "by": "triage-w14-05",
+            "confidence": 0.68
+          }
+        }
+      },
+      "why": "Advantage on death and Con saves holds only while trinkets remain, and the sneak-attack-triggered free feature use is not in the data; needs conditions.",
+      "state": "triaged"
     },
     {
       "key": "rhw:item:spell-scroll-protection-from-evil-and-good",
@@ -5148,9 +5248,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-02",
+          "at": "2026-12-01T10:59:59.565Z",
+          "confidence": 0.72,
+          "first": {
+            "by": "triage-w14-05",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Raise-dead-like installation, ageing and disease immunity, and light emission are outside combat resolution.",
+      "state": "triaged"
     },
     {
       "key": "rhw:item:vampiric-bite",
@@ -5277,9 +5388,23 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-02",
+          "at": "2026-12-01T10:59:59.565Z",
+          "confidence": 0.7,
+          "keys": [
+            "triggers"
+          ],
+          "first": {
+            "by": "triage-w14-05",
+            "confidence": 0.68
+          }
+        }
+      },
+      "why": "Temp HP heal exists, but the speed bonus must end when those temp HP are gone and the data has no such end event.",
+      "state": "triaged"
     },
     {
       "key": "rhw:item:wolfs-tooth-necklace",
@@ -5565,7 +5690,7 @@
       "edition": "2024",
       "owner": "Aberrant Death’s Head",
       "section": "trait",
-      "identifier": "flyby",
+      "identifier": "rhw-aberrant-deaths-head-flyby",
       "page": 243,
       "srd": false,
       "text": {
@@ -5597,7 +5722,8 @@
           },
           "differences": [
             "book-unknown"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -5610,11 +5736,80 @@
           "by": "triage-w14-06",
           "at": "2026-12-01T10:51:45.144Z",
           "confidence": 0.7
+        },
+        "drafted": {
+          "by": "drafter-w14-05",
+          "at": "2026-12-01T11:00:17.847Z",
+          "core": "0.297.1",
+          "rule": "6462b57c50e5deeba6dea2ecacd32db3ddf80e50ec56f3b284b150c3d1915516",
+          "person": true,
+          "because": "noOpportunity"
+        },
+        "reading": {
+          "at": "2026-12-01T11:00:45.353Z",
+          "core": "0.297.1",
+          "rule": "6462b57c50e5deeba6dea2ecacd32db3ddf80e50ec56f3b284b150c3d1915516",
+          "item": "da5595a027de86c29d68e6a53c3c70efb113d7e4eb47b53448676ee66f93d293",
+          "delta": [],
+          "same": [
+            "noOpportunity"
+          ],
+          "changes": [],
+          "triggers": "none",
+          "original": "flyby",
+          "carried": [
+            "noOpportunity"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.354Z",
+          "core": "0.297.1",
+          "rule": "6462b57c50e5deeba6dea2ecacd32db3ddf80e50ec56f3b284b150c3d1915516",
+          "emits": "3f7a8b30d46182f9f2457c4b6e8ad1133cbc2ff55d5cc38affbb0e3d9cb97f9e",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "da5595a027de86c29d68e6a53c3c70efb113d7e4eb47b53448676ee66f93d293"
+          }
         }
       },
       "hint": "core-generic",
       "why": "Flyby: no opportunity attack when leaving reach; not carried by the data.",
-      "state": "triaged"
+      "sources": {
+        "PAgBHAQAC1n2YRI6": "rhw-aberrant-deaths-head-flyby"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Flying away from enemies provokes no opportunity attacks.",
+        "entry": {
+          "noOpportunity": "flying"
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "denies": "opportunityAttacks"
+            }
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:ankhtepot/action/multiattack",
@@ -6056,9 +6251,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-06",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Save/half damage template and engine-read teleport cover it; aging is narrative; the legendary self-cooldown is bookkeeping.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:ankhtepot/trait/darklord-restoration",
@@ -6378,7 +6589,7 @@
       "edition": "2024",
       "owner": "Azalin Rex",
       "section": "action",
-      "identifier": "paralyzing-touch",
+      "identifier": "rhw-azalin-rex-paralyzing-touch",
       "page": 62,
       "srd": false,
       "text": {
@@ -6419,7 +6630,8 @@
           "differences": [
             "statuses",
             "book-unknown"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -6432,10 +6644,90 @@
           "by": "triage-w14-06",
           "at": "2026-12-01T10:51:45.144Z",
           "confidence": 0.7
+        },
+        "drafted": {
+          "by": "drafter-w14-05",
+          "at": "2026-12-01T11:00:17.847Z",
+          "core": "0.297.1",
+          "rule": "68d3e855237030126fec1dbd6f6cfd2ddf9732ffd48c449082f561427c08c483"
+        },
+        "reading": {
+          "at": "2026-12-01T11:00:45.354Z",
+          "core": "0.297.1",
+          "rule": "68d3e855237030126fec1dbd6f6cfd2ddf9732ffd48c449082f561427c08c483",
+          "item": "4554df1f8f357efe1d897aa4267601bc9ea93d638ca3a45796d25fc59766c516",
+          "delta": [
+            "effectEnds"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "paralyzing-touch",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.354Z",
+          "core": "0.297.1",
+          "rule": "68d3e855237030126fec1dbd6f6cfd2ddf9732ffd48c449082f561427c08c483",
+          "emits": "4457886a15c80e8f1deab68a8a7035f174b67d0475bb09b1497abdd4890df31b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "4554df1f8f357efe1d897aa4267601bc9ea93d638ca3a45796d25fc59766c516"
+          }
         }
       },
       "why": "Paralyzed until start of its next turn; engine does not read the end event here.",
-      "state": "triaged"
+      "sources": {
+        "0lF8tksd8h6IQUZF": "rhw-azalin-rex-paralyzing-touch"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The paralysis from a hit lasts until the start of the user's next turn.",
+        "entry": {
+          "effectEnds": {
+            "iJxItmUMR6CXmeJJ": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "condition": {
+                "applied": "paralyzed"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "ends": "casterTurnStart"
+            }
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Azalin Rex"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:azalin-rex/action/spellcasting",
@@ -6591,7 +6883,7 @@
       "edition": "2024",
       "owner": "Azalin Rex",
       "section": "legendary",
-      "identifier": "forbidden-knowledge",
+      "identifier": "rhw-azalin-rex-forbidden-knowledge",
       "page": 62,
       "srd": false,
       "text": {
@@ -6632,7 +6924,8 @@
           "differences": [
             "statuses",
             "book-unknown"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -6645,11 +6938,99 @@
           "by": "triage-w14-06",
           "at": "2026-12-01T10:51:45.144Z",
           "confidence": 0.75
+        },
+        "drafted": {
+          "by": "drafter-w14-05",
+          "at": "2026-12-01T11:00:17.847Z",
+          "core": "0.297.1",
+          "rule": "b4e167c23688a660c6746b9cd5ba8ad3fdae11af10972ee0e3bd6e77be9b74b6"
+        },
+        "reading": {
+          "at": "2026-12-01T11:00:45.356Z",
+          "core": "0.297.1",
+          "rule": "b4e167c23688a660c6746b9cd5ba8ad3fdae11af10972ee0e3bd6e77be9b74b6",
+          "item": "517a05c36c2850df39d491ec7bb4129ddcf2501f9488c141efc510c7625501d5",
+          "delta": [],
+          "same": [
+            "effectEnds"
+          ],
+          "changes": [],
+          "triggers": "none",
+          "original": "forbidden-knowledge",
+          "carried": [
+            "effectEnds"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.356Z",
+          "core": "0.297.1",
+          "rule": "b4e167c23688a660c6746b9cd5ba8ad3fdae11af10972ee0e3bd6e77be9b74b6",
+          "emits": "912bdf797d4370d7a3eb0691d72d9fb1e8172701bf682440c38205e9ef9db417",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "517a05c36c2850df39d491ec7bb4129ddcf2501f9488c141efc510c7625501d5"
+          }
         }
       },
       "hint": "core-generic",
       "why": "Save vs three targets, stun ending at end of its next turn, lockout; end event not read.",
-      "state": "triaged"
+      "sources": {
+        "LiSuTNUXOCfaJeJN": "rhw-azalin-rex-forbidden-knowledge"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The stun on a failed save lasts until the end of the user's next turn.",
+        "entry": {
+          "effectEnds": {
+            "uOo6EccSwmKB7CUp": "casterTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "stunned"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "casterTurnEnd"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "use-limit",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Azalin Rex"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:azalin-rex/reaction/siphon-spell",
@@ -7383,9 +7764,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-06",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Official data and engine read give the turn-start damage and conditions; missing the one-grapple-at-a-time limit, the size cap and the no-reuse restriction.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:boneless/bonus/unraveling-flesh",
@@ -8074,9 +8471,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:00:00.130Z",
+          "confidence": 0.78,
+          "first": {
+            "by": "triage-w14-07",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Advantage on the attack while attached is a stated circumstance, plus the 24-hour larva death on continued poisoning; data lacks both.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:carrion-stalker/action/tentacle",
@@ -8129,9 +8537,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.68,
+          "first": {
+            "by": "triage-w14-07",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.68
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Attached state restricts attacks on others and sets detach conditions; no data carries it.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:carrionette/action/silver-needle",
@@ -8191,10 +8615,26 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.68,
+          "first": {
+            "by": "triage-w14-07",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.68
+          },
+          "via": "bulk-unsure"
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Curse applies only to Humanoids not already cursed (type limit), lasts 1 minute with speed reduction; data has no such restriction.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:carrionette/action/soul-swap",
@@ -8295,9 +8735,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:00:00.130Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-07",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Turn-start damage is engine-read; the wound ending on healing, staunching or after a minute, and the one-wound limit, are missing.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:chakuna/action/bite",
@@ -8869,9 +9320,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:00:00.130Z",
+          "confidence": 0.8,
+          "first": {
+            "by": "triage-w14-07",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Terrain movement cost only; nothing to resolve in combat.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:chakuna/trait/legendary-resistance",
@@ -8967,9 +9429,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.62,
+          "first": {
+            "by": "triage-w14-07",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.62
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Grapple is limited to Large or smaller targets and to two limbs at once; the data effect carries neither limit.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:cthulhu/action/multiattack",
@@ -9151,9 +9629,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.68,
+          "first": {
+            "by": "triage-w14-07",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.68
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Teleport taking grappled creatures along and the burst around the departure space are not in data; Prone limited to Large or smaller.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:cthulhu/legendary/clamp",
@@ -9336,7 +9830,7 @@
       "edition": "2024",
       "owner": "Cthulhu",
       "section": "trait",
-      "identifier": "impossible-geometry",
+      "identifier": "rhw-cthulhu-impossible-geometry",
       "page": 106,
       "srd": false,
       "text": {
@@ -9369,10 +9863,80 @@
           "by": "triage-w14-07",
           "at": "2026-12-01T10:51:45.712Z",
           "confidence": 0.85
+        },
+        "drafted": {
+          "by": "drafter-w14-05",
+          "at": "2026-12-01T11:00:17.847Z",
+          "core": "0.297.1",
+          "rule": "be689edc2143c9e114f3065a976d5493a89f0ed6e9f9d43da908456f36712ec0"
+        },
+        "reading": {
+          "at": "2026-12-01T11:00:45.357Z",
+          "core": "0.297.1",
+          "rule": "be689edc2143c9e114f3065a976d5493a89f0ed6e9f9d43da908456f36712ec0",
+          "item": "f7078e2c589400e3068f4ceec1c87337691bf78b87110d7baba4576f5c9233dd",
+          "delta": [
+            "emanation"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "impossible-geometry",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.357Z",
+          "core": "0.297.1",
+          "rule": "be689edc2143c9e114f3065a976d5493a89f0ed6e9f9d43da908456f36712ec0",
+          "emits": "4c48de04c73866c1a7bf1d16981a02e670447911cccd4a70c6e4ed946523e0ae",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "f7078e2c589400e3068f4ceec1c87337691bf78b87110d7baba4576f5c9233dd"
+          }
         }
       },
       "why": "Aura-like difficult terrain plus damage at the start of a turn in the emanation; the activity lacks the trigger.",
-      "state": "triaged"
+      "sources": {
+        "1G7xSKb2xyQeKvAr": "rhw-cthulhu-impossible-geometry"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature that starts its turn within the aura takes the item's damage.",
+        "entry": {
+          "emanation": {
+            "on": "turnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "turnStart"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Cthulhu"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:cthulhu/trait/legendary-resistance",
@@ -9939,10 +10503,26 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.62,
+          "first": {
+            "by": "triage-w14-07",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.62
+          },
+          "via": "bulk-unsure"
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Leaving reach without provoking opportunity attacks changes whether a reaction can trigger; the data carries nothing.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:dullahan/action/beheading-blade",
@@ -9995,9 +10575,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-07",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Kill engine-read, but the raised head is a summon controlled by the attacker with a cap of seven; missing from data.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:dullahan/action/fiery-skull",
@@ -10117,9 +10713,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:00:00.130Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-07",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Engine reads the effect end at the caster's turn start; the restriction to non-Construct, non-Undead creatures is missing.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:dullahan/action/multiattack",
@@ -11472,9 +12079,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.66,
+          "first": {
+            "by": "triage-w14-08",
+            "confidence": 0.62
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.66
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Resave is engine-read, but the extra rider barring spells with a Verbal component while frightened is not carried.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:gallows-speaker/action/multiattack",
@@ -12199,9 +12822,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:00:00.130Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-09",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Engine reads the end at the bearer's turn end; save, two targets and the paralyzed effect are all on the item.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:greater-star-spawn-emissary/legendary/teleporting-lash",
@@ -12238,9 +12872,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.62,
+          "first": {
+            "by": "triage-w14-09",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.62
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Teleport is engine-read, but the attack that follows it on a legendary action is not chained.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:greater-star-spawn-emissary/trait/aberrant-restoration",
@@ -12406,9 +13056,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:00:00.130Z",
+          "confidence": 0.75,
+          "first": {
+            "by": "triage-w14-09",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Disadvantage on saves against fear within a distance of the lair is a stated circumstance; nothing in data.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:gremishka/action/bite-individual-form-only",
@@ -12558,9 +13219,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:00:00.130Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-09",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Trigger and use of the heal and effect activities are engine-read; the item carries the size and resistance changes.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:gremishka/trait/magic-resistance",
@@ -12702,9 +13374,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.63,
+          "first": {
+            "by": "triage-w14-09",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.63
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Engine-read start-of-turn damage covers part of it; the four-creature cap, escape and release on death are missing.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:gug/action/claw",
@@ -13089,7 +13777,7 @@
       "edition": "2024",
       "owner": "Harkon Lukas",
       "section": "legendary",
-      "identifier": "crushing-insult",
+      "identifier": "rhw-harkon-lukas-crushing-insult",
       "page": 124,
       "srd": false,
       "text": {
@@ -13122,10 +13810,97 @@
           "by": "triage-w14-09",
           "at": "2026-12-01T10:51:46.864Z",
           "confidence": 0.7
+        },
+        "drafted": {
+          "by": "drafter-w14-06",
+          "at": "2026-12-01T11:00:19.077Z",
+          "core": "0.297.1",
+          "rule": "3d6819c4ea70963b46fcb474ce4b2d73c1e2316fd3782328355c8836ffd335a0"
+        },
+        "reading": {
+          "at": "2026-12-01T11:00:45.359Z",
+          "core": "0.297.1",
+          "rule": "3d6819c4ea70963b46fcb474ce4b2d73c1e2316fd3782328355c8836ffd335a0",
+          "item": "34e9bdb6344883948790a20bf62608cce05e102bf18b7e13199fc746cc8f8353",
+          "delta": [
+            "zoneAffects"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "crushing-insult",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.359Z",
+          "core": "0.297.1",
+          "rule": "3d6819c4ea70963b46fcb474ce4b2d73c1e2316fd3782328355c8836ffd335a0",
+          "emits": "d948a216bc03b1f33c2bb8ef16743a0a01d9894b8db9a0cf8422986fb6dd0bd2",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "34e9bdb6344883948790a20bf62608cce05e102bf18b7e13199fc746cc8f8353"
+          }
         }
       },
       "why": "Save and psychic damage exist; auto-failure for charmed creatures and the repeat limit are missing.",
-      "state": "triaged"
+      "sources": {
+        "wdhERFZD4X83blLM": "rhw-harkon-lukas-crushing-insult"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The insult spares his allies: only creatures he picks must save.",
+        "entry": {
+          "zoneAffects": "enemy"
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "affects": "enemies"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {
+              "targetStatus": "charmed"
+            },
+            "expect": {
+              "roll": {
+                "mode": "autoFail",
+                "on": "save",
+                "for": "target"
+              }
+            },
+            "because": "target-state"
+          },
+          {
+            "unexpressed": "use-limit",
+            "count": 1
+          },
+          {
+            "unexpressed": "form-change",
+            "count": 1
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Harkon Lukas"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:harkon-lukas/legendary/pounce",
@@ -14035,10 +14810,21 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:00:00.130Z",
+          "confidence": 0.82,
+          "first": {
+            "by": "triage-w14-10",
+            "confidence": 0.65
+          }
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Multiattack with a choice of attack type and a swap for casting a spell: variable sequence.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:inquisitor-of-the-mind-fire/action/silvered-longsword",
@@ -14078,9 +14864,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:00:00.130Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-10",
+            "confidence": 0.6
+          }
+        }
+      },
+      "why": "Frightened end is engine-read; the extra crit damage applies only against shape-shifted targets, which data lacks.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:inquisitor-of-the-mind-fire/action/spellcasting",
@@ -14219,9 +15016,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:00:00.130Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-10",
+            "confidence": 0.6
+          }
+        }
+      },
+      "why": "Frightened end is engine-read and teleport after attack too; the crit damage against shape-shifted targets only is not carried.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:inquisitor-of-the-sword/action/spellcasting",
@@ -14465,10 +15273,21 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:00:00.130Z",
+          "confidence": 0.82,
+          "first": {
+            "by": "triage-w14-10",
+            "confidence": 0.65
+          }
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Multiattack that lets one attack be swapped for casting a spell.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:inquisitor-of-the-tome/action/spellcasting",
@@ -14709,10 +15528,21 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-03",
+          "at": "2026-12-01T11:00:00.130Z",
+          "confidence": 0.82,
+          "first": {
+            "by": "triage-w14-10",
+            "confidence": 0.65
+          }
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Multiattack that lets one attack be swapped for a use of another action.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:ivan-dilisnya/legendary/retaliate",
@@ -14797,9 +15627,23 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.75,
+          "keys": [
+            "triggers"
+          ],
+          "first": {
+            "by": "triage-w14-10",
+            "confidence": 0.6
+          }
+        }
+      },
+      "why": "Caltrops area: save once per turn on entering or ending turn there, area expires next turn; speed reduction has no stated end in the data.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:ivan-dilisnya/trait/darklord-restoration",
@@ -15061,9 +15905,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.8,
+          "first": {
+            "by": "triage-w14-10",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Cast activity for Charm Person already exists; the 24 hour duration and ability choice are made by hand.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:ivana-boritsi/bonus/tree-stride",
@@ -15944,10 +16799,21 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.85,
+          "first": {
+            "by": "triage-w14-11",
+            "confidence": 0.65
+          }
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Shape change with no change to statistics other than size; nothing to resolve in combat.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:lesser-star-spawn-emissary/legendary/teleporting-lash",
@@ -15984,9 +16850,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-11",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Engine reads the 30 ft teleport; the follow-up attack is a plain reminder to use another attack.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:lesser-star-spawn-emissary/legendary/twist",
@@ -17217,10 +18094,21 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.85,
+          "first": {
+            "by": "triage-w14-11",
+            "confidence": 0.65
+          }
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Change of form with no change to statistics other than size.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:loup-garou/legendary/mauling-charge",
@@ -17273,9 +18161,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.75,
+          "first": {
+            "by": "triage-w14-11",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Engine reads move without opportunity attacks; the attack that follows is a reminder.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:loup-garou/legendary/surprise-bite",
@@ -17402,7 +18301,7 @@
       "edition": "2024",
       "owner": "Madam Eva",
       "section": "action",
-      "identifier": "apocalyptic-visions",
+      "identifier": "rhw-madam-eva-apocalyptic-visions",
       "page": 253,
       "srd": false,
       "text": {
@@ -17437,10 +18336,94 @@
           "by": "triage-w14-11",
           "at": "2026-12-01T10:51:47.980Z",
           "confidence": 0.75
+        },
+        "drafted": {
+          "by": "drafter-w14-07",
+          "at": "2026-12-01T11:00:20.254Z",
+          "core": "0.297.1",
+          "rule": "6851d5068fe54bfa8ce61ac84c2c6d9966873de833953f4d658afa2832892c36"
+        },
+        "reading": {
+          "at": "2026-12-01T11:00:45.361Z",
+          "core": "0.297.1",
+          "rule": "6851d5068fe54bfa8ce61ac84c2c6d9966873de833953f4d658afa2832892c36",
+          "item": "1ae641d16b7fb7b5d98ac0d9af3d5ab271ceea3e6f0bf5c62c3e8d12787ecaae",
+          "delta": [
+            "effectEnds"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "apocalyptic-visions",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.361Z",
+          "core": "0.297.1",
+          "rule": "6851d5068fe54bfa8ce61ac84c2c6d9966873de833953f4d658afa2832892c36",
+          "emits": "06d44e85477b22929f16a7cd253c0a13dfdfc203241e9d977d7803fbedd5f6cc",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "1ae641d16b7fb7b5d98ac0d9af3d5ab271ceea3e6f0bf5c62c3e8d12787ecaae"
+          }
         }
       },
       "why": "fear effect lasts until the start of her next turn; the data has no end for it",
-      "state": "triaged"
+      "sources": {
+        "GL2hgRPKSrSpjeIn": "rhw-madam-eva-apocalyptic-visions"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The fear placed by a failed save lasts until the start of the user's next turn.",
+        "entry": {
+          "effectEnds": {
+            "BwGRvan6HCMUjzCs": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "frightened"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "casterTurnStart"
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0.5
+              }
+            }
+          }
+        ],
+        "origin": "Madam Eva"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:madam-eva/action/cursed-dagger",
@@ -17543,7 +18526,7 @@
       "edition": "2024",
       "owner": "Madam Eva",
       "section": "action",
-      "identifier": "radiant-flame",
+      "identifier": "rhw-madam-eva-radiant-flame",
       "page": 253,
       "srd": false,
       "text": {
@@ -17578,10 +18561,84 @@
           "by": "triage-w14-11",
           "at": "2026-12-01T10:51:47.980Z",
           "confidence": 0.75
+        },
+        "drafted": {
+          "by": "drafter-w14-07",
+          "at": "2026-12-01T11:00:20.254Z",
+          "core": "0.297.1",
+          "rule": "6c1f4872f70a5cca8b8d30fdb410214d1fe0af9f098d9797d2f16b0bb0ea16ab"
+        },
+        "reading": {
+          "at": "2026-12-01T11:00:45.362Z",
+          "core": "0.297.1",
+          "rule": "6c1f4872f70a5cca8b8d30fdb410214d1fe0af9f098d9797d2f16b0bb0ea16ab",
+          "item": "df6c03fcf78eee82d889b17ceb4de28e98664abda2004e6cdc68a5b69f571697",
+          "delta": [
+            "effectEnds"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "radiant-flame",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.362Z",
+          "core": "0.297.1",
+          "rule": "6c1f4872f70a5cca8b8d30fdb410214d1fe0af9f098d9797d2f16b0bb0ea16ab",
+          "emits": "f90f0786d926d4d13b9aeb3f458360f4e9f5460340d875414ee2032065970a12",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "df6c03fcf78eee82d889b17ceb4de28e98664abda2004e6cdc68a5b69f571697"
+          }
         }
       },
       "why": "blinded until the start of her next turn; the data has no end for it",
-      "state": "triaged"
+      "sources": {
+        "zdZZLWIhuMX5bYvn": "rhw-madam-eva-radiant-flame"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The blindness from a hit lasts until the start of the user's next turn.",
+        "entry": {
+          "effectEnds": {
+            "NqUK4BzZvxMA9sK9": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "condition": {
+                "applied": "blinded"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "ends": "casterTurnStart"
+            }
+          }
+        ],
+        "origin": "Madam Eva"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:madam-eva/action/spellcasting",
@@ -18462,7 +19519,7 @@
       "edition": "2024",
       "owner": "Mist Wanderer",
       "section": "action",
-      "identifier": "death-curse",
+      "identifier": "rhw-mist-wanderer-death-curse",
       "page": 256,
       "srd": false,
       "text": {
@@ -18497,11 +19554,97 @@
           "by": "triage-w14-12",
           "at": "2026-12-01T10:51:48.558Z",
           "confidence": 0.75
+        },
+        "drafted": {
+          "by": "drafter-w14-08",
+          "at": "2026-12-01T11:00:21.513Z",
+          "core": "0.297.1",
+          "rule": "df1de05af801581cd4dd6a08a786960595c21c1e38bc49e8ccfdcea2fe1174e3"
+        },
+        "reading": {
+          "at": "2026-12-01T11:00:45.363Z",
+          "core": "0.297.1",
+          "rule": "df1de05af801581cd4dd6a08a786960595c21c1e38bc49e8ccfdcea2fe1174e3",
+          "item": "1d17053988337f59ab4f3a023abc3d07808c30b4bb4aacabe00b3c9374bec041",
+          "delta": [],
+          "same": [
+            "effectStatuses"
+          ],
+          "changes": [],
+          "triggers": "none",
+          "original": "death-curse",
+          "carried": [
+            "effectStatuses"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.363Z",
+          "core": "0.297.1",
+          "rule": "df1de05af801581cd4dd6a08a786960595c21c1e38bc49e8ccfdcea2fe1174e3",
+          "emits": "b1da9435e4325b3be445b4ba12f65472b71b521ef271eadeebae93585730fa86",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "1d17053988337f59ab4f3a023abc3d07808c30b4bb4aacabe00b3c9374bec041"
+          }
         }
       },
       "hint": "core-generic",
       "why": "Death-triggered emanation save; data effect lists only deafened, blinded missing, no trigger on death.",
-      "state": "triaged"
+      "sources": {
+        "l6d1OBt43z55RdbY": "rhw-mist-wanderer-death-curse"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The curse effect also blinds the creature that fails the save.",
+        "entry": {
+          "effectStatuses": {
+            "rY64ISTXCtioTGxl": [
+              "blinded"
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "blinded"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "deafened"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "death-trigger",
+            "count": 1
+          }
+        ],
+        "origin": "Mist Wanderer"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:mist-wanderer/action/multiattack",
@@ -19006,9 +20149,23 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.7,
+          "keys": [
+            "triggers"
+          ],
+          "first": {
+            "by": "triage-w14-12",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Engine reads the lightning absorption, but the temporary speed boost to the end of next turn is not carried (effect is permanent transfer).",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:mordenheims-monster/trait/immutable-form",
@@ -19331,9 +20488,23 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.75,
+          "keys": [
+            "triggers"
+          ],
+          "first": {
+            "by": "triage-w14-12",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Form lasts 8 hours and reverts at a hit point threshold, then a emanation save frightens with save disadvantage; construct and undead immune.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:mother-lorinda/legendary/brand",
@@ -19370,9 +20541,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.75,
+          "first": {
+            "by": "triage-w14-12",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Engine reads the teleport; the attack that follows is a reminder.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:mother-lorinda/legendary/overwhelming-presence",
@@ -19604,9 +20786,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-12",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Possession on failed save with end conditions and control of the body; engine reads immunity marks but not the possession lifecycle.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:necrichor/action/multiattack",
@@ -20195,10 +21393,24 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.7,
+          "keys": [
+            "triggers"
+          ],
+          "first": {
+            "by": "triage-w14-13",
+            "confidence": 0.6
+          }
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "No opportunity attack when flying away is a circumstance rule; generic Core entry, data carries nothing.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:petrifying-deaths-head/action/petrifying-bite",
@@ -20284,10 +21496,24 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.7,
+          "keys": [
+            "triggers"
+          ],
+          "first": {
+            "by": "triage-w14-13",
+            "confidence": 0.6
+          }
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "No opportunity attack when flying away is a circumstance rule; generic Core entry, data carries nothing.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:priest-of-osybus/action/multiattack",
@@ -21014,7 +22240,7 @@
       "edition": "2024",
       "owner": "Ramya Vasavadan",
       "section": "legendary",
-      "identifier": "words-of-silence",
+      "identifier": "rhw-ramya-vasavadan-words-of-silence",
       "page": 116,
       "srd": false,
       "text": {
@@ -21052,10 +22278,90 @@
           "keys": [
             "triggers"
           ]
+        },
+        "drafted": {
+          "by": "drafter-w14-08",
+          "at": "2026-12-01T11:00:21.513Z",
+          "core": "0.297.1",
+          "rule": "884c1828b165245c993deb2af67fd3059a6ed466c60728e38278bbcf3920eace"
+        },
+        "reading": {
+          "at": "2026-12-01T11:00:45.365Z",
+          "core": "0.297.1",
+          "rule": "884c1828b165245c993deb2af67fd3059a6ed466c60728e38278bbcf3920eace",
+          "item": "c8da55dc41c65263ca9a6ceb312c8ce60d4847b886f7e5e23d639f17329e2a0b",
+          "delta": [
+            "effectEnds"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "words-of-silence",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.365Z",
+          "core": "0.297.1",
+          "rule": "884c1828b165245c993deb2af67fd3059a6ed466c60728e38278bbcf3920eace",
+          "emits": "c516a5ca269279b32b77399e1157522d9a80d68bd45166449fc2a31b834b8a82",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c8da55dc41c65263ca9a6ceb312c8ce60d4847b886f7e5e23d639f17329e2a0b"
+          }
         }
       },
       "why": "Save with half damage on success is present, but the curse (no speech or verbal spells until turn end) has no duration or restriction in data.",
-      "state": "triaged"
+      "sources": {
+        "fcPBMuApJiupWczg": "rhw-ramya-vasavadan-words-of-silence"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The curse placed on a failed save lasts until the end of the target's next turn.",
+        "entry": {
+          "effectEnds": {
+            "o2pdaKPiO93JrHkI": "bearerTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "bearerTurnEnd"
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0.5
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Ramya Vasavadan"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:ramya-vasavadan/reaction/parry",
@@ -21283,9 +22589,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-13",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Attack rider denies opportunity attacks (engine reads); damage type list is empty in data, so a data fix is needed.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:reanimated-companion/trait/death-burst",
@@ -21324,10 +22646,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.7,
+          "keys": [
+            "triggers",
+            "dataFixes"
+          ],
+          "first": {
+            "by": "triage-w14-13",
+            "confidence": 0.65
+          }
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Explosion on death needs a trigger; DC formula is empty in data and the damage part exists but cannot fire on its own.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:reanimated-companion/trait/lightning-absorption",
@@ -22021,9 +23358,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-14",
+            "confidence": 0.62
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Damage activity, unconscious effect and removal on damage (engine reads) are present; waking by an action is by hand.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:relentless-nightmare/trait/legendary-resistance",
@@ -22847,9 +24200,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.75,
+          "first": {
+            "by": "triage-w14-14",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Cast activity with uses; disadvantage on the DC if the target lies is a table ruling.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:saidra-dhonaire/bonus/shape-shift",
@@ -23435,9 +24799,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.62,
+          "first": {
+            "by": "triage-w14-14",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.62
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Reaction trigger on cold damage is read by the engine, but the advantage on the follow-up attack is not carried.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:shoggoth/trait/amphibious",
@@ -24082,9 +25462,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-15",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Cast activity exists, but the rider that the bite does not end the charm and the willing target need a rule.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:strahd-von-zarovich/bonus/shape-shift",
@@ -24121,10 +25517,24 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.75,
+          "keys": [
+            "dataFixes"
+          ],
+          "first": {
+            "by": "triage-w14-15",
+            "confidence": 0.65
+          }
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Form change alters speeds, grants resistances in mist form and restricts actions; transform activity has no mode set.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:strahd-von-zarovich/legendary/counts-command",
@@ -24808,9 +26218,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-15",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Delayed save after an hour, a random outcome among blinding, hit point maximum loss or exhaustion, ending with the poison; engine reads drain only.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:swarm-of-infesting-insects/trait/swarm",
@@ -24820,7 +26246,7 @@
       "edition": "2024",
       "owner": "Swarm of Infesting Insects",
       "section": "trait",
-      "identifier": "swarm",
+      "identifier": "rhw-swarm-of-infesting-insects-swarm",
       "page": 271,
       "srd": false,
       "text": {
@@ -24852,7 +26278,8 @@
           },
           "differences": [
             "book-unknown"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -24865,11 +26292,97 @@
           "by": "triage-w14-15",
           "at": "2026-12-01T10:51:50.238Z",
           "confidence": 0.7
+        },
+        "drafted": {
+          "by": "drafter-w14-09",
+          "at": "2026-12-01T11:00:22.724Z",
+          "core": "0.297.1",
+          "rule": "9a2d2c326477e292e3c3e05a7d1dffff5d5e12df618b85f92cde85d16842a614",
+          "person": true,
+          "because": "blocksTempHp"
+        },
+        "reading": {
+          "at": "2026-12-01T11:00:45.367Z",
+          "core": "0.297.1",
+          "rule": "9a2d2c326477e292e3c3e05a7d1dffff5d5e12df618b85f92cde85d16842a614",
+          "item": "cb902583f061241e47349c20997b8e6613011cbcd66b34ebc9c470597f52171d",
+          "delta": [],
+          "same": [
+            "blocksHealing",
+            "blocksTempHp"
+          ],
+          "changes": [],
+          "triggers": "none",
+          "original": "swarm",
+          "carried": [
+            "blocksHealing",
+            "blocksTempHp",
+            "sharesSpace"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.367Z",
+          "core": "0.297.1",
+          "rule": "9a2d2c326477e292e3c3e05a7d1dffff5d5e12df618b85f92cde85d16842a614",
+          "emits": "153e86754fcbb6bce03fc906811b1c332d1b98c056eddbd6aa63e038d847a531",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "cb902583f061241e47349c20997b8e6613011cbcd66b34ebc9c470597f52171d"
+          }
         }
       },
       "hint": "core-generic",
       "why": "Restriction on regaining HP and temp HP; no effect or engine key in the data.",
-      "state": "triaged"
+      "sources": {
+        "NJBlYiLFZKqdL3C4": "rhw-swarm-of-infesting-insects-swarm"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The swarm regains no hit points and gains no temporary hit points.",
+        "entry": {
+          "blocksHealing": true,
+          "blocksTempHp": true
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "denies": "healing"
+            }
+          },
+          {
+            "given": {},
+            "expect": {
+              "denies": "tempHp"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Swarm of Infesting Insects"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:swarm-of-zombie-limbs/action/rotten-flesh",
@@ -24947,7 +26460,7 @@
       "edition": "2024",
       "owner": "Swarm of Zombie Limbs",
       "section": "trait",
-      "identifier": "swarm",
+      "identifier": "rhw-swarm-of-zombie-limbs-swarm",
       "page": 282,
       "srd": false,
       "text": {
@@ -24979,7 +26492,8 @@
           },
           "differences": [
             "book-unknown"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -24992,11 +26506,97 @@
           "by": "triage-w14-15",
           "at": "2026-12-01T10:51:50.238Z",
           "confidence": 0.7
+        },
+        "drafted": {
+          "by": "drafter-w14-09",
+          "at": "2026-12-01T11:00:22.724Z",
+          "core": "0.297.1",
+          "rule": "272cd49e4aa0e1de9d0a7a5abeccb95ba519aff1e0d2900049db6e44dcb8003d",
+          "person": true,
+          "because": "blocksTempHp"
+        },
+        "reading": {
+          "at": "2026-12-01T11:00:45.368Z",
+          "core": "0.297.1",
+          "rule": "272cd49e4aa0e1de9d0a7a5abeccb95ba519aff1e0d2900049db6e44dcb8003d",
+          "item": "c320592d49aecaf7e4c908f4fdf747469e2b6b6a71b63885c93087d6daf19c21",
+          "delta": [],
+          "same": [
+            "blocksHealing",
+            "blocksTempHp"
+          ],
+          "changes": [],
+          "triggers": "none",
+          "original": "swarm",
+          "carried": [
+            "blocksHealing",
+            "blocksTempHp",
+            "sharesSpace"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.368Z",
+          "core": "0.297.1",
+          "rule": "272cd49e4aa0e1de9d0a7a5abeccb95ba519aff1e0d2900049db6e44dcb8003d",
+          "emits": "895bb81f36e6a77388294321826ed7787a36e3d957cc3a8f3db0fc385e055693",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c320592d49aecaf7e4c908f4fdf747469e2b6b6a71b63885c93087d6daf19c21"
+          }
         }
       },
       "hint": "core-generic",
       "why": "Restriction on regaining HP and temp HP; no effect or engine key in the data.",
-      "state": "triaged"
+      "sources": {
+        "pgsZ0zrcXpqnRHI2": "rhw-swarm-of-zombie-limbs-swarm"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The swarm regains no hit points and gains no temporary hit points.",
+        "entry": {
+          "blocksHealing": true,
+          "blocksTempHp": true
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "denies": "healing"
+            }
+          },
+          {
+            "given": {},
+            "expect": {
+              "denies": "tempHp"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Swarm of Zombie Limbs"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:unspeakable-horror/action/multiattack",
@@ -25300,10 +26900,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.75,
+          "keys": [
+            "triggers",
+            "dataFixes"
+          ],
+          "first": {
+            "by": "triage-w14-15",
+            "confidence": 0.65
+          }
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Start of turn healing needing at least 1 hit point; the heal activity in data has no amount.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:unspeakable-horror/trait/terrifying-aura",
@@ -26377,9 +27992,23 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.85,
+          "keys": [
+            "triggers"
+          ],
+          "first": {
+            "by": "triage-w14-16",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Repeat save at end of each turn plus start-of-turn damage chosen per serum and extra effects (no healing, speed loss, concentration disadvantage).",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:viktra-mordenheim/bonus/activate-constructs",
@@ -28370,9 +29999,23 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.75,
+          "keys": [
+            "triggers"
+          ],
+          "first": {
+            "by": "triage-w14-17",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Choice at the moment of a failed save to succeed instead, spending a limited resource.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:yithian/action/multiattack",
@@ -28753,9 +30396,23 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-04",
+          "at": "2026-12-01T11:00:00.697Z",
+          "confidence": 0.7,
+          "keys": [
+            "triggers"
+          ],
+          "first": {
+            "by": "triage-w14-17",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Entombed target: restrained with total cover, damage each turn (engine reads), and release when the flesh is destroyed; end event missing.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:zombie-clot/action/multiattack",
@@ -29372,9 +31029,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-05",
+          "at": "2026-12-01T11:00:01.272Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-18",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Telepathy and remote sensing through a token are utility outside combat; no roll, damage or tracked condition to resolve beyond the item's own uses.",
+      "state": "triaged"
     },
     {
       "key": "rhw:species:lupin",
@@ -29629,9 +31297,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-05",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-18",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-05",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Adds a die to a failed ability check, a choice at the moment of use that changes a roll; data only has a uses-consuming utility activity with no bonus.",
+      "state": "triaged"
     },
     {
       "key": "rhw:spell:jolt-to-life",

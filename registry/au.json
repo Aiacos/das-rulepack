@@ -713,9 +713,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-06",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-20",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-06",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Temp HP when taking Help for an ally is a trigger the heal activity lacks; cantrip bonus action is covered by the effect.",
+      "state": "triaged"
     },
     {
       "key": "au:feat:arcane-undertaker",
@@ -1093,9 +1109,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-06",
+          "at": "2026-12-01T10:59:55.562Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-20",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Cast without components is a manual spell-casting convenience with no roll or effect to resolve; spells come by advancement.",
+      "state": "triaged"
     },
     {
       "key": "au:feat:evocation-adept",
@@ -1131,9 +1158,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-06",
+          "at": "2026-12-01T10:59:55.562Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-20",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Hit die damage activities exist but once per turn, evocation-only and up to two dice limits are missing.",
+      "state": "triaged"
     },
     {
       "key": "au:feat:familiar-friend",
@@ -1170,9 +1208,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-06",
+          "at": "2026-12-01T10:59:55.562Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-20",
+            "confidence": 0.6
+          }
+        }
+      },
+      "why": "Advantage on proficient skill checks with familiar nearby is a circumstance advantage the utility activity does not carry.",
+      "state": "triaged"
     },
     {
       "key": "au:feat:illusion-adept",
@@ -1285,9 +1334,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-06",
+          "at": "2026-12-01T10:59:55.562Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-20",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Healing activities spend hit dice, but the bonus of slot level and the necromancy-only slot trigger are missing.",
+      "state": "triaged"
     },
     {
       "key": "au:feat:otherworldly-familiar",
@@ -1329,9 +1389,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-06",
+          "at": "2026-12-01T10:59:55.562Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-20",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Enchant plus per-resistance summon activities carry the choice; phase walk is movement left to the player.",
+      "state": "triaged"
     },
     {
       "key": "au:feat:portal-jumper",
@@ -1567,9 +1638,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-06",
+          "at": "2026-12-01T10:59:55.562Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-20",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Speed effect exists, but advantage against forced shape-shifting and the Constitution save reaction bonus are missing.",
+      "state": "triaged"
     },
     {
       "key": "au:feat:warlike-familiar",
@@ -1779,9 +1861,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-07",
+          "at": "2026-12-01T10:59:56.127Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-21",
+            "confidence": 0.62
+          }
+        }
+      },
+      "why": "Cast activity plus a restore-use activity both consume the feature uses; the trigger is a choice the player makes by hand.",
+      "state": "triaged"
     },
     {
       "key": "au:feature:fighter/arcane-archer/10/ever-ready-shot",
@@ -1998,9 +2091,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-07",
+          "at": "2026-12-01T10:59:56.127Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-21",
+            "confidence": 0.68
+          }
+        }
+      },
+      "why": "Once-per-turn rider on a ranged ammunition attack with a chosen option and scaling die; the item has uses but no activity or effect.",
+      "state": "triaged"
     },
     {
       "key": "au:feature:fighter/arcane-archer/7/curving-shot",
@@ -2079,9 +2183,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-07",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.62,
+          "first": {
+            "by": "triage-w14-21",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-07",
+            "confidence": 0.62
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Activities and uses exist, but the Darkening penalty, its duration and the early-end by removal are not carried by any effect.",
+      "state": "triaged"
     },
     {
       "key": "au:feature:monk/warrior-of-the-mystic-arts/11/focused-strike",
@@ -2118,9 +2238,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-07",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-21",
+            "confidence": 0.68
+          },
+          "second": {
+            "by": "triage-w14s-07",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Disadvantage on saves against own spells until next turn after Stunning Strike; the linked effect is not defined in the data.",
+      "state": "triaged"
     },
     {
       "key": "au:feature:monk/warrior-of-the-mystic-arts/17/improved-fighting-style",
@@ -2155,9 +2291,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-07",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-21",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-07",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Replacing unarmed strikes with a spell casting is a choice made by hand; the note says use normal activities. No data needed.",
+      "state": "triaged"
     },
     {
       "key": "au:feature:monk/warrior-of-the-mystic-arts/3/spellcasting",
@@ -2236,9 +2388,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-07",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-21",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-07",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Swapping one unarmed strike for a cantrip casting is a hand choice within the Attack action; nothing to resolve.",
+      "state": "triaged"
     },
     {
       "key": "au:feature:monk/warrior-of-the-mystic-arts/6/mystic-focus",
@@ -2282,9 +2450,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-07",
+          "at": "2026-12-01T10:59:56.127Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-21",
+            "confidence": 0.68
+          }
+        }
+      },
+      "why": "Activities convert slots and focus points both ways with the right consumption; timing of use is the player's choice.",
+      "state": "triaged"
     },
     {
       "key": "au:feature:warlock/vestige-patron/10/vestige-recovery",
@@ -2363,9 +2542,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-07",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.62,
+          "first": {
+            "by": "triage-w14-21",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-07",
+            "confidence": 0.62
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Summon activities exist, but the temp-HP-gated end of the transformation and the one-hour duration are not expressed.",
+      "state": "triaged"
     },
     {
       "key": "au:feature:warlock/vestige-patron/3/vestige-companion",
@@ -2402,9 +2597,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-07",
+          "at": "2026-12-01T10:59:56.127Z",
+          "confidence": 0.72,
+          "first": {
+            "by": "triage-w14-21",
+            "confidence": 0.68
+          }
+        }
+      },
+      "why": "Summon has no end conditions: vanishes on owner death, Dodge-only command economy, bonus action commands, dismissal; none are in the data.",
+      "state": "triaged"
     },
     {
       "key": "au:feature:warlock/vestige-patron/3/vestige-spells",
@@ -2485,9 +2691,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-07",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.68,
+          "first": {
+            "by": "triage-w14-21",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-07",
+            "confidence": 0.68
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Resistance mirrored while near the companion is an aura-like rule the data lacks; the activity only marks a rest reset.",
+      "state": "triaged"
     },
     {
       "key": "au:feature:wizard/conjurer/10/focused-conjuration",
@@ -2700,9 +2922,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-07",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-21",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-07",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Range increase and slot-based restore of another feature have no activity or effect in this item.",
+      "state": "triaged"
     },
     {
       "key": "au:feature:wizard/conjurer/6/durable-summons",
@@ -2864,9 +3102,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-07",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-21",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-07",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Item choice grants proficiency but the check bonus equal to the ability modifier is not carried by any effect.",
+      "state": "triaged"
     },
     {
       "key": "au:feature:wizard/enchanter/3/enchantment-savant",
@@ -2955,10 +3209,92 @@
           "by": "triage-w14-21",
           "at": "2026-12-01T10:51:36.194Z",
           "confidence": 0.85
+        },
+        "drafted": {
+          "by": "drafter-w14-16",
+          "at": "2026-12-01T11:00:11.437Z",
+          "core": "0.297.1",
+          "rule": "5ac1682b34810cd4aae76eeeb5e7d1381fbed87a086939df27a3a5424e682467",
+          "person": true,
+          "because": "endsWhen"
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.127Z",
+          "core": "0.297.1",
+          "rule": "5ac1682b34810cd4aae76eeeb5e7d1381fbed87a086939df27a3a5424e682467",
+          "emits": "dc5a4673e46e345d9d5e27c7709046b6591765fe89cde25a96cb487ef4992fa0",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ece6f7e4ac64c522da6f3e89649ecae38100a79cf78b74f3f9b524291cae8e78"
+          }
         }
       },
       "why": "Save and one-minute charm exist; the end events (distance, senses, damage) are missing from the effect.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The charm drops as soon as the target and the wizard are more than 10 feet apart.",
+        "entry": {
+          "endsWhen": {
+            "apart": {
+              "distance": 10,
+              "units": "ft"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "charmed"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "incapacitated"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "isDamaged"
+            },
+            "because": "no-key"
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          },
+          {
+            "unexpressed": "table-ruling",
+            "count": 1
+          }
+        ],
+        "origin": "Enchanter 3"
+      },
+      "state": "gated"
     },
     {
       "key": "au:feature:wizard/enchanter/6/split-enchantment",
@@ -3002,9 +3338,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-07",
+          "at": "2026-12-01T10:59:56.127Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-21",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Per-level activities consume a use and swap spell slots correctly; use count is the ability modifier with long rest recovery.",
+      "state": "triaged"
     },
     {
       "key": "au:feature:wizard/necromancer/10/harvest-undead",
@@ -3722,10 +4069,74 @@
           "by": "triage-w14-23",
           "at": "2026-12-01T10:51:37.308Z",
           "confidence": 0.85
+        },
+        "drafted": {
+          "by": "drafter-w14-15",
+          "at": "2026-12-01T11:00:10.493Z",
+          "core": "0.297.1",
+          "rule": "4a26bd6fe8c13fddc2cfb914751cbe1e0ba1d8c4daf54995ced985cb8026d808"
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.129Z",
+          "core": "0.297.1",
+          "rule": "4a26bd6fe8c13fddc2cfb914751cbe1e0ba1d8c4daf54995ced985cb8026d808",
+          "emits": "0a3c0266e0fdc24a070364f759d8ec724f7619e572abeb6fb02e3c54622e3111",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "3abd3e29124f23da1040596178d62163adf89906258a532cc1c4d8db7eb0c05a"
+          }
         }
       },
       "why": "Both incapacitating command words need a save repeated every turn that ends the effect; the data only applies the status once. Charge costs and the cast are present.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Each turn end, a creature the bellows incapacitated rolls the save anew and shakes it off on a success.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "endOfTurn",
+              "via": "effect",
+              "fromEffect": "lET9dr2tVh5q6NWj",
+              "do": [
+                {
+                  "type": "resave"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "incapacitated"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "endOfTurn"
+            }
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "au:item:blood-amulet",
@@ -4025,9 +4436,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-08",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-23",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-08",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Bonus, stun duration to end of next turn and last-charge destruction roll are not carried by the data; the charge costs and save exist.",
+      "state": "triaged"
     },
     {
       "key": "au:item:dictation-quill",
@@ -5059,9 +5486,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-08",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.68,
+          "first": {
+            "by": "triage-w14-23",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-08",
+            "confidence": 0.68
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Restrained effect carries no 8-hour end or release event and binding movement; save and single use exist.",
+      "state": "triaged"
     },
     {
       "key": "au:item:magewrights-gloves",
@@ -5523,9 +5966,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-08",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-24",
+            "confidence": 0.62
+          },
+          "second": {
+            "by": "triage-w14s-08",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Exhale save and damage exist, but the one-minute window after drinking has no effect or duration limiting when it can be used.",
+      "state": "triaged"
     },
     {
       "key": "au:item:potion-of-dragons-breath-blue",
@@ -5562,9 +6021,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-08",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-24",
+            "confidence": 0.62
+          },
+          "second": {
+            "by": "triage-w14s-08",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Exhale save and damage exist, but the one-minute window after drinking has no effect or duration limiting when it can be used.",
+      "state": "triaged"
     },
     {
       "key": "au:item:potion-of-dragons-breath-green",
@@ -5601,9 +6076,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-08",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-24",
+            "confidence": 0.62
+          },
+          "second": {
+            "by": "triage-w14s-08",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Exhale save and damage exist, but the one-minute window after drinking has no effect or duration limiting when it can be used.",
+      "state": "triaged"
     },
     {
       "key": "au:item:potion-of-dragons-breath-red",
@@ -5640,9 +6131,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-08",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-24",
+            "confidence": 0.62
+          },
+          "second": {
+            "by": "triage-w14s-08",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Exhale save and damage exist, but the one-minute window after drinking has no effect or duration limiting when it can be used.",
+      "state": "triaged"
     },
     {
       "key": "au:item:potion-of-dragons-breath-white",
@@ -5679,9 +6186,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-08",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-24",
+            "confidence": 0.62
+          },
+          "second": {
+            "by": "triage-w14s-08",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Exhale save and damage exist, but the one-minute window after drinking has no effect or duration limiting when it can be used.",
+      "state": "triaged"
     },
     {
       "key": "au:item:potion-of-tirelessness",
@@ -5719,9 +6242,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-08",
+          "at": "2026-12-01T10:59:56.692Z",
+          "confidence": 0.85,
+          "first": {
+            "by": "triage-w14-24",
+            "confidence": 0.68
+          }
+        }
+      },
+      "why": "Sleep immunity and shortened long rest have no combat effect.",
+      "state": "triaged"
     },
     {
       "key": "au:item:prismatic-rune",
@@ -5858,9 +6392,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-08",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-24",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-08",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Dice are spent by the activities but nothing adds the rolled total to the failed concentration save or limits it to two dice.",
+      "state": "triaged"
     },
     {
       "key": "au:item:scholars-anchoring-bangle",
@@ -6078,9 +6628,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-08",
+          "at": "2026-12-01T10:59:56.692Z",
+          "confidence": 0.8,
+          "first": {
+            "by": "triage-w14-24",
+            "confidence": 0.62
+          }
+        }
+      },
+      "why": "Hovering doll and speaking through it have no combat resolution; token placement is manual.",
+      "state": "triaged"
     },
     {
       "key": "au:item:staff-of-skulls",
@@ -6635,9 +7196,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-08",
+          "at": "2026-12-01T10:59:56.692Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-24",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Variable 1 to 3 charge spend scaling the d8 count, poison until next turn and last-charge destruction roll are missing from the data.",
+      "state": "triaged"
     },
     {
       "key": "au:item:wave-swept-weapon",
@@ -7020,9 +7592,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-25",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-09",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Heal activity grants temp HP to self with a recharge use; the data carries the action. Exact amount not visible in the structure.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:abjurer-archmage/bonus/magic-disruption",
@@ -7348,9 +7936,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T10:59:57.245Z",
+          "confidence": 0.8,
+          "first": {
+            "by": "triage-w14-25",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Cast activity on a legendary action covers the spell; the once-per-round limit is the legendary economy handled by hand.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:baelnorn/legendary/overwhelming-radiance",
@@ -7360,7 +7959,7 @@
       "edition": "2024",
       "owner": "Baelnorn",
       "section": "legendary",
-      "identifier": "overwhelming-radiance",
+      "identifier": "au-baelnorn-overwhelming-radiance",
       "page": 141,
       "srd": false,
       "text": {
@@ -7393,10 +7992,78 @@
           "by": "triage-w14-25",
           "at": "2026-12-01T10:51:38.447Z",
           "confidence": 0.85
+        },
+        "drafted": {
+          "by": "drafter-w14-17",
+          "at": "2026-12-01T11:00:12.439Z",
+          "core": "0.297.1",
+          "rule": "66647434398038f30f6bc4de2b9b8da81d7d4f696324daafe5bf995e3cc03710"
+        },
+        "reading": {
+          "at": "2026-12-01T11:00:45.143Z",
+          "core": "0.297.1",
+          "rule": "66647434398038f30f6bc4de2b9b8da81d7d4f696324daafe5bf995e3cc03710",
+          "item": "610399f124982c885501d5e619f5e4fe2ed4e34ed3ada17681206c1a27f1d0f1",
+          "delta": [
+            "saveDisadvantageFor"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "overwhelming-radiance",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.143Z",
+          "core": "0.297.1",
+          "rule": "66647434398038f30f6bc4de2b9b8da81d7d4f696324daafe5bf995e3cc03710",
+          "emits": "6c2551f13e25265070315a799d6b649810761700fb1715ddfb04fde11acb6363",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "610399f124982c885501d5e619f5e4fe2ed4e34ed3ada17681206c1a27f1d0f1"
+          }
         }
       },
       "why": "Save and half damage are in data, but undead suffer disadvantage on the save: a creature-type circumstance missing from data.",
-      "state": "triaged"
+      "sources": {
+        "aunOverwhelmingR": "au-baelnorn-overwhelming-radiance"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Undead caught in the burst roll their save with disadvantage.",
+        "entry": {
+          "saveDisadvantageFor": [
+            "undead"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "targetType": "undead"
+            },
+            "expect": {
+              "roll": {
+                "mode": "disadvantage",
+                "on": "save",
+                "for": "target"
+              }
+            }
+          }
+        ],
+        "origin": "Baelnorn"
+      },
+      "state": "gated"
     },
     {
       "key": "au:monster:baelnorn/legendary/recuperative-teleport",
@@ -7434,9 +8101,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T10:59:57.245Z",
+          "confidence": 0.75,
+          "first": {
+            "by": "triage-w14-25",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Teleport and 2d10 heal activities both exist; the text adds nothing beyond them.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:baelnorn/reaction/counterspell",
@@ -7834,10 +8512,21 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T10:59:57.245Z",
+          "confidence": 0.8,
+          "first": {
+            "by": "triage-w14-25",
+            "confidence": 0.65
+          }
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Exempts the creature from opportunity attacks when leaving reach; no activity or effect carries it, so a declarative rule is needed.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:battle-familiar-flyer/trait/talented",
@@ -8106,9 +8795,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-25",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-09",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Plain attack activity with radiant damage; the Charisma-based bonus is a flat modifier the activity can carry or the player adds.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:celestial-vestige-companion/bonus/divine-power",
@@ -9806,9 +10511,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T10:59:57.245Z",
+          "confidence": 0.8,
+          "first": {
+            "by": "triage-w14-26",
+            "confidence": 0.6
+          }
+        }
+      },
+      "why": "Attack activity with grapple effect and a separate escape check activity already present; text matches.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:groundling-grunt/action/sling",
@@ -9941,9 +10657,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T10:59:57.245Z",
+          "confidence": 0.8,
+          "first": {
+            "by": "triage-w14-26",
+            "confidence": 0.6
+          }
+        }
+      },
+      "why": "Attack activity with grapple effect and a separate escape check activity already present; text matches.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:groundling-slayer/action/dagger",
@@ -10123,9 +10850,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T10:59:57.245Z",
+          "confidence": 0.8,
+          "first": {
+            "by": "triage-w14-26",
+            "confidence": 0.6
+          }
+        }
+      },
+      "why": "Attack activity with grapple effect and a separate escape check activity already present; text matches.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:groundling-stalker/action/heavy-crossbow",
@@ -11629,9 +12367,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T10:59:57.245Z",
+          "confidence": 0.75,
+          "first": {
+            "by": "triage-w14-27",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Save activity and recharge exist, but the follow-up damage at the end of the target next turn is a separate activity with no timing; delayed damage needs a rule.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:living-vitriolic-sphere/trait/amorphous",
@@ -12721,10 +13470,21 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T10:59:57.245Z",
+          "confidence": 0.75,
+          "first": {
+            "by": "triage-w14-28",
+            "confidence": 0.65
+          }
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Number of attacks varies with the summoning slot level; a variable multiattack count is not carried by the utility activity.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:spirit-triceratops/action/slam",
@@ -12857,10 +13617,26 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-28",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-09",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Attack with grappled and restrained effect plus an escape check activity; the escape DC from the caster is dynamic but the pieces exist.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:spirit-tyrannosaur/action/multiattack",
@@ -12897,10 +13673,21 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T10:59:57.245Z",
+          "confidence": 0.75,
+          "first": {
+            "by": "triage-w14-28",
+            "confidence": 0.65
+          }
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Number of attacks varies with the summoning slot level; a variable multiattack count is not carried by the utility activity.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:spirit-tyrannosaur/action/slam",
@@ -13871,9 +14658,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-28",
+            "confidence": 0.68
+          },
+          "second": {
+            "by": "triage-w14s-09",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Plain attack activity with necrotic damage; the Charisma-based bonus is a flat modifier the activity can carry or the player adds.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:undead-vestige-companion/bonus/divine-power",
@@ -14341,9 +15144,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-29",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-09",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Save, restrained status and its end are read by the engine; the ban on taking the Magic action while restrained is a restriction nothing carries.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:venger/reaction/protective-magic",
@@ -14471,9 +15290,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T10:59:57.245Z",
+          "confidence": 0.85,
+          "first": {
+            "by": "triage-w14-29",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Utility activity consumes the legendary-resistance resource, which is how the player chooses to succeed.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:venger/trait/magic-resistance",
@@ -14599,9 +15429,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-09",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-29",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-09",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Damage type depends on the creature type of the vestige; the attack damage has no type, so a choice-by-type rule is missing.",
+      "state": "triaged"
     },
     {
       "key": "au:monster:vestige-companion/bonus/divine-power",
@@ -14734,9 +15580,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-10",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-30",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-10",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Save activity (cha, psychic) with an effect giving incapacitated and a speed change; the end-of-next-turn expiry is a duration the data can carry. Duration not visible in structure.",
+      "state": "triaged"
     },
     {
       "key": "au:option:beguiling-shot",
@@ -14779,10 +15641,75 @@
           "by": "triage-w14-30",
           "at": "2026-12-01T10:51:41.193Z",
           "confidence": 0.8
+        },
+        "drafted": {
+          "by": "drafter-w14-14",
+          "at": "2026-12-01T11:00:09.545Z",
+          "core": "0.297.1",
+          "rule": "23795b84e5ca9d3003ca4f2fc5291397ff3d7a63dc0b6bca657c9c7af57d761a"
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.145Z",
+          "core": "0.297.1",
+          "rule": "23795b84e5ca9d3003ca4f2fc5291397ff3d7a63dc0b6bca657c9c7af57d761a",
+          "emits": "f5d0bff348744d4f529c698bb921354b413c508b33ababd75d1e3abc99805fc8",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "1f2717414648c783eb797b35c368dcfba01833fe7c9a46ce4ce41ca10c5e7f26"
+          }
         }
       },
       "why": "charmer is chosen at use (self or ally) and the charm ends early on charmer actions; data has neither",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The charm placed on a failed save lasts until the shooter's next turn begins.",
+        "entry": {
+          "effectEnds": {
+            "RkjKhCmKERMklnBP": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "charmed"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "casterTurnStart"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "use-time-choice",
+            "count": 1
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "au:option:bursting-shot",
@@ -14817,9 +15744,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-10",
+          "at": "2026-12-01T10:59:57.865Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-30",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Damage activity with a 10 ft radius template and a use consumed already does the splash on target and nearby creatures; the die-count scaling is a formula matter.",
+      "state": "triaged"
     },
     {
       "key": "au:option:enfeebling-shot",
@@ -14905,10 +15843,68 @@
           "by": "triage-w14-30",
           "at": "2026-12-01T10:51:41.193Z",
           "confidence": 0.75
+        },
+        "drafted": {
+          "by": "drafter-w14-14",
+          "at": "2026-12-01T11:00:09.545Z",
+          "core": "0.297.1",
+          "rule": "fa0efa3dc4d3f2bd334f8ecad2ca044a63bbe78143a125115e5e883bb9a0edf5",
+          "person": true,
+          "because": "actionEnds"
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.146Z",
+          "core": "0.297.1",
+          "rule": "fa0efa3dc4d3f2bd334f8ecad2ca044a63bbe78143a125115e5e883bb9a0edf5",
+          "emits": "d8104fbc8dd8738b938ff23b4a43177505494d568b6ac28b5097ac8c921da61f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "46ac663484359f6b9e30ca6671f1416c4ec31fa4e655501b48c3e7f630c2103b"
+          }
         }
       },
       "why": "restraint also ends when the option is used again on another target; the escape check is present but the end condition is not",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The restrained creature may spend an action on a check to break free and end the effect.",
+        "entry": {
+          "actionEnds": {
+            "4Jp3GPgCrdWibAr0": {
+              "by": "bearer",
+              "roll": "check"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "restrained"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 2
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "au:option:piercing-shot",
@@ -15188,10 +16184,77 @@
           "by": "triage-w14-31",
           "at": "2026-12-01T10:51:41.743Z",
           "confidence": 0.8
+        },
+        "drafted": {
+          "by": "drafter-w14-11",
+          "at": "2026-12-01T11:00:07.043Z",
+          "core": "0.297.1",
+          "rule": "5ac53914fed3f78be761c58e3446b4e083abc773fe9a1abf8e5fe9dbfc8308cb",
+          "person": true,
+          "because": "actionEnds"
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.150Z",
+          "core": "0.297.1",
+          "rule": "5ac53914fed3f78be761c58e3446b4e083abc773fe9a1abf8e5fe9dbfc8308cb",
+          "emits": "9feb5325c67d90756353fd15ffdd51e21000fc0d505276a54c6676bd19d6a5c3",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "0908a2e91f75075e332d3c03f8a1e06766f1b52baa2c4c410234da4ca354b1c6"
+          }
         }
       },
       "why": "Unconscious ends on damage or being shaken; full duration grants short rest benefit and a long-rest immunity; data has only the status.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Another creature can use its action to wake a sleeping target, ending the effect on it.",
+        "entry": {
+          "actionEnds": {
+            "f3Jeh6DvzX1HEpFL": {
+              "by": "other",
+              "verb": "wake"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "condition": {
+                "applied": "unconscious"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {},
+            "expect": {
+              "ends": "isDamaged"
+            },
+            "because": "no-key"
+          },
+          {
+            "unexpressed": "out-of-combat",
+            "count": 1
+          },
+          {
+            "unexpressed": "immunity-after-save",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "au:spell:detonate",
@@ -15766,10 +16829,100 @@
           "by": "triage-w14-31",
           "at": "2026-12-01T10:51:41.743Z",
           "confidence": 0.9
+        },
+        "drafted": {
+          "by": "drafter-w14-11",
+          "at": "2026-12-01T11:00:07.043Z",
+          "core": "0.297.1",
+          "rule": "a890d5e50324d098c055b5bd14f7700c06a4372d9e1817ede8e6bbac0b7e46a8"
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.150Z",
+          "core": "0.297.1",
+          "rule": "a890d5e50324d098c055b5bd14f7700c06a4372d9e1817ede8e6bbac0b7e46a8",
+          "emits": "de84761c5e00eb6049665a4b02bb76833ab966888836ebead35982f2239ebd60",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "bc0cb2876c1f992d71e13e1aca3ec0a17c3ad68f77171ec7cecd70cd5cc9bd3c"
+          }
         }
       },
       "why": "Disadvantage on d20 tests with a repeat save at end of each turn ending the spell; data lacks the repeat.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The target rolls the save again when each of its turns ends and is freed on a success.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "endOfTurn",
+              "via": "effect",
+              "fromEffect": "LpY5fdZDWtbNmGXR",
+              "do": [
+                {
+                  "type": "resave"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "roll": {
+                "mode": "disadvantage",
+                "on": "attack",
+                "for": "target"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "roll": {
+                "mode": "disadvantage",
+                "on": "save",
+                "for": "target"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "roll": {
+                "mode": "disadvantage",
+                "on": "check",
+                "for": "target"
+              }
+            }
+          },
+          {
+            "given": {
+              "moment": "endOfTurn"
+            },
+            "expect": {
+              "ends": "savedSave"
+            }
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "au:spell:invulnerability",
@@ -15956,9 +17109,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-11",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.65,
+          "first": {
+            "by": "triage-w14-31",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-11",
+            "confidence": 0.65
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Rewrites a failed d20 result to a fixed value or an attack roll to the minimum; the utility activity carries nothing, so a roll-override rule is needed.",
+      "state": "triaged"
     },
     {
       "key": "au:spell:mordenkainens-lucubration",
@@ -16162,9 +17331,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w14s-11",
+          "at": "2026-12-01T11:01:07.785Z",
+          "confidence": 0.6,
+          "first": {
+            "by": "triage-w14-31",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-11",
+            "confidence": 0.6
+          },
+          "via": "bulk-unsure"
+        }
+      },
+      "why": "Forces a reroll with advantage of another creature's failed d20 and binds the new roll; the success rider (temp HP heal) is only an unlinked activity, so a rule is needed.",
+      "state": "triaged"
     },
     {
       "key": "au:spell:spirit-lantern",
@@ -16393,10 +17578,70 @@
           "by": "triage-w14-31",
           "at": "2026-12-01T10:51:41.743Z",
           "confidence": 0.88
+        },
+        "drafted": {
+          "by": "drafter-w14-12",
+          "at": "2026-12-01T11:00:08.019Z",
+          "core": "0.297.1",
+          "rule": "9c399549f93ad83275ff75ad06a44becd54bc92af876a18ce5ebb59c9818a010"
+        },
+        "gates": {
+          "at": "2026-12-01T11:00:45.152Z",
+          "core": "0.297.1",
+          "rule": "9c399549f93ad83275ff75ad06a44becd54bc92af876a18ce5ebb59c9818a010",
+          "emits": "588952d7b2c2a23307787051a9a1afc996641a2d9a0fe6e1404e917bf329fd3b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "689148f91420dfa234806b42cc2d0568dfe885efe4a8c38f57aa0eec0ac2eecb"
+          }
         }
       },
       "why": "Halved speed, no dash, repeat save at end of each turn ending the spell; data lacks the repeat and dash block.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A slowed target saves again when each of its turns ends and shakes the effect off on a success.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "endOfTurn",
+              "via": "effect",
+              "fromEffect": "AnCCtvz0Cgz1YOrj",
+              "do": [
+                {
+                  "type": "resave"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "savedSave"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "au:spell:vision-of-elapsing-eons",

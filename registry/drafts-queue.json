@@ -1,5 +1,558 @@
 [
   {
+    "key": "au:feat:abjuration-adept",
+    "reason": "engine",
+    "by": "drafter-w14-13",
+    "why": "needs a moment for the user's own slot casting of a school and temp HP scaled by the slot spent: no such key",
+    "confidence": 0.8
+  },
+  {
+    "key": "au:feat:arcane-overload",
+    "reason": "person",
+    "by": "drafter-w14-13",
+    "why": "optional proficiency-bonus add to another spell's damage, limited by school and typed as that spell: no drafter fact or step",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:feat:boon-of-erupting-spellpower",
+    "reason": "engine",
+    "by": "drafter-w14-13",
+    "why": "a die floor on another spell's damage and prone on those it hurt: no key adjusts dice or rides a different item's roll",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:feat:boon-of-the-iron-mind",
+    "reason": "engine",
+    "by": "drafter-w14-13",
+    "why": "changes when concentration breaks for the bearer: no key alters the concentration rules",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:feat:divination-adept",
+    "reason": "engine",
+    "by": "drafter-w14-13",
+    "why": "a reaction granting advantage or disadvantage on any nearby d20 test, and a use regained by casting: no declaration says either",
+    "confidence": 0.8
+  },
+  {
+    "key": "au:feat:soothing-familiar",
+    "reason": "engine",
+    "by": "drafter-w14-13",
+    "why": "a healing die floor for allies near a familiar: no key changes healing dice, and the area sits on another creature",
+    "confidence": 0.9
+  },
+  {
+    "key": "au:feat:spell-subterfuge",
+    "reason": "person",
+    "by": "drafter-w14-13",
+    "why": "uses max should follow the chosen ability modifier, a formula no numeric fix holds; the bonus Dash-Hide and kept invisibility have no key",
+    "confidence": 0.8
+  },
+  {
+    "key": "au:feature:cleric/arcana-domain/3/modify-magic",
+    "reason": "person",
+    "by": "drafter-w14-16",
+    "why": "temp HP needs a level-scaled bonus a numeric fix cannot hold, and a d6 taken off a later save has no key",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:feature:fighter/arcane-archer/18/masterful-shots",
+    "reason": "person",
+    "by": "drafter-w14-16",
+    "why": "reaction on a miss that moves the user away then fires a ranged shot: the counterattack shape is melee only, no self move",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:feature:wizard/conjurer/10/focused-conjuration",
+    "reason": "engine",
+    "by": "drafter-w14-16",
+    "why": "needs a key keeping concentration safe from damage for spells of one school; none exists",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:feature:wizard/enchanter/10/instinctive-charm",
+    "reason": "person",
+    "by": "drafter-w14-16",
+    "why": "a save decides whether the hit misses and the attack is then redirected: no reaction shape covers either",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:feature:wizard/necromancer/6/grave-power",
+    "reason": "person",
+    "by": "drafter-w14-16",
+    "why": "the resistance bypass is limited to wizard spells and features, which no allowed key can scope; exhaustion part is out of combat",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:feature:wizard/transmuter/14/master-transmuter",
+    "reason": "person",
+    "by": "drafter-w14-16",
+    "why": "healing of half the target's maximum and ending poisoned or petrified have no drafter shape; other options are out of combat",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:item:arcanists-bestiary",
+    "reason": "person",
+    "by": "drafter-w14-15",
+    "why": "the disadvantage against non-humanoids sits on a spell cast from the book; unclear any key reaches that spell's own save",
+    "confidence": 0.6
+  },
+  {
+    "key": "au:item:boon-companions-bands",
+    "reason": "code",
+    "by": "drafter-w14-15",
+    "why": "shielding the partner wearer from someone else's area save is a prompt across two items at use time; no key says it",
+    "confidence": 0.8
+  },
+  {
+    "key": "au:item:dissuader",
+    "reason": "person",
+    "by": "drafter-w14-15",
+    "why": "the frightening area travels with the wielder, which no zone key says, and the push on only the reaction's save has no filter",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:item:dream-weaver",
+    "reason": "code",
+    "by": "drafter-w14-15",
+    "why": "a stored roll that later replaces a d20 test, and advantage only while unconscious, need state and a fact no key offers",
+    "confidence": 0.8
+  },
+  {
+    "key": "au:item:lucky-foot",
+    "reason": "person",
+    "by": "drafter-w14-15",
+    "why": "a single reroll of a natural 1 on saves and checks: the luck option is undefined and no assertion word says a reroll",
+    "confidence": 0.6
+  },
+  {
+    "key": "au:item:mage-breaker",
+    "reason": "code",
+    "by": "drafter-w14-15",
+    "why": "only a concentrating target is affected and the effect lasts for one concentration save: no fact or ending says either",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:item:namers-needle",
+    "reason": "engine",
+    "by": "drafter-w14-15",
+    "why": "turning a hit into a critical hit has no key, and the naming save only has a story outcome",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:item:queen-ehlissas-marvelous-nightingale",
+    "reason": "person",
+    "by": "drafter-w14-15",
+    "why": "casts and an aura gated on the bird singing, an aura from an object, and a counter reaction: no key fits",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:item:scholars-anchoring-bangle",
+    "reason": "person",
+    "by": "drafter-w14-15",
+    "why": "succeeding only a failed concentration save by reaction has no filter for concentration; the Study floor has no key",
+    "confidence": 0.7
+  },
+  {
+    "key": "au:item:spell-duelists-trophy",
+    "reason": "engine",
+    "by": "drafter-w14-15",
+    "why": "a dispel cast riding a melee spell hit and dropping somatic components need keys the engine lacks",
+    "confidence": 0.8
+  },
+  {
+    "key": "au:item:staff-of-the-lost",
+    "reason": "person",
+    "by": "drafter-w14-15",
+    "why": "the curse is exploration play and the summon on a d20 of 1 after spending a charge has no key",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:item:thespians-playbill",
+    "reason": "engine",
+    "by": "drafter-w14-15",
+    "why": "a Charisma-based bonus on Study checks needs a check bonus formula, which no drafter key carries",
+    "confidence": 0.8
+  },
+  {
+    "key": "au:item:workshop-wrecker",
+    "reason": "engine",
+    "by": "drafter-w14-15",
+    "why": "the area saves again at the start of each of the user's turns, a moment no zone replay names",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:monster:abjurer-archmage/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "saveAdvantage takes conditions only; advantage on saves against magic has no drafter shape, and Core may read it generically",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:monster:baelnorn/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "a multiattack sequence with a swap for another action has no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "au:monster:baelnorn/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "saveAdvantage takes conditions only; advantage on saves against magic has no drafter shape, and Core may read it generically",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:monster:battle-familiar-brute/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "an attack count scaled by the summoning level has no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "au:monster:battle-familiar-flyer/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "an attack count scaled by the summoning level has no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "au:monster:battle-familiar-stalker/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "an attack count scaled by the summoning level, with a swap for another action: no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "au:monster:celestial-vestige-companion/bonus/divine-power",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "ending one condition picked from three has no drafter step; the healing is already the item's own",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:celestial-vestige-companion/trait/pact-bond",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "a flat bonus on every check and save needs an activity or a data fix, and monster features take neither",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:conjurer-archmage/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "saveAdvantage takes conditions only; advantage on saves against magic has no drafter shape, and Core may read it generically",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:monster:diviner-archmage/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "a multiattack sequence with a swap for another action has no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "au:monster:diviner-archmage/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "saveAdvantage takes conditions only; advantage on saves against magic has no drafter shape, and Core may read it generically",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:monster:enchanter-archmage/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "saveAdvantage takes conditions only; advantage on saves against magic has no drafter shape, and Core may read it generically",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:monster:evoker-archmage/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "a multiattack sequence with a swap for another action has no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "au:monster:evoker-archmage/trait/evocation-sculptor",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "it shields chosen creatures from the caster's other spells; save keys act only on this item's own save",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:evoker-archmage/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "saveAdvantage takes conditions only; advantage on saves against magic has no drafter shape, and Core may read it generically",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:monster:fiendish-vestige-companion/action/vestiges-strike",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "the missing flat and summoner bonus on damage is a data fix, which monster features may not take",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:illusionist-archmage/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "saveAdvantage takes conditions only; advantage on saves against magic has no drafter shape, and Core may read it generically",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:monster:living-cone-of-cold/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "saveAdvantage takes conditions only; advantage on saves against magic has no drafter shape, and Core may read it generically",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:monster:living-thunderwave/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-17",
+    "why": "saveAdvantage takes conditions only; advantage on saves against magic has no drafter shape, and Core may read it generically",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:monster:living-vitriolic-sphere/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-18",
+    "why": "advantage on saves versus magic has no drafter key (saveAdvantage takes conditions only); generic trait for the core",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:necromancer-archmage/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-18",
+    "why": "advantage on saves versus magic has no drafter key (saveAdvantage takes conditions only); generic trait for the core",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:spellguard/trait/superior-magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-18",
+    "why": "save advantage versus magic and spell attacks at disadvantage against the bearer: neither has a drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:spirit-fungus/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-18",
+    "why": "attack count scales with the summoning spell level; no key sets a count, nothing to automate beyond the data",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:spirit-tree/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-18",
+    "why": "attack count scales with the summoning spell level; no key sets a count, nothing to automate beyond the data",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:spirit-vine/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-18",
+    "why": "attack count scales with the summoning spell level; no key sets a count, nothing to automate beyond the data",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:taisus/action/brain-drain",
+    "reason": "engine",
+    "by": "drafter-w14-18",
+    "why": "main effect drains the target's top unspent spell slot on a failed save: no step expends slots, no fact for having slots",
+    "confidence": 0.8
+  },
+  {
+    "key": "au:monster:taisus/trait/legendary-resistance",
+    "reason": "person",
+    "by": "drafter-w14-18",
+    "why": "turning a failed save into a success at the creature's choice has no drafter key; generic trait for the core",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:taisus/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-18",
+    "why": "advantage on saves versus magic has no drafter key (saveAdvantage takes conditions only); generic trait for the core",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:transmuter-archmage/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-18",
+    "why": "advantage on saves versus magic has no drafter key (saveAdvantage takes conditions only); generic trait for the core",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:undead-vestige-companion/bonus/divine-power",
+    "reason": "person",
+    "by": "drafter-w14-18",
+    "why": "main effect is disadvantage on the cursed creature's attacks against two named creatures: no key says it",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:venger/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-18",
+    "why": "advantage on saves versus magic has no drafter key (saveAdvantage takes conditions only); generic trait for the core",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:venger/trait/mounted-adept",
+    "reason": "person",
+    "by": "drafter-w14-18",
+    "why": "save advantage while mounted and redirecting attacks off the mount: no fact for mounted, no redirect key",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:monster:vestige-companion/bonus/divine-power",
+    "reason": "person",
+    "by": "drafter-w14-18",
+    "why": "form-dependent options: curse giving attack disadvantage against two creatures, a 60 ft swap, heal ending a condition: no keys fit",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:option:piercing-shot",
+    "reason": "person",
+    "by": "drafter-w14-14",
+    "why": "the line, save and halving are already in the item's data; the weapon's own hit damage and the cover bypass have no key",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:option:seeking-shot",
+    "reason": "person",
+    "by": "drafter-w14-14",
+    "why": "save and halving are the item's data; weapon damage, recent sight, long-range limit, cover and revealed location have no key",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:spell:aura-of-evasion",
+    "reason": "person",
+    "by": "drafter-w14-11",
+    "why": "the aura radius comes from a template the activity data lacks, and the evasion-style damage rewrite for others has no key",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:spell:battle-familiar",
+    "reason": "person",
+    "by": "drafter-w14-11",
+    "why": "a summon with a form pick, a temporary hit point pool that ends the spell and familiar replacement: no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "au:spell:detonate",
+    "reason": "person",
+    "by": "drafter-w14-11",
+    "why": "both saves are in the data; the only addition, a harder second save when the first dropped the target to 0, has no key or fact",
+    "confidence": 0.8
+  },
+  {
+    "key": "au:spell:disruptive-tune",
+    "reason": "person",
+    "by": "drafter-w14-11",
+    "why": "the main effect, breaking the target's concentration on a failed save, has no drafter step",
+    "confidence": 0.8
+  },
+  {
+    "key": "au:spell:distorted-distance",
+    "reason": "person",
+    "by": "drafter-w14-11",
+    "why": "a per-creature pick of which activity the zone replays is a person's to write",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:spell:dueling-ground",
+    "reason": "person",
+    "by": "drafter-w14-11",
+    "why": "ending when an outsider enters and stabilising and moving a duelist at 0 hit points have no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "au:spell:grave-ground",
+    "reason": "person",
+    "by": "drafter-w14-11",
+    "why": "the placed squares and their size come from a template the data lacks; difficult terrain for enemies only has no key",
+    "confidence": 0.7
+  },
+  {
+    "key": "au:spell:illusory-dragon",
+    "reason": "person",
+    "by": "drafter-w14-11",
+    "why": "a summoned illusion with a damage type picked at casting and a line-of-sight resave: no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "au:spell:iron-body",
+    "reason": "person",
+    "by": "drafter-w14-11",
+    "why": "clearing existing conditions at casting and capping exhaustion have no drafter key; the defences are the item's data",
+    "confidence": 0.8
+  },
+  {
+    "key": "au:spell:lightning-ring",
+    "reason": "person",
+    "by": "drafter-w14-11",
+    "why": "the zone needs an emanation the data has no template for, and the text gives its size only by lookup",
+    "confidence": 0.7
+  },
+  {
+    "key": "au:spell:negative-energy-flood",
+    "reason": "person",
+    "by": "drafter-w14-11",
+    "why": "damage and undead temporary hit points are the item's split activities; the zombie rising on a kill is a death trigger",
+    "confidence": 0.8
+  },
+  {
+    "key": "au:spell:spirit-lantern",
+    "reason": "code",
+    "by": "drafter-w14-11",
+    "why": "fragments gathered when enemies die in its light are state across the spell and a death trigger",
+    "confidence": 0.8
+  },
+  {
+    "key": "au:spell:summon-dinosaur",
+    "reason": "person",
+    "by": "drafter-w14-11",
+    "why": "shared initiative, acting after the caster and a default Dodge have no drafter key; the stat block is the actor's",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:spell:summon-plant",
+    "reason": "person",
+    "by": "drafter-w14-11",
+    "why": "shared initiative, acting after the caster and a default Dodge have no drafter key; the stat block is the actor's",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:spell:transfix",
+    "reason": "person",
+    "by": "drafter-w14-12",
+    "why": "the compelled approach, the damage at a turn ended adjacent and the retarget limit have no drafter key; the item already charms",
+    "confidence": 0.8
+  },
+  {
+    "key": "au:spell:wail-of-the-banshee",
+    "reason": "person",
+    "by": "drafter-w14-12",
+    "why": "outright death below a hit point threshold is the main effect and no step kills; the hearing exemption has no fact either",
+    "confidence": 0.85
+  },
+  {
+    "key": "au:spell:waves-of-exhaustion",
+    "reason": "person",
+    "by": "drafter-w14-12",
+    "why": "the level cap and the removal at spell end have no key; the data's bonus activation and empty area also need a person's look",
+    "confidence": 0.75
+  },
+  {
+    "key": "au:spell:zone-of-amicability",
+    "reason": "person",
+    "by": "drafter-w14-12",
+    "why": "a minimum d20 result on social checks inside an emanation: no drafter key, and it is out-of-combat play",
+    "confidence": 0.9
+  },
+  {
     "key": "efa:feat:aberrant-dragonmark",
     "reason": "code",
     "by": "drafter-w13-24",
@@ -1377,6 +1930,921 @@
     "reason": "person",
     "by": "drafter-w13-14",
     "why": "the only addition is ignoring cover on the attack roll: no drafter key says it",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:feat:sharp-eye",
+    "reason": "code",
+    "by": "drafter-w14-01",
+    "why": "opt-in advantage tied to two non-combat actions, with the charge refunded only when the check fails: needs a player prompt and a check-outcome refund no key says",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:feature:artificer/reanimator/15/refined-reanimation",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "healing equal to the companion's hit points and killing it is a summon and death matter no drafter key says",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:feature:artificer/reanimator/3/reanimated-companion",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "a summoned companion's lifetime, single instance and command rules have no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:feature:artificer/reanimator/9/improved-reanimation",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "both changes act on the companion actor's own trait, not on this item; no ids to bind",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:feature:bard/college-of-spirits/6/empowered-channeling",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "a die added to another spell's roll once a turn and cover inside another spell's area: no drafter key",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:feature:cleric/grave-domain/17/divine-reaper",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "an extra spell target and healing set off by an enemy's death have no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:feature:cleric/grave-domain/3/circle-of-mortality",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "bonus damage on any of the user's spells or attacks once a turn, scaling by level, plus maximized healing dice: no fitting key",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:feature:cleric/grave-domain/6/sentinel-at-deaths-door",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "halving a hit's damage and undoing critical riders by reaction are not admitted for drafters",
+    "confidence": 0.9
+  },
+  {
+    "key": "rhw:feature:ranger/hollow-warden/11/rot-and-violence",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "it changes another feature's aura and weapon mastery use; this item has no activity or effect to bind",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:feature:ranger/hollow-warden/15/ancient-might",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "bonus damage on any hit against a frightened foe and a rescue at 0 hit points: no drafter key fits",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:feature:ranger/hollow-warden/3/wrath-of-the-wild",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "the aura must act only while transformed, and no item effect reliably marks that state; the form itself has no key",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:feature:ranger/hollow-warden/7/hungering-might",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "the save bonus is already data; self-healing on a hit while bloodied and transformed has no key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:feature:rogue/phantom/13/ghost-walk",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "disadvantage on attacks against the bearer and damage for ending a turn inside an object have no drafter key",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:feature:rogue/phantom/17/deaths-friend",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "it modifies two other features and acts at initiative; nothing on this item to bind",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:feature:rogue/phantom/3/wails-from-the-grave",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "damage to a second creature after sneak attack, sized from sneak attack dice: no trigger or formula key fits",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:feature:sorcerer/shadow-sorcery/3/power-of-shadow",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "a save at dropping to 0 with a DC from the damage taken needs a moment and a fact the engine lacks",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:feature:sorcerer/shadow-sorcery/6/beasts-of-ill-omen",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "a cast summon variant and a save penalty near the summoned beast: summons have no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:feature:warlock/undead-patron/14/superior-dread",
+    "reason": "person",
+    "by": "drafter-w14-04",
+    "why": "benefits bound to another feature's form; this item has no activity or effect to carry them",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:item:avenger-spirit",
+    "reason": "person",
+    "by": "drafter-w14-03",
+    "why": "retaliation damage rides on an effect borne by another creature; a declaration carried via an effect is not admitted",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:item:fortune-teller-spirit",
+    "reason": "person",
+    "by": "drafter-w14-03",
+    "why": "the effect needs its change list repaired (a missing ability-check entry); the structure shows no change values for a from guard",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:item:priest-spirit",
+    "reason": "person",
+    "by": "drafter-w14-03",
+    "why": "ending one condition picked from a list has no drafter step; the healing is already the item's data",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:item:vampiric-bite",
+    "reason": "person",
+    "by": "drafter-w14-03",
+    "why": "the empowerments scale with damage dealt and exclude some creature types by choice; no key says either",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:ankhtepot/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-05",
+    "why": "swapping one attack for a spell cast: no drafter key composes a multiattack",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:ankhtepot/legendary/hand-of-fate",
+    "reason": "person",
+    "by": "drafter-w14-05",
+    "why": "the move is a push or a pull at the user's pick, and a direction choice has no key",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:ankhtepot/trait/legendary-resistance",
+    "reason": "low-confidence",
+    "by": "drafter-w14-05",
+    "why": "turning a failed save into a success, paid by the expend-use activity; the meaning of succeed is unconfirmed",
+    "confidence": 0.65,
+    "draft": {
+      "handledIn": "table",
+      "adds": "Spending a use turns one of its failed saves into a success.",
+      "entry": {
+        "rollBonus": {
+          "activity": "nLPRJi7ipeAet7ir",
+          "on": [
+            "save"
+          ],
+          "succeed": true
+        }
+      },
+      "origins": [
+        "official"
+      ],
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "uses": {
+              "spent": 1
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "key": "rhw:monster:ankhtepot/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-05",
+    "why": "advantage on saves against spells and magic: saveAdvantage takes conditions only",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:azalin-rex/trait/legendary-resistance",
+    "reason": "low-confidence",
+    "by": "drafter-w14-05",
+    "why": "turning a failed save into a success, paid by the expend-use activity; the meaning of succeed is unconfirmed",
+    "confidence": 0.65,
+    "draft": {
+      "handledIn": "table",
+      "adds": "Spending a use turns one of its failed saves into a success.",
+      "entry": {
+        "rollBonus": {
+          "activity": "nLPRJi7ipeAet7ir",
+          "on": [
+            "save"
+          ],
+          "succeed": true
+        }
+      },
+      "origins": [
+        "official"
+      ],
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "uses": {
+              "spent": 1
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "key": "rhw:monster:bodytaker-plant/action/entrapping-pod",
+    "reason": "person",
+    "by": "drafter-w14-05",
+    "why": "pod trap: pull into its space, total cover, timed death, release on the plant's death; no keys, conditions already in data",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:bodytaker-plant/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-05",
+    "why": "swapping one attack for another action: no drafter key composes a multiattack",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:brain-in-a-jar/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-05",
+    "why": "advantage on saves against spells and magic: saveAdvantage takes conditions only",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:chakuna/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-05",
+    "why": "a mix of attacks with an optional swap: no drafter key composes a multiattack",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:chakuna/legendary/pounce",
+    "reason": "person",
+    "by": "drafter-w14-05",
+    "why": "a move then a chained attack: no drafter key for a follow-up attack",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:chakuna/legendary/strike-from-shadows",
+    "reason": "person",
+    "by": "drafter-w14-05",
+    "why": "keeping hidden invisibility through an attack and a reuse lockout: no keys",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:chakuna/legendary/sudden-bite",
+    "reason": "person",
+    "by": "drafter-w14-05",
+    "why": "a shape change followed by an attack: form change and follow-up have no key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:cthulhu/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-05",
+    "why": "attacks plus a spell cast and a swap: no drafter key composes a multiattack",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:cthulhu/legendary/fold-space",
+    "reason": "engine",
+    "by": "drafter-w14-05",
+    "why": "teleporting the targets that fail the save: no key teleports a target",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:cthulhu/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-05",
+    "why": "advantage on saves against spells and magic: saveAdvantage takes conditions only",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:deaths-head-tree/trait/overhanging-branches",
+    "reason": "person",
+    "by": "drafter-w14-05",
+    "why": "half cover for allies sharing the tree's own space: no area word for that space",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:monster:dullahan/trait/mounted-adept",
+    "reason": "code",
+    "by": "drafter-w14-06",
+    "why": "needs a mounted state and attack redirection to the rider, facts the engine lacks",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:ebonbane/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "multiattack with an action swapped in: no drafter key sequences attacks",
+    "confidence": 0.9
+  },
+  {
+    "key": "rhw:monster:ebonbane/action/possess-dead",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "raising and riding a corpse is a form change with its own end events: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:ebonbane/legendary/retaliate",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "a half-speed move then one attack: no key for movement tied to an attack",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:ebonbane/trait/legendary-resistance",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "turning a failed save into a success at will has no assertion word; batch and structure also disagree on the activity id",
+    "confidence": 0.6
+  },
+  {
+    "key": "rhw:monster:ebonbane/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "advantage against magical effects: no drafter key says it (saveAdvantage takes conditions only)",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:elder-thing/action/mind-scouring-spores",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "the save and half damage are already data; damage on each later Magic action has no moment",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:elder-thing/action/psychic-skewer",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "the item applies stun and exhaustion on every failure; only charmed targets should get them, and a monster feature takes no data fix",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:elder-thing/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "advantage against magical effects: no drafter key says it (saveAdvantage takes conditions only)",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:gallows-speaker/trait/aura-of-violence",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "a failure forces the target to spend its reaction on a melee attack, damage only with nobody in reach: no key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:greater-star-spawn-emissary/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "multiattack with an action swapped in: no drafter key sequences attacks",
+    "confidence": 0.9
+  },
+  {
+    "key": "rhw:monster:greater-star-spawn-emissary/action/unearthly-bile",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "save and half damage are data; the summoned mouther on a failure and its initiative have no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:gremishka/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "advantage against magical effects: no drafter key says it (saveAdvantage takes conditions only)",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:gug/trait/pack-tactics",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "advantage needs an ally next to the target, a fact excluded from drafter conditions",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:harkon-lukas/action/bite-dire-wolf-or-hybrid-form-only",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "the curse save applies to humanoids only (onHit takes no condition); werewolf at 0 HP and the day of immunity have no key",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:monster:harkon-lukas/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "multiattack with an action swapped in: no drafter key sequences attacks",
+    "confidence": 0.9
+  },
+  {
+    "key": "rhw:monster:harkon-lukas/legendary/pounce",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "a half-speed move then one attack: no key for movement tied to an attack",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:harkon-lukas/trait/regeneration",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "healing at turn start only above 0 HP: no assertion word for healing nor a fact for the user's own hit points",
+    "confidence": 0.7
+  },
+  {
+    "key": "rhw:monster:hazlik/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-06",
+    "why": "advantage against magical effects: no drafter key says it (saveAdvantage takes conditions only)",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:inquisitor-of-the-sword/trait/metabolic-control",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "self-healing with no amount in the data, plus ending a chosen condition on itself: no drafter key or assertion says either",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:ivan-dilisnya/action/deadly-contraption",
+    "reason": "code",
+    "by": "drafter-w14-07",
+    "why": "damage when the target moves 5 feet of its own will before the user's next turn: movement tracking across turns, no moment for it",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:jiangshi/action/consume-energy",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "data already halves on a save; the drain healing, the timed fly speed (a transferred effect), the bonus stride and the wight rising have no drafter key",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:jiangshi/trait/jiangshi-weaknesses",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "a forced reaction move on seeing a reflection and a holy-symbol condition on frightened: no fact or key says either",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:lesser-star-spawn-emissary/trait/cosmic-transformation",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "damage set off when some creature in the lair takes its true form: no moment names a shape change",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:lesser-star-spawn-emissary/trait/terrifying-topography",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "lair-wide disadvantage on saves against fear for chosen creatures: no drafter key for a save penalty by condition over a region",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:lord-soth-of-sithicus/action/marshal-undead",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "an aura of advantage for chosen undead allies, but the item has no effect for an aura to copy and monster data cannot be fixed",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:lord-soth-of-sithicus/legendary/punish",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "a move of half its speed followed by an attack from another item: no drafter key chains them",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:lord-soth-of-sithicus/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "advantage on saves against magic: the saveAdvantage shape takes conditions only, nothing for spells or magic",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:monster:loup-garou/action/bite-dire-wolf-or-hybrid-form-only",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "the main effect is a curse that turns the target into a werewolf at 0 hp, humanoids only, with a day of immunity on a save: no key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:loup-garou/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "multiattack with a swap for another attack: no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "rhw:monster:loup-garou/action/rend-dire-wolf-or-hybrid-form-only",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "prone is the item's own effect on every hit; the Medium-or-smaller limit needs that link removed, and monster data cannot be fixed",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:monster:madam-eva/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "advantage on saves against magic: the saveAdvantage shape takes conditions only, nothing for spells or magic",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:monster:mi-go/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "multiattack with a swap for another action: no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "rhw:monster:mi-go/action/pincer",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "grappled is the item's own effect on every hit; the Medium-or-smaller limit and escape DC need data changes not allowed on a monster",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:monster:mi-go/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "advantage on saves against magic: the saveAdvantage shape takes conditions only, nothing for spells or magic",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:monster:mist-horror/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "multiattack with a swap for a spell: no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "rhw:monster:mist-horror/trait/one-with-the-mists",
+    "reason": "person",
+    "by": "drafter-w14-07",
+    "why": "conditions toggled by standing in fog or mist: no fact says where the creature stands",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:mist-wanderer/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-08",
+    "why": "swapping one attack for a spell use: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:mordenheims-monster/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-08",
+    "why": "advantage on saves against magic: saveAdvantage takes conditions only, no key for magic sources",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:monster:nightgaunt/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-08",
+    "why": "swapping one attack for another action: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:priest-of-osybus/bonus/soul-tattoo",
+    "reason": "person",
+    "by": "drafter-w14-08",
+    "why": "a summon with its own end conditions and turn order: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:ramya-vasavadan/action/marshal-undead",
+    "reason": "person",
+    "by": "drafter-w14-08",
+    "why": "aura of advantage for chosen undead allies needs an effect the item lacks; no key creates one",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:ramya-vasavadan/legendary/lunge",
+    "reason": "person",
+    "by": "drafter-w14-08",
+    "why": "a move followed by one weapon attack: a chained action, no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:ramya-vasavadan/reaction/parry",
+    "reason": "low-confidence",
+    "by": "drafter-w14-08",
+    "why": "plus 5 AC against the triggering hit by reaction; the trigger wording is an unresolved lookup, so any melee or weapon limit is unseen",
+    "confidence": 0.65,
+    "draft": {
+      "handledIn": "table",
+      "adds": "Her reaction raises her AC by 5 against the attack that hit her.",
+      "entry": {
+        "triggers": [
+          {
+            "on": "isHit",
+            "do": [
+              {
+                "type": "use"
+              },
+              {
+                "type": "penalty",
+                "formula": "5"
+              }
+            ]
+          }
+        ]
+      },
+      "origins": [
+        "official"
+      ],
+      "assert": [
+        {
+          "given": {
+            "moment": "isHit"
+          },
+          "expect": {
+            "acBonus": 5
+          }
+        }
+      ]
+    }
+  },
+  {
+    "key": "rhw:monster:ramya-vasavadan/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-08",
+    "why": "advantage on saves against magic: saveAdvantage takes conditions only, no key for magic sources",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:monster:relentless-juggernaut/legendary/implacable-advance",
+    "reason": "person",
+    "by": "drafter-w14-08",
+    "why": "save, damage and prone are the item's data; the path targeting and the repeat limit have no key",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:relentless-juggernaut/trait/regeneration",
+    "reason": "code",
+    "by": "drafter-w14-08",
+    "why": "healing switched off for a turn after radiant or critical damage needs state across turns",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:relentless-nightmare/action/haunters-spear",
+    "reason": "person",
+    "by": "drafter-w14-08",
+    "why": "a curse acting at long rests on exhaustion: out of combat, no key; the effect's exhaustion status looks wrong",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:relentless-nightmare/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-08",
+    "why": "swapping one attack for another action: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:rudolph-van-richten/action/shield-of-erasmus",
+    "reason": "person",
+    "by": "drafter-w14-08",
+    "why": "resistances held only while he is bloodied: no key ties them to his own hit points",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:rudolph-van-richten/action/silver-sword-cane",
+    "reason": "person",
+    "by": "drafter-w14-08",
+    "why": "poison on a critical hit only, with hourly saves until a long rest: no crit condition, out of combat",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:saidra-dhonaire/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-08",
+    "why": "swapping one attack for a spell use: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:saidra-dhonaire/legendary/shadow-veil",
+    "reason": "low-confidence",
+    "by": "drafter-w14-08",
+    "why": "self invisibility ends at her next turn start or once she deals damage; the effect is flagged transfer in the data, which a person must check",
+    "confidence": 0.6,
+    "draft": {
+      "handledIn": "table",
+      "adds": "Her invisibility ends at the start of her next turn, or as soon as she deals damage.",
+      "entry": {
+        "effectEnds": {
+          "3FJI2gtOiaXvSxrs": "casterTurnStart"
+        },
+        "breaksOn": [
+          "damage"
+        ]
+      },
+      "origins": [
+        "official"
+      ],
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "affects": "self"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        }
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        },
+        {
+          "unexpressed": "use-limit",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "key": "rhw:monster:saidra-dhonaire/trait/incorporeal-movement",
+    "reason": "person",
+    "by": "drafter-w14-08",
+    "why": "damage for ending a turn inside an object: no moment or fact says it",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:shoggoth/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-08",
+    "why": "swapping one attack for another action: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:shoggoth/trait/susceptible-to-charm",
+    "reason": "engine",
+    "by": "drafter-w14-09",
+    "why": "disadvantage only on saves against one condition: saveAdvantage has no disadvantage twin",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:strahd-skeleton/action/multiattack",
+    "reason": "engine",
+    "by": "drafter-w14-09",
+    "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:strahd-skeleton/action/shield-bash",
+    "reason": "person",
+    "by": "drafter-w14-09",
+    "why": "the item's effect knocks any failed target prone; the size limit needs that link removed, and monster features take no data fix",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:monster:strahd-skeleton/trait/undead-fortitude",
+    "reason": "engine",
+    "by": "drafter-w14-09",
+    "why": "a save at zero hit points with a DC from the damage taken and type exceptions: no moment or key for it",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:strahd-von-zarovich/action/misty-escape",
+    "reason": "person",
+    "by": "drafter-w14-09",
+    "why": "a death trigger forcing a change into mist, travel and a rest-place recovery: form change and out-of-combat",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:strahd-von-zarovich/action/multiattack",
+    "reason": "engine",
+    "by": "drafter-w14-09",
+    "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:strahd-von-zarovich/legendary/striding-strike",
+    "reason": "person",
+    "by": "drafter-w14-09",
+    "why": "a move of half its speed followed by an attack of another feature: no drafter key says it",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:vampire-mind-flayer/action/multiattack",
+    "reason": "engine",
+    "by": "drafter-w14-09",
+    "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:vampire-nosferatu/trait/regeneration",
+    "reason": "code",
+    "by": "drafter-w14-09",
+    "why": "the heal must be suppressed on the next turn after radiant damage: state carried across turns",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:viktra-mordenheim/action/multiattack",
+    "reason": "engine",
+    "by": "drafter-w14-09",
+    "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:viktra-mordenheim/legendary/shocking-prod",
+    "reason": "person",
+    "by": "drafter-w14-09",
+    "why": "a move of half its speed followed by an attack of another feature: no drafter key says it",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:viktra-mordenheim/trait/bolster-inventions",
+    "reason": "person",
+    "by": "drafter-w14-09",
+    "why": "an emanation for allies of one creature type, off while incapacitated: emanation offers no ally or type filter",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:vladeska-drakov/action/multiattack",
+    "reason": "engine",
+    "by": "drafter-w14-09",
+    "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:vladeska-drakov/legendary/advance",
+    "reason": "person",
+    "by": "drafter-w14-09",
+    "why": "a move of half its speed followed by an attack of another feature: no drafter key says it",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:waxwork/action/meltable",
+    "reason": "person",
+    "by": "drafter-w14-09",
+    "why": "a slow and save penalty started by fire damage; the item's effect is always on and no drafter step applies an effect",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:wereraven/action/multiattack",
+    "reason": "engine",
+    "by": "drafter-w14-09",
+    "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:yithian/action/multiattack",
+    "reason": "engine",
+    "by": "drafter-w14-09",
+    "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:yithian/trait/magic-resistance",
+    "reason": "engine",
+    "by": "drafter-w14-09",
+    "why": "advantage on saves against spells and magic: saveAdvantage takes only condition words",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:monster:zombie-clot/trait/undead-fortitude",
+    "reason": "engine",
+    "by": "drafter-w14-10",
+    "why": "a save when damage would drop it to zero, DC from the damage, radiant and critical exempt: no drafter key or moment says it (wardsAtZero is a one-time effect ward)",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:zombie-plague-spreader/trait/undead-fortitude",
+    "reason": "engine",
+    "by": "drafter-w14-10",
+    "why": "a save when damage would drop it to zero, DC from the damage, radiant and critical exempt: no drafter key or moment says it (wardsAtZero is a one-time effect ward)",
     "confidence": 0.85
   },
   {
@@ -2838,6 +4306,1741 @@
     "reason": "engine",
     "by": "drafter-w13-01",
     "why": "the sleep must end per creature when it is damaged, and for everyone when the caster is: no key ends an effect on its bearer taking damage",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:feat:clearcasting",
+    "reason": "engine",
+    "by": "drafter-w14-21",
+    "why": "needs a damage-die floor (a rolled 1 counts as 2) for force spells; no drafter key sets a minimum per die",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:feat:fingers-of-frost",
+    "reason": "low-confidence",
+    "by": "drafter-w14-21",
+    "why": "cold resistance is bypassed, but the key cannot limit the bypass to spells the bearer casts: a person checks the scope",
+    "confidence": 0.65,
+    "draft": {
+      "handledIn": "table",
+      "adds": "Cold damage from the bearer's spells is not reduced by resistance.",
+      "entry": {
+        "ignoresResistance": {
+          "types": [
+            "cold"
+          ]
+        }
+      },
+      "origins": [
+        "official"
+      ],
+      "assert": [
+        {
+          "given": {
+            "activity": "spell",
+            "damageType": "cold",
+            "free": "target resists cold"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "cold"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "key": "wow:feat:fists-of-fury",
+    "reason": "engine",
+    "by": "drafter-w14-21",
+    "why": "main benefit is a damage-die floor on unarmed or light-weapon hits, which no key sets; the per-turn hit tally would also need state",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:feat:hot-streak",
+    "reason": "low-confidence",
+    "by": "drafter-w14-21",
+    "why": "fire resistance is bypassed, but the key cannot limit the bypass to spells the bearer casts: a person checks the scope",
+    "confidence": 0.65,
+    "draft": {
+      "handledIn": "table",
+      "adds": "Fire damage from the bearer's spells is not reduced by resistance.",
+      "entry": {
+        "ignoresResistance": {
+          "types": [
+            "fire"
+          ]
+        }
+      },
+      "origins": [
+        "official"
+      ],
+      "assert": [
+        {
+          "given": {
+            "activity": "spell",
+            "damageType": "fire",
+            "free": "target resists fire"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "key": "wow:feat:will-to-survive",
+    "reason": "code",
+    "by": "drafter-w14-21",
+    "why": "an opt-in choice on the bearer's turn to disregard incapacitation for a level of exhaustion: a player prompt and state no key holds",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:feature:barbarian/path-of-the-elements/14/elemental-overload",
+    "reason": "person",
+    "by": "drafter-w14-25",
+    "why": "riders on another feature's options (damage cut, burning, chained bolt); this item has no ids to bind",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:feature:barbarian/path-of-the-spiritual-guardian/14/spirits-fury",
+    "reason": "engine",
+    "by": "drafter-w14-25",
+    "why": "an extra attack on a high d20 face once a turn: no key for a granted attack or a die-face fact",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:feature:barbarian/path-of-the-spiritual-guardian/6/spirit-shield",
+    "reason": "person",
+    "by": "drafter-w14-25",
+    "why": "a reaction cutting damage taken by someone else by a rage-scaled roll: reductions are not admitted",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:feature:cleric/discipline-domain/3/atonement",
+    "reason": "code",
+    "by": "drafter-w14-25",
+    "why": "healing for blessed creatures set off by other damaging spells and the slot level: cross-item state",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:feature:cleric/discipline-domain/6/luminous-barrier",
+    "reason": "person",
+    "by": "drafter-w14-25",
+    "why": "temp HP from a level formula, targets picked by another feature's effect, resistance tied to temp HP: no key",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:feature:cleric/shadow-domain/17/vampiric-embrace",
+    "reason": "code",
+    "by": "drafter-w14-25",
+    "why": "healing equal to dice rolled by another spell while a form is on: no data, needs roll tracking",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:feature:cleric/shadow-domain/3/devouring-plague",
+    "reason": "engine",
+    "by": "drafter-w14-25",
+    "why": "set off when a nearby creature fails any save, with a heal equal to the damage: no moment or key",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:feature:cleric/shadow-domain/3/shadowform",
+    "reason": "person",
+    "by": "drafter-w14-25",
+    "why": "the text lists no benefits and the end on incapacitation or radiant spell damage has no key",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:feature:paladin/oath-of-the-ebon-blade/20/aspect-of-the-horsemen",
+    "reason": "person",
+    "by": "drafter-w14-25",
+    "why": "slot spending to restore uses and lifting a rune limit on other features: resource upkeep, no key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:feature:paladin/oath-of-the-ebon-blade/3/runeforging",
+    "reason": "person",
+    "by": "drafter-w14-25",
+    "why": "the runes are picked options held elsewhere; this item has no activity or effect to bind",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:feature:paladin/oath-of-the-ebon-blade/7/aura-of-deathly-endurance",
+    "reason": "person",
+    "by": "drafter-w14-25",
+    "why": "the item has no effect for an aura to carry, and resistance has no assertion word",
+    "confidence": 0.75
+  },
+  {
+    "key": "wow:feature:paladin/oath-of-the-ebon-blade/faithful-steed",
+    "reason": "person",
+    "by": "drafter-w14-25",
+    "why": "a variant of a summoned steed's statistics: summons are not drafter territory",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:feature:paladin/oath-of-the-holy/15/infusion-of-light",
+    "reason": "code",
+    "by": "drafter-w14-25",
+    "why": "refills another feature's pool by radiant dice rolled, capped by level: cross-item state",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:feature:paladin/oath-of-the-holy/3/beacon-of-light",
+    "reason": "code",
+    "by": "drafter-w14-25",
+    "why": "mirrors half of other healing onto the marked ally: needs healing events across items",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:feature:paladin/oath-of-the-holy/7/lightbringers-aura",
+    "reason": "engine",
+    "by": "drafter-w14-25",
+    "why": "bonus healing to a bloodied creature when healed in the aura: no moment for receiving healing",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:feature:ranger/demon-hunter/15/soul-shatter",
+    "reason": "person",
+    "by": "drafter-w14-25",
+    "why": "changes another feature's cleave damage and a conditional regain at initiative: no key here",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:feature:ranger/demon-hunter/3/soul-fragments",
+    "reason": "person",
+    "by": "drafter-w14-25",
+    "why": "data already does casts, cleave save and heal; what is left is fragment upkeep and a per-turn cap",
+    "confidence": 0.75
+  },
+  {
+    "key": "wow:feature:ranger/demon-hunter/7/torment",
+    "reason": "person",
+    "by": "drafter-w14-25",
+    "why": "text cut short; the attack penalty needs a fact on the user's own mark, which is excluded",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:feature:rogue/swashbuckler/17/master-duelist",
+    "reason": "engine",
+    "by": "drafter-w14-25",
+    "why": "a further attack after another feature, only with no one else adjacent: no key or fact",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:feature:rogue/swashbuckler/3/fancy-footwork",
+    "reason": "engine",
+    "by": "drafter-w14-26",
+    "why": "no key denies opportunity attacks only to the one creature the user hit at with a melee attack roll this turn; the feature has no activity or effect to bind",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:feature:rogue/swashbuckler/3/rakish-audacity",
+    "reason": "engine",
+    "by": "drafter-w14-26",
+    "why": "the initiative bonus is already the item's effect; the extra Sneak Attack eligibility (lone adjacent foe, no disadvantage) has no drafter key",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:item:avianas-feather",
+    "reason": "engine",
+    "by": "drafter-w14-24",
+    "why": "no key gives disadvantage to opportunity attacks made against the bearer; flight speed is already in the data",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:item:cinnamon-dragon",
+    "reason": "person",
+    "by": "drafter-w14-24",
+    "why": "the fire damage is a class-scale die formula no typed fix holds, and the poisoned effect is missing from the item",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:item:doomhammer",
+    "reason": "person",
+    "by": "drafter-w14-24",
+    "why": "rage-tied speed and extra attack, and a reaction zeroing lightning damage to another creature: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:item:flask-of-the-titans",
+    "reason": "person",
+    "by": "drafter-w14-24",
+    "why": "the matching current hit point gain has no amount and the structure shows no leaf to guard a fix; no assertion word covers healing",
+    "confidence": 0.75
+  },
+  {
+    "key": "wow:item:frostmourne",
+    "reason": "person",
+    "by": "drafter-w14-24",
+    "why": "two paladin auras sized by Aura of Protection (a class-scale radius) for one aura slot, plus a kill rider",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:item:judgment-armor",
+    "reason": "person",
+    "by": "drafter-w14-24",
+    "why": "the item has no activity or effect for a ward to ride on, and a drafter may not create one",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:item:life-staff-of-the-web-lair",
+    "reason": "person",
+    "by": "drafter-w14-24",
+    "why": "the data already deals the save damage; disadvantage for restrained targets, the drain healing and the last-charge roll have no key",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:item:refreshing-dip",
+    "reason": "code",
+    "by": "drafter-w14-24",
+    "why": "a die pool sized by class level and spent whenever healing happens needs state and a prompt",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:item:rod-of-the-sleepwalker",
+    "reason": "person",
+    "by": "drafter-w14-24",
+    "why": "auto-success for creatures that never sleep or resist exhaustion has no fact, and the duration change sits on a cast activity",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:item:staff-of-light-and-shadow",
+    "reason": "code",
+    "by": "drafter-w14-24",
+    "why": "the d6 slot refund for necromancy and the raised healing slot need prompts and spell-slot state; resistances depend on the chosen form",
+    "confidence": 0.75
+  },
+  {
+    "key": "wow:item:sulfuras-hand-of-ragnaros",
+    "reason": "person",
+    "by": "drafter-w14-24",
+    "why": "the burning damage each turn rides the item's effect, where only a resave step is admitted; the boiling water is no laid area",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:item:trolls-blood-elixir",
+    "reason": "person",
+    "by": "drafter-w14-24",
+    "why": "healing repeated at each turn start for a minute needs an effect the item lacks, and no key repeats a heal",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:item:trolls-blood-elixir-greater",
+    "reason": "person",
+    "by": "drafter-w14-24",
+    "why": "healing repeated at each turn start for a minute needs an effect the item lacks, and no key repeats a heal",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:item:trolls-blood-elixir-superior",
+    "reason": "person",
+    "by": "drafter-w14-24",
+    "why": "healing repeated at each turn start for a minute needs an effect the item lacks, and no key repeats a heal",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:item:trolls-blood-elixir-supreme",
+    "reason": "person",
+    "by": "drafter-w14-24",
+    "why": "healing repeated at each turn start for a minute needs an effect the item lacks, and no key repeats a heal",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:abomination/action/crush",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "the item's effect grapples any size; limiting it to Large or smaller needs unlinking it, which no key does on a monster",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:abomination/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "a multiattack sequence with attack swaps: no drafter key says it",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:akumai/action/caustic-bile",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "the follow-up acid at the end of the target's next turn needs a delayed step no drafter key schedules",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:akumai/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "attack count depends on the number of heads: no drafter key says it",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:akumai/mythic/song-of-nyalotha",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "the save links an effect the item lacks; the timed sleep with early waking has no key without it, and no data fix on a monster",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:alleria-windrunner/bonus/void-stealth",
+    "reason": "low-confidence",
+    "by": "drafter-w14-27",
+    "why": "self teleport by the activity and invisibility to her next turn start; the light-level limit has no word",
+    "confidence": 0.6,
+    "draft": {
+      "handledIn": "table",
+      "adds": "She teleports by the bonus action and stays unseen until her next turn begins.",
+      "entry": {
+        "teleport": {
+          "activity": "auHpV3odJmCfUhjB"
+        },
+        "effectEnds": {
+          "mCG5ThVYChPDp5wJ": "bearerTurnStart"
+        }
+      },
+      "origins": [
+        "official"
+      ],
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "teleports": "self"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "bearerTurnStart"
+          }
+        }
+      ],
+      "leaves": [
+        {
+          "unexpressed": "trigger-filter",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "key": "wow:monster:alzzin-the-wildshaper/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "a multiattack sequence with attack swaps: no drafter key says it",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:anubarak/trait/undead-fortitude",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "a save when dropped to 0 hit points: a death trigger no drafter key says",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:arcanist-doan/bonus/anti-spell-tome",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "a summoned object with its own statistics and an action ban around it: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:arcanist-doan/trait/arcane-bubble",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "a reset of hit points instead of dropping to 0, then unlocked actions: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:arcanist-doan/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "advantage on saves against spells and magic: no closed word for it in the allowed keys",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:baron-ashbury/trait/dark-archangel-form",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "a hit point reset at 0 and an hour of new options: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:baron-silverlaine/legendary/odos-blinding-shadows",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "the save links an effect the item lacks; the timed blindness needs it, and no data fix on a monster",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:baron-silverlaine/legendary/rethilgores-soul-drain",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "the save links an effect the item lacks; the timed restraint needs it, and no data fix on a monster",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:bear-form/action/mangle",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "the attack lacks its damage dice and scaling; a data fix is not allowed on a monster feature",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:bear-form/reaction/growl",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "a reaction imposing disadvantage on attacks against another creature: no reaction shape says it",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:black-dragonflight-dragon/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "a multiattack sequence with attack swaps: no drafter key says it",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:black-dragonflight-dragon/legendary/pounce",
+    "reason": "person",
+    "by": "drafter-w14-27",
+    "why": "a move followed by one attack: a follow-up action no drafter key says",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:black-dragonflight-dragon/legendary/pyroclastic-eruption",
+    "reason": "low-confidence",
+    "by": "drafter-w14-28",
+    "why": "damage and prone come from the item; the molten area is held a minute as difficult terrain, burning left out",
+    "confidence": 0.6,
+    "draft": {
+      "handledIn": "table",
+      "adds": "The struck area stays a minute as difficult terrain.",
+      "entry": {
+        "difficultTerrain": {
+          "cost": 2
+        },
+        "zoneLasts": {
+          "seconds": 60
+        }
+      },
+      "origins": [
+        "official"
+      ],
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "prone"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "key": "wow:monster:black-dragonflight-drake/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "a multiattack whose attack may be traded for a spell: no drafter key sequences it",
+    "confidence": 0.9
+  },
+  {
+    "key": "wow:monster:blue-dragonflight-dragon/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "a multiattack whose attack may be traded for a spell: no drafter key sequences it",
+    "confidence": 0.9
+  },
+  {
+    "key": "wow:monster:blue-dragonflight-dragon/legendary/pounce",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "a move of half speed followed by one attack: a chained action no key expresses",
+    "confidence": 0.9
+  },
+  {
+    "key": "wow:monster:blue-dragonflight-drake/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "a multiattack whose attack may be traded for a spell: no drafter key sequences it",
+    "confidence": 0.9
+  },
+  {
+    "key": "wow:monster:bronze-dragonflight-dragon/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "a multiattack whose attack may be traded for a spell: no drafter key sequences it",
+    "confidence": 0.9
+  },
+  {
+    "key": "wow:monster:bronze-dragonflight-dragon/legendary/pounce",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "a move of half speed followed by one attack: a chained action no key expresses",
+    "confidence": 0.9
+  },
+  {
+    "key": "wow:monster:bronze-dragonflight-drake/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "a multiattack whose attack may be traded for a spell: no drafter key sequences it",
+    "confidence": 0.9
+  },
+  {
+    "key": "wow:monster:cat-form/action/pounce",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "the extra damage and prone hinge on having rolled with advantage: no fact for it; the rest is the item's",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:cliffside-wylderdrake/trait/life-bond",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "healing passed on to the steed when near: no drafter key shares healing",
+    "confidence": 0.9
+  },
+  {
+    "key": "wow:monster:commander-springvale/bonus/repel-the-intruders",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "a conditional summon of two forms: summons have no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "wow:monster:commander-springvale/trait/aura-of-desecration",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "damage at each creature's own turn end in an aura, sparing undead and paused while incapacitated: no fitting key",
+    "confidence": 0.75
+  },
+  {
+    "key": "wow:monster:commander-springvale/trait/legendary-resistance",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "turning a failed save into a success at will: no assertion word, and the succeed option is undefined",
+    "confidence": 0.7
+  },
+  {
+    "key": "wow:monster:crimson-proto-whelp/action/sting",
+    "reason": "low-confidence",
+    "by": "drafter-w14-28",
+    "why": "the poison effect also carries unconscious and another creature can wake the target; ending on damage is left out",
+    "confidence": 0.65,
+    "draft": {
+      "handledIn": "table",
+      "adds": "The poisoned target also falls unconscious until someone wakes it.",
+      "entry": {
+        "effectStatuses": {
+          "q8stMoNP0ENULsOn": [
+            "poisoned",
+            "unconscious"
+          ]
+        },
+        "actionEnds": {
+          "q8stMoNP0ENULsOn": {
+            "by": "other",
+            "verb": "wake"
+          }
+        }
+      },
+      "origins": [
+        "official"
+      ],
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "unconscious"
+            }
+          }
+        }
+      ],
+      "leaves": [
+        {
+          "given": {
+            "moment": "isDamaged"
+          },
+          "expect": {
+            "condition": {
+              "ended": "unconscious"
+            }
+          },
+          "because": "no-key"
+        }
+      ]
+    }
+  },
+  {
+    "key": "wow:monster:crimson-proto-whelp/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "advantage on saves against magic: no drafter key says it (saveAdvantage takes conditions only)",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:doomguard/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "advantage on saves against magic: no drafter key says it (saveAdvantage takes conditions only)",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:edwin-vancleef/trait/evasion",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "a defender's own save-for-half turned to none: no drafter key on the bearer's side",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:fel-imp/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-28",
+    "why": "advantage on saves against magic: no drafter key says it (saveAdvantage takes conditions only)",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:felguard/trait/pack-tactics",
+    "reason": "person",
+    "by": "drafter-w14-29",
+    "why": "core reads pack tactics generically; no fact says an ally stands beside the target",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:felhound/bonus/drink-magic",
+    "reason": "person",
+    "by": "drafter-w14-29",
+    "why": "only a creature it grapples and the barred Magic action have no key; the damage is the item's data",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:felhound/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-29",
+    "why": "core reads magic resistance generically; no drafter word says advantage against magic",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:felhound/trait/smell-magic",
+    "reason": "code",
+    "by": "drafter-w14-29",
+    "why": "advantage against whoever cast magic since its last turn needs state across turns",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:ferra/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-29",
+    "why": "core reads magic resistance generically; no drafter word says advantage against magic",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:furbolg-totemic/bonus/healing-totem",
+    "reason": "code",
+    "by": "drafter-w14-29",
+    "why": "a totem object healing each turn until destroyed or its maker dies needs state and a summon",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:furbolg-totemic/bonus/searing-totem",
+    "reason": "code",
+    "by": "drafter-w14-29",
+    "why": "a totem object attacking each turn until destroyed or its maker dies needs state and a summon",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:gelihast/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-29",
+    "why": "multiattack and its swap of attacks: no drafter key, core handles multiattack",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:ghamoo-ra/legendary/pursue",
+    "reason": "person",
+    "by": "drafter-w14-29",
+    "why": "a move then another item's attack: no key beyond the legendary use",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:gilnid/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-29",
+    "why": "multiattack and its swap of attacks: no drafter key, core handles multiattack",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:green-dragonflight-dragon/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-29",
+    "why": "multiattack and its swap of attacks: no drafter key, core handles multiattack",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:green-dragonflight-dragon/legendary/pounce",
+    "reason": "person",
+    "by": "drafter-w14-29",
+    "why": "a half-speed move then another item's attack: no key beyond the legendary use",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:green-dragonflight-drake/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-29",
+    "why": "multiattack and its swap of attacks: no drafter key, core handles multiattack",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:hadronox/legendary/pierce-armor",
+    "reason": "code",
+    "by": "drafter-w14-29",
+    "why": "a stacking armor penalty tallied hit after hit on another item's attack needs state",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:herald-volazj/action/massive-arm",
+    "reason": "person",
+    "by": "drafter-w14-29",
+    "why": "the item's grapple effect applies on any hit; gating it to Medium or smaller has no key and monster data fixes are barred",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:herald-volazj/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-29",
+    "why": "multiattack and its swap of attacks: no drafter key, core handles multiattack",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:herald-volazj/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-29",
+    "why": "core reads magic resistance generically; no drafter word says advantage against magic",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:high-inquisitor-sally-whitemane/action/holy-staff",
+    "reason": "engine",
+    "by": "drafter-w14-30",
+    "why": "temporary hit points sized from the damage just dealt, given to a picked creature: no key or step says it",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:high-inquisitor-sally-whitemane/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-30",
+    "why": "an attack sequence with one attack swappable for a spell: no drafter key expresses a multiattack",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:houndmaster-loksey/action/handaxe",
+    "reason": "person",
+    "by": "drafter-w14-30",
+    "why": "the bonus damage hinges on a beast standing next to the target, a fact the condition list does not offer",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:houndmaster-loksey/trait/aura-of-loyalty",
+    "reason": "low-confidence",
+    "by": "drafter-w14-30",
+    "why": "the save advantage effect rides an aura on beasts; the turn-start temporary hit points, the bonus damage and the off switch stay manual",
+    "confidence": 0.65,
+    "draft": {
+      "handledIn": "table",
+      "adds": "Beasts near Loksey carry the advantage-on-saves effect while they stay inside his aura.",
+      "entry": {
+        "aura": {
+          "effect": "DXbQojl2JL3t8SvI",
+          "types": [
+            "beast"
+          ],
+          "affects": "any"
+        }
+      },
+      "origins": [
+        "official"
+      ],
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "save",
+              "for": "ally"
+            }
+          }
+        }
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 3
+        }
+      ]
+    }
+  },
+  {
+    "key": "wow:monster:illidan-stormrage/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-30",
+    "why": "an attack sequence with a form-dependent swap: no drafter key expresses a multiattack",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:illidan-stormrage/bonus/demon-form",
+    "reason": "person",
+    "by": "drafter-w14-30",
+    "why": "a change of form with a fixed heal and unlocked options: form changes have no drafter key and monster data fixes are barred",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:illidan-stormrage/legendary/strike",
+    "reason": "person",
+    "by": "drafter-w14-30",
+    "why": "a move followed by a choice of attack on a legendary action: no key chains movement and an attack",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:illidan-stormrage/trait/agile-movement",
+    "reason": "engine",
+    "by": "drafter-w14-30",
+    "why": "disadvantage on opportunity attacks aimed at the bearer: no key imposes it",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:illidan-stormrage/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-30",
+    "why": "advantage against spells and magic: saveAdvantage only takes a non-empty list of conditions, so the shape cannot say it",
+    "confidence": 0.7
+  },
+  {
+    "key": "wow:monster:illyanna-ravenoak/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-30",
+    "why": "advantage against spells and magic: saveAdvantage only takes a non-empty list of conditions, so the shape cannot say it",
+    "confidence": 0.7
+  },
+  {
+    "key": "wow:monster:infernal/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-30",
+    "why": "advantage against spells and magic: saveAdvantage only takes a non-empty list of conditions, so the shape cannot say it",
+    "confidence": 0.7
+  },
+  {
+    "key": "wow:monster:jaina-proudmoore/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-30",
+    "why": "three attacks in any mix with one swappable for another action: no drafter key expresses a multiattack",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:jaina-proudmoore/action/shattering-lance",
+    "reason": "person",
+    "by": "drafter-w14-30",
+    "why": "ending another feature's effect on the target and a burst centred on it: no key or step says either",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:jaina-proudmoore/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-30",
+    "why": "advantage against spells and magic: saveAdvantage only takes a non-empty list of conditions, so the shape cannot say it",
+    "confidence": 0.7
+  },
+  {
+    "key": "wow:monster:king-gordok/legendary/berserk-charge",
+    "reason": "person",
+    "by": "drafter-w14-30",
+    "why": "a move then one weapon attack on a legendary action: no key chains movement and an attack",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:krikthir-the-gatewatcher/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-30",
+    "why": "a bite and two claws with one claw swappable: no drafter key expresses a multiattack",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:krikthir-the-gatewatcher/action/sacrifice",
+    "reason": "person",
+    "by": "drafter-w14-30",
+    "why": "killing an ally, then a heal and resistance gated on that ally's challenge rating: no fact or key says it",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:krikthir-the-gatewatcher/legendary/lunge",
+    "reason": "person",
+    "by": "drafter-w14-30",
+    "why": "split movement around a claw attack on a legendary action: no key chains movement and an attack",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:krikthir-the-gatewatcher/trait/pack-tactics",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "advantage when an ally stands next to the target: that fact is excluded from drafter conditions",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:krikthir-the-gatewatcher/trait/undead-fortitude",
+    "reason": "engine",
+    "by": "drafter-w14-31",
+    "why": "a save on dropping to 0 with a DC from the damage, then 1 HP: no engine key does it with a save",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:lady-sarevess/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "advantage on saves versus spells and magic: saveAdvantage takes only condition words for a drafter",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:lich-king-arthas/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "an attack sequence with alternatives or a swap for another use: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:lich-king-arthas/legendary/strike",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "a move up to its speed then one attack: no drafter key for a move before an attack",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:lich-king-arthas/reaction/defile",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "the burst when the curse ends is the main effect: an end-of-effect trigger has no drafter key; the curse hangs on another spell's save",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:lich-king-arthas/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "advantage on saves versus spells and magic: saveAdvantage takes only condition words for a drafter",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:lich-king-arthas/trait/marshal-undead",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "a one-mile aura on chosen undead off while the bearer is incapacitated; its effect carries no changes, and aura has no assertion word",
+    "confidence": 0.75
+  },
+  {
+    "key": "wow:monster:moonkin/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "advantage on saves versus spells and magic: saveAdvantage takes only condition words for a drafter",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:mordent-evenshade/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "advantage on saves versus spells and magic: saveAdvantage takes only condition words for a drafter",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:naga-myrmidon/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "an attack sequence with alternatives or a swap for another use: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:nerubian-crypt-fiend/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "an attack sequence with alternatives or a swap for another use: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:nerubian-crypt-fiend/trait/undead-fortitude",
+    "reason": "engine",
+    "by": "drafter-w14-31",
+    "why": "a save on dropping to 0 with a DC from the damage, then 1 HP: no engine key does it with a save",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:nerubian-warrior/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "an attack sequence with alternatives or a swap for another use: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:nightmare-corrupted-green-dragon/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "an attack sequence with alternatives or a swap for another use: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:nightmare-corrupted-green-dragon/legendary/pounce",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "a move of half its speed then one attack: no drafter key for a move before an attack",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:nightmare-corrupted-green-drake/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "an attack sequence with alternatives or a swap for another use: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:nraqi-faceless-general/action/spell-erasure",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "a counterspell cast plus a ban on recasting that spell next turn: no drafter key for the ban",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:nraqi-faceless-general/legendary/draining-whispers",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "only stunned creatures in the area are targets: no key filters an area's targets by condition; exhaustion is no status word",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:nraqi-faceless-general/legendary/strike",
+    "reason": "person",
+    "by": "drafter-w14-31",
+    "why": "a move up to its speed then one attack: no drafter key for a move before an attack",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:nraqi-faceless-general/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-32",
+    "why": "advantage on saves against spells and magic: saveAdvantage takes only conditions, no drafter value for a magical source",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:nraqi-faceless-one/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-32",
+    "why": "a sequence of attacks with one swappable for another option: no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "wow:monster:nraqi-faceless-one/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-32",
+    "why": "advantage on saves against spells and magic: saveAdvantage takes only conditions, no drafter value for a magical source",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:pit-lord/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-32",
+    "why": "advantage on saves against spells and magic: saveAdvantage takes only conditions, no drafter value for a magical source",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:prince-tortheldrin/trait/fel-metamorphosis",
+    "reason": "person",
+    "by": "drafter-w14-32",
+    "why": "set off by dropping to 0 hit points and changes his form, hit points and resources: no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "wow:monster:prince-tortheldrin/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-32",
+    "why": "advantage on saves against spells and magic: saveAdvantage takes only conditions, no drafter value for a magical source",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:pusillin/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-32",
+    "why": "advantage on saves against spells and magic: saveAdvantage takes only conditions, no drafter value for a magical source",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:pustulant-monstrosity/trait/undead-fortitude",
+    "reason": "person",
+    "by": "drafter-w14-32",
+    "why": "a save when dropped to 0 with a DC from the damage taken: a death trigger no drafter key says",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:ragnaros/legendary/wrath-of-ragnaros",
+    "reason": "person",
+    "by": "drafter-w14-32",
+    "why": "the push goes away from the sphere's centre, not the user, and the reuse limit has no word; the rest is the item's data",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:ragnaros/trait/empowered-burning",
+    "reason": "code",
+    "by": "drafter-w14-32",
+    "why": "replaces the burning damage of creatures his abilities set alight: needs to know who placed the burning, a fact the engine lacks",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:ragnaros/trait/master-of-flames",
+    "reason": "person",
+    "by": "drafter-w14-32",
+    "why": "ignoring fire resistance applies to five other named features, whose ids are not in this item",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:red-dragonflight-dragon/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-32",
+    "why": "a sequence of attacks with one swappable for another option: no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "wow:monster:red-dragonflight-dragon/legendary/pounce",
+    "reason": "person",
+    "by": "drafter-w14-32",
+    "why": "a move then an attack of another feature: a follow-up action with no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "wow:monster:red-dragonflight-dragon/legendary/renewing-flame",
+    "reason": "person",
+    "by": "drafter-w14-32",
+    "why": "ending one condition of the user's choice from a list has no drafter key; the temporary hit points are the item's data",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:red-dragonflight-drake/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-32",
+    "why": "a sequence of attacks with one swappable for another option: no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "wow:monster:scarlet-champion-herod/bonus/heroic-leap",
+    "reason": "person",
+    "by": "drafter-w14-33",
+    "why": "a jump and the user's own advantage on its next attack this turn: no drafter key says either",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:scarlet-champion-herod/trait/bloodied-defiance",
+    "reason": "engine",
+    "by": "drafter-w14-33",
+    "why": "resistances that hold only while the bearer itself is bloodied: no key gates a passive effect on that state",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:seer-ixit/action/web-burst",
+    "reason": "person",
+    "by": "drafter-w14-33",
+    "why": "the restraint lasts until a web object with its own defences is destroyed: no key; the data does the rest",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:shivarra/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-33",
+    "why": "advantage on saves against spells and magic: no drafter key says it (Core treats it generically)",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:sneeds-shredder/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-33",
+    "why": "advantage on saves against spells and magic: no drafter key says it (Core treats it generically)",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:springvales-specter/action/screams-of-the-past",
+    "reason": "person",
+    "by": "drafter-w14-33",
+    "why": "a failed save ends the target's concentration: no drafter step for it; the damage is the data's",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:sylvanas-windrunner/trait/avoidance",
+    "reason": "engine",
+    "by": "drafter-w14-33",
+    "why": "incoming save damage cut to none or half, off while incapacitated: no key reduces damage the bearer receives",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:thrall/legendary/spirit-wolf-strike",
+    "reason": "person",
+    "by": "drafter-w14-33",
+    "why": "advantage on attacks against the target after a failed save, plus a once-per-round limit: no drafter key",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:twilight-lord-kelris/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-33",
+    "why": "multiattack with one attack swappable for a spell: no drafter key for the composition",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:two-headed-ogre-mage/action/multiattack",
+    "reason": "person",
+    "by": "drafter-w14-33",
+    "why": "multiattack with one attack swappable for a spell: no drafter key for the composition",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:two-headed-ogre-mage/trait/regeneration",
+    "reason": "person",
+    "by": "drafter-w14-33",
+    "why": "start-of-turn healing whose amount neither the data nor the text gives; needs a person",
+    "confidence": 0.75
+  },
+  {
+    "key": "wow:monster:two-headed-ogre/action/morningstar",
+    "reason": "person",
+    "by": "drafter-w14-33",
+    "why": "disadvantage on the target's next attack is the main effect and no drafter key applies it",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:undead-steed/bonus/ghostly-stride",
+    "reason": "person",
+    "by": "drafter-w14-33",
+    "why": "moving through creatures and objects and damage for ending inside one: no key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:monster:voidcaller/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-33",
+    "why": "advantage on saves against spells and magic: no drafter key says it (Core treats it generically)",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:voidwalker/trait/magic-resistance",
+    "reason": "person",
+    "by": "drafter-w14-33",
+    "why": "advantage on saves against spells and magic: no drafter key says it (Core treats it generically)",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:monster:voidwalker/trait/threatening-presence",
+    "reason": "person",
+    "by": "drafter-w14-33",
+    "why": "an aura imposing disadvantage on nearby enemies' attacks except against its kind: no effect or key to carry it",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:option:battle-shout",
+    "reason": "code",
+    "by": "drafter-w14-22",
+    "why": "a damage bonus held by allies for their next melee hit only: per-creature state across turns, no drafter key",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:option:blood-rune",
+    "reason": "engine",
+    "by": "drafter-w14-22",
+    "why": "temporary hit points when the wielder drops a foe to 0 needs a moment for reducing a creature to 0, which no word names",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:option:curse-of-corruption",
+    "reason": "person",
+    "by": "drafter-w14-22",
+    "why": "fires only for an enemy carrying a curse from another of the user's spells: that fact takes an identifier, a person's to write",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:option:demoralizing-shout",
+    "reason": "code",
+    "by": "drafter-w14-22",
+    "why": "a damage penalty held by each enemy for its next melee hit against someone else: per-creature state, no drafter key",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:option:expendable-minions",
+    "reason": "engine",
+    "by": "drafter-w14-22",
+    "why": "healing set off by the death of a familiar or summon: no moment names a death",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:option:master-demonologist",
+    "reason": "code",
+    "by": "drafter-w14-22",
+    "why": "commanded fiends share the user's hex damage bonus: a cross-actor rider with no item data and no drafter key",
+    "confidence": 0.75
+  },
+  {
+    "key": "wow:option:pact-of-the-legion",
+    "reason": "code",
+    "by": "drafter-w14-22",
+    "why": "trading one of the user's attacks for a familiar's reaction attack: no drafter key; the summon itself is the item's data",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:option:unholy-rune",
+    "reason": "person",
+    "by": "drafter-w14-22",
+    "why": "the resistance bypass spans other items' damage while wielding, and the heavy-weapon once-per-turn rider has no fact",
+    "confidence": 0.65
+  },
+  {
+    "key": "wow:option:warding-maneuver",
+    "reason": "person",
+    "by": "drafter-w14-22",
+    "why": "an AC bonus of a die for a nearby ally plus resistance if still hit: neither the die, the ally nor resistance has a shape",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:species:draenei/heroic-presence",
+    "reason": "engine",
+    "by": "drafter-w14-23",
+    "why": "granting Heroic Inspiration when a lineage spell is cast has no engine key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:species:earthen/quiet-contemplation",
+    "reason": "engine",
+    "by": "drafter-w14-23",
+    "why": "bonus healing per hit die spent at a short rest: rest healing has no engine key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:species:forsaken/touch-of-the-grave",
+    "reason": "code",
+    "by": "drafter-w14-23",
+    "why": "an optional once-per-rest rider on any damage dealt, spending the use, plus drain healing: no key says it",
+    "confidence": 0.75
+  },
+  {
+    "key": "wow:species:goblin/fury-of-the-small",
+    "reason": "person",
+    "by": "drafter-w14-23",
+    "why": "the main limit is a target bigger than the user, a relative size no fact says; damage type copies the hit",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:species:mechagnome/built-for-success",
+    "reason": "person",
+    "by": "drafter-w14-23",
+    "why": "the d4 sits in no roll part of the utility activity, no fix path adds one, and a post-roll bonus has no assertion",
+    "confidence": 0.7
+  },
+  {
+    "key": "wow:species:pandaren/inner-peace",
+    "reason": "engine",
+    "by": "drafter-w14-23",
+    "why": "bonus healing per hit die spent at a short rest: rest healing has no engine key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:species:pandaren/quaking-palm",
+    "reason": "person",
+    "by": "drafter-w14-23",
+    "why": "no opportunity attacks from one struck creature only, for the rest of the turn: no key targets a single creature",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:species:tauren/highmountain-tauren",
+    "reason": "low-confidence",
+    "by": "drafter-w14-23",
+    "why": "move without provoking; size-limited prone and damage on a failed save; passing through creatures and the per-turn cap stay manual",
+    "confidence": 0.6,
+    "draft": {
+      "handledIn": "table",
+      "adds": "The charge provokes no opportunity attacks; a Medium or smaller creature failing the save takes bludgeoning damage and falls prone.",
+      "entry": {
+        "noOpportunity": "afterUse",
+        "triggers": [
+          {
+            "on": "failedSave",
+            "if": {
+              "target.sizeAtMost": "med"
+            },
+            "do": [
+              {
+                "type": "damage",
+                "formula": "@prof + @abilities.str.mod",
+                "damageType": "bludgeoning"
+              },
+              {
+                "type": "status",
+                "status": "prone"
+              }
+            ]
+          }
+        ]
+      },
+      "origins": [
+        "official"
+      ],
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave",
+            "targetSizeAtMost": "med"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "bludgeoning"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave",
+            "targetSizeAtMost": "med"
+          },
+          "expect": {
+            "condition": {
+              "applied": "prone"
+            }
+          }
+        }
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        },
+        {
+          "unexpressed": "table-ruling",
+          "count": 1
+        },
+        {
+          "unexpressed": "use-limit",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "key": "wow:species:troll/troll-healing",
+    "reason": "engine",
+    "by": "drafter-w14-23",
+    "why": "maximised hit die healing at a short rest: rest healing has no engine key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:species:troll/zandalari-troll",
+    "reason": "engine",
+    "by": "drafter-w14-23",
+    "why": "a natural 1 on a d20 granting Heroic Inspiration at turn end: no moment or key for it",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:species:vulpera/nose-for-trouble",
+    "reason": "code",
+    "by": "drafter-w14-23",
+    "why": "a level-sized cut to the first damage taken after initiative needs state across the combat and a reduction no key has",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:species:worgen/darkflight",
+    "reason": "person",
+    "by": "drafter-w14-23",
+    "why": "a change of form with temporary hit points of twice the proficiency bonus: no drafter key, and no numeric fix fits that formula",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:spell:blistering-scales",
+    "reason": "person",
+    "by": "drafter-w14-19",
+    "why": "the burst on a melee hit belongs to the warded creature's effect, not the caster; a retaliation tied to an effect, a scale tally and the early end have no key",
+    "confidence": 0.75
+  },
+  {
+    "key": "wow:spell:consecration",
+    "reason": "person",
+    "by": "drafter-w14-19",
+    "why": "an emanation must follow the caster only while the spell lasts, but the item has no effect on the caster for whileActive to hang on; terrain for two creature types has no key",
+    "confidence": 0.75
+  },
+  {
+    "key": "wow:spell:consume-soul",
+    "reason": "person",
+    "by": "drafter-w14-19",
+    "why": "save and half damage are the item's data; temporary hit points from half the damage dealt have no key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:spell:curse-of-agony",
+    "reason": "code",
+    "by": "drafter-w14-19",
+    "why": "each repeat save deals damage with a die that grows on every failure: a tally kept across turns",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:spell:demon-spikes",
+    "reason": "person",
+    "by": "drafter-w14-19",
+    "why": "the spike damage on a melee hit must hold only while the spell's effect is on; no declaration is tied to that effect, and the retaliation activity has no damage amount",
+    "confidence": 0.75
+  },
+  {
+    "key": "wow:spell:divine-shield",
+    "reason": "person",
+    "by": "drafter-w14-19",
+    "why": "the immunity is the item's effect; a speed that cannot drop and no forced movement have no key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:spell:emberstorm",
+    "reason": "person",
+    "by": "drafter-w14-19",
+    "why": "the blast is the item's data; the per-turn burning tick at the start of each creature's turn has no effect-carried damage shape",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:spell:emerald-blossom",
+    "reason": "code",
+    "by": "drafter-w14-19",
+    "why": "a bulb pulsing at each caster turn end with a running healing total is state across turns; the pulse also lacks an amount",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:spell:entropic-embrace",
+    "reason": "person",
+    "by": "drafter-w14-19",
+    "why": "automatic concentration saves, an obscured space and a once-a-turn rider on any damage or healing have no drafter key",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:spell:flurry",
+    "reason": "person",
+    "by": "drafter-w14-19",
+    "why": "restraint must follow a critical hit only, and no trigger or fact for a critical hit is admitted",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:spell:freezing-trap",
+    "reason": "person",
+    "by": "drafter-w14-19",
+    "why": "a hidden trap set off by proximity, and restraint that ends when the target is damaged, have no drafter key",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:spell:guided-prayer",
+    "reason": "person",
+    "by": "drafter-w14-19",
+    "why": "advantage on the next attack has no key; the heal also lacks the ability modifier, whose current value the structure does not show",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:spell:mass-polymorph",
+    "reason": "person",
+    "by": "drafter-w14-20",
+    "why": "a change of form with temporary hit points from the new form and an early end: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:spell:metamorphosis",
+    "reason": "person",
+    "by": "drafter-w14-20",
+    "why": "riders on the caster's later melee hits and force damage dice, plus a current hit point bump: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:spell:prayer-of-mending",
+    "reason": "code",
+    "by": "drafter-w14-20",
+    "why": "a ward that heals when its bearer is hurt, then hops to another ally with a heal count: needs state across turns",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:spell:roar-of-ursoc",
+    "reason": "person",
+    "by": "drafter-w14-20",
+    "why": "a free wild shape plus an attack penalty for creatures starting near the caster against others: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:spell:starfall",
+    "reason": "person",
+    "by": "drafter-w14-20",
+    "why": "lingering damage equal to a class level: the replay activity has no damage and no fix can hold that formula",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:spell:time-dilation",
+    "reason": "code",
+    "by": "drafter-w14-20",
+    "why": "a damage reduction followed by a running hit point loss up to a rolled total: needs state across turns",
+    "confidence": 0.85
+  },
+  {
+    "key": "wow:spell:tree-of-life",
+    "reason": "person",
+    "by": "drafter-w14-20",
+    "why": "a form with riders on other spells (extra healing, advantage, DC) and a temp hit point amount the data lacks: no drafter key",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:spell:vampiric-blood",
+    "reason": "engine",
+    "by": "drafter-w14-20",
+    "why": "extra healing each time the bearer regains hit points: the engine has no key for a healing rider",
+    "confidence": 0.8
+  },
+  {
+    "key": "wow:spell:void-eruption",
+    "reason": "person",
+    "by": "drafter-w14-20",
+    "why": "invisible only while in dim light or darkness: no drafter key (the bolt's data cost also reads action, not bonus)",
     "confidence": 0.8
   },
   {
