@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Selector fixtures for DAS · Core (`fixtures/selectors/`): twelve 2024 Player's Handbook spells as the official module
+  and DDB Importer bring them, with the id each role selector must resolve to on each. Ids and data only, no text.
 - Pipeline: inventory reads the three books that exist only as an official Foundry package (Ravenloft: The Horrors
   Within, Arcana Unleashed, World of Warcraft) from the package's own documents, without the 5etools dataset (Ruling R51).
 - Checked against DAS · Core 0.297.1: the engine reads the 1,404 swept entries exactly as 0.296.0 did; no rule changes.
