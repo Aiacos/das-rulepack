@@ -1,7 +1,7 @@
 // Inventory: one registry record per rulebook entry, with the same item as found in each source ("origin").
 import { keyOf, slug, canonical, groupBy } from "./registry.mjs";
 import { cacheText, textFingerprint } from "./text.mjs";
-import { fittingDocTypes, identityOf, matchName, matchOrigin } from "./match.mjs";
+import { fittingDocTypes, identityOf, matchName, matchOrigin, matchOwnDocument } from "./match.mjs";
 import { KIND_TABLE } from "./kinds.mjs";
 import { actorCandidates, baseFeatureName, ddbActorCandidates } from "./monsters.mjs";
 import { itemOf, keepSettled, reprintsOf, bindSources, canonicalIdentifier, embeddedIndex, sharedEmbeddedId } from "./settle.mjs";
@@ -63,8 +63,13 @@ function unwrapped(outcome) {
 const matchFeature = (subject, candidates) => unwrapped(matchOrigin(subject, asFeatureNamed(candidates)));
 
 // `reference` is the official item a ddb-importer item is compared against (its structural differences are recorded).
-function monsterOfficial(entry, actors, reference) {
+function monsterOfficial(entry, actors, reference, allActors) {
   const subject = { name: entry.name, kind: "monster", edition: entry.edition, reference };
+  // A feature read from the package's own actor (module-dataset.mjs) has that embedded item as its official one, by
+  // construction (`allActors`, the official actors, is given for the official origin only).
+  if (entry.docId && allActors) {
+    return unwrapped(matchOwnDocument({ ...subject, docId: entry.docId }, asFeatureNamed(allActors.flatMap((a) => a.items))));
+  }
   const { found, ambiguous } = actors;
   if (!found) return { match: "absent" };
   // A spellcasting block is listed as a trait whatever the activation of the item that casts, so its section is not compared.
@@ -110,7 +115,10 @@ function itemsFor(entry, kind, dumps, monster) {
   const subject = {
     name: entry.name, kind, edition: entry.edition, owner: entry.owner, level: entry.level, rarity: entry.rarity
   };
-  const official = matchOrigin(subject, dumps.official ?? []);
+  // An entry read from a package's own document (module-dataset.mjs) has that document as its official item.
+  const official = entry.docId
+    ? matchOwnDocument({ ...subject, docId: entry.docId }, dumps.official ?? [])
+    : matchOrigin(subject, dumps.official ?? []);
   const reference = official.match === "matched" ? official.item : undefined;
   const ddb = matchOrigin({ ...subject, reference }, dumps["ddb-importer"] ?? []);
   const items = [];
@@ -245,7 +253,7 @@ export function inventory({
   const seen = new Map();
   const produced = new Set();
   const monsters = kind === "monster";
-  const outcomes = monsters ? monsterOutcomes(dataset, (e) => monsterOfficial(e, actorsFor(e.owner))) : [];
+  const outcomes = monsters ? monsterOutcomes(dataset, (e) => monsterOfficial(e, actorsFor(e.owner), undefined, dumps.actors)) : [];
   // DDB Importer is compared against the official item of the feature when that one is matched.
   const referenceOf = (i) => (outcomes[i].match === "matched" ? outcomes[i].item : undefined);
   const ddbOutcomes = monsters
@@ -307,7 +315,7 @@ export function inventory({
     }
 
     const sha256 = entry.text ? cacheText(textDir, entry.text) : null;
-    const text = sha256 ? { sha256, source: "5etools", chars: entry.text.length } : null;
+    const text = sha256 ? { sha256, source: entry.textSource ?? "5etools", chars: entry.text.length } : null;
     let items = itemsFor(entry, kind, dumps, monsters ? { official: outcomes[index], ddb: ddbOutcomes[index] } : undefined);
     let resolutions = [];
     if (existing) {

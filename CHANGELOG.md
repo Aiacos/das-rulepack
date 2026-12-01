@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Pipeline: inventory reads the three books that exist only as an official Foundry package (Ravenloft: The Horrors
+  Within, Arcana Unleashed, World of Warcraft) from the package's own documents, without the 5etools dataset (Ruling R51).
 - Checked against DAS · Core 0.297.1: the engine reads the 1,404 swept entries exactly as 0.296.0 did; no rule changes.
 - New test: the engine's item verdict (on its main after 0.297.1) and the pack's own comparison with the engine's reading
   agree; what the pack registers has no key the verdict calls redundant.
