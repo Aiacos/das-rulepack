@@ -8,6 +8,7 @@ import {
 } from "./registry.mjs";
 import { readEntries } from "./dataset.mjs";
 import { readMonsters } from "./monsters.mjs";
+import { readModuleEntries, readModuleMonsters } from "./module-dataset.mjs";
 import {
   actorSummaries, docIndex, dumpsFor, findDocument, grantIndex, isActorDoc, isActorFile, itemSummary, officialFilesFor, readDump,
   reprintIndex
@@ -121,6 +122,14 @@ function yearOf(code) {
   return books.find((b) => b.code.toUpperCase() === code.toUpperCase())?.year;
 }
 
+// The package of a book that exists only as an official Foundry package (docs/books.json `outsideCatalogue.measured`): its
+// entries are read from the package's own documents (module-dataset.mjs), not from the dataset. Null for any other book.
+function modulePackageOf(code) {
+  const { outsideCatalogue } = JSON.parse(readFileSync(join(ROOT, "docs", "books.json"), "utf8"));
+  const found = (outsideCatalogue?.measured ?? []).find((b) => String(b.code).toUpperCase() === code.toUpperCase());
+  return typeof found?.package === "string" && found.package ? found.package : null;
+}
+
 // Every inventoriable kind of `kind` ("all" or one of them), in the order of INVENTORY_KINDS.
 function kindsOf(kind) {
   if (kind === "all") return [...INVENTORY_KINDS];
@@ -136,20 +145,26 @@ function inventoryCommand(args) {
   if (!code || !kind || rest.length) throw new UsageError("Usage: inventory <BOOK> <kind|all> [--allow-collisions]");
   const book = bookArg(code);
   const kinds = kindsOf(kind);
-  const datasetDir = need("RULEPACK_DATASET");
+  // A book that exists only as a Foundry package is read from the package's documents: no dataset is needed.
+  const packageId = modulePackageOf(book);
+  const datasetDir = packageId ? null : need("RULEPACK_DATASET");
   const dumpsDir = need("RULEPACK_DUMPS");
   const textDir = need("RULEPACK_TEXT");
 
   for (const [name, dir] of [["RULEPACK_DATASET", datasetDir], ["RULEPACK_DUMPS", dumpsDir]]) {
-    if (!existsSync(dir)) throw new UsageError(`${name} points at a folder that does not exist: ${dir}`);
+    if (dir !== null && !existsSync(dir)) throw new UsageError(`${name} points at a folder that does not exist: ${dir}`);
   }
   const year = yearOf(book);
   // The monsters come with the list of their creatures, which the report counts.
-  const bestiary = kinds.includes("monster") ? readMonsters(datasetDir, book, { year }) : null;
-  const readKind = (k) => (k === "monster" ? bestiary.features : readEntries(datasetDir, book, k, { year }));
+  const readCreatures = () => (packageId
+    ? readModuleMonsters(dumpsDir, book, { year, packageId }) : readMonsters(datasetDir, book, { year }));
+  const bestiary = kinds.includes("monster") ? readCreatures() : null;
+  const readKind = (k) => (k === "monster" ? bestiary.features
+    : packageId ? readModuleEntries(dumpsDir, book, k, { year, packageId }) : readEntries(datasetDir, book, k, { year }));
   const datasets = Object.fromEntries(kinds.map((k) => [k, readKind(k)]));
   if (kinds.every((k) => !datasets[k].length)) {
-    throw new UsageError(`The dataset has no ${kind === "all" ? "" : `${kind} `}entries for book ${book}`);
+    const where = packageId ? `package ${packageId}` : "dataset";
+    throw new UsageError(`The ${where} has no ${kind === "all" ? "" : `${kind} `}entries for book ${book}`);
   }
 
   const books = loadRegistry(REGISTRY);
