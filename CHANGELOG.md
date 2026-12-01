@@ -8,6 +8,10 @@
 - Tasha's Cauldron of Everything, Heroes of Faerûn and Adventures in Faerûn read against DAS · Core 0.297.1 (two blind
   readers for every "already covered"): 58 entries need no pack rule (the engine, the item's data, or nothing to
   automate), 385 are recorded with what the text asks beyond the engine. The stale rereads of the 2024 books were read again.
+- Rules drafted for the six books with an official Foundry module that still had open entries (Tasha's, Heroes of
+  Faerûn, Adventures in Faerûn, Forge of the Artificer, Player's Handbook 2024, Monster Manual 2025): 83 drafted, 21
+  shipped after a blind review agreed (134 rules now, the new ones validated by the engine's own checker, not yet played),
+  the others held for a person. 573 more entries are recorded as not sayable with today's rule vocabulary.
 
 ## 0.7.0 — 2026-11-30 (beta)
 

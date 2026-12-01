@@ -11061,6 +11061,13 @@
           "items": {
             "official": "e00b08e414ab0c0c95d1c1b68118d6ba191e0c138aea71cd2a1a360cc1057a9a"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-w13-04",
+          "at": "2026-12-01T09:59:37.020Z",
+          "agrees": true,
+          "rule": "12bbaff5a1dbf9753ef2def27c5d54d5287bcb3f4446714553fa20d062d52dcb",
+          "confidence": 0.8
         }
       },
       "why": "Data lacks it: movement that does not provoke opportunity attacks followed by the Hide action must be applied.",
@@ -11093,7 +11100,7 @@
         ],
         "origin": "Karas Chembryl"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "fraif:monster:karas-chembryl/legendary/harrow",

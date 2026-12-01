@@ -1762,6 +1762,13 @@
           "items": {
             "official": "5e418a92a4522733551b21412e108b5e4100a56d18920dcc4ccc1b79eefb83dd"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-w13-06",
+          "at": "2026-12-01T09:59:39.035Z",
+          "agrees": true,
+          "rule": "3a90522e1bdc899faf34ebcaf0aec3bc924367dc0ce5397a5758e5a0d7738db4",
+          "confidence": 0.8
         }
       },
       "why": "Frightening save has an effect, but 24-hour immunity and the inspiration rider on the source are not in data.",
@@ -1808,7 +1815,7 @@
           }
         ]
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "frhof:feat:dragonscarred",
@@ -2069,6 +2076,13 @@
           "items": {
             "official": "aa619a81a46d6162408ce7517c0ee1b6ea24848e3d93fceed3b885eba2e8e77c"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-w13-06",
+          "at": "2026-12-01T09:59:39.035Z",
+          "agrees": true,
+          "rule": "2bb1117a880889fe154a0df447fa346d1a41b93b74dac29dad822d052db94dea",
+          "confidence": 0.8
         }
       },
       "why": "Disengage terrain rule plus a Wisdom save for disadvantage on saves; effect lasts until next turn and is limited per proficiency; data partly there.",
@@ -2117,7 +2131,7 @@
           }
         ]
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "frhof:feat:genie-magic",
@@ -9720,6 +9734,13 @@
           "items": {
             "official": "39a769e4ce448ab97d4f1d25d22627f1da8a3a6fce912d74e40d2592335be55e"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-w13-05",
+          "at": "2026-12-01T09:59:38.427Z",
+          "agrees": true,
+          "rule": "9024103d0eeaa7b4c04ef75e349e8800a382feecd31cf088bbb9ae3b70af1eae",
+          "confidence": 0.75
         }
       },
       "why": "Chosen resistance type, flight, and an emanation burst at the start of each turn with save, prone; data lacks the recurring start-of-turn trigger and circle option.",
@@ -9784,7 +9805,7 @@
           }
         ]
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "frhof:spell:spellfire-flare",

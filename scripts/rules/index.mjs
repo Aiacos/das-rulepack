@@ -7,6 +7,7 @@
 import * as ai from "./books/ai.mjs";
 import * as efa from "./books/efa.mjs";
 import * as fraif from "./books/fraif.mjs";
+import * as frhof from "./books/frhof.mjs";
 import * as ftd from "./books/ftd.mjs";
 import * as mpmm from "./books/mpmm.mjs";
 import * as phb from "./books/phb.mjs";
@@ -17,7 +18,7 @@ import * as xmm from "./books/xmm.mjs";
 import * as xphb from "./books/xphb.mjs";
 
 /** The book modules, each `{ BOOK, RULES }`. */
-export const BOOKS = Object.freeze([ai, efa, fraif, ftd, mpmm, phb, tce, xdmg, xge, xmm, xphb]);
+export const BOOKS = Object.freeze([ai, efa, fraif, frhof, ftd, mpmm, phb, tce, xdmg, xge, xmm, xphb]);
 
 /** Every rule of the pack, with its book, page, kind and status. @type {readonly import("./book.mjs").Rule[]} */
 export const RULES = Object.freeze(BOOKS.flatMap(module => module.RULES));
@@ -43,10 +44,15 @@ export const TABLE = Object.freeze(Object.fromEntries(RULES.filter(rule => rule.
 export const SOURCES = Object.freeze({
   "3YYshLRIcL7GvBG2": "xmm-graveyard-revenant-suffocate",
   "5LN8JEIko2tgE2WO": "xmm-ettin-morningstar",
+  "7KKFzKVpY8zdlXDx": "fraif-ancient-deep-dragon-spore-salvo",
+  "AlMz4GXpKYXJSgXC": "fraif-sammaster-lich-form-deathly-teleport",
   "DXSZEBm7EZIT7A9Z": "xmm-darkmantle-darkness-aura",
+  "M3leroGml4qttnv0": "fraif-adult-spirit-dragon-unearth-ruins",
   "Ml3peAqEgqgm95nj": "xmm-dracolich-terrifying-presence",
+  "WcutGghv3XelsrRx": "fraif-karas-chembryl-withdraw",
   "cWEx0aUNtgAiphWk": "xmm-warrior-commander-greatsword",
   "ga8EjLxOh3HQeKuj": "xmm-octopus-ink-cloud",
+  "h4PpieYYQErpsC9S": "efa-emerald-claw-commander-flail",
   "lqG4KueiyzdOy01v": "xmm-treant-animate-trees",
   "mmAberrantGround": "xmm-gibbering-mouther-aberrant-ground",
   "mmAdultGoldDrago.mmBanish00000000": "xmm-adult-gold-dragon-banish",
@@ -69,6 +75,8 @@ export const SOURCES = Object.freeze({
   "mmElephant000000.mmTrample0000000": "xmm-elephant-trample",
   "mmFaerieDragonYo.mmEuphoriaBreath": "xmm-faerie-dragon-youth-euphoria-breath",
   "mmGiantApe000000.mmLeap0000000000": "xmm-giant-ape-leap",
+  "mmGiantCrocodile.mmBite0000000000": "xmm-giant-crocodile-bite",
+  "mmGibberingMouth.mmBite0000000000": "xmm-gibbering-mouther-bite",
   "mmGrell000000000.mmAbduct00000000": "xmm-grell-abduct",
   "mmHasten00000000": "xmm-clay-golem-hasten",
   "mmHauntingRevena.mmObjectSlam0000": "xmm-haunting-revenant-object-slam",
@@ -86,6 +94,7 @@ export const SOURCES = Object.freeze({
   "mmNightmare00000": "xmm-incubus-nightmare",
   "mmPhaseSpider000.mmBite0000000000": "xmm-phase-spider-bite",
   "mmPsychicGrayOoz.mmPseudopod00000": "xmm-psychic-gray-ooze-pseudopod",
+  "mmRoper000000000.mmTentacle000000": "xmm-roper-tentacle",
   "mmSacredWeapon00": "xmm-empyrean-sacred-weapon",
   "mmShadowDemon000.mmLightSensitivi": "xmm-shadow-demon-light-sensitivity",
   "mmShadowDragon00.mmLivingShadow00": "xmm-shadow-dragon-living-shadow",
@@ -100,6 +109,11 @@ export const SOURCES = Object.freeze({
   "mmWarCry00000000": "xmm-frost-giant-war-cry",
   "mmWebStrand00000": "xmm-ettercap-web-strand",
   "mmWhirlwind00000": "xmm-air-elemental-whirlwind",
+  "phbmobAberrantSp.phbaoiWhispering": "xphb-aberrant-spirit-whispering-aura-mind-flayer-only",
+  "phbmobConstructS.phbaoiHeatedBody": "xphb-construct-spirit-heated-body-metal-only",
+  "uEkousO3ok15K08A": "fraif-ancient-spirit-dragon-unearth-ruins",
+  "ukpJitjhpfxQc6Yb": "efa-emerald-claw-knight-flail",
+  "weesRRRRRIPhFffD": "fraif-adult-deep-dragon-spore-salvo",
   "yDu5v2Fj4bPhdXgS": "xmm-death-slaad-chaos-blade",
   "yO5Jxg4POQGRLlXI": "xmm-flumph-stench-spray"
 });

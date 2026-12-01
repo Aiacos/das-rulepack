@@ -133,5 +133,153 @@ export const RULES = book(BOOK, [
     "partial": {
       "no-key": 1
     }
+  },
+
+  {
+    "identifier": "fraif-adult-deep-dragon-spore-salvo",
+    "name": "Spore Salvo",
+    "page": 258,
+    "kind": "monster",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Adult Deep Dragon",
+    "adds": "The poisoning lasts at most one minute; repeat saves come from the engine.",
+    "entry": {
+      "effectDurations": {
+        "BSdnwX8vHzIVwzPX": {
+          "seconds": 60
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ],
+    "partial": {
+      "use-limit": 1
+    }
+  },
+
+  {
+    "identifier": "fraif-adult-spirit-dragon-unearth-ruins",
+    "name": "Unearth Ruins",
+    "page": 278,
+    "kind": "monster",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Adult Spirit Dragon",
+    "adds": "The ground in the raised area becomes difficult terrain.",
+    "entry": {
+      "difficultTerrain": {
+        "cost": 2
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ],
+    "partial": {
+      "use-limit": 1
+    }
+  },
+
+  {
+    "identifier": "fraif-ancient-deep-dragon-spore-salvo",
+    "name": "Spore Salvo",
+    "page": 259,
+    "kind": "monster",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Ancient Deep Dragon",
+    "adds": "The poisoning lasts at most one minute; repeat saves come from the engine.",
+    "entry": {
+      "effectDurations": {
+        "HRKjaj9BBpqNGfvV": {
+          "seconds": 60
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ],
+    "partial": {
+      "use-limit": 1
+    }
+  },
+
+  {
+    "identifier": "fraif-ancient-spirit-dragon-unearth-ruins",
+    "name": "Unearth Ruins",
+    "page": 279,
+    "kind": "monster",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Ancient Spirit Dragon",
+    "adds": "The ground in the raised area becomes difficult terrain.",
+    "entry": {
+      "difficultTerrain": {
+        "cost": 2
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ],
+    "partial": {
+      "use-limit": 1
+    }
+  },
+
+  {
+    "identifier": "fraif-karas-chembryl-withdraw",
+    "name": "Withdraw",
+    "page": 263,
+    "kind": "monster",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Karas Chembryl",
+    "adds": "Her movement after using this bonus action provokes no opportunity attacks.",
+    "entry": {
+      "noOpportunity": "afterUse"
+    },
+    "partial": {
+      "no-key": 1
+    }
+  },
+
+  {
+    "identifier": "fraif-sammaster-lich-form-deathly-teleport",
+    "name": "Deathly Teleport",
+    "page": 276,
+    "kind": "monster",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Sammaster (Lich Form)",
+    "adds": "Using the action teleports him up to 60 feet to a space he picks.",
+    "entry": {
+      "teleport": {
+        "distance": 60,
+        "units": "ft",
+        "activity": "tGy9vUfJbjJSWl0q"
+      }
+    },
+    "carries": {
+      "from": "deathly-teleport",
+      "keys": [
+        "magical"
+      ]
+    },
+    "partial": {
+      "no-key": 1
+    }
   }
 ]);

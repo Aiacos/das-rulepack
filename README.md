@@ -42,7 +42,7 @@ Install and enable DAS · Core (`dnd5e-combat`) first: the pack only adds rules 
 ## ✨ What it covers
 
 <!-- auto:summary -->
-**113 rules** from **11 rulebooks**: 94 played in a running world, 19 validated by the engine's
+**134 rules** from **12 rulebooks**: 94 played in a running world, 40 validated by the engine's
 validator but not played.
 The full list, book by book — what each rule adds, where it is handled, how far it was checked: **[docs/RULES.md](https://github.com/Aiacos/das-rulepack/blob/master/docs/RULES.md)**.
 <!-- /auto:summary -->
@@ -70,8 +70,8 @@ The counts and their methods are in `docs/books.json`; the "This pack" column is
 
 | | Books | Entries | DAS · Core | This pack | Core + pack | Monsters resolved |
 |---|---:|---:|---:|---:|---|---:|
-| **All rulebooks** | **43** | **8022** | **2465** | **107 (+4)** | `██████░░░░░░░░░░░░░░` 32% | **1232 / 2620** |
-| A. Official Foundry module | 10 | 3754 | 1266 | 93 (+3) | `███████░░░░░░░░░░░░░` 36% | 546 / 841 |
+| **All rulebooks** | **43** | **8022** | **2465** | **128 (+4)** | `██████░░░░░░░░░░░░░░` 32% | **1232 / 2620** |
+| A. Official Foundry module | 10 | 3754 | 1266 | 114 (+3) | `███████░░░░░░░░░░░░░` 37% | 546 / 841 |
 | B. Not on Foundry | 33 | 4268 | 1199 | 14 (+1) | `██████░░░░░░░░░░░░░░` 28% | 686 / 1779 |
 
 Entries are spells, class and subclass features, feats, species traits, options, items and monsters. A monster is one entry, counted under DAS · Core when it is fully resolved (no feature of its stat block left open); the last column repeats that share, which is already in the totals and the bars.
@@ -82,17 +82,17 @@ DAS · Core itself automates the official modules it was written against (see th
 
 | Code | Title | Year | Group | Foundry module | Entries | DAS · Core | This pack | Core + pack | Monsters resolved |
 |---|---|---|---|---|---:|---:|---:|---|---:|
-| TCE | Tasha's Cauldron of Everything | 2020 | supplement | `dnd-tashas-cauldron` | 463 | 59 | 5 | `█░░░░░░░░░` 14% | 5 / 20 |
+| TCE | Tasha's Cauldron of Everything | 2020 | supplement | `dnd-tashas-cauldron` | 463 | 59 | 8 | `█░░░░░░░░░` 14% | 5 / 20 |
 | XDMG | Dungeon Master's Guide (2024) | 2024 | core | `dnd-dungeon-masters-guide` | 586 | 117 | 2 | `██░░░░░░░░` 20% | 1 / 2 |
-| XPHB | Player's Handbook (2024) | 2024 | core | `dnd-players-handbook` | 1119 | 519 | 12 (+3) | `█████░░░░░` 47% | 7 / 15 |
-| EFA | Eberron: Forge of the Artificer | 2025 | setting | `dnd-forge-artificer` | 114 | 15 | 9 | `██░░░░░░░░` 21% | 15 / 27 |
-| FRAIF | Forgotten Realms: Adventures in Faerûn | 2025 | setting | `dnd-adventures-faerun` | 60 | 23 | 4 | `█████░░░░░` 45% | 23 / 42 |
-| FRHOF | Forgotten Realms: Heroes of Faerûn | 2025 | setting | `dnd-heroes-faerun` | 133 | 0 | 0 | `░░░░░░░░░░` 0% | — |
-| XMM | Monster Manual (2025) | 2025 | core | `dnd-monster-manual` | 504 | 369 | 61 | `█████████░` 85% | 369 / 503 |
+| XPHB | Player's Handbook (2024) | 2024 | core | `dnd-players-handbook` | 1119 | 519 | 15 (+3) | `█████░░░░░` 48% | 7 / 15 |
+| EFA | Eberron: Forge of the Artificer | 2025 | setting | `dnd-forge-artificer` | 114 | 15 | 11 | `██░░░░░░░░` 23% | 15 / 27 |
+| FRAIF | Forgotten Realms: Adventures in Faerûn | 2025 | setting | `dnd-adventures-faerun` | 60 | 23 | 10 | `██████░░░░` 55% | 23 / 42 |
+| FRHOF | Forgotten Realms: Heroes of Faerûn | 2025 | setting | `dnd-heroes-faerun` | 133 | 0 | 4 | `░░░░░░░░░░` 3% | — |
+| XMM | Monster Manual (2025) | 2025 | core | `dnd-monster-manual` | 504 | 369 | 64 | `█████████░` 86% | 369 / 503 |
 | AU | Arcana Unleashed | 2026 | — | `dnd-arcana-unleashed` | 238 | 20 | 0 | `█░░░░░░░░░` 8% | 20 / 38 |
 | RHW | Ravenloft: The Horrors Within | 2026 | — | `dnd-ravenloft-horrors-within` | 132 | 71 | 0 | `█████░░░░░` 54% | 37 / 69 |
 | WOW | Dungeons & Dragons: World of Warcraft | 2026 | — | `dnd-world-warcraft` | 405 | 73 | 0 | `██░░░░░░░░` 18% | 69 / 125 |
-| **Total** | 10 books |  |  |  | **3754** | **1266** | **93 (+3)** | `████░░░░░░` 36% | **546 / 841** |
+| **Total** | 10 books |  |  |  | **3754** | **1266** | **114 (+3)** | `████░░░░░░` 37% | **546 / 841** |
 
 Not in the rulebook catalogue, measured from the module itself and counted like any other book: Ravenloft: The Horrors Within (RHW; version 2.0.0, the module's own compendia, read from the test world, 2026-11-20); Arcana Unleashed (AU; version 1.0.2, the module's own compendia, read from the files of the installed package, 2026-11-20); Dungeons & Dragons: World of Warcraft (WOW; version 1.1.0, the module's own compendia, read from the files of the installed package, 2026-11-20).
 
@@ -150,8 +150,8 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
-| Spells | 21 | 10 | 5 | `███████░░░` 71% |
-| Class and subclass features | 276 | 30 | 0 | `█░░░░░░░░░` 11% |
+| Spells | 21 | 10 | 6 | `████████░░` 76% |
+| Class and subclass features | 276 | 30 | 2 | `█░░░░░░░░░` 12% |
 | Feats | 15 | 5 | 0 | `███░░░░░░░` 33% |
 | Options (invocations, metamagic, manoeuvres…) | 47 | 8 | 0 | `██░░░░░░░░` 17% |
 | Items | 84 | 1 | 0 | `░░░░░░░░░░` 1% |
@@ -172,22 +172,22 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 </details>
 
 <details>
-<summary><b>XPHB</b> · Player's Handbook (2024) — <code>█████░░░░░</code> 47%</summary>
+<summary><b>XPHB</b> · Player's Handbook (2024) — <code>█████░░░░░</code> 48%</summary>
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
 | Spells | 391 | 265 | 0 | `███████░░░` 68% |
-| Class and subclass features | 456 | 153 | 12 (+3) | `████░░░░░░` 36% |
+| Class and subclass features | 456 | 153 | 13 (+3) | `████░░░░░░` 36% |
 | Feats | 76 | 46 | 0 | `██████░░░░` 61% |
 | Options (invocations, metamagic, manoeuvres…) | 58 | 32 | 0 | `██████░░░░` 55% |
 | Items | 123 | 16 | 0 | `█░░░░░░░░░` 13% |
-| Monsters (fully resolved) | 15 | 7 | 0 | `█████░░░░░` 47% |
+| Monsters (fully resolved) | 15 | 7 | 2 | `██████░░░░` 60% |
 | ↳ their features | 62 | 53 | — | `█████████░` 85% |
 
 </details>
 
 <details>
-<summary><b>EFA</b> · Eberron: Forge of the Artificer — <code>██░░░░░░░░</code> 21%</summary>
+<summary><b>EFA</b> · Eberron: Forge of the Artificer — <code>██░░░░░░░░</code> 23%</summary>
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
@@ -196,41 +196,41 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 | Feats | 28 | 0 | 2 | `█░░░░░░░░░` 7% |
 | Options (invocations, metamagic, manoeuvres…) | 4 | 0 | 0 | `░░░░░░░░░░` 0% |
 | Items | 6 | 0 | 1 | `██░░░░░░░░` 17% |
-| Monsters (fully resolved) | 27 | 15 | 0 | `██████░░░░` 56% |
+| Monsters (fully resolved) | 27 | 15 | 2 | `██████░░░░` 63% |
 | ↳ their features | 118 | 103 | — | `█████████░` 87% |
 
 </details>
 
 <details>
-<summary><b>FRAIF</b> · Forgotten Realms: Adventures in Faerûn — <code>█████░░░░░</code> 45%</summary>
+<summary><b>FRAIF</b> · Forgotten Realms: Adventures in Faerûn — <code>██████░░░░</code> 55%</summary>
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
 | Items | 18 | 0 | 4 | `██░░░░░░░░` 22% |
-| Monsters (fully resolved) | 42 | 23 | 0 | `█████░░░░░` 55% |
+| Monsters (fully resolved) | 42 | 23 | 6 | `███████░░░` 69% |
 | ↳ their features | 259 | 223 | — | `█████████░` 86% |
 
 </details>
 
 <details>
-<summary><b>FRHOF</b> · Forgotten Realms: Heroes of Faerûn — <code>░░░░░░░░░░</code> 0%</summary>
+<summary><b>FRHOF</b> · Forgotten Realms: Heroes of Faerûn — <code>░░░░░░░░░░</code> 3%</summary>
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
-| Spells | 19 | 0 | 0 | `░░░░░░░░░░` 0% |
+| Spells | 19 | 0 | 2 | `█░░░░░░░░░` 11% |
 | Class and subclass features | 56 | 0 | 0 | `░░░░░░░░░░` 0% |
-| Feats | 34 | 0 | 0 | `░░░░░░░░░░` 0% |
+| Feats | 34 | 0 | 2 | `█░░░░░░░░░` 6% |
 | Items | 24 | 0 | 0 | `░░░░░░░░░░` 0% |
 
 </details>
 
 <details>
-<summary><b>XMM</b> · Monster Manual (2025) — <code>█████████░</code> 85%</summary>
+<summary><b>XMM</b> · Monster Manual (2025) — <code>█████████░</code> 86%</summary>
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
 | Items | 1 | 0 | 0 | `░░░░░░░░░░` 0% |
-| Monsters (fully resolved) | 503 | 369 | 61 | `█████████░` 85% |
+| Monsters (fully resolved) | 503 | 369 | 64 | `█████████░` 86% |
 | ↳ their features | 2146 | 1923 | — | `█████████░` 90% |
 
 </details>

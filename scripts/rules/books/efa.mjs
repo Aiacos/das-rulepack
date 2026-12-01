@@ -149,6 +149,46 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "efa-emerald-claw-commander-flail",
+    "name": "Flail",
+    "page": 90,
+    "kind": "monster",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Emerald Claw Commander",
+    "adds": "The hit's marker effect on the target lasts until the start of the user's next turn.",
+    "entry": {
+      "effectEnds": {
+        "5tU8QIJ1KsF9mHgV": "casterTurnStart"
+      }
+    },
+    "partial": {
+      "no-key": 1,
+      "trigger-filter": 1
+    }
+  },
+
+  {
+    "identifier": "efa-emerald-claw-knight-flail",
+    "name": "Flail",
+    "page": 90,
+    "kind": "monster",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Emerald Claw Knight",
+    "adds": "The hit's marker effect on the target lasts until the start of the user's next turn.",
+    "entry": {
+      "effectEnds": {
+        "c8HN3vGkZvO9asBp": "casterTurnStart"
+      }
+    },
+    "partial": {
+      "no-key": 1,
+      "trigger-filter": 1
+    }
+  },
+
+  {
     "identifier": "construct-resilience",
     "name": "Construct Resilience",
     "page": 38,

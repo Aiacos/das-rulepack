@@ -1,5 +1,171 @@
 [
   {
+    "key": "efa:feature:artificer/cartographer/9/ingenious-movement",
+    "reason": "teleport",
+    "by": "reviewer-w13-02",
+    "why": "Reaction teleport of the user or a willing ally; only the self case is expressible.",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w13-27",
+      "rule": "91e5b80d9105355a02d3df6f840efb60fa4246d01c5ed920f3d8bf400b20c0f9",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "teleports": "self"
+          }
+        }
+      ],
+      "implied": [
+        "expect.teleports=self"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "use-time-choice",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "91e5b80d9105355a02d3df6f840efb60fa4246d01c5ed920f3d8bf400b20c0f9",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "teleports": "self"
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "efa:monster:dreaming-dark-mindkiller/action/primal-fear",
+    "reason": "disagreement",
+    "by": "reviewer-w13-03",
+    "why": "Failed save frightens; success halves damage; end of fear already read by engine.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-w13-28",
+      "rule": "1e136f05b4849a4682e187ca956466bb7e429ff517241a18126a621f04d65302",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "actionAndBonus"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "frightened"
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.denies=actionAndBonus;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "1e136f05b4849a4682e187ca956466bb7e429ff517241a18126a621f04d65302",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "frightened"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.denies=actionAndBonus;given.roll=failedSave"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;given.roll=savedSave"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "efa:monster:shadow-marked-agent/bonus/shadow-cloak",
+    "reason": "disagreement",
+    "by": "reviewer-w13-03",
+    "why": "User becomes invisible until its next turn starts; early end on attacking is engine-read.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w13-29",
+      "rule": "5c5539b5906a5873e2d1334699d6a17220e44a93d551136eaa1107b5c81248d5",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=casterTurnStart"
+      ]
+    },
+    "review": {
+      "rule": "5c5539b5906a5873e2d1334699d6a17220e44a93d551136eaa1107b5c81248d5",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "condition": {
+              "applied": "invisible"
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.condition.applied=invisible"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
     "key": "fraif:item:calimemnon-crystal",
     "reason": "dataFixes",
     "by": "reviewer-x002",
@@ -411,6 +577,3158 @@
       "by": "drafter-k002",
       "at": "2026-11-22T22:21:13.211Z",
       "result": "rejected"
+    }
+  },
+  {
+    "key": "fraif:monster:adult-deep-dragon/legendary/spore-salvo",
+    "reason": "effectDurations",
+    "by": "reviewer-w13-04",
+    "why": "Failed save: poison damage and the poisoned condition; the repeat save is already read by the engine.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-w13-20",
+      "rule": "a2c1e053876194f5044b156c569799482f4d7eddeb59a54dfd86f7e48c59b93b",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "poison"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "use-limit",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "a2c1e053876194f5044b156c569799482f4d7eddeb59a54dfd86f7e48c59b93b",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "poison"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:adult-deep-dragon/trait/legendary-resistance",
+    "reason": "rollBonus",
+    "by": "reviewer-w13-04",
+    "why": "Choosing to turn a failed save into a success is optional and limited by uses; no word states a chosen outcome.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-20",
+      "rule": "ed6cfd212527526c4e41081b3913620b3d5b96a9102519bec2259f730cca2240",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "ed6cfd212527526c4e41081b3913620b3d5b96a9102519bec2259f730cca2240",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=autoSuccess;expect.roll.on=save"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:adult-spirit-dragon/action/time-warping-breath",
+    "reason": "effectDurations",
+    "by": "reviewer-w13-04",
+    "why": "Halved speed is not sayable; no-reactions and one-action-only plus the repeat save are already read by the engine.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w13-20",
+      "rule": "8a621b460c0ddcabee0aff9706b47595b997b183b5a0a8c0c517b0c7b630058b",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "reactions"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "actionAndBonus"
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "target-state",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "8a621b460c0ddcabee0aff9706b47595b997b183b5a0a8c0c517b0c7b630058b",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.denies=actionAndBonus;given.roll=failedSave",
+        "expect.denies=reactions;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:adult-spirit-dragon/legendary/unearth-ruins",
+    "reason": "difficultTerrain",
+    "by": "reviewer-w13-04",
+    "why": "Failed save: bludgeoning damage and prone; terrain change and cooldown not sayable.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-w13-20",
+      "rule": "d477404832c951af803638f6c522f733b777afe68d14037caf56ba87fbdd29e4",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "prone"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "use-limit",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "d477404832c951af803638f6c522f733b777afe68d14037caf56ba87fbdd29e4",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "bludgeoning"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "prone"
+            }
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [
+        "expect.damage.fraction=1;expect.damage.type=bludgeoning;given.roll=failedSave"
+      ],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:adult-spirit-dragon/trait/legendary-resistance",
+    "reason": "rollBonus",
+    "by": "reviewer-w13-04",
+    "why": "Choosing to turn a failed save into a success is optional and limited by uses; no word states a chosen outcome.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-20",
+      "rule": "1b83bae69b71df631322c7c59c70e044e0317ff9de155b279720aa4cf926d4c1",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "1b83bae69b71df631322c7c59c70e044e0317ff9de155b279720aa4cf926d4c1",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=autoSuccess;expect.roll.on=save"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:ancient-deep-dragon/legendary/spore-salvo",
+    "reason": "effectDurations",
+    "by": "reviewer-w13-04",
+    "why": "Failed save: poison damage and the poisoned condition; the repeat save is already read by the engine.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-w13-20",
+      "rule": "64539d6f0c27e6bf1b67457d0d92f13e3bcb4b2a0b8a64e9b6a1f2bd73f7d07f",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "poison"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "use-limit",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "64539d6f0c27e6bf1b67457d0d92f13e3bcb4b2a0b8a64e9b6a1f2bd73f7d07f",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "poison"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:ancient-deep-dragon/trait/legendary-resistance",
+    "reason": "rollBonus",
+    "by": "reviewer-w13-04",
+    "why": "Choosing to turn a failed save into a success is optional and limited by uses; no word states a chosen outcome.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-20",
+      "rule": "dc10cada0b5730e52e9cec9d93e89ca34a6d265544ead272939f60368d537681",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "dc10cada0b5730e52e9cec9d93e89ca34a6d265544ead272939f60368d537681",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=autoSuccess;expect.roll.on=save"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:ancient-spirit-dragon/action/time-warping-breath",
+    "reason": "effectDurations",
+    "by": "reviewer-w13-04",
+    "why": "Halved speed is not sayable; no-reactions and one-action-only plus the repeat save are already read by the engine.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w13-20",
+      "rule": "28ebb7614dba852d459539a05f4efe83de28ef68840cc0e605cb0d3f6c38ed17",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "reactions"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "actionAndBonus"
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "target-state",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "28ebb7614dba852d459539a05f4efe83de28ef68840cc0e605cb0d3f6c38ed17",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.denies=actionAndBonus;given.roll=failedSave",
+        "expect.denies=reactions;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:ancient-spirit-dragon/legendary/unearth-ruins",
+    "reason": "difficultTerrain",
+    "by": "reviewer-w13-04",
+    "why": "Failed save: bludgeoning damage and prone; terrain change and cooldown not sayable.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-w13-20",
+      "rule": "122f1cb674555932da6a9f34e6fb8d5adbb67d92edecf2b5a43ba590f60d6b77",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "prone"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "use-limit",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "122f1cb674555932da6a9f34e6fb8d5adbb67d92edecf2b5a43ba590f60d6b77",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "bludgeoning"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "prone"
+            }
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [
+        "expect.damage.fraction=1;expect.damage.type=bludgeoning;given.roll=failedSave"
+      ],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:ancient-spirit-dragon/trait/legendary-resistance",
+    "reason": "rollBonus",
+    "by": "reviewer-w13-04",
+    "why": "Choosing to turn a failed save into a success is optional and limited by uses; no word states a chosen outcome.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-20",
+      "rule": "b8c883e07cb68f89aa518b742b0051ca085c70143bcbdd40b1e7e6ec121e82a5",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "b8c883e07cb68f89aa518b742b0051ca085c70143bcbdd40b1e7e6ec121e82a5",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=autoSuccess;expect.roll.on=save"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:beast-of-malar/trait/legendary-resistance",
+    "reason": "rollBonus",
+    "by": "reviewer-w13-04",
+    "why": "Choosing to turn a failed save into a success is optional and limited by uses; no word states a chosen outcome.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-20",
+      "rule": "ca8b4ac639fc73f23ace2b47aa9268ed290847f5649062a3d4c7fbc16d767350",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "ca8b4ac639fc73f23ace2b47aa9268ed290847f5649062a3d4c7fbc16d767350",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=autoSuccess;expect.roll.on=save"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:biha-babir/trait/legendary-resistance",
+    "reason": "rollBonus",
+    "by": "reviewer-w13-04",
+    "why": "Choosing to turn a failed save into a success is optional and limited by uses; no word states a chosen outcome.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-21",
+      "rule": "168c06de566cadd04615699a9f8d74bc69288d27ef2a5efae93a98790d0e0c7f",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "168c06de566cadd04615699a9f8d74bc69288d27ef2a5efae93a98790d0e0c7f",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=autoSuccess;expect.roll.on=save"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:dead-three-scion/trait/legendary-resistance",
+    "reason": "rollBonus",
+    "by": "reviewer-w13-04",
+    "why": "Choosing to turn a failed save into a success is optional and limited by uses; no word states a chosen outcome.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-21",
+      "rule": "fcbcd6b284294f5c9d98abdf8506b574e9268c87a87fe2babc151deefdb5d149",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "fcbcd6b284294f5c9d98abdf8506b574e9268c87a87fe2babc151deefdb5d149",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=autoSuccess;expect.roll.on=save"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:drow-elite-warrior-of-lolth/action/drow-hand-crossbow",
+    "reason": "actionEnds",
+    "by": "reviewer-w13-04",
+    "why": "Hit deals piercing damage; failed save poisons and knocks out; taking damage ends the unconscious state.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-21",
+      "rule": "2ded61d65ea3f111811f7e29a0eb4b9c6e311c4d22e464b3061eadfe4dcce5bb",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "affects": "target"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "unconscious"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "isDamaged"
+          },
+          "because": "no-key"
+        }
+      ]
+    },
+    "review": {
+      "rule": "2ded61d65ea3f111811f7e29a0eb4b9c6e311c4d22e464b3061eadfe4dcce5bb",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "piercing"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "unconscious"
+            }
+          }
+        },
+        {
+          "given": {
+            "moment": "isDamaged"
+          },
+          "expect": {
+            "condition": {
+              "ended": "unconscious"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.affects=target;given.roll=hit"
+      ],
+      "onlyReview": [
+        "expect.condition.ended=unconscious;given.moment=isDamaged",
+        "expect.damage.fraction=1;expect.damage.type=piercing;given.roll=hit"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:drow-elite-warrior-of-lolth/trait/fey-ancestry",
+    "reason": "saveAdvantage",
+    "by": "reviewer-w13-04",
+    "why": "Advantage only against one condition and a sleep immunity: the vocabulary has no limit for either.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w13-21",
+      "rule": "6192d8326d7c577c845d93d13542e3ee1182a7f6fdaa0a180c5a7ee9562e9bf4",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "6192d8326d7c577c845d93d13542e3ee1182a7f6fdaa0a180c5a7ee9562e9bf4",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=advantage;expect.roll.on=save"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:drow-mage-of-lolth/trait/fey-ancestry",
+    "reason": "saveAdvantage",
+    "by": "reviewer-w13-04",
+    "why": "Advantage only against one condition and a sleep immunity: the vocabulary has no limit for either.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w13-21",
+      "rule": "f05a3654d77d0059a5e9df85ff62c48742c38379ce84fafa23c486844d8c0827",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "f05a3654d77d0059a5e9df85ff62c48742c38379ce84fafa23c486844d8c0827",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=advantage;expect.roll.on=save"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:drow-of-lolth/trait/fey-ancestry",
+    "reason": "saveAdvantage",
+    "by": "reviewer-w13-04",
+    "why": "Advantage only against one condition and a sleep immunity: the vocabulary has no limit for either.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w13-21",
+      "rule": "5396437958d0e94821e780af7a3cc1400715d8e4559619e36baf67e9d9127457",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "5396437958d0e94821e780af7a3cc1400715d8e4559619e36baf67e9d9127457",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=advantage;expect.roll.on=save"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:drow-priestess-of-lolth/trait/fey-ancestry",
+    "reason": "saveAdvantage",
+    "by": "reviewer-w13-04",
+    "why": "Advantage only against one condition and a sleep immunity: the vocabulary has no limit for either.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w13-21",
+      "rule": "e30fe2a1eeb8cd4c0bcf39c9c5aca380d0ffcf5053ba50cc51336a7373945f92",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "e30fe2a1eeb8cd4c0bcf39c9c5aca380d0ffcf5053ba50cc51336a7373945f92",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=advantage;expect.roll.on=save"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:karas-chembryl/trait/legendary-resistance",
+    "reason": "rollBonus",
+    "by": "reviewer-w13-04",
+    "why": "Choosing to turn a failed save into a success is optional and limited by uses; no word states a chosen outcome.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-22",
+      "rule": "0599399fdddf8e460bbf331ebb2ab0bc38ad41cc727c094b056be7990978f478",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "0599399fdddf8e460bbf331ebb2ab0bc38ad41cc727c094b056be7990978f478",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=autoSuccess;expect.roll.on=save;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:sammaster-dracolich-form/trait/legendary-resistance",
+    "reason": "rollBonus",
+    "by": "reviewer-w13-04",
+    "why": "Choosing to turn a failed save into a success is optional and limited by uses; no word states a chosen outcome.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-22",
+      "rule": "d679552cdb79d17006636c715b3867b86440797a6daa8eb093b06e0a2cfb074c",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "d679552cdb79d17006636c715b3867b86440797a6daa8eb093b06e0a2cfb074c",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=autoSuccess;expect.roll.on=save;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:sammaster-lich-form/legendary/deathly-teleport",
+    "reason": "teleport",
+    "by": "reviewer-w13-04",
+    "why": "Self teleport, then necrotic damage to creatures near the space left.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w13-22",
+      "rule": "f345079b97f28979523e5746584c5c1c41d65199b6a8ee88a41a0c90070bfaaa",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "teleports": "self"
+          }
+        }
+      ],
+      "implied": [
+        "expect.teleports=self"
+      ],
+      "leaves": [
+        {
+          "given": {},
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "necrotic"
+            }
+          },
+          "because": "no-key"
+        }
+      ]
+    },
+    "review": {
+      "rule": "f345079b97f28979523e5746584c5c1c41d65199b6a8ee88a41a0c90070bfaaa",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "teleports": "self"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "necrotic"
+            }
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": [],
+      "left": [
+        {
+          "leaves": "expect.damage.fraction=1;expect.damage.type=necrotic",
+          "review": "expect.damage.fraction=1;expect.damage.type=necrotic"
+        }
+      ]
+    }
+  },
+  {
+    "key": "fraif:monster:sammaster-lich-form/trait/legendary-resistance",
+    "reason": "rollBonus",
+    "by": "reviewer-w13-04",
+    "why": "Choosing to turn a failed save into a success is optional and limited by uses; no word states a chosen outcome.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-22",
+      "rule": "655568a092107fa37845151cdc6df69cc740395db7f4ff5ace6944a30ef4c247",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "655568a092107fa37845151cdc6df69cc740395db7f4ff5ace6944a30ef4c247",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=autoSuccess;expect.roll.on=save;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:spore-of-moander/action/consume",
+    "reason": "triggers",
+    "by": "reviewer-w13-04",
+    "why": "Large-or-smaller target failing the save is pulled in and gets grappled, blinded, restrained; start-of-turn acid is engine-read.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-23",
+      "rule": "83b3e6083951926b3760b6df01179423f9cb45f568711e4db27d5bc0a389a562",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave",
+            "targetSizeAtMost": "lg"
+          },
+          "expect": {
+            "move": {
+              "mode": "pull",
+              "distance": 5
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "grappled"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "blinded"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          }
+        },
+        {
+          "given": {
+            "moment": "originTurnStart"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "acid"
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.move.distance=5;expect.move.mode=pull;given.roll=failedSave;given.targetSizeAtMost=lg"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 2
+        },
+        {
+          "unexpressed": "use-limit",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "83b3e6083951926b3760b6df01179423f9cb45f568711e4db27d5bc0a389a562",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave",
+            "targetSizeAtMost": "lg"
+          },
+          "expect": {
+            "move": {
+              "mode": "pull"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave",
+            "targetSizeAtMost": "lg"
+          },
+          "expect": {
+            "condition": {
+              "applied": "grappled"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave",
+            "targetSizeAtMost": "lg"
+          },
+          "expect": {
+            "condition": {
+              "applied": "blinded"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave",
+            "targetSizeAtMost": "lg"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.condition.applied=blinded;given.roll=failedSave",
+        "expect.condition.applied=grappled;given.roll=failedSave",
+        "expect.condition.applied=restrained;given.roll=failedSave",
+        "expect.damage.fraction=1;expect.damage.type=acid;given.moment=originTurnStart"
+      ],
+      "onlyReview": [
+        "expect.condition.applied=blinded;given.roll=failedSave;given.targetSizeAtMost=lg",
+        "expect.condition.applied=grappled;given.roll=failedSave;given.targetSizeAtMost=lg",
+        "expect.condition.applied=restrained;given.roll=failedSave;given.targetSizeAtMost=lg"
+      ],
+      "baseline": [],
+      "detail": [
+        {
+          "draft": "expect.move.distance=5;expect.move.mode=pull;given.roll=failedSave;given.targetSizeAtMost=lg",
+          "review": "expect.move.mode=pull;given.roll=failedSave;given.targetSizeAtMost=lg"
+        }
+      ]
+    }
+  },
+  {
+    "key": "fraif:monster:swanmay/trait/flyby-swan-form-only",
+    "reason": "noOpportunity",
+    "by": "reviewer-w13-04",
+    "why": "Opportunity-attack immunity holds only when flying; the vocabulary cannot state that limit.",
+    "confidence": 0.65,
+    "draft": {
+      "by": "drafter-w13-23",
+      "rule": "c38036e235277402ce2aee30cf597e8ebbface434ee2ffde27b78ccda0a08298",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "c38036e235277402ce2aee30cf597e8ebbface434ee2ffde27b78ccda0a08298",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.denies=opportunityAttacks"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:valindra-shadowmantle/trait/legendary-resistance",
+    "reason": "rollBonus",
+    "by": "reviewer-w13-04",
+    "why": "Choosing to turn a failed save into a success is optional and limited by uses; no word states a chosen outcome.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-23",
+      "rule": "e252b7d56a508a925788af64cc30f7a5047e4b0191b50ead3df6665eec7a7d7b",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "e252b7d56a508a925788af64cc30f7a5047e4b0191b50ead3df6665eec7a7d7b",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=autoSuccess;expect.roll.on=save;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:zhentilar-paladin-of-bane/trait/aura-of-dread",
+    "reason": "aura",
+    "by": "reviewer-w13-04",
+    "why": "Aura lets its bearer choose who it affects; the speed reduction itself is not sayable.",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w13-23",
+      "rule": "9edf4c6410abd5311f1418d9fa6a628338e3b180fa1890a8ceb5d6d3c082edda",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "affects": "enemies"
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "use-time-choice",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "9edf4c6410abd5311f1418d9fa6a628338e3b180fa1890a8ceb5d6d3c082edda",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "affects": "enemies"
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "fraif:monster:zlan/trait/legendary-resistance",
+    "reason": "rollBonus",
+    "by": "reviewer-w13-04",
+    "why": "Choosing to turn a failed save into a success is optional and limited by uses; no word states a chosen outcome.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-23",
+      "rule": "275cb63990bdfc4bd0f29f8373156e1b4ad692d45fe6e798256f43a27e3eb6fb",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "275cb63990bdfc4bd0f29f8373156e1b4ad692d45fe6e798256f43a27e3eb6fb",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=autoSuccess;expect.roll.on=save;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "frhof:feat:spellfire-adept",
+    "reason": "ignoresResistance",
+    "by": "reviewer-w13-06",
+    "why": "Hit Dice added to a damage roll and ignoring resistance have no vocabulary word.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w13-16",
+      "rule": "c3f0ea0a805a7bdb7ae7404119554b12e0889818102e810201b4b7f60f45083c",
+      "assert": [
+        {
+          "given": {
+            "damageType": "radiant"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "radiant"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "c3f0ea0a805a7bdb7ae7404119554b12e0889818102e810201b4b7f60f45083c",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.damage.fraction=1;expect.damage.type=radiant;given.damageType=radiant"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "frhof:feature:bard/moon/14/eventides-splendor",
+    "reason": "disagreement",
+    "by": "reviewer-w13-07",
+    "why": "Recipient gains invisibility until its next turn starts; a reaction teleport is not the user's.",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w13-18",
+      "rule": "27a5b76eed64f1f31ecc6ed8eb9b90369ef496242366671de5162ae4eecc1e76",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "ends": "bearerTurnStart"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=bearerTurnStart"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "27a5b76eed64f1f31ecc6ed8eb9b90369ef496242366671de5162ae4eecc1e76",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "condition": {
+              "applied": "invisible"
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "bearerTurnStart"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.condition.applied=invisible"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "frhof:feature:bard/moon/3/moons-inspiration",
+    "reason": "breaksOn",
+    "by": "reviewer-w13-07",
+    "why": "User turns invisible and teleports until own next turn start; early-end triggers are not expressible.",
+    "confidence": 0.65,
+    "draft": {
+      "by": "drafter-w13-18",
+      "rule": "6b91a5a8a5ceb1420c17bad4ea04f748f994d9dd93790aa6bc3dd31f895cbd93",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "teleports": "self"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "bearerTurnEnd"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=bearerTurnEnd",
+        "expect.ends=casterTurnStart",
+        "expect.teleports=self"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "table-ruling",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "6b91a5a8a5ceb1420c17bad4ea04f748f994d9dd93790aa6bc3dd31f895cbd93",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "condition": {
+              "applied": "invisible"
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "teleports": "self"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=bearerTurnEnd"
+      ],
+      "onlyReview": [
+        "expect.condition.applied=invisible"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "frhof:feature:ranger/winter-walker/15/frozen-haunt",
+    "reason": "emanation",
+    "by": "reviewer-w13-07",
+    "why": "Emanation harms chosen creatures at the bearer's turn start; immunities and form handling are outside the vocabulary.",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w13-18",
+      "rule": "8b651125dc879c884de19309c531c46e88552e5f7cf8c728ed71cb26d44360ee",
+      "assert": [
+        {
+          "given": {
+            "moment": "ownTurnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        }
+      ],
+      "implied": [
+        "expect.affects=enemies;given.moment=ownTurnStart",
+        "expect.subjected=activity;given.moment=ownTurnStart"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 3
+        },
+        {
+          "unexpressed": "table-ruling",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "8b651125dc879c884de19309c531c46e88552e5f7cf8c728ed71cb26d44360ee",
+      "assert": [
+        {
+          "given": {
+            "moment": "ownTurnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.affects=enemies;given.moment=ownTurnStart"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "frhof:feature:rogue/scion-of-the-three/9/strike-fear",
+    "reason": "disagreement",
+    "by": "reviewer-w13-07",
+    "why": "Failed save frightens; user has advantage against a frightened target; repeat save is conditional so left out.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w13-18",
+      "rule": "7b914c7d0ae06c622e285ebcf10da4b5d16a2fa7848008df32e8de81c39ed2cf",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "frightened"
+            }
+          }
+        },
+        {
+          "given": {
+            "moment": "endOfTurn",
+            "roll": "savedSave"
+          },
+          "expect": {
+            "condition": {
+              "ended": "frightened"
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "given": {
+            "targetStatus": "frightened"
+          },
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "attack",
+              "for": "self"
+            }
+          },
+          "because": "no-key"
+        },
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "7b914c7d0ae06c622e285ebcf10da4b5d16a2fa7848008df32e8de81c39ed2cf",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "frightened"
+            }
+          }
+        },
+        {
+          "given": {
+            "targetStatus": "frightened"
+          },
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "attack",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.condition.ended=frightened;given.moment=endOfTurn;given.roll=savedSave",
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": [],
+      "left": [
+        {
+          "leaves": "expect.roll.for=self;expect.roll.mode=advantage;expect.roll.on=attack;given.targetStatus=frightened",
+          "review": "expect.roll.for=self;expect.roll.mode=advantage;expect.roll.on=attack;given.targetStatus=frightened"
+        }
+      ]
+    }
+  },
+  {
+    "key": "frhof:spell:cacophonic-shield",
+    "reason": "selfZone",
+    "by": "reviewer-w13-05",
+    "why": "Emanation save on entry and turn end; deafened until caster's next turn; half on save; ranged attacks against caster at disadvantage.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w13-14",
+      "rule": "8c787202ba96acd190c4135d3afcc70b88236533b4a87663248264cd3bde3cde",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "deafened"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "affects": "enemies"
+          }
+        }
+      ],
+      "implied": [
+        "expect.affects=enemies",
+        "expect.ends=casterTurnStart;given.roll=failedSave",
+        "expect.subjected=activity;given.moment=enter",
+        "expect.subjected=activity;given.moment=turnEnd"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "trigger-filter",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "8c787202ba96acd190c4135d3afcc70b88236533b4a87663248264cd3bde3cde",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "deafened"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "thunder"
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "disadvantage",
+              "on": "attack",
+              "for": "enemy"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.affects=enemies"
+      ],
+      "onlyReview": [
+        "expect.roll.for=enemy;expect.roll.mode=disadvantage;expect.roll.on=attack"
+      ],
+      "baseline": [],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0.5;given.roll=savedSave",
+          "review": "expect.damage.fraction=0.5;expect.damage.type=thunder;given.roll=savedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "frhof:spell:dirge",
+    "reason": "aura",
+    "by": "reviewer-w13-05",
+    "why": "Emanation save on entry and turn end; prone on fail; half on save; no healing inside.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w13-14",
+      "rule": "ce864cc6566a75deb6a1d5e4328655882e012ea255c598ccbb867e9b1bff37f7",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "prone"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "affects": "enemies"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "denies": "healing"
+          }
+        }
+      ],
+      "implied": [
+        "expect.affects=enemies",
+        "expect.denies=healing;given.roll=failedSave",
+        "expect.subjected=activity;given.moment=enter",
+        "expect.subjected=activity;given.moment=turnEnd"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 2
+        }
+      ]
+    },
+    "review": {
+      "rule": "ce864cc6566a75deb6a1d5e4328655882e012ea255c598ccbb867e9b1bff37f7",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "prone"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "necrotic"
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "denies": "healing"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.affects=enemies",
+        "expect.denies=healing;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0.5;given.roll=savedSave",
+          "review": "expect.damage.fraction=0.5;expect.damage.type=necrotic;given.roll=savedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "frhof:spell:doomtide",
+    "reason": "selfZone",
+    "by": "reviewer-w13-05",
+    "why": "Sphere save on entry and turn end; half on save; save penalty lasts to end of target's next turn.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-14",
+      "rule": "d16c8a837eb5877e93ceb727b3d14ae31b8af0c88a45da38665307c576ba3ec9",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=bearerTurnEnd;given.roll=failedSave",
+        "expect.subjected=activity;given.moment=enter",
+        "expect.subjected=activity;given.moment=turnEnd"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 2
+        },
+        {
+          "unexpressed": "out-of-combat",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "d16c8a837eb5877e93ceb727b3d14ae31b8af0c88a45da38665307c576ba3ec9",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "psychic"
+            }
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0.5;given.roll=savedSave",
+          "review": "expect.damage.fraction=0.5;expect.damage.type=psychic;given.roll=savedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "frhof:spell:elminsters-effulgent-spheres",
+    "reason": "disagreement",
+    "by": "reviewer-w13-05",
+    "why": "Blast and absorb each expend one sphere; blast spends it even on a miss.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w13-14",
+      "rule": "3398361599a0e8ed11383e60dc2352805c50c66567925bb2d81ae1bef38216e6",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "chooses": "oneEffect"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        }
+      ],
+      "implied": [
+        "expect.chooses=oneEffect",
+        "expect.ends=casterTurnStart"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        },
+        {
+          "unexpressed": "use-time-choice",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "3398361599a0e8ed11383e60dc2352805c50c66567925bb2d81ae1bef38216e6",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "uses": {
+              "spent": 1
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.chooses=oneEffect",
+        "expect.ends=casterTurnStart"
+      ],
+      "onlyReview": [
+        "expect.uses.spent=1"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "frhof:spell:spellfire-storm",
+    "reason": "selfZone",
+    "by": "reviewer-w13-05",
+    "why": "Cylinder save on entry and turn end; half on save.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-14",
+      "rule": "5d54d0daaed43b08da26465a91d88fd2ec489c054c5126213a912ad830aee987",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "affects": "enemies"
+          }
+        }
+      ],
+      "implied": [
+        "expect.affects=enemies",
+        "expect.subjected=activity;given.moment=enter",
+        "expect.subjected=activity;given.moment=turnEnd"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 2
+        },
+        {
+          "unexpressed": "out-of-combat",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "5d54d0daaed43b08da26465a91d88fd2ec489c054c5126213a912ad830aee987",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "radiant"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.affects=enemies"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0.5;given.roll=savedSave",
+          "review": "expect.damage.fraction=0.5;expect.damage.type=radiant;given.roll=savedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "frhof:spell:sylunes-viper",
+    "reason": "disagreement",
+    "by": "reviewer-w13-05",
+    "why": "Bite hit leaves target poisoned and incapacitated until caster's next turn.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w13-14",
+      "rule": "829e55fe2cb1b41423649255c2fa3ad8e4eabab9b047fc6d0c87acc6f85bd36c",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "condition": {
+              "applied": "incapacitated"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=casterTurnStart",
+        "expect.ends=casterTurnStart;given.roll=hit"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "829e55fe2cb1b41423649255c2fa3ad8e4eabab9b047fc6d0c87acc6f85bd36c",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "condition": {
+              "applied": "incapacitated"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=casterTurnStart"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "frhof:spell:wardaway",
+    "reason": "disagreement",
+    "by": "reviewer-w13-05",
+    "why": "Constructs and undead pass the save; fail slows and limits actions until caster's next turn; half on save.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w13-14",
+      "rule": "98c8198960093f667bb512714fa512d49f8d39601b0cbdae4b6c52d1804e6dbe",
+      "assert": [
+        {
+          "given": {
+            "targetType": "construct"
+          },
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "target"
+            }
+          }
+        },
+        {
+          "given": {
+            "targetType": "undead"
+          },
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "target"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "actionAndBonus"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.denies=actionAndBonus",
+        "expect.denies=actionAndBonus;given.roll=failedSave",
+        "expect.ends=casterTurnStart",
+        "expect.ends=casterTurnStart;given.roll=failedSave",
+        "expect.roll.for=target;expect.roll.mode=autoSuccess;expect.roll.on=save;given.targetType=construct",
+        "expect.roll.for=target;expect.roll.mode=autoSuccess;expect.roll.on=save;given.targetType=undead"
+      ]
+    },
+    "review": {
+      "rule": "98c8198960093f667bb512714fa512d49f8d39601b0cbdae4b6c52d1804e6dbe",
+      "assert": [
+        {
+          "given": {
+            "targetType": "construct"
+          },
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "target"
+            }
+          }
+        },
+        {
+          "given": {
+            "targetType": "undead"
+          },
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "target"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "actionAndBonus"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "force"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.denies=actionAndBonus",
+        "expect.ends=casterTurnStart"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0.5;given.roll=savedSave",
+          "review": "expect.damage.fraction=0.5;expect.damage.type=force;given.roll=savedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "tce:feature:barbarian/beast/10/infectious-fury",
+    "reason": "low-confidence",
+    "by": "reviewer-w13-11",
+    "why": "A saved save ends it with no effect; the chosen failed-save option is not fixed so not stated.",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w13-07",
+      "rule": "b691d1eef859eb3eb1b84ebfd4d1dd1e2be213a03633a4b2415a12dba4f2093d",
+      "assert": [
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.damage.fraction=0;expect.damage.type=psychic;given.roll=savedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "trigger-filter",
+          "count": 1
+        },
+        {
+          "unexpressed": "use-time-choice",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "b691d1eef859eb3eb1b84ebfd4d1dd1e2be213a03633a4b2415a12dba4f2093d",
+      "assert": [
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0;expect.damage.type=psychic;given.roll=savedSave",
+          "review": "expect.damage.fraction=0;given.roll=savedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "tce:feature:cleric/order/2/channel-divinity-orders-demand",
+    "reason": "disagreement",
+    "by": "reviewer-w13-11",
+    "why": "Chosen creatures that fail get charmed, ending at the user's next turn end or on damage.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-08",
+      "rule": "7c333d142ffd39944e4e271887740ed35d99485c1279c4cc7346587c7795b0a9",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "charmed"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=casterTurnEnd;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "isDamaged"
+          },
+          "because": "no-key"
+        },
+        {
+          "unexpressed": "use-time-choice",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "7c333d142ffd39944e4e271887740ed35d99485c1279c4cc7346587c7795b0a9",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "affects": "enemies"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "charmed"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "isDamaged"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.affects=enemies"
+      ],
+      "baseline": [],
+      "detail": [],
+      "left": [
+        {
+          "leaves": "expect.ends=isDamaged;given.roll=failedSave",
+          "review": "expect.ends=isDamaged;given.roll=failedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "tce:feature:druid/wildfire/2/summon-wildfire-spirit",
+    "reason": "dataFixes",
+    "by": "reviewer-w13-11",
+    "why": "Failed save takes fire damage, a success takes none.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-w13-09",
+      "rule": "8752ebab2ee1d316f8d14888b27cc73948ebae5c34804ffd72548cdd5a64512d",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "given": {},
+          "expect": {
+            "uses": {
+              "spent": 1
+            }
+          },
+          "because": "no-key"
+        },
+        {
+          "unexpressed": "no-key",
+          "count": 2
+        },
+        {
+          "unexpressed": "table-ruling",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "8752ebab2ee1d316f8d14888b27cc73948ebae5c34804ffd72548cdd5a64512d",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "tce:feature:fighter/psi-warrior/10/guarded-mind",
+    "reason": "grantsResistances",
+    "by": "reviewer-w13-11",
+    "why": "At turn start while charmed or frightened the user may end that condition.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-09",
+      "rule": "cdec8f71d91e433589eb3fea627cac8b22fd0a4057abcd3aefa117c21a036d42",
+      "assert": [
+        {
+          "given": {
+            "moment": "isDamaged",
+            "damageType": "psychic"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "given": {
+            "moment": "startOfTurn",
+            "selfStatus": "charmed"
+          },
+          "expect": {
+            "condition": {
+              "ended": "charmed"
+            }
+          },
+          "because": "no-key"
+        },
+        {
+          "given": {
+            "moment": "startOfTurn",
+            "selfStatus": "frightened"
+          },
+          "expect": {
+            "condition": {
+              "ended": "frightened"
+            }
+          },
+          "because": "no-key"
+        }
+      ]
+    },
+    "review": {
+      "rule": "cdec8f71d91e433589eb3fea627cac8b22fd0a4057abcd3aefa117c21a036d42",
+      "assert": [
+        {
+          "given": {
+            "moment": "startOfTurn",
+            "selfStatus": "charmed"
+          },
+          "expect": {
+            "condition": {
+              "ended": "charmed"
+            }
+          }
+        },
+        {
+          "given": {
+            "moment": "startOfTurn",
+            "selfStatus": "frightened"
+          },
+          "expect": {
+            "condition": {
+              "ended": "frightened"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.damage.fraction=0.5;given.damageType=psychic;given.moment=isDamaged"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": [],
+      "left": [
+        {
+          "leaves": "expect.condition.ended=charmed;given.moment=startOfTurn;given.selfStatus=charmed",
+          "review": "expect.condition.ended=charmed;given.moment=startOfTurn;given.selfStatus=charmed"
+        },
+        {
+          "leaves": "expect.condition.ended=frightened;given.moment=startOfTurn;given.selfStatus=frightened",
+          "review": "expect.condition.ended=frightened;given.moment=startOfTurn;given.selfStatus=frightened"
+        }
+      ]
+    }
+  },
+  {
+    "key": "tce:item:libram-of-souls-and-flesh",
+    "reason": "breaksOn",
+    "by": "reviewer-w13-10",
+    "why": "Each use spends one charge; the undead semblance and its ending are not expressible",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w13-05",
+      "rule": "0f2627611476218c99c13a2f2421f41ce4177e2d976f1f84a1ff87b653a632d0",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "affects": "self"
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        },
+        {
+          "unexpressed": "out-of-combat",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "0f2627611476218c99c13a2f2421f41ce4177e2d976f1f84a1ff87b653a632d0",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "uses": {
+              "spent": 1
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.affects=self"
+      ],
+      "onlyReview": [
+        "expect.uses.spent=1"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "tce:option:fire-rune",
+    "reason": "disagreement",
+    "by": "reviewer-w13-09",
+    "why": "Invoked on a weapon hit: failed Strength save leaves target restrained; fire damage is dealt whatever the save.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-03",
+      "rule": "912da035c88d3a4753f25c123c423222999cbdf7f3627ef18f2b8b0e90d4791a",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "endOfTurn"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "given": {
+            "moment": "startOfTurn",
+            "targetStatus": "restrained"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          },
+          "because": "ongoing-effect"
+        },
+        {
+          "unexpressed": "trigger-filter",
+          "count": 1
+        },
+        {
+          "unexpressed": "out-of-combat",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "912da035c88d3a4753f25c123c423222999cbdf7f3627ef18f2b8b0e90d4791a",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=endOfTurn;given.roll=failedSave",
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "tce:option:hill-rune",
+    "reason": "saveAdvantage",
+    "by": "reviewer-w13-09",
+    "why": "Only damage resistance and a save advantage limited to one condition; the vocabulary has no word for either.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w13-03",
+      "rule": "fba864d6f600c1c12b24005a7833f4df318a351c20685cf78ede946b499ef307",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "fba864d6f600c1c12b24005a7833f4df318a351c20685cf78ede946b499ef307",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=advantage;expect.roll.on=save"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "tce:option:stone-rune",
+    "reason": "disagreement",
+    "by": "reviewer-w13-09",
+    "why": "Reaction invoke: a failed Wisdom save leaves the creature charmed and incapacitated.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-03",
+      "rule": "81a020aa412b5c0f3c7792bad346f9be46b8fe2f4cac2e7d5e2c2a633bb0f923",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "charmed"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "incapacitated"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "endOfTurn"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "table-ruling",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "81a020aa412b5c0f3c7792bad346f9be46b8fe2f4cac2e7d5e2c2a633bb0f923",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "charmed"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "incapacitated"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=endOfTurn;given.roll=failedSave",
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "tce:spell:tashas-otherworldly-guise",
+    "reason": "dataFixes",
+    "by": "reviewer-w13-08",
+    "why": "Caster picks one of two planes at use; other benefits are passive bonuses the vocabulary cannot state.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-01",
+      "rule": "6438c8aa2ee0fbc973799746da2a7b351e24fafc5eb87bed2178e1a470104b2d",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "chooses": "oneEffect"
+          }
+        }
+      ],
+      "implied": [
+        "expect.chooses=oneEffect"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 2
+        },
+        {
+          "unexpressed": "follow-up-action",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "6438c8aa2ee0fbc973799746da2a7b351e24fafc5eb87bed2178e1a470104b2d",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "chooses": "oneEffect"
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
     }
   },
   {
@@ -1229,6 +4547,93 @@
     }
   },
   {
+    "key": "xmm:monster:arch-hag/action/crackling-wave",
+    "reason": "savedEffects",
+    "by": "reviewer-w13-12",
+    "why": "Failed save full lightning, success half; curse lasts to the hag's next turn end.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w13-40",
+      "rule": "32db29c3cfeccf478e6b5186c547e826036ccc39915ef7d0ed3f2fd7994bb1ba",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "denies": "reactions"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=casterTurnEnd;given.roll=savedSave"
+      ]
+    },
+    "review": {
+      "rule": "32db29c3cfeccf478e6b5186c547e826036ccc39915ef7d0ed3f2fd7994bb1ba",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "lightning"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "lightning"
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.denies=reactions;given.roll=savedSave",
+        "expect.ends=casterTurnEnd;given.roll=failedSave",
+        "expect.ends=casterTurnEnd;given.roll=savedSave"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;expect.damage.type=lightning;given.roll=savedSave",
+        "expect.ends=casterTurnEnd"
+      ],
+      "baseline": [
+        "expect.damage.fraction=1;expect.damage.type=lightning;given.roll=failedSave"
+      ],
+      "detail": []
+    }
+  },
+  {
     "key": "xmm:monster:balor/trait/death-throes",
     "reason": "disagreement",
     "by": "reviewer-q001",
@@ -1532,6 +4937,134 @@
     }
   },
   {
+    "key": "xmm:monster:beholder/action/eye-rays",
+    "reason": "actionEnds",
+    "by": "reviewer-w13-12",
+    "why": "A die picks one ray; per-ray results are not separable by the vocabulary.",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w13-40",
+      "rule": "2c027807f8d1886bd5556227041ebdf7aa5a48bae6a7b171cbb9547cb4c021bd",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "reactions"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "actionAndBonus"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "healing"
+          }
+        }
+      ],
+      "implied": [
+        "expect.denies=actionAndBonus;given.roll=failedSave",
+        "expect.denies=healing;given.roll=failedSave",
+        "expect.denies=reactions;given.roll=failedSave",
+        "expect.ends=bearerTurnEnd;given.roll=failedSave",
+        "expect.ends=casterTurnStart;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "given": {
+            "targetType": "construct"
+          },
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "target"
+            }
+          },
+          "because": "no-key"
+        },
+        {
+          "given": {
+            "targetType": "undead"
+          },
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "target"
+            }
+          },
+          "because": "no-key"
+        },
+        {
+          "unexpressed": "target-size",
+          "count": 1
+        },
+        {
+          "unexpressed": "save-margin",
+          "count": 1
+        },
+        {
+          "unexpressed": "use-time-choice",
+          "count": 1
+        },
+        {
+          "unexpressed": "no-key",
+          "count": 3
+        }
+      ]
+    },
+    "review": {
+      "rule": "2c027807f8d1886bd5556227041ebdf7aa5a48bae6a7b171cbb9547cb4c021bd",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "chooses": "effectByRoll"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.denies=actionAndBonus;given.roll=failedSave",
+        "expect.denies=healing;given.roll=failedSave",
+        "expect.denies=reactions;given.roll=failedSave",
+        "expect.ends=bearerTurnEnd;given.roll=failedSave",
+        "expect.ends=casterTurnStart;given.roll=failedSave"
+      ],
+      "onlyReview": [
+        "expect.chooses=effectByRoll"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
     "key": "xmm:monster:blue-slaad/action/mutating-claw",
     "reason": "onHit",
     "by": "reviewer-x001",
@@ -1601,6 +5134,66 @@
       "onlyReview": [
         "expect.denies=healing;given.roll=failedSave;given.targetType=humanoid"
       ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xmm:monster:brass-dragon-wyrmling/action/sleep-breath",
+    "reason": "actionEnds",
+    "by": "reviewer-w13-12",
+    "why": "Failed save incapacitates; the deeper failure tier is not expressible.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-41",
+      "rule": "4ff1380347f7720fcd47e0c1006324654685bf5896f4a86eb7e4555c3a121775",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "incapacitated"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnEnd"
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "save-margin",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "4ff1380347f7720fcd47e0c1006324654685bf5896f4a86eb7e4555c3a121775",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "incapacitated"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=bearerTurnEnd;given.roll=failedSave"
+      ],
+      "onlyReview": [],
       "baseline": [],
       "detail": []
     }
@@ -2163,6 +5756,284 @@
       ],
       "onlyReview": [
         "expect.ends=isDamaged;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xmm:monster:cockatrice-regent/action/petrifying-bite",
+    "reason": "onHit",
+    "by": "reviewer-w13-12",
+    "why": "Bite damages; a failed follow-up save restrains.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w13-41",
+      "rule": "09a0d74ce185765c360c4f83c4db442564524235448cee871567a72c063d473c",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "affects": "target"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "save-margin",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "09a0d74ce185765c360c4f83c4db442564524235448cee871567a72c063d473c",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "piercing"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.affects=target;given.roll=hit"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=piercing;given.roll=hit"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xmm:monster:cockatrice/action/petrifying-bite",
+    "reason": "onHit",
+    "by": "reviewer-w13-12",
+    "why": "Bite damages; a failed follow-up save restrains.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w13-41",
+      "rule": "9f1cce07556f3c8148b9a095eaed1bf9a9ddc9cf4b0e0ec15e3e6f703bc8c74b",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "affects": "target"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "save-margin",
+          "count": 1
+        },
+        {
+          "unexpressed": "out-of-combat",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "9f1cce07556f3c8148b9a095eaed1bf9a9ddc9cf4b0e0ec15e3e6f703bc8c74b",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "piercing"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.affects=target;given.roll=hit"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=piercing;given.roll=hit"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xmm:monster:death-tyrant/action/eye-rays",
+    "reason": "actionEnds",
+    "by": "reviewer-w13-12",
+    "why": "A die picks one ray; per-ray results are not separable by the vocabulary.",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w13-41",
+      "rule": "6779a6bafd0b0d2d06ceea3346bc92d7726544e32913b437f56d67c032e42405",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "reactions"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "actionAndBonus"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "healing"
+          }
+        }
+      ],
+      "implied": [
+        "expect.denies=actionAndBonus;given.roll=failedSave",
+        "expect.denies=healing;given.roll=failedSave",
+        "expect.denies=reactions;given.roll=failedSave",
+        "expect.ends=bearerTurnEnd;given.roll=failedSave",
+        "expect.ends=casterTurnStart;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "given": {
+            "targetType": "construct"
+          },
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "target"
+            }
+          },
+          "because": "trigger-filter"
+        },
+        {
+          "given": {
+            "targetType": "undead"
+          },
+          "expect": {
+            "roll": {
+              "mode": "autoSuccess",
+              "on": "save",
+              "for": "target"
+            }
+          },
+          "because": "trigger-filter"
+        },
+        {
+          "unexpressed": "target-size",
+          "count": 1
+        },
+        {
+          "unexpressed": "use-time-choice",
+          "count": 1
+        },
+        {
+          "unexpressed": "no-key",
+          "count": 3
+        },
+        {
+          "unexpressed": "out-of-combat",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "6779a6bafd0b0d2d06ceea3346bc92d7726544e32913b437f56d67c032e42405",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "chooses": "effectByRoll"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.denies=actionAndBonus;given.roll=failedSave",
+        "expect.denies=healing;given.roll=failedSave",
+        "expect.denies=reactions;given.roll=failedSave",
+        "expect.ends=bearerTurnEnd;given.roll=failedSave",
+        "expect.ends=casterTurnStart;given.roll=failedSave"
+      ],
+      "onlyReview": [
+        "expect.chooses=effectByRoll"
       ],
       "baseline": [],
       "detail": []
@@ -3087,6 +6958,152 @@
     }
   },
   {
+    "key": "xmm:monster:giant-crocodile/action/bite",
+    "reason": "actionEnds",
+    "by": "reviewer-w13-12",
+    "why": "Large or smaller hit target is grappled and restrained.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-42",
+      "rule": "99044e58c7118651a74893260d31ecdde57fb9f3b16d528ebca779657b28c87f",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit",
+            "targetSizeAtMost": "lg"
+          },
+          "expect": {
+            "condition": {
+              "applied": "grappled"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "hit",
+            "targetSizeAtMost": "lg"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.condition.applied=grappled;given.roll=hit;given.targetSizeAtMost=lg",
+        "expect.condition.applied=restrained;given.roll=hit;given.targetSizeAtMost=lg"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "target-state",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "99044e58c7118651a74893260d31ecdde57fb9f3b16d528ebca779657b28c87f",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit",
+            "targetSizeAtMost": "lg"
+          },
+          "expect": {
+            "condition": {
+              "applied": "grappled"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "hit",
+            "targetSizeAtMost": "lg"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xmm:monster:giant-squid/action/tentacle",
+    "reason": "actionEnds",
+    "by": "reviewer-w13-12",
+    "why": "Huge or smaller hit target is grappled; the pull is already read.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w13-42",
+      "rule": "968fede48c4ae35fce2982f715afb327d3b811d99df2429aa90d0581a8abd0df",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit",
+            "targetSizeAtMost": "huge"
+          },
+          "expect": {
+            "condition": {
+              "applied": "grappled"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "hit",
+            "targetSizeAtMost": "huge"
+          },
+          "expect": {
+            "move": {
+              "mode": "pull",
+              "distance": 10
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.condition.applied=grappled;given.roll=hit;given.targetSizeAtMost=huge",
+        "expect.move.distance=10;expect.move.mode=pull;given.roll=hit;given.targetSizeAtMost=huge"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "968fede48c4ae35fce2982f715afb327d3b811d99df2429aa90d0581a8abd0df",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit",
+            "targetSizeAtMost": "huge"
+          },
+          "expect": {
+            "condition": {
+              "applied": "grappled"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.move.distance=10;expect.move.mode=pull;given.roll=hit;given.targetSizeAtMost=huge"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
     "key": "xmm:monster:githyanki-dracomancer/action/draconic-strike",
     "reason": "disagreement",
     "by": "reviewer-r001",
@@ -3750,6 +7767,78 @@
     }
   },
   {
+    "key": "xmm:monster:hezrou/trait/stench",
+    "reason": "disagreement",
+    "by": "reviewer-w13-12",
+    "why": "Creature starting its turn in the emanation saves or is poisoned.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-w13-43",
+      "rule": "73326760d9ed5b8a58e53a4adf9600da722e44df33750254615279cb45310dd7",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnStart"
+          }
+        }
+      ],
+      "implied": [
+        "expect.subjected=activity;given.moment=turnStart"
+      ]
+    },
+    "review": {
+      "rule": "73326760d9ed5b8a58e53a4adf9600da722e44df33750254615279cb45310dd7",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=bearerTurnStart;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
     "key": "xmm:monster:hydra/trait/reactive-heads",
     "reason": "unexpressed",
     "by": "reviewer-x001",
@@ -4330,6 +8419,82 @@
       "result": "compared",
       "agreesFirst": false,
       "agreesSecond": false
+    }
+  },
+  {
+    "key": "xmm:monster:pit-fiend/action/bite",
+    "reason": "effectDurations",
+    "by": "reviewer-w13-12",
+    "why": "Bite damages; failed save poisons and blocks healing.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-44",
+      "rule": "7fe26f09ff66068cfea0fb7c93857af4e2468808453e35d1505cf9a16e4d0f47",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "affects": "target"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "7fe26f09ff66068cfea0fb7c93857af4e2468808453e35d1505cf9a16e4d0f47",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "piercing"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "healing"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.affects=target;given.roll=hit"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=piercing;given.roll=hit",
+        "expect.denies=healing;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": []
     }
   },
   {
@@ -4940,6 +9105,84 @@
         "expect.ends=casterTurnStart;given.origin=official"
       ],
       "onlyReview": []
+    }
+  },
+  {
+    "key": "xmm:monster:spectator/action/eye-rays",
+    "reason": "disagreement",
+    "by": "reviewer-w13-12",
+    "why": "A die picks one ray; per-ray results are not separable by the vocabulary.",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w13-45",
+      "rule": "c4a851c3faf45e7c2358c716d16cb602d5c869bf6e4bb6abf2279c5bafadc78e",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "reactions"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave",
+            "damageType": "psychic"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.damage.fraction=0;expect.damage.type=psychic;given.roll=savedSave",
+        "expect.denies=reactions;given.roll=failedSave",
+        "expect.ends=bearerTurnEnd;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 3
+        },
+        {
+          "unexpressed": "use-limit",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "c4a851c3faf45e7c2358c716d16cb602d5c869bf6e4bb6abf2279c5bafadc78e",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "chooses": "effectByRoll"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.damage.fraction=0;expect.damage.type=psychic;given.roll=savedSave",
+        "expect.damage.fraction=0;given.damageType=psychic;given.roll=savedSave",
+        "expect.denies=reactions;given.roll=failedSave",
+        "expect.ends=bearerTurnEnd;given.roll=failedSave"
+      ],
+      "onlyReview": [
+        "expect.chooses=effectByRoll"
+      ],
+      "baseline": [],
+      "detail": []
     }
   },
   {
@@ -5760,6 +10003,218 @@
         "expect.ends=bearerTurnEnd;given.roll=failedSave"
       ],
       "onlyReview": []
+    }
+  },
+  {
+    "key": "xphb:monster:aberrant-spirit/trait/whispering-aura-mind-flayer-only",
+    "reason": "emanation",
+    "by": "reviewer-w13-14",
+    "why": "Start of the spirit's turn zone; failed save deals psychic damage",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w13-37",
+      "rule": "890ef1be75d6aa8845f3e281e0f5e0949622de727ee8069354dd78d24536c72c",
+      "assert": [
+        {
+          "given": {
+            "moment": "ownTurnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "psychic"
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.subjected=activity;given.moment=ownTurnStart"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "trigger-filter",
+          "count": 1
+        },
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "890ef1be75d6aa8845f3e281e0f5e0949622de727ee8069354dd78d24536c72c",
+      "assert": [
+        {
+          "given": {
+            "moment": "ownTurnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "psychic"
+            }
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xphb:monster:construct-spirit/trait/stony-lethargy-stone-only",
+    "reason": "emanation",
+    "by": "reviewer-w13-14",
+    "why": "Creature starting its turn near the spirit is subjected; slow not expressible",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-w13-37",
+      "rule": "09d553d140a6d394550f690b18cfc83425dbffe329c03320ae17c65675b4437c",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnStart"
+          }
+        }
+      ],
+      "implied": [
+        "expect.affects=enemies;given.moment=turnStart",
+        "expect.subjected=activity;given.moment=turnStart"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "trigger-filter",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "09d553d140a6d394550f690b18cfc83425dbffe329c03320ae17c65675b4437c",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.affects=enemies;given.moment=turnStart",
+        "expect.ends=bearerTurnStart;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xphb:monster:undead-spirit/trait/festering-aura-putrid-only",
+    "reason": "emanation",
+    "by": "reviewer-w13-14",
+    "why": "Creature starting its turn in the emanation is subjected; failure poisons",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-w13-38",
+      "rule": "345576138ae3c1c66b3f697190e9dfa30fa496ef4c92e9dd327a2f05f3c40c13",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnStart"
+          }
+        }
+      ],
+      "implied": [
+        "expect.subjected=activity;given.moment=turnStart"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "345576138ae3c1c66b3f697190e9dfa30fa496ef4c92e9dd327a2f05f3c40c13",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=bearerTurnStart;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
     }
   },
   {

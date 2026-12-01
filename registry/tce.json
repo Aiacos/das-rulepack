@@ -7087,6 +7087,13 @@
           "items": {
             "official": "21fd7cff9705535540cdda0966cae63b69a05f02f15fab36def580e3c0a68271"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-w13-11",
+          "at": "2026-12-01T09:59:43.590Z",
+          "agrees": true,
+          "rule": "ffad0427eb8a3d97d0bcb6c5accf8c7b350d2c3975973d3e2f1aef2ec4e8a9a2",
+          "confidence": 0.7
         }
       },
       "why": "Move without opportunity attacks and heal creatures passed once each; heal activity exists but not the per-creature limit.",
@@ -7116,7 +7123,7 @@
         ],
         "origin": "Peace 2"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "tce:feature:cleric/peace/3/channel-divinity-balm-of-peace",

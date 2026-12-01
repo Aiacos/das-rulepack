@@ -25,23 +25,23 @@ Published as an official Foundry VTT module (`dnd-tashas-cauldron`).
 | Lightning Lure | Spell | p.107 | On a failed save the target is pulled up to 10 ft toward the caster. The imported item's target (a "0-foot emanation" that never contains anyone) is corrected to one creature. Not checked on official (the rule predates it). | table | Played |
 | Tasha's Mind Whip | Spell | p.115 | No reactions until the end of the target's next turn; on that turn, an action or a bonus action, not both. Not checked on official (the rule predates it). | table | Played |
 | Tasha's Caustic Brew | Spell | p.115 | No damage on the cast; 2d4 acid at the start of each of the target's turns; an action ends it. Not checked on official (the rule predates it). | table | Played |
+| Channel Divinity: Balm of Peace (Peace 2) | Feature | p.32 | The cleric's move with this action provokes no opportunity attacks. Partial: 1 expectation left to the table (table-ruling 1). | table, partial | Validated |
+| Summon Wildfire Spirit (Wildfire 2) | Feature | p.39 | The blast around the arriving spirit deals fire damage on a failed Dexterity save. Partial: 4 expectations left to the table (no-key 3, table-ruling 1). | table, partial | Validated |
+| Tasha's Otherworldly Guise | Spell | p.116 | At casting the caster picks Upper or Lower Planes and gets only that set of benefits; the Lower set no longer applies passively. Not covered on ddb-importer: its plane effects are enchantments renaming its own cast activity, not the benefits; the data fix is official only. Partial: 3 expectations left to the table (follow-up-action 1, no-key 2). | table, partial | Validated |
 
 Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
 
 | Held rule | Kind | Page | Status |
 |---|---|---|---|
-| Infectious Fury (Beast 10) | Feature | p.24 | Held: not reviewed yet |
-| Channel Divinity: Order's Demand (Order 2) | Feature | p.31 | Held: not reviewed yet |
-| Channel Divinity: Balm of Peace (Peace 2) | Feature | p.32 | Held: not reviewed yet |
-| Summon Wildfire Spirit (Wildfire 2) | Feature | p.39 | Held: not reviewed yet |
-| Guarded Mind (Psi Warrior 10) | Feature | p.42 | Held: not reviewed yet |
+| Infectious Fury (Beast 10) | Feature | p.24 | Held: reviewer unsure |
+| Channel Divinity: Order's Demand (Order 2) | Feature | p.31 | Held: review disagrees |
+| Guarded Mind (Psi Warrior 10) | Feature | p.42 | Held: review disagrees |
 | Swarming Dispersal (Swarmkeeper 15) | Feature | p.59 | Held: not reviewed yet |
 | Atlas of Endless Horizons | Item | p.120 | Held: not reviewed yet |
-| Libram of Souls and Flesh | Item | p.129 | Held: not reviewed yet |
-| Fire Rune | Option | p.44 | Held: not reviewed yet |
-| Hill Rune | Option | p.45 | Held: not reviewed yet |
-| Stone Rune | Option | p.45 | Held: not reviewed yet |
-| Tasha's Otherworldly Guise | Spell | p.116 | Held: not reviewed yet |
+| Libram of Souls and Flesh | Item | p.129 | Held: review disagrees |
+| Fire Rune | Option | p.44 | Held: review disagrees |
+| Hill Rune | Option | p.45 | Held: reviewer could not express it |
+| Stone Rune | Option | p.45 | Held: review disagrees |
 
 ### XDMG · Dungeon Master's Guide (2024)
 
@@ -73,6 +73,7 @@ Published as an official Foundry VTT module (`dnd-players-handbook`).
 | Radiance of the Dawn (Light 3) | Feature | p.74 | The flash dispels the magical darkness its area covers. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The flash is written as a dim light on its zone, lasting as long as the zone; whom the cleric chooses stays with the player; save and damage are the item's own. | table | Played |
 | Arcane Charge (Eldritch Knight 15) | Feature | p.98 | Using the feature lets the fighter pick a destination at once and teleports them there, up to 30 feet away. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The link with Action Surge is the player's: the feature is used by hand when the surge is. | table | Played |
 | Bulwark of Force (Psi Warrior 15) | Feature | p.99 | The cover the feature gives ends at once when the psi warrior who gave it becomes Incapacitated. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Restoring the use with a Psionic Energy Die is done by hand with the item's second activity. | table | Played |
+| Psi-Powered Leap (Psi Warrior 7) | Feature | p.99 | The leap's flying speed is removed when the turn it was used in ends. | table | Validated |
 | Hand of Harm (Mercy 3) | Feature | p.104 | On an Unarmed Strike that hits, the monk is offered the extra Necrotic damage for 1 Focus Point, once per turn. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The Poisoned rider a later Mercy feature adds to this strike is applied by hand. | table | Played |
 | Cloak of Shadows (Shadow 17) | Feature | p.105 | The shroud can only be raised in Dim Light or Darkness, and it ends when the monk becomes Incapacitated. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Ending a turn in Bright Light, moving through occupied spaces and the free Flurry of Blows stay with the table. | table | Played |
 | Shadow Step (Shadow 6) | Feature | p.105 | The teleport is only allowed from and to a space in Dim Light or Darkness, up to 60 feet away. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Advantage on the next melee attack this turn is applied by hand. | table | Played |
@@ -80,16 +81,15 @@ Published as an official Foundry VTT module (`dnd-players-handbook`).
 | Glorious Defense (Glory 15) | Feature | p.115 | The paladin is offered this reaction on a hit against itself or a seen creature within 10 feet; the attack loses its Charisma modifier. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The weapon attack on the attacker after a resulting miss is left to the player. | table | Played |
 | Relentless Avenger (Vengeance 7) | Feature | p.117 | An Opportunity Attack of the paladin that hits puts the feature's Speed 0 effect on the creature hit. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The paladin's own move of half their Speed within the same Reaction is made by hand. | table | Played |
 | Thought Shield (Great Old One 10) | Feature | p.163 | The bearer resists Psychic damage, and whoever deals it some takes as much as the bearer took. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Shielding thoughts from telepathy is left to the GM. | table | Played |
+| Whispering Aura (Mind Flayer Only) (Aberrant Spirit) | Monster feature | p.322 | At the start of the spirit's turn, nearby creatures make the psychic save. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Partial: 2 expectations left to the table (no-key 1, trigger-filter 1). | table, partial | Validated |
+| Heated Body (Metal Only) (Construct Spirit) | Monster feature | p.324 | A creature landing a melee hit on the spirit takes its fire damage. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Partial: 1 expectation left to the table (target-state 1). | table, partial | Validated |
 
 Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
 
 | Held rule | Kind | Page | Status |
 |---|---|---|---|
-| Psi-Powered Leap (Psi Warrior 7) | Feature | p.99 | Held: not reviewed yet |
-| Whispering Aura (Mind Flayer Only) (Aberrant Spirit) | Monster feature | p.322 | Held: not reviewed yet |
-| Heated Body (Metal Only) (Construct Spirit) | Monster feature | p.324 | Held: not reviewed yet |
-| Stony Lethargy (Stone Only) (Construct Spirit) | Monster feature | p.324 | Held: not reviewed yet |
-| Festering Aura (Putrid Only) (Undead Spirit) | Monster feature | p.328 | Held: not reviewed yet |
+| Stony Lethargy (Stone Only) (Construct Spirit) | Monster feature | p.324 | Held: review disagrees |
+| Festering Aura (Putrid Only) (Undead Spirit) | Monster feature | p.328 | Held: review disagrees |
 
 ### EFA · Eberron: Forge of the Artificer (2025)
 
@@ -105,6 +105,8 @@ Published as an official Foundry VTT module (`dnd-forge-artificer`).
 | Mapping Magic (Cartographer 3) | Feature | p.21 | The jump takes its bearer to a free space up to 10 feet away, and no farther. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The movement the jump costs, the arrival beside a map holder, the ban at Speed 0 and the free castings of the feature stay with the player and the GM. | table | Played |
 | Guided Precision (Cartographer 5) | Feature | p.21 | Damage taken asks for no Concentration save while Faerie Fire is the only spell the artificer concentrates on. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The Intelligence bonus to one damage roll each turn is added by hand with the item's activity. | table | Played |
 | Boots of the Winding Path | Item | p.112 | Using the boots lets the wearer pick a destination at once and teleports them there, up to 15 feet away. Not covered on ddb-importer: engineered against the official item only (Ruling R43). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: That the wearer stood in the arrival space earlier this turn is the table's to check. | table | Played |
+| Flail (Emerald Claw Commander) | Monster feature | p.90 | The hit's marker effect on the target lasts until the start of the user's next turn. Partial: 2 expectations left to the table (no-key 1, trigger-filter 1). | table, partial | Validated |
+| Flail (Emerald Claw Knight) | Monster feature | p.90 | The hit's marker effect on the target lasts until the start of the user's next turn. Partial: 2 expectations left to the table (no-key 1, trigger-filter 1). | table, partial | Validated |
 | Construct Resilience (Warforged) | Species trait | p.38 | The bearer rolls with Advantage a saving throw against anything that would give the Poisoned condition. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: A save made later only to END the Poisoned condition is rolled with Advantage by hand. | table | Played |
 | Homunculus Servant | Spell | p.21 | The homunculus joins a running combat right after its caster, and casting again removes the earlier one. Not covered on ddb-importer: engineered against the official item only (Ruling R43). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Its Dodge and its moving out of danger when given no command are played by hand. | table | Played |
 
@@ -113,11 +115,9 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Held rule | Kind | Page | Status |
 |---|---|---|---|
 | Mark of Sentinel | Feat | p.41 | Held: not reviewed yet |
-| Ingenious Movement (Cartographer 9) | Feature | p.21 | Held: not reviewed yet |
-| Primal Fear (Dreaming Dark Mindkiller) | Monster feature | p.60 | Held: not reviewed yet |
-| Flail (Emerald Claw Commander) | Monster feature | p.90 | Held: not reviewed yet |
-| Flail (Emerald Claw Knight) | Monster feature | p.90 | Held: not reviewed yet |
-| Shadow Cloak (Shadow-Marked Agent) | Monster feature | p.84 | Held: not reviewed yet |
+| Ingenious Movement (Cartographer 9) | Feature | p.21 | Held: reviewer unsure |
+| Primal Fear (Dreaming Dark Mindkiller) | Monster feature | p.60 | Held: review disagrees |
+| Shadow Cloak (Shadow-Marked Agent) | Monster feature | p.84 | Held: review disagrees |
 
 ### FRAIF · Forgotten Realms: Adventures in Faerûn (2025)
 
@@ -129,6 +129,12 @@ Published as an official Foundry VTT module (`dnd-adventures-faerun`).
 | Deathdance | Item | p.237 | Humanoid targets succeed on the Constitution save automatically. | table | Validated |
 | Orb of Damara | Item | p.246 | Foes beginning their turn near the bearer roll the fear save; frightened lasts until that foe's next turn begins. Not covered on ddb-importer: emanation holds a single activity id; the importer item splits the aura into its own utility and save activities. Partial: 7 expectations left to the table (form-change 1, immunity-after-save 1, no-key 2, out-of-combat 1, table-ruling 1, use-time-choice 1). | table, partial | Validated |
 | Ulcrun | Item | p.237 | A successful save deals no damage at all. Partial: 1 expectation left to the table (no-key 1). | table, partial | Played |
+| Spore Salvo (Adult Deep Dragon) | Monster feature | p.258 | The poisoning lasts at most one minute; repeat saves come from the engine. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Partial: 1 expectation left to the table (use-limit 1). | table, partial | Validated |
+| Unearth Ruins (Adult Spirit Dragon) | Monster feature | p.278 | The ground in the raised area becomes difficult terrain. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Partial: 1 expectation left to the table (use-limit 1). | table, partial | Validated |
+| Spore Salvo (Ancient Deep Dragon) | Monster feature | p.259 | The poisoning lasts at most one minute; repeat saves come from the engine. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Partial: 1 expectation left to the table (use-limit 1). | table, partial | Validated |
+| Unearth Ruins (Ancient Spirit Dragon) | Monster feature | p.279 | The ground in the raised area becomes difficult terrain. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Partial: 1 expectation left to the table (use-limit 1). | table, partial | Validated |
+| Withdraw (Karas Chembryl) | Monster feature | p.263 | Her movement after using this bonus action provokes no opportunity attacks. Partial: 1 expectation left to the table (no-key 1). | table, partial | Validated |
+| Deathly Teleport (Sammaster (Lich Form)) | Monster feature | p.276 | Using the action teleports him up to 60 feet to a space he picks. Partial: 1 expectation left to the table (no-key 1). Carries over 1 engine key (magical). | table, partial | Validated |
 
 Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
 
@@ -136,58 +142,55 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 |---|---|---|---|
 | Crown of Horns | Item | p.243 | Held: review disagrees |
 | Prespra | Item | p.237 | Held: review disagrees |
-| Spore Salvo (Adult Deep Dragon) | Monster feature | p.258 | Held: not reviewed yet |
-| Legendary Resistance (Adult Deep Dragon) | Monster feature | p.258 | Held: not reviewed yet |
-| Time-Warping Breath (Adult Spirit Dragon) | Monster feature | p.278 | Held: not reviewed yet |
-| Unearth Ruins (Adult Spirit Dragon) | Monster feature | p.278 | Held: not reviewed yet |
-| Legendary Resistance (Adult Spirit Dragon) | Monster feature | p.278 | Held: not reviewed yet |
-| Spore Salvo (Ancient Deep Dragon) | Monster feature | p.259 | Held: not reviewed yet |
-| Legendary Resistance (Ancient Deep Dragon) | Monster feature | p.259 | Held: not reviewed yet |
-| Time-Warping Breath (Ancient Spirit Dragon) | Monster feature | p.279 | Held: not reviewed yet |
-| Unearth Ruins (Ancient Spirit Dragon) | Monster feature | p.279 | Held: not reviewed yet |
-| Legendary Resistance (Ancient Spirit Dragon) | Monster feature | p.279 | Held: not reviewed yet |
-| Legendary Resistance (Beast of Malar) | Monster feature | p.251 | Held: not reviewed yet |
-| Legendary Resistance (Biha Babir) | Monster feature | p.253 | Held: not reviewed yet |
-| Legendary Resistance (Dead Three Scion) | Monster feature | p.256 | Held: not reviewed yet |
-| Drow Hand Crossbow (Drow Elite Warrior of Lolth) | Monster feature | p.260 | Held: not reviewed yet |
+| Legendary Resistance (Adult Deep Dragon) | Monster feature | p.258 | Held: reviewer could not express it |
+| Time-Warping Breath (Adult Spirit Dragon) | Monster feature | p.278 | Held: reviewer could not express it |
+| Legendary Resistance (Adult Spirit Dragon) | Monster feature | p.278 | Held: reviewer could not express it |
+| Legendary Resistance (Ancient Deep Dragon) | Monster feature | p.259 | Held: reviewer could not express it |
+| Time-Warping Breath (Ancient Spirit Dragon) | Monster feature | p.279 | Held: reviewer could not express it |
+| Legendary Resistance (Ancient Spirit Dragon) | Monster feature | p.279 | Held: reviewer could not express it |
+| Legendary Resistance (Beast of Malar) | Monster feature | p.251 | Held: reviewer could not express it |
+| Legendary Resistance (Biha Babir) | Monster feature | p.253 | Held: reviewer could not express it |
+| Legendary Resistance (Dead Three Scion) | Monster feature | p.256 | Held: reviewer could not express it |
+| Drow Hand Crossbow (Drow Elite Warrior of Lolth) | Monster feature | p.260 | Held: review disagrees |
 | Fey Ancestry (Drow Elite Warrior of Lolth) | Monster feature | p.260 | Held: the engine already does it |
 | Fey Ancestry (Drow Mage of Lolth) | Monster feature | p.261 | Held: the engine already does it |
 | Fey Ancestry (Drow of Lolth) | Monster feature | p.260 | Held: the engine already does it |
 | Fey Ancestry (Drow Priestess of Lolth) | Monster feature | p.261 | Held: the engine already does it |
-| Withdraw (Karas Chembryl) | Monster feature | p.263 | Held: not reviewed yet |
-| Legendary Resistance (Karas Chembryl) | Monster feature | p.263 | Held: not reviewed yet |
-| Legendary Resistance (Sammaster (Dracolich Form)) | Monster feature | p.275 | Held: not reviewed yet |
-| Deathly Teleport (Sammaster (Lich Form)) | Monster feature | p.276 | Held: not reviewed yet |
-| Legendary Resistance (Sammaster (Lich Form)) | Monster feature | p.276 | Held: not reviewed yet |
+| Legendary Resistance (Karas Chembryl) | Monster feature | p.263 | Held: reviewer could not express it |
+| Legendary Resistance (Sammaster (Dracolich Form)) | Monster feature | p.275 | Held: reviewer could not express it |
+| Legendary Resistance (Sammaster (Lich Form)) | Monster feature | p.276 | Held: reviewer could not express it |
 | Consume (Spore of Moander) | Monster feature | p.280 | Held: its identifier would drop engine behaviour |
-| Flyby (Swan Form Only) (Swanmay) | Monster feature | p.281 | Held: not reviewed yet |
-| Legendary Resistance (Valindra Shadowmantle) | Monster feature | p.283 | Held: not reviewed yet |
-| Aura of Dread (Zhentilar Paladin of Bane) | Monster feature | p.285 | Held: not reviewed yet |
-| Legendary Resistance (Zlan) | Monster feature | p.287 | Held: not reviewed yet |
+| Flyby (Swan Form Only) (Swanmay) | Monster feature | p.281 | Held: reviewer could not express it |
+| Legendary Resistance (Valindra Shadowmantle) | Monster feature | p.283 | Held: reviewer could not express it |
+| Aura of Dread (Zhentilar Paladin of Bane) | Monster feature | p.285 | Held: reviewer unsure |
+| Legendary Resistance (Zlan) | Monster feature | p.287 | Held: reviewer could not express it |
 
 ### FRHOF · Forgotten Realms: Heroes of Faerûn (2025)
 
 Published as an official Foundry VTT module (`dnd-heroes-faerun`).
 
+| Rule | Kind | Page | What the module adds | Handled in | Status |
+|---|---|---|---|---|---|
+| Cult of the Dragon Initiate | Feat | p.37 | The fright from a failed save ends at the close of the user's following turn. Partial: 2 expectations left to the table (immunity-after-save 1, no-key 1). | table, partial | Validated |
+| Fairy Trickster | Feat | p.39 | A flustered target rolls its saves at a disadvantage until the user's following turn is over. Partial: 2 expectations left to the table (no-key 1, table-ruling 1). | table, partial | Validated |
+| Doomtide | Spell | p.144 | Creatures entering the fog or ending a turn in it save again; the save penalty ends after the target's next turn. Not covered on ddb-importer: the area and replay are set on the official activity only. Partial: 3 expectations left to the table (no-key 2, out-of-combat 1). | table, partial | Validated |
+| Songal's Elemental Suffusion | Spell | p.145 | Each of the caster's turns starts with a burst that makes chosen creatures nearby save or be knocked prone. Not covered on ddb-importer: the emanation names one activity id; the official item holds it. Partial: 3 expectations left to the table (no-key 1, use-time-choice 2). | table, partial | Validated |
+
 Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
 
 | Held rule | Kind | Page | Status |
 |---|---|---|---|
-| Cult of the Dragon Initiate | Feat | p.37 | Held: not reviewed yet |
-| Fairy Trickster | Feat | p.39 | Held: not reviewed yet |
-| Spellfire Adept | Feat | p.41 | Held: not reviewed yet |
-| Eventide's Splendor (Moon 14) | Feature | p.17 | Held: not reviewed yet |
-| Moon's Inspiration (Moon 3) | Feature | p.17 | Held: not reviewed yet |
-| Frozen Haunt (Winter Walker 15) | Feature | p.22 | Held: not reviewed yet |
-| Strike Fear (Scion of the Three 9) | Feature | p.23 | Held: not reviewed yet |
-| Cacophonic Shield | Spell | p.143 | Held: not reviewed yet |
-| Dirge | Spell | p.144 | Held: not reviewed yet |
-| Doomtide | Spell | p.144 | Held: not reviewed yet |
-| Elminster's Effulgent Spheres | Spell | p.144 | Held: not reviewed yet |
-| Songal's Elemental Suffusion | Spell | p.145 | Held: not reviewed yet |
-| Spellfire Storm | Spell | p.146 | Held: not reviewed yet |
-| Syluné's Viper | Spell | p.147 | Held: not reviewed yet |
-| Wardaway | Spell | p.147 | Held: not reviewed yet |
+| Spellfire Adept | Feat | p.41 | Held: reviewer could not express it |
+| Eventide's Splendor (Moon 14) | Feature | p.17 | Held: review disagrees |
+| Moon's Inspiration (Moon 3) | Feature | p.17 | Held: review disagrees |
+| Frozen Haunt (Winter Walker 15) | Feature | p.22 | Held: review disagrees |
+| Strike Fear (Scion of the Three 9) | Feature | p.23 | Held: review disagrees |
+| Cacophonic Shield | Spell | p.143 | Held: review disagrees |
+| Dirge | Spell | p.144 | Held: review disagrees |
+| Elminster's Effulgent Spheres | Spell | p.144 | Held: review disagrees |
+| Spellfire Storm | Spell | p.146 | Held: review disagrees |
+| Syluné's Viper | Spell | p.147 | Held: review disagrees |
+| Wardaway | Spell | p.147 | Held: review disagrees |
 
 ### XMM · Monster Manual (2025)
 
@@ -223,6 +226,8 @@ Published as an official Foundry VTT module (`dnd-monster-manual`).
 | Stench Spray (Flumph) | Monster feature | p.122 | The poison from a failed save lasts 1d4 hours. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Partial: 2 expectations left to the table (no-key 1, out-of-combat 1). | table, partial | Validated |
 | War Cry (Frost Giant) | Monster feature | p.124 | The war cry's effect on its recipient ends when the giant's next turn begins. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Partial: 1 expectation left to the table (no-key 1). | table, partial | Validated |
 | Leap (Giant Ape) | Monster feature | p.354 | Once on each of its turns the creature may jump up to 30 feet for 10 feet of movement, whatever its Strength. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The Bonus Action is not spent by the jump itself: the GM uses the feature's activity to spend it. | table | Played |
+| Bite (Giant Crocodile) | Monster feature | p.356 | A hit grapples and restrains a Large or smaller target, which can break free with a check. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Partial: 1 expectation left to the table (target-state 1). Carries over 1 engine key (drain). | table, partial | Validated |
+| Bite (Gibbering Mouther) | Monster feature | p.133 | A hit knocks a Medium or smaller target prone. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Partial: 1 expectation left to the table (death-trigger 1). Carries over 1 engine key (drain). | table, partial | Validated |
 | Aberrant Ground (Gibbering Mouther) | Monster feature | p.133 | The zone the feature lays around the creature is Difficult Terrain. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The GM lays the zone once with the feature's activity; whether the creature itself is slowed inside it is not checked. | table | Played |
 | Hunger of Yeenoghu (Gnoll Demoniac) | Monster feature | p.141 | A creature entering the dark cube or starting its turn there saves again; the cube is difficult terrain. Partial: 2 expectations left to the table (no-key 2). Carries over 1 engine key (magical). | table, partial | Validated |
 | Suffocate (Graveyard Revenant) | Monster feature | p.260 | The held creature can end the grip, and the choking with it, by winning a check as an action. Partial: 2 expectations left to the table (table-ruling 1, target-size 1). | table, partial | Validated |
@@ -244,6 +249,7 @@ Published as an official Foundry VTT module (`dnd-monster-manual`).
 | Bite (Phase Spider) | Monster feature | p.239 | The poison is placed only on a target the bite reduces to 0 hit points, and that target is stable. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Carries over 1 engine key (drain). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Nothing else of the bite is changed: its attack and its damage are played from the item's own data. | table | Played |
 | Telekinetic Thrust (Poltergeist) | Monster feature | p.246 | A failed save also shoves the target 30 feet away from the user. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Carries over 1 engine key (magical). | table | Played |
 | Pseudopod (Psychic Gray Ooze) | Monster feature | p.151 | The effect of the hit gives its Disadvantage on Intelligence saves, and lasts through the ooze's next turn. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Nothing else of the attack is changed. | table | Played |
+| Tentacle (Roper) | Monster feature | p.262 | The grappled target is also poisoned for as long as the grapple holds. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Partial: 3 expectations left to the table (no-key 2, use-limit 1). | table, partial | Validated |
 | Aim (Scout Captain) | Monster feature | p.270 | After aiming, the creature's next attack roll of the turn is rolled with Advantage, once; the aim is lost when its turn ends. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Nothing else of the feature is changed. | table | Played |
 | Light Sensitivity (Shadow Demon) | Monster feature | p.273 | In bright light the creature has Disadvantage on its ability checks. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Its attack rolls in bright light are the engine's own reading of the trait. | table | Played |
 | Living Shadow (Shadow Dragon) | Monster feature | p.275 | The trait's Resistance is in force only while the creature stands in dim light or darkness. Carries over 4 engine keys (drawsOnEnd, effectEnds, gmAlert, onNatural1). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: A light that changes while the token stands still is seen at the token's next move or update. | table | Played |
@@ -273,7 +279,7 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Slowing Breath (Ancient Copper Dragon) | Monster feature | p.80 | Held: the engine already does it |
 | Feral Strike (Animal Lord) | Monster feature | p.15 | Held: the engine already does it |
 | Lordly Presence (Animal Lord) | Monster feature | p.15 | Held: review disagrees |
-| Crackling Wave (Arch-hag) | Monster feature | p.21 | Held: not reviewed yet |
+| Crackling Wave (Arch-hag) | Monster feature | p.21 | Held: review disagrees |
 | Death Throes (Balor) | Monster feature | p.26 | Held: review disagrees |
 | Horrify (Banshee) | Monster feature | p.29 | Held: the engine already does it |
 | Beard (Bearded Devil) | Monster feature | p.33 | Held: the engine already does it |
@@ -282,19 +288,19 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Corrosive Form (Black Pudding) | Monster feature | p.42 | Held: the engine already does it |
 | Mutating Claw (Blue Slaad) | Monster feature | p.285 | Held: review disagrees |
 | Infernal Sting (Bone Devil) | Monster feature | p.52 | Held: the engine already does it |
-| Sleep Breath (Brass Dragon Wyrmling) | Monster feature | p.54 | Held: not reviewed yet |
+| Sleep Breath (Brass Dragon Wyrmling) | Monster feature | p.54 | Held: review disagrees |
 | Smelting Charge (Brazen Gorgon) | Monster feature | p.149 | Held: review disagrees |
 | Flame Aura (Brazen Gorgon) | Monster feature | p.149 | Held: the engine already does it |
 | Deadly Leap (Bulette) | Monster feature | p.63 | Held: the engine already does it |
 | Trampling Charge (Centaur Trooper) | Monster feature | p.67 | Held: the engine already does it |
 | Entangling Trail (Centaur Warden) | Monster feature | p.67 | Held: the engine already does it |
 | Drone (Chasme) | Monster feature | p.69 | Held: changes the engine's reading: a person decides |
-| Petrifying Bite (Cockatrice Regent) | Monster feature | p.75 | Held: not reviewed yet |
-| Petrifying Bite (Cockatrice) | Monster feature | p.75 | Held: not reviewed yet |
+| Petrifying Bite (Cockatrice Regent) | Monster feature | p.75 | Held: review disagrees |
+| Petrifying Bite (Cockatrice) | Monster feature | p.75 | Held: review disagrees |
 | Stomp (Colossus) | Monster feature | p.76 | Held: the engine already does it |
 | Slowing Breath (Copper Dragon Wyrmling) | Monster feature | p.78 | Held: the engine already does it |
 | Dread Scythe (Death Cultist) | Monster feature | p.86 | Held: the engine already does it |
-| Eye Rays (Death Tyrant) | Monster feature | p.95 | Held: not reviewed yet |
+| Eye Rays (Death Tyrant) | Monster feature | p.95 | Held: review disagrees |
 | Grave-Dust Flight (Demilich) | Monster feature | p.96 | Held: the engine already does it |
 | Create Whirlwind (Djinni) | Monster feature | p.99 | Held: changes the engine's reading: a person decides |
 | Unsettling Visage (Doppelganger) | Monster feature | p.100 | Held: changes the engine's reading: a person decides |
@@ -309,9 +315,7 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Stench (Ghast) | Monster feature | p.130 | Held: the engine already does it |
 | Horrific Visage (Ghost) | Monster feature | p.131 | Held: the engine already does it |
 | Claw (Ghoul) | Monster feature | p.132 | Held: review disagrees |
-| Bite (Giant Crocodile) | Monster feature | p.356 | Held: not reviewed yet |
 | Tentacle (Giant Squid) | Monster feature | p.360 | Held: its identifier would drop engine behaviour |
-| Bite (Gibbering Mouther) | Monster feature | p.133 | Held: not reviewed yet |
 | Draconic Strike (Githyanki Dracomancer) | Monster feature | p.135 | Held: review disagrees |
 | Psychic Warp (Githzerai Psion) | Monster feature | p.137 | Held: review disagrees |
 | Redirect Attack (Goblin Boss) | Monster feature | p.143 | Held: review disagrees |
@@ -338,19 +342,18 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Tentacle Slam (Otyugh) | Monster feature | p.233 | Held: review disagrees |
 | Majestic Song (Performer Legend) | Monster feature | p.237 | Held: review disagrees |
 | Defensive Stance (Pirate Admiral) | Monster feature | p.242 | Held: review disagrees |
-| Bite (Pit Fiend) | Monster feature | p.243 | Held: not reviewed yet |
+| Bite (Pit Fiend) | Monster feature | p.243 | Held: review disagrees |
 | Fear Aura (Pit Fiend) | Monster feature | p.243 | Held: the engine already does it |
 | Scare (Quasit) | Monster feature | p.252 | Held: changes the engine's reading: a person decides |
 | Vengeful Glare (Revenant) | Monster feature | p.259 | Held: changes the engine's reading: a person decides |
 | Swoop (Roc) | Monster feature | p.261 | Held: the engine already does it |
-| Tentacle (Roper) | Monster feature | p.262 | Held: not reviewed yet |
 | Blazing Movement (Salamander Inferno Master) | Monster feature | p.267 | Held: the engine already does it |
 | Fey Melody (Satyr Revelmaster) | Monster feature | p.268 | Held: review disagrees |
 | Vile Appearance (Sea Hag) | Monster feature | p.271 | Held: changes the engine's reading: a person decides |
 | Sunlight Sensitivity (Shadow Dragon) | Monster feature | p.275 | Held: the engine already does it |
 | Protection (Shield Guardian) | Monster feature | p.277 | Held: review disagrees |
 | Cinder Breath (Smoke Mephit) | Monster feature | p.208 | Held: the engine already does it |
-| Eye Rays (Spectator) | Monster feature | p.289 | Held: not reviewed yet |
+| Eye Rays (Spectator) | Monster feature | p.289 | Held: review disagrees |
 | Spell Reflection (Spectator) | Monster feature | p.289 | Held: the engine already does it |
 | Sunlight Sensitivity (Specter) | Monster feature | p.290 | Held: the engine already does it |
 | Mind-Rending Roar (Sphinx of Lore) | Monster feature | p.293 | Held: the engine already does it |
@@ -433,7 +436,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-113 rules: 94 played, 19 validated. 9 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 22 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 190 more held for a person, not shipped (changes the engine's reading: a person decides 15, the engine already does it 77, its identifier would drop engine behaviour 4, not reviewed yet 71, review disagrees 22, reviewer unsure 1).
+134 rules: 94 played, 40 validated. 11 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 42 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 169 more held for a person, not shipped (changes the engine's reading: a person decides 15, the engine already does it 77, its identifier would drop engine behaviour 4, not reviewed yet 3, review disagrees 49, reviewer unsure 4, reviewer could not express it 17).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

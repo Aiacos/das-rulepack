@@ -29495,6 +29495,13 @@
           "items": {
             "official": "3d4e451d556a0e60fcc79ab1dc59b5022c4d1460326c4ed19d76e1044bf25c72"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-w13-12",
+          "at": "2026-12-01T09:59:44.354Z",
+          "agrees": true,
+          "rule": "256baabcea7d619ef71030cd76fb68c5fe0f81f00c68a56401c32e034d93266b",
+          "confidence": 0.8
         }
       },
       "why": "Damage to melee attackers, weapon penalties accumulating and destruction; data lacks triggers and cumulation.",
@@ -29558,7 +29565,7 @@
         ],
         "origin": "Black Pudding"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xmm:monster:black-pudding/trait/spider-climb",
@@ -60909,6 +60916,13 @@
           "items": {
             "official": "4c06e38999b814274d822c88f81db115bad2e0132bb7127519cf1611f2d29285"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-w13-12",
+          "at": "2026-12-01T09:59:44.354Z",
+          "agrees": true,
+          "rule": "955c98ae095b2b85bbdaf067b5e0bb463a4bf4ba8640c4eb211dd475ba97db7c",
+          "confidence": 0.85
         }
       },
       "why": "Aura damage at end of each turn is present, but the burning rider is missing from data.",
@@ -60946,7 +60960,7 @@
         ],
         "origin": "Fire Elemental"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xmm:monster:fire-elemental/trait/fire-form",
@@ -65282,6 +65296,13 @@
           "items": {
             "official": "fc3cd5c01ce9da875a69dc40c4afaac10655a73cb08dc4e836b764c5e584202f"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-w13-12",
+          "at": "2026-12-01T09:59:44.354Z",
+          "agrees": true,
+          "rule": "2695c18ba40e0122e6da0ece1a16d0227ceddcea9809a64bbb5cbae9c9dc81f3",
+          "confidence": 0.85
         }
       },
       "why": "Aura triggered at start of turn with save, plus 24-hour immunity after the save; needs a rule.",
@@ -65328,7 +65349,7 @@
         ],
         "origin": "Ghast Gravecaller"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xmm:monster:ghast/action/bite",
@@ -72240,6 +72261,13 @@
           "items": {
             "official": "853f0177a4a204d6923ff7736365cfb4e33db2a3108a1474a0bab11588da55ce"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-w13-12",
+          "at": "2026-12-01T09:59:44.354Z",
+          "agrees": true,
+          "rule": "2ec3dea561ff7b09f5112a00802519930ace5c2a7abd4511f3289aeaf26351aa",
+          "confidence": 0.8
         }
       },
       "why": "Prone only for size limit, plus death and absorption at 0 HP from this attack; data lacks the death rider.",
@@ -72296,7 +72324,7 @@
         ],
         "origin": "Gibbering Mouther"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xmm:monster:gibbering-mouther/action/blinding-spittle",
@@ -124690,6 +124718,13 @@
           "items": {
             "official": "63ea3077180a8809f9645c45d51172fffc8f28b85d7b2a5685cfabaa0945115c"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-w13-12",
+          "at": "2026-12-01T09:59:44.354Z",
+          "agrees": true,
+          "rule": "be4530c789a35f3d743f8312f73ab89c10acfc6a49bbb5624e7c3429bac92691",
+          "confidence": 0.75
         }
       },
       "why": "Grapple from one of several tentacles with poisoned until release, tentacle hp and regrowth; data lacks these",
@@ -124750,7 +124785,7 @@
         ],
         "origin": "Roper"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xmm:monster:roper/trait/spider-climb",
@@ -146384,6 +146419,13 @@
           "items": {
             "official": "9dad07639c97590e4f9982fba4f0b83dc3037daf8d962ab7b9554398c563cdec"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-w13-12",
+          "at": "2026-12-01T09:59:44.354Z",
+          "agrees": true,
+          "rule": "d74f6b2ca9e5fd8ffd913b3ce114064976f473c2dc28dad76c8f55df868b4367",
+          "confidence": 0.85
         }
       },
       "why": "Aura save at start of turn with per-source immunity for an hour; creature-type exclusion.",
@@ -146431,7 +146473,7 @@
         ],
         "origin": "Troglodyte"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xmm:monster:troglodyte/trait/sunlight-sensitivity",

@@ -130,5 +130,93 @@ export const RULES = book(BOOK, [
         }
       ]
     }
+  },
+
+  {
+    "identifier": "channel-divinity-balm-of-peace",
+    "name": "Channel Divinity: Balm of Peace",
+    "page": 32,
+    "kind": "feature",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Peace 2",
+    "adds": "The cleric's move with this action provokes no opportunity attacks.",
+    "entry": {
+      "noOpportunity": "afterUse"
+    },
+    "partial": {
+      "table-ruling": 1
+    }
+  },
+
+  {
+    "identifier": "summon-wildfire-spirit",
+    "name": "Summon Wildfire Spirit",
+    "page": 39,
+    "kind": "feature",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Wildfire 2",
+    "adds": "The blast around the arriving spirit deals fire damage on a failed Dexterity save.",
+    "entry": {
+      "dataFixes": [
+        {
+          "path": "system.activities.7NjKxyElPM4EiH9P.damage.parts",
+          "from": [
+            {
+              "number": 2,
+              "denomination": "6",
+              "types": []
+            }
+          ],
+          "value": [
+            {
+              "number": 2,
+              "denomination": 6,
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "partial": {
+      "no-key": 3,
+      "table-ruling": 1
+    }
+  },
+
+  {
+    "identifier": "tashas-otherworldly-guise",
+    "name": "Tasha's Otherworldly Guise",
+    "page": 116,
+    "kind": "spell",
+    "status": "validated",
+    "handledIn": "table",
+    "adds": "At casting the caster picks Upper or Lower Planes and gets only that set of benefits; the Lower set no longer applies passively.",
+    "entry": {
+      "choice": {
+        "effects": "one"
+      },
+      "dataFixes": [
+        {
+          "effect": "QMLyaPOTslUqGwnN",
+          "path": "transfer",
+          "from": true,
+          "value": false
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "its plane effects are enchantments renaming its own cast activity, not the benefits; the data fix is official only"
+      }
+    ],
+    "partial": {
+      "follow-up-action": 1,
+      "no-key": 2
+    }
   }
 ]);

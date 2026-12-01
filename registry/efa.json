@@ -8491,6 +8491,23 @@
           "core": "0.297.1",
           "rule": "3a093d2b91b795dc6d5b0027317ada5e001ef75781cc8192ca15aaa60ef9de10"
         },
+        "reviewed": {
+          "by": "reviewer-w13-03",
+          "at": "2026-12-01T09:59:36.309Z",
+          "agrees": true,
+          "rule": "3a093d2b91b795dc6d5b0027317ada5e001ef75781cc8192ca15aaa60ef9de10",
+          "confidence": 0.8,
+          "tolerated": {
+            "baseline": [],
+            "detail": [],
+            "left": [
+              [
+                "expect.roll.for=target;expect.roll.mode=disadvantage;expect.roll.on=attack;given.roll=hit",
+                "expect.roll.for=target;expect.roll.mode=disadvantage;expect.roll.on=attack;given.roll=hit"
+              ]
+            ]
+          }
+        },
         "reading": {
           "at": "2026-12-01T09:56:34.447Z",
           "core": "0.297.1",
@@ -8507,10 +8524,10 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-01T09:56:34.447Z",
+          "at": "2026-12-01T09:59:50.688Z",
           "core": "0.297.1",
           "rule": "3a093d2b91b795dc6d5b0027317ada5e001ef75781cc8192ca15aaa60ef9de10",
-          "emits": "424bcdde474992d3e9a4bdde21cbf15bdd05621e479d5c9647c38037327388d2",
+          "emits": "ddfb2948f2fd094a97a571b2b0e35c07e07116bf7aab0a27d2ace1d148d73335",
           "passed": [
             "schema",
             "validator",
@@ -8571,7 +8588,7 @@
         ],
         "origin": "Emerald Claw Commander"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "efa:monster:emerald-claw-commander/action/javelin",
@@ -8841,6 +8858,23 @@
           "core": "0.297.1",
           "rule": "8f300d9c7e2f1386465aa397089b822aa46a6202e37eebba72b62d7acddc1a02"
         },
+        "reviewed": {
+          "by": "reviewer-w13-03",
+          "at": "2026-12-01T09:59:36.309Z",
+          "agrees": true,
+          "rule": "8f300d9c7e2f1386465aa397089b822aa46a6202e37eebba72b62d7acddc1a02",
+          "confidence": 0.8,
+          "tolerated": {
+            "baseline": [],
+            "detail": [],
+            "left": [
+              [
+                "expect.roll.for=target;expect.roll.mode=disadvantage;expect.roll.on=attack;given.roll=hit",
+                "expect.roll.for=target;expect.roll.mode=disadvantage;expect.roll.on=attack;given.roll=hit"
+              ]
+            ]
+          }
+        },
         "reading": {
           "at": "2026-12-01T09:56:34.449Z",
           "core": "0.297.1",
@@ -8857,10 +8891,10 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-01T09:56:34.449Z",
+          "at": "2026-12-01T09:59:50.690Z",
           "core": "0.297.1",
           "rule": "8f300d9c7e2f1386465aa397089b822aa46a6202e37eebba72b62d7acddc1a02",
-          "emits": "7d4778156757f80de4136bc07a7ebb52f793d57f9ff7508aceb43025bc61057c",
+          "emits": "5f554c7ff3592998411cae8c3eb57937193e6d6ae48be6d77bee392f8964b3cc",
           "passed": [
             "schema",
             "validator",
@@ -8921,7 +8955,7 @@
         ],
         "origin": "Emerald Claw Knight"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "efa:monster:emerald-claw-knight/action/javelin",

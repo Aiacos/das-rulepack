@@ -681,6 +681,100 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-giant-crocodile-bite",
+    "name": "Bite",
+    "page": 356,
+    "kind": "monster",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Giant Crocodile",
+    "adds": "A hit grapples and restrains a Large or smaller target, which can break free with a check.",
+    "entry": {
+      "actionEnds": {
+        "sBCqplORWr2DwgKU": {
+          "by": "bearer",
+          "roll": "check"
+        }
+      },
+      "triggers": [
+        {
+          "on": "hit",
+          "if": {
+            "target.sizeAtMost": "lg"
+          },
+          "do": [
+            {
+              "type": "status",
+              "status": "grappled"
+            },
+            {
+              "type": "status",
+              "status": "restrained"
+            }
+          ]
+        }
+      ]
+    },
+    "carries": {
+      "from": "bite",
+      "keys": [
+        "drain"
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ],
+    "partial": {
+      "target-state": 1
+    }
+  },
+
+  {
+    "identifier": "xmm-gibbering-mouther-bite",
+    "name": "Bite",
+    "page": 133,
+    "kind": "monster",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Gibbering Mouther",
+    "adds": "A hit knocks a Medium or smaller target prone.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "hit",
+          "if": {
+            "target.sizeAtMost": "med"
+          },
+          "do": [
+            {
+              "type": "status",
+              "status": "prone"
+            }
+          ]
+        }
+      ]
+    },
+    "carries": {
+      "from": "bite",
+      "keys": [
+        "drain"
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ],
+    "partial": {
+      "death-trigger": 1
+    }
+  },
+
+  {
     "identifier": "xmm-gibbering-mouther-aberrant-ground",
     "name": "Aberrant Ground",
     "page": 133,
@@ -1265,6 +1359,34 @@ export const RULES = book(BOOK, [
           }
         ]
       }
+    }
+  },
+
+  {
+    "identifier": "xmm-roper-tentacle",
+    "name": "Tentacle",
+    "page": 262,
+    "kind": "monster",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Roper",
+    "adds": "The grappled target is also poisoned for as long as the grapple holds.",
+    "entry": {
+      "effectStatuses": {
+        "KxcWsIHohpNmagLJ": [
+          "poisoned"
+        ]
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ],
+    "partial": {
+      "no-key": 2,
+      "use-limit": 1
     }
   },
 

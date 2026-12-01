@@ -17194,6 +17194,13 @@
           "items": {
             "official": "f521e894581f7d1ed6084eb7b235b2ab1267ca378f7a9b200ed5aca85c9ee9cf"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-w13-13",
+          "at": "2026-12-01T09:59:45.054Z",
+          "agrees": true,
+          "rule": "97243cdffd9138db1e7cd88f5539cc329a81ad04187c1b74b09d6c29f77aaff8",
+          "confidence": 0.8
         }
       },
       "rule": {
@@ -17217,7 +17224,7 @@
         ],
         "origin": "Psi Warrior 7"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xphb:feature:fighter/psi-warrior/7/telekinetic-adept",
@@ -49275,6 +49282,13 @@
           "items": {
             "official": "b71d280edfd03e417fda051d4d592658a76d9257ba8bec628669950546f28a64"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-w13-14",
+          "at": "2026-12-01T09:59:45.680Z",
+          "agrees": true,
+          "rule": "9b5e2e86a9326f9729592c951ceec3304e37da334a76abeb521afb6536443ef7",
+          "confidence": 0.75
         }
       },
       "why": "Fire damage to creatures hitting it in melee or starting a turn grappling it; trigger-based, data has a bare damage activity.",
@@ -49330,7 +49344,7 @@
         ],
         "origin": "Construct Spirit"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xphb:monster:construct-spirit/trait/stony-lethargy-stone-only",
