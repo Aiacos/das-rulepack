@@ -1,0 +1,48 @@
+{
+  "scenario": "xmm/xmm-monster-fire-elemental-trait-fire-aura",
+  "key": "xmm:monster:fire-elemental/trait/fire-aura",
+  "rule": "955c98ae095b2b85bbdaf067b5e0bb463a4bf4ba8640c4eb211dd475ba97db7c",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.subjected",
+    "given.moment.ownTurnEnd"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "mmFireElemental0.mmFireAura000000",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "mmFireElemental0",
+      "id": "mmFireAura000000"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "15VgJKVXwYBOFSqJ": null
+    },
+    "area": [
+      "15VgJKVXwYBOFSqJ"
+    ]
+  },
+  "steps": [
+    {
+      "use": "15VgJKVXwYBOFSqJ"
+    },
+    {
+      "advance": "ownTurnEnd"
+    },
+    {
+      "check": "expect.subjected=activity;given.moment=ownTurnEnd"
+    }
+  ]
+}

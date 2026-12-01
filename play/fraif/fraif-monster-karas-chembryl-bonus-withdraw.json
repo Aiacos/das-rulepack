@@ -1,0 +1,39 @@
+{
+  "scenario": "fraif/fraif-monster-karas-chembryl-bonus-withdraw",
+  "key": "fraif:monster:karas-chembryl/bonus/withdraw",
+  "rule": "12bbaff5a1dbf9753ef2def27c5d54d5287bcb3f4446714553fa20d062d52dcb",
+  "origin": "official",
+  "client": "gm",
+  "manual": false,
+  "manualBecause": [],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "aifKarasChembryl.WcutGghv3XelsrRx",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "aifKarasChembryl",
+      "id": "WcutGghv3XelsrRx"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "mhKpCKe8razh7e4g": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "mhKpCKe8razh7e4g"
+    },
+    {
+      "check": "expect.denies=opportunityAttacks"
+    }
+  ]
+}

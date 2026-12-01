@@ -1,0 +1,51 @@
+{
+  "scenario": "xmm/xmm-monster-roper-action-tentacle",
+  "key": "xmm:monster:roper/action/tentacle",
+  "rule": "be4530c789a35f3d743f8312f73ab89c10acfc6a49bbb5624e7c3429bac92691",
+  "origin": "official",
+  "client": "gm",
+  "manual": false,
+  "manualBecause": [],
+  "checks": 2,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "mmRoper000000000.mmTentacle000000",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "mmRoper000000000",
+      "id": "mmTentacle000000"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "EeiSFNs2NulOBg6i": 60
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "EeiSFNs2NulOBg6i"
+    },
+    {
+      "force": "hit"
+    },
+    {
+      "check": "expect.condition.applied=grappled;given.roll=hit"
+    },
+    {
+      "use": "EeiSFNs2NulOBg6i"
+    },
+    {
+      "force": "hit"
+    },
+    {
+      "check": "expect.condition.applied=poisoned;given.roll=hit"
+    }
+  ]
+}

@@ -1367,7 +1367,7 @@ export const RULES = book(BOOK, [
     "name": "Tentacle",
     "page": 262,
     "kind": "monster",
-    "status": "validated",
+    "status": "played",
     "handledIn": "table",
     "origin": "Roper",
     "adds": "The grappled target is also poisoned for as long as the grapple holds.",

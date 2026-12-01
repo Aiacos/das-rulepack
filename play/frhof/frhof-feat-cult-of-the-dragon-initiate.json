@@ -1,0 +1,51 @@
+{
+  "scenario": "frhof/frhof-feat-cult-of-the-dragon-initiate",
+  "key": "frhof:feat:cult-of-the-dragon-initiate",
+  "rule": "3a90522e1bdc899faf34ebcaf0aec3bc924367dc0ce5397a5758e5a0d7738db4",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "setup.item"
+  ],
+  "checks": 3,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "hofCultoftheDrag",
+      "uuid": null,
+      "kind": "feat"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "rAHXfll0UUPCdO7e": 30
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "rAHXfll0UUPCdO7e"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=frightened;given.roll=failedSave"
+    },
+    {
+      "use": "rAHXfll0UUPCdO7e"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.ends=casterTurnEnd;given.roll=failedSave"
+    }
+  ]
+}

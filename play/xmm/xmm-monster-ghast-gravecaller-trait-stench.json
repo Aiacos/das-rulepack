@@ -1,0 +1,57 @@
+{
+  "scenario": "xmm/xmm-monster-ghast-gravecaller-trait-stench",
+  "key": "xmm:monster:ghast-gravecaller/trait/stench",
+  "rule": "2695c18ba40e0122e6da0ece1a16d0227ceddcea9809a64bbb5cbae9c9dc81f3",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.subjected",
+    "given.moment.turnStart"
+  ],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "mmGhastGravecall.mmStench00000000",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "mmGhastGravecall",
+      "id": "mmStench00000000"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "mJbwhj3beOIB3Jgj": null
+    },
+    "area": [
+      "mJbwhj3beOIB3Jgj"
+    ]
+  },
+  "steps": [
+    {
+      "use": "mJbwhj3beOIB3Jgj"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=poisoned;given.roll=failedSave"
+    },
+    {
+      "use": "mJbwhj3beOIB3Jgj"
+    },
+    {
+      "advance": "turnStart"
+    },
+    {
+      "check": "expect.subjected=activity;given.moment=turnStart"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "scenario": "xmm/xmm-monster-troglodyte-trait-stench",
+  "key": "xmm:monster:troglodyte/trait/stench",
+  "rule": "d74f6b2ca9e5fd8ffd913b3ce114064976f473c2dc28dad76c8f55df868b4367",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.subjected",
+    "given.moment.turnStart"
+  ],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "mmTroglodyte0000.mmStench00000000",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "mmTroglodyte0000",
+      "id": "mmStench00000000"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "mJbwhj3beOIB3Jgj": null
+    },
+    "area": [
+      "mJbwhj3beOIB3Jgj"
+    ]
+  },
+  "steps": [
+    {
+      "use": "mJbwhj3beOIB3Jgj"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=poisoned;given.roll=failedSave"
+    },
+    {
+      "use": "mJbwhj3beOIB3Jgj"
+    },
+    {
+      "advance": "turnStart"
+    },
+    {
+      "check": "expect.subjected=activity;given.moment=turnStart"
+    }
+  ]
+}

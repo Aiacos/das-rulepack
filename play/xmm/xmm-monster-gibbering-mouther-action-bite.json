@@ -1,0 +1,44 @@
+{
+  "scenario": "xmm/xmm-monster-gibbering-mouther-action-bite",
+  "key": "xmm:monster:gibbering-mouther/action/bite",
+  "rule": "2ec3dea561ff7b09f5112a00802519930ace5c2a7abd4511f3289aeaf26351aa",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "given.targetSizeAtMost.unmet"
+  ],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "mmGibberingMouth.mmBite0000000000",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "mmGibberingMouth",
+      "id": "mmBite0000000000"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "xWlMeXFjELfSUWX9": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "xWlMeXFjELfSUWX9"
+    },
+    {
+      "force": "hit"
+    },
+    {
+      "check": "expect.condition.applied=prone;given.roll=hit;given.targetSizeAtMost=med"
+    }
+  ]
+}

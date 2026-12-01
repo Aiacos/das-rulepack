@@ -124725,6 +124725,14 @@
           "agrees": true,
           "rule": "be4530c789a35f3d743f8312f73ab89c10acfc6a49bbb5624e7c3429bac92691",
           "confidence": 0.75
+        },
+        "played": {
+          "at": "2026-12-01T10:07:49.435Z",
+          "core": "0.290.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-roper-action-tentacle",
+          "client": "gm",
+          "rule": "be4530c789a35f3d743f8312f73ab89c10acfc6a49bbb5624e7c3429bac92691"
         }
       },
       "why": "Grapple from one of several tentacles with poisoned until release, tentacle hp and regrowth; data lacks these",
@@ -124785,7 +124793,7 @@
         ],
         "origin": "Roper"
       },
-      "state": "reviewed"
+      "state": "played"
     },
     {
       "key": "xmm:monster:roper/trait/spider-climb",

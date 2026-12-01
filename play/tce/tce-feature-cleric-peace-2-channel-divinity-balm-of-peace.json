@@ -1,0 +1,39 @@
+{
+  "scenario": "tce/tce-feature-cleric-peace-2-channel-divinity-balm-of-peace",
+  "key": "tce:feature:cleric/peace/2/channel-divinity-balm-of-peace",
+  "rule": "ffad0427eb8a3d97d0bcb6c5accf8c7b350d2c3975973d3e2f1aef2ec4e8a9a2",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "activity.heal"
+  ],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "tcoepeaBalmOfPea",
+      "uuid": "Compendium.dnd-tashas-cauldron.tcoe-character-options.Item.tcoepeaBalmOfPea",
+      "kind": "feature"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "odd3BGZ5ZH32RW0L": 5
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "odd3BGZ5ZH32RW0L"
+    },
+    {
+      "check": "expect.denies=opportunityAttacks"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scenario": "efa/efa-monster-emerald-claw-knight-action-flail",
+  "key": "efa:monster:emerald-claw-knight/action/flail",
+  "rule": "8f300d9c7e2f1386465aa397089b822aa46a6202e37eebba72b62d7acddc1a02",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "use"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "efaEmeraldClawKn.ukpJitjhpfxQc6Yb",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "efaEmeraldClawKn",
+      "id": "ukpJitjhpfxQc6Yb"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {},
+    "area": []
+  },
+  "steps": []
+}

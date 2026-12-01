@@ -1,0 +1,47 @@
+{
+  "scenario": "xmm/xmm-monster-black-pudding-trait-corrosive-form",
+  "key": "xmm:monster:black-pudding/trait/corrosive-form",
+  "rule": "256baabcea7d619ef71030cd76fb68c5fe0f81f00c68a56401c32e034d93266b",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.attackerTakes",
+    "given.activity",
+    "given.moment.isHit"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "mmBlackPudding00.mmCorrosiveForm0",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "mmBlackPudding00",
+      "id": "mmCorrosiveForm0"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "OzlTY1z1gup4C2Qq": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "OzlTY1z1gup4C2Qq"
+    },
+    {
+      "advance": "isHit"
+    },
+    {
+      "check": "expect.attackerTakes=activity;given.activity=melee;given.moment=isHit"
+    }
+  ]
+}

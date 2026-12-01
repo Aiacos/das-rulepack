@@ -1,0 +1,74 @@
+{
+  "scenario": "frhof/frhof-spell-songals-elemental-suffusion",
+  "key": "frhof:spell:songals-elemental-suffusion",
+  "rule": "9024103d0eeaa7b4c04ef75e349e8800a382feecd31cf088bbb9ae3b70af1eae",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.affects",
+    "expect.subjected",
+    "given.moment.ownTurnStart"
+  ],
+  "checks": 2,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "hofSongalsElemen",
+      "uuid": "Compendium.dnd-heroes-faerun.options.Item.hofSongalsElemen",
+      "kind": "spell"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "rdmRNL63QtA7zh1S": null
+    },
+    "area": [
+      "rdmRNL63QtA7zh1S"
+    ]
+  },
+  "steps": [
+    {
+      "use": "rdmRNL63QtA7zh1S"
+    },
+    {
+      "advance": "ownTurnStart"
+    },
+    {
+      "check": "expect.affects=enemies;given.moment=ownTurnStart"
+    },
+    {
+      "use": "rdmRNL63QtA7zh1S"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=prone;given.roll=failedSave"
+    },
+    {
+      "use": "rdmRNL63QtA7zh1S"
+    },
+    {
+      "force": "savedSave"
+    },
+    {
+      "check": "expect.damage.fraction=0.5;given.roll=savedSave"
+    },
+    {
+      "use": "rdmRNL63QtA7zh1S"
+    },
+    {
+      "advance": "ownTurnStart"
+    },
+    {
+      "check": "expect.subjected=activity;given.moment=ownTurnStart"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scenario": "efa/efa-monster-emerald-claw-commander-action-flail",
+  "key": "efa:monster:emerald-claw-commander/action/flail",
+  "rule": "3a093d2b91b795dc6d5b0027317ada5e001ef75781cc8192ca15aaa60ef9de10",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "use"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "efaEmeraldClawCo.h4PpieYYQErpsC9S",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "efaEmeraldClawCo",
+      "id": "h4PpieYYQErpsC9S"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {},
+    "area": []
+  },
+  "steps": []
+}

@@ -1,0 +1,30 @@
+{
+  "scenario": "xphb/xphb-feature-fighter-psi-warrior-7-psi-powered-leap",
+  "key": "xphb:feature:fighter/psi-warrior/7/psi-powered-leap",
+  "rule": "97243cdffd9138db1e7cd88f5539cc329a81ad04187c1b74b09d6c29f77aaff8",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "use"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "phbftrTelekineti",
+      "uuid": "Compendium.dnd-players-handbook.classes.Item.phbftrTelekineti",
+      "kind": "feature"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {},
+    "area": []
+  },
+  "steps": []
+}

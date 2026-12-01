@@ -1,0 +1,30 @@
+{
+  "scenario": "frhof/frhof-feat-fairy-trickster",
+  "key": "frhof:feat:fairy-trickster",
+  "rule": "2bb1117a880889fe154a0df447fa346d1a41b93b74dac29dad822d052db94dea",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "use"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "hofFairyTrickste",
+      "uuid": "Compendium.dnd-heroes-faerun.options.Item.hofFairyTrickste",
+      "kind": "feat"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {},
+    "area": []
+  },
+  "steps": []
+}
