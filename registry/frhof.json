@@ -837,10 +837,26 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "f768ba3f4c9a1e30cb6e9789591f41856292ce92d10a02377f3bb869b71f5526"
+            },
+            "covered": false,
+            "unexpressed": [
+              "death-trigger",
+              "use-limit",
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Advantage after an enemy drops to 0 plus once-per-turn proficiency-bonus extra damage while Bloodied; data has no usable condition or trigger.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -887,10 +903,24 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "f768ba3f4c9a1e30cb6e9789591f41856292ce92d10a02377f3bb869b71f5526"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Temp HP gain bonus and max-die hit dice recovery are modifiers to other rolls; data only has generic heal activities.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -981,10 +1011,24 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12b-03",
+            "at": "2026-12-01T09:29:04.451Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "f768ba3f4c9a1e30cb6e9789591f41856292ce92d10a02377f3bb869b71f5526"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Resistance applies only while Bloodied, and not to Force; the effect transfers unconditionally.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1027,10 +1071,24 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "0c66ca732e2af03c6b09072184424d01de7c1ffde44510e5500e7c7d5dbdd68e"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Maximized Radiant damage once per long rest plus a rider against undeath on kills; data has only a use counter.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1077,10 +1135,25 @@
           "first": {
             "by": "reader-frhof-002",
             "confidence": 0.65
+          },
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "f768ba3f4c9a1e30cb6e9789591f41856292ce92d10a02377f3bb869b71f5526"
+            },
+            "covered": false,
+            "unexpressed": [
+              "form-change",
+              "ongoing-effect"
+            ]
           }
         }
       },
       "why": "Transform activity and uses exist, but data lacks temp HP equal to the form's HP, the +20 rider, and ending the form early when temp HP run out.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1123,10 +1196,24 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.297.1",
+              "sha": "0c66ca732e2af03c6b09072184424d01de7c1ffde44510e5500e7c7d5dbdd68e"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Reroll a failed save, once until next turn start; a reaction to a roll result the data cannot apply.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1169,10 +1256,24 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.297.1",
+              "sha": "8dd5cc815d8a010e0ed9bc4ddb9861951a5d47da29bfe550f2ac0606920e2016"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Poison and Poisoned immunities are missing from data; once-per-turn maximized poison dice needs a rule.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1213,10 +1314,24 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.7,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.297.1",
+              "sha": "abcdd9c7ded003cca40ca76f87b2b02af775109b4b905a0a216b06814ee64f76"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Data lacks the prepared spell, free cast, no components and concentration protection, and the singing restriction.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1259,10 +1374,25 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "28540bb2c96d8bee6e2a411b473b9b30b27bb6fa03d4e1e8e54e80693418c9c2"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key",
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Frightened immunity missing in data; reaction on a creature's turn start with a forced-movement save needs a trigger.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1309,10 +1439,34 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "f768ba3f4c9a1e30cb6e9789591f41856292ce92d10a02377f3bb869b71f5526"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "ownTurnStart"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Toggled aura with turn-start temp HP for allies in range and end on incapacitation; data is only a toggle and heal.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1357,10 +1511,52 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "7ca430ae385607b1e646dc51b1143ac55ed0a6cc4c7a16f94f67eb636ec0ee8f"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "activity": "spell",
+                  "damageType": "lightning"
+                },
+                "expect": {
+                  "roll": {
+                    "mode": "disadvantage",
+                    "on": "save",
+                    "for": "target"
+                  }
+                }
+              },
+              {
+                "given": {
+                  "activity": "spell",
+                  "damageType": "thunder"
+                },
+                "expect": {
+                  "roll": {
+                    "mode": "disadvantage",
+                    "on": "save",
+                    "for": "target"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Resistance and Bloodied-only immunity are absent from data; disadvantage on saves against own lightning/thunder spells.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1403,10 +1599,25 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "fef57d0cf01cc9db7aedc9869cbd2713da634057d7ca4fa547ec6cfc8d6942bf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "death-trigger",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Cold and Necrotic resistance missing from data; reaction heal triggered by an enemy dropping nearby needs a trigger.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1449,10 +1660,25 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "04f17cd69533e1e024e67dcfbb511a2881c48df2a6988f76103a4b16122b4ae6"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key",
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Once-per-turn on-hit rider: subtract a die from the target's next save before a stated time; data has only a utility stub.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1498,10 +1724,25 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "bdf13539540b73041b659fc1b88839ccf47ece1f633748fc7be73171f2f26523"
+            },
+            "covered": false,
+            "unexpressed": [
+              "immunity-after-save",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Frightening save has an effect, but 24-hour immunity and the inspiration rider on the source are not in data.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1546,10 +1787,25 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "1732fa562b0b756807e747f48688198dc34c29abbf8cb0e2a31d485692ab5408"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-time-choice",
+              "immunity-after-save"
+            ]
+          }
         }
       },
       "why": "Chosen damage resistance missing from data; bonus-action use of another feat's save is conditional on a hit during Attack or Magic.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1590,10 +1846,24 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.297.1",
+              "sha": "45b9051f6917ec83d7ca2e706b8695be4362d2431a20322504ac7c30b18f9cfd"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "No item data for the spell or swap; data lacks the Help-action place swap with an Incapacitated check and spell tweaks.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1634,10 +1904,24 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.7,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "abcdd9c7ded003cca40ca76f87b2b02af775109b4b905a0a216b06814ee64f76"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Data lacks spell grants and no-concentration free cast; advantage on Influence is non-combat.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1683,10 +1967,24 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.7,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "f768ba3f4c9a1e30cb6e9789591f41856292ce92d10a02377f3bb869b71f5526"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Disengage terrain rule plus a Wisdom save for disadvantage on saves; effect lasts until next turn and is limited per proficiency; data partly there.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1729,10 +2027,25 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "0c66ca732e2af03c6b09072184424d01de7c1ffde44510e5500e7c7d5dbdd68e"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-time-choice",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Cast a chosen spell as a Magic action with slot level scaling by character level; a choice at use time.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1821,10 +2134,24 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "f768ba3f4c9a1e30cb6e9789591f41856292ce92d10a02377f3bb869b71f5526"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Help-linked disadvantage on the first save and ending Frightened or Paralyzed on an ally after a save; data has a bare effect.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1869,10 +2196,55 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "f768ba3f4c9a1e30cb6e9789591f41856292ce92d10a02377f3bb869b71f5526"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "condition": {
+                    "ended": "prone"
+                  }
+                }
+              },
+              {
+                "given": {
+                  "targetStatus": "charmed"
+                },
+                "expect": {
+                  "roll": {
+                    "mode": "advantage",
+                    "on": "save",
+                    "for": "target"
+                  }
+                }
+              },
+              {
+                "given": {
+                  "targetStatus": "frightened"
+                },
+                "expect": {
+                  "roll": {
+                    "mode": "advantage",
+                    "on": "save",
+                    "for": "target"
+                  }
+                }
+              }
+            ]
+          }
         }
       },
       "why": "Group buff lasting a minute: stand-up reaction, charm and fear immunity or advantage on new saves; ends on incapacitation.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1917,10 +2289,38 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "allyIsDamaged"
+                },
+                "expect": {
+                  "roll": {
+                    "mode": "advantage",
+                    "on": "attack",
+                    "for": "self"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Once-per-turn on-crit inspiration grant and a conditional advantage after an enemy hurts a nearby ally; data is a stub.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1965,10 +2365,25 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "f768ba3f4c9a1e30cb6e9789591f41856292ce92d10a02377f3bb869b71f5526"
+            },
+            "covered": false,
+            "unexpressed": [
+              "table-ruling",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Reaction to a spell attack hit or failed save then rolling on a table with a proficiency-based DC; data lacks the table.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2013,10 +2428,24 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "f768ba3f4c9a1e30cb6e9789591f41856292ce92d10a02377f3bb869b71f5526"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Cheaper stand-up and advantage on Strength saves near a non-incapacitated ally; effect lacks proximity condition.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2060,10 +2489,24 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "f768ba3f4c9a1e30cb6e9789591f41856292ce92d10a02377f3bb869b71f5526"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Temp HP heal is carried by data, but advantage on attacks while Bloodied is missing from the data.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2106,10 +2549,24 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "f8a7ba23114e768ecb7e97a182385365b9631f6460a2633dc2a99a14cd519089"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Inspiration to allies when rolling initiative, with use limit; data lacks the initiative trigger. Skill choice is non-combat.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2152,10 +2609,24 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "f768ba3f4c9a1e30cb6e9789591f41856292ce92d10a02377f3bb869b71f5526"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Once-per-turn extra hit dice added to Radiant spell damage, and ignoring Radiant resistance; data lacks these.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2199,10 +2670,25 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "bbb22a6b129ba5dc2afc04469e3202369ff1c7de8cca3c7c206039f42166d678"
+            },
+            "covered": false,
+            "unexpressed": [
+              "trigger-filter",
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Once-per-turn damage reduction from spells and a bonus-action cantrip; data has misconfigured heal and no trigger.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2243,10 +2729,38 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "0c66ca732e2af03c6b09072184424d01de7c1ffde44510e5500e7c7d5dbdd68e"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "targetStatus": "grappled"
+                },
+                "expect": {
+                  "roll": {
+                    "mode": "advantage",
+                    "on": "attack",
+                    "for": "ally"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Allies get advantage against a creature you grapple; data lacks it. Other benefits are out of combat.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2292,10 +2806,38 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-13",
+            "at": "2026-12-01T09:24:42.684Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "isAttacked"
+                },
+                "expect": {
+                  "roll": {
+                    "mode": "disadvantage",
+                    "on": "attack",
+                    "for": "enemy"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Reaction to block a push or pull on an ally and a Ready-action disadvantage rider; data lacks the effect and trigger.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2336,10 +2878,46 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "roll": {
+                    "mode": "advantage",
+                    "on": "check",
+                    "for": "self"
+                  }
+                }
+              },
+              {
+                "given": {},
+                "expect": {
+                  "roll": {
+                    "mode": "advantage",
+                    "on": "check",
+                    "for": "ally"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Roll opportunity-attack damage twice and take either; spend Inspiration for group initiative advantage; data lacks both.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2380,10 +2958,25 @@
           "at": "2026-11-21T19:58:30.602Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "6d49187ed3592d10c9ef6c193a34e3c98e7ef96013389d5020353337b0ceba31"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action",
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Free opportunity attack after being hit in melee; the long-rest expertise choice is out of combat; data lacks the first.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2433,10 +3026,38 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.7,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "teleports": "self"
+                }
+              },
+              {
+                "given": {},
+                "expect": {
+                  "ends": "bearerTurnStart"
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Reaction teleport and invisibility riders on the Inspired Eclipse use, plus a d6 swap for the die; data has activities but not these timings.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2520,10 +3141,39 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "teleports": "self"
+                }
+              },
+              {
+                "given": {},
+                "expect": {
+                  "ends": "casterTurnStart"
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key",
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Invisibility ending early on attack/damage/spell, teleport as part of the bonus action, and once-per-turn heal boost are circumstances data cannot express.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2619,10 +3269,33 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "bbb22a6b129ba5dc2afc04469e3202369ff1c7de8cca3c7c206039f42166d678"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "sheds": "light"
+                }
+              }
+            ],
+            "unexpressed": [
+              "use-time-choice",
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Modifies a Moonbeam casting; heals a third party when a creature fails its save; once per long rest. Needs a hook on the spell.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2845,10 +3518,25 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.7,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-time-choice",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Cast a chosen prepared spell for a Channel Divinity use without a slot; choice at use time, data only has the cost.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2941,10 +3629,25 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action",
+              "use-time-choice"
+            ]
+          }
         }
       },
       "why": "On Action Surge, allies in an emanation each take a reaction to attack or move; a choice per ally with a trigger.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2989,10 +3692,25 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key",
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Reaction on an ally failed save, spends Indomitable, ally rerolls with a bonus and must keep the result.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -3035,10 +3753,24 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "315c3ac6d583a54d1cc2bc3ff4c2168caef5ca26da49c3c64e8feace862c9ba4"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Data lacks the immunity to charmed and frightened, and the widened range of two other features.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -3273,10 +4005,36 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "isHit"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 0.5
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "use-time-choice"
+            ]
+          }
         }
       },
       "why": "Reaction on being hit that halves the attack damage; data has the save and damage but not the halving.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -3325,10 +4083,46 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "roll": {
+                    "mode": "autoSuccess",
+                    "on": "save",
+                    "for": "self"
+                  }
+                }
+              },
+              {
+                "given": {},
+                "expect": {
+                  "roll": {
+                    "mode": "autoSuccess",
+                    "on": "save",
+                    "for": "ally"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Reaction to turn a failed D20 test into a success for self or aura ally; data has no such effect.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -3476,10 +4270,25 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12b-03",
+            "at": "2026-12-01T09:29:04.451Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "trigger-filter",
+              "use-time-choice"
+            ]
+          }
         }
       },
       "why": "Option chosen after casting Divine Smite, spending Channel Divinity; a choice at use time tied to another feature.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -3694,10 +4503,32 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "chooses": "oneEffect"
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Aura sharing a chosen damage resistance with allies, choice changeable each turn; data effects are static per type.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -3797,10 +4628,35 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "ownTurnStart"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key",
+              "ongoing-effect"
+            ]
+          }
         }
       },
       "why": "Form tied to Hunter's Mark with start-of-turn emanation damage, immunities, movement through creatures and end-of-turn force damage.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -3845,10 +4701,39 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "384b1afc1d358a886d364950ba783a03d93d01377af60412eab48c31ec48f79a"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "hit",
+                  "activity": "weapon"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 1,
+                    "type": "cold"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key",
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Ignoring cold resistance and a once per turn extra cold weapon damage rider that scales; data lacks the limit.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -3896,10 +4781,24 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Temp HP when Hunter's Mark is cast and marked creature cannot Disengage; needs a spell hook and a restriction.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -4038,10 +4937,36 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "roll": {
+                    "mode": "advantage",
+                    "on": "save",
+                    "for": "target"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Heal is present but data lacks the advantage on saves against the frightened condition for an hour.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -4086,10 +5011,25 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key",
+              "use-time-choice"
+            ]
+          }
         }
       },
       "why": "Damage to creatures near the origin or destination when Bloodthirst teleports, damage type from another feature, ignoring resistance.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -4184,10 +5124,33 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "teleports": "self"
+                }
+              }
+            ],
+            "unexpressed": [
+              "follow-up-action",
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Reaction when a seen enemy becomes bloodied, teleport adjacent and one melee attack; trigger conditions in data lacking.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -4338,10 +5301,38 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "targetStatus": "frightened"
+                },
+                "expect": {
+                  "roll": {
+                    "mode": "advantage",
+                    "on": "attack",
+                    "for": "self"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "ongoing-effect"
+            ]
+          }
         }
       },
       "why": "Cunning Strike option with a repeated save each turn, advantage against the frightened target and the cost die.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -4441,10 +5432,37 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "savedSave"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 0
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key",
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Alters Innate Sorcery; once per turn damage reduction on being hit, flight, and a save-for-half override (evasion-like).",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -4542,10 +5560,25 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12b-03",
+            "at": "2026-12-01T09:29:04.451Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "trigger-filter",
+              "use-time-choice"
+            ]
+          }
         }
       },
       "why": "Once per turn, tied to spending sorcery points on a Magic or bonus action; options with riders; data only has activities.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -4675,10 +5708,24 @@
           "first": {
             "by": "reader-frhof-003",
             "confidence": 0.65
+          },
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "45b9051f6917ec83d7ca2e706b8695be4362d2431a20322504ac7c30b18f9cfd"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
           }
         }
       },
       "why": "Regain of 1d4 points is tied to a trigger: a target failing its save against your own Counterspell. Data only has a manual recovery activity; an automatic trigger rule is needed.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -4723,10 +5770,24 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Reaction while Bladesong active to cut damage by five times slot level; data has only the slot cost.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -4769,10 +5830,25 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action",
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Data lacks it: bonus action weapon attack after casting a spell with an action casting time.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -4866,10 +5942,25 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key",
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Ends early on incapacitated, armor or shield, or two-handed attack; skill advantage and concentration bonus; conditional limits.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -4958,10 +6049,24 @@
           "at": "2026-11-21T19:58:30.894Z",
           "confidence": 0.7,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Data lacks it: replacing one attack with a Wizard cantrip cast as part of the Attack action.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -5011,24 +6116,54 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "none",
       "evidence": {
         "triaged": {
-          "by": "second-s17",
-          "at": "2026-11-21T23:14:46.522Z",
-          "confidence": 0.6,
-          "first": {
-            "by": "reader-frhof-004",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-01T09:24:43.274Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Toggleable light source (open/close as bonus action) sheds bright and dim light; data lacks any light effect, only a bare utility activity. Mostly lighting, not combat math.",
+            "triaged": {
+              "by": "second-s17",
+              "at": "2026-11-21T23:14:46.522Z",
+              "confidence": 0.6,
+              "first": {
+                "by": "reader-frhof-004",
+                "confidence": 0.65
+              },
+              "second": {
+                "by": "second-s17",
+                "confidence": 0.6
+              },
+              "via": "bulk-unsure"
+            }
           },
-          "second": {
-            "by": "second-s17",
-            "confidence": 0.6
-          },
-          "via": "bulk-unsure"
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": true,
+            "coveredBy": "nothing",
+            "second": {
+              "by": "reread-w12s-06",
+              "at": "2026-12-01T09:29:05.013Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.297.1",
+                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              },
+              "covered": true,
+              "coveredBy": "nothing"
+            }
+          }
         }
       },
-      "why": "Toggleable light source (open/close as bonus action) sheds bright and dim light; data lacks any light effect, only a bare utility activity. Mostly lighting, not combat math.",
+      "why": "A reader of DAS · Core's view of this item found its text asks nothing to automate in combat",
       "state": "triaged"
     },
     {
@@ -5294,10 +6429,24 @@
           "at": "2026-11-21T19:58:31.191Z",
           "confidence": 0.7,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "4bfdb123dfb439cccd0eb9837aba9f205719034d6287f2248741f5501c5fdce4"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Cover for a rider inside the vehicle; data lacks any cover effect or vehicle rule.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -6116,10 +7265,36 @@
             "by": "second-s17",
             "confidence": 0.65
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reread-w12-14",
+            "at": "2026-12-01T09:24:43.274Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "4bfdb123dfb439cccd0eb9837aba9f205719034d6287f2248741f5501c5fdce4"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "roll": {
+                    "mode": "advantage",
+                    "on": "check",
+                    "for": "self"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Advantage on Stealth checks only in an appropriate environment; data lacks any effect, and the circumstance cannot be expressed by a plain passive bonus.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -6265,10 +7440,72 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "isDamaged",
+                  "damageType": "cold"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 0.5,
+                    "type": "cold"
+                  }
+                }
+              },
+              {
+                "given": {
+                  "moment": "isDamaged",
+                  "damageType": "lightning"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 0.5,
+                    "type": "lightning"
+                  }
+                }
+              },
+              {
+                "given": {
+                  "moment": "isDamaged",
+                  "damageType": "radiant"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 0.5,
+                    "type": "radiant"
+                  }
+                }
+              },
+              {
+                "given": {},
+                "expect": {
+                  "roll": {
+                    "mode": "autoSuccess",
+                    "on": "save",
+                    "for": "self"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Aura grants allies cover and resistance; a reaction turns a failed save into success and ends the spell. Data lacks the aura and the save override.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -6326,10 +7563,25 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key",
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Reaction reducing incoming damage by a roll, then optional retaliation save against the source; data only has the retaliation save, not the reduction.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -6385,10 +7637,40 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "hit",
+                  "activity": "spell"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 1,
+                    "type": "force"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "follow-up-action",
+              "ongoing-effect",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Summon only in data; needs two melee spell attacks per use, crit on 18+, repeat on later bonus actions. Data lacks the attacks and widened crit range.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -6453,10 +7735,64 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.88,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "enter"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              },
+              {
+                "given": {
+                  "moment": "turnEnd"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              },
+              {
+                "given": {
+                  "roll": "failedSave"
+                },
+                "expect": {
+                  "ends": "casterTurnStart"
+                }
+              },
+              {
+                "given": {
+                  "activity": "attack"
+                },
+                "expect": {
+                  "roll": {
+                    "mode": "disadvantage",
+                    "on": "attack",
+                    "for": "enemy"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "use-limit",
+              "use-time-choice",
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Emanation aura with save once per turn on enter or end turn, deafened until next caster turn, ranged attacks at disadvantage; aura and timing are not in data.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -6512,10 +7848,55 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "failedSave"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 1,
+                    "type": "force"
+                  }
+                }
+              },
+              {
+                "given": {
+                  "roll": "savedSave"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 0.5,
+                    "type": "force"
+                  }
+                }
+              },
+              {
+                "given": {},
+                "expect": {
+                  "chooses": "oneEffect"
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key",
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Summon only; the repeatable per-turn command with a save-for-damage or temp HP choice and spirit movement is not carried by data.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -6577,10 +7958,35 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "isHit",
+                  "activity": "melee"
+                },
+                "expect": {
+                  "attackerTakes": "activity"
+                }
+              }
+            ],
+            "unexpressed": [
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Once-per-turn retaliation damage when a melee attacker within 5 feet hits the target; data has a bare damage activity and the death save advantage change only.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -6708,10 +8114,50 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.9,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "enter"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              },
+              {
+                "given": {
+                  "moment": "turnEnd"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              },
+              {
+                "given": {},
+                "expect": {
+                  "denies": "healing"
+                }
+              }
+            ],
+            "unexpressed": [
+              "use-time-choice",
+              "use-limit",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Aura blocking healing, save on entry or turn end once per turn with prone and halved speed on success; plus circle options. Data lacks the repeat trigger and no-heal rule.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -6772,10 +8218,44 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.9,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "enter"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              },
+              {
+                "given": {
+                  "moment": "turnEnd"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              }
+            ],
+            "unexpressed": [
+              "ongoing-effect",
+              "use-limit",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Moving sphere with repeated save on entry, turn end or movement, once per turn, and save penalty die until next turn end; data has only the first save.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -6853,10 +8333,26 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-time-choice",
+              "ongoing-effect",
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Sphere pool with reaction resistance choice by damage type and ranged bonus attack with chosen type; spell ends at zero spheres. Choice at use time and ending are missing.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -6915,10 +8411,45 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.88,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "activity": "spell"
+                },
+                "expect": {
+                  "roll": {
+                    "mode": "advantage",
+                    "on": "save",
+                    "for": "self"
+                  }
+                }
+              },
+              {
+                "given": {
+                  "roll": "savedSave"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 0
+                  }
+                }
+              }
+            ]
+          }
         }
       },
       "why": "Advantage on saves against spells and magical effects, and no damage on a successful save for half effects; the official effect carries no changes and ddb has none.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -6993,10 +8524,34 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "sheds": "light"
+                }
+              }
+            ],
+            "unexpressed": [
+              "use-time-choice",
+              "ongoing-effect",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Attack each bonus action with chosen damage type, cover, and a reaction to deflect a single-target spell back at its caster; the deflection is absent from data.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -7121,10 +8676,25 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.88,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key",
+              "self-healing"
+            ]
+          }
         }
       },
       "why": "Triggers when the target casts using a slot: rolls hit dice for healing; the data lacks the trigger and dice spending (ddb heal is empty).",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -7196,10 +8766,41 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.88,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "ownTurnStart"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              },
+              {
+                "given": {},
+                "expect": {
+                  "chooses": "oneEffect"
+                }
+              }
+            ],
+            "unexpressed": [
+              "use-time-choice",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Chosen resistance type, flight, and an emanation burst at the start of each turn with save, prone; data lacks the recurring start-of-turn trigger and circle option.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -7255,10 +8856,24 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Ranged spell attack that ignores cover on the roll; data has the attack and damage but not the cover bypass.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -7315,10 +8930,44 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.9,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "enter"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              },
+              {
+                "given": {
+                  "moment": "turnEnd"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key",
+              "use-time-choice",
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Cylinder with repeated save on first entry or turn end once per turn, plus a save when a creature inside casts that can nullify the spell; data has only the initial save.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -7382,10 +9031,34 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "hit"
+                },
+                "expect": {
+                  "ends": "casterTurnStart"
+                }
+              }
+            ],
+            "unexpressed": [
+              "ongoing-effect"
+            ]
+          }
         }
       },
       "why": "Temp HP tied to spell duration ending at zero, climb speed, bite poisoning with linked incapacitated until next turn; data lacks the end-on-zero condition and timed linkage.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -7445,10 +9118,55 @@
           "at": "2026-11-21T19:58:31.483Z",
           "confidence": 0.85,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-15",
+            "at": "2026-12-01T09:24:43.867Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "targetType": "construct"
+                },
+                "expect": {
+                  "roll": {
+                    "mode": "autoSuccess",
+                    "on": "save",
+                    "for": "target"
+                  }
+                }
+              },
+              {
+                "given": {
+                  "targetType": "undead"
+                },
+                "expect": {
+                  "roll": {
+                    "mode": "autoSuccess",
+                    "on": "save",
+                    "for": "target"
+                  }
+                }
+              },
+              {
+                "given": {
+                  "roll": "failedSave"
+                },
+                "expect": {
+                  "denies": "actionAndBonus"
+                }
+              }
+            ]
+          }
         }
       },
       "why": "Save for half with halved speed; Constructs and Undead auto succeed and the target gets only action or bonus action next turn. Data lacks the type exemption and action limit.",
+      "hint": "beyond-engine",
       "state": "triaged"
     }
   ]

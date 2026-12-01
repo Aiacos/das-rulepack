@@ -1,6 +1,6 @@
 # What the registry holds, book by book
 
-Date: 2026-11-23 · counts only, recounted from `registry/*.json` and `registry/queue.json`.
+Date: 2026-12-01 · counts only, recounted from `registry/*.json` and `registry/queue.json`.
 
 One record per rulebook entry (a spell, a feat, an option, a class or subclass feature, a species or one of its traits, a
 background, an item, one feature of a monster's stat block). This page is **not** a measure of what works: a verdict says
@@ -12,12 +12,12 @@ what an entry needs, not that it is done, and only the last column counts rules 
 | Entries | 19,143 |
 | Joined to an item of the official Foundry module | 4,776 |
 | Joined to an item imported by DDB Importer (spells and items only) | 6,507 |
-| Verdict `core` · `none` · `data` | 1,059 · 2,708 · 2,525 |
-| Verdict `entry` (a rule is needed and not written yet) | 2,835 |
+| Verdict `core` · `none` · `data` | 1,107 · 2,710 · 2,533 |
+| Verdict `entry` (a rule is needed and not written yet) | 2,777 |
 | Verdict `unverifiable` (no text) | 272 |
 | Waiting for a person in `registry/queue.json` | 119 |
 | No verdict yet | 9,619 |
-| Rules the module registers | 222 |
+| Rules the module registers | 220 |
 
 Books published in or after 2024, and Tasha's and Xanathar's, were read entry by entry by reader agents
 (`docs/coverage-5e24.md` has the detail of the 2024-era ones). For the other older books only the entries that have an item
@@ -31,14 +31,14 @@ for spells and items only. How far one reading can be trusted: `docs/reader-agre
 | Book | Year | Entries | Official item | DDB item | `core` | `none` | `data` | `entry` | no text | Queued | No verdict | Rules shipped |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Astarion's Book of Hungers (`ABH`) | 2025 | 60 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 58 | 0 |
-| Eberron: Forge of the Artificer (`EFA`) | 2025 | 258 | 236 | 23 | 11 | 66 | 83 | 91 | 0 | 2 | 5 | 10 |
-| Forgotten Realms: Adventures in Faerûn (`FRAIF`) | 2025 | 277 | 262 | 84 | 11 | 62 | 94 | 105 | 0 | 5 | 0 | 6 |
-| Forgotten Realms: Heroes of Faerûn (`FRHOF`) | 2025 | 153 | 132 | 36 | 0 | 55 | 12 | 80 | 3 | 3 | 0 | 0 |
+| Eberron: Forge of the Artificer (`EFA`) | 2025 | 258 | 236 | 23 | 13 | 66 | 83 | 89 | 0 | 2 | 5 | 10 |
+| Forgotten Realms: Adventures in Faerûn (`FRAIF`) | 2025 | 277 | 262 | 84 | 27 | 62 | 100 | 83 | 0 | 5 | 0 | 6 |
+| Forgotten Realms: Heroes of Faerûn (`FRHOF`) | 2025 | 153 | 132 | 36 | 0 | 56 | 12 | 79 | 3 | 3 | 0 | 0 |
 | Lorwyn: First Light (`LFL`) | 2025 | 58 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 58 | 0 |
 | Netheril's Fall (`NF`) | 2025 | 43 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 43 | 0 |
-| Monster Manual (2025) (`XMM`) | 2025 | 2,147 | 2,114 | 1,626 | 280 | 475 | 913 | 460 | 0 | 19 | 0 | 164 |
-| Dungeon Master's Guide (2024) (`XDMG`) | 2024 | 596 | 393 | 462 | 167 | 208 | 116 | 56 | 36 | 13 | 0 | 4 |
-| Player's Handbook (2024) (`XPHB`) | 2024 | 1,464 | 1,235 | 629 | 588 | 501 | 145 | 133 | 79 | 6 | 10 | 17 |
+| Monster Manual (2025) (`XMM`) | 2025 | 2,147 | 2,114 | 1,626 | 294 | 475 | 914 | 445 | 0 | 19 | 0 | 164 |
+| Dungeon Master's Guide (2024) (`XDMG`) | 2024 | 596 | 393 | 462 | 170 | 208 | 116 | 53 | 36 | 13 | 0 | 4 |
+| Player's Handbook (2024) (`XPHB`) | 2024 | 1,464 | 1,235 | 629 | 589 | 501 | 145 | 132 | 79 | 6 | 10 | 15 |
 
 ## Before 2024
 
@@ -61,7 +61,7 @@ for spells and items only. How far one reading can be trusted: `docs/reader-agre
 | Explorer's Guide to Wildemount (`EGW`) | 2020 | 305 | 0 | 0 | 0 | 38 | 0 | 0 | 0 | 0 | 267 | 0 |
 | Muk's Guide to Everything He Learned From Tasha (`MGELFT`) | 2020 | 27 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 27 | 0 |
 | Mythic Odysseys of Theros (`MOT`) | 2020 | 346 | 0 | 98 | 0 | 20 | 24 | 53 | 0 | 1 | 248 | 0 |
-| Tasha's Cauldron of Everything (`TCE`) | 2020 | 608 | 404 | 120 | 0 | 169 | 60 | 333 | 9 | 29 | 6 | 5 |
+| Tasha's Cauldron of Everything (`TCE`) | 2020 | 608 | 404 | 120 | 12 | 170 | 61 | 319 | 9 | 29 | 6 | 5 |
 | Acquisitions Incorporated (`AI`) | 2019 | 164 | 0 | 51 | 0 | 17 | 8 | 24 | 0 | 1 | 114 | 1 |
 | Adventure with Muk (`AWM`) | 2019 | 43 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 43 | 0 |
 | Eberron: Rising from the Last War (`ERLW`) | 2019 | 371 | 0 | 48 | 0 | 26 | 13 | 16 | 0 | 0 | 316 | 0 |

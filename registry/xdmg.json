@@ -15325,17 +15325,47 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xdmg-002",
-          "at": "2026-11-21T19:58:26.128Z",
-          "confidence": 0.7,
-          "keys": [],
-          "similar": []
+          "by": "rule",
+          "at": "2026-12-01T09:24:50.037Z",
+          "was": {
+            "verdict": "entry",
+            "why": "no item data: a reaction cancels a low-level spell and the stone tracks canceled levels until it burns out; that needs a rule",
+            "triaged": {
+              "by": "reader-xdmg-002",
+              "at": "2026-11-21T19:58:26.128Z",
+              "confidence": 0.7,
+              "keys": [],
+              "similar": []
+            }
+          },
+          "reread": {
+            "by": "reread-w12-17",
+            "at": "2026-12-01T09:24:50.037Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "1a06582ee3406ddfd55d6bfb5c985c4fbe9dd94eae19a3b07766d848d7080bf5"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reread-w12s-04",
+              "at": "2026-12-01T09:29:06.913Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.297.1",
+                "sha": "1a06582ee3406ddfd55d6bfb5c985c4fbe9dd94eae19a3b07766d848d7080bf5"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "no item data: a reaction cancels a low-level spell and the stone tracks canceled levels until it burns out; that needs a rule",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -15623,17 +15653,47 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xdmg-003",
-          "at": "2026-11-21T19:58:26.453Z",
-          "confidence": 0.7,
-          "keys": [],
-          "similar": []
+          "by": "rule",
+          "at": "2026-12-01T09:24:50.037Z",
+          "was": {
+            "verdict": "entry",
+            "why": "no item data; a reaction cancels a spell of limited level and the stone burns out after 20 spell levels",
+            "triaged": {
+              "by": "reader-xdmg-003",
+              "at": "2026-11-21T19:58:26.453Z",
+              "confidence": 0.7,
+              "keys": [],
+              "similar": []
+            }
+          },
+          "reread": {
+            "by": "reread-w12-17",
+            "at": "2026-12-01T09:24:50.037Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "21a7de764aca7d0f58eecc8b1c4238a12be72478640b7dd360c4de901824c95e"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reread-w12s-04",
+              "at": "2026-12-01T09:29:06.913Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.297.1",
+                "sha": "21a7de764aca7d0f58eecc8b1c4238a12be72478640b7dd360c4de901824c95e"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "no item data; a reaction cancels a spell of limited level and the stone burns out after 20 spell levels",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -25152,38 +25212,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-u002",
-            "at": "2026-11-23T07:29:52.973Z",
+            "by": "reread-w12-17",
+            "at": "2026-12-01T09:24:50.037Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.291.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              "core": "0.297.1",
+              "sha": "a3d7bd5c281ccc03162b8a4e10ae347217f031d290bc308c86544bb3030d56f7"
             },
             "covered": false,
-            "beyond": [
-              {
-                "given": {
-                  "roll": "failedSave"
-                },
-                "expect": {
-                  "damage": {
-                    "fraction": 1,
-                    "type": "lightning"
-                  }
-                }
-              },
-              {
-                "given": {
-                  "moment": "enter"
-                },
-                "expect": {
-                  "subjected": "activity"
-                }
-              }
-            ],
             "unexpressed": [
+              "use-time-choice",
               "ongoing-effect",
-              "use-time-choice"
+              "follow-up-action"
             ]
           }
         }
@@ -33429,31 +33469,47 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xdmg-005",
-          "at": "2026-11-21T19:58:27.052Z",
-          "confidence": 0.7,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-01T09:24:50.037Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Cast of Dominate Beast is limited to Beasts with a swim speed; charges present in data but target restriction is not.",
+            "triaged": {
+              "by": "reader-xdmg-005",
+              "at": "2026-11-21T19:58:27.052Z",
+              "confidence": 0.7,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-i006",
-            "at": "2026-11-22T23:41:44.930Z",
+            "by": "reread-w12-17",
+            "at": "2026-12-01T09:24:50.037Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              "core": "0.297.1",
+              "sha": "b4dfd2cb6f3c66d24f2eb180902de8210f4f6998dc0339a9b4454ba40f4263f0"
             },
-            "covered": false,
-            "unexpressed": [
-              "target-state"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reread-w12s-04",
+              "at": "2026-12-01T09:29:06.913Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.297.1",
+                "sha": "b4dfd2cb6f3c66d24f2eb180902de8210f4f6998dc0339a9b4454ba40f4263f0"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Cast of Dominate Beast is limited to Beasts with a swim speed; charges present in data but target restriction is not.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {

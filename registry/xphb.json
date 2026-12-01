@@ -24767,7 +24767,17 @@
             },
             "covered": true,
             "coveredBy": "engine",
-            "provisional": true
+            "second": {
+              "by": "reread-w12s-07",
+              "at": "2026-12-01T09:29:09.301Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.297.1",
+                "sha": "034f6acab027f706a17094e4ecc7d6b1157d686ee93483938a82f0b38891c964"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
@@ -47159,38 +47169,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-018",
-          "at": "2026-11-21T19:50:49.918Z",
-          "confidence": 0.75,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-01T09:24:53.507Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Heal-block until start of its next turn is an effect with a timed end; the effect carries no changes or statuses, so data lacks the block.",
+            "triaged": {
+              "by": "reader-xphb-018",
+              "at": "2026-11-21T19:50:49.918Z",
+              "confidence": 0.75,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-t007",
-            "at": "2026-11-22T07:08:44.868Z",
-            "confidence": 0.75,
+            "by": "reread-w12-23",
+            "at": "2026-12-01T09:24:53.507Z",
+            "confidence": 0.85,
             "reading": {
-              "core": "0.290.0",
-              "sha": "4d902b7191435b3f73338fff8a29de171846610964f5307d0db9bbefcd0fc904"
+              "core": "0.297.1",
+              "sha": "1449f054de7401caef1c12789c64c0ff4af8b9a07addbe87d335ae5154c28775"
             },
-            "covered": false,
-            "beyond": [
-              {
-                "given": {
-                  "roll": "hit"
-                },
-                "expect": {
-                  "ends": "casterTurnStart"
-                }
-              }
-            ]
+            "covered": true,
+            "second": {
+              "by": "reread-w12s-11",
+              "at": "2026-12-01T09:29:12.076Z",
+              "confidence": 0.85,
+              "reading": {
+                "core": "0.297.1",
+                "sha": "1449f054de7401caef1c12789c64c0ff4af8b9a07addbe87d335ae5154c28775"
+              },
+              "covered": true
+            }
           }
         }
       },
-      "why": "Heal-block until start of its next turn is an effect with a timed end; the effect carries no changes or statuses, so data lacks the block.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core reads this feature's text and a reader found nothing beyond it",
       "state": "triaged"
     },
     {
@@ -47316,10 +47333,24 @@
           "at": "2026-11-21T19:50:49.918Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-19",
+            "at": "2026-12-01T09:23:09.790Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -48147,10 +48178,24 @@
           "at": "2026-11-21T19:50:49.918Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-19",
+            "at": "2026-12-01T09:23:09.790Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -48570,10 +48615,24 @@
           "at": "2026-11-21T19:50:49.918Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-19",
+            "at": "2026-12-01T09:23:09.790Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -48704,10 +48763,24 @@
           "at": "2026-11-21T19:50:49.918Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-19",
+            "at": "2026-12-01T09:23:09.790Z",
+            "confidence": 0.72,
+            "view": {
+              "core": "0.297.1",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-time-choice"
+            ]
+          }
         }
       },
       "why": "On hit, the spirit picks a creature nearby for temp HP; a choice at use time, data has a heal activity only.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -48768,10 +48841,24 @@
           "at": "2026-11-21T19:50:49.918Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-19",
+            "at": "2026-12-01T09:23:09.790Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -49080,21 +49167,21 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-t007",
-            "at": "2026-11-22T07:08:44.868Z",
-            "confidence": 0.75,
+            "by": "reread-w12-23",
+            "at": "2026-12-01T09:24:53.507Z",
+            "confidence": 0.8,
             "reading": {
-              "core": "0.290.0",
-              "sha": "a99c35ca8505a1492b31f6e495cee938fe0a111571df850b2e4da45845ab46cc"
+              "core": "0.297.1",
+              "sha": "ded286a4abba6ba3434146c930129a8ed91bcecfd5eec82308a43cfbfd471b1a"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
-                  "roll": "failedSave"
+                  "moment": "turnStart"
                 },
                 "expect": {
-                  "ends": "bearerTurnStart"
+                  "subjected": "activity"
                 }
               }
             ]
@@ -49229,10 +49316,24 @@
           "at": "2026-11-21T19:50:49.918Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-19",
+            "at": "2026-12-01T09:23:09.790Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Attack count scales with the spell level and it also uses the breath weapon; a utility activity cannot express this.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -49431,10 +49532,24 @@
           "at": "2026-11-21T19:50:49.918Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-19",
+            "at": "2026-12-01T09:23:09.790Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -49686,10 +49801,24 @@
           "at": "2026-11-21T19:50:49.918Z",
           "confidence": 0.75,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-19",
+            "at": "2026-12-01T09:23:09.790Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -50103,10 +50232,24 @@
           "at": "2026-11-21T19:50:50.217Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-19",
+            "at": "2026-12-01T09:23:09.790Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Attack count scales with spell level; only a generic utility activity exists, so a rule is needed.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -50415,10 +50558,24 @@
           "at": "2026-11-21T19:50:50.217Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-19",
+            "at": "2026-12-01T09:23:09.790Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Attack count scales with spell level; only a generic utility activity exists, so a rule is needed.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -51153,10 +51310,24 @@
           "at": "2026-11-21T19:50:50.217Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12-19",
+            "at": "2026-12-01T09:23:09.790Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.297.1",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Attack count scales with spell level; only a generic utility activity exists, so a rule is needed.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {

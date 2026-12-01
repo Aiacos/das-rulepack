@@ -10692,10 +10692,33 @@
           "at": "2026-11-21T19:58:28.835Z",
           "confidence": 0.8,
           "keys": [],
-          "similar": []
+          "similar": [],
+          "reread": {
+            "by": "reread-w12b-06",
+            "at": "2026-12-01T09:28:49.491Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.297.1",
+              "sha": "d6fe8e31c2f8e5ef6a9359563b135f92f94573e272d3613c225146e57c10e3aa"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "teleports": "self"
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key",
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Reaction teleport after melee damage then a halving-speed save on nearby creatures; data has the save only, no trigger or movement.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -12447,18 +12470,48 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-efa-006",
-          "at": "2026-11-21T19:58:29.145Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": []
+          "by": "rule",
+          "at": "2026-12-01T09:23:09.125Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Reaction to being hit that halves the damage; data has a use-expending utility only. Generic Core entry applies.",
+            "triaged": {
+              "by": "reader-efa-006",
+              "at": "2026-11-21T19:58:29.145Z",
+              "confidence": 0.85,
+              "keys": [],
+              "similar": []
+            }
+          },
+          "reread": {
+            "by": "reread-w12-16",
+            "at": "2026-12-01T09:23:09.125Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.297.1",
+              "sha": "eded8fe63706ae7180c58efb1818561b6ea9064e7b417edee741b4eaf9fcc9a0"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reread-w12s-05",
+              "at": "2026-12-01T09:29:01.994Z",
+              "confidence": 0.78,
+              "view": {
+                "core": "0.297.1",
+                "sha": "eded8fe63706ae7180c58efb1818561b6ea9064e7b417edee741b4eaf9fcc9a0"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Reaction to being hit that halves the damage; data has a use-expending utility only. Generic Core entry applies.",
       "state": "triaged"
     },
     {
@@ -12759,40 +12812,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-efa-006",
-          "at": "2026-11-21T19:58:29.145Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-01T09:24:51.455Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Disadvantage on checks and attacks while in sunlight; data lacks any effect. Generic Core entry applies.",
+            "triaged": {
+              "by": "reader-efa-006",
+              "at": "2026-11-21T19:58:29.145Z",
+              "confidence": 0.85,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-t006",
-            "at": "2026-11-22T07:08:43.881Z",
-            "confidence": 0.75,
+            "by": "reread-w12-22",
+            "at": "2026-12-01T09:24:51.455Z",
+            "confidence": 0.8,
             "reading": {
-              "core": "0.290.0",
-              "sha": "5c58eaa3036c3c058344612ceea6d509cc4c0cefb06d8238cb4ad1b416a5a847"
+              "core": "0.297.1",
+              "sha": "f460e8705030a412da699848dc9b9330434620ea600d0140377080cb1bd419cf"
             },
-            "covered": false,
-            "beyond": [
-              {
-                "given": {},
-                "expect": {
-                  "roll": {
-                    "mode": "disadvantage",
-                    "on": "check",
-                    "for": "self"
-                  }
-                }
-              }
-            ]
+            "covered": true,
+            "second": {
+              "by": "reread-w12s-10",
+              "at": "2026-12-01T09:29:09.935Z",
+              "confidence": 0.9,
+              "reading": {
+                "core": "0.297.1",
+                "sha": "f460e8705030a412da699848dc9b9330434620ea600d0140377080cb1bd419cf"
+              },
+              "covered": true
+            }
           }
         }
       },
-      "why": "Disadvantage on checks and attacks while in sunlight; data lacks any effect. Generic Core entry applies.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core reads this feature's text and a reader found nothing beyond it",
       "state": "triaged"
     },
     {

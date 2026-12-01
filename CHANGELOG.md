@@ -5,6 +5,9 @@
 - Checked against DAS · Core 0.297.1: the engine reads the 1,404 swept entries exactly as 0.296.0 did; no rule changes.
 - New test: the engine's item verdict (on its main after 0.297.1) and the pack's own comparison with the engine's reading
   agree; what the pack registers has no key the verdict calls redundant.
+- Tasha's Cauldron of Everything, Heroes of Faerûn and Adventures in Faerûn read against DAS · Core 0.297.1 (two blind
+  readers for every "already covered"): 58 entries need no pack rule (the engine, the item's data, or nothing to
+  automate), 385 are recorded with what the text asks beyond the engine. The stale rereads of the 2024 books were read again.
 
 ## 0.7.0 — 2026-11-30 (beta)
 

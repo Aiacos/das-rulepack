@@ -217,13 +217,6 @@
     "confidence": 0.8
   },
   {
-    "key": "xdmg:item:trident-of-fish-command",
-    "reason": "person",
-    "by": "drafter-y002",
-    "why": "the swim speed limit on the beast target has no condition or key; the cast and charges are data",
-    "confidence": 0.8
-  },
-  {
     "key": "xdmg:item:wave",
     "reason": "person",
     "by": "drafter-y003",
@@ -378,27 +371,11 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:barbed-devil/trait/barbed-hide",
-    "reason": "person",
-    "by": "drafter-q002",
-    "why": "turn-start damage must pick only creatures in a grapple with the devil; no drafter key selects them",
-    "confidence": 0.75,
-    "reoffered": true
-  },
-  {
     "key": "xmm:monster:bearded-devil/action/infernal-glaive",
     "reason": "person",
     "by": "drafter-q002",
     "why": "the wound is ongoing state with several ways to close and the item has no effect to carry it",
     "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:beholder/bonus/antimagic-cone",
-    "reason": "person",
-    "by": "drafter-q002",
-    "why": "a cone suppressing magic: no drafter key",
-    "confidence": 0.9,
     "reoffered": true
   },
   {
@@ -529,13 +506,6 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:dretch/action/fetid-cloud",
-    "reason": "person",
-    "by": "drafter-r001",
-    "why": "the engine already reads it: poison from the data, its ending, lost reactions and the one-action limit from the reading",
-    "confidence": 0.85
-  },
-  {
     "key": "xmm:monster:elemental-cataclysm/action/cataclysmic-event",
     "reason": "person",
     "by": "drafter-v003",
@@ -568,27 +538,11 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:fire-elemental/trait/fire-form",
-    "reason": "person",
-    "by": "drafter-v004",
-    "why": "damage when the creature moves into another's space, once per turn: no moment or key for it",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xmm:monster:fire-elemental/trait/water-susceptibility",
     "reason": "person",
     "by": "drafter-v004",
     "why": "damage from moving through or being doused with water: no moment or key for it",
     "confidence": 0.9,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:flesh-golem/trait/aversion-to-fire",
-    "reason": "person",
-    "by": "drafter-v004",
-    "why": "a penalty after taking one damage type needs a damage-type test the trigger steps lack",
-    "confidence": 0.8,
     "reoffered": true
   },
   {
@@ -622,13 +576,6 @@
     "why": "moving through creatures and objects, and damage for ending a turn inside an object: no engine fact for being inside an object",
     "confidence": 0.8,
     "reoffered": true
-  },
-  {
-    "key": "xmm:monster:giant-ape/action/boulder-toss",
-    "reason": "person",
-    "by": "drafter-r001",
-    "why": "the engine already reads it: save and half damage are data, the size-limited fall is in the reading",
-    "confidence": 0.9
   },
   {
     "key": "xmm:monster:giant-axe-beak/action/sharpened-beak",
@@ -837,25 +784,11 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:merfolk-wavebender/action/aquatic-burst",
-    "reason": "person",
-    "by": "drafter-r001",
-    "why": "the engine already reads it: damage is data, the fall of large or smaller targets is in the reading",
-    "confidence": 0.9
-  },
-  {
     "key": "xmm:monster:merfolk-wavebender/reaction/watery-rebuke",
     "reason": "person",
     "by": "drafter-r001",
     "why": "the engine already reads it: the save and damage are data, the size-limited shove is in the reading; the reaction cue is the table's",
     "confidence": 0.8
-  },
-  {
-    "key": "xmm:monster:merrow/action/harpoon",
-    "reason": "person",
-    "by": "drafter-r001",
-    "why": "the engine already reads it: damage is data, the size-limited pull on a hit is in the reading",
-    "confidence": 0.9
   },
   {
     "key": "xmm:monster:mimic/trait/adhesive-object-form-only",
@@ -1018,13 +951,6 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:shambling-mound/action/charged-tendril",
-    "reason": "person",
-    "by": "drafter-r001",
-    "why": "the engine already reads it: both damage parts are data, the size-limited pull on a hit is in the reading",
-    "confidence": 0.9
-  },
-  {
     "key": "xmm:monster:shield-guardian/trait/bound",
     "reason": "person",
     "by": "drafter-v010",
@@ -1121,13 +1047,6 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:tough-boss/action/warhammer",
-    "reason": "person",
-    "by": "drafter-r001",
-    "why": "the engine already reads it: damage is data, the size-limited shove on a hit is in the reading",
-    "confidence": 0.9
-  },
-  {
     "key": "xmm:monster:troll/trait/loathsome-limbs",
     "reason": "code",
     "by": "drafter-v012",
@@ -1221,14 +1140,6 @@
     "by": "drafter-v013",
     "why": "data already deals the damage and applies both conditions; size, capacity, suffocation and the grapple-bound damage have no drafter key",
     "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:water-elemental/trait/freeze",
-    "reason": "person",
-    "by": "drafter-v013",
-    "why": "a slow placed when cold damage is taken, with a duration: no drafter key applies an effect on that moment",
-    "confidence": 0.85,
     "reoffered": true
   },
   {
