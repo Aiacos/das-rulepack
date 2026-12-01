@@ -1739,11 +1739,76 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-15",
+          "at": "2026-12-01T09:53:59.688Z",
+          "core": "0.297.1",
+          "rule": "3a90522e1bdc899faf34ebcaf0aec3bc924367dc0ce5397a5758e5a0d7738db4"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.524Z",
+          "core": "0.297.1",
+          "rule": "3a90522e1bdc899faf34ebcaf0aec3bc924367dc0ce5397a5758e5a0d7738db4",
+          "emits": "aaaa1562e46c6958c85999a443d674fd41dfc67536d4f4716e6c0605bad341ae",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "5e418a92a4522733551b21412e108b5e4100a56d18920dcc4ccc1b79eefb83dd"
+          }
         }
       },
       "why": "Frightening save has an effect, but 24-hour immunity and the inspiration rider on the source are not in data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The fright from a failed save ends at the close of the user's following turn.",
+        "entry": {
+          "effectEnds": {
+            "jSQuIMh5gK6vbvk2": "casterTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "frightened"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "casterTurnEnd"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "immunity-after-save",
+            "count": 1
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "frhof:feat:dragonscarred",
@@ -1981,11 +2046,78 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-15",
+          "at": "2026-12-01T09:53:59.688Z",
+          "core": "0.297.1",
+          "rule": "2bb1117a880889fe154a0df447fa346d1a41b93b74dac29dad822d052db94dea"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.525Z",
+          "core": "0.297.1",
+          "rule": "2bb1117a880889fe154a0df447fa346d1a41b93b74dac29dad822d052db94dea",
+          "emits": "71c1b0849fcae3a5c40310899f1b04d94cfa8a66da347068cc00cc8acda168aa",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "aa619a81a46d6162408ce7517c0ee1b6ea24848e3d93fceed3b885eba2e8e77c"
+          }
         }
       },
       "why": "Disengage terrain rule plus a Wisdom save for disadvantage on saves; effect lasts until next turn and is limited per proficiency; data partly there.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A flustered target rolls its saves at a disadvantage until the user's following turn is over.",
+        "entry": {
+          "effectEnds": {
+            "qcGxA9i7QOy0g0Ak": "casterTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "roll": {
+                "mode": "disadvantage",
+                "on": "save",
+                "for": "target"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "casterTurnEnd"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "table-ruling",
+            "count": 1
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "frhof:feat:genie-magic",
@@ -2623,11 +2755,69 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-16",
+          "at": "2026-12-01T09:54:00.615Z",
+          "core": "0.297.1",
+          "rule": "c3f0ea0a805a7bdb7ae7404119554b12e0889818102e810201b4b7f60f45083c",
+          "person": true,
+          "because": "ignoresResistance"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.526Z",
+          "core": "0.297.1",
+          "rule": "c3f0ea0a805a7bdb7ae7404119554b12e0889818102e810201b4b7f60f45083c",
+          "emits": "f1a2b41e832f4760f013d41300b2a2f082afcdff5d2592f011e4e198661d4e6d",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "9b4114eee265b559852c1f3c0d58c8f6e72ffb5f98c252ad9cabf0a003374c97"
+          }
         }
       },
       "why": "Once-per-turn extra hit dice added to Radiant spell damage, and ignoring Radiant resistance; data lacks these.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Radiant damage the user deals ignores resistance to radiant.",
+        "entry": {
+          "ignoresResistance": {
+            "types": [
+              "radiant"
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "damageType": "radiant"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 1,
+                "type": "radiant"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "frhof:feat:spellfire-spark",
@@ -3054,11 +3244,61 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-18",
+          "at": "2026-12-01T09:54:03.062Z",
+          "core": "0.297.1",
+          "rule": "27a5b76eed64f1f31ecc6ed8eb9b90369ef496242366671de5162ae4eecc1e76"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.526Z",
+          "core": "0.297.1",
+          "rule": "27a5b76eed64f1f31ecc6ed8eb9b90369ef496242366671de5162ae4eecc1e76",
+          "emits": "40926016e3d7d48dbf5c25c8e1cb5d4b30702d1d6f6e35d069b557a1261dc6f7",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "09cd88f684ed445214e1e644e6f51163973d7e9a9bffaea3cbb84a738f1a0589"
+          }
         }
       },
       "why": "Reaction teleport and invisibility riders on the Inspired Eclipse use, plus a d6 swap for the die; data has activities but not these timings.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The granted invisibility ends when the recipient's next turn begins.",
+        "entry": {
+          "effectEnds": {
+            "YhKSlGUbGsIaJlGD": "bearerTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "ends": "bearerTurnStart"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Moon 14"
+      },
+      "state": "gated"
     },
     {
       "key": "frhof:feature:bard/moon/3/college-of-the-moon",
@@ -3170,11 +3410,86 @@
               "trigger-filter"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-18",
+          "at": "2026-12-01T09:54:03.062Z",
+          "core": "0.297.1",
+          "rule": "6b91a5a8a5ceb1420c17bad4ea04f748f994d9dd93790aa6bc3dd31f895cbd93",
+          "person": true,
+          "because": "breaksOn"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.527Z",
+          "core": "0.297.1",
+          "rule": "6b91a5a8a5ceb1420c17bad4ea04f748f994d9dd93790aa6bc3dd31f895cbd93",
+          "emits": "69418081b4898a8d5b0e8cca5c6b37f615967908d9f1fc78535e8ce4338e20eb",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "a7a5520c77d208d6753eaf603be7b38021a54b166bf07f4372ea083161ee75fe"
+          }
         }
       },
       "why": "Invisibility ending early on attack/damage/spell, teleport as part of the bonus action, and once-per-turn heal boost are circumstances data cannot express.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Teleports the bard 30 feet; its invisibility ends at its next turn or when it attacks, deals damage or casts; the speed boost ends after the healed creature's next turn.",
+        "entry": {
+          "teleport": {
+            "distance": 30,
+            "units": "ft",
+            "activity": "BDvndpGS01CsGOUP"
+          },
+          "effectEnds": {
+            "GB694PN6XGnGOc0V": "casterTurnStart",
+            "h2fM3EvwoZhWsulF": "bearerTurnEnd"
+          },
+          "breaksOn": [
+            "attack",
+            "damage",
+            "spell"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "teleports": "self"
+            }
+          },
+          {
+            "given": {},
+            "expect": {
+              "ends": "casterTurnStart"
+            }
+          },
+          {
+            "given": {},
+            "expect": {
+              "ends": "bearerTurnEnd"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "table-ruling",
+            "count": 1
+          }
+        ],
+        "origin": "Moon 3"
+      },
+      "state": "gated"
     },
     {
       "key": "frhof:feature:bard/moon/3/primal-lore",
@@ -4653,11 +4968,72 @@
               "ongoing-effect"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-18",
+          "at": "2026-12-01T09:54:03.062Z",
+          "core": "0.297.1",
+          "rule": "8b651125dc879c884de19309c531c46e88552e5f7cf8c728ed71cb26d44360ee",
+          "person": true,
+          "because": "emanation"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.528Z",
+          "core": "0.297.1",
+          "rule": "8b651125dc879c884de19309c531c46e88552e5f7cf8c728ed71cb26d44360ee",
+          "emits": "867b38301953fce14946bbcaed79ce2b249a6580dce136b7de9f848e7ef5f346",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "7731d5d778d35705178abf23eb77dea9a1eaedcf8467a197aa5487ede8adf788"
+          }
         }
       },
       "why": "Form tied to Hunter's Mark with start-of-turn emanation damage, immunities, movement through creatures and end-of-turn force damage.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "While in the form, the cold pulse hits chosen creatures around the ranger at the start of each of its turns.",
+        "entry": {
+          "emanation": {
+            "on": "ownTurnStart",
+            "activity": "fmd3RftvhB8jMgI3",
+            "affects": "enemy",
+            "whileActive": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "ownTurnStart"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 3
+          },
+          {
+            "unexpressed": "table-ruling",
+            "count": 1
+          }
+        ],
+        "origin": "Winter Walker 15"
+      },
+      "state": "gated"
     },
     {
       "key": "frhof:feature:ranger/winter-walker/3/frigid-explorer",
@@ -5329,11 +5705,98 @@
               "ongoing-effect"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-18",
+          "at": "2026-12-01T09:54:03.062Z",
+          "core": "0.297.1",
+          "rule": "7b914c7d0ae06c622e285ebcf10da4b5d16a2fa7848008df32e8de81c39ed2cf"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.530Z",
+          "core": "0.297.1",
+          "rule": "7b914c7d0ae06c622e285ebcf10da4b5d16a2fa7848008df32e8de81c39ed2cf",
+          "emits": "edf911f208ecd9ca57034e5b8e1aa4c77c6bf84e238f43c017e0dfb88f4f1360",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "92887e407e9098721c5c2650e840dd8950f8939abb00480587d223712f8d9ccc"
+          }
         }
       },
       "why": "Cunning Strike option with a repeated save each turn, advantage against the frightened target and the cost die.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Once its own turn is over, the scared creature tries the save again; a success frees it.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "endOfTurn",
+              "via": "effect",
+              "fromEffect": "QCrtOB3YmjifFdTO",
+              "do": [
+                {
+                  "type": "resave"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "frightened"
+              }
+            }
+          },
+          {
+            "given": {
+              "moment": "endOfTurn",
+              "roll": "savedSave"
+            },
+            "expect": {
+              "condition": {
+                "ended": "frightened"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {
+              "targetStatus": "frightened"
+            },
+            "expect": {
+              "roll": {
+                "mode": "advantage",
+                "on": "attack",
+                "for": "self"
+              }
+            },
+            "because": "no-key"
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Scion of the Three 9"
+      },
+      "state": "gated"
     },
     {
       "key": "frhof:feature:sorcerer/spellfire/14/honed-spellfire",
@@ -7789,11 +8252,134 @@
               "trigger-filter"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-14",
+          "at": "2026-12-01T09:53:58.719Z",
+          "core": "0.297.1",
+          "rule": "8c787202ba96acd190c4135d3afcc70b88236533b4a87663248264cd3bde3cde",
+          "person": true,
+          "because": "selfZone"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.532Z",
+          "core": "0.297.1",
+          "rule": "8c787202ba96acd190c4135d3afcc70b88236533b4a87663248264cd3bde3cde",
+          "emits": "6afa0eb631e2d27b291981c1b5ab57571d04c8776d7dabbe20551c6e469ad0ae",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "d9e5224e09818f20bbdd3d3bdba67feaf323bb3e945781939c4ce56bc994a17a"
+          }
         }
       },
       "why": "Emanation aura with save once per turn on enter or end turn, deafened until next caster turn, ranged attacks at disadvantage; aura and timing are not in data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Creatures entering the noise field or ending a turn in it save again; deafness fades when the caster's next turn begins.",
+        "entry": {
+          "selfZone": {
+            "Kp4FocISru3OyCeK": {
+              "type": "radius",
+              "size": 10,
+              "units": "ft"
+            }
+          },
+          "triggers": [
+            {
+              "on": [
+                "enter",
+                "turnEnd"
+              ],
+              "do": [
+                {
+                  "type": "replay",
+                  "activity": "lLOy0jFLtFX4TtFv"
+                }
+              ]
+            }
+          ],
+          "zoneAffects": "enemy",
+          "effectEnds": {
+            "rYj32NuxdH8RJw72": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "the replay names one activity id; the official item holds it"
+          }
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "enter"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "moment": "turnEnd"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "deafened"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "casterTurnStart"
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0.5
+              }
+            }
+          },
+          {
+            "given": {},
+            "expect": {
+              "affects": "enemies"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "trigger-filter",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "frhof:spell:conjure-constructs",
@@ -8154,11 +8740,137 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-14",
+          "at": "2026-12-01T09:53:58.719Z",
+          "core": "0.297.1",
+          "rule": "ce864cc6566a75deb6a1d5e4328655882e012ea255c598ccbb867e9b1bff37f7",
+          "person": true,
+          "because": "aura"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.533Z",
+          "core": "0.297.1",
+          "rule": "ce864cc6566a75deb6a1d5e4328655882e012ea255c598ccbb867e9b1bff37f7",
+          "emits": "b92ce90f2c217eed3cd3c0d3aceccc99b59ae7a33877534bafbfae7ab9507084",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "3d63f8b01b4c9d8fc7b18bb9f91c57da6714b6e222ea8b0ab4e423dd613891d1"
+          }
         }
       },
       "why": "Aura blocking healing, save on entry or turn end once per turn with prone and halved speed on success; plus circle options. Data lacks the repeat trigger and no-heal rule.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The dirge field makes creatures that enter or end a turn in it save again, and those inside cannot heal.",
+        "entry": {
+          "selfZone": {
+            "6AEnf6WomTBwbtPX": {
+              "type": "radius",
+              "size": 60,
+              "units": "ft"
+            }
+          },
+          "triggers": [
+            {
+              "on": [
+                "enter",
+                "turnEnd"
+              ],
+              "do": [
+                {
+                  "type": "replay"
+                }
+              ]
+            }
+          ],
+          "zoneAffects": "enemy",
+          "aura": {
+            "radius": 60,
+            "units": "ft",
+            "affects": "enemy",
+            "effect": "jbTn1EbfuRxsuR92"
+          },
+          "blocksHealing": [
+            "jbTn1EbfuRxsuR92"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "the aura names one effect id; the official item holds it"
+          }
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "enter"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "moment": "turnEnd"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "prone"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0.5
+              }
+            }
+          },
+          {
+            "given": {},
+            "expect": {
+              "affects": "enemies"
+            }
+          },
+          {
+            "given": {},
+            "expect": {
+              "denies": "healing"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 2
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "frhof:spell:doomtide",
@@ -8252,11 +8964,120 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-14",
+          "at": "2026-12-01T09:53:58.719Z",
+          "core": "0.297.1",
+          "rule": "d16c8a837eb5877e93ceb727b3d14ae31b8af0c88a45da38665307c576ba3ec9",
+          "person": true,
+          "because": "selfZone"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.533Z",
+          "core": "0.297.1",
+          "rule": "d16c8a837eb5877e93ceb727b3d14ae31b8af0c88a45da38665307c576ba3ec9",
+          "emits": "0285a3567f0e762449e7e8a71065714d93ddab4eafec6c06228fc2719267b7d0",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "be19716e29a27826604e0fddfec8a40b34dbc1e7e154bf16c5691172d848672b"
+          }
         }
       },
       "why": "Moving sphere with repeated save on entry, turn end or movement, once per turn, and save penalty die until next turn end; data has only the first save.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Creatures entering the fog or ending a turn in it save again; the save penalty ends after the target's next turn.",
+        "entry": {
+          "selfZone": {
+            "1IG4whzRRbDvWzxo": {
+              "type": "sphere",
+              "size": 20,
+              "units": "ft"
+            }
+          },
+          "triggers": [
+            {
+              "on": [
+                "enter",
+                "turnEnd"
+              ],
+              "do": [
+                {
+                  "type": "replay"
+                }
+              ]
+            }
+          ],
+          "effectEnds": {
+            "7Nj8ryyHdxKpoEQe": "bearerTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "the area and replay are set on the official activity only"
+          }
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "enter"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "moment": "turnEnd"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "bearerTurnEnd"
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0.5
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 2
+          },
+          {
+            "unexpressed": "out-of-combat",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "frhof:spell:elminsters-effulgent-spheres",
@@ -8349,11 +9170,90 @@
               "trigger-filter"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-14",
+          "at": "2026-12-01T09:53:58.719Z",
+          "core": "0.297.1",
+          "rule": "3398361599a0e8ed11383e60dc2352805c50c66567925bb2d81ae1bef38216e6"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.535Z",
+          "core": "0.297.1",
+          "rule": "3398361599a0e8ed11383e60dc2352805c50c66567925bb2d81ae1bef38216e6",
+          "emits": "a4c2a5710521a9aef6f1558ab632ea1ce1cc418b75c7b46ec7fa41d0a958c781",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "020ed5010ac4ba53811e552cbeb92e3cbbb8b2961ba57dfc6ada7b2fc77c9011",
+            "ddb-importer": "372721368e42bfb667ad02f1eaa163d251b1122d4b223bc06eaff4eb25571cfd"
+          }
         }
       },
       "why": "Sphere pool with reaction resistance choice by damage type and ranged bonus attack with chosen type; spell ends at zero spheres. Choice at use time and ending are missing.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Absorbing energy picks a single resistance sphere, which fades when the caster's next turn starts.",
+        "entry": {
+          "choice": {
+            "effects": "one"
+          },
+          "effectEnds": {
+            "Dqub3USZoPPxwiLE": "casterTurnStart",
+            "jool4VGnsBOI3AyP": "casterTurnStart",
+            "no9gAtdli0aOOueV": "casterTurnStart",
+            "BFluXbNH5nXNnzId": "casterTurnStart",
+            "R2rdmvqYSGl1cHhD": "casterTurnStart",
+            "fJOTcYhd2fFZlbLn": "casterTurnStart",
+            "3jE6fTfBYmgIBWUN": "casterTurnStart",
+            "rZEkMLEgHp7TzT43": "casterTurnStart",
+            "mLvCDwLV89cnSaBx": "casterTurnStart",
+            "2rZqoF8J95MlgMdb": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official",
+          "ddb-importer"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "chooses": "oneEffect"
+            }
+          },
+          {
+            "given": {},
+            "expect": {
+              "ends": "casterTurnStart"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          },
+          {
+            "unexpressed": "use-time-choice",
+            "count": 1
+          }
+        ],
+        "alsoAs": [
+          {
+            "identifier": "elminsters-effulgent-spheres",
+            "origin": "ddb-importer"
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "frhof:spell:elminsters-elusion",
@@ -8797,11 +9697,94 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-14",
+          "at": "2026-12-01T09:53:58.719Z",
+          "core": "0.297.1",
+          "rule": "9024103d0eeaa7b4c04ef75e349e8800a382feecd31cf088bbb9ae3b70af1eae"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.536Z",
+          "core": "0.297.1",
+          "rule": "9024103d0eeaa7b4c04ef75e349e8800a382feecd31cf088bbb9ae3b70af1eae",
+          "emits": "0fe283a09734674cd0af7c9cefa8a53f7fd5cb615b0b82ceebb2b4800099553a",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "39a769e4ce448ab97d4f1d25d22627f1da8a3a6fce912d74e40d2592335be55e"
+          }
         }
       },
       "why": "Chosen resistance type, flight, and an emanation burst at the start of each turn with save, prone; data lacks the recurring start-of-turn trigger and circle option.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Each of the caster's turns starts with a burst that makes chosen creatures nearby save or be knocked prone.",
+        "entry": {
+          "emanation": {
+            "on": "ownTurnStart",
+            "activity": "rdmRNL63QtA7zh1S",
+            "affects": "enemy"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "the emanation names one activity id; the official item holds it"
+          }
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "ownTurnStart"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "prone"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0.5
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "use-time-choice",
+            "count": 2
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "frhof:spell:spellfire-flare",
@@ -8964,11 +9947,116 @@
               "use-limit"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-14",
+          "at": "2026-12-01T09:53:58.719Z",
+          "core": "0.297.1",
+          "rule": "5d54d0daaed43b08da26465a91d88fd2ec489c054c5126213a912ad830aee987",
+          "person": true,
+          "because": "selfZone"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.537Z",
+          "core": "0.297.1",
+          "rule": "5d54d0daaed43b08da26465a91d88fd2ec489c054c5126213a912ad830aee987",
+          "emits": "5ce979520be0c93c2e9095dd15c404aab2d3bdbe8fabd7235382825040e05886",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b00f63feb9465afcd7b7c2c148dc303a254c8ee0aa892eecc0489676e64fc34e"
+          }
         }
       },
       "why": "Cylinder with repeated save on first entry or turn end once per turn, plus a save when a creature inside casts that can nullify the spell; data has only the initial save.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Creatures entering the pillar or ending a turn inside save again; designated creatures are spared.",
+        "entry": {
+          "selfZone": {
+            "FYfPb6ScQN3lS7vL": {
+              "type": "circle",
+              "size": 20,
+              "units": "ft"
+            }
+          },
+          "triggers": [
+            {
+              "on": [
+                "enter",
+                "turnEnd"
+              ],
+              "do": [
+                {
+                  "type": "replay"
+                }
+              ]
+            }
+          ],
+          "zoneAffects": "enemy"
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "the area and replay are set on the official activity only"
+          }
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "enter"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "moment": "turnEnd"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0.5
+              }
+            }
+          },
+          {
+            "given": {},
+            "expect": {
+              "affects": "enemies"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 2
+          },
+          {
+            "unexpressed": "out-of-combat",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "frhof:spell:sylunes-viper",
@@ -9055,11 +10143,85 @@
               "ongoing-effect"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-14",
+          "at": "2026-12-01T09:53:58.719Z",
+          "core": "0.297.1",
+          "rule": "829e55fe2cb1b41423649255c2fa3ad8e4eabab9b047fc6d0c87acc6f85bd36c"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.537Z",
+          "core": "0.297.1",
+          "rule": "829e55fe2cb1b41423649255c2fa3ad8e4eabab9b047fc6d0c87acc6f85bd36c",
+          "emits": "d97d797830a95b5584747a03417e21e252070ebde904930c25fe66df39ae015f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "98661c3647383da14e0ab243621b7a2631ab804828b133212dcb5775daabc759",
+            "ddb-importer": "1b54b743eda2a1679d69aaa87f7b095913b7a5e45d7741a22c38a09798376d58"
+          }
         }
       },
       "why": "Temp HP tied to spell duration ending at zero, climb speed, bite poisoning with linked incapacitated until next turn; data lacks the end-on-zero condition and timed linkage.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The bite's poison and incapacitation last until the caster's next turn begins.",
+        "entry": {
+          "effectEnds": {
+            "8OxRTR73JiXF80JO": "casterTurnStart",
+            "O5FVukEiJLrLGmy7": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official",
+          "ddb-importer"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "condition": {
+                "applied": "poisoned"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "condition": {
+                "applied": "incapacitated"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "ends": "casterTurnStart"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "frhof:spell:wardaway",
@@ -9163,11 +10325,111 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-14",
+          "at": "2026-12-01T09:53:58.719Z",
+          "core": "0.297.1",
+          "rule": "98c8198960093f667bb512714fa512d49f8d39601b0cbdae4b6c52d1804e6dbe"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.538Z",
+          "core": "0.297.1",
+          "rule": "98c8198960093f667bb512714fa512d49f8d39601b0cbdae4b6c52d1804e6dbe",
+          "emits": "8294e00d23956863107b3380ff87f7f68c1f01da7f6917dea981ddee14b9b4e1",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "615885f92a0d2c2dcb8fee2049cff627f4d895ced81c863794c6856f80817007",
+            "ddb-importer": "91d122013858d07b5ba60c24458fa1218a0ff2dbc1dc780203024fdd9a9d3010"
+          }
         }
       },
       "why": "Save for half with halved speed; Constructs and Undead auto succeed and the target gets only action or bonus action next turn. Data lacks the type exemption and action limit.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Constructs and undead pass automatically; on a failure the target gets only an action or a bonus action.",
+        "entry": {
+          "saveAutoSuccess": {
+            "types": [
+              "construct",
+              "undead"
+            ]
+          },
+          "actionOrBonus": [
+            "xqZ1J6Zs1UO98acX",
+            "jV2r831kQYO51yOH"
+          ],
+          "effectEnds": {
+            "xqZ1J6Zs1UO98acX": "casterTurnStart",
+            "jV2r831kQYO51yOH": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official",
+          "ddb-importer"
+        ],
+        "assert": [
+          {
+            "given": {
+              "targetType": "construct"
+            },
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "target"
+              }
+            }
+          },
+          {
+            "given": {
+              "targetType": "undead"
+            },
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "target"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "denies": "actionAndBonus"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "casterTurnStart"
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0.5
+              }
+            }
+          }
+        ]
+      },
+      "state": "gated"
     }
   ]
 }

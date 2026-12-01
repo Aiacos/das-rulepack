@@ -1921,7 +1921,7 @@
       "edition": "2024",
       "owner": "Adult Deep Dragon",
       "section": "legendary",
-      "identifier": "",
+      "identifier": "fraif-adult-deep-dragon-spore-salvo",
       "page": 258,
       "srd": false,
       "text": {
@@ -1996,9 +1996,102 @@
               "outcome": "second-unsure"
             }
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-20",
+          "at": "2026-12-01T09:53:51.731Z",
+          "core": "0.297.1",
+          "rule": "a2c1e053876194f5044b156c569799482f4d7eddeb59a54dfd86f7e48c59b93b",
+          "person": true,
+          "because": "effectDurations"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.478Z",
+          "core": "0.297.1",
+          "rule": "a2c1e053876194f5044b156c569799482f4d7eddeb59a54dfd86f7e48c59b93b",
+          "item": "ff65238134b3f75418487ce1fc63f494a9cb3be6e63327a3b046aa6ea0413c1f",
+          "delta": [
+            "effectDurations"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "spore-salvo",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.478Z",
+          "core": "0.297.1",
+          "rule": "a2c1e053876194f5044b156c569799482f4d7eddeb59a54dfd86f7e48c59b93b",
+          "emits": "bf5884312dddb30408d75d1bedc5c08bf06034034ad053b1203061a38a694fd1",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ff65238134b3f75418487ce1fc63f494a9cb3be6e63327a3b046aa6ea0413c1f"
+          }
         }
       },
-      "state": "triaged"
+      "sources": {
+        "weesRRRRRIPhFffD": "fraif-adult-deep-dragon-spore-salvo"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The poisoning lasts at most one minute; repeat saves come from the engine.",
+        "entry": {
+          "effectDurations": {
+            "BSdnwX8vHzIVwzPX": {
+              "seconds": 60
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "poisoned"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 1,
+                "type": "poison"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "use-limit",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Adult Deep Dragon"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:adult-deep-dragon/trait/legendary-resistance",
@@ -2008,7 +2101,7 @@
       "edition": "2024",
       "owner": "Adult Deep Dragon",
       "section": "trait",
-      "identifier": "legendary-resistance",
+      "identifier": "fraif-adult-deep-dragon-legendary-resistance",
       "page": 258,
       "srd": false,
       "text": {
@@ -2079,11 +2172,89 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-20",
+          "at": "2026-12-01T09:53:51.731Z",
+          "core": "0.297.1",
+          "rule": "ed6cfd212527526c4e41081b3913620b3d5b96a9102519bec2259f730cca2240",
+          "person": true,
+          "because": "rollBonus"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.478Z",
+          "core": "0.297.1",
+          "rule": "ed6cfd212527526c4e41081b3913620b3d5b96a9102519bec2259f730cca2240",
+          "item": "619c69231376c62d60b01ce454ed1ceb701213d9571e619756bc744a058b93e2",
+          "delta": [
+            "rollBonus"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "legendary-resistance",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.479Z",
+          "core": "0.297.1",
+          "rule": "ed6cfd212527526c4e41081b3913620b3d5b96a9102519bec2259f730cca2240",
+          "emits": "0ae33cf57e8a14bf15c138b12d614afccc63e46eb460c5b7da3b54eedb7eedb1",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "619c69231376c62d60b01ce454ed1ceb701213d9571e619756bc744a058b93e2"
+          }
         }
       },
       "why": "Choice at the moment of a failed save to succeed instead; data only has a resource-spending activity.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "4XTYxgoetb9au2Tb": "fraif-adult-deep-dragon-legendary-resistance"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Spends one use to turn a failed save of its own into a success.",
+        "entry": {
+          "rollBonus": {
+            "activity": "nLPRJi7ipeAet7ir",
+            "on": [
+              "save"
+            ],
+            "succeed": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Adult Deep Dragon"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:adult-spirit-dragon/action/multiattack",
@@ -2279,7 +2450,7 @@
       "edition": "2024",
       "owner": "Adult Spirit Dragon",
       "section": "action",
-      "identifier": "",
+      "identifier": "fraif-adult-spirit-dragon-time-warping-breath",
       "page": 278,
       "srd": false,
       "text": {
@@ -2354,9 +2525,97 @@
               "outcome": "second-unsure"
             }
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-20",
+          "at": "2026-12-01T09:53:51.731Z",
+          "core": "0.297.1",
+          "rule": "8a621b460c0ddcabee0aff9706b47595b997b183b5a0a8c0c517b0c7b630058b",
+          "person": true,
+          "because": "effectDurations"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.480Z",
+          "core": "0.297.1",
+          "rule": "8a621b460c0ddcabee0aff9706b47595b997b183b5a0a8c0c517b0c7b630058b",
+          "item": "bf1a8f4364a6be16524bbc9728ede75cdc619bde02e87319a12b98e54d5a5fb6",
+          "delta": [
+            "effectDurations"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "time-warping-breath",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.480Z",
+          "core": "0.297.1",
+          "rule": "8a621b460c0ddcabee0aff9706b47595b997b183b5a0a8c0c517b0c7b630058b",
+          "emits": "66d1b86bb3a549aa90b6ade0b63936c2c39f179bb2ea2818b0163a13437e9071",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "bf1a8f4364a6be16524bbc9728ede75cdc619bde02e87319a12b98e54d5a5fb6"
+          }
         }
       },
-      "state": "triaged"
+      "sources": {
+        "NVRC9DxcvzQuHD5S": "fraif-adult-spirit-dragon-time-warping-breath"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The slowing lasts at most one minute; repeat saves and limits come from the engine.",
+        "entry": {
+          "effectDurations": {
+            "TtWQtIHcERimWtgm": {
+              "seconds": 60
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "denies": "reactions"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "denies": "actionAndBonus"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "target-state",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Adult Spirit Dragon"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:adult-spirit-dragon/legendary/pounce",
@@ -2508,7 +2767,7 @@
       "edition": "2024",
       "owner": "Adult Spirit Dragon",
       "section": "legendary",
-      "identifier": "",
+      "identifier": "fraif-adult-spirit-dragon-unearth-ruins",
       "page": 278,
       "srd": false,
       "text": {
@@ -2575,11 +2834,91 @@
               "use-limit"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-20",
+          "at": "2026-12-01T09:53:51.731Z",
+          "core": "0.297.1",
+          "rule": "d477404832c951af803638f6c522f733b777afe68d14037caf56ba87fbdd29e4",
+          "person": true,
+          "because": "difficultTerrain"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.482Z",
+          "core": "0.297.1",
+          "rule": "d477404832c951af803638f6c522f733b777afe68d14037caf56ba87fbdd29e4",
+          "item": "9ba7072113f5f45e0a33d8a239713cf2a8bc963848b3e502046c7618ac370b0f",
+          "delta": [
+            "difficultTerrain"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "unearth-ruins",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.482Z",
+          "core": "0.297.1",
+          "rule": "d477404832c951af803638f6c522f733b777afe68d14037caf56ba87fbdd29e4",
+          "emits": "a01dd9035823556fa9b0485b272edde68f8eb6c88ddd805019ad186367028b99",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "9ba7072113f5f45e0a33d8a239713cf2a8bc963848b3e502046c7618ac370b0f"
+          }
         }
       },
       "why": "Difficult terrain zone, save damage plus prone are in data; terrain and the use-again limit are not.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "M3leroGml4qttnv0": "fraif-adult-spirit-dragon-unearth-ruins"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The ground in the raised area becomes difficult terrain.",
+        "entry": {
+          "difficultTerrain": {
+            "cost": 2
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "prone"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "use-limit",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Adult Spirit Dragon"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:adult-spirit-dragon/trait/legendary-resistance",
@@ -2589,7 +2928,7 @@
       "edition": "2024",
       "owner": "Adult Spirit Dragon",
       "section": "trait",
-      "identifier": "legendary-resistance",
+      "identifier": "fraif-adult-spirit-dragon-legendary-resistance",
       "page": 278,
       "srd": false,
       "text": {
@@ -2660,11 +2999,89 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-20",
+          "at": "2026-12-01T09:53:51.731Z",
+          "core": "0.297.1",
+          "rule": "1b83bae69b71df631322c7c59c70e044e0317ff9de155b279720aa4cf926d4c1",
+          "person": true,
+          "because": "rollBonus"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.483Z",
+          "core": "0.297.1",
+          "rule": "1b83bae69b71df631322c7c59c70e044e0317ff9de155b279720aa4cf926d4c1",
+          "item": "49a5760b251625310daeaaae62ac81dc760b850db3a3b2f0782c4f025a26bc82",
+          "delta": [
+            "rollBonus"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "legendary-resistance",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.483Z",
+          "core": "0.297.1",
+          "rule": "1b83bae69b71df631322c7c59c70e044e0317ff9de155b279720aa4cf926d4c1",
+          "emits": "f9fa2c378eed97576a718d664c605741b9616ecd9f16641e763e902767774097",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "49a5760b251625310daeaaae62ac81dc760b850db3a3b2f0782c4f025a26bc82"
+          }
         }
       },
       "why": "Choice at the moment of a failed save to succeed instead; data only has a resource-spending activity.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "HqBRO9Jt9sV2nYz4": "fraif-adult-spirit-dragon-legendary-resistance"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Spends one use to turn a failed save of its own into a success.",
+        "entry": {
+          "rollBonus": {
+            "activity": "nLPRJi7ipeAet7ir",
+            "on": [
+              "save"
+            ],
+            "succeed": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Adult Spirit Dragon"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:adult-spirit-dragon/trait/spellcasting",
@@ -3126,7 +3543,7 @@
       "edition": "2024",
       "owner": "Ancient Deep Dragon",
       "section": "legendary",
-      "identifier": "",
+      "identifier": "fraif-ancient-deep-dragon-spore-salvo",
       "page": 259,
       "srd": false,
       "text": {
@@ -3201,9 +3618,102 @@
               "outcome": "second-unsure"
             }
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-20",
+          "at": "2026-12-01T09:53:51.731Z",
+          "core": "0.297.1",
+          "rule": "64539d6f0c27e6bf1b67457d0d92f13e3bcb4b2a0b8a64e9b6a1f2bd73f7d07f",
+          "person": true,
+          "because": "effectDurations"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.485Z",
+          "core": "0.297.1",
+          "rule": "64539d6f0c27e6bf1b67457d0d92f13e3bcb4b2a0b8a64e9b6a1f2bd73f7d07f",
+          "item": "cf601f69e416fc2a8f86eb6fbb9a123ae6779bd720f973a17c3c8a8844deceeb",
+          "delta": [
+            "effectDurations"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "spore-salvo",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.485Z",
+          "core": "0.297.1",
+          "rule": "64539d6f0c27e6bf1b67457d0d92f13e3bcb4b2a0b8a64e9b6a1f2bd73f7d07f",
+          "emits": "7eeb568c52517aff311dd6260b24a68a79461c4b327cf012405e9b3d15d94d9b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "cf601f69e416fc2a8f86eb6fbb9a123ae6779bd720f973a17c3c8a8844deceeb"
+          }
         }
       },
-      "state": "triaged"
+      "sources": {
+        "7KKFzKVpY8zdlXDx": "fraif-ancient-deep-dragon-spore-salvo"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The poisoning lasts at most one minute; repeat saves come from the engine.",
+        "entry": {
+          "effectDurations": {
+            "HRKjaj9BBpqNGfvV": {
+              "seconds": 60
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "poisoned"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 1,
+                "type": "poison"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "use-limit",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Ancient Deep Dragon"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:ancient-deep-dragon/trait/legendary-resistance",
@@ -3213,7 +3723,7 @@
       "edition": "2024",
       "owner": "Ancient Deep Dragon",
       "section": "trait",
-      "identifier": "legendary-resistance",
+      "identifier": "fraif-ancient-deep-dragon-legendary-resistance",
       "page": 259,
       "srd": false,
       "text": {
@@ -3284,11 +3794,89 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-20",
+          "at": "2026-12-01T09:53:51.731Z",
+          "core": "0.297.1",
+          "rule": "dc10cada0b5730e52e9cec9d93e89ca34a6d265544ead272939f60368d537681",
+          "person": true,
+          "because": "rollBonus"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.486Z",
+          "core": "0.297.1",
+          "rule": "dc10cada0b5730e52e9cec9d93e89ca34a6d265544ead272939f60368d537681",
+          "item": "619c69231376c62d60b01ce454ed1ceb701213d9571e619756bc744a058b93e2",
+          "delta": [
+            "rollBonus"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "legendary-resistance",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.486Z",
+          "core": "0.297.1",
+          "rule": "dc10cada0b5730e52e9cec9d93e89ca34a6d265544ead272939f60368d537681",
+          "emits": "09c3385631d816334e17eacc40fe1c7f908874713d4fccd37b82e9f7b06fee98",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "619c69231376c62d60b01ce454ed1ceb701213d9571e619756bc744a058b93e2"
+          }
         }
       },
       "why": "Choice at the moment of a failed save to succeed instead; data only has a resource-spending activity.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "5UytPA1vOqOQmtQu": "fraif-ancient-deep-dragon-legendary-resistance"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Spends one use to turn a failed save of its own into a success.",
+        "entry": {
+          "rollBonus": {
+            "activity": "nLPRJi7ipeAet7ir",
+            "on": [
+              "save"
+            ],
+            "succeed": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Ancient Deep Dragon"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:ancient-spirit-dragon/action/multiattack",
@@ -3483,7 +4071,7 @@
       "edition": "2024",
       "owner": "Ancient Spirit Dragon",
       "section": "action",
-      "identifier": "time-warping-breath",
+      "identifier": "fraif-ancient-spirit-dragon-time-warping-breath",
       "page": 279,
       "srd": false,
       "text": {
@@ -3520,7 +4108,8 @@
           ],
           "data": {
             "sha256": "7cb0a5f4fcf7999198766450e10881d71b029af9bd30f2f5cd6f42b8db46492b"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -3557,9 +4146,97 @@
               "outcome": "second-unsure"
             }
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-20",
+          "at": "2026-12-01T09:53:51.731Z",
+          "core": "0.297.1",
+          "rule": "28ebb7614dba852d459539a05f4efe83de28ef68840cc0e605cb0d3f6c38ed17",
+          "person": true,
+          "because": "effectDurations"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.488Z",
+          "core": "0.297.1",
+          "rule": "28ebb7614dba852d459539a05f4efe83de28ef68840cc0e605cb0d3f6c38ed17",
+          "item": "a9aaf589026f9764026b0c450836c33497c74ef5bdac644d635a8e3b58050969",
+          "delta": [
+            "effectDurations"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "time-warping-breath",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.488Z",
+          "core": "0.297.1",
+          "rule": "28ebb7614dba852d459539a05f4efe83de28ef68840cc0e605cb0d3f6c38ed17",
+          "emits": "013ad18aaa06592db796bc7e1ceaf0a52a3f2514b8f46c7e759ed0a67d6be469",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "a9aaf589026f9764026b0c450836c33497c74ef5bdac644d635a8e3b58050969"
+          }
         }
       },
-      "state": "triaged"
+      "sources": {
+        "Uwel3zu3f3zZ78W5": "fraif-ancient-spirit-dragon-time-warping-breath"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The slowing lasts at most one minute; repeat saves and limits come from the engine.",
+        "entry": {
+          "effectDurations": {
+            "TtWQtIHcERimWtgm": {
+              "seconds": 60
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "denies": "reactions"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "denies": "actionAndBonus"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "target-state",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Ancient Spirit Dragon"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:ancient-spirit-dragon/legendary/pounce",
@@ -3710,7 +4387,7 @@
       "edition": "2024",
       "owner": "Ancient Spirit Dragon",
       "section": "legendary",
-      "identifier": "unearth-ruins",
+      "identifier": "fraif-ancient-spirit-dragon-unearth-ruins",
       "page": 279,
       "srd": false,
       "text": {
@@ -3747,7 +4424,8 @@
           ],
           "data": {
             "sha256": "eaff5c61381f8786424a316dafc811e44356652732fad88f79c4e5261f9be31f"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -3776,11 +4454,91 @@
               "use-limit"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-20",
+          "at": "2026-12-01T09:53:51.731Z",
+          "core": "0.297.1",
+          "rule": "122f1cb674555932da6a9f34e6fb8d5adbb67d92edecf2b5a43ba590f60d6b77",
+          "person": true,
+          "because": "difficultTerrain"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.490Z",
+          "core": "0.297.1",
+          "rule": "122f1cb674555932da6a9f34e6fb8d5adbb67d92edecf2b5a43ba590f60d6b77",
+          "item": "0510f3cb8a661a61996812a8b4668d4d00f0fef96c154196948057031cf6aae9",
+          "delta": [
+            "difficultTerrain"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "unearth-ruins",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.490Z",
+          "core": "0.297.1",
+          "rule": "122f1cb674555932da6a9f34e6fb8d5adbb67d92edecf2b5a43ba590f60d6b77",
+          "emits": "650e38c9935c2a37dcd6ffffce2c68b41c854dac2f80b446ef5c971dfb0ba095",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "0510f3cb8a661a61996812a8b4668d4d00f0fef96c154196948057031cf6aae9"
+          }
         }
       },
       "why": "Difficult terrain zone, save damage plus prone are in data; terrain and the use-again limit are not.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "uEkousO3ok15K08A": "fraif-ancient-spirit-dragon-unearth-ruins"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The ground in the raised area becomes difficult terrain.",
+        "entry": {
+          "difficultTerrain": {
+            "cost": 2
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "prone"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "use-limit",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Ancient Spirit Dragon"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:ancient-spirit-dragon/trait/legendary-resistance",
@@ -3790,7 +4548,7 @@
       "edition": "2024",
       "owner": "Ancient Spirit Dragon",
       "section": "trait",
-      "identifier": "legendary-resistance",
+      "identifier": "fraif-ancient-spirit-dragon-legendary-resistance",
       "page": 279,
       "srd": false,
       "text": {
@@ -3861,11 +4619,89 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-20",
+          "at": "2026-12-01T09:53:51.731Z",
+          "core": "0.297.1",
+          "rule": "b8c883e07cb68f89aa518b742b0051ca085c70143bcbdd40b1e7e6ec121e82a5",
+          "person": true,
+          "because": "rollBonus"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.490Z",
+          "core": "0.297.1",
+          "rule": "b8c883e07cb68f89aa518b742b0051ca085c70143bcbdd40b1e7e6ec121e82a5",
+          "item": "49a5760b251625310daeaaae62ac81dc760b850db3a3b2f0782c4f025a26bc82",
+          "delta": [
+            "rollBonus"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "legendary-resistance",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.490Z",
+          "core": "0.297.1",
+          "rule": "b8c883e07cb68f89aa518b742b0051ca085c70143bcbdd40b1e7e6ec121e82a5",
+          "emits": "2d34c2fe34cb6faa1060f3be63c4d07394b9f647ad9f93a06b7c3b69cbe8907e",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "49a5760b251625310daeaaae62ac81dc760b850db3a3b2f0782c4f025a26bc82"
+          }
         }
       },
       "why": "Choice at the moment of a failed save to succeed instead; data only has a resource-spending activity.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "CvUHnZhzsTPNDhVw": "fraif-ancient-spirit-dragon-legendary-resistance"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Spends one use to turn a failed save of its own into a success.",
+        "entry": {
+          "rollBonus": {
+            "activity": "nLPRJi7ipeAet7ir",
+            "on": [
+              "save"
+            ],
+            "succeed": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Ancient Spirit Dragon"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:ancient-spirit-dragon/trait/spellcasting",
@@ -4866,7 +5702,7 @@
       "edition": "2024",
       "owner": "Beast of Malar",
       "section": "trait",
-      "identifier": "legendary-resistance",
+      "identifier": "fraif-beast-of-malar-legendary-resistance",
       "page": 251,
       "srd": false,
       "text": {
@@ -4899,7 +5735,8 @@
           "effects": [],
           "data": {
             "sha256": "5c1b5a91808957a3789890429f188492e58b10cb9b39be776f034fb869a2b775"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -4936,11 +5773,89 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-20",
+          "at": "2026-12-01T09:53:51.731Z",
+          "core": "0.297.1",
+          "rule": "ca8b4ac639fc73f23ace2b47aa9268ed290847f5649062a3d4c7fbc16d767350",
+          "person": true,
+          "because": "rollBonus"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.491Z",
+          "core": "0.297.1",
+          "rule": "ca8b4ac639fc73f23ace2b47aa9268ed290847f5649062a3d4c7fbc16d767350",
+          "item": "49a5760b251625310daeaaae62ac81dc760b850db3a3b2f0782c4f025a26bc82",
+          "delta": [
+            "rollBonus"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "legendary-resistance",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.491Z",
+          "core": "0.297.1",
+          "rule": "ca8b4ac639fc73f23ace2b47aa9268ed290847f5649062a3d4c7fbc16d767350",
+          "emits": "960b55fa33ac7cc1699f6540344f59bc723aa238211175d2f6241ca8cbae8d3a",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "49a5760b251625310daeaaae62ac81dc760b850db3a3b2f0782c4f025a26bc82"
+          }
         }
       },
       "why": "Choice at the moment of a failed save to succeed instead; data only has a resource-spending activity.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "VDEFKKClhgqpmav3": "fraif-beast-of-malar-legendary-resistance"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Spends one use to turn a failed save of its own into a success.",
+        "entry": {
+          "rollBonus": {
+            "activity": "nLPRJi7ipeAet7ir",
+            "on": [
+              "save"
+            ],
+            "succeed": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Beast of Malar"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:beast-of-malar/trait/magic-resistance",
@@ -5679,7 +6594,7 @@
       "edition": "2024",
       "owner": "Biha Babir",
       "section": "trait",
-      "identifier": "legendary-resistance",
+      "identifier": "fraif-biha-babir-legendary-resistance",
       "page": 253,
       "srd": false,
       "text": {
@@ -5712,7 +6627,8 @@
           "effects": [],
           "data": {
             "sha256": "11f1d4e2c39cb096267191a472f6c835afff62fef094c48917ab76f79ef89626"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -5749,11 +6665,89 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-21",
+          "at": "2026-12-01T09:53:53.459Z",
+          "core": "0.297.1",
+          "rule": "168c06de566cadd04615699a9f8d74bc69288d27ef2a5efae93a98790d0e0c7f",
+          "person": true,
+          "because": "rollBonus"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.493Z",
+          "core": "0.297.1",
+          "rule": "168c06de566cadd04615699a9f8d74bc69288d27ef2a5efae93a98790d0e0c7f",
+          "item": "121c243d9f8dd0010ae76429191160788e3693b7740bdf50afdd9f57d4ae517a",
+          "delta": [
+            "rollBonus"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "legendary-resistance",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.493Z",
+          "core": "0.297.1",
+          "rule": "168c06de566cadd04615699a9f8d74bc69288d27ef2a5efae93a98790d0e0c7f",
+          "emits": "1f691739e2d0588b52993f993a94b344b0bce4b736256c174d777fbc0bfe1c03",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "121c243d9f8dd0010ae76429191160788e3693b7740bdf50afdd9f57d4ae517a"
+          }
         }
       },
       "why": "Choice at the moment of a failed save to succeed instead; data only has a resource-spending activity.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "EB4Edf43pCx3XtOH": "fraif-biha-babir-legendary-resistance"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "After failing a save, the creature may spend a use to succeed instead.",
+        "entry": {
+          "rollBonus": {
+            "activity": "nLPRJi7ipeAet7ir",
+            "on": [
+              "save"
+            ],
+            "succeed": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Biha Babir"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:biha-babir/trait/spellcasting",
@@ -7104,7 +8098,7 @@
       "edition": "2024",
       "owner": "Dead Three Scion",
       "section": "trait",
-      "identifier": "legendary-resistance",
+      "identifier": "fraif-dead-three-scion-legendary-resistance",
       "page": 256,
       "srd": false,
       "text": {
@@ -7161,11 +8155,83 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-21",
+          "at": "2026-12-01T09:53:53.459Z",
+          "core": "0.297.1",
+          "rule": "fcbcd6b284294f5c9d98abdf8506b574e9268c87a87fe2babc151deefdb5d149",
+          "person": true,
+          "because": "rollBonus"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.497Z",
+          "core": "0.297.1",
+          "rule": "fcbcd6b284294f5c9d98abdf8506b574e9268c87a87fe2babc151deefdb5d149",
+          "item": "49a5760b251625310daeaaae62ac81dc760b850db3a3b2f0782c4f025a26bc82",
+          "delta": [
+            "rollBonus"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "legendary-resistance",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.497Z",
+          "core": "0.297.1",
+          "rule": "fcbcd6b284294f5c9d98abdf8506b574e9268c87a87fe2babc151deefdb5d149",
+          "emits": "7d4c0c58c98888061e9bd1b2ada7a633b19c494022d1449daf940a141bdc1553",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "49a5760b251625310daeaaae62ac81dc760b850db3a3b2f0782c4f025a26bc82"
+          }
         }
       },
       "why": "Choice to turn a failed save into a success at use time; data only spends the resource, nothing applies the swap.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "1d5Fa30lTEtJWJOy": "fraif-dead-three-scion-legendary-resistance"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "After failing a save, the creature may spend a use to succeed instead.",
+        "entry": {
+          "rollBonus": {
+            "activity": "nLPRJi7ipeAet7ir",
+            "on": [
+              "save"
+            ],
+            "succeed": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "origin": "Dead Three Scion"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:dead-three-scion/trait/magic-resistance",
@@ -7574,7 +8640,7 @@
       "edition": "2024",
       "owner": "Drow Elite Warrior of Lolth",
       "section": "action",
-      "identifier": "drow-hand-crossbow",
+      "identifier": "fraif-drow-elite-warrior-of-lolth-drow-hand-crossbow",
       "page": 260,
       "srd": false,
       "text": {
@@ -7636,11 +8702,115 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-21",
+          "at": "2026-12-01T09:53:53.459Z",
+          "core": "0.297.1",
+          "rule": "2ded61d65ea3f111811f7e29a0eb4b9c6e311c4d22e464b3061eadfe4dcce5bb",
+          "person": true,
+          "because": "actionEnds"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.499Z",
+          "core": "0.297.1",
+          "rule": "2ded61d65ea3f111811f7e29a0eb4b9c6e311c4d22e464b3061eadfe4dcce5bb",
+          "item": "d9faa079aee346ed02927b2d090da33c176b4262a66955f8eff1e2e92a34974e",
+          "delta": [
+            "actionEnds",
+            "onHit"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "drow-hand-crossbow",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.499Z",
+          "core": "0.297.1",
+          "rule": "2ded61d65ea3f111811f7e29a0eb4b9c6e311c4d22e464b3061eadfe4dcce5bb",
+          "emits": "d0d7ef5b7aafef714b7933bd389f68aa47e28402f57a0b2975345cfaa4a87460",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "d9faa079aee346ed02927b2d090da33c176b4262a66955f8eff1e2e92a34974e"
+          }
         }
       },
       "why": "Poison-and-sleep rider ends when the target takes damage or is woken; data applies both statuses with no end-on-event.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "DzTBV5x72yTNA3JF": "fraif-drow-elite-warrior-of-lolth-drow-hand-crossbow"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A hit forces the poison save; a nearby creature can spend its action to wake the sleeping target.",
+        "entry": {
+          "onHit": {
+            "save": "XPUznl9nCszD1Pno"
+          },
+          "actionEnds": {
+            "vhjC0GRAh2K2H5b5": {
+              "by": "other",
+              "verb": "wake"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "affects": "target"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "poisoned"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "unconscious"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "isDamaged"
+            },
+            "because": "no-key"
+          }
+        ],
+        "origin": "Drow Elite Warrior of Lolth"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:drow-elite-warrior-of-lolth/action/multiattack",
@@ -7746,7 +8916,7 @@
       "edition": "2024",
       "owner": "Drow Elite Warrior of Lolth",
       "section": "trait",
-      "identifier": "",
+      "identifier": "fraif-drow-elite-warrior-of-lolth-fey-ancestry",
       "page": 260,
       "srd": false,
       "text": {
@@ -7792,11 +8962,87 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-21",
+          "at": "2026-12-01T09:53:53.459Z",
+          "core": "0.297.1",
+          "rule": "6192d8326d7c577c845d93d13542e3ee1182a7f6fdaa0a180c5a7ee9562e9bf4",
+          "person": true,
+          "because": "saveAdvantage"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.500Z",
+          "core": "0.297.1",
+          "rule": "6192d8326d7c577c845d93d13542e3ee1182a7f6fdaa0a180c5a7ee9562e9bf4",
+          "item": "c1b01d0887e2cbd0cc5ab65e5aaf4ba9253aa03da751ad151c6a48b90e001a61",
+          "delta": [],
+          "same": [
+            "saveAdvantage"
+          ],
+          "changes": [],
+          "triggers": "none",
+          "original": "fey-ancestry",
+          "carried": [
+            "saveAdvantage"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.500Z",
+          "core": "0.297.1",
+          "rule": "6192d8326d7c577c845d93d13542e3ee1182a7f6fdaa0a180c5a7ee9562e9bf4",
+          "emits": "1ecb9965d30b91047beb9e31884b2ca3751836d245f04ba5714e2fe94578dd91",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c1b01d0887e2cbd0cc5ab65e5aaf4ba9253aa03da751ad151c6a48b90e001a61"
+          }
         }
       },
       "why": "Advantage on saves against one condition plus immunity to magical sleep; circumstance-limited, not in data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "D86VaF8v9GRqIY6q": "fraif-drow-elite-warrior-of-lolth-fey-ancestry"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Saves against the charmed condition are rolled with advantage.",
+        "entry": {
+          "saveAdvantage": [
+            "charmed"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "roll": {
+                "mode": "advantage",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Drow Elite Warrior of Lolth"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:drow-elite-warrior-of-lolth/trait/sunlight-sensitivity",
@@ -8026,7 +9272,7 @@
       "edition": "2024",
       "owner": "Drow Mage of Lolth",
       "section": "trait",
-      "identifier": "",
+      "identifier": "fraif-drow-mage-of-lolth-fey-ancestry",
       "page": 261,
       "srd": false,
       "text": {
@@ -8072,11 +9318,87 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-21",
+          "at": "2026-12-01T09:53:53.459Z",
+          "core": "0.297.1",
+          "rule": "f05a3654d77d0059a5e9df85ff62c48742c38379ce84fafa23c486844d8c0827",
+          "person": true,
+          "because": "saveAdvantage"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.501Z",
+          "core": "0.297.1",
+          "rule": "f05a3654d77d0059a5e9df85ff62c48742c38379ce84fafa23c486844d8c0827",
+          "item": "c1b01d0887e2cbd0cc5ab65e5aaf4ba9253aa03da751ad151c6a48b90e001a61",
+          "delta": [],
+          "same": [
+            "saveAdvantage"
+          ],
+          "changes": [],
+          "triggers": "none",
+          "original": "fey-ancestry",
+          "carried": [
+            "saveAdvantage"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.501Z",
+          "core": "0.297.1",
+          "rule": "f05a3654d77d0059a5e9df85ff62c48742c38379ce84fafa23c486844d8c0827",
+          "emits": "b5ea94734b88198204708ee202ae3377552307931958222984518cf5e3b591d8",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c1b01d0887e2cbd0cc5ab65e5aaf4ba9253aa03da751ad151c6a48b90e001a61"
+          }
         }
       },
       "why": "Advantage on saves against one condition plus immunity to magical sleep; circumstance-limited, not in data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "ZQlQ3IxFypK6BZmT": "fraif-drow-mage-of-lolth-fey-ancestry"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Saves against the charmed condition are rolled with advantage.",
+        "entry": {
+          "saveAdvantage": [
+            "charmed"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "roll": {
+                "mode": "advantage",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Drow Mage of Lolth"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:drow-mage-of-lolth/trait/spellcasting",
@@ -8386,7 +9708,7 @@
       "edition": "2024",
       "owner": "Drow of Lolth",
       "section": "trait",
-      "identifier": "",
+      "identifier": "fraif-drow-of-lolth-fey-ancestry",
       "page": 260,
       "srd": false,
       "text": {
@@ -8432,11 +9754,87 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-21",
+          "at": "2026-12-01T09:53:53.459Z",
+          "core": "0.297.1",
+          "rule": "5396437958d0e94821e780af7a3cc1400715d8e4559619e36baf67e9d9127457",
+          "person": true,
+          "because": "saveAdvantage"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.502Z",
+          "core": "0.297.1",
+          "rule": "5396437958d0e94821e780af7a3cc1400715d8e4559619e36baf67e9d9127457",
+          "item": "c1b01d0887e2cbd0cc5ab65e5aaf4ba9253aa03da751ad151c6a48b90e001a61",
+          "delta": [],
+          "same": [
+            "saveAdvantage"
+          ],
+          "changes": [],
+          "triggers": "none",
+          "original": "fey-ancestry",
+          "carried": [
+            "saveAdvantage"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.502Z",
+          "core": "0.297.1",
+          "rule": "5396437958d0e94821e780af7a3cc1400715d8e4559619e36baf67e9d9127457",
+          "emits": "786224e0565dfd82939486c525d381cde4ba1b58a296e015162007eddc454f05",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c1b01d0887e2cbd0cc5ab65e5aaf4ba9253aa03da751ad151c6a48b90e001a61"
+          }
         }
       },
       "why": "Advantage on saves against one condition plus immunity to magical sleep; circumstance-limited, not in data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "injIyuy6fADyqFWx": "fraif-drow-of-lolth-fey-ancestry"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Saves against the charmed condition are rolled with advantage.",
+        "entry": {
+          "saveAdvantage": [
+            "charmed"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "roll": {
+                "mode": "advantage",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Drow of Lolth"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:drow-of-lolth/trait/spellcasting",
@@ -8741,7 +10139,7 @@
       "edition": "2024",
       "owner": "Drow Priestess of Lolth",
       "section": "trait",
-      "identifier": "",
+      "identifier": "fraif-drow-priestess-of-lolth-fey-ancestry",
       "page": 261,
       "srd": false,
       "text": {
@@ -8800,11 +10198,87 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-21",
+          "at": "2026-12-01T09:53:53.459Z",
+          "core": "0.297.1",
+          "rule": "e30fe2a1eeb8cd4c0bcf39c9c5aca380d0ffcf5053ba50cc51336a7373945f92",
+          "person": true,
+          "because": "saveAdvantage"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.503Z",
+          "core": "0.297.1",
+          "rule": "e30fe2a1eeb8cd4c0bcf39c9c5aca380d0ffcf5053ba50cc51336a7373945f92",
+          "item": "c1b01d0887e2cbd0cc5ab65e5aaf4ba9253aa03da751ad151c6a48b90e001a61",
+          "delta": [],
+          "same": [
+            "saveAdvantage"
+          ],
+          "changes": [],
+          "triggers": "none",
+          "original": "fey-ancestry",
+          "carried": [
+            "saveAdvantage"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.503Z",
+          "core": "0.297.1",
+          "rule": "e30fe2a1eeb8cd4c0bcf39c9c5aca380d0ffcf5053ba50cc51336a7373945f92",
+          "emits": "41b1d20b2bceaceaf06015445460878d56b824d59bcd26b8e1bc8d95c9f13ea5",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c1b01d0887e2cbd0cc5ab65e5aaf4ba9253aa03da751ad151c6a48b90e001a61"
+          }
         }
       },
       "why": "Advantage on saves against one condition plus immunity to magical sleep; circumstance-limited, not in data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "bQT7gN5tgXyoDpwr": "fraif-drow-priestess-of-lolth-fey-ancestry"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Saves against the charmed condition are rolled with advantage.",
+        "entry": {
+          "saveAdvantage": [
+            "charmed"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "roll": {
+                "mode": "advantage",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Drow Priestess of Lolth"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:drow-priestess-of-lolth/trait/lolths-blessing",
@@ -9492,7 +10966,7 @@
       "edition": "2024",
       "owner": "Karas Chembryl",
       "section": "bonus",
-      "identifier": "",
+      "identifier": "fraif-karas-chembryl-withdraw",
       "page": 263,
       "srd": false,
       "text": {
@@ -9549,11 +11023,77 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-22",
+          "at": "2026-12-01T09:53:55.064Z",
+          "core": "0.297.1",
+          "rule": "12bbaff5a1dbf9753ef2def27c5d54d5287bcb3f4446714553fa20d062d52dcb"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.504Z",
+          "core": "0.297.1",
+          "rule": "12bbaff5a1dbf9753ef2def27c5d54d5287bcb3f4446714553fa20d062d52dcb",
+          "item": "e00b08e414ab0c0c95d1c1b68118d6ba191e0c138aea71cd2a1a360cc1057a9a",
+          "delta": [
+            "noOpportunity"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "withdraw",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.504Z",
+          "core": "0.297.1",
+          "rule": "12bbaff5a1dbf9753ef2def27c5d54d5287bcb3f4446714553fa20d062d52dcb",
+          "emits": "7d644b9862f653700f95d12c56ca4fbfad693eedada8a2ba5a2f3a3a9edabc96",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "e00b08e414ab0c0c95d1c1b68118d6ba191e0c138aea71cd2a1a360cc1057a9a"
+          }
         }
       },
       "why": "Data lacks it: movement that does not provoke opportunity attacks followed by the Hide action must be applied.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "WcutGghv3XelsrRx": "fraif-karas-chembryl-withdraw"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Her movement after using this bonus action provokes no opportunity attacks.",
+        "entry": {
+          "noOpportunity": "afterUse"
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "denies": "opportunityAttacks"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Karas Chembryl"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:karas-chembryl/legendary/harrow",
@@ -9773,7 +11313,7 @@
       "edition": "2024",
       "owner": "Karas Chembryl",
       "section": "trait",
-      "identifier": "legendary-resistance",
+      "identifier": "fraif-karas-chembryl-legendary-resistance",
       "page": 263,
       "srd": false,
       "text": {
@@ -9835,11 +11375,85 @@
               "use-time-choice"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-22",
+          "at": "2026-12-01T09:53:55.064Z",
+          "core": "0.297.1",
+          "rule": "0599399fdddf8e460bbf331ebb2ab0bc38ad41cc727c094b056be7990978f478",
+          "person": true,
+          "because": "rollBonus"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.505Z",
+          "core": "0.297.1",
+          "rule": "0599399fdddf8e460bbf331ebb2ab0bc38ad41cc727c094b056be7990978f478",
+          "item": "9f024d0a8773e8edcb1d328c6dd3f66169e72e5c800a159f65b554a09db74293",
+          "delta": [
+            "rollBonus"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "legendary-resistance",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.505Z",
+          "core": "0.297.1",
+          "rule": "0599399fdddf8e460bbf331ebb2ab0bc38ad41cc727c094b056be7990978f478",
+          "emits": "51dd4c8534ed9e5c4f15da734cbd0a49ce542850d0f0463b5b8b32e6e998fe8b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "9f024d0a8773e8edcb1d328c6dd3f66169e72e5c800a159f65b554a09db74293"
+          }
         }
       },
       "why": "Choice to turn a failed save into a success at use time; data only spends the resource, nothing applies the swap.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "G7kNp7oosQtsek0z": "fraif-karas-chembryl-legendary-resistance"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Spending a use of the trait turns the creature's failed save into a success.",
+        "entry": {
+          "rollBonus": {
+            "activity": "nLPRJi7ipeAet7ir",
+            "on": [
+              "save"
+            ],
+            "succeed": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "origin": "Karas Chembryl"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:karas-chembryl/trait/spellcasting",
@@ -13429,7 +15043,7 @@
       "edition": "2024",
       "owner": "Sammaster (Dracolich Form)",
       "section": "trait",
-      "identifier": "legendary-resistance",
+      "identifier": "fraif-sammaster-dracolich-form-legendary-resistance",
       "page": 275,
       "srd": false,
       "text": {
@@ -13491,11 +15105,85 @@
               "use-time-choice"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-22",
+          "at": "2026-12-01T09:53:55.064Z",
+          "core": "0.297.1",
+          "rule": "d679552cdb79d17006636c715b3867b86440797a6daa8eb093b06e0a2cfb074c",
+          "person": true,
+          "because": "rollBonus"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.510Z",
+          "core": "0.297.1",
+          "rule": "d679552cdb79d17006636c715b3867b86440797a6daa8eb093b06e0a2cfb074c",
+          "item": "49a5760b251625310daeaaae62ac81dc760b850db3a3b2f0782c4f025a26bc82",
+          "delta": [
+            "rollBonus"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "legendary-resistance",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.510Z",
+          "core": "0.297.1",
+          "rule": "d679552cdb79d17006636c715b3867b86440797a6daa8eb093b06e0a2cfb074c",
+          "emits": "2fd0d0fe3b02a82c9d3b7006cacc5ec172cde8abc76c099978b2fdfea7172126",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "49a5760b251625310daeaaae62ac81dc760b850db3a3b2f0782c4f025a26bc82"
+          }
         }
       },
       "why": "Choice at the moment of a failed save to succeed instead; needs a prompt rule and a usage limit.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "5NsejxT2qEdyXchT": "fraif-sammaster-dracolich-form-legendary-resistance"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Spending a use of the trait turns the creature's failed save into a success.",
+        "entry": {
+          "rollBonus": {
+            "activity": "nLPRJi7ipeAet7ir",
+            "on": [
+              "save"
+            ],
+            "succeed": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "origin": "Sammaster (Dracolich Form)"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:sammaster-dracolich-form/trait/life-suppression",
@@ -13912,7 +15600,7 @@
       "edition": "2024",
       "owner": "Sammaster (Lich Form)",
       "section": "legendary",
-      "identifier": "",
+      "identifier": "fraif-sammaster-lich-form-deathly-teleport",
       "page": 276,
       "srd": false,
       "text": {
@@ -13969,11 +15657,91 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-22",
+          "at": "2026-12-01T09:53:55.064Z",
+          "core": "0.297.1",
+          "rule": "f345079b97f28979523e5746584c5c1c41d65199b6a8ee88a41a0c90070bfaaa",
+          "person": true,
+          "because": "teleport"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.511Z",
+          "core": "0.297.1",
+          "rule": "f345079b97f28979523e5746584c5c1c41d65199b6a8ee88a41a0c90070bfaaa",
+          "item": "b45d0be958af1cbf3db284dacf1f507828407af933f10ebc2cc220fa2e3ae6eb",
+          "delta": [
+            "teleport"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "deathly-teleport",
+          "carried": [
+            "magical"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.511Z",
+          "core": "0.297.1",
+          "rule": "f345079b97f28979523e5746584c5c1c41d65199b6a8ee88a41a0c90070bfaaa",
+          "emits": "8ab9ef8a841f9f6677be0fb748c052e5eefc946ecf69b0fbfbaf34f03bc379d5",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b45d0be958af1cbf3db284dacf1f507828407af933f10ebc2cc220fa2e3ae6eb"
+          }
         }
       },
       "why": "Teleport plus damage to creatures around the space left; the area is centred on the origin point, needing placement logic.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "AlMz4GXpKYXJSgXC": "fraif-sammaster-lich-form-deathly-teleport"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Using the action teleports him up to 60 feet to a space he picks.",
+        "entry": {
+          "teleport": {
+            "distance": 60,
+            "units": "ft",
+            "activity": "tGy9vUfJbjJSWl0q"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "teleports": "self"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {},
+            "expect": {
+              "damage": {
+                "fraction": 1,
+                "type": "necrotic"
+              }
+            },
+            "because": "no-key"
+          }
+        ],
+        "origin": "Sammaster (Lich Form)"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:sammaster-lich-form/legendary/dissolve",
@@ -14102,7 +15870,7 @@
       "edition": "2024",
       "owner": "Sammaster (Lich Form)",
       "section": "trait",
-      "identifier": "legendary-resistance",
+      "identifier": "fraif-sammaster-lich-form-legendary-resistance",
       "page": 276,
       "srd": false,
       "text": {
@@ -14164,11 +15932,85 @@
               "use-time-choice"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-22",
+          "at": "2026-12-01T09:53:55.064Z",
+          "core": "0.297.1",
+          "rule": "655568a092107fa37845151cdc6df69cc740395db7f4ff5ace6944a30ef4c247",
+          "person": true,
+          "because": "rollBonus"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.512Z",
+          "core": "0.297.1",
+          "rule": "655568a092107fa37845151cdc6df69cc740395db7f4ff5ace6944a30ef4c247",
+          "item": "49a5760b251625310daeaaae62ac81dc760b850db3a3b2f0782c4f025a26bc82",
+          "delta": [
+            "rollBonus"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "legendary-resistance",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.512Z",
+          "core": "0.297.1",
+          "rule": "655568a092107fa37845151cdc6df69cc740395db7f4ff5ace6944a30ef4c247",
+          "emits": "e4b6b7f951d6a2a791ae9382780645396cccdd3748483a4c565908cf2d7a1d46",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "49a5760b251625310daeaaae62ac81dc760b850db3a3b2f0782c4f025a26bc82"
+          }
         }
       },
       "why": "Choice at the moment of a failed save to succeed instead; needs a prompt rule and a usage limit.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "EN934RDvKKiJThAz": "fraif-sammaster-lich-form-legendary-resistance"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Spending a use of the trait turns the creature's failed save into a success.",
+        "entry": {
+          "rollBonus": {
+            "activity": "nLPRJi7ipeAet7ir",
+            "on": [
+              "save"
+            ],
+            "succeed": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "origin": "Sammaster (Lich Form)"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:sammaster-lich-form/trait/life-suppression",
@@ -14672,7 +16514,7 @@
       "edition": "2024",
       "owner": "Spore of Moander",
       "section": "action",
-      "identifier": "",
+      "identifier": "fraif-spore-of-moander-consume",
       "page": 280,
       "srd": false,
       "text": {
@@ -14733,11 +16575,158 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-23",
+          "at": "2026-12-01T09:53:56.679Z",
+          "core": "0.297.1",
+          "rule": "83b3e6083951926b3760b6df01179423f9cb45f568711e4db27d5bc0a389a562",
+          "person": true,
+          "because": "triggers"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.516Z",
+          "core": "0.297.1",
+          "rule": "83b3e6083951926b3760b6df01179423f9cb45f568711e4db27d5bc0a389a562",
+          "item": "5796a24a8acbb974c7537bfc0112be904c66d2dac454069bf2248257818a94f2",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "consume",
+          "carried": [],
+          "dropped": [
+            "triggers"
+          ]
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.516Z",
+          "core": "0.297.1",
+          "rule": "83b3e6083951926b3760b6df01179423f9cb45f568711e4db27d5bc0a389a562",
+          "emits": "e10de9768083f33a65c3bbe86f56b44d3bebaa55ab24321f251ad075965ace72",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "5796a24a8acbb974c7537bfc0112be904c66d2dac454069bf2248257818a94f2"
+          }
         }
       },
       "why": "Grapple with escape DC, start-of-turn damage, creature capacity limit, moving captives along.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "GvMP5gvamm1Ovfmv": "fraif-spore-of-moander-consume"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A failed save drags a Large or smaller target 5 feet into the spore.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "originTurnStart",
+              "via": "effect",
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "bearer",
+                  "activity": "Kbt2ns83MHggllvg"
+                }
+              ]
+            },
+            {
+              "on": "failedSave",
+              "if": {
+                "target.sizeAtMost": "lg"
+              },
+              "do": [
+                {
+                  "type": "move",
+                  "mode": "pull",
+                  "distance": 5,
+                  "units": "ft"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave",
+              "targetSizeAtMost": "lg"
+            },
+            "expect": {
+              "move": {
+                "mode": "pull",
+                "distance": 5
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "grappled"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "blinded"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "restrained"
+              }
+            }
+          },
+          {
+            "given": {
+              "moment": "originTurnStart"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 1,
+                "type": "acid"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 2
+          },
+          {
+            "unexpressed": "use-limit",
+            "count": 1
+          }
+        ],
+        "origin": "Spore of Moander"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:spore-of-moander/action/multiattack",
@@ -15265,7 +17254,7 @@
       "edition": "2024",
       "owner": "Swanmay",
       "section": "trait",
-      "identifier": "",
+      "identifier": "fraif-swanmay-flyby-swan-form-only",
       "page": 281,
       "srd": false,
       "text": {
@@ -15316,11 +17305,73 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-23",
+          "at": "2026-12-01T09:53:56.679Z",
+          "core": "0.297.1",
+          "rule": "c38036e235277402ce2aee30cf597e8ebbface434ee2ffde27b78ccda0a08298",
+          "person": true,
+          "because": "noOpportunity"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.517Z",
+          "core": "0.297.1",
+          "rule": "c38036e235277402ce2aee30cf597e8ebbface434ee2ffde27b78ccda0a08298",
+          "item": "a681c5b38239360b166faa62cc081fb7877f8ce02e29fb6289f559274aceaa1e",
+          "delta": [
+            "noOpportunity"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "flyby-swan-form-only",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.517Z",
+          "core": "0.297.1",
+          "rule": "c38036e235277402ce2aee30cf597e8ebbface434ee2ffde27b78ccda0a08298",
+          "emits": "09d4413ab672aea79c08dbcaaf835ad9cd0b2064c028ac7ce88d1db728f1108a",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "a681c5b38239360b166faa62cc081fb7877f8ce02e29fb6289f559274aceaa1e"
+          }
         }
       },
       "why": "Moving out of reach never provokes an opportunity attack; needs a rule.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "NEYVYrsWDfoZGsxE": "fraif-swanmay-flyby-swan-form-only"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Its flight out of an enemy's reach provokes no opportunity attacks.",
+        "entry": {
+          "noOpportunity": "flying"
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "denies": "opportunityAttacks"
+            }
+          }
+        ],
+        "origin": "Swanmay"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:swanmay/trait/spellcasting",
@@ -15813,7 +17864,7 @@
       "edition": "2024",
       "owner": "Valindra Shadowmantle",
       "section": "trait",
-      "identifier": "legendary-resistance",
+      "identifier": "fraif-valindra-shadowmantle-legendary-resistance",
       "page": 283,
       "srd": false,
       "text": {
@@ -15875,11 +17926,85 @@
               "use-time-choice"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-23",
+          "at": "2026-12-01T09:53:56.679Z",
+          "core": "0.297.1",
+          "rule": "e252b7d56a508a925788af64cc30f7a5047e4b0191b50ead3df6665eec7a7d7b",
+          "person": true,
+          "because": "rollBonus"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.518Z",
+          "core": "0.297.1",
+          "rule": "e252b7d56a508a925788af64cc30f7a5047e4b0191b50ead3df6665eec7a7d7b",
+          "item": "c1ca83ed961060c63e7b8aafae3fdc0e0ce22e56cdd6e05e14b16dea7ffd240f",
+          "delta": [
+            "rollBonus"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "legendary-resistance",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.518Z",
+          "core": "0.297.1",
+          "rule": "e252b7d56a508a925788af64cc30f7a5047e4b0191b50ead3df6665eec7a7d7b",
+          "emits": "5c137f679cbd64fd8bee86ecc4d09ea71f6e15c9554a55c3e7b6f2bc82fb2876",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c1ca83ed961060c63e7b8aafae3fdc0e0ce22e56cdd6e05e14b16dea7ffd240f"
+          }
         }
       },
       "why": "Choice at the moment of a failed save to succeed instead; needs a prompt rule and a usage limit.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "NfrpyL9C4v6sZ4nB": "fraif-valindra-shadowmantle-legendary-resistance"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "She may spend a legendary resistance to succeed on a save she failed.",
+        "entry": {
+          "rollBonus": {
+            "activity": "nLPRJi7ipeAet7ir",
+            "on": [
+              "save"
+            ],
+            "succeed": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "origin": "Valindra Shadowmantle"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:valindra-shadowmantle/trait/protective-magic",
@@ -16869,7 +18994,7 @@
       "edition": "2024",
       "owner": "Zhentilar Paladin of Bane",
       "section": "trait",
-      "identifier": "",
+      "identifier": "fraif-zhentilar-paladin-of-bane-aura-of-dread",
       "page": 285,
       "srd": false,
       "text": {
@@ -16930,11 +19055,82 @@
               "use-time-choice"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-23",
+          "at": "2026-12-01T09:53:56.679Z",
+          "core": "0.297.1",
+          "rule": "9edf4c6410abd5311f1418d9fa6a628338e3b180fa1890a8ceb5d6d3c082edda",
+          "person": true,
+          "because": "aura"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.521Z",
+          "core": "0.297.1",
+          "rule": "9edf4c6410abd5311f1418d9fa6a628338e3b180fa1890a8ceb5d6d3c082edda",
+          "item": "b9b900f9ca41701548b3859ffc0c0d882bd98d1e51a9de19a3cc1da2dc4a2988",
+          "delta": [
+            "aura"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "aura-of-dread",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.521Z",
+          "core": "0.297.1",
+          "rule": "9edf4c6410abd5311f1418d9fa6a628338e3b180fa1890a8ceb5d6d3c082edda",
+          "emits": "fbddc58df082eeb413e4ca32c226fccd490734b937578d8d341fdbf36a46a98b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b9b900f9ca41701548b3859ffc0c0d882bd98d1e51a9de19a3cc1da2dc4a2988"
+          }
         }
       },
       "why": "Emanation aura halving Speed with owner-chosen exemptions; data has only a non-transfer effect and a radius.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "GhLFGaMI5hii0SSB": "fraif-zhentilar-paladin-of-bane-aura-of-dread"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Enemies within the paladin's aura carry its slowing effect while inside.",
+        "entry": {
+          "aura": {
+            "effect": "TBs3tHaGuqZh8R9e",
+            "affects": "enemy"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "affects": "enemies"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "use-time-choice",
+            "count": 1
+          }
+        ],
+        "origin": "Zhentilar Paladin of Bane"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:zhentilar-paladin-of-bane/trait/spellcasting",
@@ -17592,7 +19788,7 @@
       "edition": "2024",
       "owner": "Zlan",
       "section": "trait",
-      "identifier": "legendary-resistance",
+      "identifier": "fraif-zlan-legendary-resistance",
       "page": 287,
       "srd": false,
       "text": {
@@ -17654,11 +19850,85 @@
               "use-time-choice"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-23",
+          "at": "2026-12-01T09:53:56.679Z",
+          "core": "0.297.1",
+          "rule": "275cb63990bdfc4bd0f29f8373156e1b4ad692d45fe6e798256f43a27e3eb6fb",
+          "person": true,
+          "because": "rollBonus"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.522Z",
+          "core": "0.297.1",
+          "rule": "275cb63990bdfc4bd0f29f8373156e1b4ad692d45fe6e798256f43a27e3eb6fb",
+          "item": "71f5e42bc87dcdc36ccaa99082f82cf726d223f95f3a6e127d4750b0418df3e8",
+          "delta": [
+            "rollBonus"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "legendary-resistance",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.522Z",
+          "core": "0.297.1",
+          "rule": "275cb63990bdfc4bd0f29f8373156e1b4ad692d45fe6e798256f43a27e3eb6fb",
+          "emits": "d33148721048e093bbead4bb8ec949a0fe64bf23cd78ff32d199bd80b3f35f37",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "71f5e42bc87dcdc36ccaa99082f82cf726d223f95f3a6e127d4750b0418df3e8"
+          }
         }
       },
       "why": "Choose-to-succeed prompt on a failed save; data only consumes a resource use.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "35Nj6BawwzUjgQU3": "fraif-zlan-legendary-resistance"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "It may spend a legendary resistance to succeed on a save it failed.",
+        "entry": {
+          "rollBonus": {
+            "activity": "nLPRJi7ipeAet7ir",
+            "on": [
+              "save"
+            ],
+            "succeed": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ],
+        "origin": "Zlan"
+      },
+      "state": "gated"
     },
     {
       "key": "fraif:monster:zlan/trait/magic-resistance",

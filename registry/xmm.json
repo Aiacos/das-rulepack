@@ -19339,7 +19339,7 @@
       "edition": "2024",
       "owner": "Arch-hag",
       "section": "action",
-      "identifier": "crackling-wave",
+      "identifier": "xmm-arch-hag-crackling-wave",
       "page": 21,
       "srd": false,
       "text": {
@@ -19376,7 +19376,8 @@
           ],
           "data": {
             "sha256": "4f779f3a1c4a14414ffe090a6b1b72be5d1d56bb795e52908f60fb1c813e8ba9"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -19419,11 +19420,103 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-40",
+          "at": "2026-12-01T09:56:13.062Z",
+          "core": "0.297.1",
+          "rule": "32db29c3cfeccf478e6b5186c547e826036ccc39915ef7d0ed3f2fd7994bb1ba",
+          "person": true,
+          "because": "savedEffects"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.712Z",
+          "core": "0.297.1",
+          "rule": "32db29c3cfeccf478e6b5186c547e826036ccc39915ef7d0ed3f2fd7994bb1ba",
+          "item": "ca0f5e39a901561dc4a3ca1766e12b2934217209523eca688153c22aa1afbbf0",
+          "delta": [
+            "effectEnds",
+            "savedEffects"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "crackling-wave",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.712Z",
+          "core": "0.297.1",
+          "rule": "32db29c3cfeccf478e6b5186c547e826036ccc39915ef7d0ed3f2fd7994bb1ba",
+          "emits": "0c491c5ea4ebf742be76d7845f903f72d63bfb0061dde2c70da6d9bedece1f37",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ca0f5e39a901561dc4a3ca1766e12b2934217209523eca688153c22aa1afbbf0"
+          }
         }
       },
       "why": "Save-for-damage is in data, but the curse that blocks reactions until a later turn end is not carried; data lacks it.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmCracklingWave0": "xmm-arch-hag-crackling-wave"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The curse that bars reactions also lands on a successful save and ends when the hag's next turn ends.",
+        "entry": {
+          "effectEnds": {
+            "HReb3n2o9Yq4fVDW": "casterTurnEnd"
+          },
+          "savedEffects": [
+            "HReb3n2o9Yq4fVDW"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "casterTurnEnd"
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "denies": "reactions"
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "ends": "casterTurnEnd"
+            }
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Arch-hag"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:arch-hag/action/multiattack",
@@ -27421,7 +27514,7 @@
       "edition": "2024",
       "owner": "Beholder",
       "section": "action",
-      "identifier": "eye-rays",
+      "identifier": "xmm-beholder-eye-rays",
       "page": 36,
       "srd": false,
       "text": {
@@ -27462,7 +27555,8 @@
           ],
           "data": {
             "sha256": "80c51671752e43bfa5b84129f39a9b67dc0dc7c4e0afadd1cc1944b0202d0c7a"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -27498,7 +27592,8 @@
           },
           "differences": [
             "statuses"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -27557,11 +27652,195 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-40",
+          "at": "2026-12-01T09:56:13.062Z",
+          "core": "0.297.1",
+          "rule": "2c027807f8d1886bd5556227041ebdf7aa5a48bae6a7b171cbb9547cb4c021bd",
+          "person": true,
+          "because": "actionEnds"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.738Z",
+          "core": "0.297.1",
+          "rule": "2c027807f8d1886bd5556227041ebdf7aa5a48bae6a7b171cbb9547cb4c021bd",
+          "item": "80c51671752e43bfa5b84129f39a9b67dc0dc7c4e0afadd1cc1944b0202d0c7a",
+          "delta": [
+            "actionEnds"
+          ],
+          "same": [
+            "blocksHealing"
+          ],
+          "changes": [
+            "actionOrBonus",
+            "effectEnds",
+            "noReactions"
+          ],
+          "triggers": "none",
+          "original": "mm-beholder-eye-rays",
+          "carried": [
+            "actionOrBonus",
+            "blocksHealing",
+            "dropsEffects",
+            "effectEnds",
+            "effectStatuses",
+            "noReactions",
+            "targets",
+            "triggers"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.738Z",
+          "core": "0.297.1",
+          "rule": "2c027807f8d1886bd5556227041ebdf7aa5a48bae6a7b171cbb9547cb4c021bd",
+          "emits": "647d1e5762a72af886189ad135ac6ff4310ab58ee7bb0396d2e2e7969253a43d",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "80c51671752e43bfa5b84129f39a9b67dc0dc7c4e0afadd1cc1944b0202d0c7a"
+          }
         }
       },
       "why": "Random ray table without repeats, repeated saves, speed and action limits, restrain and kill riders; data only partly covers them.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmBeholder000000.mmEyeRays0000000": "xmm-beholder-eye-rays"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Ray effects end on time; the slowing ray bars reactions and allows one action or bonus action; the poison blocks healing.",
+        "entry": {
+          "effectEnds": {
+            "okGmSea9t9idzzrp": "bearerTurnEnd",
+            "XvZO30AwVhzcboC7": "bearerTurnEnd",
+            "1zE4l88npB9r24MV": "bearerTurnEnd",
+            "DDygZ3FWo4nRabwO": "bearerTurnEnd",
+            "5tr2oDlFLN7khXBT": "casterTurnStart"
+          },
+          "noReactions": [
+            "1zE4l88npB9r24MV",
+            "DDygZ3FWo4nRabwO"
+          ],
+          "actionOrBonus": [
+            "1zE4l88npB9r24MV",
+            "DDygZ3FWo4nRabwO"
+          ],
+          "blocksHealing": [
+            "XvZO30AwVhzcboC7"
+          ],
+          "actionEnds": {
+            "TlR4l9cSFcUEbsJW": {
+              "by": "other",
+              "verb": "wake"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "bearerTurnEnd"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "casterTurnStart"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "denies": "reactions"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "denies": "actionAndBonus"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "denies": "healing"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {
+              "targetType": "construct"
+            },
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "target"
+              }
+            },
+            "because": "no-key"
+          },
+          {
+            "given": {
+              "targetType": "undead"
+            },
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "target"
+              }
+            },
+            "because": "no-key"
+          },
+          {
+            "unexpressed": "target-size",
+            "count": 1
+          },
+          {
+            "unexpressed": "save-margin",
+            "count": 1
+          },
+          {
+            "unexpressed": "use-time-choice",
+            "count": 1
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 3
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Beholder"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:beholder/action/multiattack",
@@ -29110,7 +29389,7 @@
       "edition": "2024",
       "owner": "Black Pudding",
       "section": "trait",
-      "identifier": "corrosive-form",
+      "identifier": "xmm-black-pudding-corrosive-form",
       "page": 42,
       "srd": true,
       "text": {
@@ -29132,7 +29411,8 @@
           ],
           "data": {
             "sha256": "3d4e451d556a0e60fcc79ab1dc59b5022c4d1460326c4ed19d76e1044bf25c72"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -29145,7 +29425,8 @@
           "effects": [],
           "data": {
             "sha256": "102884e1cc297aba636053ae2be9f0e2ff59b32b291730ecbc198f0304890b5a"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -29174,11 +29455,110 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-40",
+          "at": "2026-12-01T09:56:13.062Z",
+          "core": "0.297.1",
+          "rule": "256baabcea7d619ef71030cd76fb68c5fe0f81f00c68a56401c32e034d93266b"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.743Z",
+          "core": "0.297.1",
+          "rule": "256baabcea7d619ef71030cd76fb68c5fe0f81f00c68a56401c32e034d93266b",
+          "item": "3d4e451d556a0e60fcc79ab1dc59b5022c4d1460326c4ed19d76e1044bf25c72",
+          "delta": [],
+          "same": [
+            "triggers"
+          ],
+          "changes": [],
+          "triggers": "same",
+          "original": "corrosive-form",
+          "carried": [
+            "triggers"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.743Z",
+          "core": "0.297.1",
+          "rule": "256baabcea7d619ef71030cd76fb68c5fe0f81f00c68a56401c32e034d93266b",
+          "emits": "5fe9b7f0883fa5627af630bf915abf050ef275f08992e72dba553af426a8f01f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "3d4e451d556a0e60fcc79ab1dc59b5022c4d1460326c4ed19d76e1044bf25c72"
+          }
         }
       },
       "why": "Damage to melee attackers, weapon penalties accumulating and destruction; data lacks triggers and cumulation.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmBlackPudding00.mmCorrosiveForm0": "xmm-black-pudding-corrosive-form"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature hitting the pudding in melee takes the trait's acid damage.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "if": {
+                "activity.isMelee": true
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "source",
+                  "activity": "OzlTY1z1gup4C2Qq"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "isHit",
+              "activity": "melee"
+            },
+            "expect": {
+              "attackerTakes": "activity"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "ongoing-effect",
+            "count": 1
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 2
+          },
+          {
+            "unexpressed": "out-of-combat",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Black Pudding"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:black-pudding/trait/spider-climb",
@@ -31932,7 +32312,7 @@
       "edition": "2024",
       "owner": "Brass Dragon Wyrmling",
       "section": "action",
-      "identifier": "sleep-breath",
+      "identifier": "xmm-brass-dragon-wyrmling-sleep-breath",
       "page": 54,
       "srd": true,
       "text": {
@@ -31956,7 +32336,8 @@
           ],
           "data": {
             "sha256": "b56148a3e7b47cc1fc1418d00bca36b03e1120f897a3ed7e2111695612656f76"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -31973,7 +32354,8 @@
           ],
           "data": {
             "sha256": "2b46fa6ca13c0faba52c6ca7c1997aa7694ecb7b001661cc5d333e994d0a088a"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -32002,11 +32384,102 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-41",
+          "at": "2026-12-01T09:56:14.779Z",
+          "core": "0.297.1",
+          "rule": "4ff1380347f7720fcd47e0c1006324654685bf5896f4a86eb7e4555c3a121775",
+          "person": true,
+          "because": "actionEnds"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.750Z",
+          "core": "0.297.1",
+          "rule": "4ff1380347f7720fcd47e0c1006324654685bf5896f4a86eb7e4555c3a121775",
+          "item": "b56148a3e7b47cc1fc1418d00bca36b03e1120f897a3ed7e2111695612656f76",
+          "delta": [
+            "actionEnds"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "sleep-breath",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.750Z",
+          "core": "0.297.1",
+          "rule": "4ff1380347f7720fcd47e0c1006324654685bf5896f4a86eb7e4555c3a121775",
+          "emits": "ddb079fdface581e372219b35f4b6955aaf59edc3e06cc48ad52c322cfe4cb11",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b56148a3e7b47cc1fc1418d00bca36b03e1120f897a3ed7e2111695612656f76"
+          }
         }
       },
       "why": "Incapacitated then repeat save at end of next turn escalating to Unconscious, ending on damage or being woken; needs timing rule.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmBrassDragonWyr.mmSleepBreath000": "xmm-brass-dragon-wyrmling-sleep-breath"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Another creature may spend its action to wake a target put to sleep by the breath.",
+        "entry": {
+          "actionEnds": {
+            "eiPsvHBjVi4pRHqJ": {
+              "by": "other",
+              "verb": "wake"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "incapacitated"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "bearerTurnEnd"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "save-margin",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Brass Dragon Wyrmling"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:brazen-gorgon/action/gore",
@@ -40065,7 +40538,7 @@
       "edition": "2024",
       "owner": "Cockatrice Regent",
       "section": "action",
-      "identifier": "petrifying-bite",
+      "identifier": "xmm-cockatrice-regent-petrifying-bite",
       "page": 75,
       "srd": false,
       "text": {
@@ -40090,7 +40563,8 @@
           ],
           "data": {
             "sha256": "d625d2ee6175e3368448264a72bae70e26ec2d6d5c192386afdfe07a64d1ab35"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "plutonium",
@@ -40125,11 +40599,93 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-41",
+          "at": "2026-12-01T09:56:14.779Z",
+          "core": "0.297.1",
+          "rule": "09a0d74ce185765c360c4f83c4db442564524235448cee871567a72c063d473c",
+          "person": true,
+          "because": "onHit"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.774Z",
+          "core": "0.297.1",
+          "rule": "09a0d74ce185765c360c4f83c4db442564524235448cee871567a72c063d473c",
+          "item": "d625d2ee6175e3368448264a72bae70e26ec2d6d5c192386afdfe07a64d1ab35",
+          "delta": [
+            "onHit"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "petrifying-bite",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.774Z",
+          "core": "0.297.1",
+          "rule": "09a0d74ce185765c360c4f83c4db442564524235448cee871567a72c063d473c",
+          "emits": "309eaa7a431164fd433b1efe24cac565b0650a16675820f8ef0c5e434248d848",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "d625d2ee6175e3368448264a72bae70e26ec2d6d5c192386afdfe07a64d1ab35"
+          }
         }
       },
       "why": "Two-stage save: restrained, repeat save at end of next turn, then petrified; needs chained timed saves.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmCockatriceRege.mmPetrifyingBite": "xmm-cockatrice-regent-petrifying-bite"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A hit makes the target roll the first Constitution save of the bite.",
+        "entry": {
+          "onHit": {
+            "save": "udF9lrpAQMvL0b9J"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "affects": "target"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "restrained"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "save-margin",
+            "count": 1
+          }
+        ],
+        "origin": "Cockatrice Regent"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:cockatrice-regent/action/talons",
@@ -40340,7 +40896,7 @@
       "edition": "2024",
       "owner": "Cockatrice",
       "section": "action",
-      "identifier": "petrifying-bite",
+      "identifier": "xmm-cockatrice-petrifying-bite",
       "page": 75,
       "srd": true,
       "text": {
@@ -40365,7 +40921,8 @@
           ],
           "data": {
             "sha256": "0a6aa7510add1b4258cef8de5c5344b5089c9479dd9e22a13b91e4f4e8737597"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -40386,7 +40943,8 @@
           },
           "differences": [
             "statuses"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -40421,11 +40979,103 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-41",
+          "at": "2026-12-01T09:56:14.779Z",
+          "core": "0.297.1",
+          "rule": "9f1cce07556f3c8148b9a095eaed1bf9a9ddc9cf4b0e0ec15e3e6f703bc8c74b",
+          "person": true,
+          "because": "onHit"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.776Z",
+          "core": "0.297.1",
+          "rule": "9f1cce07556f3c8148b9a095eaed1bf9a9ddc9cf4b0e0ec15e3e6f703bc8c74b",
+          "item": "0a6aa7510add1b4258cef8de5c5344b5089c9479dd9e22a13b91e4f4e8737597",
+          "delta": [
+            "onHit"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "petrifying-bite",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.776Z",
+          "core": "0.297.1",
+          "rule": "9f1cce07556f3c8148b9a095eaed1bf9a9ddc9cf4b0e0ec15e3e6f703bc8c74b",
+          "emits": "a964d87e267d5853c1f1c245636e88ca34cd2756911c4c93431176c38b78650f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "0a6aa7510add1b4258cef8de5c5344b5089c9479dd9e22a13b91e4f4e8737597"
+          }
         }
       },
       "why": "Two-stage save with repeat at end of next turn then petrification for 24 hours; chained timed saves.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmCockatrice0000.mmPetrifyingBite": "xmm-cockatrice-petrifying-bite"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A hit makes the target roll the first Constitution save of the bite.",
+        "entry": {
+          "onHit": {
+            "save": "udF9lrpAQMvL0b9J"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "affects": "target"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "restrained"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "save-margin",
+            "count": 1
+          },
+          {
+            "unexpressed": "out-of-combat",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Cockatrice"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:colossus/action/divine-beam",
@@ -47021,7 +47671,7 @@
       "edition": "2024",
       "owner": "Death Tyrant",
       "section": "action",
-      "identifier": "eye-rays",
+      "identifier": "xmm-death-tyrant-eye-rays",
       "page": 95,
       "srd": false,
       "text": {
@@ -47061,7 +47711,8 @@
           ],
           "data": {
             "sha256": "e451f6fa4588c6a267654f4b61696a2196e8030cf840656ec6e7e9a756756f03"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -47097,7 +47748,8 @@
           },
           "differences": [
             "statuses"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -47156,11 +47808,191 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-41",
+          "at": "2026-12-01T09:56:14.779Z",
+          "core": "0.297.1",
+          "rule": "6779a6bafd0b0d2d06ceea3346bc92d7726544e32913b437f56d67c032e42405",
+          "person": true,
+          "because": "actionEnds"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.798Z",
+          "core": "0.297.1",
+          "rule": "6779a6bafd0b0d2d06ceea3346bc92d7726544e32913b437f56d67c032e42405",
+          "item": "e451f6fa4588c6a267654f4b61696a2196e8030cf840656ec6e7e9a756756f03",
+          "delta": [
+            "actionEnds"
+          ],
+          "same": [
+            "actionOrBonus",
+            "blocksHealing",
+            "effectEnds",
+            "noReactions"
+          ],
+          "changes": [],
+          "triggers": "none",
+          "original": "mm-beholder-eye-rays",
+          "carried": [
+            "actionOrBonus",
+            "blocksHealing",
+            "dropsEffects",
+            "effectEnds",
+            "effectStatuses",
+            "noReactions",
+            "targets",
+            "triggers"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.798Z",
+          "core": "0.297.1",
+          "rule": "6779a6bafd0b0d2d06ceea3346bc92d7726544e32913b437f56d67c032e42405",
+          "emits": "c84e30a2c5ba2da2a3a041024f1bcc1fdf2af6528e295fc769595f87966db3f8",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "e451f6fa4588c6a267654f4b61696a2196e8030cf840656ec6e7e9a756756f03"
+          }
         }
       },
       "why": "Random ray choice with reroll, repeated saves, automatic successes by type, forced movement, disintegration and death outcomes.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmDeathTyrant000.mmEyeRays0000000": "xmm-death-tyrant-eye-rays"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Ray effects end on time, slowing bars reactions and doubling up, enervation stops healing, sleepers can be woken.",
+        "entry": {
+          "effectEnds": {
+            "okGmSea9t9idzzrp": "bearerTurnEnd",
+            "1zE4l88npB9r24MV": "bearerTurnEnd",
+            "XvZO30AwVhzcboC7": "bearerTurnEnd",
+            "5tr2oDlFLN7khXBT": "casterTurnStart"
+          },
+          "noReactions": [
+            "1zE4l88npB9r24MV"
+          ],
+          "actionOrBonus": [
+            "1zE4l88npB9r24MV"
+          ],
+          "blocksHealing": [
+            "XvZO30AwVhzcboC7"
+          ],
+          "actionEnds": {
+            "TlR4l9cSFcUEbsJW": {
+              "by": "other",
+              "verb": "wake"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "bearerTurnEnd"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "casterTurnStart"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "denies": "reactions"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "denies": "actionAndBonus"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "denies": "healing"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {
+              "targetType": "construct"
+            },
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "target"
+              }
+            },
+            "because": "trigger-filter"
+          },
+          {
+            "given": {
+              "targetType": "undead"
+            },
+            "expect": {
+              "roll": {
+                "mode": "autoSuccess",
+                "on": "save",
+                "for": "target"
+              }
+            },
+            "because": "trigger-filter"
+          },
+          {
+            "unexpressed": "target-size",
+            "count": 1
+          },
+          {
+            "unexpressed": "use-time-choice",
+            "count": 1
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 3
+          },
+          {
+            "unexpressed": "out-of-combat",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Death Tyrant"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:death-tyrant/action/multiattack",
@@ -59971,7 +60803,7 @@
       "edition": "2024",
       "owner": "Fire Elemental",
       "section": "trait",
-      "identifier": "fire-aura",
+      "identifier": "xmm-fire-elemental-fire-aura",
       "page": 118,
       "srd": true,
       "text": {
@@ -59991,7 +60823,8 @@
           "effects": [],
           "data": {
             "sha256": "4c06e38999b814274d822c88f81db115bad2e0132bb7127519cf1611f2d29285"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -60036,11 +60869,84 @@
               "ongoing-effect"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-41",
+          "at": "2026-12-01T09:56:14.779Z",
+          "core": "0.297.1",
+          "rule": "955c98ae095b2b85bbdaf067b5e0bb463a4bf4ba8640c4eb211dd475ba97db7c"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.824Z",
+          "core": "0.297.1",
+          "rule": "955c98ae095b2b85bbdaf067b5e0bb463a4bf4ba8640c4eb211dd475ba97db7c",
+          "item": "4c06e38999b814274d822c88f81db115bad2e0132bb7127519cf1611f2d29285",
+          "delta": [],
+          "same": [],
+          "changes": [
+            "emanation"
+          ],
+          "triggers": "none",
+          "original": "mm-fire-aura-each",
+          "carried": [
+            "emanation"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.824Z",
+          "core": "0.297.1",
+          "rule": "955c98ae095b2b85bbdaf067b5e0bb463a4bf4ba8640c4eb211dd475ba97db7c",
+          "emits": "883f23c1d74329c52bea54631f5c9a7321dd6bb8b9e69087542dec934308c082",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "4c06e38999b814274d822c88f81db115bad2e0132bb7127519cf1611f2d29285"
+          }
         }
       },
       "why": "Aura damage at end of each turn is present, but the burning rider is missing from data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmFireElemental0.mmFireAura000000": "xmm-fire-elemental-fire-aura"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "At the end of the elemental's turns, everyone within its aura takes the item's fire damage.",
+        "entry": {
+          "emanation": {
+            "on": "ownTurnEnd",
+            "activity": "15VgJKVXwYBOFSqJ"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "ownTurnEnd"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Fire Elemental"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:fire-elemental/trait/fire-form",
@@ -64255,7 +65161,7 @@
       "edition": "2024",
       "owner": "Ghast Gravecaller",
       "section": "trait",
-      "identifier": "stench",
+      "identifier": "xmm-ghast-gravecaller-stench",
       "page": 130,
       "srd": false,
       "text": {
@@ -64277,7 +65183,8 @@
           ],
           "data": {
             "sha256": "fc3cd5c01ce9da875a69dc40c4afaac10655a73cb08dc4e836b764c5e584202f"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -64296,7 +65203,8 @@
           },
           "differences": [
             "activityTypes"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -64334,11 +65242,93 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-42",
+          "at": "2026-12-01T09:56:16.444Z",
+          "core": "0.297.1",
+          "rule": "2695c18ba40e0122e6da0ece1a16d0227ceddcea9809a64bbb5cbae9c9dc81f3"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.836Z",
+          "core": "0.297.1",
+          "rule": "2695c18ba40e0122e6da0ece1a16d0227ceddcea9809a64bbb5cbae9c9dc81f3",
+          "item": "fc3cd5c01ce9da875a69dc40c4afaac10655a73cb08dc4e836b764c5e584202f",
+          "delta": [],
+          "same": [
+            "emanation"
+          ],
+          "changes": [],
+          "triggers": "none",
+          "original": "stench",
+          "carried": [
+            "emanation"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.836Z",
+          "core": "0.297.1",
+          "rule": "2695c18ba40e0122e6da0ece1a16d0227ceddcea9809a64bbb5cbae9c9dc81f3",
+          "emits": "013ac723b741091914e1100b2a4487ffcb765ff045af3ac2020236b0eef42a25",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "fc3cd5c01ce9da875a69dc40c4afaac10655a73cb08dc4e836b764c5e584202f"
+          }
         }
       },
       "why": "Aura triggered at start of turn with save, plus 24-hour immunity after the save; needs a rule.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmGhastGravecall.mmStench00000000": "xmm-ghast-gravecaller-stench"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature starting its turn next to the ghast must save or be poisoned.",
+        "entry": {
+          "emanation": {
+            "on": "turnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "turnStart"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "poisoned"
+              }
+            }
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Ghast Gravecaller"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:ghast/action/bite",
@@ -66964,7 +67954,7 @@
       "edition": "2024",
       "owner": "Giant Crocodile",
       "section": "action",
-      "identifier": "bite",
+      "identifier": "xmm-giant-crocodile-bite",
       "page": 356,
       "srd": true,
       "text": {
@@ -66987,7 +67977,8 @@
           ],
           "data": {
             "sha256": "bc7d3ddd8a73a97eed31bacf52f7389d9e6dfce1233ae7bf4d7bb504544971bb"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -67003,7 +67994,8 @@
           ],
           "data": {
             "sha256": "0f6290cb99a98995dbaad001f0465937ade4fbcbf5a7a3b6a6d5f565a57d53e4"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -67031,11 +68023,127 @@
               "target-state"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-42",
+          "at": "2026-12-01T09:56:16.444Z",
+          "core": "0.297.1",
+          "rule": "99044e58c7118651a74893260d31ecdde57fb9f3b16d528ebca779657b28c87f",
+          "person": true,
+          "because": "actionEnds"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.845Z",
+          "core": "0.297.1",
+          "rule": "99044e58c7118651a74893260d31ecdde57fb9f3b16d528ebca779657b28c87f",
+          "item": "bc7d3ddd8a73a97eed31bacf52f7389d9e6dfce1233ae7bf4d7bb504544971bb",
+          "delta": [
+            "actionEnds",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "bite",
+          "carried": [
+            "drain"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.845Z",
+          "core": "0.297.1",
+          "rule": "99044e58c7118651a74893260d31ecdde57fb9f3b16d528ebca779657b28c87f",
+          "emits": "8f7a77dfd6cf4f3f825b1bbab0daf55eb88624a6ec035b95b6f4b11e6512b8bd",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "bc7d3ddd8a73a97eed31bacf52f7389d9e6dfce1233ae7bf4d7bb504544971bb"
+          }
         }
       },
       "why": "Grapple on a hit with escape DC and size limit, possibly restraint; data lacks the riders.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmGiantCrocodile.mmBite0000000000": "xmm-giant-crocodile-bite"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A hit grapples and restrains a Large or smaller target, which can break free with a check.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "hit",
+              "if": {
+                "target.sizeAtMost": "lg"
+              },
+              "do": [
+                {
+                  "type": "status",
+                  "status": "grappled"
+                },
+                {
+                  "type": "status",
+                  "status": "restrained"
+                }
+              ]
+            }
+          ],
+          "actionEnds": {
+            "sBCqplORWr2DwgKU": {
+              "by": "bearer",
+              "roll": "check"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit",
+              "targetSizeAtMost": "lg"
+            },
+            "expect": {
+              "condition": {
+                "applied": "grappled"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "hit",
+              "targetSizeAtMost": "lg"
+            },
+            "expect": {
+              "condition": {
+                "applied": "restrained"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "target-state",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Giant Crocodile"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:giant-crocodile/action/multiattack",
@@ -69822,7 +70930,7 @@
       "edition": "2024",
       "owner": "Giant Squid",
       "section": "action",
-      "identifier": "tentacle",
+      "identifier": "xmm-giant-squid-tentacle",
       "page": 360,
       "srd": false,
       "text": {
@@ -69845,7 +70953,8 @@
           ],
           "data": {
             "sha256": "9a4816b2fb94ba5406a448f18f840ed580ef1c99b577b33c705c8d31b07439ff"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "plutonium",
@@ -69884,11 +70993,133 @@
             ],
             "restated": true
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-42",
+          "at": "2026-12-01T09:56:16.444Z",
+          "core": "0.297.1",
+          "rule": "968fede48c4ae35fce2982f715afb327d3b811d99df2429aa90d0581a8abd0df",
+          "person": true,
+          "because": "actionEnds"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.849Z",
+          "core": "0.297.1",
+          "rule": "968fede48c4ae35fce2982f715afb327d3b811d99df2429aa90d0581a8abd0df",
+          "item": "9a4816b2fb94ba5406a448f18f840ed580ef1c99b577b33c705c8d31b07439ff",
+          "delta": [
+            "actionEnds",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "tentacle",
+          "carried": [],
+          "dropped": [
+            "triggers"
+          ]
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.849Z",
+          "core": "0.297.1",
+          "rule": "968fede48c4ae35fce2982f715afb327d3b811d99df2429aa90d0581a8abd0df",
+          "emits": "4c75c889c3649f4fa3c79055d08712678f06a5ff387eaa5728afdd0ae2f56ac0",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "9a4816b2fb94ba5406a448f18f840ed580ef1c99b577b33c705c8d31b07439ff"
+          }
         }
       },
       "why": "Grapple limited by size with escape DC, plus a pull of 10 feet; data has only plain grappled effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmGiantSquid0000.mmTentacle000000": "xmm-giant-squid-tentacle"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A hit grapples a Huge or smaller target, which can break free with a check.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "hit",
+              "if": {
+                "target.sizeAtMost": "huge"
+              },
+              "do": [
+                {
+                  "type": "move",
+                  "mode": "pull",
+                  "distance": 10,
+                  "units": "ft",
+                  "upTo": true
+                }
+              ]
+            },
+            {
+              "on": "hit",
+              "if": {
+                "target.sizeAtMost": "huge"
+              },
+              "do": [
+                {
+                  "type": "status",
+                  "status": "grappled"
+                }
+              ]
+            }
+          ],
+          "actionEnds": {
+            "KxcWsIHohpNmagLJ": {
+              "by": "bearer",
+              "roll": "check"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit",
+              "targetSizeAtMost": "huge"
+            },
+            "expect": {
+              "condition": {
+                "applied": "grappled"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "hit",
+              "targetSizeAtMost": "huge"
+            },
+            "expect": {
+              "move": {
+                "mode": "pull",
+                "distance": 10
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Giant Squid"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:giant-squid/reaction/ink-cloud",
@@ -70888,7 +72119,7 @@
       "edition": "2024",
       "owner": "Gibbering Mouther",
       "section": "action",
-      "identifier": "bite",
+      "identifier": "xmm-gibbering-mouther-bite",
       "page": 133,
       "srd": true,
       "text": {
@@ -70910,7 +72141,8 @@
           ],
           "data": {
             "sha256": "853f0177a4a204d6923ff7736365cfb4e33db2a3108a1474a0bab11588da55ce"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -70928,7 +72160,8 @@
           },
           "differences": [
             "damageTypes"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -70967,11 +72200,103 @@
             ],
             "restated": true
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-42",
+          "at": "2026-12-01T09:56:16.444Z",
+          "core": "0.297.1",
+          "rule": "2ec3dea561ff7b09f5112a00802519930ace5c2a7abd4511f3289aeaf26351aa"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.851Z",
+          "core": "0.297.1",
+          "rule": "2ec3dea561ff7b09f5112a00802519930ace5c2a7abd4511f3289aeaf26351aa",
+          "item": "853f0177a4a204d6923ff7736365cfb4e33db2a3108a1474a0bab11588da55ce",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "bite",
+          "carried": [
+            "drain"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.851Z",
+          "core": "0.297.1",
+          "rule": "2ec3dea561ff7b09f5112a00802519930ace5c2a7abd4511f3289aeaf26351aa",
+          "emits": "07e89d6cd514202d41beb27521e9700b33771cb4df7b73ac2c4eb9a8a87c36d7",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "853f0177a4a204d6923ff7736365cfb4e33db2a3108a1474a0bab11588da55ce"
+          }
         }
       },
       "why": "Prone only for size limit, plus death and absorption at 0 HP from this attack; data lacks the death rider.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmGibberingMouth.mmBite0000000000": "xmm-gibbering-mouther-bite"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A hit knocks a Medium or smaller target prone.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "hit",
+              "if": {
+                "target.sizeAtMost": "med"
+              },
+              "do": [
+                {
+                  "type": "status",
+                  "status": "prone"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit",
+              "targetSizeAtMost": "med"
+            },
+            "expect": {
+              "condition": {
+                "applied": "prone"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "death-trigger",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Gibbering Mouther"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:gibbering-mouther/action/blinding-spittle",
@@ -83379,7 +84704,7 @@
       "edition": "2024",
       "owner": "Hezrou",
       "section": "trait",
-      "identifier": "stench",
+      "identifier": "xmm-hezrou-stench",
       "page": 167,
       "srd": true,
       "text": {
@@ -83401,7 +84726,8 @@
           ],
           "data": {
             "sha256": "50b0e39d61b22cdc23322f4be18707dc76029bc073e68be693c4c5ba79841e9b"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -83420,7 +84746,8 @@
           },
           "differences": [
             "activityTypes"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -83458,11 +84785,101 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-43",
+          "at": "2026-12-01T09:56:18.131Z",
+          "core": "0.297.1",
+          "rule": "73326760d9ed5b8a58e53a4adf9600da722e44df33750254615279cb45310dd7"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.878Z",
+          "core": "0.297.1",
+          "rule": "73326760d9ed5b8a58e53a4adf9600da722e44df33750254615279cb45310dd7",
+          "item": "50b0e39d61b22cdc23322f4be18707dc76029bc073e68be693c4c5ba79841e9b",
+          "delta": [],
+          "same": [
+            "emanation"
+          ],
+          "changes": [],
+          "triggers": "none",
+          "original": "stench",
+          "carried": [
+            "emanation"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.878Z",
+          "core": "0.297.1",
+          "rule": "73326760d9ed5b8a58e53a4adf9600da722e44df33750254615279cb45310dd7",
+          "emits": "c98891b298df733a6e815d7375841e256ad599b6ec3f55d8744200639c5b0b57",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "50b0e39d61b22cdc23322f4be18707dc76029bc073e68be693c4c5ba79841e9b"
+          }
         }
       },
       "why": "Start-of-turn save in an emanation applying poison until next turn; data lacks the aura timing.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmHezrou00000000.mmStench00000000": "xmm-hezrou-stench"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Each creature starting its turn within 10 feet of the hezrou makes the stench save.",
+        "entry": {
+          "emanation": {
+            "on": "turnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "turnStart"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "poisoned"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "bearerTurnStart"
+            }
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Hezrou"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:hill-giant/action/multiattack",
@@ -114133,7 +115550,7 @@
       "edition": "2024",
       "owner": "Pit Fiend",
       "section": "action",
-      "identifier": "bite",
+      "identifier": "xmm-pit-fiend-bite",
       "page": 243,
       "srd": true,
       "text": {
@@ -114157,7 +115574,8 @@
           ],
           "data": {
             "sha256": "f67053d1152bb5c82ba287bbb86a986a319aa43b9208c42deef497713368bc67"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -114177,7 +115595,8 @@
           },
           "differences": [
             "saves"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -114212,11 +115631,101 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-44",
+          "at": "2026-12-01T09:56:19.813Z",
+          "core": "0.297.1",
+          "rule": "7fe26f09ff66068cfea0fb7c93857af4e2468808453e35d1505cf9a16e4d0f47",
+          "person": true,
+          "because": "effectDurations"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.933Z",
+          "core": "0.297.1",
+          "rule": "7fe26f09ff66068cfea0fb7c93857af4e2468808453e35d1505cf9a16e4d0f47",
+          "item": "f67053d1152bb5c82ba287bbb86a986a319aa43b9208c42deef497713368bc67",
+          "delta": [
+            "effectDurations",
+            "onHit"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "bite",
+          "carried": [
+            "drain"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.933Z",
+          "core": "0.297.1",
+          "rule": "7fe26f09ff66068cfea0fb7c93857af4e2468808453e35d1505cf9a16e4d0f47",
+          "emits": "cffcf744782c2b4c433651373d6ebae05ee3b3bb325756003a7256dbef2c1b15",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "f67053d1152bb5c82ba287bbb86a986a319aa43b9208c42deef497713368bc67"
+          }
         }
       },
       "why": "Poison with ongoing damage at turn start, no healing, repeated save each turn, auto success after a minute; data is incomplete.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmPitFiend000000.mmBite0000000000": "xmm-pit-fiend-bite"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A hit forces the poison save; the poison ends after one minute at most.",
+        "entry": {
+          "onHit": {
+            "save": "fM7YmQ4hBtRXJkMe"
+          },
+          "effectDurations": {
+            "O1edMGJIx0MF1uze": {
+              "seconds": 60
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "affects": "target"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "poisoned"
+              }
+            }
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Pit Fiend"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:pit-fiend/action/devilish-claw",
@@ -123059,7 +124568,7 @@
       "edition": "2024",
       "owner": "Roper",
       "section": "action",
-      "identifier": "tentacle",
+      "identifier": "xmm-roper-tentacle",
       "page": 262,
       "srd": true,
       "text": {
@@ -123082,7 +124591,8 @@
           ],
           "data": {
             "sha256": "63ea3077180a8809f9645c45d51172fffc8f28b85d7b2a5685cfabaa0945115c"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -123101,7 +124611,8 @@
           },
           "differences": [
             "statuses"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -123141,11 +124652,105 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-44",
+          "at": "2026-12-01T09:56:19.813Z",
+          "core": "0.297.1",
+          "rule": "be4530c789a35f3d743f8312f73ab89c10acfc6a49bbb5624e7c3429bac92691"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.947Z",
+          "core": "0.297.1",
+          "rule": "be4530c789a35f3d743f8312f73ab89c10acfc6a49bbb5624e7c3429bac92691",
+          "item": "63ea3077180a8809f9645c45d51172fffc8f28b85d7b2a5685cfabaa0945115c",
+          "delta": [
+            "effectStatuses"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "tentacle",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.947Z",
+          "core": "0.297.1",
+          "rule": "be4530c789a35f3d743f8312f73ab89c10acfc6a49bbb5624e7c3429bac92691",
+          "emits": "f80bbd85e20c96eab29a24865600ea55fff00803e6ecf32f8af442f9a4719c5d",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "63ea3077180a8809f9645c45d51172fffc8f28b85d7b2a5685cfabaa0945115c"
+          }
         }
       },
       "why": "Grapple from one of several tentacles with poisoned until release, tentacle hp and regrowth; data lacks these",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmRoper000000000.mmTentacle000000": "xmm-roper-tentacle"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The grappled target is also poisoned for as long as the grapple holds.",
+        "entry": {
+          "effectStatuses": {
+            "KxcWsIHohpNmagLJ": [
+              "poisoned"
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "condition": {
+                "applied": "grappled"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "condition": {
+                "applied": "poisoned"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 2
+          },
+          {
+            "unexpressed": "use-limit",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Roper"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:roper/trait/spider-climb",
@@ -132202,7 +133807,7 @@
       "edition": "2024",
       "owner": "Spectator",
       "section": "action",
-      "identifier": "eye-rays",
+      "identifier": "xmm-spectator-eye-rays",
       "page": 289,
       "srd": false,
       "text": {
@@ -132230,7 +133835,8 @@
           ],
           "data": {
             "sha256": "c14140ebda85dc7efd754e389eb328420cdc01c4a101eb304284c4e37b313e61"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -132253,7 +133859,8 @@
           },
           "differences": [
             "statuses"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -132296,11 +133903,121 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-45",
+          "at": "2026-12-01T09:56:21.515Z",
+          "core": "0.297.1",
+          "rule": "c4a851c3faf45e7c2358c716d16cb602d5c869bf6e4bb6abf2279c5bafadc78e"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.969Z",
+          "core": "0.297.1",
+          "rule": "c4a851c3faf45e7c2358c716d16cb602d5c869bf6e4bb6abf2279c5bafadc78e",
+          "item": "c14140ebda85dc7efd754e389eb328420cdc01c4a101eb304284c4e37b313e61",
+          "delta": [
+            "effectEnds",
+            "noReactions",
+            "saveDamage"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "eye-rays",
+          "carried": [
+            "magical"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.969Z",
+          "core": "0.297.1",
+          "rule": "c4a851c3faf45e7c2358c716d16cb602d5c869bf6e4bb6abf2279c5bafadc78e",
+          "emits": "0588c90cbe7925655258c4d96a1aea20ddffd681d73018fa1eabc4e8c7c9290b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c14140ebda85dc7efd754e389eb328420cdc01c4a101eb304284c4e37b313e61"
+          }
         }
       },
       "why": "Random ray choice with a no-repeat per turn rule and four different effects including repeated saves; data lacks the selection and some riders.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmSpectator00000.mmEyeRays0000000": "xmm-spectator-eye-rays"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Confusion stops reactions until the end of the target's next turn; fear lapses then; a saved fear ray deals no damage.",
+        "entry": {
+          "noReactions": [
+            "uqejMIv7S1xZmEcD"
+          ],
+          "effectEnds": {
+            "uqejMIv7S1xZmEcD": "bearerTurnEnd",
+            "okGmSea9t9idzzrp": "bearerTurnEnd"
+          },
+          "saveDamage": {
+            "aMfevxGsYy5swVDA": "none"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "denies": "reactions"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "bearerTurnEnd"
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave",
+              "damageType": "psychic"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 3
+          },
+          {
+            "unexpressed": "use-limit",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Spectator"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:spectator/action/multiattack",
@@ -144553,7 +146270,7 @@
       "edition": "2024",
       "owner": "Troglodyte",
       "section": "trait",
-      "identifier": "stench",
+      "identifier": "xmm-troglodyte-stench",
       "page": 309,
       "srd": false,
       "text": {
@@ -144575,7 +146292,8 @@
           ],
           "data": {
             "sha256": "9dad07639c97590e4f9982fba4f0b83dc3037daf8d962ab7b9554398c563cdec"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -144626,11 +146344,94 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-45",
+          "at": "2026-12-01T09:56:21.515Z",
+          "core": "0.297.1",
+          "rule": "d74f6b2ca9e5fd8ffd913b3ce114064976f473c2dc28dad76c8f55df868b4367"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.997Z",
+          "core": "0.297.1",
+          "rule": "d74f6b2ca9e5fd8ffd913b3ce114064976f473c2dc28dad76c8f55df868b4367",
+          "item": "9dad07639c97590e4f9982fba4f0b83dc3037daf8d962ab7b9554398c563cdec",
+          "delta": [],
+          "same": [],
+          "changes": [
+            "emanation"
+          ],
+          "triggers": "none",
+          "original": "stench",
+          "carried": [
+            "emanation"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.997Z",
+          "core": "0.297.1",
+          "rule": "d74f6b2ca9e5fd8ffd913b3ce114064976f473c2dc28dad76c8f55df868b4367",
+          "emits": "aa6e717186bb9085114971915a645ae19d591f1ba50f5e7e4a6358fa206ab61e",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "9dad07639c97590e4f9982fba4f0b83dc3037daf8d962ab7b9554398c563cdec"
+          }
         }
       },
       "why": "Aura save at start of turn with per-source immunity for an hour; creature-type exclusion.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmTroglodyte0000.mmStench00000000": "xmm-troglodyte-stench"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature starting its turn within 5 feet of the troglodyte makes the save.",
+        "entry": {
+          "emanation": {
+            "on": "turnStart",
+            "activity": "mJbwhj3beOIB3Jgj"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "turnStart"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "poisoned"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Troglodyte"
+      },
+      "state": "gated"
     },
     {
       "key": "xmm:monster:troglodyte/trait/sunlight-sensitivity",

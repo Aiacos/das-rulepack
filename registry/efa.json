@@ -2207,11 +2207,65 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-24",
+          "at": "2026-12-01T09:53:43.859Z",
+          "core": "0.297.1",
+          "rule": "c72115704da6a4d50e985666f33ca0d442a4d0f803753c49d0c13ac50515d0d0"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.405Z",
+          "core": "0.297.1",
+          "rule": "c72115704da6a4d50e985666f33ca0d442a4d0f803753c49d0c13ac50515d0d0",
+          "emits": "0fcec4af492872f9b29f4d7f8d3c0b4a4bf1be9c47af3b17edf862b1c7b430fd",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c1592926505d2e67101fb73669205b372d9a38dfa21246f7af0254dff3dd8ea0"
+          }
         }
       },
       "why": "Reaction to swap places and take the hit instead has no effect in data; the check bonus part is carried by effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Using the guardian reaction swaps the user with the adjacent creature that was struck.",
+        "entry": {
+          "swapPlaces": {
+            "activity": "w3tGc2nw2JehIbXc"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "teleports": "swapsWithTarget"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {
+              "moment": "allyIsHit"
+            },
+            "expect": {
+              "affects": "self"
+            },
+            "because": "no-key"
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "efa:feat:mark-of-shadow",
@@ -5915,11 +5969,65 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-27",
+          "at": "2026-12-01T09:53:47.487Z",
+          "core": "0.297.1",
+          "rule": "91e5b80d9105355a02d3df6f840efb60fa4246d01c5ed920f3d8bf400b20c0f9",
+          "person": true,
+          "because": "teleport"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.413Z",
+          "core": "0.297.1",
+          "rule": "91e5b80d9105355a02d3df6f840efb60fa4246d01c5ed920f3d8bf400b20c0f9",
+          "emits": "6d16c9b25c629c0b1a48988d83daf27e7aba6a6286426a6e24b0bb6d03ebf6ca",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "3ef72135bea9df7fcf8e311223abab0e846ece3f398b26174d983e11de7e4d78"
+          }
         }
       },
       "why": "Rider on Flash of Genius reaction letting a creature teleport a short distance; data lacks the rider.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Using the reaction also teleports the artificer up to 30 feet to a space it sees.",
+        "entry": {
+          "teleport": {
+            "distance": 30,
+            "units": "ft",
+            "activity": "aTFKuncx16tOHiMD"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "teleports": "self"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "use-time-choice",
+            "count": 1
+          }
+        ],
+        "origin": "Cartographer 9"
+      },
+      "state": "gated"
     },
     {
       "key": "efa:item:boots-of-the-winding-path",
@@ -8107,7 +8215,7 @@
       "edition": "2024",
       "owner": "Dreaming Dark Mindkiller",
       "section": "action",
-      "identifier": "primal-fear",
+      "identifier": "efa-dreaming-dark-mindkiller-primal-fear",
       "page": 60,
       "srd": false,
       "text": {
@@ -8164,11 +8272,91 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-28",
+          "at": "2026-12-01T09:53:48.617Z",
+          "core": "0.297.1",
+          "rule": "1e136f05b4849a4682e187ca956466bb7e429ff517241a18126a621f04d65302"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.441Z",
+          "core": "0.297.1",
+          "rule": "1e136f05b4849a4682e187ca956466bb7e429ff517241a18126a621f04d65302",
+          "item": "dcfa1939f63785070b69e543a2609ce70280fa72811d72d25e1cd1f081a826dc",
+          "delta": [
+            "actionOrBonus"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "primal-fear",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.441Z",
+          "core": "0.297.1",
+          "rule": "1e136f05b4849a4682e187ca956466bb7e429ff517241a18126a621f04d65302",
+          "emits": "b5e8f7ffb7834c79dcf18409e6e0aa97488eb5aa0a3b1aff1f69640f3779de0e",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "dcfa1939f63785070b69e543a2609ce70280fa72811d72d25e1cd1f081a826dc"
+          }
         }
       },
       "why": "Frightened plus a restriction to one of move/action/bonus action per turn; the data effect has no keys for the restriction.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "rF24KBaObYUYHrXR": "efa-dreaming-dark-mindkiller-primal-fear"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A frightened target may use an action or a bonus action on its turn, not both.",
+        "entry": {
+          "actionOrBonus": [
+            "5ldz7PrCaeBRLFrv"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "denies": "actionAndBonus"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "frightened"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Dreaming Dark Mindkiller"
+      },
+      "state": "gated"
     },
     {
       "key": "efa:monster:dreaming-dark-mindkiller/trait/slayers-puppet",
@@ -8226,7 +8414,7 @@
       "edition": "2024",
       "owner": "Emerald Claw Commander",
       "section": "action",
-      "identifier": "flail",
+      "identifier": "efa-emerald-claw-commander-flail",
       "page": 90,
       "srd": false,
       "text": {
@@ -8296,11 +8484,94 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-28",
+          "at": "2026-12-01T09:53:48.617Z",
+          "core": "0.297.1",
+          "rule": "3a093d2b91b795dc6d5b0027317ada5e001ef75781cc8192ca15aaa60ef9de10"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.447Z",
+          "core": "0.297.1",
+          "rule": "3a093d2b91b795dc6d5b0027317ada5e001ef75781cc8192ca15aaa60ef9de10",
+          "item": "2a8b6068f60fa3e40dc0bcfd6bd2d450e6e55a60004b916dc704290de747ce73",
+          "delta": [
+            "effectEnds"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "flail",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.447Z",
+          "core": "0.297.1",
+          "rule": "3a093d2b91b795dc6d5b0027317ada5e001ef75781cc8192ca15aaa60ef9de10",
+          "emits": "424bcdde474992d3e9a4bdde21cbf15bdd05621e479d5c9647c38037327388d2",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "2a8b6068f60fa3e40dc0bcfd6bd2d450e6e55a60004b916dc704290de747ce73"
+          }
         }
       },
       "why": "Extra necrotic only while Bloodied and disadvantage on the next attack; the effect has no keys and no HP condition.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "h4PpieYYQErpsC9S": "efa-emerald-claw-commander-flail"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The hit's marker effect on the target lasts until the start of the user's next turn.",
+        "entry": {
+          "effectEnds": {
+            "5tU8QIJ1KsF9mHgV": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "ends": "casterTurnStart"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "roll": {
+                "mode": "disadvantage",
+                "on": "attack",
+                "for": "target"
+              }
+            },
+            "because": "no-key"
+          },
+          {
+            "unexpressed": "trigger-filter",
+            "count": 1
+          }
+        ],
+        "origin": "Emerald Claw Commander"
+      },
+      "state": "gated"
     },
     {
       "key": "efa:monster:emerald-claw-commander/action/javelin",
@@ -8493,7 +8764,7 @@
       "edition": "2024",
       "owner": "Emerald Claw Knight",
       "section": "action",
-      "identifier": "",
+      "identifier": "efa-emerald-claw-knight-flail",
       "page": 90,
       "srd": false,
       "text": {
@@ -8563,11 +8834,94 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-28",
+          "at": "2026-12-01T09:53:48.617Z",
+          "core": "0.297.1",
+          "rule": "8f300d9c7e2f1386465aa397089b822aa46a6202e37eebba72b62d7acddc1a02"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.449Z",
+          "core": "0.297.1",
+          "rule": "8f300d9c7e2f1386465aa397089b822aa46a6202e37eebba72b62d7acddc1a02",
+          "item": "8b135867eaaf3f4c6787ae7f1da67eb132c8334e2a58b6987a95771022caf34c",
+          "delta": [
+            "effectEnds"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "flail",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.449Z",
+          "core": "0.297.1",
+          "rule": "8f300d9c7e2f1386465aa397089b822aa46a6202e37eebba72b62d7acddc1a02",
+          "emits": "7d4778156757f80de4136bc07a7ebb52f793d57f9ff7508aceb43025bc61057c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "8b135867eaaf3f4c6787ae7f1da67eb132c8334e2a58b6987a95771022caf34c"
+          }
         }
       },
       "why": "Extra necrotic only while Bloodied and disadvantage on the next attack; the effect has no keys and no HP condition.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "ukpJitjhpfxQc6Yb": "efa-emerald-claw-knight-flail"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The hit's marker effect on the target lasts until the start of the user's next turn.",
+        "entry": {
+          "effectEnds": {
+            "c8HN3vGkZvO9asBp": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "ends": "casterTurnStart"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "roll": {
+                "mode": "disadvantage",
+                "on": "attack",
+                "for": "target"
+              }
+            },
+            "because": "no-key"
+          },
+          {
+            "unexpressed": "trigger-filter",
+            "count": 1
+          }
+        ],
+        "origin": "Emerald Claw Knight"
+      },
+      "state": "gated"
     },
     {
       "key": "efa:monster:emerald-claw-knight/action/javelin",
@@ -11103,7 +11457,7 @@
       "edition": "2024",
       "owner": "Shadow-Marked Agent",
       "section": "bonus",
-      "identifier": "",
+      "identifier": "efa-shadow-marked-agent-shadow-cloak",
       "page": 84,
       "srd": false,
       "text": {
@@ -11159,11 +11513,73 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-29",
+          "at": "2026-12-01T09:53:50.145Z",
+          "core": "0.297.1",
+          "rule": "5c5539b5906a5873e2d1334699d6a17220e44a93d551136eaa1107b5c81248d5"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:34.455Z",
+          "core": "0.297.1",
+          "rule": "5c5539b5906a5873e2d1334699d6a17220e44a93d551136eaa1107b5c81248d5",
+          "item": "05f022448475fc25ce4f49eba05ce08bec674dd8ac96872e7763c2f12be05d0d",
+          "delta": [
+            "effectEnds"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "shadow-cloak",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.456Z",
+          "core": "0.297.1",
+          "rule": "5c5539b5906a5873e2d1334699d6a17220e44a93d551136eaa1107b5c81248d5",
+          "emits": "aa5f73415f80d36214c631135ae5c9f64682fac80f946542257450f5d29325bc",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "05f022448475fc25ce4f49eba05ce08bec674dd8ac96872e7763c2f12be05d0d"
+          }
         }
       },
       "why": "Invisibility until next turn that ends early after an attack roll; data lacks the end-on-attack event.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "YB9uCRBNUfGmvUzz": "efa-shadow-marked-agent-shadow-cloak"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The invisibility ends when the agent's next turn begins.",
+        "entry": {
+          "effectEnds": {
+            "AAoAnOhOZAI9shmm": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "ends": "casterTurnStart"
+            }
+          }
+        ],
+        "origin": "Shadow-Marked Agent"
+      },
+      "state": "gated"
     },
     {
       "key": "efa:monster:shadow-marked-agent/trait/spellcasting",

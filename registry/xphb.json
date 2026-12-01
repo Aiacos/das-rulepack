@@ -17171,9 +17171,53 @@
               "outcome": "second-unsure"
             }
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-35",
+          "at": "2026-12-01T09:56:25.986Z",
+          "core": "0.297.1",
+          "rule": "97243cdffd9138db1e7cd88f5539cc329a81ad04187c1b74b09d6c29f77aaff8"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:35.038Z",
+          "core": "0.297.1",
+          "rule": "97243cdffd9138db1e7cd88f5539cc329a81ad04187c1b74b09d6c29f77aaff8",
+          "emits": "52c855f7b94b1ee556945a762e98e9424f11fec2af86aeb464d231f5df12ca84",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "f521e894581f7d1ed6084eb7b235b2ab1267ca378f7a9b200ed5aca85c9ee9cf"
+          }
         }
       },
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The leap's flying speed is removed when the turn it was used in ends.",
+        "entry": {
+          "effectEnds": {
+            "t9khE9NCLLNkSjsn": "currentTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "ends": "currentTurnEnd"
+            }
+          }
+        ],
+        "origin": "Psi Warrior 7"
+      },
+      "state": "gated"
     },
     {
       "key": "xphb:feature:fighter/psi-warrior/7/telekinetic-adept",
@@ -47513,7 +47557,7 @@
       "edition": "2024",
       "owner": "Aberrant Spirit",
       "section": "trait",
-      "identifier": "whispering-aura",
+      "identifier": "xphb-aberrant-spirit-whispering-aura-mind-flayer-only",
       "page": 322,
       "srd": false,
       "text": {
@@ -47533,7 +47577,8 @@
           "effects": [],
           "data": {
             "sha256": "cd1da3b237087cd396ab44d936626904e3fb9be121abfa34dc7984880765b865"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -47585,11 +47630,106 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-37",
+          "at": "2026-12-01T09:56:27.665Z",
+          "core": "0.297.1",
+          "rule": "890ef1be75d6aa8845f3e281e0f5e0949622de727ee8069354dd78d24536c72c",
+          "person": true,
+          "because": "emanation"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:35.051Z",
+          "core": "0.297.1",
+          "rule": "890ef1be75d6aa8845f3e281e0f5e0949622de727ee8069354dd78d24536c72c",
+          "item": "cd1da3b237087cd396ab44d936626904e3fb9be121abfa34dc7984880765b865",
+          "delta": [
+            "emanation"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "whispering-aura",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:35.051Z",
+          "core": "0.297.1",
+          "rule": "890ef1be75d6aa8845f3e281e0f5e0949622de727ee8069354dd78d24536c72c",
+          "emits": "e62da9174e275c604c75442b4c82390685418273119a365ecca437a5b7c8ea87",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "cd1da3b237087cd396ab44d936626904e3fb9be121abfa34dc7984880765b865"
+          }
         }
       },
       "why": "Aura damage at the start of each turn within 5 feet, not when incapacitated, excluding the caster; the save activity cannot express timing or area.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "phbmobAberrantSp.phbaoiWhispering": "xphb-aberrant-spirit-whispering-aura-mind-flayer-only"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "At the start of the spirit's turn, nearby creatures make the psychic save.",
+        "entry": {
+          "emanation": {
+            "on": "ownTurnStart",
+            "radius": 5,
+            "units": "ft"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "ownTurnStart"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 1,
+                "type": "psychic"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "trigger-filter",
+            "count": 1
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Aberrant Spirit"
+      },
+      "state": "gated"
     },
     {
       "key": "xphb:monster:animated-object/action/slam",
@@ -49020,7 +49160,7 @@
       "edition": "2024",
       "owner": "Construct Spirit",
       "section": "trait",
-      "identifier": "heated-body",
+      "identifier": "xphb-construct-spirit-heated-body-metal-only",
       "page": 324,
       "srd": false,
       "text": {
@@ -49040,7 +49180,8 @@
           "effects": [],
           "data": {
             "sha256": "b71d280edfd03e417fda051d4d592658a76d9257ba8bec628669950546f28a64"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -49096,11 +49237,100 @@
               "target-state"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-37",
+          "at": "2026-12-01T09:56:27.665Z",
+          "core": "0.297.1",
+          "rule": "9b5e2e86a9326f9729592c951ceec3304e37da334a76abeb521afb6536443ef7"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:35.052Z",
+          "core": "0.297.1",
+          "rule": "9b5e2e86a9326f9729592c951ceec3304e37da334a76abeb521afb6536443ef7",
+          "item": "b71d280edfd03e417fda051d4d592658a76d9257ba8bec628669950546f28a64",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "heated-body",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:35.052Z",
+          "core": "0.297.1",
+          "rule": "9b5e2e86a9326f9729592c951ceec3304e37da334a76abeb521afb6536443ef7",
+          "emits": "6b20ea442cb8e768511af0cb273f75068fd6bd9c9cc4a8d9ab3f90b9046e9273",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b71d280edfd03e417fda051d4d592658a76d9257ba8bec628669950546f28a64"
+          }
         }
       },
       "why": "Fire damage to creatures hitting it in melee or starting a turn grappling it; trigger-based, data has a bare damage activity.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "phbmobConstructS.phbaoiHeatedBody": "xphb-construct-spirit-heated-body-metal-only"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature landing a melee hit on the spirit takes its fire damage.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "if": {
+                "activity.isMelee": true
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "source",
+                  "activity": "dnd5eactivity000"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "isHit",
+              "activity": "melee"
+            },
+            "expect": {
+              "attackerTakes": "activity"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "target-state",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Construct Spirit"
+      },
+      "state": "gated"
     },
     {
       "key": "xphb:monster:construct-spirit/trait/stony-lethargy-stone-only",
@@ -49110,7 +49340,7 @@
       "edition": "2024",
       "owner": "Construct Spirit",
       "section": "trait",
-      "identifier": "stony-lethargy",
+      "identifier": "xphb-construct-spirit-stony-lethargy-stone-only",
       "page": 324,
       "srd": false,
       "text": {
@@ -49132,7 +49362,8 @@
           ],
           "data": {
             "sha256": "2bdb607dab249df03c8f93fe8efc348e70578c7f34d4fc383368b6b7601309a6"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -49186,11 +49417,100 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-37",
+          "at": "2026-12-01T09:56:27.665Z",
+          "core": "0.297.1",
+          "rule": "09d553d140a6d394550f690b18cfc83425dbffe329c03320ae17c65675b4437c",
+          "person": true,
+          "because": "emanation"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:35.054Z",
+          "core": "0.297.1",
+          "rule": "09d553d140a6d394550f690b18cfc83425dbffe329c03320ae17c65675b4437c",
+          "item": "2bdb607dab249df03c8f93fe8efc348e70578c7f34d4fc383368b6b7601309a6",
+          "delta": [
+            "emanation"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "stony-lethargy",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:35.054Z",
+          "core": "0.297.1",
+          "rule": "09d553d140a6d394550f690b18cfc83425dbffe329c03320ae17c65675b4437c",
+          "emits": "559f5d81fb3f6fb68e60e8fdc0a8ba6cf3906d6d6fc3a4e2cdc4672ee7d2ffea",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "2bdb607dab249df03c8f93fe8efc348e70578c7f34d4fc383368b6b7601309a6"
+          }
         }
       },
       "why": "Triggered at a creature starting its turn nearby; no opportunity attacks and halved speed until its next turn; needs trigger and timed end.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "phbmobConstructS.phbaoiStonyLetha": "xphb-construct-spirit-stony-lethargy-stone-only"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Each foe that begins a turn near the spirit, 10 ft or closer, rolls the save.",
+        "entry": {
+          "emanation": {
+            "on": "turnStart",
+            "radius": 10,
+            "units": "ft",
+            "affects": "enemy"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "turnStart"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "bearerTurnStart"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "trigger-filter",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Construct Spirit"
+      },
+      "state": "gated"
     },
     {
       "key": "xphb:monster:draconic-spirit/action/breath-weapon",
@@ -51430,7 +51750,7 @@
       "edition": "2024",
       "owner": "Undead Spirit",
       "section": "trait",
-      "identifier": "festering-aura",
+      "identifier": "xphb-undead-spirit-festering-aura-putrid-only",
       "page": 328,
       "srd": false,
       "text": {
@@ -51452,7 +51772,8 @@
           ],
           "data": {
             "sha256": "7ff9a799899df7b616b77658e22724c00396c1245af044d89299cfbbdb7b4e49"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -51511,11 +51832,110 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-38",
+          "at": "2026-12-01T09:56:28.802Z",
+          "core": "0.297.1",
+          "rule": "345576138ae3c1c66b3f697190e9dfa30fa496ef4c92e9dd327a2f05f3c40c13",
+          "person": true,
+          "because": "emanation"
+        },
+        "reading": {
+          "at": "2026-12-01T09:56:35.056Z",
+          "core": "0.297.1",
+          "rule": "345576138ae3c1c66b3f697190e9dfa30fa496ef4c92e9dd327a2f05f3c40c13",
+          "item": "7ff9a799899df7b616b77658e22724c00396c1245af044d89299cfbbdb7b4e49",
+          "delta": [
+            "emanation"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "festering-aura",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:35.056Z",
+          "core": "0.297.1",
+          "rule": "345576138ae3c1c66b3f697190e9dfa30fa496ef4c92e9dd327a2f05f3c40c13",
+          "emits": "33c4e43c6e311c39aa10945ec47da42f247fedc0c5fe5c785c306c332a3a94d5",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "7ff9a799899df7b616b77658e22724c00396c1245af044d89299cfbbdb7b4e49"
+          }
         }
       },
       "why": "Aura save at start of creatures turns within an emanation; data has only a one-shot save.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "phbmobUndeadSpir.phbaoiFesteringA": "xphb-undead-spirit-festering-aura-putrid-only"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Each creature starting its turn within 5 feet of the spirit makes the save or is poisoned.",
+        "entry": {
+          "emanation": {
+            "on": "turnStart",
+            "radius": 5,
+            "units": "ft",
+            "activity": "dnd5eactivity000"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "turnStart"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "poisoned"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "bearerTurnStart"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "origin": "Undead Spirit"
+      },
+      "state": "gated"
     },
     {
       "key": "xphb:monster:undead-spirit/trait/incorporeal-passage-ghostly-only",

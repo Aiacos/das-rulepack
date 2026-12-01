@@ -4052,11 +4052,69 @@
               "follow-up-action"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-07",
+          "at": "2026-12-01T09:54:12.724Z",
+          "core": "0.297.1",
+          "rule": "b691d1eef859eb3eb1b84ebfd4d1dd1e2be213a03633a4b2415a12dba4f2093d"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.613Z",
+          "core": "0.297.1",
+          "rule": "b691d1eef859eb3eb1b84ebfd4d1dd1e2be213a03633a4b2415a12dba4f2093d",
+          "emits": "5b2ac191b40eaecda51cd2318f928c2ebb90d92e7d3fc0c73c90adb325003103",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "a159dedc4a98d37e3d97d071eadae2812cd3ddf0f429cefde9ebaeee11385177"
+          }
         }
       },
       "why": "Rider on a natural weapon hit while raging with a choice of effects; save activity lacks trigger and reaction option.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A target that passes the Wisdom save takes none of the psychic damage.",
+        "entry": {
+          "saveDamage": {
+            "PiaxTPJPbidMEyxM": "none"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "trigger-filter",
+            "count": 1
+          },
+          {
+            "unexpressed": "use-time-choice",
+            "count": 1
+          }
+        ],
+        "origin": "Beast 10"
+      },
+      "state": "gated"
     },
     {
       "key": "tce:feature:barbarian/beast/14/call-the-hunt",
@@ -6389,11 +6447,82 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-08",
+          "at": "2026-12-01T09:54:13.646Z",
+          "core": "0.297.1",
+          "rule": "7c333d142ffd39944e4e271887740ed35d99485c1279c4cc7346587c7795b0a9"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.616Z",
+          "core": "0.297.1",
+          "rule": "7c333d142ffd39944e4e271887740ed35d99485c1279c4cc7346587c7795b0a9",
+          "emits": "cb27888bef93e1e56597c8d8e01fcb0187e0e2b3fe44807787fbcddf124e2e7b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "df022afc0bd1755360213b1792073d1386bcc828052ee47ad750bfb7ab2cdb49"
+          }
         }
       },
       "why": "Charm lasting to end of next turn but ending on damage, plus optional drop of items; end-on-event data lacks.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The charm on a failed save ends at the end of the cleric's next turn.",
+        "entry": {
+          "effectEnds": {
+            "uOSclAWyt5ObgNJc": "casterTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "charmed"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "casterTurnEnd"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "isDamaged"
+            },
+            "because": "no-key"
+          },
+          {
+            "unexpressed": "use-time-choice",
+            "count": 1
+          }
+        ],
+        "origin": "Order 2"
+      },
+      "state": "gated"
     },
     {
       "key": "tce:feature:cleric/order/3/channel-divinity-orders-demand",
@@ -6935,11 +7064,59 @@
               "follow-up-action"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-08",
+          "at": "2026-12-01T09:54:13.646Z",
+          "core": "0.297.1",
+          "rule": "ffad0427eb8a3d97d0bcb6c5accf8c7b350d2c3975973d3e2f1aef2ec4e8a9a2"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.617Z",
+          "core": "0.297.1",
+          "rule": "ffad0427eb8a3d97d0bcb6c5accf8c7b350d2c3975973d3e2f1aef2ec4e8a9a2",
+          "emits": "b64cb1e45f33daa6cf2e3b5ab76276d14c46ff426eadc88ea44f94fbcc2a2012",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "21fd7cff9705535540cdda0966cae63b69a05f02f15fab36def580e3c0a68271"
+          }
         }
       },
       "why": "Move without opportunity attacks and heal creatures passed once each; heal activity exists but not the per-creature limit.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The cleric's move with this action provokes no opportunity attacks.",
+        "entry": {
+          "noOpportunity": "afterUse"
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "denies": "opportunityAttacks"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "table-ruling",
+            "count": 1
+          }
+        ],
+        "origin": "Peace 2"
+      },
+      "state": "gated"
     },
     {
       "key": "tce:feature:cleric/peace/3/channel-divinity-balm-of-peace",
@@ -9616,11 +9793,109 @@
               "use-time-choice"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-09",
+          "at": "2026-12-01T09:54:14.619Z",
+          "core": "0.297.1",
+          "rule": "8752ebab2ee1d316f8d14888b27cc73948ebae5c34804ffd72548cdd5a64512d",
+          "person": true,
+          "because": "dataFixes"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.621Z",
+          "core": "0.297.1",
+          "rule": "8752ebab2ee1d316f8d14888b27cc73948ebae5c34804ffd72548cdd5a64512d",
+          "emits": "13e66c78d36ec316ff8eacef310adf013bb171ee5ea37d015f42d1f8538a43a4",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "7d6893d32c46c5b6a91762b277752e37b4dab39ecc18818c30d22f8d489c36fb"
+          }
         }
       },
       "why": "Data lacks Wild Shape use consumption, one-spirit limit, ending on re-summon, and command economy. Entry: summon with end conditions.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The blast around the arriving spirit deals fire damage on a failed Dexterity save.",
+        "entry": {
+          "dataFixes": [
+            {
+              "path": "system.activities.7NjKxyElPM4EiH9P.damage.parts",
+              "from": [
+                {
+                  "number": 2,
+                  "denomination": "6",
+                  "types": []
+                }
+              ],
+              "value": [
+                {
+                  "number": 2,
+                  "denomination": 6,
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 1,
+                "type": "fire"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {},
+            "expect": {
+              "uses": {
+                "spent": 1
+              }
+            },
+            "because": "no-key"
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 2
+          },
+          {
+            "unexpressed": "table-ruling",
+            "count": 1
+          }
+        ],
+        "origin": "Wildfire 2"
+      },
+      "state": "gated"
     },
     {
       "key": "tce:feature:druid/wildfire/3/circle-of-wildfire",
@@ -10673,11 +10948,88 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-09",
+          "at": "2026-12-01T09:54:14.619Z",
+          "core": "0.297.1",
+          "rule": "cdec8f71d91e433589eb3fea627cac8b22fd0a4057abcd3aefa117c21a036d42",
+          "person": true,
+          "because": "grantsResistances"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.622Z",
+          "core": "0.297.1",
+          "rule": "cdec8f71d91e433589eb3fea627cac8b22fd0a4057abcd3aefa117c21a036d42",
+          "emits": "69d7ca648a4e95f932e4fe811f039a8e70fb759277e5a77de940c85e272e894f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "2f81c1f8dc27be0673632132fc396db6bc92a56e2b233206475c7e222a47521f"
+          }
         }
       },
       "why": "Data lacks psychic resistance and the start-of-turn condition removal; activity only spends a die.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The fighter resists psychic damage.",
+        "entry": {
+          "grantsResistances": [
+            "psychic"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "isDamaged",
+              "damageType": "psychic"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0.5
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {
+              "moment": "startOfTurn",
+              "selfStatus": "charmed"
+            },
+            "expect": {
+              "condition": {
+                "ended": "charmed"
+              }
+            },
+            "because": "no-key"
+          },
+          {
+            "given": {
+              "moment": "startOfTurn",
+              "selfStatus": "frightened"
+            },
+            "expect": {
+              "condition": {
+                "ended": "frightened"
+              }
+            },
+            "because": "no-key"
+          }
+        ],
+        "origin": "Psi Warrior 10"
+      },
+      "state": "gated"
     },
     {
       "key": "tce:feature:fighter/psi-warrior/15/bulwark-of-force",
@@ -14854,11 +15206,72 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-11",
+          "at": "2026-12-01T09:54:16.416Z",
+          "core": "0.297.1",
+          "rule": "16ea20c418e2cbd36df948894faf576a7b3a1630f50f5e145c052f8eab7a3477",
+          "person": true,
+          "because": "teleport"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.625Z",
+          "core": "0.297.1",
+          "rule": "16ea20c418e2cbd36df948894faf576a7b3a1630f50f5e145c052f8eab7a3477",
+          "emits": "fa0db4fb16a193e78bb1fb26f1e16c132239306f47ea62d4be819f6ce3feea0f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "9cfb9fd012133f7662e8da9ce1241e39c9d61eb3e05f8448f732742fc8952f3c"
+          }
         }
       },
       "why": "Reaction to damage granting resistance to that hit plus a teleport; trigger-based, with uses already in data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Using the reaction teleports the ranger up to 30 feet to a space it sees.",
+        "entry": {
+          "teleport": {
+            "distance": 30,
+            "units": "ft",
+            "activity": "eYag8dTaBiKYJHxn"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "teleports": "self"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {
+              "moment": "isDamaged"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0.5
+              }
+            },
+            "because": "no-key"
+          }
+        ],
+        "origin": "Swarmkeeper 15"
+      },
+      "state": "gated"
     },
     {
       "key": "tce:feature:ranger/swarmkeeper/3/gathered-swarm",
@@ -15266,10 +15679,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w13-1",
+          "at": "2026-12-01T09:56:47.232Z",
+          "confidence": 0.85,
+          "keys": [
+            "triggers"
+          ]
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Official item has no activity or effect; the upgrade makes the Wails rider hit both creatures, plus a long-rest soul trinket refill. Needs a rule tied to the Wails entry.",
+      "state": "triaged"
     },
     {
       "key": "tce:feature:rogue/phantom/3/phantom",
@@ -15352,10 +15775,21 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w13-1",
+          "at": "2026-12-01T09:56:47.232Z",
+          "confidence": 0.85,
+          "keys": [
+            "triggers",
+            "dataFixes"
+          ]
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Damage activity has no dice. Rider after Sneak Attack, on a second creature within range, with half the Sneak Attack dice rounded up; the data lacks the damage formula and the trigger.",
+      "state": "triaged"
     },
     {
       "key": "tce:feature:rogue/phantom/3/whispers-of-the-dead",
@@ -21862,11 +22296,79 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-05",
+          "at": "2026-12-01T09:54:10.211Z",
+          "core": "0.297.1",
+          "rule": "c29f689de9c8b6da59418ee013d9a2be58d516874684857c055d761688ca5683",
+          "person": true,
+          "because": "teleport"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.629Z",
+          "core": "0.297.1",
+          "rule": "c29f689de9c8b6da59418ee013d9a2be58d516874684857c055d761688ca5683",
+          "emits": "46d8b868dbab17d2edbcfe578d00185d376e8f1836149d2997cdf28602f3514f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "acbc1762be7ba3fae91e7f0fc192e5dbcf01c6fcf3d29e236d8c3a43049bbe07"
+          }
         }
       },
       "why": "Reaction teleport when hit, attack misses if the new position is out of range; data lacks the rule",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The reaction charge moves the user by teleport to a seen space up to 10 feet away.",
+        "entry": {
+          "teleport": {
+            "distance": 10,
+            "units": "ft",
+            "activity": "aDniG16xvJ0BZpoR"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "teleport holds one activity id; the DDB item carries its own teleport activity"
+          }
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "teleports": "self"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {
+              "moment": "isHit"
+            },
+            "expect": {
+              "hitBecomes": "miss"
+            },
+            "because": "table-ruling"
+          },
+          {
+            "unexpressed": "out-of-combat",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "tce:item:baba-yagas-mortar-and-pestle",
@@ -23626,11 +24128,81 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-05",
+          "at": "2026-12-01T09:54:10.211Z",
+          "core": "0.297.1",
+          "rule": "0f2627611476218c99c13a2f2421f41ce4177e2d976f1f84a1ff87b653a632d0",
+          "person": true,
+          "because": "breaksOn"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.630Z",
+          "core": "0.297.1",
+          "rule": "0f2627611476218c99c13a2f2421f41ce4177e2d976f1f84a1ff87b653a632d0",
+          "emits": "3b9c5b9fce22d06b92bfb378c61fd84c4eafa7a9824f2b15ca5c6a461aebe96b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "e8388cec7c8fe42a265291709e168fa3aed791ac3414ada47bf19bd0817eca3f"
+          }
         }
       },
       "why": "The undead-look effect stops once you hurt something or compel a saving throw; that ending event needs a rule.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The undead semblance is applied by the charge use and ends once the user deals damage or forces a save.",
+        "entry": {
+          "dataFixes": [
+            {
+              "effect": "zVQIhTejRawlDX8i",
+              "path": "transfer",
+              "from": true,
+              "value": false
+            }
+          ],
+          "breaksOn": [
+            "damage",
+            "forcesSave"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "dataFixes apply to the official item only; the DDB effect is already applied by its activity"
+          }
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "affects": "self"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          },
+          {
+            "unexpressed": "out-of-combat",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "tce:item:lifewell-tattoo",
@@ -30638,11 +31210,120 @@
               "trigger-filter"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-03",
+          "at": "2026-12-01T09:54:06.938Z",
+          "core": "0.297.1",
+          "rule": "912da035c88d3a4753f25c123c423222999cbdf7f3627ef18f2b8b0e90d4791a"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.635Z",
+          "core": "0.297.1",
+          "rule": "912da035c88d3a4753f25c123c423222999cbdf7f3627ef18f2b8b0e90d4791a",
+          "emits": "169eca139530dfb80edd98bd166a929550038f89ad6c319b3f4ba40e43c12151",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "afabda156e38c553ad908ee4448edb1183bba62ea785944cb99bfb440bba7449"
+          }
         }
       },
       "why": "Needs start-of-turn fire damage while restrained and a repeated Strength save each turn; data has the hit rider save and restrained status only.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The shackled creature retries its save whenever its own turn finishes, breaking free on a success.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "endOfTurn",
+              "via": "effect",
+              "fromEffect": "ahI1H59sEloA3zm5",
+              "do": [
+                {
+                  "type": "resave"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "restrained"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "endOfTurn"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 1,
+                "type": "fire"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 1,
+                "type": "fire"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {
+              "moment": "startOfTurn",
+              "targetStatus": "restrained"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 1,
+                "type": "fire"
+              }
+            },
+            "because": "ongoing-effect"
+          },
+          {
+            "unexpressed": "trigger-filter",
+            "count": 1
+          },
+          {
+            "unexpressed": "out-of-combat",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "tce:option:frost-rune",
@@ -30927,11 +31608,60 @@
               "trigger-filter"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-03",
+          "at": "2026-12-01T09:54:06.938Z",
+          "core": "0.297.1",
+          "rule": "fba864d6f600c1c12b24005a7833f4df318a351c20685cf78ede946b499ef307",
+          "person": true,
+          "because": "saveAdvantage"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.636Z",
+          "core": "0.297.1",
+          "rule": "fba864d6f600c1c12b24005a7833f4df318a351c20685cf78ede946b499ef307",
+          "emits": "16fb50af7a5a32bc77334e20ba38f0515b0de427ec8017ccc11918becea38662",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "27a60e255450c48bdc63f95c142dc96aa5081ea80ae3cced575e45eb5d406936"
+          }
         }
       },
       "why": "Advantage on saves against poison is not in data (only damage resistance effects are); the invoked resistance effect is carried.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Its carrier rolls with advantage on saves against becoming poisoned.",
+        "entry": {
+          "saveAdvantage": [
+            "poisoned"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "roll": {
+                "mode": "advantage",
+                "on": "save",
+                "for": "self"
+              }
+            }
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "tce:option:homunculus-servant",
@@ -31037,10 +31767,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w13-2",
+          "at": "2026-12-01T09:56:47.805Z",
+          "confidence": 0.85,
+          "keys": [
+            "triggers"
+          ]
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Reaction that lowers an ally's incoming damage by a rolled amount plus proficiency, floor zero, with a wielded-item restriction; the item has no activity or effect.",
+      "state": "triaged"
     },
     {
       "key": "tce:option:investment-of-the-chain-master",
@@ -31988,11 +32728,91 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-03",
+          "at": "2026-12-01T09:54:06.938Z",
+          "core": "0.297.1",
+          "rule": "81a020aa412b5c0f3c7792bad346f9be46b8fe2f4cac2e7d5e2c2a633bb0f923"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.637Z",
+          "core": "0.297.1",
+          "rule": "81a020aa412b5c0f3c7792bad346f9be46b8fe2f4cac2e7d5e2c2a633bb0f923",
+          "emits": "41de3f05ae5827ca2bb4395aed5b5964632c0e02ff833acb2199ddb232556060",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "fe84964ad1715fdbeae3145526b5452852780c67e93c7e80084328dcc91ba30a"
+          }
         }
       },
       "why": "Reaction at a creature turn end, Wisdom save, charmed and incapacitated with speed 0, repeat save each turn; data lacks the repeat and trigger.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The dazed creature retries its save whenever its own turn finishes, ending the stupor on a success.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "endOfTurn",
+              "via": "effect",
+              "fromEffect": "WydQhdCMJx4V9N5Q",
+              "do": [
+                {
+                  "type": "resave"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "charmed"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "incapacitated"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "endOfTurn"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "table-ruling",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "tce:option:storm-rune",
@@ -32214,10 +33034,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w13-2",
+          "at": "2026-12-01T09:56:47.805Z",
+          "confidence": 0.85,
+          "keys": [
+            "triggers"
+          ]
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Flat damage bonus on ranged hits with thrown weapons, plus free drawing; the item carries no effect or activity for it.",
+      "state": "triaged"
     },
     {
       "key": "tce:option:transmuted-spell",
@@ -32330,10 +33160,17 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w13-2",
+          "at": "2026-12-01T09:56:47.805Z",
+          "confidence": 0.72
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Official item already has the two attack activities (smaller die when wielding, larger when empty-handed) and the turn-start grapple damage activity; the rest is a manual choice.",
+      "state": "triaged"
     },
     {
       "key": "tce:option:undying-servitude",
@@ -33226,10 +34063,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "triage-w13-3",
+          "at": "2026-12-01T09:56:48.342Z",
+          "confidence": 0.82,
+          "keys": [
+            "triggers"
+          ]
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Concentration rider adding extra damage to the caster's hits near them, with a damage type chosen at cast, a no-healing rider and an aura slowing nearby creatures; no origin carries the dice or aura.",
+      "state": "triaged"
     },
     {
       "key": "tce:spell:summon-aberration",
@@ -34115,11 +34962,80 @@
               "follow-up-action"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w13-01",
+          "at": "2026-12-01T09:54:05.440Z",
+          "core": "0.297.1",
+          "rule": "6438c8aa2ee0fbc973799746da2a7b351e24fafc5eb87bed2178e1a470104b2d",
+          "person": true,
+          "because": "dataFixes"
+        },
+        "gates": {
+          "at": "2026-12-01T09:56:34.640Z",
+          "core": "0.297.1",
+          "rule": "6438c8aa2ee0fbc973799746da2a7b351e24fafc5eb87bed2178e1a470104b2d",
+          "emits": "83afac555e504b04d78951ab50f783bf5a6caa2281449894abe9e21ed64d87e2",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "3bb9a6e3b0bb4c149669db052a54d58dab06e9aa9a1bbf420956409c27151db0"
+          }
         }
       },
       "why": "Choice of planes at use time, extra attack count and spellcasting-ability weapon attacks are not in the data; official/ddb effects cover immunities, AC and fly only.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "At casting the caster picks Upper or Lower Planes and gets only that set of benefits; the Lower set no longer applies passively.",
+        "entry": {
+          "choice": {
+            "effects": "one"
+          },
+          "dataFixes": [
+            {
+              "effect": "QMLyaPOTslUqGwnN",
+              "path": "transfer",
+              "from": true,
+              "value": false
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "its plane effects are enchantments renaming its own cast activity, not the benefits; the data fix is official only"
+          }
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "chooses": "oneEffect"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 2
+          },
+          {
+            "unexpressed": "follow-up-action",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     }
   ]
 }

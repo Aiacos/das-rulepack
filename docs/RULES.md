@@ -26,6 +26,23 @@ Published as an official Foundry VTT module (`dnd-tashas-cauldron`).
 | Tasha's Mind Whip | Spell | p.115 | No reactions until the end of the target's next turn; on that turn, an action or a bonus action, not both. Not checked on official (the rule predates it). | table | Played |
 | Tasha's Caustic Brew | Spell | p.115 | No damage on the cast; 2d4 acid at the start of each of the target's turns; an action ends it. Not checked on official (the rule predates it). | table | Played |
 
+Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
+
+| Held rule | Kind | Page | Status |
+|---|---|---|---|
+| Infectious Fury (Beast 10) | Feature | p.24 | Held: not reviewed yet |
+| Channel Divinity: Order's Demand (Order 2) | Feature | p.31 | Held: not reviewed yet |
+| Channel Divinity: Balm of Peace (Peace 2) | Feature | p.32 | Held: not reviewed yet |
+| Summon Wildfire Spirit (Wildfire 2) | Feature | p.39 | Held: not reviewed yet |
+| Guarded Mind (Psi Warrior 10) | Feature | p.42 | Held: not reviewed yet |
+| Swarming Dispersal (Swarmkeeper 15) | Feature | p.59 | Held: not reviewed yet |
+| Atlas of Endless Horizons | Item | p.120 | Held: not reviewed yet |
+| Libram of Souls and Flesh | Item | p.129 | Held: not reviewed yet |
+| Fire Rune | Option | p.44 | Held: not reviewed yet |
+| Hill Rune | Option | p.45 | Held: not reviewed yet |
+| Stone Rune | Option | p.45 | Held: not reviewed yet |
+| Tasha's Otherworldly Guise | Spell | p.116 | Held: not reviewed yet |
+
 ### XDMG · Dungeon Master's Guide (2024)
 
 Published as an official Foundry VTT module (`dnd-dungeon-masters-guide`).
@@ -64,6 +81,16 @@ Published as an official Foundry VTT module (`dnd-players-handbook`).
 | Relentless Avenger (Vengeance 7) | Feature | p.117 | An Opportunity Attack of the paladin that hits puts the feature's Speed 0 effect on the creature hit. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The paladin's own move of half their Speed within the same Reaction is made by hand. | table | Played |
 | Thought Shield (Great Old One 10) | Feature | p.163 | The bearer resists Psychic damage, and whoever deals it some takes as much as the bearer took. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Shielding thoughts from telepathy is left to the GM. | table | Played |
 
+Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
+
+| Held rule | Kind | Page | Status |
+|---|---|---|---|
+| Psi-Powered Leap (Psi Warrior 7) | Feature | p.99 | Held: not reviewed yet |
+| Whispering Aura (Mind Flayer Only) (Aberrant Spirit) | Monster feature | p.322 | Held: not reviewed yet |
+| Heated Body (Metal Only) (Construct Spirit) | Monster feature | p.324 | Held: not reviewed yet |
+| Stony Lethargy (Stone Only) (Construct Spirit) | Monster feature | p.324 | Held: not reviewed yet |
+| Festering Aura (Putrid Only) (Undead Spirit) | Monster feature | p.328 | Held: not reviewed yet |
+
 ### EFA · Eberron: Forge of the Artificer (2025)
 
 Published as an official Foundry VTT module (`dnd-forge-artificer`).
@@ -80,6 +107,17 @@ Published as an official Foundry VTT module (`dnd-forge-artificer`).
 | Boots of the Winding Path | Item | p.112 | Using the boots lets the wearer pick a destination at once and teleports them there, up to 15 feet away. Not covered on ddb-importer: engineered against the official item only (Ruling R43). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: That the wearer stood in the arrival space earlier this turn is the table's to check. | table | Played |
 | Construct Resilience (Warforged) | Species trait | p.38 | The bearer rolls with Advantage a saving throw against anything that would give the Poisoned condition. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: A save made later only to END the Poisoned condition is rolled with Advantage by hand. | table | Played |
 | Homunculus Servant | Spell | p.21 | The homunculus joins a running combat right after its caster, and casting again removes the earlier one. Not covered on ddb-importer: engineered against the official item only (Ruling R43). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Its Dodge and its moving out of danger when given no command are played by hand. | table | Played |
+
+Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
+
+| Held rule | Kind | Page | Status |
+|---|---|---|---|
+| Mark of Sentinel | Feat | p.41 | Held: not reviewed yet |
+| Ingenious Movement (Cartographer 9) | Feature | p.21 | Held: not reviewed yet |
+| Primal Fear (Dreaming Dark Mindkiller) | Monster feature | p.60 | Held: not reviewed yet |
+| Flail (Emerald Claw Commander) | Monster feature | p.90 | Held: not reviewed yet |
+| Flail (Emerald Claw Knight) | Monster feature | p.90 | Held: not reviewed yet |
+| Shadow Cloak (Shadow-Marked Agent) | Monster feature | p.84 | Held: not reviewed yet |
 
 ### FRAIF · Forgotten Realms: Adventures in Faerûn (2025)
 
@@ -98,6 +136,58 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 |---|---|---|---|
 | Crown of Horns | Item | p.243 | Held: review disagrees |
 | Prespra | Item | p.237 | Held: review disagrees |
+| Spore Salvo (Adult Deep Dragon) | Monster feature | p.258 | Held: not reviewed yet |
+| Legendary Resistance (Adult Deep Dragon) | Monster feature | p.258 | Held: not reviewed yet |
+| Time-Warping Breath (Adult Spirit Dragon) | Monster feature | p.278 | Held: not reviewed yet |
+| Unearth Ruins (Adult Spirit Dragon) | Monster feature | p.278 | Held: not reviewed yet |
+| Legendary Resistance (Adult Spirit Dragon) | Monster feature | p.278 | Held: not reviewed yet |
+| Spore Salvo (Ancient Deep Dragon) | Monster feature | p.259 | Held: not reviewed yet |
+| Legendary Resistance (Ancient Deep Dragon) | Monster feature | p.259 | Held: not reviewed yet |
+| Time-Warping Breath (Ancient Spirit Dragon) | Monster feature | p.279 | Held: not reviewed yet |
+| Unearth Ruins (Ancient Spirit Dragon) | Monster feature | p.279 | Held: not reviewed yet |
+| Legendary Resistance (Ancient Spirit Dragon) | Monster feature | p.279 | Held: not reviewed yet |
+| Legendary Resistance (Beast of Malar) | Monster feature | p.251 | Held: not reviewed yet |
+| Legendary Resistance (Biha Babir) | Monster feature | p.253 | Held: not reviewed yet |
+| Legendary Resistance (Dead Three Scion) | Monster feature | p.256 | Held: not reviewed yet |
+| Drow Hand Crossbow (Drow Elite Warrior of Lolth) | Monster feature | p.260 | Held: not reviewed yet |
+| Fey Ancestry (Drow Elite Warrior of Lolth) | Monster feature | p.260 | Held: the engine already does it |
+| Fey Ancestry (Drow Mage of Lolth) | Monster feature | p.261 | Held: the engine already does it |
+| Fey Ancestry (Drow of Lolth) | Monster feature | p.260 | Held: the engine already does it |
+| Fey Ancestry (Drow Priestess of Lolth) | Monster feature | p.261 | Held: the engine already does it |
+| Withdraw (Karas Chembryl) | Monster feature | p.263 | Held: not reviewed yet |
+| Legendary Resistance (Karas Chembryl) | Monster feature | p.263 | Held: not reviewed yet |
+| Legendary Resistance (Sammaster (Dracolich Form)) | Monster feature | p.275 | Held: not reviewed yet |
+| Deathly Teleport (Sammaster (Lich Form)) | Monster feature | p.276 | Held: not reviewed yet |
+| Legendary Resistance (Sammaster (Lich Form)) | Monster feature | p.276 | Held: not reviewed yet |
+| Consume (Spore of Moander) | Monster feature | p.280 | Held: its identifier would drop engine behaviour |
+| Flyby (Swan Form Only) (Swanmay) | Monster feature | p.281 | Held: not reviewed yet |
+| Legendary Resistance (Valindra Shadowmantle) | Monster feature | p.283 | Held: not reviewed yet |
+| Aura of Dread (Zhentilar Paladin of Bane) | Monster feature | p.285 | Held: not reviewed yet |
+| Legendary Resistance (Zlan) | Monster feature | p.287 | Held: not reviewed yet |
+
+### FRHOF · Forgotten Realms: Heroes of Faerûn (2025)
+
+Published as an official Foundry VTT module (`dnd-heroes-faerun`).
+
+Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
+
+| Held rule | Kind | Page | Status |
+|---|---|---|---|
+| Cult of the Dragon Initiate | Feat | p.37 | Held: not reviewed yet |
+| Fairy Trickster | Feat | p.39 | Held: not reviewed yet |
+| Spellfire Adept | Feat | p.41 | Held: not reviewed yet |
+| Eventide's Splendor (Moon 14) | Feature | p.17 | Held: not reviewed yet |
+| Moon's Inspiration (Moon 3) | Feature | p.17 | Held: not reviewed yet |
+| Frozen Haunt (Winter Walker 15) | Feature | p.22 | Held: not reviewed yet |
+| Strike Fear (Scion of the Three 9) | Feature | p.23 | Held: not reviewed yet |
+| Cacophonic Shield | Spell | p.143 | Held: not reviewed yet |
+| Dirge | Spell | p.144 | Held: not reviewed yet |
+| Doomtide | Spell | p.144 | Held: not reviewed yet |
+| Elminster's Effulgent Spheres | Spell | p.144 | Held: not reviewed yet |
+| Songal's Elemental Suffusion | Spell | p.145 | Held: not reviewed yet |
+| Spellfire Storm | Spell | p.146 | Held: not reviewed yet |
+| Syluné's Viper | Spell | p.147 | Held: not reviewed yet |
+| Wardaway | Spell | p.147 | Held: not reviewed yet |
 
 ### XMM · Monster Manual (2025)
 
@@ -183,39 +273,52 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Slowing Breath (Ancient Copper Dragon) | Monster feature | p.80 | Held: the engine already does it |
 | Feral Strike (Animal Lord) | Monster feature | p.15 | Held: the engine already does it |
 | Lordly Presence (Animal Lord) | Monster feature | p.15 | Held: review disagrees |
+| Crackling Wave (Arch-hag) | Monster feature | p.21 | Held: not reviewed yet |
 | Death Throes (Balor) | Monster feature | p.26 | Held: review disagrees |
 | Horrify (Banshee) | Monster feature | p.29 | Held: the engine already does it |
 | Beard (Bearded Devil) | Monster feature | p.33 | Held: the engine already does it |
 | Eye Rays (Beholder Zombie) | Monster feature | p.347 | Held: review disagrees |
+| Eye Rays (Beholder) | Monster feature | p.36 | Held: changes the engine's reading: a person decides |
+| Corrosive Form (Black Pudding) | Monster feature | p.42 | Held: the engine already does it |
 | Mutating Claw (Blue Slaad) | Monster feature | p.285 | Held: review disagrees |
 | Infernal Sting (Bone Devil) | Monster feature | p.52 | Held: the engine already does it |
+| Sleep Breath (Brass Dragon Wyrmling) | Monster feature | p.54 | Held: not reviewed yet |
 | Smelting Charge (Brazen Gorgon) | Monster feature | p.149 | Held: review disagrees |
 | Flame Aura (Brazen Gorgon) | Monster feature | p.149 | Held: the engine already does it |
 | Deadly Leap (Bulette) | Monster feature | p.63 | Held: the engine already does it |
 | Trampling Charge (Centaur Trooper) | Monster feature | p.67 | Held: the engine already does it |
 | Entangling Trail (Centaur Warden) | Monster feature | p.67 | Held: the engine already does it |
 | Drone (Chasme) | Monster feature | p.69 | Held: changes the engine's reading: a person decides |
+| Petrifying Bite (Cockatrice Regent) | Monster feature | p.75 | Held: not reviewed yet |
+| Petrifying Bite (Cockatrice) | Monster feature | p.75 | Held: not reviewed yet |
 | Stomp (Colossus) | Monster feature | p.76 | Held: the engine already does it |
 | Slowing Breath (Copper Dragon Wyrmling) | Monster feature | p.78 | Held: the engine already does it |
 | Dread Scythe (Death Cultist) | Monster feature | p.86 | Held: the engine already does it |
+| Eye Rays (Death Tyrant) | Monster feature | p.95 | Held: not reviewed yet |
 | Grave-Dust Flight (Demilich) | Monster feature | p.96 | Held: the engine already does it |
 | Create Whirlwind (Djinni) | Monster feature | p.99 | Held: changes the engine's reading: a person decides |
 | Unsettling Visage (Doppelganger) | Monster feature | p.100 | Held: changes the engine's reading: a person decides |
 | Sunlight Sensitivity (Drider) | Monster feature | p.105 | Held: the engine already does it |
 | Rumbling Movement (Elemental Cataclysm) | Monster feature | p.111 | Held: the engine already does it |
 | Bolster (Empyrean) | Monster feature | p.113 | Held: review disagrees |
+| Fire Aura (Fire Elemental) | Monster feature | p.118 | Held: changes the engine's reading: a person decides |
 | Hammer Throw (Fire Giant) | Monster feature | p.119 | Held: the engine already does it |
 | Claw (Ghast Gravecaller) | Monster feature | p.130 | Held: the engine already does it |
+| Stench (Ghast Gravecaller) | Monster feature | p.130 | Held: the engine already does it |
 | Claw (Ghast) | Monster feature | p.130 | Held: review disagrees |
 | Stench (Ghast) | Monster feature | p.130 | Held: the engine already does it |
 | Horrific Visage (Ghost) | Monster feature | p.131 | Held: the engine already does it |
 | Claw (Ghoul) | Monster feature | p.132 | Held: review disagrees |
+| Bite (Giant Crocodile) | Monster feature | p.356 | Held: not reviewed yet |
+| Tentacle (Giant Squid) | Monster feature | p.360 | Held: its identifier would drop engine behaviour |
+| Bite (Gibbering Mouther) | Monster feature | p.133 | Held: not reviewed yet |
 | Draconic Strike (Githyanki Dracomancer) | Monster feature | p.135 | Held: review disagrees |
 | Psychic Warp (Githzerai Psion) | Monster feature | p.137 | Held: review disagrees |
 | Redirect Attack (Goblin Boss) | Monster feature | p.143 | Held: review disagrees |
 | Haunting Glare (Graveyard Revenant) | Monster feature | p.260 | Held: changes the engine's reading: a person decides |
 | Paralyzing Tentacles (Grell) | Monster feature | p.157 | Held: changes the engine's reading: a person decides |
 | Luring Song (Harpy) | Monster feature | p.164 | Held: changes the engine's reading: a person decides |
+| Stench (Hezrou) | Monster feature | p.167 | Held: the engine already does it |
 | Reactive Heads (Hydra) | Monster feature | p.175 | Held: the engine already does it |
 | Ice Spear (Ice Devil) | Monster feature | p.176 | Held: the engine already does it |
 | Sunlight Sensitivity (Juvenile Shadow Dragon) | Monster feature | p.275 | Held: the engine already does it |
@@ -235,16 +338,19 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Tentacle Slam (Otyugh) | Monster feature | p.233 | Held: review disagrees |
 | Majestic Song (Performer Legend) | Monster feature | p.237 | Held: review disagrees |
 | Defensive Stance (Pirate Admiral) | Monster feature | p.242 | Held: review disagrees |
+| Bite (Pit Fiend) | Monster feature | p.243 | Held: not reviewed yet |
 | Fear Aura (Pit Fiend) | Monster feature | p.243 | Held: the engine already does it |
 | Scare (Quasit) | Monster feature | p.252 | Held: changes the engine's reading: a person decides |
 | Vengeful Glare (Revenant) | Monster feature | p.259 | Held: changes the engine's reading: a person decides |
 | Swoop (Roc) | Monster feature | p.261 | Held: the engine already does it |
+| Tentacle (Roper) | Monster feature | p.262 | Held: not reviewed yet |
 | Blazing Movement (Salamander Inferno Master) | Monster feature | p.267 | Held: the engine already does it |
 | Fey Melody (Satyr Revelmaster) | Monster feature | p.268 | Held: review disagrees |
 | Vile Appearance (Sea Hag) | Monster feature | p.271 | Held: changes the engine's reading: a person decides |
 | Sunlight Sensitivity (Shadow Dragon) | Monster feature | p.275 | Held: the engine already does it |
 | Protection (Shield Guardian) | Monster feature | p.277 | Held: review disagrees |
 | Cinder Breath (Smoke Mephit) | Monster feature | p.208 | Held: the engine already does it |
+| Eye Rays (Spectator) | Monster feature | p.289 | Held: not reviewed yet |
 | Spell Reflection (Spectator) | Monster feature | p.289 | Held: the engine already does it |
 | Sunlight Sensitivity (Specter) | Monster feature | p.290 | Held: the engine already does it |
 | Mind-Rending Roar (Sphinx of Lore) | Monster feature | p.293 | Held: the engine already does it |
@@ -262,6 +368,7 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Swarm (Swarm of Stirges) | Monster feature | p.299 | Held: the engine already does it |
 | Swarm (Swarm of Venomous Snakes) | Monster feature | p.371 | Held: the engine already does it |
 | Grasping Root (Tree Blight) | Monster feature | p.44 | Held: its identifier would drop engine behaviour |
+| Stench (Troglodyte) | Monster feature | p.309 | Held: changes the engine's reading: a person decides |
 | Sunlight Sensitivity (Troglodyte) | Monster feature | p.309 | Held: the engine already does it |
 | Charging Horn (Unicorn) | Monster feature | p.313 | Held: the engine already does it |
 | Sanguine Drain (Vampire Umbral Lord) | Monster feature | p.318 | Held: review disagrees |
@@ -326,7 +433,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-113 rules: 94 played, 19 validated. 9 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 22 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 107 more held for a person, not shipped (changes the engine's reading: a person decides 12, the engine already does it 70, its identifier would drop engine behaviour 2, review disagrees 22, reviewer unsure 1).
+113 rules: 94 played, 19 validated. 9 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 22 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 190 more held for a person, not shipped (changes the engine's reading: a person decides 15, the engine already does it 77, its identifier would drop engine behaviour 4, not reviewed yet 71, review disagrees 22, reviewer unsure 1).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell
