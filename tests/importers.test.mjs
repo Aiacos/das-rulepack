@@ -6,17 +6,24 @@ import { PLUTONIUM, registerImporters } from "../scripts/importers.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 
-const lang = code => JSON.parse(readFileSync(resolve(HERE, `../lang/${code}.json`), "utf8"));
+const readJson = path => JSON.parse(readFileSync(resolve(HERE, "..", path), "utf8"));
+const { languages } = readJson("module.json");
+const lang = code => readJson(languages.find(entry => entry.lang === code).path);
 
 beforeEach(() => { globalThis.game = { i18n: { localize: key => lang("en")[key] ?? key } }; });
 
 describe("importers declared to DAS · Core", () => {
-  it("declares Plutonium by the flag its items carry, with a localized name and hint", () => {
+  it.each([
+    ["en", "Items imported by Plutonium"],
+    ["fr", "Objets importés par Plutonium"]
+  ])("declares Plutonium by its flag with the %s diagnostic strings", (code, name) => {
+    const strings = lang(code);
+    game.i18n.localize = key => strings[key] ?? key;
     const seen = [];
     const id = registerImporters({ diagnostic: { registerImporter: def => { seen.push(def); return `imported-${def.id}`; } } });
     expect(id).toBe("imported-plutonium");
     expect(seen).toEqual([{ id: "plutonium", flag: "plutonium", icon: PLUTONIUM.icon,
-      name: "Items imported by Plutonium", hint: lang("en")["DASRULEPACK.Importer.Plutonium.Hint"] }]);
+      name, hint: strings["DASRULEPACK.Importer.Plutonium.Hint"] }]);
   });
 
   it("does nothing on an engine without the extension point, and survives a refusal", () => {
@@ -28,10 +35,16 @@ describe("importers declared to DAS · Core", () => {
     finally { console.error = original; }
   });
 
-  it("has its two strings in every language of the pack", () => {
-    for ( const code of ["en", "it"] ) {
-      expect(lang(code)["DASRULEPACK.Importer.Plutonium.Name"], code).toBeTruthy();
-      expect(lang(code)["DASRULEPACK.Importer.Plutonium.Hint"], code).toBeTruthy();
+  it("retains every message and formatting placeholder in the declared translations", () => {
+    const source = lang("en");
+    const placeholders = text => (text.match(/\{\w+\}/g) ?? []).sort();
+    for ( const { lang: code } of languages.filter(entry => entry.lang !== "en") ) {
+      const strings = lang(code);
+      expect(Object.keys(strings).sort(), code).toEqual(Object.keys(source).sort());
+      for ( const [key, text] of Object.entries(source) ) {
+        expect(strings[key], `${code}: ${key}`).toMatch(/\S/);
+        expect(placeholders(strings[key]), `${code}: ${key}`).toEqual(placeholders(text));
+      }
     }
   });
 });
