@@ -296,6 +296,182 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "shadow-lore",
+    "name": "Shadow Lore",
+    "page": 16,
+    "kind": "feature",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Whispers 14",
+    "adds": "A failed save leaves the target charmed by the bard.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "status",
+              "status": "charmed"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "its only activity is a utility one with no save, so no failed save to hang the charm on"
+      }
+    ],
+    "partial": {
+      "no-key": 2,
+      "out-of-combat": 1
+    }
+  },
+
+  {
+    "identifier": "hidden-paths",
+    "name": "Hidden Paths",
+    "page": 22,
+    "kind": "feature",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Dreams 10",
+    "adds": "Teleports the druid up to 60 feet to a space it can see.",
+    "entry": {
+      "teleport": {
+        "distance": 60,
+        "units": "ft",
+        "activity": "dnd5eactivity000"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "matched after the rule was written: the rule was not read against this origin"
+      }
+    ],
+    "partial": {
+      "no-key": 1,
+      "use-limit": 1
+    }
+  },
+
+  {
+    "identifier": "drunken-technique",
+    "name": "Drunken Technique",
+    "page": 33,
+    "kind": "feature",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Drunken Master 3",
+    "adds": "While the technique's effect is on the monk this turn, its movement provokes no opportunity attacks.",
+    "entry": {
+      "noOpportunity": "whileEffect",
+      "effectEnds": {
+        "bzxRSCeOgFs1bRZZ": "currentTurnEnd"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "the Plutonium item has no activity and no effect to carry the disengage"
+      }
+    ],
+    "partial": {
+      "table-ruling": 1
+    }
+  },
+
+  {
+    "identifier": "scornful-rebuke",
+    "name": "Scornful Rebuke",
+    "page": 37,
+    "kind": "feature",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Conquest 15",
+    "adds": "Any creature that hits the paladin with an attack takes the feature's psychic damage.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "do": [
+            {
+              "type": "damage",
+              "to": "source",
+              "activity": "damageScoReclass"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "the Plutonium item has no activity that deals the damage"
+      }
+    ],
+    "partial": {
+      "no-key": 1
+    }
+  },
+
+  {
+    "identifier": "tempestuous-magic",
+    "name": "Tempestuous Magic",
+    "page": 51,
+    "kind": "feature",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Storm 1",
+    "adds": "The brief flight after using it draws no opportunity attacks.",
+    "entry": {
+      "noOpportunity": "afterUse"
+    },
+    "partial": {
+      "no-key": 1,
+      "table-ruling": 1
+    }
+  },
+
+  {
+    "identifier": "arcane-deflection",
+    "name": "Arcane Deflection",
+    "page": 59,
+    "kind": "feature",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "War 2",
+    "adds": "When hit, the wizard may react to raise its AC by 2 against that attack.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "do": [
+            {
+              "type": "use"
+            },
+            {
+              "type": "penalty",
+              "formula": "2"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "matched after the rule was written: the rule was not read against this origin"
+      }
+    ],
+    "partial": {
+      "no-key": 2
+    }
+  },
+
+  {
     "identifier": "relentless-hex",
     "name": "Relentless Hex",
     "page": 57,

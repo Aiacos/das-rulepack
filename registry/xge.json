@@ -2734,6 +2734,13 @@
           "items": {
             "ddb-importer": "4c9f88e15f2fa9bf04a9bcfd0042d2e906acc7b065ed0f3a5e3f621529ffc682"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-p4-01",
+          "at": "2026-12-03T14:13:26.196Z",
+          "agrees": true,
+          "rule": "3b042ae53dab6b0bff8e3668fa4c718407137f07fca85b91479ef69c4c454e16",
+          "confidence": 0.75
         }
       },
       "why": "no item data; action whisper, Wis save with auto success cases, long charm of 8 hours ending on attack, long rest limit",
@@ -2786,7 +2793,7 @@
         ],
         "origin": "Whispers 14"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xge:feature:bard/whispers/3/college-of-whispers",
@@ -6395,6 +6402,13 @@
           "items": {
             "ddb-importer": "0da05f6e0e84a9387d5728c344e1e3dccd196b307529d31fb38889e29be13a1f"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-p4-01",
+          "at": "2026-12-03T14:13:26.196Z",
+          "agrees": true,
+          "rule": "a6ee138ece47301a0ee530853ecdbc7ecd829941566481b0c66071d9c8c62d32",
+          "confidence": 0.8
         }
       },
       "why": "no item data; Flurry of Blows use grants Disengage and a speed bonus for the turn; trigger on another feature",
@@ -6438,7 +6452,7 @@
         ],
         "origin": "Drunken Master 3"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xge:feature:monk/drunken-master/3/way-of-the-drunken-master",
@@ -7286,6 +7300,13 @@
           "items": {
             "ddb-importer": "5b35db17979cc4a2e40dd85f06454918a168af0cbdc74c17444e06b45023a485"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-p4-01",
+          "at": "2026-12-03T14:13:26.196Z",
+          "agrees": true,
+          "rule": "dec70ba0168ab280790c0ab945b9d37ea70208c39fa46ebcc92b5a1a2cfc7d4e",
+          "confidence": 0.8
         }
       },
       "why": "no item data; psychic damage to any creature that hits you, based on Charisma, unless incapacitated; trigger on hit",
@@ -7333,7 +7354,7 @@
         ],
         "origin": "Conquest 15"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xge:feature:paladin/conquest/20/invincible-conqueror",
@@ -11458,6 +11479,13 @@
           "items": {
             "plutonium": "4d7b5aa5cf28185a92916f822836dc5dc157bcb2f00ebd9345ae038d62c6fd9c"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-p4-01",
+          "at": "2026-12-03T14:13:26.196Z",
+          "agrees": true,
+          "rule": "243ad5ffde726103db89b017097d80adbcc92e7a73d035aa2a926c312351032e",
+          "confidence": 0.7
         }
       },
       "why": "no item data; Bonus action flight of 10 ft without opportunity attacks tied to casting a leveled spell.",
@@ -11490,7 +11518,7 @@
         ],
         "origin": "Storm 1"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xge:feature:sorcerer/storm/1/wind-speaker",
@@ -12767,10 +12795,10 @@
           "rule": "c8a86c489e8e076ce5afb66f1f000b4f6c76b5d1c48de7a244d6ace10b67baed"
         },
         "reviewed": {
-          "by": "reviewer-p1-02",
-          "at": "2026-12-03T10:29:10.182Z",
+          "by": "reviewer-p4-01",
+          "at": "2026-12-03T14:13:26.196Z",
           "agrees": true,
-          "rule": "c8a86c489e8e076ce5afb66f1f000b4f6c76b5d1c48de7a244d6ace10b67baed",
+          "rule": "01ca4a2a0c0ddb73f722e8cf6011282f43e9d25b8742a40473c0580867a034a0",
           "confidence": 0.8
         },
         "gates": {
@@ -12838,7 +12866,7 @@
           }
         ]
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xge:feature:wizard/war/2/tactical-wit",

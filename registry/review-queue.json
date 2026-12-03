@@ -6768,14 +6768,77 @@
     }
   },
   {
+    "key": "xge:feature:cleric/grave/2/channel-divinity-path-to-the-grave",
+    "reason": "disagreement",
+    "by": "reviewer-p4-01",
+    "why": "Curse lasts to end of user's next turn; the next hit on the cursed creature deals double damage, then the curse ends",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-p4r-01",
+      "rule": "6a3b827cb61d3606b9766cf164c02e1aecf3fa6d3bf2d988c9f8ec80d3aee13b",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=casterTurnEnd"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "6a3b827cb61d3606b9766cf164c02e1aecf3fa6d3bf2d988c9f8ec80d3aee13b",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "moment": "isHit"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 2
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "isHit"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=2;given.moment=isHit",
+        "expect.ends=isHit"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
     "key": "xge:feature:druid/dreams/10/hidden-paths",
     "reason": "teleport",
-    "by": "reviewer-p1-02",
-    "why": "Self teleport spending one of its limited uses; moving a willing ally instead has no word",
-    "confidence": 0.65,
+    "by": "reviewer-p4-01",
+    "why": "User teleports itself; the alternative of moving a willing touched creature has no word",
+    "confidence": 0.75,
     "draft": {
       "by": "drafter-p1-06",
-      "rule": "9a534ec29d38bb001583c85d4b0eab1ce41c8066a840d8709e6f33b32441bcb4",
+      "rule": "72e4e6be2f23432684b6981b43e5fe6c94a250b28785a51b5f9b301684af3ae9",
       "assert": [
         {
           "given": {},
@@ -6799,28 +6862,18 @@
       ]
     },
     "review": {
-      "rule": "9a534ec29d38bb001583c85d4b0eab1ce41c8066a840d8709e6f33b32441bcb4",
+      "rule": "72e4e6be2f23432684b6981b43e5fe6c94a250b28785a51b5f9b301684af3ae9",
       "assert": [
         {
           "given": {},
           "expect": {
             "teleports": "self"
           }
-        },
-        {
-          "given": {},
-          "expect": {
-            "uses": {
-              "spent": 1
-            }
-          }
         }
       ],
-      "agrees": false,
+      "agrees": true,
       "onlyDraft": [],
-      "onlyReview": [
-        "expect.uses.spent=1"
-      ],
+      "onlyReview": [],
       "baseline": [],
       "detail": []
     }
