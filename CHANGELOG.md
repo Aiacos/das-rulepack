@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Pipeline: an official item that stores an empty identifier no longer names its entry (it could never be ruled): the
+  DDB Importer identifier or the slug of the name does, and `sources` bind the official document; monster features unchanged.
 - Pipeline: Plutonium is read as the third origin from a per-book dump (`plutonium.<book>.json`, written by a data-only
   import outside the repository); a book without one stays `unchecked`, its ambiguous matches are settled with `resolve`.
 - Selector fixtures for DAS · Core (`fixtures/selectors/`): twelve 2024 Player's Handbook spells as the official module

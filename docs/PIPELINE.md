@@ -72,7 +72,11 @@ The numbers 1, 2, 4, 7 are the stage numbers of the design
    (`docs/foundry-modules.json`); a difference in level, school or edition makes a match `ambiguous`, other differences
    are kept on the matched item as `differences`. The Plutonium item is read only for a book that has a Plutonium dump (see
    "The Plutonium origin"); otherwise it is `unchecked`. Re-running it refreshes the fingerprints and the `srd` flag; it
-   never touches a verdict.
+   never touches a verdict. The canonical `identifier` (`settle.mjs` `canonicalIdentifier`) is the matched official item's,
+   else the matched DDB Importer item's, else the slug of the entry's name. An official item that stores an empty identifier
+   does not name the entry (dnd5e writes one from the name when the item is created): the next one does, and the record's
+   `sources` bind the official document id to it. A monster feature keeps the official item's identifier even when empty,
+   else takes the slug of its name, never a DDB Importer one; a rule then scopes it (Ruling R3).
 2. **Triage** has three parts.
    - `triage` applies `autoTriage` to the records of the book that have no verdict (an existing verdict is never
      overwritten), in this order:

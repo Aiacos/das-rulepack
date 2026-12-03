@@ -9,6 +9,7 @@ import { matchOrigin } from "../../tools/pipeline/match.mjs";
 import { validateRecord } from "../../tools/pipeline/registry.mjs";
 import { generate, indexSource } from "../../tools/pipeline/generate.mjs";
 import { saveBook } from "../../tools/pipeline/registry.mjs";
+import { canonicalIdentifier } from "../../tools/pipeline/settle.mjs";
 import { ASSERT } from "./fixtures/assert.mjs";
 
 // Synthetic fixtures only: invented entries and invented ids.
@@ -286,5 +287,70 @@ describe("copies of one item that differ only in where it is kept", () => {
     const a = sum(raw("Aa00Aa11Aa22Aa33"));
     expect(matchOrigin(thing, [a, sum(raw("Bb00Bb11Bb22Bb33", {}, ACT2))]).match).toBe("ambiguous");
     expect(matchOrigin(thing, [a, sum(raw("Bb00Bb11Bb22Bb33", { price: { value: 9 } }))]).match).toBe("ambiguous");
+  });
+});
+
+// An official item that stores an empty identifier does not name its entry (settle.mjs canonicalIdentifier): the DDB Importer
+// identifier or the slug of the entry's name does, and the sources bind the official document to it. Monster features keep
+// the old reading.
+describe("an official item with an empty identifier", () => {
+  const ddbOf = (r) => r.items.find((i) => i.origin === "ddb-importer");
+
+  it("names the entry by its own name and binds the official document id to it", () => {
+    const { records } = run({ official: [summary("official", OFF, { identifier: "" })] });
+    const [r] = records;
+    expect(r.identifier).toBe("glimmer-ring");
+    expect(officialOf(r).identifier).toBe("");
+    expect(r.sources).toEqual({ [OFF]: "glimmer-ring" });
+    expect(officialOf(r).identifierDiffers).toBeUndefined();
+    expect(validateRecord(r)).toEqual([]);
+    expect(gateSchema(r)).toEqual([]);
+  });
+
+  it("is named by the DDB Importer item's identifier when there is one", () => {
+    const { records } = run({
+      official: [summary("official", OFF, { identifier: "" })],
+      "ddb-importer": [summary("ddb-importer", DDB, { identifier: "glimmer-ring-ddb" })]
+    });
+    const [r] = records;
+    expect(r.identifier).toBe("glimmer-ring-ddb");
+    expect(r.sources).toEqual({ [OFF]: "glimmer-ring-ddb" });
+    expect(officialOf(r).identifierDiffers).toBeUndefined();
+    expect(ddbOf(r).identifierDiffers).toBeUndefined();
+    expect(validateRecord(r)).toEqual([]);
+  });
+
+  it("renames an unruled record stored under the empty identifier and drops a stale identifierDiffers", () => {
+    const first = run({ official: [summary("official", OFF, { identifier: "" })] }).records;
+    first[0].identifier = "";
+    delete first[0].sources;
+    officialOf(first[0]).identifierDiffers = true;
+    const [again] = run({ official: [summary("official", OFF, { identifier: "" })] }, first).records;
+    expect(again.identifier).toBe("glimmer-ring");
+    expect(again.sources).toEqual({ [OFF]: "glimmer-ring" });
+    expect(officialOf(again).identifierDiffers).toBeUndefined();
+  });
+
+  it("leaves an official identifier that is not empty as it was: it names the entry, nothing is bound", () => {
+    const { records } = run({
+      official: [summary("official", OFF, { identifier: "moon-ring" })],
+      "ddb-importer": [summary("ddb-importer", DDB, { identifier: "glimmer-ring-ddb" })]
+    });
+    const [r] = records;
+    expect(r.identifier).toBe("moon-ring");
+    expect(r.sources).toBeUndefined();
+    expect(ddbOf(r).identifierDiffers).toBe(true);
+    expect(canonicalIdentifier(r.items, "Glimmer Ring", "item")).toBe("moon-ring");
+  });
+
+  it("a monster feature keeps the old reading: the official identifier even when empty, else its name, never DDB's", () => {
+    const off = (identifier) => ({ origin: "official", match: "matched", identifier, docId: `${OFF}.${DDB}` });
+    const ddb = { origin: "ddb-importer", match: "matched", identifier: "fang-snap-ddb", docId: DDB };
+    expect(canonicalIdentifier([off(""), ddb], "Fang Snap", "monster")).toBe("");
+    expect(canonicalIdentifier([off("fang-snap-x"), ddb], "Fang Snap", "monster")).toBe("fang-snap-x");
+    expect(canonicalIdentifier([ddb], "Fang Snap", "monster")).toBe("fang-snap");
+    // Every other kind: the empty official identifier gives way.
+    expect(canonicalIdentifier([off(""), ddb], "Fang Snap", "feature")).toBe("fang-snap-ddb");
+    expect(canonicalIdentifier([off("")], "Fang Snap", "feature")).toBe("fang-snap");
   });
 });
