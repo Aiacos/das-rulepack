@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Pipeline, Ruling R53: `npm run pipeline -- withdraw <key> --by engineer-<name>` takes away a drafted rule that waits in
+  the review queue, so that the entry can be written again as an engineered rule proven by a recorded play. Nothing is
+  accepted by it: the withdrawn rule ships nothing.
 - Pipeline (Ruling R52): a book with no Foundry package (Xanathar's) can have engineered rules, written for its DDB Importer
   items and played with the item lent from DDB Importer's world compendium; data fixes and monster features stay out.
 - Pipeline: `npm run pipeline -- uncover <BOOK>` lists in `rule.uncovered`, with one fixed reason, an origin that was

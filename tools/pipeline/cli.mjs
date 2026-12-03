@@ -4,7 +4,7 @@ import { dirname, isAbsolute, join, resolve, sep } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import {
   BOOK_CODE, NOT_BOOKS, QUEUE_FILES, bookFile, bookText, canonical, groupBy, isReservedBook, loadBook, loadLegacy, loadQueue,
-  queuePath, queueText, ruleFingerprint, saveBook, stateOf, validateTriageQueueEntry, writeFilesAtomically
+  queuePath, queueText, ruleFingerprint, saveBook, saveQueue, stateOf, validateTriageQueueEntry, writeFilesAtomically
 } from "./registry.mjs";
 import { readEntries } from "./dataset.mjs";
 import { readMonsters } from "./monsters.mjs";
@@ -18,6 +18,7 @@ import { inventory, INVENTORY_KINDS } from "./inventory.mjs";
 import { embeddedIndex, poolOf } from "./settle.mjs";
 import { excludeReprint, resolveItem, ResolveError, RESOLVABLE } from "./resolve.mjs";
 import { uncoverLateOrigins } from "./uncover.mjs";
+import { isEngineerHandle, withdrawRule } from "./withdraw.mjs";
 import { undefinedWords } from "./definitions.mjs";
 import { loadCore } from "./core.mjs";
 import { engineComparison, engineReading, officialItemOf, readingEvidence } from "./engine-reading.mjs";
@@ -2044,10 +2045,41 @@ function uncoverCommand(args) {
   console.log(JSON.stringify({ uncovered: changed }, null, 2));
 }
 
+// `withdraw <key> --by engineer-<name> [--save <file outside the repository>]` (Ruling R53, withdraw.mjs): the drafted rule
+// of a record that waits in the review queue is taken away so the entry can be engineered; `--save` keeps the withdrawn
+// rule in a private file, as a lead for the engineer.
+function withdrawCommand(args) {
+  const usage = "Usage: withdraw <key> --by engineer-<name> [--save <file>]";
+  const flags = {};
+  const positional = [];
+  for (let i = 0; i < args.length; i += 1) {
+    if (args[i] === "--by" || args[i] === "--save") {
+      if (args[i + 1] === undefined) throw new UsageError(usage);
+      flags[args[i].slice(2)] = args[(i += 1)];
+    } else if (args[i].startsWith("--")) throw new UsageError(usage);
+    else positional.push(args[i]);
+  }
+  if (positional.length !== 1) throw new UsageError(usage);
+  if (!isEngineerHandle(flags.by) || ownerHandles().includes(flags.by)) {
+    throw new UsageError("--by must be an engineer's handle (engineer-<name>), never an owner's");
+  }
+  checkQueues(REGISTRY);
+  const key = positional[0];
+  const found = loadRegistry(REGISTRY).find((b) => b.records.some((r) => r.key === key));
+  if (!found) throw new UsageError(`No record ${clip(key)}`);
+  const queue = loadQueue(REGISTRY, "review");
+  const out = withdrawRule(found.records.find((r) => r.key === key), queue, { legacy: loadLegacy(REGISTRY).has(key) });
+  if (out.problem) { console.error(`${key}: ${out.problem}`); process.exitCode = 1; return; }
+  if (flags.save !== undefined) writeFileSync(flags.save, `${JSON.stringify({ key, withdrawnBy: flags.by, rule: out.rule }, null, 2)}\n`);
+  saveBook(REGISTRY, { book: found.book, note: found.note, records: found.records.map((r) => (r.key === key ? out.record : r)) });
+  saveQueue(REGISTRY, "review", out.queue);
+  console.log(JSON.stringify({ withdrawn: key, by: flags.by }, null, 2));
+}
+
 export const COMMANDS = {
   inventory: inventoryCommand, gates: gatesCommand, generate: generateCommand, triage: triageCommand, batch: batchCommand,
   ingest: ingestCommand, resolve: resolveCommand, "review-accept": reviewAcceptCommand, scenarios: scenariosCommand,
-  played: playedCommand, uncover: uncoverCommand
+  played: playedCommand, uncover: uncoverCommand, withdraw: withdrawCommand
 };
 
 export async function main(argv) {

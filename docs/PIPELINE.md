@@ -2590,6 +2590,17 @@ with `tsn-spell-wizzle-spark.json` `{ "scenario": "tsn/tsn-spell-wizzle-spark", 
 first line stays `// hand-written (Ruling R43)`, and `rule` is set by `--stamp-handwritten` once the module is read
 against the rule.
 
+### Withdrawing a drafted rule to engineer it (Ruling R53)
+
+A drafted rule can wait in `review-queue.json` for a reason no second reading settles: the assertion vocabulary has no word
+for what the rule does, or two reviewers read the text otherwise. `npm run pipeline -- withdraw <key> --by engineer-<name>
+[--save <private file>]` (`withdraw.mjs` `withdrawRule`) takes that rule away: the record is an unruled `entry` record
+again (its draft, gates and review evidence gone, its triage kept) and leaves the review queue; `--save` writes the withdrawn
+rule to a file outside the repository, as a lead for the engineer. It is refused for a record without a rule, a legacy rule,
+an engineered rule, a rule that is `reviewed` or `played`, and a record that is not in the review queue; `--by` is an
+engineer's handle, never an owner's. Nothing is accepted by it: the entry ships nothing until an engineered rule
+(Rulings R43, R52) is written for it, gated, and proven by a recorded play of its hand-written scenario.
+
 ## 🏛️ Legacy rules
 
 The 24 rules that shipped before the pipeline were migrated into the registry as they were: `legacy: true`, their old
