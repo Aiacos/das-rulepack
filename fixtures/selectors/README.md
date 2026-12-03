@@ -1,12 +1,19 @@
 # Selector fixtures
 
 What DAS · Core's role selectors (`@save`, `@save:wis`, `@effect:restrained`, `@save:2`…) must resolve to on the same item as
-two tools bring it into a world. One file per origin; the shape was agreed with the Core's maintainer on 2026-12-01.
+two tools bring it into a world. One file per origin and per book; the shape was agreed with the Core's maintainer on 2026-12-01.
 
-| File | Origin | Version read |
-|---|---|---|
-| `official.json` | the official *Player's Handbook* (2024) Foundry module | 3.0.0 |
-| `ddb-importer.json` | DDB Importer | 7.5.11 |
+| File | Book | Kind | Origin | Version read |
+|---|---|---|---|---|
+| `official.json` | *Player's Handbook* (2024) | 12 spells, 8 items | the official Foundry module | 3.0.0 |
+| `ddb-importer.json` | the same | the same | DDB Importer | 7.5.11 |
+| `official.monster-manual.json` | *Monster Manual* (2025) | 12 creature features | the official Foundry module | 1.4.0 |
+| `ddb-importer.monster-manual.json` | the same | the same | DDB Importer | 7.5.11 |
+| `official.dungeon-masters-guide.json` | *Dungeon Master's Guide* (2024) | 12 magic items | the official Foundry module | 3.0.0 |
+| `ddb-importer.dungeon-masters-guide.json` | the same | the same | DDB Importer | 7.5.11 |
+
+One pair of files per book: `originVersion` is the version of that book's module, and `book` names it. The two files of the
+*Player's Handbook* keep their first names.
 
 The files hold document ids, activity and effect types, and the data a selector discriminates on (save and check abilities,
 damage types, attack type and classification, statuses). No name, no description, nothing from the books.
@@ -32,3 +39,20 @@ engine reads prepared data, that expectation is the one to change.
 
 Arrays are in data order; each row carries its `sort`. Only the 2024 version of each item is present: items are keyed by
 identifier, so one file cannot hold two editions of the same spell. The 2014 items will come as files of their own.
+
+## What is in, and what is not
+
+Every item was chosen among the identifiers that carry a role fallback in the Core (`content/roles.mjs`) and that both origins
+hold, mixing layouts that agree with layouts that differ (an activity split in two, merged, or of another type).
+
+- **Items** are the documents of the equipment packs.
+- **Creature features** are items embedded in a creature. The same feature sits on several creatures: on the official side
+  every copy is the same document (same ids), and an identifier whose copies differ was left out; on the DDB Importer side
+  every copy has the same layout, with ids of its own, and the file holds the first one.
+- **Feats and class features are missing.** DDB Importer fills no compendium with them: they arrive only with an imported
+  character, and none was available to read. They will come as files of their own when one is.
+- **Names are not carried.** The engine also reads the name of an activity or effect (`@utility:create-ward`); the fixtures
+  hold no name, so no expectation asks for one, and a fallback written with a name cannot be checked here.
+- **Stored data, unrepaired.** The official Net's save applies an effect id that is not on the item (the Core repairs it
+  with a data fix): the fixture keeps the stored reference, so `@save/effect` is expected not to resolve there.
+- A word the grammar cannot write (a status in camelCase) is never asked.

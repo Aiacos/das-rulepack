@@ -1,0 +1,713 @@
+{
+  "origin": "official",
+  "originVersion": "3.0.0",
+  "book": "dungeon-masters-guide",
+  "items": {
+    "arrow-catching-shield": {
+      "identifier": "arrow-catching-shield",
+      "type": "equipment",
+      "activities": [
+        {
+          "id": "KZLj6yQjI7Ps1KkW",
+          "type": "utility",
+          "sort": 100000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "id": "nds83KSHN6L236jW",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "nds83KSHN6L236jW",
+        "@utility": "KZLj6yQjI7Ps1KkW",
+        "@utility:2": null
+      }
+    },
+    "burnt-othur-fumes": {
+      "identifier": "burnt-othur-fumes",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "13ZvV9bxzM90FeQO",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "con"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "poison"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "6o0JLH0kvEJ1n6D8",
+          "type": "damage",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "poison"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:poison": null,
+        "@damage": "6o0JLH0kvEJ1n6D8",
+        "@damage:2": null,
+        "@damage:poison": "6o0JLH0kvEJ1n6D8",
+        "@save": "13ZvV9bxzM90FeQO",
+        "@save:2": null,
+        "@save:con": "13ZvV9bxzM90FeQO",
+        "@save:con:2": null,
+        "@save:poison": "13ZvV9bxzM90FeQO",
+        "@save:poison:2": null
+      }
+    },
+    "dagger-of-venom": {
+      "identifier": "dagger-of-venom",
+      "type": "weapon",
+      "activities": [
+        {
+          "id": "E5j2Kwh11vsVIUTq",
+          "type": "attack",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": {
+            "type": null,
+            "classification": null
+          },
+          "effects": []
+        },
+        {
+          "id": "mvBETzTSBwNrYq2T",
+          "type": "enchant",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "f0WvHHwmTfdkF3OP"
+          ]
+        },
+        {
+          "id": "VHStJ3hZGwHAHcUQ",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "con"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "poison"
+          ],
+          "attack": null,
+          "effects": [
+            "zM8Qfv5u9OCNUrhE"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "f0WvHHwmTfdkF3OP",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": true
+        },
+        {
+          "id": "zM8Qfv5u9OCNUrhE",
+          "sort": 0,
+          "statuses": [
+            "poisoned"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:poison": "VHStJ3hZGwHAHcUQ",
+        "@attack": "E5j2Kwh11vsVIUTq",
+        "@attack:2": null,
+        "@attack:melee": null,
+        "@attack:melee:weapon": null,
+        "@attack:weapon": null,
+        "@effect": null,
+        "@effect:poisoned": "zM8Qfv5u9OCNUrhE",
+        "@enchant": "mvBETzTSBwNrYq2T",
+        "@enchant/effect": "f0WvHHwmTfdkF3OP",
+        "@enchant:2": null,
+        "@save": "VHStJ3hZGwHAHcUQ",
+        "@save/effect": "zM8Qfv5u9OCNUrhE",
+        "@save/effect:poisoned": "zM8Qfv5u9OCNUrhE",
+        "@save:2": null,
+        "@save:con": "VHStJ3hZGwHAHcUQ",
+        "@save:poison": "VHStJ3hZGwHAHcUQ"
+      }
+    },
+    "dynamite-stick": {
+      "identifier": "dynamite-stick",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "8vYrGCuiK0BcQ8k9",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "force"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "4aJqDXopO4psnUXg",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "force"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:force": null,
+        "@save": null,
+        "@save:2": "4aJqDXopO4psnUXg",
+        "@save:dex": null,
+        "@save:dex:2": "4aJqDXopO4psnUXg",
+        "@save:force": null,
+        "@save:force:2": "4aJqDXopO4psnUXg"
+      }
+    },
+    "gem-of-brightness": {
+      "identifier": "gem-of-brightness",
+      "type": "equipment",
+      "activities": [
+        {
+          "id": "JqueOuWlVu4CcNRP",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "zSCMjUyMs03rTkuH",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "con"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "05Lok63szRXdAafx"
+          ]
+        },
+        {
+          "id": "Hp7wMeMuSpJoTVd1",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "con"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "05Lok63szRXdAafx"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "05Lok63szRXdAafx",
+          "sort": 0,
+          "statuses": [
+            "blinded"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "05Lok63szRXdAafx",
+        "@effect:blinded": "05Lok63szRXdAafx",
+        "@save": null,
+        "@save/effect": null,
+        "@save/effect:blinded": null,
+        "@save:2": "Hp7wMeMuSpJoTVd1",
+        "@save:con": null,
+        "@save:con:2": "Hp7wMeMuSpJoTVd1",
+        "@utility": "JqueOuWlVu4CcNRP",
+        "@utility/effect": null,
+        "@utility:2": null
+      }
+    },
+    "gloves-of-missile-snaring": {
+      "identifier": "gloves-of-missile-snaring",
+      "type": "equipment",
+      "activities": [
+        {
+          "id": "x4IPCLTGbrUwWZxn",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@damage": null,
+        "@damage:2": null,
+        "@utility": "x4IPCLTGbrUwWZxn",
+        "@utility:2": null
+      }
+    },
+    "horn-of-blasting": {
+      "identifier": "horn-of-blasting",
+      "type": "equipment",
+      "activities": [
+        {
+          "id": "FMTcQOb5MZKBohdN",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "con"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "thunder"
+          ],
+          "attack": null,
+          "effects": [
+            "HREyjqFevgTvN4uC"
+          ]
+        },
+        {
+          "id": "CohXMZ4aojCQTIpk",
+          "type": "damage",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "thunder"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "FIPuYfZI5jKkVYYo",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "q8PShLHyh2ItXbkQ",
+          "type": "damage",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "force"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "id": "HREyjqFevgTvN4uC",
+          "sort": 0,
+          "statuses": [
+            "deafened"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:force": "q8PShLHyh2ItXbkQ",
+        "@any:thunder": null,
+        "@damage": null,
+        "@damage:2": "q8PShLHyh2ItXbkQ",
+        "@damage:force": "q8PShLHyh2ItXbkQ",
+        "@damage:thunder": "CohXMZ4aojCQTIpk",
+        "@effect": "HREyjqFevgTvN4uC",
+        "@effect:deafened": "HREyjqFevgTvN4uC",
+        "@save": "FMTcQOb5MZKBohdN",
+        "@save/effect": "HREyjqFevgTvN4uC",
+        "@save/effect:deafened": "HREyjqFevgTvN4uC",
+        "@save:2": null,
+        "@save:con": "FMTcQOb5MZKBohdN",
+        "@save:thunder": "FMTcQOb5MZKBohdN",
+        "@utility": "FIPuYfZI5jKkVYYo",
+        "@utility:2": null
+      }
+    },
+    "iron-bands-of-bilarro": {
+      "identifier": "iron-bands-of-bilarro",
+      "type": "equipment",
+      "activities": [
+        {
+          "id": "YvxUL75GlG2OoFMg",
+          "type": "attack",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": {
+            "type": "ranged",
+            "classification": "weapon"
+          },
+          "effects": [
+            "IgRS1gR2uBlWZnIK"
+          ]
+        },
+        {
+          "id": "2FSMsnJsj8zfMx85",
+          "type": "check",
+          "sort": 0,
+          "save": null,
+          "check": {
+            "ability": null
+          },
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "id": "IgRS1gR2uBlWZnIK",
+          "sort": 0,
+          "statuses": [
+            "restrained"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@attack": "YvxUL75GlG2OoFMg",
+        "@attack/effect": "IgRS1gR2uBlWZnIK",
+        "@attack/effect:restrained": "IgRS1gR2uBlWZnIK",
+        "@attack:2": null,
+        "@attack:ranged": "YvxUL75GlG2OoFMg",
+        "@attack:ranged:weapon": "YvxUL75GlG2OoFMg",
+        "@attack:weapon": "YvxUL75GlG2OoFMg",
+        "@check": "2FSMsnJsj8zfMx85",
+        "@check:2": null,
+        "@check:str": null,
+        "@effect": "IgRS1gR2uBlWZnIK",
+        "@effect:restrained": "IgRS1gR2uBlWZnIK",
+        "@utility": null,
+        "@utility:2": null
+      }
+    },
+    "mace-of-disruption": {
+      "identifier": "mace-of-disruption",
+      "type": "weapon",
+      "activities": [
+        {
+          "id": "sAaZZvhBiwjWHNXL",
+          "type": "attack",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "radiant"
+          ],
+          "attack": {
+            "type": null,
+            "classification": null
+          },
+          "effects": []
+        },
+        {
+          "id": "sUoIpd68kJWIxRaU",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "wis"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "Z49QSPjltZ1NT28K"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "Z49QSPjltZ1NT28K",
+          "sort": 0,
+          "statuses": [
+            "frightened"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:radiant": "sAaZZvhBiwjWHNXL",
+        "@attack": "sAaZZvhBiwjWHNXL",
+        "@attack:2": null,
+        "@attack:melee": null,
+        "@attack:melee:2": null,
+        "@attack:melee:weapon": null,
+        "@attack:radiant": "sAaZZvhBiwjWHNXL",
+        "@attack:weapon": null,
+        "@attack:weapon:2": null,
+        "@effect": "Z49QSPjltZ1NT28K",
+        "@effect:frightened": "Z49QSPjltZ1NT28K",
+        "@save": "sUoIpd68kJWIxRaU",
+        "@save/effect": "Z49QSPjltZ1NT28K",
+        "@save/effect:frightened": "Z49QSPjltZ1NT28K",
+        "@save:2": null,
+        "@save:wis": "sUoIpd68kJWIxRaU"
+      }
+    },
+    "potion-of-heroism": {
+      "identifier": "potion-of-heroism",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "gdyQxFAXH5PM9qy5",
+          "type": "heal",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "temphp"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "id": "dHNT1jBXfvYuNH16",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:temphp": "gdyQxFAXH5PM9qy5",
+        "@cast": null,
+        "@cast:2": null,
+        "@effect": "dHNT1jBXfvYuNH16",
+        "@heal": "gdyQxFAXH5PM9qy5",
+        "@heal/effect": null,
+        "@heal:2": null,
+        "@heal:temphp": "gdyQxFAXH5PM9qy5"
+      }
+    },
+    "rope-of-entanglement": {
+      "identifier": "rope-of-entanglement",
+      "type": "equipment",
+      "activities": [
+        {
+          "id": "oY5qoF7eii3fFuzY",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "sYzIZOD83JG2W6wh"
+          ]
+        },
+        {
+          "id": "4Zem04Lsz9nIP2qM",
+          "type": "check",
+          "sort": 0,
+          "save": null,
+          "check": {
+            "ability": null
+          },
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "945K5l88AeS7w4hV",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "60i9AJLDM4Meg8TG",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "id": "sYzIZOD83JG2W6wh",
+          "sort": 0,
+          "statuses": [
+            "restrained"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@check": "4Zem04Lsz9nIP2qM",
+        "@check:2": null,
+        "@effect": "sYzIZOD83JG2W6wh",
+        "@effect:restrained": "sYzIZOD83JG2W6wh",
+        "@save": "oY5qoF7eii3fFuzY",
+        "@save/effect": "sYzIZOD83JG2W6wh",
+        "@save/effect:restrained": "sYzIZOD83JG2W6wh",
+        "@save:2": null,
+        "@save:dex": "oY5qoF7eii3fFuzY",
+        "@utility": null,
+        "@utility:2": "60i9AJLDM4Meg8TG"
+      }
+    },
+    "tentacle-rod": {
+      "identifier": "tentacle-rod",
+      "type": "equipment",
+      "activities": [
+        {
+          "id": "Q6tNpDFUXQIiMCyB",
+          "type": "attack",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "psychic"
+          ],
+          "attack": {
+            "type": "melee",
+            "classification": "weapon"
+          },
+          "effects": []
+        },
+        {
+          "id": "yuASV7hKz3sa7L5P",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "psychic"
+          ],
+          "attack": null,
+          "effects": [
+            "JVnjmXHqpPkyKBXS"
+          ]
+        },
+        {
+          "id": "y9MnFdJWUat9KhbD",
+          "type": "damage",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "psychic"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "id": "JVnjmXHqpPkyKBXS",
+          "sort": 0,
+          "statuses": [
+            "restrained"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:psychic": null,
+        "@attack": "Q6tNpDFUXQIiMCyB",
+        "@attack:2": null,
+        "@attack:melee": "Q6tNpDFUXQIiMCyB",
+        "@attack:melee:weapon": "Q6tNpDFUXQIiMCyB",
+        "@attack:psychic": "Q6tNpDFUXQIiMCyB",
+        "@attack:weapon": "Q6tNpDFUXQIiMCyB",
+        "@damage": "y9MnFdJWUat9KhbD",
+        "@damage:2": null,
+        "@damage:psychic": "y9MnFdJWUat9KhbD",
+        "@effect": "JVnjmXHqpPkyKBXS",
+        "@effect:restrained": "JVnjmXHqpPkyKBXS",
+        "@save": "yuASV7hKz3sa7L5P",
+        "@save/effect": "JVnjmXHqpPkyKBXS",
+        "@save/effect:restrained": "JVnjmXHqpPkyKBXS",
+        "@save:2": null,
+        "@save:dex": "yuASV7hKz3sa7L5P",
+        "@save:psychic": "yuASV7hKz3sa7L5P"
+      }
+    }
+  }
+}

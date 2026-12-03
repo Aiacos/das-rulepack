@@ -2,6 +2,13 @@
 
 Data for every non-official spell imported by DDB Importer (activity and effect ids, text): `../darshyne-das/audit/ddb-only-spells.json`.
 
+## Selector fixtures for DAS · Core
+
+- [x] Items, creature features and magic items on both origins (`fixtures/selectors/`, 2026-12-03).
+- [ ] Feats and class features: need a character imported with DDB Importer (it fills no compendium with them).
+- [ ] 2014 items, as files of their own.
+- [ ] `tests/pipeline/second-review.test.mjs` fails instead of being skipped when `DAS_CORE` is not set (found 2026-12-03).
+
 ## Rulebook pipeline
 
 After the pilot (`docs/pilot-xphb-spells.md`):

@@ -1,0 +1,512 @@
+{
+  "origin": "ddb-importer",
+  "originVersion": "7.5.11",
+  "book": "monster-manual",
+  "items": {
+    "commanding-presence": {
+      "identifier": "commanding-presence",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "castComlegendary",
+          "type": "cast",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@cast": "castComlegendary",
+        "@cast:2": null
+      }
+    },
+    "deathless-agility": {
+      "identifier": "deathless-agility",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "utilityDeAgbonus",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "utilityDeAgbonus",
+        "@utility:2": null
+      }
+    },
+    "dominate-mind": {
+      "identifier": "dominate-mind",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "saveDomMinaction",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "wis"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "to4tSUHqAsqUdzDp"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "to4tSUHqAsqUdzDp",
+          "sort": 0,
+          "statuses": [
+            "charmed"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "to4tSUHqAsqUdzDp",
+        "@effect:charmed": "to4tSUHqAsqUdzDp",
+        "@save": "saveDomMinaction",
+        "@save/effect": "to4tSUHqAsqUdzDp",
+        "@save/effect:charmed": "to4tSUHqAsqUdzDp",
+        "@save:2": null,
+        "@save:wis": "saveDomMinaction"
+      }
+    },
+    "dragons-breath": {
+      "identifier": "dragons-breath",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "saveDraBreaction",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:acid": null,
+        "@any:cold": null,
+        "@any:fire": null,
+        "@any:lightning": null,
+        "@any:poison": null,
+        "@save": "saveDraBreaction",
+        "@save:2": null,
+        "@save:acid": null,
+        "@save:cold": null,
+        "@save:dex": "saveDraBreaction",
+        "@save:fire": null,
+        "@save:lightning": null,
+        "@save:poison": null
+      }
+    },
+    "freeze": {
+      "identifier": "freeze",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "utilityFrspecial",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "kuKLKRsH4u4HAYXX"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "kuKLKRsH4u4HAYXX",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "kuKLKRsH4u4HAYXX",
+        "@utility": "utilityFrspecial",
+        "@utility/effect": "kuKLKRsH4u4HAYXX",
+        "@utility:2": null
+      }
+    },
+    "grave-dust-flight": {
+      "identifier": "grave-dust-flight",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "saveGrFlegendary",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "con"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "A5rqJrEhTk8b5YKf"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "A5rqJrEhTk8b5YKf",
+          "sort": 0,
+          "statuses": [
+            "blinded"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "A5rqJrEhTk8b5YKf",
+        "@effect:blinded": "A5rqJrEhTk8b5YKf",
+        "@save": "saveGrFlegendary",
+        "@save/effect": "A5rqJrEhTk8b5YKf",
+        "@save/effect:blinded": "A5rqJrEhTk8b5YKf",
+        "@save:2": null,
+        "@save:con": "saveGrFlegendary"
+      }
+    },
+    "ice-spear": {
+      "identifier": "ice-spear",
+      "type": "weapon",
+      "activities": [
+        {
+          "id": "attackIcSpaction",
+          "type": "attack",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "cold"
+          ],
+          "attack": {
+            "type": null,
+            "classification": "weapon"
+          },
+          "effects": [
+            "Qrgb04NFmzPKjBxq"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "Qrgb04NFmzPKjBxq",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:cold": "attackIcSpaction",
+        "@attack": "attackIcSpaction",
+        "@attack/effect": "Qrgb04NFmzPKjBxq",
+        "@attack:2": null,
+        "@attack:cold": "attackIcSpaction",
+        "@attack:weapon": "attackIcSpaction",
+        "@effect": "Qrgb04NFmzPKjBxq"
+      }
+    },
+    "nimble-escape": {
+      "identifier": "nimble-escape",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "utilityNiEsbonus",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "pGvIbpcBnqw80BcF"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "pGvIbpcBnqw80BcF",
+          "sort": 0,
+          "statuses": [
+            "hiding"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "pGvIbpcBnqw80BcF",
+        "@effect:hiding": "pGvIbpcBnqw80BcF",
+        "@utility": "utilityNiEsbonus",
+        "@utility/effect": "pGvIbpcBnqw80BcF",
+        "@utility/effect:hiding": "pGvIbpcBnqw80BcF",
+        "@utility:2": null
+      }
+    },
+    "noxious-miasma": {
+      "identifier": "noxious-miasma",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "saveNoMlegendary",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "con"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "poison"
+          ],
+          "attack": null,
+          "effects": [
+            "XBZywUxI8E1pRvXe"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "XBZywUxI8E1pRvXe",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:poison": "saveNoMlegendary",
+        "@effect": "XBZywUxI8E1pRvXe",
+        "@save": "saveNoMlegendary",
+        "@save/effect": "XBZywUxI8E1pRvXe",
+        "@save:2": null,
+        "@save:con": "saveNoMlegendary",
+        "@save:poison": "saveNoMlegendary"
+      }
+    },
+    "sacred-weapon": {
+      "identifier": "sacred-weapon",
+      "type": "weapon",
+      "activities": [
+        {
+          "id": "attackSaWeaction",
+          "type": "attack",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "force"
+          ],
+          "attack": {
+            "type": "melee",
+            "classification": "weapon"
+          },
+          "effects": [
+            "PIy5Jv3GpH27o3qh"
+          ]
+        },
+        {
+          "id": "addAdditiDamage1",
+          "type": "damage",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "force"
+          ],
+          "attack": null,
+          "effects": [
+            "PIy5Jv3GpH27o3qh"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "PIy5Jv3GpH27o3qh",
+          "sort": 0,
+          "statuses": [
+            "incapacitated",
+            "stunned"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:force": null,
+        "@attack": "attackSaWeaction",
+        "@attack/effect": "PIy5Jv3GpH27o3qh",
+        "@attack/effect:incapacitated": "PIy5Jv3GpH27o3qh",
+        "@attack/effect:stunned": "PIy5Jv3GpH27o3qh",
+        "@attack:2": null,
+        "@attack:force": "attackSaWeaction",
+        "@attack:melee": "attackSaWeaction",
+        "@attack:melee:weapon": "attackSaWeaction",
+        "@attack:weapon": "attackSaWeaction",
+        "@damage": "addAdditiDamage1",
+        "@damage/effect": "PIy5Jv3GpH27o3qh",
+        "@damage/effect:incapacitated": "PIy5Jv3GpH27o3qh",
+        "@damage/effect:stunned": "PIy5Jv3GpH27o3qh",
+        "@damage:2": null,
+        "@damage:force": "addAdditiDamage1",
+        "@effect": "PIy5Jv3GpH27o3qh",
+        "@effect:incapacitated": "PIy5Jv3GpH27o3qh",
+        "@effect:stunned": "PIy5Jv3GpH27o3qh"
+      }
+    },
+    "weakening-breath": {
+      "identifier": "weakening-breath",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "saveWeaBreaction",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "str"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "LqO2aYf1fYvwxd7g"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "LqO2aYf1fYvwxd7g",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "LqO2aYf1fYvwxd7g",
+        "@save": "saveWeaBreaction",
+        "@save/effect": "LqO2aYf1fYvwxd7g",
+        "@save:2": null,
+        "@save:str": "saveWeaBreaction"
+      }
+    },
+    "whelm": {
+      "identifier": "whelm",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "saveWhelmactionI",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "str"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "bludgeoning"
+          ],
+          "attack": null,
+          "effects": [
+            "hT3FnKs1MvHWXHqW"
+          ]
+        },
+        {
+          "id": "checkEscapCheckI",
+          "type": "check",
+          "sort": 0,
+          "save": null,
+          "check": {
+            "ability": null
+          },
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "ddbOngoingDmg001",
+          "type": "damage",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "bludgeoning"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "ddbPullFree00001",
+          "type": "check",
+          "sort": 0,
+          "save": null,
+          "check": {
+            "ability": "str"
+          },
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "id": "hT3FnKs1MvHWXHqW",
+          "sort": 0,
+          "statuses": [
+            "grappled",
+            "restrained"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:bludgeoning": null,
+        "@check": null,
+        "@check:2": "ddbPullFree00001",
+        "@check:str": "ddbPullFree00001",
+        "@damage": "ddbOngoingDmg001",
+        "@damage:2": null,
+        "@damage:bludgeoning": "ddbOngoingDmg001",
+        "@effect": "hT3FnKs1MvHWXHqW",
+        "@effect:grappled": "hT3FnKs1MvHWXHqW",
+        "@effect:restrained": "hT3FnKs1MvHWXHqW",
+        "@save": "saveWhelmactionI",
+        "@save/effect": "hT3FnKs1MvHWXHqW",
+        "@save/effect:grappled": "hT3FnKs1MvHWXHqW",
+        "@save/effect:restrained": "hT3FnKs1MvHWXHqW",
+        "@save:2": null,
+        "@save:bludgeoning": "saveWhelmactionI",
+        "@save:str": "saveWhelmactionI"
+      }
+    }
+  }
+}

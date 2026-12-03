@@ -1,6 +1,7 @@
 {
   "origin": "official",
   "originVersion": "3.0.0",
+  "book": "players-handbook",
   "items": {
     "alter-self": {
       "identifier": "alter-self",
@@ -698,6 +699,328 @@
         "@save/effect:stunned": null,
         "@save:2": null,
         "@save:wis": "dnd5eactivity000"
+      }
+    },
+    "acid": {
+      "identifier": "acid",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "PnWlLChqr5JsfCJC",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "acid"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:acid": "PnWlLChqr5JsfCJC",
+        "@save": "PnWlLChqr5JsfCJC",
+        "@save:2": null,
+        "@save:acid": "PnWlLChqr5JsfCJC",
+        "@save:dex": "PnWlLChqr5JsfCJC"
+      }
+    },
+    "alchemists-fire": {
+      "identifier": "alchemists-fire",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "NVclbplLi9uFhKQE",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "fire"
+          ],
+          "attack": null,
+          "effects": [
+            "HL12olRyPOCmmMQ5"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "HL12olRyPOCmmMQ5",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:fire": "NVclbplLi9uFhKQE",
+        "@effect": "HL12olRyPOCmmMQ5",
+        "@effect:burning": null,
+        "@save": "NVclbplLi9uFhKQE",
+        "@save/effect": "HL12olRyPOCmmMQ5",
+        "@save/effect:burning": null,
+        "@save:2": null,
+        "@save:dex": "NVclbplLi9uFhKQE",
+        "@save:fire": "NVclbplLi9uFhKQE"
+      }
+    },
+    "caltrops": {
+      "identifier": "caltrops",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "G8upRnZw22jGWKWy",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "piercing"
+          ],
+          "attack": null,
+          "effects": [
+            "HsbtDDdiWhk4d7WB"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "HsbtDDdiWhk4d7WB",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:piercing": "G8upRnZw22jGWKWy",
+        "@effect": "HsbtDDdiWhk4d7WB",
+        "@save": "G8upRnZw22jGWKWy",
+        "@save/effect": "HsbtDDdiWhk4d7WB",
+        "@save:2": null,
+        "@save:dex": "G8upRnZw22jGWKWy",
+        "@save:piercing": "G8upRnZw22jGWKWy",
+        "@utility": null,
+        "@utility:2": null
+      }
+    },
+    "healers-kit": {
+      "identifier": "healers-kit",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "bsWqOT06BB3Vb2hg",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "bsWqOT06BB3Vb2hg",
+        "@utility:2": null
+      }
+    },
+    "holy-water": {
+      "identifier": "holy-water",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "ArV3jMOIvfj5c5y9",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "radiant"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:radiant": "ArV3jMOIvfj5c5y9",
+        "@save": "ArV3jMOIvfj5c5y9",
+        "@save:2": null,
+        "@save:dex": "ArV3jMOIvfj5c5y9",
+        "@save:radiant": "ArV3jMOIvfj5c5y9"
+      }
+    },
+    "manacles": {
+      "identifier": "manacles",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "LPW3NsIFCn3pYMjY",
+          "type": "check",
+          "sort": 0,
+          "save": null,
+          "check": {
+            "ability": null
+          },
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "hKJK8c3uwhFNdn5m"
+          ]
+        },
+        {
+          "id": "IpcLYRMUOUk7dKpE",
+          "type": "check",
+          "sort": 0,
+          "save": null,
+          "check": {
+            "ability": null
+          },
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "HStudlka63uekHM2",
+          "type": "check",
+          "sort": 0,
+          "save": null,
+          "check": {
+            "ability": null
+          },
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "id": "hKJK8c3uwhFNdn5m",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@check": null,
+        "@check/effect": null,
+        "@check:2": "IpcLYRMUOUk7dKpE",
+        "@check:dex": null,
+        "@check:str": null,
+        "@effect": "hKJK8c3uwhFNdn5m",
+        "@utility": null,
+        "@utility:2": null
+      }
+    },
+    "net": {
+      "identifier": "net",
+      "type": "equipment",
+      "activities": [
+        {
+          "id": "3u15g2fvhp6MyN5O",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "cMQAYD7OnCQK6Ux9"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "67ofG0FVqrrkAHKa",
+          "sort": 0,
+          "statuses": [
+            "restrained"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@check": null,
+        "@check:2": null,
+        "@check:str": null,
+        "@effect": "67ofG0FVqrrkAHKa",
+        "@effect:restrained": "67ofG0FVqrrkAHKa",
+        "@save": "3u15g2fvhp6MyN5O",
+        "@save/effect": null,
+        "@save/effect:restrained": null,
+        "@save:2": null,
+        "@save:dex": "3u15g2fvhp6MyN5O"
+      }
+    },
+    "oil": {
+      "identifier": "oil",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "FoeoumkYcnAsGCRo",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "mDj3jtAY6ICmi1ZL",
+          "type": "damage",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "fire"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:fire": "mDj3jtAY6ICmi1ZL",
+        "@attack": null,
+        "@attack:2": null,
+        "@attack:ranged": null,
+        "@attack:ranged:weapon": null,
+        "@attack:weapon": null,
+        "@damage": "mDj3jtAY6ICmi1ZL",
+        "@damage:2": null,
+        "@damage:fire": "mDj3jtAY6ICmi1ZL",
+        "@save": "FoeoumkYcnAsGCRo",
+        "@save:2": null,
+        "@save:dex": "FoeoumkYcnAsGCRo",
+        "@utility": null,
+        "@utility:2": null
       }
     }
   }

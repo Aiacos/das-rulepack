@@ -6,6 +6,10 @@
   and DDB Importer bring them, with the id each role selector must resolve to on each. Ids and data only, no text.
   They follow the maintainer's full grammar: words for ability, damage type and attack, rank last, `/effect` for the
   effect an activity applies (136 selectors per origin).
+- Selector fixtures, second batch (asked by the Core's maintainer on its issue #315): eight Player's Handbook items, twelve
+  Monster Manual creature features and twelve Dungeon Master's Guide magic items, each on both origins, in one pair of
+  files per book (`<origin>.<book>.json`, with a `book` key). 429 selectors per origin in all. Feats and class features
+  are not there: DDB Importer brings them only with an imported character.
 - Pipeline: inventory reads the three books that exist only as an official Foundry package (Ravenloft: The Horrors
   Within, Arcana Unleashed, World of Warcraft) from the package's own documents, without the 5etools dataset (Ruling R51).
 - Checked against DAS · Core 0.297.1: the engine reads the 1,404 swept entries exactly as 0.296.0 did; no rule changes.

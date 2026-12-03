@@ -1,6 +1,7 @@
 {
   "origin": "ddb-importer",
   "originVersion": "7.5.11",
+  "book": "players-handbook",
   "items": {
     "alter-self": {
       "identifier": "alter-self",
@@ -743,6 +744,360 @@
         "@save/effect:stunned": "P76jC8IkaDUBOgbr",
         "@save:2": null,
         "@save:wis": "saveStaggeSmiteI"
+      }
+    },
+    "acid": {
+      "identifier": "acid",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "saveAcidIIIIIIII",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "acid"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:acid": "saveAcidIIIIIIII",
+        "@save": "saveAcidIIIIIIII",
+        "@save:2": null,
+        "@save:acid": "saveAcidIIIIIIII",
+        "@save:dex": "saveAcidIIIIIIII"
+      }
+    },
+    "alchemists-fire": {
+      "identifier": "alchemists-fire",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "saveAlchemFireII",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "fire"
+          ],
+          "attack": null,
+          "effects": [
+            "NYwM7QKlRPtOXipm"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "NYwM7QKlRPtOXipm",
+          "sort": 0,
+          "statuses": [
+            "burning"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:fire": "saveAlchemFireII",
+        "@effect": "NYwM7QKlRPtOXipm",
+        "@effect:burning": "NYwM7QKlRPtOXipm",
+        "@save": "saveAlchemFireII",
+        "@save/effect": "NYwM7QKlRPtOXipm",
+        "@save/effect:burning": "NYwM7QKlRPtOXipm",
+        "@save:2": null,
+        "@save:dex": "saveAlchemFireII",
+        "@save:fire": "saveAlchemFireII"
+      }
+    },
+    "caltrops": {
+      "identifier": "caltrops",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "utilityCaltropsI",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "addCaltroSave1II",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "piercing"
+          ],
+          "attack": null,
+          "effects": [
+            "WsgRcJDhO4f133dD"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "WsgRcJDhO4f133dD",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:piercing": "addCaltroSave1II",
+        "@effect": "WsgRcJDhO4f133dD",
+        "@save": "addCaltroSave1II",
+        "@save/effect": "WsgRcJDhO4f133dD",
+        "@save:2": null,
+        "@save:dex": "addCaltroSave1II",
+        "@save:piercing": "addCaltroSave1II",
+        "@utility": "utilityCaltropsI",
+        "@utility:2": null
+      }
+    },
+    "healers-kit": {
+      "identifier": "healers-kit",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "utilityHealeKitI",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "utilityHealeKitI",
+        "@utility:2": null
+      }
+    },
+    "holy-water": {
+      "identifier": "holy-water",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "saveHolyWaterIII",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "radiant"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:radiant": "saveHolyWaterIII",
+        "@save": "saveHolyWaterIII",
+        "@save:2": null,
+        "@save:dex": "saveHolyWaterIII",
+        "@save:radiant": "saveHolyWaterIII"
+      }
+    },
+    "manacles": {
+      "identifier": "manacles",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "utilityManaclesI",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "checkEsChSlOfHaI",
+          "type": "check",
+          "sort": 0,
+          "save": null,
+          "check": {
+            "ability": "dex"
+          },
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "checkEscaCheAth1",
+          "type": "check",
+          "sort": 0,
+          "save": null,
+          "check": {
+            "ability": "str"
+          },
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@check": null,
+        "@check/effect": null,
+        "@check:2": "checkEscaCheAth1",
+        "@check:dex": "checkEsChSlOfHaI",
+        "@check:str": "checkEscaCheAth1",
+        "@effect": null,
+        "@utility": "utilityManaclesI",
+        "@utility:2": null
+      }
+    },
+    "net": {
+      "identifier": "net",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "saveNetIIIIIIIII",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "zuJHiTj5WSTDZEo7"
+          ]
+        },
+        {
+          "id": "checkEscapCheckI",
+          "type": "check",
+          "sort": 0,
+          "save": null,
+          "check": {
+            "ability": "str"
+          },
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "id": "zuJHiTj5WSTDZEo7",
+          "sort": 0,
+          "statuses": [
+            "restrained"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@check": "checkEscapCheckI",
+        "@check:2": null,
+        "@check:str": "checkEscapCheckI",
+        "@effect": "zuJHiTj5WSTDZEo7",
+        "@effect:restrained": "zuJHiTj5WSTDZEo7",
+        "@save": "saveNetIIIIIIIII",
+        "@save/effect": "zuJHiTj5WSTDZEo7",
+        "@save/effect:restrained": "zuJHiTj5WSTDZEo7",
+        "@save:2": null,
+        "@save:dex": "saveNetIIIIIIIII"
+      }
+    },
+    "oil": {
+      "identifier": "oil",
+      "type": "consumable",
+      "activities": [
+        {
+          "id": "utilityOilIIIIII",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "addLighTheOil1II",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "addBurnOilDama2I",
+          "type": "damage",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "fire"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "addDousACrea3III",
+          "type": "attack",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": {
+            "type": "ranged",
+            "classification": "weapon"
+          },
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:fire": "addBurnOilDama2I",
+        "@attack": "addDousACrea3III",
+        "@attack:2": null,
+        "@attack:ranged": "addDousACrea3III",
+        "@attack:ranged:weapon": "addDousACrea3III",
+        "@attack:weapon": "addDousACrea3III",
+        "@damage": "addBurnOilDama2I",
+        "@damage:2": null,
+        "@damage:fire": "addBurnOilDama2I",
+        "@save": null,
+        "@save:2": null,
+        "@save:dex": null,
+        "@utility": null,
+        "@utility:2": "addLighTheOil1II"
       }
     }
   }
