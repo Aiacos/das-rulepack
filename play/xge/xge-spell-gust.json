@@ -1,0 +1,43 @@
+{
+  "scenario": "xge/xge-spell-gust",
+  "key": "xge:spell:gust",
+  "rule": "5f7448dcb736050ef0fb41500fc387fd2529001f149a6b1c7c93f282d2007a36",
+  "origin": "ddb-importer",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "given.targetSizeAtMost.unmet",
+    "setup.item"
+  ],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "ddb-importer",
+      "docId": "ddbGust14IIIIIII",
+      "uuid": null,
+      "kind": "spell"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "saveGustIIIIIIII": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "saveGustIIIIIIII"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.move.distance=5;expect.move.mode=push;given.roll=failedSave;given.targetSizeAtMost=med"
+    }
+  ]
+}

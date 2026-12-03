@@ -1,0 +1,43 @@
+{
+  "scenario": "rhw/rhw-monster-harkon-lukas-legendary-crushing-insult",
+  "key": "rhw:monster:harkon-lukas/legendary/crushing-insult",
+  "rule": "3d6819c4ea70963b46fcb474ce4b2d73c1e2316fd3782328355c8836ffd335a0",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "expect.affects"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "rhwHarkonLukas00.wdhERFZD4X83blLM",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "rhwHarkonLukas00",
+      "id": "wdhERFZD4X83blLM"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "6Jo8xwLG8jx4C1gw": null
+    },
+    "area": [
+      "6Jo8xwLG8jx4C1gw"
+    ]
+  },
+  "steps": [
+    {
+      "use": "6Jo8xwLG8jx4C1gw"
+    },
+    {
+      "check": "expect.affects=enemies"
+    }
+  ]
+}

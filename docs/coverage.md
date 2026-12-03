@@ -1,6 +1,6 @@
 # What the registry holds, book by book
 
-Date: 2026-12-01 · counts only, recounted from `registry/*.json` and `registry/queue.json`.
+Date: 2026-12-03 · counts only, recounted from `registry/*.json` and `registry/queue.json`.
 
 One record per rulebook entry (a spell, a feat, an option, a class or subclass feature, a species or one of its traits, a
 background, an item, one feature of a monster's stat block). This page is **not** a measure of what works: a verdict says
@@ -17,7 +17,7 @@ what an entry needs, not that it is done, and only the last column counts rules 
 | Verdict `unverifiable` (no text) | 361 |
 | Waiting for a person in `registry/queue.json` | 269 |
 | No verdict yet | 9,630 |
-| Rules the module registers | 364 |
+| Rules the module registers | 387 |
 
 Books published in or after 2024, and Tasha's and Xanathar's, were read entry by entry by reader agents
 (`docs/coverage-5e24.md` has the detail of the 2024-era ones). For the other older books only the entries that have an item
@@ -31,7 +31,7 @@ for spells and items only. How far one reading can be trusted: `docs/reader-agre
 | Book | Year | Entries | Official item | DDB item | `core` | `none` | `data` | `entry` | no text | Queued | No verdict | Rules shipped |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Arcana Unleashed (`AU`) | 2026 | 369 | 369 | 0 | 0 | 80 | 114 | 127 | 0 | 35 | 13 | 8 |
-| Ravenloft: The Horrors Within (`RHW`) | 2026 | 599 | 599 | 139 | 12 | 191 | 165 | 184 | 7 | 36 | 2 | 11 |
+| Ravenloft: The Horrors Within (`RHW`) | 2026 | 599 | 599 | 139 | 12 | 191 | 165 | 184 | 7 | 36 | 2 | 12 |
 | Dungeons & Dragons: World of Warcraft (`WOW`) | 2026 | 1,028 | 1,028 | 0 | 2 | 208 | 335 | 318 | 82 | 79 | 2 | 42 |
 | Astarion's Book of Hungers (`ABH`) | 2025 | 60 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 58 | 0 |
 | Eberron: Forge of the Artificer (`EFA`) | 2025 | 258 | 236 | 23 | 13 | 66 | 83 | 89 | 0 | 2 | 5 | 16 |
@@ -41,7 +41,7 @@ for spells and items only. How far one reading can be trusted: `docs/reader-agre
 | Netheril's Fall (`NF`) | 2025 | 43 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 43 | 0 |
 | Monster Manual (2025) (`XMM`) | 2025 | 2,147 | 2,114 | 1,626 | 294 | 475 | 914 | 445 | 0 | 19 | 0 | 181 |
 | Dungeon Master's Guide (2024) (`XDMG`) | 2024 | 596 | 393 | 462 | 170 | 208 | 116 | 53 | 36 | 13 | 0 | 4 |
-| Player's Handbook (2024) (`XPHB`) | 2024 | 1,464 | 1,235 | 629 | 589 | 501 | 145 | 132 | 79 | 6 | 10 | 20 |
+| Player's Handbook (2024) (`XPHB`) | 2024 | 1,464 | 1,235 | 629 | 589 | 501 | 145 | 132 | 79 | 6 | 10 | 21 |
 
 ## Before 2024
 
@@ -71,7 +71,7 @@ for spells and items only. How far one reading can be trusted: `docs/reader-agre
 | Guildmasters' Guide to Ravnica (`GGR`) | 2018 | 509 | 0 | 120 | 0 | 20 | 48 | 57 | 0 | 3 | 381 | 0 |
 | Mordenkainen's Tome of Foes (`MTF`) | 2018 | 999 | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 997 | 0 |
 | One Grung Above (`OGA`) | 2017 | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 0 |
-| Xanathar's Guide to Everything (`XGE`) | 2017 | 405 | 0 | 118 | 0 | 140 | 15 | 225 | 0 | 18 | 6 | 12 |
+| Xanathar's Guide to Everything (`XGE`) | 2017 | 405 | 0 | 118 | 0 | 140 | 15 | 225 | 0 | 18 | 6 | 33 |
 | Volo's Guide to Monsters (`VGM`) | 2016 | 738 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 738 | 0 |
 | Sword Coast Adventurer's Guide (`SCAG`) | 2015 | 101 | 0 | 12 | 0 | 15 | 0 | 0 | 0 | 0 | 86 | 0 |
 | Dungeon Master's Guide (2014) (`DMG`) | 2014 | 588 | 0 | 274 | 0 | 140 | 76 | 104 | 16 | 2 | 250 | 0 |

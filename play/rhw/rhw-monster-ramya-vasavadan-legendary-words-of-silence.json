@@ -1,0 +1,51 @@
+{
+  "scenario": "rhw/rhw-monster-ramya-vasavadan-legendary-words-of-silence",
+  "key": "rhw:monster:ramya-vasavadan/legendary/words-of-silence",
+  "rule": "884c1828b165245c993deb2af67fd3059a6ed466c60728e38278bbcf3920eace",
+  "origin": "official",
+  "client": "gm",
+  "manual": false,
+  "manualBecause": [],
+  "checks": 3,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "rhwRamyaVasavada.fcPBMuApJiupWczg",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "rhwRamyaVasavada",
+      "id": "fcPBMuApJiupWczg"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "GDDlK59CIDEu831e": 120
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "GDDlK59CIDEu831e"
+    },
+    {
+      "force": "savedSave"
+    },
+    {
+      "check": "expect.damage.fraction=0.5;given.roll=savedSave"
+    },
+    {
+      "use": "GDDlK59CIDEu831e"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.ends=bearerTurnEnd;given.roll=failedSave"
+    }
+  ]
+}

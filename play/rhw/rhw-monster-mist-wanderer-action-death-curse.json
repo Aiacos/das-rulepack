@@ -1,0 +1,53 @@
+{
+  "scenario": "rhw/rhw-monster-mist-wanderer-action-death-curse",
+  "key": "rhw:monster:mist-wanderer/action/death-curse",
+  "rule": "df1de05af801581cd4dd6a08a786960595c21c1e38bc49e8ccfdcea2fe1174e3",
+  "origin": "official",
+  "client": "gm",
+  "manual": false,
+  "manualBecause": [],
+  "checks": 2,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "rhwMistWanderer0.l6d1OBt43z55RdbY",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "rhwMistWanderer0",
+      "id": "l6d1OBt43z55RdbY"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "97fLrn5B9O40FbQM": null
+    },
+    "area": [
+      "97fLrn5B9O40FbQM"
+    ]
+  },
+  "steps": [
+    {
+      "use": "97fLrn5B9O40FbQM"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=blinded;given.roll=failedSave"
+    },
+    {
+      "use": "97fLrn5B9O40FbQM"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=deafened;given.roll=failedSave"
+    }
+  ]
+}

@@ -19,17 +19,17 @@ How each number was obtained: for each book, `npm run inventory -- <BOOK> all`, 
 | Joined to an item of the official module | 4,372 |
 | Ambiguous against the official module (wait for `npm run resolve`) | 137 |
 | No item in the official module | 383 |
-| Verdict `core` (DAS · Core has an entry under an identifier no other entry of that kind uses) | 1,057 |
-| Verdict `none` (nothing to automate in combat) | 1,367 |
-| Verdict `data` (the item's own data is enough) | 1,363 |
-| Verdict `entry` (a declarative rule is needed and not written yet) | 924 |
+| Verdict `core` (DAS · Core has an entry under an identifier no other entry of that kind uses) | 1,093 |
+| Verdict `none` (nothing to automate in combat) | 1,368 |
+| Verdict `data` (the item's own data is enough) | 1,370 |
+| Verdict `entry` (a declarative rule is needed and not written yet) | 880 |
 | Verdict `code` (a script is needed) | 0 |
 | Verdict `engine` (needs something the engine lacks) | 0 |
 | Verdict `unverifiable` (no text) | 118 |
 | No verdict, in `registry/queue.json`, waiting for a person | 48 |
 | No verdict, left for reader agents | 15 |
 
-Who set the verdicts: reader agents 3,375, rule 1,359, SRD reading of November 2026 95. A reader agent's verdict is one reading of
+Who set the verdicts: reader agents 3,331, rule 1,403, SRD reading of November 2026 95. A reader agent's verdict is one reading of
 the text against the structure of the item's data; it was not checked by a second reader and not played. Verdicts below 0.7
 of confidence, and every `engine` verdict, were not applied: they are in the queue.
 
@@ -53,7 +53,7 @@ the name ("+1", a quantity): 29.
 | species | 48 | 40 / 0 / 8 | 0 / 0 / 48 | 10 | 19 | 8 | 1 | 0 | 0 | 0 | 0 | 10 |
 | background | 16 | 16 / 0 / 0 | 0 / 0 / 16 | 0 | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | item | 217 | 159 / 16 / 42 | 188 / 8 / 21 | 19 | 115 | 0 | 4 | 0 | 0 | 79 | 0 | 0 |
-| monster | 62 | 58 / 0 / 4 | 51 / 0 / 11 | 4 | 4 | 23 | 31 | 0 | 0 | 0 | 0 | 0 |
+| monster | 62 | 58 / 0 / 4 | 51 / 0 / 11 | 5 | 4 | 23 | 30 | 0 | 0 | 0 | 0 | 0 |
 
 Records in `registry/xphb.json`: 1461 inventoried.
 
@@ -61,7 +61,7 @@ Records in `registry/xphb.json`: 1461 inventoried.
 
 | Kind | Entries | Official: matched / ambiguous / absent | DDB: matched / ambiguous / absent | `core` | `none` | `data` | `entry` | `code` | `engine` | no text | Queued | Left |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| item | 593 | 390 / 25 / 178 | 462 / 30 / 101 | 167 | 208 | 115 | 54 | 0 | 0 | 36 | 13 | 0 |
+| item | 593 | 390 / 25 / 178 | 462 / 30 / 101 | 170 | 208 | 115 | 51 | 0 | 0 | 36 | 13 | 0 |
 | monster | 3 | 3 / 0 / 0 | 0 / 2 / 1 | 0 | 0 | 1 | 2 | 0 | 0 | 0 | 0 | 0 |
 
 Records in `registry/xdmg.json`: 596 inventoried.
@@ -71,7 +71,7 @@ Records in `registry/xdmg.json`: 596 inventoried.
 | Kind | Entries | Official: matched / ambiguous / absent | DDB: matched / ambiguous / absent | `core` | `none` | `data` | `entry` | `code` | `engine` | no text | Queued | Left |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | item | 1 | 0 / 0 / 1 | 0 / 0 / 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
-| monster | 2146 | 2114 / 28 / 4 | 1626 / 288 / 232 | 280 | 475 | 913 | 459 | 0 | 0 | 0 | 19 | 0 |
+| monster | 2146 | 2114 / 28 / 4 | 1626 / 288 / 232 | 294 | 475 | 914 | 444 | 0 | 0 | 0 | 19 | 0 |
 
 Records in `registry/xmm.json`: 2147 inventoried.
 
@@ -86,7 +86,7 @@ Records in `registry/xmm.json`: 2147 inventoried.
 | species | 24 | 22 / 0 / 2 | 0 / 0 / 24 | 1 | 11 | 4 | 3 | 0 | 0 | 0 | 0 | 5 |
 | background | 17 | 17 / 0 / 0 | 0 / 0 / 17 | 0 | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | item | 6 | 5 / 1 / 0 | 6 / 0 / 0 | 0 | 1 | 1 | 4 | 0 | 0 | 0 | 0 | 0 |
-| monster | 118 | 114 / 4 / 0 | 16 / 0 / 102 | 9 | 4 | 61 | 42 | 0 | 0 | 0 | 2 | 0 |
+| monster | 118 | 114 / 4 / 0 | 16 / 0 / 102 | 11 | 4 | 61 | 40 | 0 | 0 | 0 | 2 | 0 |
 
 Records in `registry/efa.json`: 258 inventoried.
 
@@ -98,7 +98,7 @@ Records in `registry/efa.json`: 258 inventoried.
 | feat | 34 | 34 / 0 / 0 | 0 / 0 / 34 | 0 | 1 | 1 | 32 | 0 | 0 | 0 | 0 | 0 |
 | feature | 56 | 46 / 0 / 10 | 0 / 0 / 56 | 0 | 17 | 8 | 28 | 0 | 0 | 0 | 3 | 0 |
 | background | 18 | 18 / 0 / 0 | 0 / 0 / 18 | 0 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| item | 26 | 15 / 0 / 11 | 17 / 0 / 9 | 0 | 18 | 2 | 3 | 0 | 0 | 3 | 0 | 0 |
+| item | 26 | 15 / 0 / 11 | 17 / 0 / 9 | 0 | 19 | 2 | 2 | 0 | 0 | 3 | 0 | 0 |
 
 Records in `registry/frhof.json`: 153 inventoried.
 
@@ -107,7 +107,7 @@ Records in `registry/frhof.json`: 153 inventoried.
 | Kind | Entries | Official: matched / ambiguous / absent | DDB: matched / ambiguous / absent | `core` | `none` | `data` | `entry` | `code` | `engine` | no text | Queued | Left |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | item | 18 | 9 / 1 / 8 | 9 / 4 / 5 | 0 | 7 | 1 | 6 | 0 | 0 | 0 | 4 | 0 |
-| monster | 259 | 253 / 3 / 3 | 75 / 7 / 177 | 11 | 55 | 93 | 99 | 0 | 0 | 0 | 1 | 0 |
+| monster | 259 | 253 / 3 / 3 | 75 / 7 / 177 | 27 | 55 | 99 | 77 | 0 | 0 | 0 | 1 | 0 |
 
 Records in `registry/fraif.json`: 277 inventoried.
 

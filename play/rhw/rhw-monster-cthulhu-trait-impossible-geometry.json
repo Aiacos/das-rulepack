@@ -1,0 +1,48 @@
+{
+  "scenario": "rhw/rhw-monster-cthulhu-trait-impossible-geometry",
+  "key": "rhw:monster:cthulhu/trait/impossible-geometry",
+  "rule": "be689edc2143c9e114f3065a976d5493a89f0ed6e9f9d43da908456f36712ec0",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.subjected",
+    "given.moment.turnStart"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "rhwCthulhu000000.1G7xSKb2xyQeKvAr",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "rhwCthulhu000000",
+      "id": "1G7xSKb2xyQeKvAr"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "vfzxFhOp4LNZM0cC": null
+    },
+    "area": [
+      "vfzxFhOp4LNZM0cC"
+    ]
+  },
+  "steps": [
+    {
+      "use": "vfzxFhOp4LNZM0cC"
+    },
+    {
+      "advance": "turnStart"
+    },
+    {
+      "check": "expect.subjected=activity;given.moment=turnStart"
+    }
+  ]
+}

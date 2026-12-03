@@ -1,0 +1,51 @@
+{
+  "scenario": "rhw/rhw-monster-azalin-rex-action-paralyzing-touch",
+  "key": "rhw:monster:azalin-rex/action/paralyzing-touch",
+  "rule": "68d3e855237030126fec1dbd6f6cfd2ddf9732ffd48c449082f561427c08c483",
+  "origin": "official",
+  "client": "gm",
+  "manual": false,
+  "manualBecause": [],
+  "checks": 3,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "rhwAzalinRex0000.0lF8tksd8h6IQUZF",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "rhwAzalinRex0000",
+      "id": "0lF8tksd8h6IQUZF"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "1xrGbUoOU8BUHFJg": 5
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "1xrGbUoOU8BUHFJg"
+    },
+    {
+      "force": "hit"
+    },
+    {
+      "check": "expect.condition.applied=paralyzed;given.roll=hit"
+    },
+    {
+      "use": "1xrGbUoOU8BUHFJg"
+    },
+    {
+      "force": "hit"
+    },
+    {
+      "check": "expect.ends=casterTurnStart;given.roll=hit"
+    }
+  ]
+}

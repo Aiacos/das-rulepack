@@ -1,0 +1,62 @@
+{
+  "scenario": "rhw/rhw-monster-madam-eva-action-apocalyptic-visions",
+  "key": "rhw:monster:madam-eva/action/apocalyptic-visions",
+  "rule": "6851d5068fe54bfa8ce61ac84c2c6d9966873de833953f4d658afa2832892c36",
+  "origin": "official",
+  "client": "gm",
+  "manual": false,
+  "manualBecause": [],
+  "checks": 4,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "rhwMadamEva00000.GL2hgRPKSrSpjeIn",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "rhwMadamEva00000",
+      "id": "GL2hgRPKSrSpjeIn"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "Gi38YZg0eUwY6sCG": 120
+    },
+    "area": [
+      "Gi38YZg0eUwY6sCG"
+    ]
+  },
+  "steps": [
+    {
+      "use": "Gi38YZg0eUwY6sCG"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=frightened;given.roll=failedSave"
+    },
+    {
+      "use": "Gi38YZg0eUwY6sCG"
+    },
+    {
+      "force": "savedSave"
+    },
+    {
+      "check": "expect.damage.fraction=0.5;given.roll=savedSave"
+    },
+    {
+      "use": "Gi38YZg0eUwY6sCG"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.ends=casterTurnStart;given.roll=failedSave"
+    }
+  ]
+}

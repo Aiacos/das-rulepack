@@ -1,0 +1,42 @@
+{
+  "scenario": "xge/xge-spell-investiture-of-stone",
+  "key": "xge:spell:investiture-of-stone",
+  "rule": "e9105a8768be6d5142632acfa0b266988951c7ca4f60ee99ec739781596bc4ef",
+  "origin": "plutonium",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "setup.item"
+  ],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "plutonium",
+      "docId": "O1hfgJbVDwZOGUbM",
+      "uuid": null,
+      "kind": "spell"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "dnd5eactivity001": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "dnd5eactivity001"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=prone;given.roll=failedSave"
+    }
+  ]
+}

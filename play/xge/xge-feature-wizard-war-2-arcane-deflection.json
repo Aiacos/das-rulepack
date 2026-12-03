@@ -1,0 +1,45 @@
+{
+  "scenario": "xge/xge-feature-wizard-war-2-arcane-deflection",
+  "key": "xge:feature:wizard/war/2/arcane-deflection",
+  "rule": "c8a86c489e8e076ce5afb66f1f000b4f6c76b5d1c48de7a244d6ace10b67baed",
+  "origin": "plutonium",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.acBonus",
+    "given.moment.isHit",
+    "setup.item"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "plutonium",
+      "docId": "xShrfnRCWram0Dnc",
+      "uuid": null,
+      "kind": "feature"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "dnd5eactivity005": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "dnd5eactivity005"
+    },
+    {
+      "advance": "isHit"
+    },
+    {
+      "check": "expect.acBonus=2;given.moment=isHit"
+    }
+  ]
+}

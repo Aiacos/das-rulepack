@@ -1,0 +1,51 @@
+{
+  "scenario": "rhw/rhw-monster-madam-eva-action-radiant-flame",
+  "key": "rhw:monster:madam-eva/action/radiant-flame",
+  "rule": "6c1f4872f70a5cca8b8d30fdb410214d1fe0af9f098d9797d2f16b0bb0ea16ab",
+  "origin": "official",
+  "client": "gm",
+  "manual": false,
+  "manualBecause": [],
+  "checks": 3,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "rhwMadamEva00000.zdZZLWIhuMX5bYvn",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "rhwMadamEva00000",
+      "id": "zdZZLWIhuMX5bYvn"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "MEAe2pXupbjJH04r": 60
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "MEAe2pXupbjJH04r"
+    },
+    {
+      "force": "hit"
+    },
+    {
+      "check": "expect.condition.applied=blinded;given.roll=hit"
+    },
+    {
+      "use": "MEAe2pXupbjJH04r"
+    },
+    {
+      "force": "hit"
+    },
+    {
+      "check": "expect.ends=casterTurnStart;given.roll=hit"
+    }
+  ]
+}
