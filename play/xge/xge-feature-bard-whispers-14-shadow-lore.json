@@ -1,0 +1,42 @@
+{
+  "scenario": "xge/xge-feature-bard-whispers-14-shadow-lore",
+  "key": "xge:feature:bard/whispers/14/shadow-lore",
+  "rule": "3b042ae53dab6b0bff8e3668fa4c718407137f07fca85b91479ef69c4c454e16",
+  "origin": "ddb-importer",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "setup.item"
+  ],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "ddb-importer",
+      "docId": "jgMl0bzUpouAsCiV",
+      "uuid": null,
+      "kind": "feature"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "saveShadLorclNe0": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "saveShadLorclNe0"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=charmed;given.roll=failedSave"
+    }
+  ]
+}

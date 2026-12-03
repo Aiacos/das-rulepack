@@ -1,0 +1,39 @@
+{
+  "scenario": "xge/xge-feature-sorcerer-storm-1-tempestuous-magic",
+  "key": "xge:feature:sorcerer/storm/1/tempestuous-magic",
+  "rule": "243ad5ffde726103db89b017097d80adbcc92e7a73d035aa2a926c312351032e",
+  "origin": "plutonium",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "setup.item"
+  ],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "plutonium",
+      "docId": "ZDFJhR18rn4QmA3i",
+      "uuid": null,
+      "kind": "feature"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "dnd5eactivity005": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "dnd5eactivity005"
+    },
+    {
+      "check": "expect.denies=opportunityAttacks"
+    }
+  ]
+}

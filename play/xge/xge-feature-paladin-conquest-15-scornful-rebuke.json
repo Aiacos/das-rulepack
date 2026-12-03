@@ -1,0 +1,45 @@
+{
+  "scenario": "xge/xge-feature-paladin-conquest-15-scornful-rebuke",
+  "key": "xge:feature:paladin/conquest/15/scornful-rebuke",
+  "rule": "dec70ba0168ab280790c0ab945b9d37ea70208c39fa46ebcc92b5a1a2cfc7d4e",
+  "origin": "ddb-importer",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.attackerTakes",
+    "given.moment.isHit",
+    "setup.item"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "ddb-importer",
+      "docId": "5JvW4tuciefJgBzF",
+      "uuid": null,
+      "kind": "feature"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "damageScoReclass": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "damageScoReclass"
+    },
+    {
+      "advance": "isHit"
+    },
+    {
+      "check": "expect.attackerTakes=activity;given.moment=isHit"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "scenario": "xge/xge-feature-monk-drunken-master-3-drunken-technique",
+  "key": "xge:feature:monk/drunken-master/3/drunken-technique",
+  "rule": "a6ee138ece47301a0ee530853ecdbc7ecd829941566481b0c66071d9c8c62d32",
+  "origin": "ddb-importer",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "setup.item"
+  ],
+  "checks": 3,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "ddb-importer",
+      "docId": "pYQgM6fKUe9G3u6O",
+      "uuid": null,
+      "kind": "feature"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "utilityDrTeclass": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "utilityDrTeclass"
+    },
+    {
+      "check": "expect.denies=opportunityAttacks"
+    },
+    {
+      "use": "utilityDrTeclass"
+    },
+    {
+      "check": "expect.ends=currentTurnEnd"
+    }
+  ]
+}
