@@ -520,7 +520,10 @@ Not published on Foundry.
 | Create Bonfire | Spell | p.152 | The cast lays a one-square fire zone; a creature stepping in or finishing its turn inside rolls the item's Ongoing Save activity. Not covered on plutonium: engineered against the DDB Importer item only (Ruling R52). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Setting loose flammable objects alight is left to the GM. The engine replays the zone at most once per creature per turn, so a second save after entering and then ending the turn there is manual. | table | Played |
 | Dawn | Spell | p.153 | The cast lays a 30 ft circle whose occupants save at once; ending a turn inside replays the ongoing save; the zone shines bright light. Not covered on plutonium: engineered against the DDB Importer item only (Ruling R52). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Moving the zone with a bonus action (60 ft, caster within 60 ft), the 40 ft height limit, and what sunlight does to creatures sensitive to it stay with the GM. | table | Played |
 | Gust | Spell | p.157 | A failed save pushes a Medium or smaller target 5 feet away from the caster. Partial: 2 expectations left to the table (out-of-combat 2). | table, partial | Validated |
+| Infestation | Spell | p.158 | On a failed save the engine rolls a visible 1d4 over the four cardinal directions and shifts the target one square that way, with no opportunity attack, unless blocked or too slow. Not covered on plutonium: engineered against the DDB Importer item only (Ruling R52). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Whether a target that has speed but cannot move for another reason (incapacitated, grappled, held) should stay put is left to the GM. | table | Played |
+| Investiture of Flame | Spell | p.159 | The 5-foot ring laid by the cast stays and burns a creature with the aura damage activity when it comes in or ends its turn there, and the caster glows 30/60 feet. Not covered on plutonium: engineered against the DDB Importer item only (Ruling R52). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Putting the caster's own immunity effect on the caster stays manual (the ring hits nobody at the cast); the engine also fires the aura when the caster walks up to a creature. | table | Played |
 | Investiture of Stone | Spell | p.159 | A failed save against the tremor knocks the creature prone. Not covered on ddb-importer: its save already applies a prone effect. Partial: 2 expectations left to the table (no-key 2). | table, partial | Validated |
+| Storm Sphere | Spell | p.166 | The cast lays a 20 ft sphere zone that is difficult terrain; a creature finishing its turn inside rolls the Ongoing Save activity; a passed save there or at the cast deals no damage. Not covered on plutonium: engineered against the DDB Importer item only (Ruling R52). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Advantage on the lightning bolt against a creature inside the zone, measuring the bolt's 60 ft from the zone's centre, and the listening penalty near the sphere stay with the GM. | table | Played |
 | Wall of Sand | Spell | p.170 | The sand zone carries its Blinded effect only while a creature stands in it, triples movement cost there, and raises sight-blocking walls that do not stop movement. Not covered on plutonium: engineered against the DDB Importer item only (Ruling R52). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Where and how long the wall is drawn, and what a creature standing inside it can see past the raised sight walls, stay with the table. | table | Played |
 
 Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
@@ -531,17 +534,14 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Infernal Constitution | Feat | p.75 | Held: reviewer could not express it |
 | Channel Divinity: Path to the Grave (Grave 2) | Feature | p.19 | Held: review disagrees |
 | Storm's Fury (Storm 14) | Feature | p.51 | Held: review disagrees |
-| Abi-Dalzim's Horrid Wilting | Spell | p.150 | Held: review disagrees |
-| Dust Devil | Spell | p.154 | Held: review disagrees |
-| Infestation | Spell | p.158 | Held: review disagrees |
-| Investiture of Flame | Spell | p.159 | Held: review disagrees |
-| Investiture of Ice | Spell | p.159 | Held: review disagrees |
-| Maddening Darkness | Spell | p.160 | Held: review disagrees |
-| Maelstrom | Spell | p.160 | Held: review disagrees |
-| Maximilian's Earthen Grasp | Spell | p.161 | Held: review disagrees |
-| Sickening Radiance | Spell | p.164 | Held: review disagrees |
-| Storm Sphere | Spell | p.166 | Held: review disagrees |
-| Whirlwind | Spell | p.171 | Held: review disagrees |
+| Abi-Dalzim's Horrid Wilting | Spell | p.150 | Held: engineered (Ruling R43): no recorded play yet |
+| Dust Devil | Spell | p.154 | Held: engineered (Ruling R43): no recorded play yet |
+| Investiture of Ice | Spell | p.159 | Held: engineered (Ruling R43): no recorded play yet |
+| Maddening Darkness | Spell | p.160 | Held: engineered (Ruling R43): no recorded play yet |
+| Maelstrom | Spell | p.160 | Held: engineered (Ruling R43): no recorded play yet |
+| Maximilian's Earthen Grasp | Spell | p.161 | Held: engineered (Ruling R43): no recorded play yet |
+| Sickening Radiance | Spell | p.164 | Held: engineered (Ruling R43): no recorded play yet |
+| Whirlwind | Spell | p.171 | Held: engineered (Ruling R43): no recorded play yet |
 
 ### AI · Acquisitions Incorporated (2019)
 
@@ -567,7 +567,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-165 rules: 101 played, 64 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 62 of them partial (part of the entry left to the table). 67 of them engineered (Ruling R43): proven by a recorded play, not by a review. 228 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 90, reviewer unsure 5, reviewer could not express it 22, the source gives no page: a person supplies it 4).
+168 rules: 104 played, 64 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 62 of them partial (part of the entry left to the table). 70 of them engineered (Ruling R43): proven by a recorded play, not by a review. 225 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 79, reviewer unsure 5, reviewer could not express it 22, engineered (Ruling R43): no recorded play yet 8, the source gives no page: a person supplies it 4).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

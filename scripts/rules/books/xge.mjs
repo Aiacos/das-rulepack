@@ -605,6 +605,85 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "infestation",
+    "name": "Infestation",
+    "page": 158,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "On a failed save the engine rolls a visible 1d4 over the four cardinal directions and shifts the target one square that way, with no opportunity attack, unless blocked or too slow.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "move",
+              "mode": "random",
+              "directions": [
+                "n",
+                "s",
+                "e",
+                "w"
+              ],
+              "distance": 5,
+              "units": "ft",
+              "ifBlocked": "stay",
+              "minSpeed": 5
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "investiture-of-flame",
+    "name": "Investiture of Flame",
+    "page": 159,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The 5-foot ring laid by the cast stays and burns a creature with the aura damage activity when it comes in or ends its turn there, and the caster glows 30/60 feet.",
+    "entry": {
+      "triggers": [
+        {
+          "on": [
+            "enter",
+            "turnEnd"
+          ],
+          "do": [
+            {
+              "type": "replay",
+              "activity": "addAuraDamage1II"
+            }
+          ]
+        }
+      ],
+      "quietPose": true,
+      "light": {
+        "on": "caster",
+        "activity": "utilityInvOfFlaI",
+        "bright": 30,
+        "dim": 60,
+        "units": "ft"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "investiture-of-stone",
     "name": "Investiture of Stone",
     "page": 159,
@@ -634,6 +713,47 @@ export const RULES = book(BOOK, [
     "partial": {
       "no-key": 2
     }
+  },
+
+  {
+    "identifier": "storm-sphere",
+    "name": "Storm Sphere",
+    "page": 166,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The cast lays a 20 ft sphere zone that is difficult terrain; a creature finishing its turn inside rolls the Ongoing Save activity; a passed save there or at the cast deals no damage.",
+    "entry": {
+      "selfZone": {
+        "saveStormSphereI": {
+          "type": "sphere",
+          "size": 20,
+          "units": "ft"
+        }
+      },
+      "triggers": [
+        {
+          "on": "turnEnd",
+          "do": [
+            {
+              "type": "replay",
+              "activity": "ddbStormSpZoneS1"
+            }
+          ]
+        }
+      ],
+      "saveDamage": {
+        "saveStormSphereI": "none",
+        "ddbStormSpZoneS1": "none"
+      },
+      "difficultTerrain": {}
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
   },
 
   {

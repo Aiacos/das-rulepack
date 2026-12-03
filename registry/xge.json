@@ -16808,19 +16808,11 @@
           "keys": [],
           "similar": []
         },
-        "drafted": {
-          "by": "drafter-p1-01",
-          "at": "2026-12-03T10:24:06.862Z",
-          "core": "0.297.1",
-          "rule": "8f3964e74906ed517562b945f9309078da4893372aafab7a616da152b78afa6c",
-          "person": true,
-          "because": "targets"
-        },
         "gates": {
-          "at": "2026-12-03T10:25:43.158Z",
+          "at": "2026-12-03T14:51:44.218Z",
           "core": "0.297.1",
-          "rule": "8f3964e74906ed517562b945f9309078da4893372aafab7a616da152b78afa6c",
-          "emits": "8c8d1f931845808c5fd7c45a33fe853e3bdb89561ddc0dcc751ef8add1154f1f",
+          "rule": "f0bf9919c580268a716e710ed9fd9789f999f5c2b17bc3eee49d589066eaad1e",
+          "emits": "a11cc3f6fece4a17303cadf14d4a20ca51fa29462694301898b65f2153a6ab9a",
           "passed": [
             "schema",
             "validator",
@@ -16830,84 +16822,41 @@
             "unique"
           ],
           "items": {
-            "ddb-importer": "22890a44747e55779699c5e88e1578fb6151942dde79186d5ab3fd11a1e1438d",
-            "plutonium": "8baa40f051e8965290aaebd8ca715d71b298c27e6ab849539b72a4215bdd3b87"
+            "ddb-importer": "22890a44747e55779699c5e88e1578fb6151942dde79186d5ab3fd11a1e1438d"
           }
         }
       },
       "why": "Creature-type immunity and disadvantage on the save for plants and water elementals; data lacks these type limits.",
       "rule": {
         "handledIn": "table",
-        "adds": "Spares constructs and undead; plant creatures save at a disadvantage.",
+        "adds": "Leaves construct and undead creatures in the cube untouched (no save, no damage); creatures of the plant type roll the save at Disadvantage.",
         "entry": {
           "targets": {
-            "types": [
-              "aberration",
-              "beast",
-              "celestial",
-              "dragon",
-              "elemental",
-              "fey",
-              "fiend",
-              "giant",
-              "humanoid",
-              "monstrosity",
-              "ooze",
-              "plant"
-            ]
+            "unaffectedIf": {
+              "target.creatureType": [
+                "construct",
+                "undead"
+              ]
+            }
           },
           "saveDisadvantageFor": [
             "plant"
           ]
         },
         "origins": [
-          "ddb-importer",
-          "plutonium"
+          "ddb-importer"
         ],
-        "assert": [
+        "uncovered": [
           {
-            "given": {
-              "targetType": "construct"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0
-              }
-            }
-          },
-          {
-            "given": {
-              "targetType": "undead"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0
-              }
-            }
-          },
-          {
-            "given": {
-              "targetType": "plant"
-            },
-            "expect": {
-              "roll": {
-                "mode": "disadvantage",
-                "on": "save",
-                "for": "target"
-              }
-            }
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
           }
         ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          },
-          {
-            "unexpressed": "out-of-combat",
-            "count": 1
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-abi-dalzims-horrid-wilting",
+          "at": "2026-12-03T14:51:28.123Z",
+          "leavesNote": "Water elementals also roll at Disadvantage (the engine cannot tell them from other elementals by type), and the withering of ordinary vegetation in the cube, are left to the GM."
+        }
       },
       "state": "gated"
     },
@@ -17656,6 +17605,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-03T14:44:22.953Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-create-bonfire",
+          "client": "gm",
+          "rule": "2e696023ee049784ea7e69373949d4f9074655275bae0c0575cf1f5f5ac6527a"
+        },
         "gates": {
           "at": "2026-12-03T14:36:59.641Z",
           "core": "0.297.1",
@@ -17672,14 +17629,6 @@
           "items": {
             "ddb-importer": "1c197ea37b49defcee95470a144f4e2ce76d760fd29549cbbeee67587a898788"
           }
-        },
-        "played": {
-          "at": "2026-12-03T14:44:22.953Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xge/xge-spell-create-bonfire",
-          "client": "gm",
-          "rule": "2e696023ee049784ea7e69373949d4f9074655275bae0c0575cf1f5f5ac6527a"
         }
       },
       "why": "Save when entering the space first time in a turn or ending a turn there; data has an ongoing activity only.",
@@ -17946,6 +17895,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-03T14:44:22.577Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-dawn",
+          "client": "gm",
+          "rule": "3641af1cbd4fbcfbadad603e358127eea8ede6e1a0520b07742aaca396865345"
+        },
         "gates": {
           "at": "2026-12-03T14:36:59.642Z",
           "core": "0.297.1",
@@ -17962,14 +17919,6 @@
           "items": {
             "ddb-importer": "3d9a56642faaa0514b0d004d9fcd5f33cb9ac9f55a87f3915d6c71712177a6e1"
           }
-        },
-        "played": {
-          "at": "2026-12-03T14:44:22.577Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xge/xge-spell-dawn",
-          "client": "gm",
-          "rule": "3641af1cbd4fbcfbadad603e358127eea8ede6e1a0520b07742aaca396865345"
         }
       },
       "why": "Radiant save on entering and on ending a turn in the cylinder, plus moving it as a bonus action; ongoing activity exists but no trigger.",
@@ -18197,17 +18146,10 @@
           "keys": [],
           "similar": []
         },
-        "drafted": {
-          "by": "drafter-p1a-01",
-          "at": "2026-12-03T10:41:22.496Z",
-          "core": "0.297.1",
-          "rule": "ac4a0b1056ab0e954ac50eb04b1115198dad59358fba63ba5e2266c0d00d7232",
-          "redrafted": true
-        },
         "gates": {
-          "at": "2026-12-03T10:41:29.885Z",
+          "at": "2026-12-03T14:51:44.219Z",
           "core": "0.297.1",
-          "rule": "ac4a0b1056ab0e954ac50eb04b1115198dad59358fba63ba5e2266c0d00d7232",
+          "rule": "6817db0fcca502b4d0a182715c1bfdd2242f8abd4972c49a16ef6fe7e2496459",
           "emits": "4661c635dad385d327475ac6b998dc26d331e12fe04d27f9f488659aaa4cac0b",
           "passed": [
             "schema",
@@ -18225,7 +18167,7 @@
       "why": "Save when ending a turn near it, push away, bonus action to move it; data has ongoing save but no trigger or push.",
       "rule": {
         "handledIn": "table",
-        "adds": "A creature that ends its turn next to the whirlwind is made to save again each turn.",
+        "adds": "The 15-foot square laid by the cast lasts; a creature finishing its turn in it rolls the item's Ongoing Save activity (Strength, bludgeoning, half on success).",
         "entry": {
           "triggers": [
             {
@@ -18245,51 +18187,14 @@
         "uncovered": [
           {
             "origin": "plutonium",
-            "because": "its one save activity lays no area for a turn-end replay to use"
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
           }
         ],
-        "assert": [
-          {
-            "given": {
-              "moment": "turnEnd"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "roll": "savedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0.5
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "move": {
-                "mode": "push",
-                "distance": 10
-              }
-            },
-            "because": "no-key"
-          },
-          {
-            "unexpressed": "use-time-choice",
-            "count": 1
-          },
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-dust-devil",
+          "at": "2026-12-03T14:51:29.090Z",
+          "leavesNote": "The 10 ft push away from the whirlwind on a failed save, moving it 30 ft as a bonus action, and the debris cloud that blocks sight are left to the GM; centre the square on the whirlwind's cell."
+        }
       },
       "state": "gated"
     },
@@ -19548,17 +19453,10 @@
           "keys": [],
           "similar": []
         },
-        "drafted": {
-          "by": "drafter-p1a-01",
-          "at": "2026-12-03T10:41:22.496Z",
-          "core": "0.297.1",
-          "rule": "da780fb0eebaabbec6d9291e131504e3a6f0ced7207f4a8413e41583e4aec941",
-          "redrafted": true
-        },
         "gates": {
-          "at": "2026-12-03T10:41:29.887Z",
+          "at": "2026-12-03T14:51:44.221Z",
           "core": "0.297.1",
-          "rule": "da780fb0eebaabbec6d9291e131504e3a6f0ced7207f4a8413e41583e4aec941",
+          "rule": "1131411c154efbfbc4076ee8469459e1e871693ec4c38e646ea2785901b9a722",
           "emits": "805ed6fabaf32881ab64ff6a498dbee5facfe16cf352d2b221c096ead03b1493",
           "passed": [
             "schema",
@@ -19569,15 +19467,22 @@
             "unique"
           ],
           "items": {
-            "ddb-importer": "215dd51ac709f5acf10581ae2b91704613a8509357dddb2f4780f450ed1f77a1",
-            "plutonium": "bbef714bf102b52b23deceb9fa764a32b1f12a99beacb834875f428023aef447"
+            "ddb-importer": "215dd51ac709f5acf10581ae2b91704613a8509357dddb2f4780f450ed1f77a1"
           }
+        },
+        "played": {
+          "at": "2026-12-03T15:00:09.546Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-infestation",
+          "client": "gm",
+          "rule": "1131411c154efbfbc4076ee8469459e1e871693ec4c38e646ea2785901b9a722"
         }
       },
       "why": "Failed save causes poison damage and a random 5 foot move without opportunity attacks; forced movement not in data.",
       "rule": {
         "handledIn": "table",
-        "adds": "A failed save moves the target 5 feet in a randomly rolled direction without provoking.",
+        "adds": "On a failed save the engine rolls a visible 1d4 over the four cardinal directions and shifts the target one square that way, with no opportunity attack, unless blocked or too slow.",
         "entry": {
           "triggers": [
             {
@@ -19586,38 +19491,37 @@
                 {
                   "type": "move",
                   "mode": "random",
+                  "directions": [
+                    "n",
+                    "s",
+                    "e",
+                    "w"
+                  ],
                   "distance": 5,
-                  "units": "ft"
+                  "units": "ft",
+                  "ifBlocked": "stay",
+                  "minSpeed": 5
                 }
               ]
             }
           ]
         },
         "origins": [
-          "ddb-importer",
-          "plutonium"
+          "ddb-importer"
         ],
-        "assert": [
+        "uncovered": [
           {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "move": {
-                "mode": "random",
-                "distance": 5
-              }
-            }
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
           }
         ],
-        "leaves": [
-          {
-            "unexpressed": "target-state",
-            "count": 1
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-infestation",
+          "at": "2026-12-03T14:51:30.115Z",
+          "leavesNote": "Whether a target that has speed but cannot move for another reason (incapacitated, grappled, held) should stay put is left to the GM."
+        }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:investiture-of-flame",
@@ -19675,19 +19579,11 @@
           "keys": [],
           "similar": []
         },
-        "drafted": {
-          "by": "drafter-p1-01",
-          "at": "2026-12-03T10:24:06.862Z",
-          "core": "0.297.1",
-          "rule": "065a5eea751f344debaf809dc97fb5b17ff0c43f35448b68121e982d1ff8b573",
-          "person": true,
-          "because": "light"
-        },
         "gates": {
-          "at": "2026-12-03T10:25:43.161Z",
+          "at": "2026-12-03T14:51:44.221Z",
           "core": "0.297.1",
-          "rule": "065a5eea751f344debaf809dc97fb5b17ff0c43f35448b68121e982d1ff8b573",
-          "emits": "df24893aba613119367256c4b9a7d53e604618a70eb1f11ecb4fa236b3e6ff2c",
+          "rule": "e235885335abb693ccc9362743682afa1a791e0348b98c34c2d56e364529b439",
+          "emits": "df50256589d270bed42c3385a2477c4d63c9fa98ce2f87780af565b4fd9c70e4",
           "passed": [
             "schema",
             "validator",
@@ -19699,15 +19595,39 @@
           "items": {
             "ddb-importer": "a163ad71e2148928374d9878495a0b6888647b429280f852923ca7ba9de0f019"
           }
+        },
+        "played": {
+          "at": "2026-12-03T15:02:16.769Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-investiture-of-flame",
+          "client": "gm",
+          "rule": "e235885335abb693ccc9362743682afa1a791e0348b98c34c2d56e364529b439"
         }
       },
       "why": "Immunity and resistance, aura damage when others come near, plus a line attack action; aura needs a rule.",
       "rule": {
         "handledIn": "table",
-        "adds": "The caster glows, bright to 30 feet and dim to 60, while the spell lasts.",
+        "adds": "The 5-foot ring laid by the cast stays and burns a creature with the aura damage activity when it comes in or ends its turn there, and the caster glows 30/60 feet.",
         "entry": {
+          "triggers": [
+            {
+              "on": [
+                "enter",
+                "turnEnd"
+              ],
+              "do": [
+                {
+                  "type": "replay",
+                  "activity": "addAuraDamage1II"
+                }
+              ]
+            }
+          ],
+          "quietPose": true,
           "light": {
-            "on": "effect",
+            "on": "caster",
+            "activity": "utilityInvOfFlaI",
             "bright": 30,
             "dim": 60,
             "units": "ft"
@@ -19719,39 +19639,16 @@
         "uncovered": [
           {
             "origin": "plutonium",
-            "because": "no effect on the caster to carry the light"
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
           }
         ],
-        "assert": [
-          {
-            "given": {},
-            "expect": {
-              "sheds": "light"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "given": {
-              "moment": "enter"
-            },
-            "expect": {
-              "subjected": "activity"
-            },
-            "because": "no-key"
-          },
-          {
-            "given": {
-              "moment": "turnEnd"
-            },
-            "expect": {
-              "subjected": "activity"
-            },
-            "because": "no-key"
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-investiture-of-flame",
+          "at": "2026-12-03T14:51:31.112Z",
+          "leavesNote": "Putting the caster's own immunity effect on the caster stays manual (the ring hits nobody at the cast); the engine also fires the aura when the caster walks up to a creature."
+        }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:investiture-of-ice",
@@ -19809,17 +19706,10 @@
           "keys": [],
           "similar": []
         },
-        "drafted": {
-          "by": "drafter-p1a-01",
-          "at": "2026-12-03T10:41:22.496Z",
-          "core": "0.297.1",
-          "rule": "c48a62721244e0dee663aff221b853c2800a3537e612b0fee2d5f6d1e82fa7ed",
-          "redrafted": true
-        },
         "gates": {
-          "at": "2026-12-03T10:41:29.888Z",
+          "at": "2026-12-03T14:51:44.222Z",
           "core": "0.297.1",
-          "rule": "c48a62721244e0dee663aff221b853c2800a3537e612b0fee2d5f6d1e82fa7ed",
+          "rule": "4b8804d432cd18b35319362f64b82bd6188ca4fc124d7e09a2b1a2299b5f0f37",
           "emits": "2e69ec4ceed5a1d747a627d30fc1b56af4bcc44b8df39a77a9a41d9890fd1616",
           "passed": [
             "schema",
@@ -19837,7 +19727,7 @@
       "why": "Immunity and resistance, icy difficult terrain around the caster, cone with halved speed on a failed save; effects need rules.",
       "rule": {
         "handledIn": "table",
-        "adds": "The slow from a failed save on the freezing cone ends when the caster's next turn begins.",
+        "adds": "The speed reduction left by a failed save against the cold cone is removed when the caster's following turn begins.",
         "entry": {
           "effectEnds": {
             "WKqg3E2XlS5cOF63": "casterTurnStart"
@@ -19849,35 +19739,14 @@
         "uncovered": [
           {
             "origin": "plutonium",
-            "because": "its item carries no effects: no slow, immunity or resistance to bind"
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
           }
         ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "ends": "casterTurnStart"
-            }
-          },
-          {
-            "given": {
-              "roll": "savedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0.5
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 2
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-investiture-of-ice",
+          "at": "2026-12-03T14:51:32.102Z",
+          "leavesNote": "The moving icy ground around the caster (hindering everyone but the caster) and the caster's free passage over ice or snow terrain are left to the table."
+        }
       },
       "state": "gated"
     },
@@ -20232,19 +20101,11 @@
           "keys": [],
           "similar": []
         },
-        "drafted": {
-          "by": "drafter-p1-02",
-          "at": "2026-12-03T10:24:08.550Z",
-          "core": "0.297.1",
-          "rule": "d6fcf6f84090c7a645ca36e7761bfd4b0e6db4c165e1ff86358d4e97de9cc849",
-          "person": true,
-          "because": "selfZone"
-        },
         "gates": {
-          "at": "2026-12-03T10:25:43.162Z",
+          "at": "2026-12-03T14:51:44.222Z",
           "core": "0.297.1",
-          "rule": "d6fcf6f84090c7a645ca36e7761bfd4b0e6db4c165e1ff86358d4e97de9cc849",
-          "emits": "0d9d21fc7e95f8ffcafc97aaf3eb3a8d285687ee9cf540df21d6645713065852",
+          "rule": "d12e4d674fb82ef3a5d269e01d96494262d1548686bbfbf3da45dc0d4b0e4c0a",
+          "emits": "f657913e6535ecb5758be21e44c29cb5f4dad84d7bc23acc7c5064f6778c54d5",
           "passed": [
             "schema",
             "validator",
@@ -20261,7 +20122,7 @@
       "why": "Save at the start of a turn in the sphere, darkvision blocked and darkness rules; data has ongoing save but no trigger.",
       "rule": {
         "handledIn": "table",
-        "adds": "Each creature starting its turn in the dark sphere repeats the psychic save.",
+        "adds": "The placed sphere fills with magical darkness that darkvision cannot pierce, and any creature beginning its turn inside rolls the item's Ongoing Save activity.",
         "entry": {
           "triggers": [
             {
@@ -20274,12 +20135,9 @@
               ]
             }
           ],
-          "selfZone": {
-            "utilityMaddeDark": {
-              "type": "sphere",
-              "size": 60,
-              "units": "ft"
-            }
+          "light": {
+            "on": "area",
+            "darkness": true
           }
         },
         "origins": [
@@ -20288,35 +20146,14 @@
         "uncovered": [
           {
             "origin": "plutonium",
-            "because": "triggers names one origin; this item keeps no separate turn save and no template"
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
           }
         ],
-        "assert": [
-          {
-            "given": {
-              "moment": "turnStart"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "roll": "savedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0.5
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 2
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-maddening-darkness",
+          "at": "2026-12-03T14:51:33.067Z",
+          "leavesNote": "Darkness bending around corners (the engine's dark source honours walls), keeping lesser spell light from brightening the sphere, and the sound flavour stay with the GM."
+        }
       },
       "state": "gated"
     },
@@ -20372,19 +20209,11 @@
           "keys": [],
           "similar": []
         },
-        "drafted": {
-          "by": "drafter-p1-02",
-          "at": "2026-12-03T10:24:08.550Z",
-          "core": "0.297.1",
-          "rule": "3de394cd262ae5793e8461e7f55ad0807032a169b937222947faf006f5380794",
-          "person": true,
-          "because": "difficultTerrain"
-        },
         "gates": {
-          "at": "2026-12-03T10:25:43.163Z",
+          "at": "2026-12-03T14:51:44.223Z",
           "core": "0.297.1",
-          "rule": "3de394cd262ae5793e8461e7f55ad0807032a169b937222947faf006f5380794",
-          "emits": "12b0a4b4778a3de45d34fb75e93486a4d62b7e6d6bd09f0fb75fd71cf6d7b2d3",
+          "rule": "1e906e928c740d3177ce668959d077b1595b79fa2c560941238d79f49ce80654",
+          "emits": "0cb80ecc7bb39ed3ec16f28cb813731383418136349c74d9263930d050d62032",
           "passed": [
             "schema",
             "validator",
@@ -20401,7 +20230,7 @@
       "why": "Save at the start of the turn in the area with damage and pull toward the center, difficult terrain; forced movement missing.",
       "rule": {
         "handledIn": "table",
-        "adds": "A creature starting its turn in the whirl saves again; a success takes nothing; the area is hard going.",
+        "adds": "The whirlpool zone lasts and replays the Strength save on each creature beginning its turn inside; a success takes no harm, and the zone slows movement.",
         "entry": {
           "triggers": [
             {
@@ -20414,12 +20243,11 @@
               ]
             }
           ],
+          "quietPose": true,
           "saveDamage": {
             "addOngoinSave1II": "none"
           },
-          "difficultTerrain": {
-            "cost": 2
-          }
+          "difficultTerrain": {}
         },
         "origins": [
           "ddb-importer"
@@ -20427,43 +20255,14 @@
         "uncovered": [
           {
             "origin": "plutonium",
-            "because": "triggers names one origin; this item has no template to lay the area"
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
           }
         ],
-        "assert": [
-          {
-            "given": {
-              "moment": "turnStart"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "roll": "savedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "move": {
-                "mode": "pull",
-                "distance": 10
-              }
-            },
-            "because": "no-key"
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-maelstrom",
+          "at": "2026-12-03T14:51:34.022Z",
+          "leavesNote": "The 10 ft pull toward the middle on a failure stays manual (the engine pulls to an area only from the activity that laid it), as do the ground or water placement and the 5 ft depth."
+        }
       },
       "state": "gated"
     },
@@ -20635,16 +20434,10 @@
           "keys": [],
           "similar": []
         },
-        "drafted": {
-          "by": "drafter-p1-02",
-          "at": "2026-12-03T10:24:08.550Z",
-          "core": "0.297.1",
-          "rule": "de208a306e9a86eef668f152a8a62caa1bfaaf804bc50d5f687bb421fa4c0244"
-        },
         "gates": {
-          "at": "2026-12-03T10:25:43.163Z",
+          "at": "2026-12-03T14:51:44.223Z",
           "core": "0.297.1",
-          "rule": "de208a306e9a86eef668f152a8a62caa1bfaaf804bc50d5f687bb421fa4c0244",
+          "rule": "59bae00e7e91ad9ef5914b5facb46411424e21d7441cd080cab1392c5a65ab3e",
           "emits": "7e4697514bd6e8193cbfdd443555e13f9f2d115f31b6adcca7ec6d619b04d113",
           "passed": [
             "schema",
@@ -20655,54 +20448,31 @@
             "unique"
           ],
           "items": {
-            "plutonium": "db93734d9ef3ba2c25751b50ef633f40d5aec3f8f05b6511fcd42899f0d2f273"
+            "ddb-importer": "5dd01e327b33393d1f40e2a1ccaf9288ea1d932db4bb6f5c3b6bbde5f7bcaec0"
           }
         }
       },
       "why": "Restraint on a failed save, crush action with a save, escape check against the spell DC, and move; data lacks them.",
       "rule": {
         "handledIn": "table",
-        "adds": "A failed save against the hand leaves the target restrained.",
+        "adds": "While the caster still concentrates on it, using the spell again is the hand's squeeze: no new slot, no new concentration, and a saved squeeze does not end the spell.",
         "entry": {
-          "triggers": [
-            {
-              "on": "failedSave",
-              "do": [
-                {
-                  "type": "status",
-                  "status": "restrained"
-                }
-              ]
-            }
-          ]
+          "recast": true
         },
         "origins": [
-          "plutonium"
+          "ddb-importer"
         ],
         "uncovered": [
           {
-            "origin": "ddb-importer",
-            "because": "its single save mixes grasp and crush damage; triggers names one origin"
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
           }
         ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "restrained"
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 2
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-maximilians-earthen-grasp",
+          "at": "2026-12-03T14:51:34.997Z",
+          "leavesNote": "The first grab still deals half damage on a save and the item rolls two 2d6 parts; moving the hand or grabbing another creature does not free the first one."
+        }
       },
       "state": "gated"
     },
@@ -21730,19 +21500,11 @@
           "keys": [],
           "similar": []
         },
-        "drafted": {
-          "by": "drafter-p1-02",
-          "at": "2026-12-03T10:24:08.550Z",
-          "core": "0.297.1",
-          "rule": "28e64d88f4dacc1e3fdf87d01d405b1cfb9d73d23aa5f7f802e4a38f3ee0ebe0",
-          "person": true,
-          "because": "light"
-        },
         "gates": {
-          "at": "2026-12-03T10:25:43.165Z",
+          "at": "2026-12-03T14:51:44.225Z",
           "core": "0.297.1",
-          "rule": "28e64d88f4dacc1e3fdf87d01d405b1cfb9d73d23aa5f7f802e4a38f3ee0ebe0",
-          "emits": "7cdb5366d95c50e6338df14334b2e5247a76f71d992fbd65379c7a29617f373d",
+          "rule": "b1400734e4d5c5fd36b787e68af09ab0a2b83c29eacecfa58d06692a07707d70",
+          "emits": "2f2239834e82d9a9e0fa922049d38d9b2c1a45ee826c51d4cb14ed4ac7db81d1",
           "passed": [
             "schema",
             "validator",
@@ -21759,8 +21521,15 @@
       "why": "Save on entering the area first time or starting a turn, exhaustion level and light preventing invisibility; trigger missing.",
       "rule": {
         "handledIn": "table",
-        "adds": "Creatures entering or starting a turn in the glow save again; a success takes nothing; the afflicted glow.",
+        "adds": "The cast lays a lasting sphere that reruns the ongoing Con save on entry and at turn start; a success deals nothing; a creature that fails glows 5 ft and cannot stay invisible.",
         "entry": {
+          "selfZone": {
+            "utilitySickeRadi": {
+              "type": "sphere",
+              "size": 30,
+              "units": "ft"
+            }
+          },
           "triggers": [
             {
               "on": [
@@ -21778,18 +21547,12 @@
           "saveDamage": {
             "addOngoinSave1II": "none"
           },
-          "selfZone": {
-            "utilitySickeRadi": {
-              "type": "sphere",
-              "size": 30,
-              "units": "ft"
-            }
-          },
           "light": {
             "on": "effect",
             "dim": 5,
             "units": "ft"
-          }
+          },
+          "revealsInvisible": true
         },
         "origins": [
           "ddb-importer"
@@ -21797,53 +21560,14 @@
         "uncovered": [
           {
             "origin": "plutonium",
-            "because": "triggers names one origin; this item has no effect to glow and no template"
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
           }
         ],
-        "assert": [
-          {
-            "given": {
-              "moment": "enter"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "moment": "turnStart"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "roll": "savedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0
-              }
-            }
-          },
-          {
-            "given": {},
-            "expect": {
-              "sheds": "light"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 2
-          },
-          {
-            "unexpressed": "ongoing-effect",
-            "count": 1
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-sickening-radiance",
+          "at": "2026-12-03T14:51:36.016Z",
+          "leavesNote": "The zone's own 30 ft greenish light, stacking a new exhaustion level on each failure (the item effect is one status), and clearing those levels when the spell ends stay with the GM."
+        }
       },
       "state": "gated"
     },
@@ -22274,19 +21998,11 @@
           "keys": [],
           "similar": []
         },
-        "drafted": {
-          "by": "drafter-p1-02",
-          "at": "2026-12-03T10:24:08.550Z",
-          "core": "0.297.1",
-          "rule": "3476aef21fe12648fe8de4d5ecb90f23ccfe645061e47f63648cf78ac8aa8479",
-          "person": true,
-          "because": "difficultTerrain"
-        },
         "gates": {
-          "at": "2026-12-03T10:25:43.165Z",
+          "at": "2026-12-03T14:51:44.225Z",
           "core": "0.297.1",
-          "rule": "3476aef21fe12648fe8de4d5ecb90f23ccfe645061e47f63648cf78ac8aa8479",
-          "emits": "02e15f869917d029e215b939c4130678b3153e5e34a57830974779ca5f5801c7",
+          "rule": "fcca9338cc7a7bc18a5a9c9ea48a8966b37fb271f7b69d923b1d75ae781dacd9",
+          "emits": "79644bd0be23767022c645b4b7b28ae2ca129c600795a5a486f6b073b502ff77",
           "passed": [
             "schema",
             "validator",
@@ -22298,13 +22014,28 @@
           "items": {
             "ddb-importer": "5df11e445d03def3550ab2a0b4d3bd252ff80941375fb537fb3f649fafac1a22"
           }
+        },
+        "played": {
+          "at": "2026-12-03T15:12:56.742Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-storm-sphere",
+          "client": "gm",
+          "rule": "fcca9338cc7a7bc18a5a9c9ea48a8966b37fb271f7b69d923b1d75ae781dacd9"
         }
       },
       "why": "Save on ending a turn in the sphere, bonus action lightning with advantage if the target is inside it; conditions not in data.",
       "rule": {
         "handledIn": "table",
-        "adds": "A creature ending its turn in the sphere saves again; a success takes nothing; the sphere is hard going.",
+        "adds": "The cast lays a 20 ft sphere zone that is difficult terrain; a creature finishing its turn inside rolls the Ongoing Save activity; a passed save there or at the cast deals no damage.",
         "entry": {
+          "selfZone": {
+            "saveStormSphereI": {
+              "type": "sphere",
+              "size": 20,
+              "units": "ft"
+            }
+          },
           "triggers": [
             {
               "on": "turnEnd",
@@ -22320,16 +22051,7 @@
             "saveStormSphereI": "none",
             "ddbStormSpZoneS1": "none"
           },
-          "selfZone": {
-            "saveStormSphereI": {
-              "type": "sphere",
-              "size": 20,
-              "units": "ft"
-            }
-          },
-          "difficultTerrain": {
-            "cost": 2
-          }
+          "difficultTerrain": {}
         },
         "origins": [
           "ddb-importer"
@@ -22337,48 +22059,16 @@
         "uncovered": [
           {
             "origin": "plutonium",
-            "because": "triggers names one origin; this item has a single save and no template"
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
           }
         ],
-        "assert": [
-          {
-            "given": {
-              "moment": "turnEnd"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "roll": "savedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "given": {},
-            "expect": {
-              "roll": {
-                "mode": "advantage",
-                "on": "attack",
-                "for": "self"
-              }
-            },
-            "because": "target-state"
-          },
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-storm-sphere",
+          "at": "2026-12-03T14:51:37.007Z",
+          "leavesNote": "Advantage on the lightning bolt against a creature inside the zone, measuring the bolt's 60 ft from the zone's centre, and the listening penalty near the sphere stay with the GM."
+        }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:summon-greater-demon",
@@ -23219,6 +22909,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-03T14:44:22.577Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-wall-of-sand",
+          "client": "gm",
+          "rule": "110ddd9f59fbbe6e70084613b9d65656ef66ff48d01377398c3f6282384d85a0"
+        },
         "gates": {
           "at": "2026-12-03T14:36:59.650Z",
           "core": "0.297.1",
@@ -23235,14 +22933,6 @@
           "items": {
             "ddb-importer": "43ea4862527e55f5286abb2dff14e4410ae51522deff2c5e7557c505286ff502"
           }
-        },
-        "played": {
-          "at": "2026-12-03T14:44:22.577Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xge/xge-spell-wall-of-sand",
-          "client": "gm",
-          "rule": "110ddd9f59fbbe6e70084613b9d65656ef66ff48d01377398c3f6282384d85a0"
         }
       },
       "why": "Blinded while in the wall and extra movement cost for crossing it; effect exists but no area trigger or cost.",
@@ -23533,19 +23223,11 @@
           "keys": [],
           "similar": []
         },
-        "drafted": {
-          "by": "drafter-p1-02",
-          "at": "2026-12-03T10:24:08.550Z",
-          "core": "0.297.1",
-          "rule": "8c086a616ae48e2d0071a3420f9884dfdff239b9346876f0962ad0c529ae7489",
-          "person": true,
-          "because": "selfZone"
-        },
         "gates": {
-          "at": "2026-12-03T10:25:43.166Z",
+          "at": "2026-12-03T14:51:44.227Z",
           "core": "0.297.1",
-          "rule": "8c086a616ae48e2d0071a3420f9884dfdff239b9346876f0962ad0c529ae7489",
-          "emits": "8e6bfbcb944d50dd40c110b8b800256f7c74978cb70b98053cf4d14b023dea9b",
+          "rule": "3169ac760712bffa815b115e520dc8b9e7fe6a413c6e9ddd479a57a546d65a51",
+          "emits": "360be773938b14ca14b985152c16261f7d52f5e207798ffb478e461dfdbf56e7",
           "passed": [
             "schema",
             "validator",
@@ -23555,80 +23237,55 @@
             "unique"
           ],
           "items": {
-            "plutonium": "cffb9aef2542bbbe3dea107ad275fdcebe9386a6719762a756e9da132b78633c"
+            "ddb-importer": "4b8ffbafd6c65a010c4f49564c4f90fc1691672dfc20b188d8cac970d811d03d"
           }
         }
       },
       "why": "Save on entering or being entered by the whirlwind, restraint on a failed Strength save, movement and escape check; trigger missing.",
       "rule": {
         "handledIn": "table",
-        "adds": "A creature the whirlwind reaches, or that enters it, makes the Dexterity save again.",
+        "adds": "The cast lays a 10 ft radius zone; walking in or being swept over replays the Ongoing Save; recasting moves it 30 ft; only Large or smaller foes get held.",
         "entry": {
+          "selfZone": {
+            "saveWhirlwindIII": {
+              "type": "circle",
+              "size": 10,
+              "units": "ft"
+            }
+          },
           "triggers": [
             {
               "on": "enter",
               "do": [
                 {
-                  "type": "replay"
+                  "type": "replay",
+                  "activity": "ddbWhirlwZoneSa1"
                 }
               ]
             }
           ],
-          "selfZone": {
-            "dnd5eactivity001": {
-              "type": "circle",
-              "size": 10,
-              "units": "ft"
-            }
+          "movable": {
+            "distance": 30,
+            "units": "ft"
+          },
+          "effectsIf": {
+            "target.sizeAtMost": "lg"
           }
         },
         "origins": [
-          "plutonium"
+          "ddb-importer"
         ],
         "uncovered": [
           {
-            "origin": "ddb-importer",
-            "because": "its restraint rides the damage save, skipping the second save and size limit"
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
           }
         ],
-        "assert": [
-          {
-            "given": {
-              "moment": "enter"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "roll": "savedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0.5
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "given": {
-              "roll": "failedSave",
-              "targetSizeAtMost": "lg"
-            },
-            "expect": {
-              "condition": {
-                "applied": "restrained"
-              }
-            },
-            "because": "no-key"
-          },
-          {
-            "unexpressed": "no-key",
-            "count": 3
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-whirlwind",
+          "at": "2026-12-03T14:51:38.021Z",
+          "leavesNote": "The extra Strength save before the hold, the 30 ft height, lifting 5 ft each turn, carrying held foes, the fall, the escape check and the 3d6x10 ft throw, and sucked-up objects stay with the GM."
+        }
       },
       "state": "gated"
     },
