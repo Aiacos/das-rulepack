@@ -10,7 +10,8 @@ import { readEntries } from "./dataset.mjs";
 import { readMonsters } from "./monsters.mjs";
 import { readModuleEntries, readModuleMonsters } from "./module-dataset.mjs";
 import {
-  actorSummaries, docIndex, dumpsFor, findDocument, grantIndex, isActorDoc, isActorFile, itemSummary, officialFilesFor, readDump,
+  actorSummaries, docIndex, dumpsFor, findDocument, grantIndex, isActorDoc, isActorFile, itemSummary, officialFilesFor,
+  plutoniumFilesFor, readDump,
   reprintIndex
 } from "./dumps.mjs";
 import { inventory, INVENTORY_KINDS } from "./inventory.mjs";
@@ -107,6 +108,7 @@ function loadDumps(dir, book, { actors = false, reprints = false } = {}) {
   return {
     official: read("official", official),
     "ddb-importer": read("ddb-importer", dumpsFor(dir, "ddb-importer")),
+    plutonium: read("plutonium", plutoniumFilesFor(dir, book)),
     ...(actors ? {
       actors: official.filter(isActorFile).flatMap((f) => actorSummaries(readDump(join(dir, f)), "official")),
       ddbActors: ddbActors(), ddbBooks: JSON.parse(readFileSync(join(ROOT, "docs", "ddb-books.json"), "utf8"))
@@ -205,7 +207,7 @@ function inventoryCommand(args) {
 // that id whose data fingerprint is the item's `data.sha256` (the one inventory matched). No such document: it is absent.
 // A monster feature's document is the item embedded in an actor, its id `<actor id>.<item id>`.
 export function loadDocuments(dumpsDir, records) {
-  const wanted = { official: new Map(), "ddb-importer": new Map() };
+  const wanted = { official: new Map(), "ddb-importer": new Map(), plutonium: new Map() };
   for (const r of records) {
     for (const i of r.items ?? []) {
       const data = i.data?.sha256;
@@ -638,7 +640,8 @@ function structuresOf(batch, records, dumpsDir, { rulable = false, reach = false
     const id = `${book}/${origin}/${kind === "monster"}`;
     if (!indexes.has(id)) {
       const files = origin === "official" ? officialFilesFor(dumpsDir, packages, book)
-        : origin === "ddb-importer" ? dumpsFor(dumpsDir, "ddb-importer") : [];
+        : origin === "ddb-importer" ? dumpsFor(dumpsDir, "ddb-importer")
+          : origin === "plutonium" ? plutoniumFilesFor(dumpsDir, book) : [];
       // The actors of DDB Importer sit in `ddb.` dumps that are not named after actors: docIndex finds them by their content.
       const wanted = (f) => origin === "ddb-importer" || isActorFile(f) === (kind === "monster");
       indexes.set(id, docIndex(dumpsDir, files.filter(wanted)));
@@ -774,8 +777,12 @@ async function batchCommand([stage, book, ...rest]) {
       .flatMap((f) => actorSummaries(readDump(join(dumpsDir, f)), "official"));
     // A package whose dumps are missing, or that yields no actor while there are monster features to cut, would make every
     // feature look unshared: refuse before anything is written.
+    // A book that no package maps to has no official item at all: its entries are drafted on the items of the other origins.
     const files = officialFilesFor(dumpsDir, packages, found.book);
-    if (!files.length) throw new UsageError(`${found.book}: no dump file of its package in ${dumpsDir} (RULEPACK_DUMPS)`);
+    const packaged = packages.some((p) => p.book && p.book.toUpperCase() === found.book.toUpperCase());
+    if (packaged && !files.length) {
+      throw new UsageError(`${found.book}: no dump file of its package in ${dumpsDir} (RULEPACK_DUMPS)`);
+    }
     const monsters = found.records
       .some((r) => r.verdict === "entry" && r.kind === "monster" && (!opts.kind || opts.kind === "monster"));
     if (monsters && !actors.length) {

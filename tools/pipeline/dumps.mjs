@@ -2,7 +2,7 @@
 import { createHash } from "node:crypto";
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
-import { canonical } from "./registry.mjs";
+import { canonical, slug } from "./registry.mjs";
 import { KIND_TABLE } from "./kinds.mjs";
 
 const sha256 = (s) => createHash("sha256").update(s).digest("hex");
@@ -79,13 +79,28 @@ const isKnown = (doc) => doc !== null && typeof doc === "object" && KNOWN_DOC_TY
 /** The data fingerprint of a document, as inventory records it on a matched item (`data.sha256`). */
 export const dataFingerprint = (doc) => sha256(canonical({ system: doc?.system ?? {}, effects: doc?.effects ?? [] }));
 
+// A Plutonium document (a dump written by a data-only import, see "The Plutonium origin" in docs/PIPELINE.md) says who grants a
+// class or subclass feature in `flags.rulepack`, copied from the dataset entry: it has no class document to grant it.
+function plutoniumGrant(doc) {
+  const meta = doc.flags?.rulepack;
+  if (!meta || typeof meta.className !== "string" || !meta.className) return null;
+  return [{
+    class: meta.className, ...(meta.subclassShortName ? { subclass: [meta.subclassShortName] } : {}),
+    ...(Number.isInteger(meta.level) ? { level: meta.level } : {})
+  }];
+}
+
 export function itemSummary(doc, origin, grants) {
   const system = doc.system ?? {};
-  const effects = doc.effects ?? [];
+  // An effect no activity applies has no id before the item is created (Plutonium, data-only): it cannot be cited, and is
+  // left out of the summary; `data.sha256` still covers it.
+  const effects = (doc.effects ?? []).filter((e) => typeof e?._id === "string" && e._id);
   const summary = {
     origin,
     docId: doc._id,
-    identifier: system.identifier ?? null,
+    // Plutonium stores no identifier on most items: dnd5e writes one from the name when the item is created on a sheet
+    // (documents/item.mjs `_preCreate`), and that is the one the engine then reads.
+    identifier: system.identifier || (origin === "plutonium" ? slug(doc.name) : null),
     name: doc.name,
     type: doc.type,
     rules: system.source?.rules,
@@ -104,18 +119,21 @@ export function itemSummary(doc, origin, grants) {
   }
   if (typeof system.requirements === "string" && system.requirements) summary.requirements = system.requirements;
   if (grants?.get(doc._id)) summary.grantedBy = grants.get(doc._id);
+  else if (origin === "plutonium" && plutoniumGrant(doc)) summary.grantedBy = plutoniumGrant(doc);
   summary.data = dataFingerprint(doc);
-  summary.mechanics = mechanicsFingerprint(system, effects);
+  summary.mechanics = mechanicsFingerprint(system, doc.effects ?? []);
   return summary;
 }
 
 const isOwn = (name) => name.startsWith("ddb.");
-const isForeign = (name) => name.startsWith("ddb.") || name.startsWith("dnd5e.");
+const isPlutonium = (name) => name.startsWith("plutonium.");
+const isForeign = (name) => isOwn(name) || isPlutonium(name) || name.startsWith("dnd5e.");
 
 export function dumpsFor(dumpsDir, origin) {
   const files = readdirSync(dumpsDir).filter((f) => f.endsWith(".json")).sort();
   if (origin === "official") return files.filter((f) => !isForeign(f));
   if (origin === "ddb-importer") return files.filter(isOwn);
+  if (origin === "plutonium") return files.filter(isPlutonium);
   throw new Error(`No dump files are defined for origin "${origin}"`);
 }
 
@@ -124,6 +142,13 @@ export function dumpsFor(dumpsDir, origin) {
 export function officialFilesFor(dumpsDir, packages, book) {
   const ids = packages.filter((p) => p.book && p.book.toUpperCase() === book.toUpperCase()).map((p) => p.id);
   return dumpsFor(dumpsDir, "official").filter((f) => ids.some((id) => f.startsWith(`${id}.`)));
+}
+
+// The Plutonium dump of one book: `plutonium.<book code, lower case>.json`, written per book by a data-only import. A book
+// without one has none, and its Plutonium items stay `unchecked`.
+export function plutoniumFilesFor(dumpsDir, book) {
+  const name = `plutonium.${String(book).toLowerCase()}.json`;
+  return dumpsFor(dumpsDir, "plutonium").filter((f) => f === name);
 }
 
 // A pack of actors: the pack name (the file name after the package id) contains "actors".

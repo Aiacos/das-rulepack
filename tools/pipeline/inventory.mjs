@@ -124,7 +124,10 @@ function itemsFor(entry, kind, dumps, monster) {
   const items = [];
   if (official.match !== "absent") items.push(itemOf("official", official));
   if (ddb.match !== "absent") items.push(itemOf("ddb-importer", ddb));
-  items.push({ origin: "plutonium", match: "unchecked" });
+  // Plutonium is read only for a book that has a Plutonium dump; it is compared against the official item when there is one.
+  // Without a dump, or when the dump holds nothing of that name, nothing is known about its item: `unchecked`, as before.
+  const plutonium = dumps.plutonium?.length ? matchOrigin({ ...subject, reference }, dumps.plutonium) : { match: "absent" };
+  items.push(plutonium.match !== "absent" ? itemOf("plutonium", plutonium) : { origin: "plutonium", match: "unchecked" });
   return items;
 }
 
