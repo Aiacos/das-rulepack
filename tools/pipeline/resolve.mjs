@@ -6,8 +6,9 @@ import { BY, MAX_WHY, ONE_LINE, clip } from "./triage.mjs";
 
 export class ResolveError extends Error {}
 
-// The origins whose items a person can settle: plutonium is never matched.
-export const RESOLVABLE = Object.freeze(["official", "ddb-importer"]);
+// The origins whose items a person can settle. Plutonium is matched only for a book that has a Plutonium dump, and never for a
+// monster feature (its item stays `unchecked`, see "The Plutonium origin" in docs/PIPELINE.md).
+export const RESOLVABLE = Object.freeze(["official", "ddb-importer", "plutonium"]);
 const ORIGIN_ORDER = ["official", "ddb-importer", "plutonium"];
 
 function checkWho({ because, by }) {
@@ -18,8 +19,11 @@ function checkWho({ because, by }) {
   if (typeof by !== "string" || !BY.test(by)) throw new ResolveError(`--by must match ${BY}`);
 }
 
-function checkOrigin(origin) {
+function checkOrigin(origin, record) {
   if (!RESOLVABLE.includes(origin)) throw new ResolveError(`origin must be one of ${RESOLVABLE.join(", ")}`);
+  if (origin === "plutonium" && record.kind === "monster") {
+    throw new ResolveError("a monster feature's plutonium item is never read: there is nothing to settle");
+  }
 }
 
 // What the record's derived fields become once its items changed: the identifier (unless a rule is registered under it),
@@ -46,7 +50,8 @@ function refresh(record, items, origin, before) {
  * - `docId`: the item becomes `matched` to that document of `pool` (the item summaries the origin offers), which must be one of
  *   the item's listed candidates, whatever its type (inventory listed it); with `force`, any document of the pool whose type fits
  *   the kind (a feature that names its subclass may also take the subclass document). The item keeps the `differences` of the
- *   document against the entry (`reference`: the official summary, when a ddb-importer item is compared against it).
+ *   document against the entry (`reference`: the official summary, when a ddb-importer or plutonium item is compared against
+ *   it).
  *   `reprints` (the reprint index of the dumps, for an official item of a kind other than monster) refills the reprints.
  * - `absent`: the item is removed and the origin is recorded under `resolutions`, so inventory does not add it again; an item
  *   that was matched needs `force`, and stays removed while its document keeps its data.
@@ -54,7 +59,7 @@ function refresh(record, items, origin, before) {
  */
 export function resolveItem(record, options) {
   const { origin, docId, absent = false, because, by = "maintainer", at, pool = [], force = false, reprints, reference } = options;
-  checkOrigin(origin);
+  checkOrigin(origin, record);
   checkWho({ because, by });
   if (Boolean(docId) === Boolean(absent)) throw new ResolveError("give exactly one of --doc and --absent");
   const items = structuredClone(record.items ?? []);

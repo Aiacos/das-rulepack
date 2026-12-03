@@ -1778,10 +1778,10 @@ async function resolveCommand(args) {
       const dumps = loadDumps(dumpsDir, record.book, {
         actors: record.kind === "monster", reprints: origin === "official" && record.kind !== "monster"
       });
-      // A ddb-importer document is compared against the official one the record is matched to.
+      // A ddb-importer or plutonium document is compared against the official one the record is matched to.
       const officialDocId = record.items.find((i) => i.origin === "official" && i.match === "matched")?.docId;
       const officials = record.kind === "monster" ? poolOf(dumps, "official", "monster", record.owner) : dumps.official;
-      const reference = origin === "ddb-importer" ? officials.find((c) => c.docId === officialDocId) : undefined;
+      const reference = origin !== "official" ? officials.find((c) => c.docId === officialDocId) : undefined;
       next = resolveItem(record, {
         origin, docId: flags.doc, at: new Date().toISOString(), force: flags.force,
         pool: poolOf(dumps, origin, record.kind, record.owner), reprints: dumps.reprints, reference, ...who

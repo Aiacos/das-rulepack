@@ -320,9 +320,12 @@ describe("pipeline CLI: batch draft", () => {
 
   const withCore = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/content.mjs"));
   it.skipIf(!withCore)("refuses a book whose package has no dump files, writing nothing", () => {
+    // XPHB is a book a Foundry package maps to (docs/foundry-modules.json); a book no package maps to is drafted on the items
+    // of the other origins (plutonium.test.mjs).
+    saveBook(registry, { book: "XPHB", records: [rec(1, { book: "XPHB", key: "xphb:spell:s01" })] });
     mkdirSync(join(tmp, "dumps"));
     const env = { DAS_CORE: process.env.DAS_CORE, RULEPACK_DUMPS: join(tmp, "dumps"), RULEPACK_TEXT: join(tmp, "text") };
-    const r = run(["batch", "draft", "TST", "--out", out, "--structure", structure], env);
+    const r = run(["batch", "draft", "XPHB", "--out", out, "--structure", structure], env);
     expect(r.status).toBe(2);
     expect(r.stderr).toMatch(/no dump file/);
     expect(existsSync(out)).toBe(false);

@@ -99,8 +99,8 @@ export function itemSummary(doc, origin, grants) {
     origin,
     docId: doc._id,
     // Plutonium stores no identifier on most items: dnd5e writes one from the name when the item is created on a sheet
-    // (documents/item.mjs `_preCreate`), and that is the one the engine then reads.
-    identifier: system.identifier || (origin === "plutonium" ? slug(doc.name) : null),
+    // (documents/item.mjs `_preCreate`), and that is the one the engine then reads. The other origins keep what they store.
+    identifier: origin === "plutonium" ? (system.identifier || slug(doc.name)) : (system.identifier ?? null),
     name: doc.name,
     type: doc.type,
     rules: system.source?.rules,
@@ -118,8 +118,8 @@ export function itemSummary(doc, origin, grants) {
     summary.classIdentifier = system.classIdentifier;
   }
   if (typeof system.requirements === "string" && system.requirements) summary.requirements = system.requirements;
-  if (grants?.get(doc._id)) summary.grantedBy = grants.get(doc._id);
-  else if (origin === "plutonium" && plutoniumGrant(doc)) summary.grantedBy = plutoniumGrant(doc);
+  const grantedBy = grants?.get(doc._id) ?? (origin === "plutonium" ? plutoniumGrant(doc) : null);
+  if (grantedBy) summary.grantedBy = grantedBy;
   summary.data = dataFingerprint(doc);
   summary.mechanics = mechanicsFingerprint(system, doc.effects ?? []);
   return summary;

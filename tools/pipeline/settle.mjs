@@ -50,7 +50,7 @@ export function keepSettled(existing, items, dumps, kind) {
   let stale = false;
   let next = [...items];
   const resolutions = [];
-  for (const origin of ["official", "ddb-importer"]) {
+  for (const origin of ORIGIN_ORDER) {
     const old = (existing.items ?? []).find((i) => i.origin === origin && i.match === "matched" && i.resolved);
     if (old) {
       const doc = poolOf(dumps, origin, kind, existing.owner).find((c) => c.docId === old.docId);

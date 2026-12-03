@@ -93,7 +93,9 @@ function classNameOf(dumpsDir, packageId, docs, identifier) {
   if (own !== undefined) return own;
   const memo = `${dumpsDir}|${packageId}|${identifier}`;
   if (!classNames.has(memo)) {
-    const files = readdirSync(dumpsDir).filter((f) => f.endsWith(".json") && !f.startsWith("ddb.") && !f.startsWith(`${packageId}.`));
+    // The importers' dumps (DDB Importer, Plutonium) are no package: their class documents name no package's class.
+    const files = readdirSync(dumpsDir).filter((f) => f.endsWith(".json") && !f.startsWith("ddb.") && !f.startsWith("plutonium.")
+      && !f.startsWith(`${packageId}.`));
     const others = files.flatMap((f) => {
       const list = readDump(join(dumpsDir, f));
       return Array.isArray(list) ? list.filter((d) => d?.type === "class") : [];

@@ -329,7 +329,8 @@ describe("pipeline CLI: batch review --second, ingest --review --second", () => 
   });
   afterEach(() => rmSync(tmp, { recursive: true, force: true }));
 
-  it("refuses --second on a plain review batch, a second batch without --second, and --second on other stages", () => {
+  // The review ingest reads the engine before it looks at the batch: without DAS_CORE it refuses for that reason first.
+  withCore("refuses --second on a plain review batch, a second batch without --second, and --second on other stages", () => {
     const f = write("r.json", { batch: "tst-review-001", by: "reviewer-2", results: [] });
     const plain = cli(["ingest", f, "--review", "--second", "--batch", batchFile("tst-review-001", records)]);
     expect(plain.status).toBe(2);

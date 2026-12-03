@@ -120,6 +120,13 @@ describe("readModuleEntries", () => {
     expect(features[1]).toMatchObject({ owner: "Thimbler/Path of Moths", level: 3 });
     expect(features[2]).toMatchObject({ owner: "Thimbler/Path of Moths", level: 6 });
   });
+  it("names a class from another package only, never from an importer's dump", () => {
+    // A Plutonium class document of the same identifier and another name would make the class name ambiguous.
+    writeFileSync(join(dir, "plutonium.xzz.json"), JSON.stringify([
+      { _id: id(80), name: "Thimbler Of Old", type: "class", system: { identifier: "thimbler" } }
+    ]));
+    expect(read("feature")[0]).toMatchObject({ owner: "Thimbler/Path of Moths", level: 3 });
+  });
   it("leaves the owner out of a feature whose owner cannot be named", () => {
     const orphan = read("feature").find((f) => f.name === "Orphan Knack");
     expect(orphan).not.toHaveProperty("owner");

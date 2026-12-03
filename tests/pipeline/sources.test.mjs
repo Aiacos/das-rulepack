@@ -162,12 +162,13 @@ describe("dumps", () => {
   });
   it("reads a dump file and lists dump files per origin", () => {
     const dir = tmp();
-    const names = ["dnd-players-handbook.spells.json", "ddb.items.json", "dnd5e.rules.json", "notes.txt"];
+    const names = ["dnd-players-handbook.spells.json", "ddb.items.json", "dnd5e.rules.json", "plutonium.tst.json", "notes.txt"];
     for (const f of names) writeFileSync(join(dir, f), "[]");
     writeFileSync(join(dir, "x.json"), JSON.stringify([doc]));
     expect(readDump(join(dir, "x.json"))).toHaveLength(1);
     expect(dumpsFor(dir, "official")).toEqual(["dnd-players-handbook.spells.json", "x.json"]);
     expect(dumpsFor(dir, "ddb-importer")).toEqual(["ddb.items.json"]);
-    expect(() => dumpsFor(dir, "plutonium")).toThrow(/plutonium/);
+    expect(dumpsFor(dir, "plutonium")).toEqual(["plutonium.tst.json"]);
+    expect(() => dumpsFor(dir, "elsewhere")).toThrow(/elsewhere/);
   });
 });

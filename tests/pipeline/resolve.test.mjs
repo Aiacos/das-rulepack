@@ -71,7 +71,8 @@ describe("resolveItem", () => {
     expect(() => resolveItem(record, { ...base, docId: A, because: "a\nb" })).toThrow(/one line/);
     expect(() => resolveItem(record, { ...base, docId: A, because: "x".repeat(201) })).toThrow(/at most 200/);
     expect(() => resolveItem(record, { ...base, docId: A, by: "Some Person" })).toThrow(/--by/);
-    expect(() => resolveItem(record, { ...base, origin: "plutonium", docId: A })).toThrow(/origin/);
+    expect(() => resolveItem(record, { ...base, origin: "plutonium", docId: A })).toThrow(/unchecked, not ambiguous/);
+    expect(() => resolveItem(record, { ...base, origin: "elsewhere", docId: A })).toThrow(/origin/);
     expect(() => resolveItem(record, { ...base })).toThrow(/exactly one/);
   });
   it("removes the item for --absent and records the resolution", () => {
