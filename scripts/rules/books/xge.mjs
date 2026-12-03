@@ -493,6 +493,87 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "create-bonfire",
+    "name": "Create Bonfire",
+    "page": 152,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The cast lays a one-square fire zone; a creature stepping in or finishing its turn inside rolls the item's Ongoing Save activity.",
+    "entry": {
+      "selfZone": {
+        "ddbBonfirSpellSa": {
+          "type": "cube",
+          "size": 5,
+          "units": "ft"
+        }
+      },
+      "triggers": [
+        {
+          "on": [
+            "enter",
+            "turnEnd"
+          ],
+          "do": [
+            {
+              "type": "replay",
+              "activity": "ddbBonfirZoneSa1"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "dawn",
+    "name": "Dawn",
+    "page": 153,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The cast lays a 30 ft circle whose occupants save at once; ending a turn inside replays the ongoing save; the zone shines bright light.",
+    "entry": {
+      "selfZone": {
+        "saveDawnIIIIIIII": {
+          "type": "circle",
+          "size": 30,
+          "units": "ft"
+        }
+      },
+      "triggers": [
+        {
+          "on": "turnEnd",
+          "do": [
+            {
+              "type": "replay",
+              "activity": "ddbDawnSpZoneSa1"
+            }
+          ]
+        }
+      ],
+      "light": {
+        "on": "area",
+        "bright": 30,
+        "units": "ft",
+        "color": "#fff1c4"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "gust",
     "name": "Gust",
     "page": 157,
@@ -553,5 +634,31 @@ export const RULES = book(BOOK, [
     "partial": {
       "no-key": 2
     }
+  },
+
+  {
+    "identifier": "wall-of-sand",
+    "name": "Wall of Sand",
+    "page": 170,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The sand zone carries its Blinded effect only while a creature stands in it, triples movement cost there, and raises sight-blocking walls that do not stop movement.",
+    "entry": {
+      "zoneEffects": true,
+      "difficultTerrain": {
+        "cost": 3
+      },
+      "walls": {
+        "move": false,
+        "sight": true
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
   }
 ]);

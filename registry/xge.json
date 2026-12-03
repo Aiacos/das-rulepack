@@ -17656,19 +17656,11 @@
           "keys": [],
           "similar": []
         },
-        "drafted": {
-          "by": "drafter-p1-01",
-          "at": "2026-12-03T10:24:06.862Z",
-          "core": "0.297.1",
-          "rule": "c4e89b2713a628bb2cd549e04959618d746d2ba099cb3836c7758868e6e7e1b1",
-          "person": true,
-          "because": "selfZone"
-        },
         "gates": {
-          "at": "2026-12-03T10:25:43.158Z",
+          "at": "2026-12-03T14:36:59.641Z",
           "core": "0.297.1",
-          "rule": "c4e89b2713a628bb2cd549e04959618d746d2ba099cb3836c7758868e6e7e1b1",
-          "emits": "6632bef755156630be3c212d7780bb54ccde226f0e4ce040e66a080a7f7a0e25",
+          "rule": "2e696023ee049784ea7e69373949d4f9074655275bae0c0575cf1f5f5ac6527a",
+          "emits": "345d5a1f1a50da0bb601580ca27b85213e9de9f6791782c33eb0b8147c681d61",
           "passed": [
             "schema",
             "validator",
@@ -17678,16 +17670,30 @@
             "unique"
           ],
           "items": {
-            "ddb-importer": "1c197ea37b49defcee95470a144f4e2ce76d760fd29549cbbeee67587a898788",
-            "plutonium": "ef0dba133893a270da90aa36d18403d9167fd11b86b9ae523f0bd2ea3bb2b244"
+            "ddb-importer": "1c197ea37b49defcee95470a144f4e2ce76d760fd29549cbbeee67587a898788"
           }
+        },
+        "played": {
+          "at": "2026-12-03T14:44:22.953Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-create-bonfire",
+          "client": "gm",
+          "rule": "2e696023ee049784ea7e69373949d4f9074655275bae0c0575cf1f5f5ac6527a"
         }
       },
       "why": "Save when entering the space first time in a turn or ending a turn there; data has an ongoing activity only.",
       "rule": {
         "handledIn": "table",
-        "adds": "A creature entering the bonfire or ending its turn there saves again; lays a 5-foot cube.",
+        "adds": "The cast lays a one-square fire zone; a creature stepping in or finishing its turn inside rolls the item's Ongoing Save activity.",
         "entry": {
+          "selfZone": {
+            "ddbBonfirSpellSa": {
+              "type": "cube",
+              "size": 5,
+              "units": "ft"
+            }
+          },
           "triggers": [
             {
               "on": [
@@ -17696,64 +17702,29 @@
               ],
               "do": [
                 {
-                  "type": "replay"
+                  "type": "replay",
+                  "activity": "ddbBonfirZoneSa1"
                 }
               ]
             }
-          ],
-          "selfZone": {
-            "ddbBonfirSpellSa": {
-              "type": "cube",
-              "size": 5,
-              "units": "ft"
-            },
-            "dnd5eactivity001": {
-              "type": "cube",
-              "size": 5,
-              "units": "ft"
-            }
-          }
+          ]
         },
         "origins": [
-          "ddb-importer",
-          "plutonium"
+          "ddb-importer"
         ],
-        "assert": [
+        "uncovered": [
           {
-            "given": {
-              "moment": "enter"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "moment": "turnEnd"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "roll": "savedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0
-              }
-            }
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
           }
         ],
-        "leaves": [
-          {
-            "unexpressed": "out-of-combat",
-            "count": 1
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-create-bonfire",
+          "at": "2026-12-03T14:36:51.284Z",
+          "leavesNote": "Setting loose flammable objects alight is left to the GM. The engine replays the zone at most once per creature per turn, so a second save after entering and then ending the turn there is manual."
+        }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:create-homunculus",
@@ -17975,19 +17946,11 @@
           "keys": [],
           "similar": []
         },
-        "drafted": {
-          "by": "drafter-p1-01",
-          "at": "2026-12-03T10:24:06.862Z",
-          "core": "0.297.1",
-          "rule": "ea3667121619d7afa4bcb68c44721c96bf46a5b0175681a7ad90f7f06c980cba",
-          "person": true,
-          "because": "selfZone"
-        },
         "gates": {
-          "at": "2026-12-03T10:25:43.159Z",
+          "at": "2026-12-03T14:36:59.642Z",
           "core": "0.297.1",
-          "rule": "ea3667121619d7afa4bcb68c44721c96bf46a5b0175681a7ad90f7f06c980cba",
-          "emits": "1a3dd13a83d20cf5fb3f10469109dce90b884e3ab07103dd060e6ce30a182c5e",
+          "rule": "3641af1cbd4fbcfbadad603e358127eea8ede6e1a0520b07742aaca396865345",
+          "emits": "75c2ab4dc08eeba20961a6319a18b5504d2b6f7d5f78d349af0bda8b4fd9fecf",
           "passed": [
             "schema",
             "validator",
@@ -17997,71 +17960,64 @@
             "unique"
           ],
           "items": {
-            "ddb-importer": "3d9a56642faaa0514b0d004d9fcd5f33cb9ac9f55a87f3915d6c71712177a6e1",
-            "plutonium": "863e66882fab2d7419a4e7bf2cbe7ef1c827080104791980c9ceffb31de564a3"
+            "ddb-importer": "3d9a56642faaa0514b0d004d9fcd5f33cb9ac9f55a87f3915d6c71712177a6e1"
           }
+        },
+        "played": {
+          "at": "2026-12-03T14:44:22.577Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-dawn",
+          "client": "gm",
+          "rule": "3641af1cbd4fbcfbadad603e358127eea8ede6e1a0520b07742aaca396865345"
         }
       },
       "why": "Radiant save on entering and on ending a turn in the cylinder, plus moving it as a bonus action; ongoing activity exists but no trigger.",
       "rule": {
         "handledIn": "table",
-        "adds": "A creature ending its turn in the sunlit cylinder saves again; lays a 30-foot circle.",
+        "adds": "The cast lays a 30 ft circle whose occupants save at once; ending a turn inside replays the ongoing save; the zone shines bright light.",
         "entry": {
-          "triggers": [
-            {
-              "on": "turnEnd",
-              "do": [
-                {
-                  "type": "replay"
-                }
-              ]
-            }
-          ],
           "selfZone": {
             "saveDawnIIIIIIII": {
               "type": "circle",
               "size": 30,
               "units": "ft"
-            },
-            "dnd5eactivity001": {
-              "type": "circle",
-              "size": 30,
-              "units": "ft"
             }
+          },
+          "triggers": [
+            {
+              "on": "turnEnd",
+              "do": [
+                {
+                  "type": "replay",
+                  "activity": "ddbDawnSpZoneSa1"
+                }
+              ]
+            }
+          ],
+          "light": {
+            "on": "area",
+            "bright": 30,
+            "units": "ft",
+            "color": "#fff1c4"
           }
         },
         "origins": [
-          "ddb-importer",
-          "plutonium"
+          "ddb-importer"
         ],
-        "assert": [
+        "uncovered": [
           {
-            "given": {
-              "moment": "turnEnd"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "roll": "savedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0.5
-              }
-            }
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
           }
         ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 2
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-dawn",
+          "at": "2026-12-03T14:36:52.269Z",
+          "leavesNote": "Moving the zone with a bonus action (60 ft, caster within 60 ft), the 40 ft height limit, and what sunlight does to creatures sensitive to it stay with the GM."
+        }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:dragons-breath",
@@ -23263,19 +23219,11 @@
           "keys": [],
           "similar": []
         },
-        "drafted": {
-          "by": "drafter-p1r-02",
-          "at": "2026-12-03T10:38:45.292Z",
-          "core": "0.297.1",
-          "rule": "9fd4b97bd54ccc0f9421fcf8f09dd501915807a21163edc119fd9fe8185c1e37",
-          "person": true,
-          "because": "difficultTerrain"
-        },
         "gates": {
-          "at": "2026-12-03T10:38:53.131Z",
+          "at": "2026-12-03T14:36:59.650Z",
           "core": "0.297.1",
-          "rule": "9fd4b97bd54ccc0f9421fcf8f09dd501915807a21163edc119fd9fe8185c1e37",
-          "emits": "6dee7215afdf79ca445a93f0ecaf03215cfa86f404547a60b9c99f90e37ea33b",
+          "rule": "110ddd9f59fbbe6e70084613b9d65656ef66ff48d01377398c3f6282384d85a0",
+          "emits": "0a3ffea38cb01e41d99f8c61b8086918944e9b0cac48d9764d9cb6442d6a56ee",
           "passed": [
             "schema",
             "validator",
@@ -23287,16 +23235,28 @@
           "items": {
             "ddb-importer": "43ea4862527e55f5286abb2dff14e4410ae51522deff2c5e7557c505286ff502"
           }
+        },
+        "played": {
+          "at": "2026-12-03T14:44:22.577Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-wall-of-sand",
+          "client": "gm",
+          "rule": "110ddd9f59fbbe6e70084613b9d65656ef66ff48d01377398c3f6282384d85a0"
         }
       },
       "why": "Blinded while in the wall and extra movement cost for crossing it; effect exists but no area trigger or cost.",
       "rule": {
         "handledIn": "table",
-        "adds": "Creatures inside the sand wall are blinded only while there, and moving through it costs triple.",
+        "adds": "The sand zone carries its Blinded effect only while a creature stands in it, triples movement cost there, and raises sight-blocking walls that do not stop movement.",
         "entry": {
           "zoneEffects": true,
           "difficultTerrain": {
             "cost": 3
+          },
+          "walls": {
+            "move": false,
+            "sight": true
           }
         },
         "origins": [
@@ -23305,29 +23265,16 @@
         "uncovered": [
           {
             "origin": "plutonium",
-            "because": "its activity has no wall template and the item has no blinded effect to carry"
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
           }
         ],
-        "assert": [
-          {
-            "given": {
-              "moment": "enter"
-            },
-            "expect": {
-              "condition": {
-                "applied": "blinded"
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-wall-of-sand",
+          "at": "2026-12-03T14:36:53.228Z",
+          "leavesNote": "Where and how long the wall is drawn, and what a creature standing inside it can see past the raised sight walls, stay with the table."
+        }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:wall-of-water",

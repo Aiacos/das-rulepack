@@ -517,8 +517,11 @@ Not published on Foundry.
 | Tempestuous Magic (Storm 1) | Feature | p.51 | The brief flight after using it draws no opportunity attacks. Partial: 2 expectations left to the table (no-key 1, table-ruling 1). | table, partial | Validated |
 | Arcane Deflection (War 2) | Feature | p.59 | When hit, the wizard may react to raise its AC by 2 against that attack. Not covered on ddb-importer: matched after the rule was written: the rule was not read against this origin. Partial: 2 expectations left to the table (no-key 2). | table, partial | Validated |
 | Relentless Hex | Option | p.57 | The bonus action teleports the warlock up to 30 feet to a free space it can see. Partial: 2 expectations left to the table (table-ruling 1, target-state 1). | table, partial | Validated |
+| Create Bonfire | Spell | p.152 | The cast lays a one-square fire zone; a creature stepping in or finishing its turn inside rolls the item's Ongoing Save activity. Not covered on plutonium: engineered against the DDB Importer item only (Ruling R52). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Setting loose flammable objects alight is left to the GM. The engine replays the zone at most once per creature per turn, so a second save after entering and then ending the turn there is manual. | table | Played |
+| Dawn | Spell | p.153 | The cast lays a 30 ft circle whose occupants save at once; ending a turn inside replays the ongoing save; the zone shines bright light. Not covered on plutonium: engineered against the DDB Importer item only (Ruling R52). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Moving the zone with a bonus action (60 ft, caster within 60 ft), the 40 ft height limit, and what sunlight does to creatures sensitive to it stay with the GM. | table | Played |
 | Gust | Spell | p.157 | A failed save pushes a Medium or smaller target 5 feet away from the caster. Partial: 2 expectations left to the table (out-of-combat 2). | table, partial | Validated |
 | Investiture of Stone | Spell | p.159 | A failed save against the tremor knocks the creature prone. Not covered on ddb-importer: its save already applies a prone effect. Partial: 2 expectations left to the table (no-key 2). | table, partial | Validated |
+| Wall of Sand | Spell | p.170 | The sand zone carries its Blinded effect only while a creature stands in it, triples movement cost there, and raises sight-blocking walls that do not stop movement. Not covered on plutonium: engineered against the DDB Importer item only (Ruling R52). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Where and how long the wall is drawn, and what a creature standing inside it can see past the raised sight walls, stay with the table. | table | Played |
 
 Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
 
@@ -529,8 +532,6 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Channel Divinity: Path to the Grave (Grave 2) | Feature | p.19 | Held: review disagrees |
 | Storm's Fury (Storm 14) | Feature | p.51 | Held: review disagrees |
 | Abi-Dalzim's Horrid Wilting | Spell | p.150 | Held: review disagrees |
-| Create Bonfire | Spell | p.152 | Held: review disagrees |
-| Dawn | Spell | p.153 | Held: review disagrees |
 | Dust Devil | Spell | p.154 | Held: review disagrees |
 | Infestation | Spell | p.158 | Held: review disagrees |
 | Investiture of Flame | Spell | p.159 | Held: review disagrees |
@@ -540,7 +541,6 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Maximilian's Earthen Grasp | Spell | p.161 | Held: review disagrees |
 | Sickening Radiance | Spell | p.164 | Held: review disagrees |
 | Storm Sphere | Spell | p.166 | Held: review disagrees |
-| Wall of Sand | Spell | p.170 | Held: review disagrees |
 | Whirlwind | Spell | p.171 | Held: review disagrees |
 
 ### AI · Acquisitions Incorporated (2019)
@@ -567,7 +567,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-162 rules: 98 played, 64 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 62 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 231 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 93, reviewer unsure 5, reviewer could not express it 22, the source gives no page: a person supplies it 4).
+165 rules: 101 played, 64 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 62 of them partial (part of the entry left to the table). 67 of them engineered (Ruling R43): proven by a recorded play, not by a review. 228 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 90, reviewer unsure 5, reviewer could not express it 22, the source gives no page: a person supplies it 4).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell
