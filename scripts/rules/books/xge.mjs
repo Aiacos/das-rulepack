@@ -752,6 +752,31 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "enervation",
+    "name": "Enervation",
+    "page": 155,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Every hit of the spell heals its caster by half the necrotic harm dealt, and a cast the target saves against drops the concentration.",
+    "entry": {
+      "lifesteal": {
+        "damageType": "necrotic",
+        "fraction": 0.5
+      },
+      "endsWhen": {
+        "unaffected": "failedSave"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "flame-arrows",
     "name": "Flame Arrows",
     "page": 156,
@@ -810,6 +835,63 @@ export const RULES = book(BOOK, [
     "partial": {
       "out-of-combat": 2
     }
+  },
+
+  {
+    "identifier": "healing-spirit",
+    "name": "Healing Spirit",
+    "page": 157,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "A lasting one-square zone replays the heal activity on an ally entering it or starting its turn there, once per turn; undead and constructs are not healed; the zone ends after its last heal.",
+    "entry": {
+      "selfZone": {
+        "utilityHealiSpir": {
+          "type": "cube",
+          "size": 5,
+          "units": "ft"
+        }
+      },
+      "zoneAffects": "ally",
+      "zoneCharges": "max(2, 1 + @mod)",
+      "targets": {
+        "types": [
+          "aberration",
+          "beast",
+          "celestial",
+          "dragon",
+          "elemental",
+          "fey",
+          "fiend",
+          "giant",
+          "humanoid",
+          "monstrosity",
+          "ooze",
+          "plant"
+        ]
+      },
+      "triggers": [
+        {
+          "on": [
+            "enter",
+            "turnStart"
+          ],
+          "do": [
+            {
+              "type": "replay",
+              "activity": "addOngoinHeal1II"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
   },
 
   {
@@ -982,6 +1064,27 @@ export const RULES = book(BOOK, [
         "bright": 30,
         "dim": 60,
         "units": "ft"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "investiture-of-ice",
+    "name": "Investiture of Ice",
+    "page": 159,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The speed reduction left by a failed save against the cold cone is removed when the caster's following turn begins.",
+    "entry": {
+      "effectEnds": {
+        "WKqg3E2XlS5cOF63": "casterTurnStart"
       }
     },
     "uncovered": [

@@ -18841,6 +18841,14 @@
           "items": {
             "ddb-importer": "61134642dae9b27ed9e99457d4868d95e7147dca0299e39b7f928762ba2285ca"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:47:42.239Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-enervation",
+          "client": "gm",
+          "rule": "a164975843c4ad0df16507d3e8ffe99aa30d06229b19f8f1c6e54adb997d5e17"
         }
       },
       "why": "Initial save with half and ends on success, then automatic damage each turn, healing half; ends on stated events.",
@@ -18871,7 +18879,7 @@
           "leavesNote": "The drain uses a bonus action in the imported data, not an action; ending the spell on another action, on cover or when the target leaves range is for the GM."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:erupting-earth",
@@ -19518,6 +19526,14 @@
           "items": {
             "ddb-importer": "97c300278b51ae7f848ac4617a99625adf7e42e832c6fff4fe8cf78ea513dd36"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:49:43.049Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-healing-spirit",
+          "client": "gm",
+          "rule": "5b684d263dc5e4ba832a6b766f335b76666bbcd45ea7fadabbdb9560491b4437"
         }
       },
       "why": "Heals a creature entering or starting turn in the space, limited uses, excludes constructs and undead; data has an ongoing heal only.",
@@ -19580,7 +19596,7 @@
           "leavesNote": "Moving the spirit 30 ft as a bonus action, choosing to skip a heal or to heal a non-ally, and the line-of-sight condition stay manual. An undead or construct stepping in still uses up one heal."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:holy-weapon",
@@ -20406,6 +20422,14 @@
           "items": {
             "ddb-importer": "3fb34dd48cd25531434c5f8eb880e8f4be8946c7b034f9990a8eb247cdeca9a7"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:51:12.358Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-investiture-of-ice",
+          "client": "gm",
+          "rule": "4b8804d432cd18b35319362f64b82bd6188ca4fc124d7e09a2b1a2299b5f0f37"
         }
       },
       "why": "Immunity and resistance, icy difficult terrain around the caster, cone with halved speed on a failed save; effects need rules.",
@@ -20432,7 +20456,7 @@
           "leavesNote": "The moving icy ground around the caster (hindering everyone but the caster) and the caster's free passage over ice or snow terrain are left to the table."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:investiture-of-stone",

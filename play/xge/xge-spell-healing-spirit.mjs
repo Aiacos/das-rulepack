@@ -130,22 +130,40 @@ export default handWritten(json, async (h) => {
   h.expect(alive && undeadHp === 5, "check 4: an undead stepping into the square gets no healing");
   await move(undead, home.undead);
 
-  // The ally stands in the square again (no new heal this turn), then starts its own turn there.
+  // The combat is begun before its order is set, so the combatant current now may be the ally, not the caster (the first
+  // play assumed the caster and counted turns by parity: the ally's turn start came one turn early, unseen). The current
+  // combatant is read instead of guessed.
+  const current = async () => {
+    const got = await ctx.combat();
+    const c = got?.combat ?? got?.combats?.[0] ?? got ?? null;
+    return (c?.combatants ?? []).find((x) => x.id === c?.currentCombatantId)?.tokenId ?? null;
+  };
+  // The caster's turn first (the ally is out of the square, so nothing fires on the way).
+  if ((await current()) !== caster.id) await h.nextTurn();
+  const turnBefore = await current();
+  // The ally stands in the square on the caster's turn (a new turn may heal it on the way in: that is waited for), then
+  // starts its own turn there.
+  const hpBefore = await h.hp(friend);
   await move(friend, spot);
+  const walkedIn = await replayFor(friend, "enter", 8);
+  if (walkedIn) await h.until(async () => (await h.hp(friend)) !== hpBefore, 12);
+  await h.pause(1000);
   await h.setHp(friend, LOW);
   await h.nextTurn();
+  const whose = await current();
   const started = await replayFor(friend, "turnStart");
   const gain2 = await healed(friend, LOW);
-  h.log(`ally's turn starts inside: ${started ? `replay ${started.id}` : "no replay"}, healed ${gain2 ?? "no"}`);
-  h.expect(!!started && gain2 !== null, "check 5: an ally starting its turn in the square is healed");
+  h.log(`turn before: ${turnBefore === caster.id ? "the caster" : turnBefore ?? "nobody"}, walked in: `
+    + `${walkedIn ? `replay ${walkedIn.id}` : "no replay"}; turn now: ${whose === friend.id ? "the ally" : whose ?? "nobody"}, `
+    + `${started ? `replay ${started.id}` : "no replay"}, healed ${gain2 ?? "no"}`);
+  h.expect(whose === friend.id && !!started && gain2 !== null, "check 5: an ally starting its turn in the square is healed");
 
   // Turns go on, the ally healed each turn (start of its turn, or walking back in on the caster's), until the spirit is gone.
-  let ownTurn = true;
   for (let i = 0; i < 14 && (await h.script(ZONE(regionId)))?.alive; i++) {
     if (!(await h.nextTurn())) break;
-    ownTurn = !ownTurn;
+    const now = await current();
     await h.setHp(friend, LOW);
-    if (ownTurn) await replayFor(friend, "turnStart");
+    if (now === friend.id) await replayFor(friend, "turnStart");
     else {
       await move(friend, home.friend);
       await move(friend, spot);

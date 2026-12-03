@@ -55,14 +55,14 @@ export default handWritten(json, async (h) => {
     return null;
   };
 
-  // What the foe lost from FULL and what the caster gained from 1, once both have settled.
-  const exchange = async (done) => {
+  // What the foe lost from FULL and what the caster gained from `base` (its hit points before the use), once both settled.
+  const exchange = async (done, base = 1) => {
     await h.until(async () => (await h.hp(foe)) < FULL, 12);
     const dealt = FULL - (await h.hp(foe));
-    await h.until(async () => (await h.hp(caster)) > 1, 12);
+    await h.until(async () => (await h.hp(caster)) > base, 12);
     await h.pause(800);
-    const gained = (await h.hp(caster)) - 1;
-    const expected = Math.min(Math.floor(dealt / 2), Number.isFinite(maxHp) ? maxHp - 1 : Infinity);
+    const gained = (await h.hp(caster)) - base;
+    const expected = Math.min(Math.floor(dealt / 2), Number.isFinite(maxHp) ? maxHp - base : Infinity);
     const applied = done?.of(foe)?.damage?.applied ?? null;
     return { dealt, gained, expected, applied };
   };
@@ -78,7 +78,10 @@ export default handWritten(json, async (h) => {
 
   // 2. The drain activity on the same foe while the spell holds: half of its damage back to the caster. A damage activity
   // used through the connector rolls its damage only when asked (`rollDamage`): without it the resolution waits for a roll.
-  await h.setHp(caster, 1);
+  // The caster's hit points are NOT set back to 1 here: lowering them while it concentrates is a loss of hit points, dnd5e
+  // asks a concentration save for it (DC 10 for the 10 HP regained in step 1), and a failed one ends the spell before the
+  // drain is even used. The gain is measured from the hit points the caster has now.
+  const drainBase = Number(await h.hp(caster));
   await fillFoe();
   const drained = await ctx.use({ tokenId: caster.id, itemId, activityId: DRAIN, targetTokenIds: [foe.id], consume: false,
     rollDamage: true });
@@ -88,7 +91,7 @@ export default handWritten(json, async (h) => {
   const drainRes = await ctx.settle(drained.usageMessageId, { timeoutMs: 45000 });
   const drainOf = (token) => (drainRes?.targets ?? []).find((x) => typeof x?.token === "string"
     && x.token.endsWith(`.Token.${token.id}`)) ?? null;
-  const b = await exchange({ of: drainOf });
+  const b = await exchange({ of: drainOf }, drainBase);
   h.log(`drain: step ${drainRes?.step}, foe lost ${b.dealt} (engine ${b.applied}), caster gained ${b.gained} (expected ${b.expected})`);
   h.expect(b.dealt > 0 && b.gained === b.expected && (await concentrating()),
     "check 3: the drain heals the caster by half its necrotic damage, and the concentration holds");

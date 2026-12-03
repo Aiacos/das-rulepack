@@ -8,14 +8,19 @@ const ATTACK = "addAttack1IIIIII";
 const EFFECT = "llBl8HdnCjzaR7L3";
 const FOE = "mmBanditCaptain0";
 
-// covers: the mote attack is flagged as needing the crown before the cast and not after it, it reaches 120 feet, and the
-// crown's effect on the caster sheds bright light 30 feet out and dim light 30 feet beyond, which the item's own effect does not.
+// covers: the mote attack is flagged as needing the crown before the cast and not after it, it reaches 120 feet, and once
+// the crown's effect is on the caster the core renders the caster's token with 30 ft bright and 60 ft outer dim light.
 //
-// The cast is a self utility that rolls nothing: its use is NOT settled (no resolution reaches done/missed/undone for it, the
-// runner's settle waited 30 s for nothing). The play casts with ctx.use, as the held Investiture of Flame does, then waits for
-// the crown's effect on the caster. Should the engine leave that effect to the card's apply button, the play applies it as
-// that button does (same id, origin the caster's item, duplicate source the item's effect): the rule under proof is what the
-// effect carries once it lands (its light) and what its presence unlocks (the mote attack), not who presses the button.
+// The cast is a self utility that rolls nothing: no resolution ever settles for it, so it is used with ctx.use and not
+// awaited. dnd5e leaves a self effect to the card's apply button; when the engine has not put it on within a few seconds the
+// play places it as that button does, through the engine's own test call (placeItemEffect: the item effect copied onto the
+// caster, its id kept, origin the caster's item), so the engine's creation hook sees it exactly as in play.
+//
+// The light is measured where the rule's claim lives: on the caster's token as the core prepares it from its effects
+// (engine tokenLight), before the crown and under it. The raw light changes of the item effect and of the placed copy are
+// only logged (every change key that names a light), never used for the verdict: the first run read the first raw change
+// and found 60/30, which the engine's code for this rule cannot write (it appends 30 then 60, and adds nothing when the
+// effect already carries token light changes).
 export default handWritten(json, async (h) => {
   const { ctx } = h;
   const caster = await h.caster();
@@ -41,6 +46,8 @@ export default handWritten(json, async (h) => {
   const parts = String(line ?? "").split(/\{[^}]+\}/).map((x) => x.trim()).filter((x) => x.length > 3);
   const needsCrown = (lines) => parts.length > 0 && (lines ?? []).some((l) => parts.every((p) => String(l).includes(p)));
   const attackIssues = () => ctx.engine("issues", { tokenId: caster.id, itemId, activityId: ATTACK }).catch(() => null);
+  const tokenLight = () => ctx.engine("tokenLight", { tokenId: caster.id }).catch(() => null);
+  const units = await h.script("return canvas.scene.grid.units;").catch(() => null);
 
   // 1. Before the cast: the mote attack is held back for want of the crown.
   const before = await attackIssues();
@@ -52,6 +59,10 @@ export default handWritten(json, async (h) => {
   h.log(`attack range: ${JSON.stringify(range)}`);
   h.expect(range?.value === 120 && range?.units === "ft", "check 2: the mote attack reaches 120 feet");
 
+  // The caster's token light with no crown yet: the baseline the crown must change.
+  const dark = await tokenLight();
+  h.log(`caster token light before the crown: ${JSON.stringify(dark)} (grid units ${units})`);
+
   // 3. The cast, unsettled: a refused use stops the play; nothing is rolled, so nothing is awaited.
   const used = await ctx.use({ tokenId: caster.id, itemId, activityId: CAST, targetTokenIds: [], consume: false });
   if (used?.used === false || !used?.usageMessageId) {
@@ -60,36 +71,32 @@ export default handWritten(json, async (h) => {
   const placed = async () => ((await h.script(OWN).catch(() => null)) ?? []).length > 0;
   let by = "engine";
   if (!(await h.until(placed, 12))) {
-    // The card's apply button, done on the game master's page: the item effect copied onto the caster with its own id.
-    by = "card";
-    await h.script(`const a = ${h.actorOf(caster)};
-      const item = a?.items?.get(${JSON.stringify(itemId)});
-      const source = item?.effects?.get(${JSON.stringify(EFFECT)});
-      if (!a || !source) return false;
-      const data = foundry.utils.mergeObject(source.toObject(), { origin: item.uuid, transfer: false, disabled: false,
-        "_stats.duplicateSource": source.uuid });
-      await a.createEmbeddedDocuments("ActiveEffect", [data], { keepId: true });
-      return true;`);
+    by = "apply button (placeItemEffect)";
+    const put = await ctx.engine("placeItemEffect", { tokenId: caster.id, casterId: caster.id, itemId, effectId: EFFECT })
+      .catch((err) => ({ error: String(err?.message ?? err) }));
+    h.log(`crown placed by the engine's test call: ${JSON.stringify(put)}`);
     await h.until(placed, 10);
   }
 
-  // The crown's effect on the caster makes it shed light; the item's own effect carries none.
-  const LIT = `const a = ${h.actorOf(caster)};
-    const keys = (e) => (e?.system?.changes ?? e?.changes ?? []);
-    const num = (e, k) => Number(keys(e).find((c) => c.key === "token.light." + k)?.value);
+  // What the item effect and its copy carry, for the log only: every change whose key names a light, in order.
+  const RAW = `const a = ${h.actorOf(caster)};
+    const list = (e) => (e?.system?.changes ?? e?.changes ?? []).filter((c) => /light/i.test(String(c.key ?? "")))
+      .map((c) => [c.key, c.value, c.type ?? c.mode ?? null]);
     const source = a?.items?.get(${JSON.stringify(itemId)})?.effects?.get(${JSON.stringify(EFFECT)});
     const own = (a?.effects?.contents ?? []).filter((e) => String(e.origin ?? "").includes(${JSON.stringify(`Item.${itemId}`)})
       || e.id === ${JSON.stringify(EFFECT)});
-    const lit = own.find((e) => num(e, "dim") > 0);
-    return { found: !!source, sourceLit: keys(source).some((c) => String(c.key ?? "").startsWith("token.light.")),
-      effects: own.length, bright: lit ? num(lit, "bright") : null, dim: lit ? num(lit, "dim") : null,
-      units: canvas.scene.grid.units };`;
+    return { source: source ? list(source) : null, placed: own.map((e) => ({ id: e.id, disabled: !!e.disabled, light: list(e) })) };`;
+  const raw = await h.script(RAW).catch(() => null);
+  h.log(`crown placed by ${by}; light changes: ${JSON.stringify(raw)}`);
+
+  // The core's rendering of the caster's token under the crown.
   let lit = null;
-  await h.until(async () => ((lit = await h.script(LIT))?.dim ?? 0) > 0, 12);
-  h.log(`crown placed by ${by}; crown light: ${JSON.stringify(lit)}`);
-  h.expect(!!lit?.found && lit.sourceLit === false && lit.effects >= 1 && lit.bright > 0 && lit.dim === 2 * lit.bright
-    && (lit.units !== "ft" || lit.bright === 30),
-    "check 3: the crown on the caster sheds bright light 30 feet out and dim light 30 feet beyond, the item's own effect none");
+  const glowing = (l) => Number(l?.dim) > Number(dark?.dim ?? 0);
+  await h.until(async () => glowing(lit = await tokenLight()), 12);
+  h.log(`caster token light under the crown: ${JSON.stringify(lit)}`);
+  const ok = !!raw?.placed?.length && glowing(lit) && Number(lit.bright) > 0 && Number(lit.dim) === 2 * Number(lit.bright)
+    && (units !== "ft" || Number(lit.bright) === 30);
+  h.expect(ok, "check 3: under the crown the caster's token shows bright light to 30 ft and dim light out to 60 ft");
 
   // 4. Under the crown: the mote attack is no longer held back.
   const after = await attackIssues();

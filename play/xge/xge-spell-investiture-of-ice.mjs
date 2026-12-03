@@ -28,11 +28,29 @@ export default handWritten(json, async (h) => {
     return all.map((a) => ({ id: a.id, hidden: !!a.isHidden, rider: !!a.isRider }));`;
   h.log(`before the cast: ${JSON.stringify(await h.script(CONES))}`);
 
+  // The effects of a token that come from the lent item, read on the live actor. dnd5e 6.1 writes the source of an effect it
+  // applies to a target under `system.origin` (item, activity), and the top-level `origin` of such an effect does not name the
+  // caster's item: `h.effectsFrom` (which filters on that field) found nothing on the first play although the engine had
+  // placed the slow. The item's own effect is also traced by `_stats.duplicateSource` / `compendiumSource` (as the engine's
+  // comesFromItemEffect reads it). `placedOn` is the turn the engine notes when an `effectEnds` rule holds for the effect.
+  const FROM_ITEM = (token) => `const a = ${h.actorOf(token)};
+    const mark = ${JSON.stringify(`Item.${itemId}`)};
+    const slow = ${JSON.stringify(`.ActiveEffect.${SLOW}`)};
+    return (a?.effects?.contents ?? []).map((e) => {
+      const so = e.system?.origin ?? {};
+      const st = e._stats ?? {};
+      const linked = [e.origin, e._source?.origin, so.item, so.activity].some((u) => typeof u === "string" && u.includes(mark));
+      const fromSlow = [st.duplicateSource, st.compendiumSource].some((u) => typeof u === "string" && u.endsWith(slow));
+      return { id: e.id, name: e.name, disabled: !!e.disabled, linked, fromSlow,
+        placedOn: e.getFlag("dnd5e-combat", "placedOn") ?? null };
+    }).filter((x) => x.linked || x.fromSlow);`;
+  const fromItem = async (token) => (await h.script(FROM_ITEM(token))) ?? [];
+
   // The concentration the cast begins is ended after the run (the item lent for the run goes with it anyway).
   ctx.restore(async () => {
     const doc = await h.documentOf(caster).catch(() => null);
     if (!doc) return;
-    for (const e of await h.effectsFrom(caster, itemId).catch(() => [])) {
+    for (const e of await fromItem(caster).catch(() => [])) {
       await ctx.call("remove-embedded-effect", { ...doc.target, effectId: e._id ?? e.id }).catch(() => {});
     }
   });
@@ -77,14 +95,15 @@ export default handWritten(json, async (h) => {
   if (done.used?.regionId) {
     ctx.restore(() => ctx.call("delete-scene-object", { type: "Region", objectId: done.used.regionId }).catch(() => {}));
   }
-  await h.pause(800);
-
-  // What this use left on the foe from the lent item: the slow (item effect SLOW; the misses' leftovers were removed).
-  const placed = (await h.effectsFrom(foe, itemId)).filter((e) => !e.disabled);
-  h.log(`after the failed save (item effect ${SLOW} expected): ${placed.map((e) => `${e.name} (${e._id ?? e.id})`).join(", ") || "nothing"}`);
+  // What this use left on the foe from the lent item: the slow (item effect SLOW; the misses' leftovers were removed). The
+  // slow traced to the item's effect is preferred; any enabled effect of the item is the fallback (a copy without the trace).
+  let found = [];
+  await h.until(async () => (found = (await fromItem(foe)).filter((e) => !e.disabled)).length > 0, 12);
+  const placed = found.some((e) => e.fromSlow) ? found.filter((e) => e.fromSlow) : found;
+  h.log(`after the failed save (item effect ${SLOW} expected): ${JSON.stringify(placed)}`);
   h.expect(placed.length > 0, "check 2: the failed save leaves the slow on the foe");
   if (!placed.length) return;
-  const ids = new Set(placed.map((e) => e._id ?? e.id));
+  const ids = new Set(placed.map((e) => e.id));
   const present = async () => (await h.effects(foe)).some((e) => ids.has(e._id ?? e.id));
 
   // The foe's own turn begins: the slow still holds.

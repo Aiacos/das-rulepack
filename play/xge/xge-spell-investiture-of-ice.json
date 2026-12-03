@@ -4,5 +4,5 @@
   "rule": "4b8804d432cd18b35319362f64b82bd6188ca4fc124d7e09a2b1a2299b5f0f37",
   "handWritten": true,
   "checks": 4,
-  "covers": "The cast, with its self-enchantment laid as dnd5e would after it, switches on the spell's enchantment so the cold cone can be used; a foe failing its save against that cone keeps the slow through..."
+  "covers": "Casting lays the spell's self-enchantment so its cold cone becomes usable; the slow a failed cone save leaves (found by system.origin or its source-effect trace) holds during the foe's turn and is..."
 }
