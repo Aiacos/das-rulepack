@@ -18,7 +18,7 @@ export default handWritten(json, async (h) => {
   await h.setHp(foe, 100);
   await h.pause(1000);
 
-  // The square (three cells a side) is laid so that the foe stands in its edge cell on the side away from the caster: the
+  // The square (three cells a side) extends away from the caster, so the foe stands in its edge cell nearest the caster: the
   // whirlwind's own cell (the centre) is next to the foe, not on it, and the caster stays outside.
   const home = await ctx.position(foe);
   const from = await ctx.position(caster);
@@ -29,11 +29,18 @@ export default handWritten(json, async (h) => {
   ctx.restore(async () => {
     await ctx.call("move-token", { tokenId: foe.id, x: home.x, y: home.y, elevation: home.elevation ?? 0 }).catch(() => {});
   });
-  const cast = await h.use({ caster, itemId, activityId: CAST, targets: [],
+  // The cast is a utility activity: it rolls nothing and only lays the square, so the engine opens no resolution for it
+  // (engine-areas: a zone whose moments are all later than the pose returns before any opening). The use is therefore
+  // NOT settled (h.use would wait 30 s for a resolution that never exists); the lasting-zone flag is polled instead.
+  const used = await ctx.use({ tokenId: caster.id, itemId, activityId: CAST, targetTokenIds: [],
+    usageConfig: { create: { measuredTemplate: false } },
     area: { shape: "rectangle", x: x0, y: box.y - grid, width: 3 * grid, height: 3 * grid } });
-  const regionId = cast.used?.regionId ?? null;
+  if (used?.used === false || !used?.usageMessageId) {
+    throw new Error(`the use of activity ${CAST} was refused (${used?.reason ?? used?.error ?? "no usage message"})`);
+  }
+  const regionId = used.regionId ?? null;
   if (regionId) ctx.restore(() => ctx.call("delete-scene-object", { type: "Region", objectId: regionId }).catch(() => {}));
-  const since = cast.used.usageMessageId;
+  const since = used.usageMessageId;
 
   // The engine keeps the square as a lasting zone that replays the ongoing save (its area state on the region).
   const AREA = `return canvas.scene.regions.get(${JSON.stringify(regionId)})?.getFlag("dnd5e-combat", "area") ?? null;`;

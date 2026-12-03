@@ -41,7 +41,9 @@ export default handWritten(json, async (h) => {
   const regionId = used.regionId ?? null;
   if (regionId) ctx.restore(() => ctx.call("delete-scene-object", { type: "Region", objectId: regionId }).catch(() => {}));
   const since = used.usageMessageId;
-  await ctx.settle(since);
+  // The cast is a utility activity: it rolls nothing, so its resolution never reaches a terminal step and is not awaited
+  // (as in the held Investiture of Flame and Wall of Sand). A short pause lets the zone and its light be laid.
+  await h.pause(1500);
   h.log(`cast: region ${regionId ?? "none"}`);
   h.expect(!!regionId, "check 1: the cast lays the zone over the foe");
   if (!regionId) return;

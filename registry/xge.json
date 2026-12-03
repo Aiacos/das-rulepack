@@ -16824,6 +16824,14 @@
           "items": {
             "ddb-importer": "22890a44747e55779699c5e88e1578fb6151942dde79186d5ab3fd11a1e1438d"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:03:52.118Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-abi-dalzims-horrid-wilting",
+          "client": "gm",
+          "rule": "f0bf9919c580268a716e710ed9fd9789f999f5c2b17bc3eee49d589066eaad1e"
         }
       },
       "why": "Creature-type immunity and disadvantage on the save for plants and water elementals; data lacks these type limits.",
@@ -16858,7 +16866,7 @@
           "leavesNote": "Water elementals also roll at Disadvantage (the engine cannot tell them from other elementals by type), and the withering of ordinary vegetation in the cube, are left to the GM."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:absorb-elements",
@@ -17092,10 +17100,50 @@
           "confidence": 0.8,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.435Z",
+          "core": "0.297.1",
+          "rule": "7cb05630de211ceec1145f571f7bb88640e0fc8a72fc42d788c73ef5b389b381",
+          "emits": "324717f26f9d80a56269d4f07662c740e98e3447cc702eefe9c5bc1fdb94781f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "cfeef642995325349d20762746a080237285786a933991ce0c7be782ae47592a"
+          }
         }
       },
       "why": "Pillar lift, optional failed save, obstacle crush damage plus restraint and escape check; data only has a generic save.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature that succeeds on the Dexterity save against a pillar is not lifted and takes no damage at all, where the imported item would still halve the crushing damage.",
+        "entry": {
+          "saveDamage": {
+            "saveBonOfTheEarI": "none"
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-bones-of-the-earth",
+          "at": "2026-12-03T15:16:52.280Z",
+          "leavesNote": "Ceiling checks: a failed save always crushes and restrains; uncrushed lifting, pillar AC and hit points, rubble terrain, the escape check and choosing to fail are for the GM."
+        }
+      },
+      "state": "gated"
     },
     {
       "key": "xge:spell:catapult",
@@ -17378,10 +17426,60 @@
           "confidence": 0.9,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.435Z",
+          "core": "0.297.1",
+          "rule": "d034e60a75720638b4de662d6c32ab8416aa0f791adabdf8fc03943eb19b973a",
+          "emits": "d2df561a2482bf444da93e08c43082c27bd8dd40c98980ce4ea74f23100ec372",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "3b68d40070a3c43b00c1a7ca2cdd52417d5b32e9bf7440b243ec7b83577fcdeb"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:23:16.951Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-chaos-bolt",
+          "client": "gm",
+          "rule": "d034e60a75720638b4de662d6c32ab8416aa0f791adabdf8fc03943eb19b973a"
         }
       },
       "why": "Damage type chosen from rolled d8 and leap to a new target on matching dice; data has an empty damage type.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "On a hit with equal d8 faces, a free extra bolt can be aimed at a new creature within 30 ft of the struck one, with fresh attack and damage, never at one already struck this cast.",
+        "entry": {
+          "leap": {
+            "radius": 30,
+            "units": "ft",
+            "max": "99"
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-chaos-bolt",
+          "at": "2026-12-03T15:16:53.336Z",
+          "leavesNote": "The damage type picked from one d8 face is applied by hand at the table; the follow-up bolt is aimed by the caster's click."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:charm-monster",
@@ -17783,10 +17881,64 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.436Z",
+          "core": "0.297.1",
+          "rule": "eec08712c42f20ca910f3b7eb1f09b69a490874892027f9dd77a7d0845e20fe7",
+          "emits": "e65ba82e03c986d33a8eec6377eca96c444511d4fa2c5e81cf0e65090bd592b4",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "c6ad53224340267a6a58ae1f7e5095a1cb07afd87b8dfc7b6f5d67b9b7f93c67"
+          }
         }
       },
       "why": "Seven motes spent one per bonus action, spell ends when the last is used, light depends on motes left; uses here are inconsistent.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The crown effect on the caster glows 30 ft bright plus 30 ft dim; the bonus-action mote attack reaches 120 ft and is flagged unless the crown is on the caster.",
+        "entry": {
+          "light": {
+            "on": "effect",
+            "bright": 30,
+            "dim": 60,
+            "units": "ft"
+          },
+          "usageLimits": {
+            "addAttack1IIIIII": {
+              "whileEffect": "llBl8HdnCjzaR7L3"
+            }
+          },
+          "ranges": {
+            "addAttack1IIIIII": {
+              "value": 120,
+              "units": "ft"
+            }
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-crown-of-stars",
+          "at": "2026-12-03T15:16:54.393Z",
+          "leavesNote": "Counting the seven motes, ending the spell when the last is spent, and dropping the glow to 30 ft dim once three or fewer remain stay with the GM."
+        }
+      },
+      "state": "gated"
     },
     {
       "key": "xge:spell:danse-macabre",
@@ -18089,10 +18241,66 @@
             "by": "reader-xge-008",
             "confidence": 0.65
           }
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.437Z",
+          "core": "0.297.1",
+          "rule": "5173e40ba765a2d2a2feb4437d03353be0aa1fec21a111c59074480c51b771b0",
+          "emits": "c85c324040f2f997b9030ea2e504cf4a58f707737597a330b8dc45ed079a4ece",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "29fd1c061c1a52d3df0e8bc8fec78311d5bee32126bf2c49008e21b2883da537"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:26:59.653Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-druid-grove",
+          "client": "gm",
+          "rule": "5173e40ba765a2d2a2feb4437d03353be0aa1fec21a111c59074480c51b771b0"
         }
       },
       "why": "Data lacks the area wards: heavy obscurement, extra movement cost, entangle-like growth, guardian trees, immunity list; a choice among effects at cast time.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Casting lays a 30 ft fog zone where the caster points: sight through it is cut and moving inside costs triple.",
+        "entry": {
+          "selfZone": {
+            "utilityDruidGrov": {
+              "type": "cube",
+              "size": 30,
+              "units": "ft"
+            }
+          },
+          "obscures": true,
+          "difficultTerrain": {
+            "cost": 3
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-druid-grove",
+          "at": "2026-12-03T15:16:55.464Z",
+          "leavesNote": "Friends and password holders being unaffected, picking only some fog squares, the vines, the four tree guardians, the extra wind or spike option, a larger area and dispel per part stay with the GM."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:dust-devil",
@@ -18162,6 +18370,14 @@
           "items": {
             "ddb-importer": "c40eb665ffcf879c07ceb0a12bbcb4ad98c94260d0bf49d2431ce03ef62d6f2e"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:05:26.146Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-dust-devil",
+          "client": "gm",
+          "rule": "6817db0fcca502b4d0a182715c1bfdd2242f8abd4972c49a16ef6fe7e2496459"
         }
       },
       "why": "Save when ending a turn near it, push away, bonus action to move it; data has ongoing save but no trigger or push.",
@@ -18196,7 +18412,7 @@
           "leavesNote": "The 10 ft push away from the whirlwind on a failed save, moving it 30 ft as a bonus action, and the debris cloud that blocks sight are left to the GM; centre the square on the whirlwind's cell."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:earth-tremor",
@@ -18385,10 +18601,61 @@
           "confidence": 0.9,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.438Z",
+          "core": "0.297.1",
+          "rule": "87cf0aef3026d73bafd9dda811e88c657c51f4f5d775b76d39388986ecf761c9",
+          "emits": "429a574d2e1d22d2cd76441ce8ea12784c93448c692095d1b3075b328fbed5e6",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "46fd749ef4a4cd0410e8911966458b74e78ded667a02b09676aa2681559b4d63"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:28:18.881Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-elemental-bane",
+          "client": "gm",
+          "rule": "87cf0aef3026d73bafd9dda811e88c657c51f4f5d775b76d39388986ecf761c9"
         }
       },
       "why": "Chosen damage type, extra 2d6 once per turn when the target takes that type, and resistance removal; data lacks the rider.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The cast rolls no damage (the imported save carries five 2d6 parts it should not deal), and the GM is told what to track.",
+        "entry": {
+          "noDamage": [
+            "saveElemenBaneII"
+          ],
+          "gmAlert": {
+            "text": "Elemental Bane: ask which of the five types was picked. On a failed save, the first hit of that type each turn adds 2d6 more of it, and the creature's resistance to it is ignored while the spell lasts. Apply both by hand."
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-elemental-bane",
+          "at": "2026-12-03T15:16:56.548Z",
+          "leavesNote": "The chosen type, the once-a-turn extra 2d6 of it on any damage of that type, and the lost resistance are applied by hand; the item has no effect to carry them."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:enemies-abound",
@@ -18440,10 +18707,60 @@
           "confidence": 0.9,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.439Z",
+          "core": "0.297.1",
+          "rule": "a92f498358d1001ddda8ea3b15a66390ef46b8c0e3d96bceceec37eb4d683d06",
+          "emits": "215751882472a127925085fcc8648fc65318aad959cb7e5928f3acae0b5547a7",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "2433bd754a1258d2ec99efced627cc5d09248149c929c698e494c83b07b219d3"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:30:01.038Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-enemies-abound",
+          "client": "gm",
+          "rule": "a92f498358d1001ddda8ea3b15a66390ef46b8c0e3d96bceceec37eb4d683d06"
         }
       },
       "why": "Repeat save whenever the target takes damage, random targeting and forced opportunity attacks; data lacks effect and repeat.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature whose sheet lists immunity to the Frightened condition is spared by the spell: no saving throw is rolled for it.",
+        "entry": {
+          "targets": {
+            "unaffectedIf": {
+              "target.immuneTo": "frightened"
+            }
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-enemies-abound",
+          "at": "2026-12-03T15:16:57.522Z",
+          "leavesNote": "The item carries no effect, so the confused state, its resave whenever the creature is hurt, the random choice of targets and the compelled opportunity attacks are all run by the GM."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:enervation",
@@ -18499,10 +18816,54 @@
           "confidence": 0.85,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.439Z",
+          "core": "0.297.1",
+          "rule": "a164975843c4ad0df16507d3e8ffe99aa30d06229b19f8f1c6e54adb997d5e17",
+          "emits": "e6379adf33890dd220d51382603b8d2b22b88c6850363f5f7827941c40bd7158",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "61134642dae9b27ed9e99457d4868d95e7147dca0299e39b7f928762ba2285ca"
+          }
         }
       },
       "why": "Initial save with half and ends on success, then automatic damage each turn, healing half; ends on stated events.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Every hit of the spell heals its caster by half the necrotic harm dealt, and a cast the target saves against drops the concentration.",
+        "entry": {
+          "lifesteal": {
+            "damageType": "necrotic",
+            "fraction": 0.5
+          },
+          "endsWhen": {
+            "unaffected": "failedSave"
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-enervation",
+          "at": "2026-12-03T15:16:58.532Z",
+          "leavesNote": "The drain uses a bonus action in the imported data, not an action; ending the spell on another action, on cover or when the target leaves range is for the GM."
+        }
+      },
+      "state": "gated"
     },
     {
       "key": "xge:spell:erupting-earth",
@@ -18727,10 +19088,67 @@
           "confidence": 0.9,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.439Z",
+          "core": "0.297.1",
+          "rule": "bda4463880a7c32fae604464a38e4960d3c22faf9f9013234a30ef4d1e80c783",
+          "emits": "b037c76bbe0990d1bf153178ae9f0993e6ac7673bfac9ca11884afad572b5c66",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "17915e00257b1c3fe79305562c08af328e29dec466b133b9574fee53f447053f"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:33:48.198Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-flame-arrows",
+          "client": "gm",
+          "rule": "bda4463880a7c32fae604464a38e4960d3c22faf9f9013234a30ef4d1e80c783"
         }
       },
       "why": "Extra fire damage on a ranged weapon hit with ammunition from the quiver, limited charges; data is a bare damage activity.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Casting marks a chosen ammo stack for one hour with twelve charges; each arrow or bolt hit then adds the item's fire die and spends a charge, and the cast itself rolls no damage.",
+        "entry": {
+          "coats": {
+            "activity": "damageFlameArrow",
+            "damage": "damageFlameArrow",
+            "damageTypes": [
+              "piercing"
+            ],
+            "seconds": 3600,
+            "ammunition": 12
+          },
+          "noDamage": [
+            "damageFlameArrow"
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-flame-arrows",
+          "at": "2026-12-03T15:16:59.652Z",
+          "leavesNote": "Misses do not spend a charge; touching another creature's quiver, the coating surviving lost concentration, and a melee weapon picked instead of ammo stay with the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:frostbite",
@@ -19075,10 +19493,86 @@
           "confidence": 0.85,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.441Z",
+          "core": "0.297.1",
+          "rule": "5b684d263dc5e4ba832a6b766f335b76666bbcd45ea7fadabbdb9560491b4437",
+          "emits": "2cc920bbb35f4af07254879283d6fe73784aa5850859beed59a1ae5c9489b72e",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "97c300278b51ae7f848ac4617a99625adf7e42e832c6fff4fe8cf78ea513dd36"
+          }
         }
       },
       "why": "Heals a creature entering or starting turn in the space, limited uses, excludes constructs and undead; data has an ongoing heal only.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A lasting one-square zone replays the heal activity on an ally entering it or starting its turn there, once per turn; undead and constructs are not healed; the zone ends after its last heal.",
+        "entry": {
+          "selfZone": {
+            "utilityHealiSpir": {
+              "type": "cube",
+              "size": 5,
+              "units": "ft"
+            }
+          },
+          "zoneAffects": "ally",
+          "zoneCharges": "max(2, 1 + @mod)",
+          "targets": {
+            "types": [
+              "aberration",
+              "beast",
+              "celestial",
+              "dragon",
+              "elemental",
+              "fey",
+              "fiend",
+              "giant",
+              "humanoid",
+              "monstrosity",
+              "ooze",
+              "plant"
+            ]
+          },
+          "triggers": [
+            {
+              "on": [
+                "enter",
+                "turnStart"
+              ],
+              "do": [
+                {
+                  "type": "replay",
+                  "activity": "addOngoinHeal1II"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-healing-spirit",
+          "at": "2026-12-03T15:17:00.658Z",
+          "leavesNote": "Moving the spirit 30 ft as a bonus action, choosing to skip a heal or to heal a non-ally, and the line-of-sight condition stay manual. An undead or construct stepping in still uses up one heal."
+        }
+      },
+      "state": "gated"
     },
     {
       "key": "xge:spell:holy-weapon",
@@ -19285,10 +19779,55 @@
           "confidence": 0.85,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.442Z",
+          "core": "0.297.1",
+          "rule": "c2fac2ed3abce915c4d3922dc35ff4076fabca4073369fdf9dabb993b4032196",
+          "emits": "b930cddad47ef460069a39a12c828dc6b7e2afcbad06885fd2dee8a24d941583",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "80bbe5e7057d22363f4ad8ae24d568448c2a845b0ee953f3902832b702cd394e"
+          }
         }
       },
       "why": "Fear save with repeat when out of sight, breath with chosen damage type, immunity and illusion check; data lacks these.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The summoned illusion takes no turn of its own and moves only on its caster's turn, at most 60 feet per turn.",
+        "entry": {
+          "summon": {
+            "initiative": "none",
+            "pilot": {
+              "cost": "free",
+              "distance": 60,
+              "units": "ft"
+            }
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-illusory-dragon",
+          "at": "2026-12-03T15:17:01.660Z",
+          "leavesNote": "Fear resave vs. sight of the dragon, cone from its space, damage type pick, its immunities, Study check and advantage; a move with no breath still costs the bonus action."
+        }
+      },
+      "state": "gated"
     },
     {
       "key": "xge:spell:immolation",
@@ -19341,10 +19880,81 @@
           "confidence": 0.9,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.442Z",
+          "core": "0.297.1",
+          "rule": "c417f1297649c291be4e928855792b4621a975b2eff3b2c3368a8e6de0302a3d",
+          "emits": "2a5e21421f7d9dd721cecf6eb25447149eb255134a6a852b88c39c1dda408a27",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "f879245485b9afac9f06bc3635df834ac869cb0d17dc95b9c8a8ed16974b9581"
+          }
         }
       },
       "why": "Repeat Dex save at the end of each turn with damage and spell end on success, light, no extinguishing; data lacks the repeat.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A failed save leaves a one-minute burning mark on the target that glows 30/60 ft; at each of its turn ends it saves again, 4d6 fire on a failure, the mark gone on a success.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "failedSave",
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "immolation-burning",
+                  "label": "EnFeu.PrendFeu",
+                  "seconds": 60
+                }
+              ]
+            },
+            {
+              "on": "endOfTurn",
+              "via": "effect",
+              "do": [
+                {
+                  "type": "resave"
+                },
+                {
+                  "type": "damage",
+                  "to": "bearer",
+                  "formula": "4d6",
+                  "damageType": "fire"
+                }
+              ]
+            }
+          ],
+          "light": {
+            "on": "effect",
+            "bright": 30,
+            "dim": 60,
+            "units": "ft"
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-immolation",
+          "at": "2026-12-03T15:17:02.646Z",
+          "leavesNote": "Ending the burn early when the caster's concentration drops, and turning a creature the spell kills to ash, stay with the table."
+        }
+      },
+      "state": "gated"
     },
     {
       "key": "xge:spell:infernal-calling",
@@ -19397,10 +20007,60 @@
           "confidence": 0.7,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.443Z",
+          "core": "0.297.1",
+          "rule": "a401aac99daefe1326b4901c62c861757ad9c8c78e84b69280bc7f6e4ff5698e",
+          "emits": "798667456cff66e7be25b65033862c1a2d61d3bcda117b26d874d11d3c22935a",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "b6f5cf22e6d18724dc3ab495d93d117c547d30f38e4b7b2fd18cfdadec86f9d2"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:40:14.766Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-infernal-calling",
+          "client": "gm",
+          "rule": "a401aac99daefe1326b4901c62c861757ad9c8c78e84b69280bc7f6e4ff5698e"
         }
       },
       "why": "Summoned devil with its own uncontrolled behavior and a command check contest; data lacks the contest and control logic.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The summoned fiend gets a hostile token owned by no player, rolls its own initiative, and is removed when its hit points reach 0.",
+        "entry": {
+          "summon": {
+            "initiative": "own",
+            "hostile": true,
+            "vanishesAtZero": true
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-infernal-calling",
+          "at": "2026-12-03T15:17:03.628Z",
+          "leavesNote": "Issuing commands and the contested Charisma vs Insight check, losing control, the 3d6-minute stay after an early end of concentration, and talisman summons stay with the GM."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:infestation",
@@ -19453,6 +20113,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-03T15:00:09.546Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-infestation",
+          "client": "gm",
+          "rule": "1131411c154efbfbc4076ee8469459e1e871693ec4c38e646ea2785901b9a722"
+        },
         "gates": {
           "at": "2026-12-03T14:51:44.221Z",
           "core": "0.297.1",
@@ -19469,14 +20137,6 @@
           "items": {
             "ddb-importer": "215dd51ac709f5acf10581ae2b91704613a8509357dddb2f4780f450ed1f77a1"
           }
-        },
-        "played": {
-          "at": "2026-12-03T15:00:09.546Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xge/xge-spell-infestation",
-          "client": "gm",
-          "rule": "1131411c154efbfbc4076ee8469459e1e871693ec4c38e646ea2785901b9a722"
         }
       },
       "why": "Failed save causes poison damage and a random 5 foot move without opportunity attacks; forced movement not in data.",
@@ -19579,6 +20239,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-03T15:02:16.769Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-investiture-of-flame",
+          "client": "gm",
+          "rule": "e235885335abb693ccc9362743682afa1a791e0348b98c34c2d56e364529b439"
+        },
         "gates": {
           "at": "2026-12-03T14:51:44.221Z",
           "core": "0.297.1",
@@ -19595,14 +20263,6 @@
           "items": {
             "ddb-importer": "a163ad71e2148928374d9878495a0b6888647b429280f852923ca7ba9de0f019"
           }
-        },
-        "played": {
-          "at": "2026-12-03T15:02:16.769Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xge/xge-spell-investiture-of-flame",
-          "client": "gm",
-          "rule": "e235885335abb693ccc9362743682afa1a791e0348b98c34c2d56e364529b439"
         }
       },
       "why": "Immunity and resistance, aura damage when others come near, plus a line attack action; aura needs a rule.",
@@ -19931,10 +20591,71 @@
           "confidence": 0.85,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.446Z",
+          "core": "0.297.1",
+          "rule": "2d948909478d9c76664129696393c809d7d298922c3db9c321205ea8e0807a61",
+          "emits": "0020a01cdade4dbd941583c448ecc88db0561006ccc897fa6eb75587ebe15d43",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "f2778b8164b3855c900546f1a7bcf0b7d5a6bc23cd6288b6d8bf59ad3c885594"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:41:46.584Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-investiture-of-wind",
+          "client": "gm",
+          "rule": "2d948909478d9c76664129696393c809d7d298922c3db9c321205ea8e0807a61"
         }
       },
       "why": "Ranged attack disadvantage against the caster, flying speed, cube action with push for Large or smaller; data lacks effects.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "While the caster keeps concentration on this spell, weapon attacks rolled at range against the caster have Disadvantage.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "defends": true,
+              "if": {
+                "target.hasEffect": "investiture-of-wind",
+                "activity.isWeapon": true,
+                "activity.isMelee": false
+              },
+              "do": [
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-investiture-of-wind",
+          "at": "2026-12-03T15:17:04.652Z",
+          "leavesNote": "The 60-foot fly speed and the fall when it ends, the 10-foot shove of a Large or smaller creature away from the cube's centre, and ranged attacks from non-weapon items stay manual."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:invulnerability",
@@ -20117,6 +20838,14 @@
           "items": {
             "ddb-importer": "7d169933c068065ae4d018c6300fa0912bbaf1cb93e39d06e526f38d61057ae0"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:08:11.088Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-maddening-darkness",
+          "client": "gm",
+          "rule": "d12e4d674fb82ef3a5d269e01d96494262d1548686bbfbf3da45dc0d4b0e4c0a"
         }
       },
       "why": "Save at the start of a turn in the sphere, darkvision blocked and darkness rules; data has ongoing save but no trigger.",
@@ -20155,7 +20884,7 @@
           "leavesNote": "Darkness bending around corners (the engine's dark source honours walls), keeping lesser spell light from brightening the sphere, and the sound flavour stay with the GM."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:maelstrom",
@@ -20225,6 +20954,14 @@
           "items": {
             "ddb-importer": "4f9540ba7dbc32dc0cfb2fe44fe49fd7222212b3c1d8e0fdd78cf9c406f528c8"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:09:30.366Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-maelstrom",
+          "client": "gm",
+          "rule": "1e906e928c740d3177ce668959d077b1595b79fa2c560941238d79f49ce80654"
         }
       },
       "why": "Save at the start of the turn in the area with damage and pull toward the center, difficult terrain; forced movement missing.",
@@ -20264,7 +21001,7 @@
           "leavesNote": "The 10 ft pull toward the middle on a failure stays manual (the engine pulls to an area only from the activity that laid it), as do the ground or water placement and the 5 ft depth."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:magic-stone",
@@ -20316,10 +21053,61 @@
           "confidence": 0.8,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.447Z",
+          "core": "0.297.1",
+          "rule": "75a3b5a190a9b42300f567be9529bd1b46efce88310550a194ee12db248c1806",
+          "emits": "4269812b12732a693d4d32ca7e6ad8191c47e43ee53aad91775f173535f700e8",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "54d66320b252965be512fd45676254b59f469de09bc5b94bfa53ef71e45644f8"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:43:07.613Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-magic-stone",
+          "client": "gm",
+          "rule": "75a3b5a190a9b42300f567be9529bd1b46efce88310550a194ee12db248c1806"
         }
       },
       "why": "Pebbles attacked with by others using the caster modifier and damage modifier; data has attack but not the borrowed bonus.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The pebble attack gets its 60-foot throwing range, so a foe farther away raises the engine's out-of-range warning.",
+        "entry": {
+          "ranges": {
+            "attackMagicStone": {
+              "value": 60,
+              "units": "ft"
+            }
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-magic-stone",
+          "at": "2026-12-03T15:17:05.761Z",
+          "leavesNote": "Up to three pebbles, letting an ally throw one with the caster's modifier, a sling's own range, and ending old pebbles on a recast stay with the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:mass-polymorph",
@@ -20375,10 +21163,58 @@
             "by": "reader-xge-008",
             "confidence": 0.65
           }
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.447Z",
+          "core": "0.297.1",
+          "rule": "2250b3aea6be8d657507a905f81f6b20699d7212f078dc8a8ef25f08900bb138",
+          "emits": "d27036b1829432ff6d58e300db6df4c1c25c6174d57a52fdec6b4b7ae952cc84",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "bfbbd6ae7202abf26ec5bac78027a052756c4524ab05b9dd5ead2c0d7e9c6212"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:44:28.914Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-mass-polymorph",
+          "client": "gm",
+          "rule": "2250b3aea6be8d657507a905f81f6b20699d7212f078dc8a8ef25f08900bb138"
         }
       },
       "why": "Data lacks per-target beast form, temp HP from the new form, reversion when temp HP gone, and action limits; save-gated transformation.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "When every chosen creature passes its Wisdom save, the caster's concentration on the spell drops, since nobody was changed.",
+        "entry": {
+          "endsWhen": {
+            "unaffected": "failedSave"
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-mass-polymorph",
+          "at": "2026-12-03T15:17:06.920Z",
+          "leavesNote": "The beast forms, their temporary hit points and the reverting, the gear and speech limits, willing creatures that skip the save and shapechangers that pass it are left to the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:maximilians-earthen-grasp",
@@ -20450,6 +21286,14 @@
           "items": {
             "ddb-importer": "5dd01e327b33393d1f40e2a1ccaf9288ea1d932db4bb6f5c3b6bbde5f7bcaec0"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:10:55.054Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-maximilians-earthen-grasp",
+          "client": "gm",
+          "rule": "59bae00e7e91ad9ef5914b5facb46411424e21d7441cd080cab1392c5a65ab3e"
         }
       },
       "why": "Restraint on a failed save, crush action with a save, escape check against the spell DC, and move; data lacks them.",
@@ -20474,7 +21318,7 @@
           "leavesNote": "The first grab still deals half damage on a save and the item rolls two 2d6 parts; moving the hand or grabbing another creature does not free the first one."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:melfs-minute-meteors",
@@ -20526,10 +21370,57 @@
           "confidence": 0.8,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.448Z",
+          "core": "0.297.1",
+          "rule": "6de1e44fef301d185180fc50fd259c270ccd3e3fbccc22fc6922452f74b9082f",
+          "emits": "ada64150964abb4db60dcda032335c33c1eb1dd3c48fbd9cae60aff0c40c47de",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "2184c995b26ae7c3528afd6b2f045cd4be9bfcc854d92db9b0906e35c8816f5a"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:45:50.491Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-melfs-minute-meteors",
+          "client": "gm",
+          "rule": "6de1e44fef301d185180fc50fd259c270ccd3e3fbccc22fc6922452f74b9082f"
         }
       },
       "why": "Six meteors spent one or two per bonus action at chosen points; data has a save but no meteor pool or bonus action.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "While concentration on the spell lasts, using its save activity again is a recast: no slot, the same concentration kept, paid with the bonus action.",
+        "entry": {
+          "recast": true,
+          "recastCost": "bonus"
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-melfs-minute-meteors",
+          "at": "2026-12-03T15:17:07.895Z",
+          "leavesNote": "The pool of six meteors is not counted, a second meteor in the same bonus action must be forced by the GM, and the 5 ft blast around a chosen point is not laid: targets are picked by hand."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:mental-prison",
@@ -20583,10 +21474,77 @@
           "confidence": 0.85,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.449Z",
+          "core": "0.297.1",
+          "rule": "0ddbdab5678039cb2087fdecbbd6bc2f8fc6919aa5862165248372bff87f282a",
+          "emits": "641edc16929441720aacbe9439e4fd0e5cf640880ac7322f713b46fe626d7b16",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "8564e616c2dd9b4bf0d499ec725f68f6e8d392a7c34c6cfa039e30e86b516474"
+          }
         }
       },
       "why": "Psychic damage on either save result, restraint on failure, and heavy damage if the target leaves or attacks through; data lacks it.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The cast deals 5d10 psychic in full whatever the save, restrains the target when it fails, and drops the caster's concentration when it succeeds.",
+        "entry": {
+          "noDamage": [
+            "saveMentalPrison"
+          ],
+          "triggers": [
+            {
+              "on": [
+                "failedSave",
+                "savedSave"
+              ],
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "5d10",
+                  "damageType": "psychic"
+                }
+              ]
+            },
+            {
+              "on": "failedSave",
+              "do": [
+                {
+                  "type": "status",
+                  "status": "restrained"
+                }
+              ]
+            }
+          ],
+          "endsWhen": {
+            "unaffected": "failedSave"
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-mental-prison",
+          "at": "2026-12-03T15:17:08.876Z",
+          "leavesNote": "Charm-immune targets passing automatically, the blindness and deafness beyond the cell, the 10d10 breakout damage, and lifting Restrained when the spell ends are for the GM."
+        }
+      },
+      "state": "gated"
     },
     {
       "key": "xge:spell:mighty-fortress",
@@ -20812,10 +21770,63 @@
           "confidence": 0.85,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.449Z",
+          "core": "0.297.1",
+          "rule": "9ffc03f7e7c6988c38d6a4f5349aa03be53ed77ebecc0db353640abc5bed4585",
+          "emits": "252f6eb4a20cdb0525d87c7a197ef4773634697fa730a4f27d2f725c398733d7",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "6135a1a674f54506e7429ef6d3f853c6a351722b2b3abe918b1551e3bb7c1a0c"
+          }
         }
       },
       "why": "Undead target gets temporary HP instead of a save and a slain target rises as a zombie; data lacks the conditional branch.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Routes the spell by creature type: the necrotic save activity spares undead, and the temporary hit point activity spares anyone who is not undead.",
+        "entry": {
+          "targets": {
+            "unaffectedIf": {
+              "any": [
+                {
+                  "activity.id": "saveNegaEnerFloo",
+                  "target.creatureType": "undead"
+                },
+                {
+                  "activity.id": "addUndeadTarget1",
+                  "not": {
+                    "target.creatureType": "undead"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-negative-energy-flood",
+          "at": "2026-12-03T15:17:09.877Z",
+          "leavesNote": "Raising a slain foe as a zombie at the start of the caster's next turn, and that zombie's behaviour, stay with the table through the item's summon activity."
+        }
+      },
+      "state": "gated"
     },
     {
       "key": "xge:spell:power-word-pain",
@@ -21386,10 +22397,81 @@
           "confidence": 0.9,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.450Z",
+          "core": "0.297.1",
+          "rule": "ba0fdcf8531d7d8abf179b3f3358f805edf83d4fcfd84aa93f621a15a6fe0ad6",
+          "emits": "f1a0132fd833cda95212934acd17ce88183b19189dae5250a734fcbf71d9b310",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "1337996bdac81f87983c30b2841617c2ca114ab5f6bb769928043db757ca13f7"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:50:47.736Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-shadow-of-moil",
+          "client": "gm",
+          "rule": "ba0fdcf8531d7d8abf179b3f3358f805edf83d4fcfd84aa93f621a15a6fe0ad6"
         }
       },
       "why": "Damages a creature that hits the caster within 10 feet, resistance to radiant, obscuring; data lacks the trigger.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Casting marks the caster with a concentration-bound trace; any attacker that lands a hit from 10 feet or closer then takes the item's necrotic roll.",
+        "entry": {
+          "trace": {
+            "activity": "damageShadOfMoiI",
+            "show": true
+          },
+          "noDamage": [
+            "damageShadOfMoiI"
+          ],
+          "triggers": [
+            {
+              "on": "isHit",
+              "via": "effect",
+              "if": {
+                "target.within": {
+                  "distance": 10,
+                  "units": "ft"
+                }
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "source",
+                  "activity": "damageShadOfMoiI"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-shadow-of-moil",
+          "at": "2026-12-03T15:17:10.903Z",
+          "leavesNote": "The heavy obscurement around the caster, the one-step dimming of light within 10 feet, and the radiant resistance stay with the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:shape-water",
@@ -21516,6 +22598,14 @@
           "items": {
             "ddb-importer": "2625d06918bef2bd9931cf7d199f4eef6422fb94ea851ded707a888aeb70d869"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:12:37.938Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-sickening-radiance",
+          "client": "gm",
+          "rule": "b1400734e4d5c5fd36b787e68af09ab0a2b83c29eacecfa58d06692a07707d70"
         }
       },
       "why": "Save on entering the area first time or starting a turn, exhaustion level and light preventing invisibility; trigger missing.",
@@ -21569,7 +22659,7 @@
           "leavesNote": "The zone's own 30 ft greenish light, stacking a new exhaustion level on each failure (the item effect is one status), and clearing those levels when the spell ends stay with the GM."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:skill-empowerment",
@@ -21881,10 +22971,86 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.452Z",
+          "core": "0.297.1",
+          "rule": "69cd48d1909014c64d332f39100a4b820020df820d88d296e8743833db0cb82e",
+          "emits": "3d5bba89c38b9dfdee3b00769303c44fa46c50a6356670cbd27097b0f8aab85f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "9731554e728481e3a54ab7a7cb0506191741ef993e4a8af70339aba0c196dcf5"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:52:19.184Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-soul-cage",
+          "client": "gm",
+          "rule": "69cd48d1909014c64d332f39100a4b820020df820d88d296e8743833db0cb82e"
         }
       },
       "why": "Trapped soul exploited several ways including healing and advantage on the next roll that expires; data has uses but no effects.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Borrow Experience marks the caster; the mark grants Advantage on its next attack roll, is spent by that roll, and drops when the caster's next turn begins.",
+        "entry": {
+          "trace": {
+            "activity": "addBorrowExperi3",
+            "show": true
+          },
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "via": "effect",
+              "if": {
+                "source.hasEffect": "soul-cage"
+              },
+              "do": [
+                {
+                  "type": "advantage"
+                },
+                {
+                  "type": "consume",
+                  "side": "source"
+                }
+              ]
+            },
+            {
+              "on": "startOfTurn",
+              "via": "effect",
+              "do": [
+                {
+                  "type": "remove"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-soul-cage",
+          "at": "2026-12-03T15:17:11.867Z",
+          "leavesNote": "Advantage on a check or save instead of an attack, catching the soul at death, the six-use count, the revival block, Query Soul and the Eyes of the Dead sensor stay with the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:steel-wind-strike",
@@ -21998,6 +23164,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-03T15:12:56.742Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-storm-sphere",
+          "client": "gm",
+          "rule": "fcca9338cc7a7bc18a5a9c9ea48a8966b37fb271f7b69d923b1d75ae781dacd9"
+        },
         "gates": {
           "at": "2026-12-03T14:51:44.225Z",
           "core": "0.297.1",
@@ -22014,14 +23188,6 @@
           "items": {
             "ddb-importer": "5df11e445d03def3550ab2a0b4d3bd252ff80941375fb537fb3f649fafac1a22"
           }
-        },
-        "played": {
-          "at": "2026-12-03T15:12:56.742Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xge/xge-spell-storm-sphere",
-          "client": "gm",
-          "rule": "fcca9338cc7a7bc18a5a9c9ea48a8966b37fb271f7b69d923b1d75ae781dacd9"
         }
       },
       "why": "Save on ending a turn in the sphere, bonus action lightning with advantage if the target is inside it; conditions not in data.",
@@ -22121,10 +23287,59 @@
           "confidence": 0.7,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.453Z",
+          "core": "0.297.1",
+          "rule": "f005c708b21ef872be4d9b2a256ad93ae32c196f6e25f24b3550be644bd671ae",
+          "emits": "085fd7d5d40196d3db92c390bb077e4bf3376851599174c428b11fbf870604da",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "e11761ae1837316f06330dd6cd2289f404eb03f8053d54ad60ce5a9d647c77f4"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:53:38.463Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-summon-greater-demon",
+          "client": "gm",
+          "rule": "f005c708b21ef872be4d9b2a256ad93ae32c196f6e25f24b3550be644bd671ae"
         }
       },
       "why": "Summoned demon with initiative, a Charisma save each turn to keep control, and a blood circle; data lacks summon details.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The summoned demon joins the caster's running combat with an initiative roll of its own, and its token is removed once its hit points reach 0.",
+        "entry": {
+          "summon": {
+            "initiative": "own",
+            "vanishesAtZero": true
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-summon-greater-demon",
+          "at": "2026-12-03T15:17:12.854Z",
+          "leavesNote": "Verbal commands, the end-of-turn Charisma save and lost control, the true-name disadvantage, the blood circle, and the 1d6-round stay after an early end of concentration stay with the GM."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:summon-lesser-demons",
@@ -22180,10 +23395,60 @@
             "by": "reader-xge-008",
             "confidence": 0.65
           }
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.453Z",
+          "core": "0.297.1",
+          "rule": "699eff746cb5ed75591401b4f52ef1c8a62ed37a67090d6ada3d8e55d53f7d1c",
+          "emits": "1acfb9084456283d5ffb35bee49ae3cc64a6882a7969a039f28a76d5fab3543d",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "ee051c3993d10d9ab1602f4c3010a936766eef83a8b3754c3b7feb60de90ff3b"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:54:57.235Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-summon-lesser-demons",
+          "client": "gm",
+          "rule": "699eff746cb5ed75591401b4f52ef1c8a62ed37a67090d6ada3d8e55d53f7d1c"
         }
       },
       "why": "Summon activity exists but text needs hostile-to-all behavior, group initiative, optional blood circle barrier, and a table roll.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Each demon placed by the spell gets a hostile token no player owns, joins the running combat with rolled initiative, and is removed at 0 hit points.",
+        "entry": {
+          "summon": {
+            "initiative": "own",
+            "hostile": true,
+            "vanishesAtZero": true
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-summon-lesser-demons",
+          "at": "2026-12-03T15:17:13.841Z",
+          "leavesNote": "The table roll for how many demons, the GM's pick of demon, one shared group initiative, their nearest-target behaviour, and the optional blood circle that keeps them out stay with the GM."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:synaptic-static",
@@ -22294,10 +23559,83 @@
           "confidence": 0.7,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.454Z",
+          "core": "0.297.1",
+          "rule": "11147f8d4ee6e45afec21c4e8bbad790a21791da8080cd3881d02367404f609f",
+          "emits": "dd0731bc504e257f6967480871fd5245d13c51cfe9333d398777f4914a09ac6a",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "43a9ae1f5557f386d6d9d5d61ce65b228fe895c3723ed50a106b985e634ad010"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:56:18.819Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-temple-of-the-gods",
+          "client": "gm",
+          "rule": "11147f8d4ee6e45afec21c4e8bbad790a21791da8080cd3881d02367404f609f"
         }
       },
       "why": "Temple that blocks chosen creature types with a Charisma save and a d4 penalty to rolls inside; data has a generic save only.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The cast lays a lasting cube that rolls nothing when placed; a celestial, elemental, fey, fiend or undead stepping in rolls the item's Charisma save, other kinds are left alone.",
+        "entry": {
+          "selfZone": {
+            "saveTemOfTheGodI": {
+              "type": "cube",
+              "size": 120,
+              "units": "ft"
+            }
+          },
+          "quietPose": true,
+          "targets": {
+            "types": [
+              "celestial",
+              "elemental",
+              "fey",
+              "fiend",
+              "undead"
+            ]
+          },
+          "triggers": [
+            {
+              "on": "enter",
+              "do": [
+                {
+                  "type": "replay",
+                  "activity": "saveTemOfTheGodI"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-temple-of-the-gods",
+          "at": "2026-12-03T15:17:14.854Z",
+          "leavesNote": "All five kinds are opposed (no pick at the cast); a failed save does not push out or bar for a day; the d4 penalty, healing bonus, divination ward, walls, door and light stay manual."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:tensers-transformation",
@@ -22349,10 +23687,87 @@
           "confidence": 0.9,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.454Z",
+          "core": "0.297.1",
+          "rule": "c4f7366f33aee0376fac71dc0c2abcf83107fd1c4e6965922b9a63e5415bdd31",
+          "emits": "51614af37de13c4f2268beb32bea8f004cd7b1912b651b96f7f485ec0e5ce0af",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "1b6c13d83bc6560c5205766a1a475a90da14910a9b3b62a0228ff4b387d1c5f1"
+          }
         }
       },
       "why": "Large set of self buffs: temporary HP, advantage on weapon attacks, extra force damage, extra attack, exhaustion save at end.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Casting leaves a concentration-bound marker on the caster; while it lasts, simple and martial weapon attacks roll with advantage and weapon hits add 2d12 force.",
+        "entry": {
+          "trace": {
+            "activity": "utilityTenseTran",
+            "show": true
+          },
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "via": "effect",
+              "if": {
+                "source.hasEffect": "tensers-transformation",
+                "activity.weaponKind": [
+                  "simpleM",
+                  "simpleR",
+                  "martialM",
+                  "martialR"
+                ]
+              },
+              "do": [
+                {
+                  "type": "advantage"
+                }
+              ]
+            },
+            {
+              "on": "preDamageRoll",
+              "via": "effect",
+              "if": {
+                "source.hasEffect": "tensers-transformation",
+                "activity.isAttack": true,
+                "activity.isWeapon": true
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "2d12",
+                  "damageType": "force"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-tensers-transformation",
+          "at": "2026-12-03T15:17:15.887Z",
+          "leavesNote": "The 50 temporary hit points, weapon, armor and save proficiencies, the second attack, the ban on casting, and the end-of-spell Constitution save against exhaustion."
+        }
+      },
+      "state": "gated"
     },
     {
       "key": "xge:spell:thunder-step",
@@ -23017,10 +24432,56 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.455Z",
+          "core": "0.297.1",
+          "rule": "c5dcb7b23a9416712aa92501627ac11abb7ca2a55e43c8a6b8db6894c29c62f5",
+          "emits": "029b6a1c3a9b8dee274a96bc84dcaeb83fb3e959125cfdeda9abd0e191d29812",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "c33a5b0a323c7b3f6a3e5146418c27cb8b8d1b65210cf300658707b766358c5a"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T15:59:17.979Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-wall-of-water",
+          "client": "gm",
+          "rule": "c5dcb7b23a9416712aa92501627ac11abb7ca2a55e43c8a6b8db6894c29c62f5"
         }
       },
       "why": "Difficult terrain, ranged attack disadvantage through it, halved fire damage and freezing; data has no effects.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The zone laid by either the straight wall or the ring becomes magical difficult terrain.",
+        "entry": {
+          "difficultTerrain": {}
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-wall-of-water",
+          "at": "2026-12-03T15:17:16.998Z",
+          "leavesNote": "Ranged weapon attack disadvantage across the water, halving fire that crosses it, and cold spells freezing 5-foot sections with their own AC and hit points stay with the GM."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:warding-wind",
@@ -23072,10 +24533,90 @@
           "confidence": 0.8,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.456Z",
+          "core": "0.297.1",
+          "rule": "0d965e45b762e53585a84ae4beba94bd494b5fb656de4ec58acca22b317a8163",
+          "emits": "ab877951d9fab1ae2ee2ad9c67b9f11b19a13b91b2f02287547f12e477204c5b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "99d980bfd2b80a73eaa8750a0a818eefe8b6fad963d908c21d8455cd0e4a463b"
+          }
         }
       },
       "why": "Moving wind zone with deafness, difficult terrain and ranged attack disadvantage in or out; data has no effects.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "While the caster concentrates on it, ranged weapon attacks the caster makes at, or suffers from, a creature beyond 10 feet roll with disadvantage.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "if": {
+                "activity.isAttack": true,
+                "activity.isWeapon": true,
+                "activity.isMelee": false,
+                "source.hasEffect": "warding-wind",
+                "not": {
+                  "target.within": {
+                    "distance": 10,
+                    "units": "ft"
+                  }
+                }
+              },
+              "do": [
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            },
+            {
+              "on": "preAttackRoll",
+              "defends": true,
+              "if": {
+                "activity.isAttack": true,
+                "activity.isWeapon": true,
+                "activity.isMelee": false,
+                "target.hasEffect": "warding-wind",
+                "not": {
+                  "target.within": {
+                    "distance": 10,
+                    "units": "ft"
+                  }
+                }
+              },
+              "do": [
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-warding-wind",
+          "at": "2026-12-03T15:17:17.985Z",
+          "leavesNote": "The moving 10-foot zone itself: deafness inside, difficult terrain for others, flames and fog, and ranged shots that cross the wind without involving the caster."
+        }
+      },
+      "state": "gated"
     },
     {
       "key": "xge:spell:watery-sphere",
@@ -23398,10 +24939,58 @@
           "confidence": 0.9,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-03T15:17:25.457Z",
+          "core": "0.297.1",
+          "rule": "1e1fa18ae651f595bf0d537ecbde582358740c4eec014a6d520782cf0dd86cf1",
+          "emits": "cab03b4ce449bc0e11cd1bc23f20f1572a5e59fc32aeb6e4bd4b7a366e6ece38",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "8a097ab17a62f3dc86b729a84ed307d05d6266d2ad011c7d007b3bc3b9a3cf80"
+          }
+        },
+        "played": {
+          "at": "2026-12-03T16:02:18.652Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-wrath-of-nature",
+          "client": "gm",
+          "rule": "1e1fa18ae651f595bf0d537ecbde582358740c4eec014a6d520782cf0dd86cf1"
         }
       },
       "why": "Needs per-turn area damage at turn start, end-of-turn restrain with repeated check to escape, bonus-action rock attack and difficult terrain; data covers only one save activity.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The cube the spell lays becomes magical difficult terrain that the caster's side crosses at normal cost and foes pay double for.",
+        "entry": {
+          "difficultTerrain": {
+            "enemiesOnly": true
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-wrath-of-nature",
+          "at": "2026-12-03T15:17:18.965Z",
+          "leavesNote": "GM trims terrain to grassy ground; the tree whips at turn start, the roots grab at turn end with its Str save, and the bonus-action rock attack stay manual: the item has one mixed Dex activity."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:spell:zephyr-strike",

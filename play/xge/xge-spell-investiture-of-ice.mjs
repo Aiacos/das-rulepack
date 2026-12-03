@@ -3,24 +3,65 @@ import { handWritten } from "../lib/handwritten.mjs";
 
 const json = (await import("./xge-spell-investiture-of-ice.json", { with: { type: "json" } })).default;
 const ITEM = "Compendium.world.ddb-base-world-ddb-spells.Item.ddbInvesOfIce14I";
+const CAST = "ddbInvestIceCast";
 const CONE = "ddbInvestIceCone";
 const SLOW = "WKqg3E2XlS5cOF63";
 const FOE = "mmBanditCaptain0";
 
-// covers: a foe that fails the cone's save carries the slow through its own turn, and loses it when the caster's turn returns.
+// covers: once the spell is cast (its enchantment switched on), the cold cone can be used; a foe that fails the cone's save
+// carries the slow through its own turn, and loses it when the caster's turn returns.
 export default handWritten(json, async (h) => {
   const { ctx } = h;
   const caster = await h.caster();
   const foe = await h.target(FOE);
   if (!caster || !foe) { h.expect(false, "the creatures could not be placed"); return; }
   const itemId = await h.give(caster, ITEM, { spell: true });
+  const grid = await ctx.gridSize();
 
-  // The ending is read in a combat: the effect must be placed while it runs (the engine notes the turn of its placement).
+  // The cone is a rider of the spell's own enchantment: dnd5e hides it (and refuses its use) until that enchantment is on.
+  // Which save activity of the item can be used now: the cone itself, or a copy of it under another id, by the cone's name.
+  const CONES = `const item = ${h.actorOf(caster)}?.items.get(${JSON.stringify(itemId)});
+    const src = item?.system?.activities?.get(${JSON.stringify(CONE)});
+    const all = [...(item?.system?.activities ?? [])].filter((a) => a.type === "save"
+      && (a.id === ${JSON.stringify(CONE)} || (!!src?.name && a.name === src.name)));
+    return all.map((a) => ({ id: a.id, hidden: !!a.isHidden, rider: !!a.isRider }));`;
+  h.log(`before the cast: ${JSON.stringify(await h.script(CONES))}`);
+
+  // The concentration the cast begins is ended after the run (the item lent for the run goes with it anyway).
+  ctx.restore(async () => {
+    const doc = await h.documentOf(caster).catch(() => null);
+    if (!doc) return;
+    for (const e of await h.effectsFrom(caster, itemId).catch(() => [])) {
+      await ctx.call("remove-embedded-effect", { ...doc.target, effectId: e._id ?? e.id }).catch(() => {});
+    }
+  });
+
+  // The cast: the enchant activity (rolls nothing: its use is not settled), its 10-foot ground laid around the caster.
+  const box = await ctx.box(caster);
+  const cast = await ctx.use({ tokenId: caster.id, itemId, activityId: CAST, targetTokenIds: [], consume: false,
+    usageConfig: { create: { measuredTemplate: false } },
+    area: { shape: "circle", x: box.x + box.width / 2, y: box.y + box.height / 2, radius: 2.5 * grid } });
+  if (cast?.used === false || !cast?.usageMessageId) {
+    throw new Error(`the use of activity ${CAST} was refused (${cast?.reason ?? cast?.error ?? "no usage message"})`);
+  }
+  if (cast.regionId) {
+    ctx.restore(() => ctx.call("delete-scene-object", { type: "Region", objectId: cast.regionId }).catch(() => {}));
+  }
+
+  // The cone becomes usable once the enchantment is on: the visible one is used (its own id first).
+  let cones = [];
+  await h.until(async () => (cones = (await h.script(CONES)) ?? []).some((a) => !a.hidden), 16);
+  const usable = cones.find((a) => a.id === CONE && !a.hidden) ?? cones.find((a) => !a.hidden) ?? null;
+  h.log(`after the cast: ${JSON.stringify(cones)}; cone used: ${usable?.id ?? "none"}`);
+  h.expect(!!usable, "check 1: the cast makes the cold cone usable");
+  if (!usable) return;
+
+  // The ending is read in a combat: the slow must be placed while it runs (the engine notes the turn of its placement).
   if (!(await h.combat(caster, foe))) return;
-  if (!(await h.casterTurn(caster))) { h.expect(false, "check 1: the caster's turn never came back"); return; }
+  if (!(await h.casterTurn(caster))) { h.expect(false, "check 2: the caster's turn never came back"); return; }
 
   // The cone is laid over the foe's square and used until the foe fails its save.
-  const use = { caster, itemId, activityId: CONE, targets: [foe], consume: false,
+  const use = { caster, itemId, activityId: usable.id, targets: [foe], consume: false,
     area: { shape: "rectangle", ...(await ctx.box(foe)) } };
   const done = await h.useUntil("failedSave", use, foe);
   if (!done) return;
@@ -32,18 +73,18 @@ export default handWritten(json, async (h) => {
   // What this use left on the foe from the lent item: the slow (item effect SLOW; the misses' leftovers were removed).
   const placed = (await h.effectsFrom(foe, itemId)).filter((e) => !e.disabled);
   h.log(`after the failed save (item effect ${SLOW} expected): ${placed.map((e) => `${e.name} (${e._id ?? e.id})`).join(", ") || "nothing"}`);
-  h.expect(placed.length > 0, "check 1: the failed save leaves the slow on the foe");
+  h.expect(placed.length > 0, "check 2: the failed save leaves the slow on the foe");
   if (!placed.length) return;
   const ids = new Set(placed.map((e) => e._id ?? e.id));
   const present = async () => (await h.effects(foe)).some((e) => ids.has(e._id ?? e.id));
 
   // The foe's own turn begins: the slow still holds.
   await h.nextTurn();
-  h.expect(await present(), "check 2: the slow is still on the foe during its own turn");
+  h.expect(await present(), "check 3: the slow is still on the foe during its own turn");
 
   // The caster's next turn begins: the slow is removed (not merely suspended).
   await h.nextTurn();
   const gone = await h.until(async () => !(await present()), 10);
   h.log(`at the caster's next turn: ${gone ? "removed" : "still there"}`);
-  h.expect(gone, "check 3: the slow is removed when the caster's next turn starts");
+  h.expect(gone, "check 4: the slow is removed when the caster's next turn starts");
 });

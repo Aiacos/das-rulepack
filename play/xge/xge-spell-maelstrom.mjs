@@ -7,8 +7,9 @@ const CAST = "utilityMaelstrom";
 const ONGOING = "addOngoinSave1II";
 const FOE = "mmBanditCaptain0";
 
-// covers: the whirl laid on a foe slows movement, lasts, makes the foe save again with the ongoing activity when its turn
-// starts inside, and a saved roll of that activity costs it nothing.
+// covers: the whirl laid on a foe slows movement, lasts, makes the foe save again with the ongoing activity when its own turn
+// starts inside (turns are advanced until that turn comes, whatever combatant was current at the cast), and a saved roll of
+// that activity costs it nothing.
 export default handWritten(json, async (h) => {
   const { ctx } = h;
   const caster = await h.caster();
@@ -39,15 +40,27 @@ export default handWritten(json, async (h) => {
   h.log(`zone behaviors: ${behaviors.join(", ") || "none"}`);
   h.expect(behaviors.includes("dnd5e.difficultTerrain"), "check 1: the whirl zone is difficult terrain");
 
-  // The foe's turn starts inside the zone: the zone, still there, replays the ongoing save against it.
+  // Turns go on until the foe's own turn has started inside the zone and the zone has replayed against it. The combat is
+  // started without initiative and the order set afterwards, so the combatant current at the cast may be the foe itself:
+  // one turn on is then the caster's, not the foe's (the first play looked only there and saw nothing).
   const tickOf = (m) => m?.flags?.["dnd5e-combat"]?.areaTick ?? m?.flags?.areaTick ?? null;
+  const current = async () => {
+    const got = await ctx.combat();
+    const c = got?.combat ?? got?.combats?.[0] ?? got ?? null;
+    return (c?.combatants ?? []).find((x) => x.id === c?.currentCombatantId)?.tokenId ?? null;
+  };
   let replayed = null;
-  if (await h.nextTurn()) {
-    for (let k = 0; k < 16 && !replayed; k++) {
+  for (let i = 0; i < 4 && !replayed; i++) {
+    if (!(await h.nextTurn())) break;
+    const whose = await current();
+    for (let k = 0; k < 12 && !replayed; k++) {
       await h.pause(500);
       replayed = (await ctx.messagesSince(since)).find((m) => m.type === "usage" && tickOf(m)?.event === "turnStart"
         && String(tickOf(m)?.token ?? "").endsWith(`.Token.${foe.id}`)) ?? null;
+      if (whose !== foe.id && k >= 3) break;
     }
+    h.log(`turn ${i + 1}: ${whose === foe.id ? "the foe" : whose === caster.id ? "the caster" : whose ?? "nobody"}, `
+      + `replay ${replayed?.id ?? "none"}`);
   }
   const still = !!(await regionData());
   const activity = replayed

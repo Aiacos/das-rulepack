@@ -493,6 +493,58 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "abi-dalzims-horrid-wilting",
+    "name": "Abi-Dalzim's Horrid Wilting",
+    "page": 150,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Leaves construct and undead creatures in the cube untouched (no save, no damage); creatures of the plant type roll the save at Disadvantage.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "target.creatureType": [
+            "construct",
+            "undead"
+          ]
+        }
+      },
+      "saveDisadvantageFor": [
+        "plant"
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "chaos-bolt",
+    "name": "Chaos Bolt",
+    "page": 151,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "On a hit with equal d8 faces, a free extra bolt can be aimed at a new creature within 30 ft of the struck one, with fresh attack and damage, never at one already struck this cast.",
+    "entry": {
+      "leap": {
+        "radius": 30,
+        "units": "ft",
+        "max": "99"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "create-bonfire",
     "name": "Create Bonfire",
     "page": 152,
@@ -574,6 +626,141 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "druid-grove",
+    "name": "Druid Grove",
+    "page": 154,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Casting lays a 30 ft fog zone where the caster points: sight through it is cut and moving inside costs triple.",
+    "entry": {
+      "selfZone": {
+        "utilityDruidGrov": {
+          "type": "cube",
+          "size": 30,
+          "units": "ft"
+        }
+      },
+      "obscures": true,
+      "difficultTerrain": {
+        "cost": 3
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "dust-devil",
+    "name": "Dust Devil",
+    "page": 154,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The 15-foot square laid by the cast lasts; a creature finishing its turn in it rolls the item's Ongoing Save activity (Strength, bludgeoning, half on success).",
+    "entry": {
+      "triggers": [
+        {
+          "on": "turnEnd",
+          "do": [
+            {
+              "type": "replay",
+              "activity": "addOngoinSave1II"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "elemental-bane",
+    "name": "Elemental Bane",
+    "page": 155,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The cast rolls no damage (the imported save carries five 2d6 parts it should not deal), and the GM is told what to track.",
+    "entry": {
+      "noDamage": [
+        "saveElemenBaneII"
+      ],
+      "gmAlert": {
+        "text": "Elemental Bane: ask which of the five types was picked. On a failed save, the first hit of that type each turn adds 2d6 more of it, and the creature's resistance to it is ignored while the spell lasts. Apply both by hand."
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "enemies-abound",
+    "name": "Enemies Abound",
+    "page": 155,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "A creature whose sheet lists immunity to the Frightened condition is spared by the spell: no saving throw is rolled for it.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "target.immuneTo": "frightened"
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "flame-arrows",
+    "name": "Flame Arrows",
+    "page": 156,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Casting marks a chosen ammo stack for one hour with twelve charges; each arrow or bolt hit then adds the item's fire die and spends a charge, and the cast itself rolls no damage.",
+    "entry": {
+      "coats": {
+        "activity": "damageFlameArrow",
+        "damage": "damageFlameArrow",
+        "damageTypes": [
+          "piercing"
+        ],
+        "seconds": 3600,
+        "ammunition": 12
+      },
+      "noDamage": [
+        "damageFlameArrow"
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "gust",
     "name": "Gust",
     "page": 157,
@@ -602,6 +789,29 @@ export const RULES = book(BOOK, [
     "partial": {
       "out-of-combat": 2
     }
+  },
+
+  {
+    "identifier": "infernal-calling",
+    "name": "Infernal Calling",
+    "page": 158,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The summoned fiend gets a hostile token owned by no player, rolls its own initiative, and is removed when its hit points reach 0.",
+    "entry": {
+      "summon": {
+        "initiative": "own",
+        "hostile": true,
+        "vanishesAtZero": true
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
   },
 
   {
@@ -716,6 +926,332 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "investiture-of-wind",
+    "name": "Investiture of Wind",
+    "page": 160,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "While the caster keeps concentration on this spell, weapon attacks rolled at range against the caster have Disadvantage.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "defends": true,
+          "if": {
+            "target.hasEffect": "investiture-of-wind",
+            "activity.isWeapon": true,
+            "activity.isMelee": false
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "maddening-darkness",
+    "name": "Maddening Darkness",
+    "page": 160,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The placed sphere fills with magical darkness that darkvision cannot pierce, and any creature beginning its turn inside rolls the item's Ongoing Save activity.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "turnStart",
+          "do": [
+            {
+              "type": "replay",
+              "activity": "addOngoinSave1II"
+            }
+          ]
+        }
+      ],
+      "light": {
+        "on": "area",
+        "darkness": true
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "maelstrom",
+    "name": "Maelstrom",
+    "page": 160,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The whirlpool zone lasts and replays the Strength save on each creature beginning its turn inside; a success takes no harm, and the zone slows movement.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "turnStart",
+          "do": [
+            {
+              "type": "replay",
+              "activity": "addOngoinSave1II"
+            }
+          ]
+        }
+      ],
+      "quietPose": true,
+      "saveDamage": {
+        "addOngoinSave1II": "none"
+      },
+      "difficultTerrain": {}
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "magic-stone",
+    "name": "Magic Stone",
+    "page": 160,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The pebble attack gets its 60-foot throwing range, so a foe farther away raises the engine's out-of-range warning.",
+    "entry": {
+      "ranges": {
+        "attackMagicStone": {
+          "value": 60,
+          "units": "ft"
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "mass-polymorph",
+    "name": "Mass Polymorph",
+    "page": 160,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "When every chosen creature passes its Wisdom save, the caster's concentration on the spell drops, since nobody was changed.",
+    "entry": {
+      "endsWhen": {
+        "unaffected": "failedSave"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "maximilians-earthen-grasp",
+    "name": "Maximilian's Earthen Grasp",
+    "page": 161,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "While the caster still concentrates on it, using the spell again is the hand's squeeze: no new slot, no new concentration, and a saved squeeze does not end the spell.",
+    "entry": {
+      "recast": true
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "melfs-minute-meteors",
+    "name": "Melf's Minute Meteors",
+    "page": 161,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "While concentration on the spell lasts, using its save activity again is a recast: no slot, the same concentration kept, paid with the bonus action.",
+    "entry": {
+      "recast": true,
+      "recastCost": "bonus"
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "shadow-of-moil",
+    "name": "Shadow of Moil",
+    "page": 164,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Casting marks the caster with a concentration-bound trace; any attacker that lands a hit from 10 feet or closer then takes the item's necrotic roll.",
+    "entry": {
+      "trace": {
+        "activity": "damageShadOfMoiI",
+        "show": true
+      },
+      "noDamage": [
+        "damageShadOfMoiI"
+      ],
+      "triggers": [
+        {
+          "on": "isHit",
+          "via": "effect",
+          "if": {
+            "target.within": {
+              "distance": 10,
+              "units": "ft"
+            }
+          },
+          "do": [
+            {
+              "type": "damage",
+              "to": "source",
+              "activity": "damageShadOfMoiI"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "sickening-radiance",
+    "name": "Sickening Radiance",
+    "page": 164,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The cast lays a lasting sphere that reruns the ongoing Con save on entry and at turn start; a success deals nothing; a creature that fails glows 5 ft and cannot stay invisible.",
+    "entry": {
+      "selfZone": {
+        "utilitySickeRadi": {
+          "type": "sphere",
+          "size": 30,
+          "units": "ft"
+        }
+      },
+      "triggers": [
+        {
+          "on": [
+            "enter",
+            "turnStart"
+          ],
+          "do": [
+            {
+              "type": "replay",
+              "activity": "addOngoinSave1II"
+            }
+          ]
+        }
+      ],
+      "saveDamage": {
+        "addOngoinSave1II": "none"
+      },
+      "light": {
+        "on": "effect",
+        "dim": 5,
+        "units": "ft"
+      },
+      "revealsInvisible": true
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "soul-cage",
+    "name": "Soul Cage",
+    "page": 165,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Borrow Experience marks the caster; the mark grants Advantage on its next attack roll, is spent by that roll, and drops when the caster's next turn begins.",
+    "entry": {
+      "trace": {
+        "activity": "addBorrowExperi3",
+        "show": true
+      },
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "if": {
+            "source.hasEffect": "soul-cage"
+          },
+          "do": [
+            {
+              "type": "advantage"
+            },
+            {
+              "type": "consume",
+              "side": "source"
+            }
+          ]
+        },
+        {
+          "on": "startOfTurn",
+          "via": "effect",
+          "do": [
+            {
+              "type": "remove"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "storm-sphere",
     "name": "Storm Sphere",
     "page": 166,
@@ -757,6 +1293,97 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "summon-greater-demon",
+    "name": "Summon Greater Demon",
+    "page": 166,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The summoned demon joins the caster's running combat with an initiative roll of its own, and its token is removed once its hit points reach 0.",
+    "entry": {
+      "summon": {
+        "initiative": "own",
+        "vanishesAtZero": true
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "summon-lesser-demons",
+    "name": "Summon Lesser Demons",
+    "page": 167,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Each demon placed by the spell gets a hostile token no player owns, joins the running combat with rolled initiative, and is removed at 0 hit points.",
+    "entry": {
+      "summon": {
+        "initiative": "own",
+        "hostile": true,
+        "vanishesAtZero": true
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "temple-of-the-gods",
+    "name": "Temple of the Gods",
+    "page": 167,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The cast lays a lasting cube that rolls nothing when placed; a celestial, elemental, fey, fiend or undead stepping in rolls the item's Charisma save, other kinds are left alone.",
+    "entry": {
+      "selfZone": {
+        "saveTemOfTheGodI": {
+          "type": "cube",
+          "size": 120,
+          "units": "ft"
+        }
+      },
+      "quietPose": true,
+      "targets": {
+        "types": [
+          "celestial",
+          "elemental",
+          "fey",
+          "fiend",
+          "undead"
+        ]
+      },
+      "triggers": [
+        {
+          "on": "enter",
+          "do": [
+            {
+              "type": "replay",
+              "activity": "saveTemOfTheGodI"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "wall-of-sand",
     "name": "Wall of Sand",
     "page": 170,
@@ -772,6 +1399,46 @@ export const RULES = book(BOOK, [
       "walls": {
         "move": false,
         "sight": true
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "wall-of-water",
+    "name": "Wall of Water",
+    "page": 170,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The zone laid by either the straight wall or the ring becomes magical difficult terrain.",
+    "entry": {
+      "difficultTerrain": {}
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "wrath-of-nature",
+    "name": "Wrath of Nature",
+    "page": 171,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The cube the spell lays becomes magical difficult terrain that the caster's side crosses at normal cost and foes pay double for.",
+    "entry": {
+      "difficultTerrain": {
+        "enemiesOnly": true
       }
     },
     "uncovered": [
