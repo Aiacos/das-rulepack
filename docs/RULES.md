@@ -533,6 +533,7 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Maximilian's Earthen Grasp | Spell | p.161 | Held: review disagrees |
 | Sickening Radiance | Spell | p.164 | Held: review disagrees |
 | Storm Sphere | Spell | p.166 | Held: review disagrees |
+| Wall of Sand | Spell | p.170 | Held: not reviewed yet |
 | Whirlwind | Spell | p.171 | Held: review disagrees |
 
 ### AI · Acquisitions Incorporated (2019)
@@ -559,7 +560,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-157 rules: 95 played, 62 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 57 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 228 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 3, review disagrees 91, reviewer unsure 5, reviewer could not express it 22, the source gives no page: a person supplies it 4).
+157 rules: 95 played, 62 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 57 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 229 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 91, reviewer unsure 5, reviewer could not express it 22, the source gives no page: a person supplies it 4).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

@@ -6842,6 +6842,28 @@
       ],
       "baseline": [],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-p1s-01",
+      "at": "2026-12-03T10:38:47.587Z",
+      "agrees": "unsure",
+      "result": "read",
+      "confidence": 0.65,
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "move": {
+              "mode": "push",
+              "distance": 20
+            }
+          }
+        }
+      ],
+      "onlyDraft": [],
+      "onlyReview": []
     }
   },
   {
@@ -7299,6 +7321,60 @@
           "review": "expect.move.distance=10;expect.move.mode=push;given.roll=failedSave"
         }
       ]
+    },
+    "second": {
+      "by": "reviewer-p1s-01",
+      "at": "2026-12-03T10:38:46.958Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.8,
+      "assert": [
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "bludgeoning"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "move": {
+              "mode": "push",
+              "distance": 10
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=bludgeoning;given.roll=failedSave"
+      ],
+      "withFirst": true
     }
   },
   {
@@ -7377,6 +7453,53 @@
       ],
       "baseline": [],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-p1s-01",
+      "at": "2026-12-03T10:38:46.958Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.85,
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "poison"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "move": {
+              "mode": "random",
+              "distance": 5
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        }
+      ],
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=0;given.roll=savedSave",
+        "expect.damage.fraction=1;expect.damage.type=poison;given.roll=failedSave"
+      ],
+      "withFirst": true
     }
   },
   {
@@ -7561,6 +7684,52 @@
       ],
       "baseline": [],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-p1s-01",
+      "at": "2026-12-03T10:38:46.958Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.75,
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "cold"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        }
+      ],
+      "onlyDraft": [
+        "expect.ends=casterTurnStart"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;given.roll=savedSave",
+        "expect.damage.fraction=1;expect.damage.type=cold;given.roll=failedSave"
+      ],
+      "withFirst": true
     }
   },
   {
@@ -7833,6 +8002,53 @@
       ],
       "baseline": [],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-p1s-01",
+      "at": "2026-12-03T10:38:46.958Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.7,
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "bludgeoning"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave",
+            "targetStatus": "restrained"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;given.roll=savedSave;given.targetStatus=restrained",
+        "expect.damage.fraction=1;expect.damage.type=bludgeoning;given.roll=failedSave"
+      ],
+      "withFirst": true
     }
   },
   {

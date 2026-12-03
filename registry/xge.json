@@ -10279,6 +10279,13 @@
           "core": "0.297.1",
           "rule": "c8a86c489e8e076ce5afb66f1f000b4f6c76b5d1c48de7a244d6ace10b67baed"
         },
+        "reviewed": {
+          "by": "reviewer-p1-02",
+          "at": "2026-12-03T10:29:10.182Z",
+          "agrees": true,
+          "rule": "c8a86c489e8e076ce5afb66f1f000b4f6c76b5d1c48de7a244d6ace10b67baed",
+          "confidence": 0.8
+        },
         "gates": {
           "at": "2026-12-03T10:25:43.156Z",
           "core": "0.297.1",
@@ -10295,13 +10302,6 @@
           "items": {
             "plutonium": "fe4a1e089d5bbab5b50f4f8371ce2dcc82273caf32e7a1b77adb11f3dff65273"
           }
-        },
-        "reviewed": {
-          "by": "reviewer-p1-02",
-          "at": "2026-12-03T10:29:10.182Z",
-          "agrees": true,
-          "rule": "c8a86c489e8e076ce5afb66f1f000b4f6c76b5d1c48de7a244d6ace10b67baed",
-          "confidence": 0.8
         }
       },
       "why": "no item data; Reaction to a hit or failed save for AC or save bonus, then spell restriction until end of next turn.",
@@ -16214,6 +16214,13 @@
           "core": "0.297.1",
           "rule": "5f7448dcb736050ef0fb41500fc387fd2529001f149a6b1c7c93f282d2007a36"
         },
+        "reviewed": {
+          "by": "reviewer-p1-01",
+          "at": "2026-12-03T10:29:08.095Z",
+          "agrees": true,
+          "rule": "5f7448dcb736050ef0fb41500fc387fd2529001f149a6b1c7c93f282d2007a36",
+          "confidence": 0.7
+        },
         "gates": {
           "at": "2026-12-03T10:25:43.160Z",
           "core": "0.297.1",
@@ -16231,13 +16238,6 @@
             "ddb-importer": "36594e36fbf015b31a53acb615ca364c002832b34adf066722aabf1ba12ccf17",
             "plutonium": "dbbbd522ef11897f46e9ef1a865c6fa52cb38fe202e0d5f9ef9d3470825405fe"
           }
-        },
-        "reviewed": {
-          "by": "reviewer-p1-01",
-          "at": "2026-12-03T10:29:08.095Z",
-          "agrees": true,
-          "rule": "5f7448dcb736050ef0fb41500fc387fd2529001f149a6b1c7c93f282d2007a36",
-          "confidence": 0.7
         }
       },
       "why": "Save activity has no effect or damage; the push on a failed save and the choice among three effects at cast are not in the data.",
@@ -17098,6 +17098,13 @@
           "core": "0.297.1",
           "rule": "e9105a8768be6d5142632acfa0b266988951c7ca4f60ee99ec739781596bc4ef"
         },
+        "reviewed": {
+          "by": "reviewer-p1-01",
+          "at": "2026-12-03T10:29:08.095Z",
+          "agrees": true,
+          "rule": "e9105a8768be6d5142632acfa0b266988951c7ca4f60ee99ec739781596bc4ef",
+          "confidence": 0.75
+        },
         "gates": {
           "at": "2026-12-03T10:25:43.162Z",
           "core": "0.297.1",
@@ -17114,13 +17121,6 @@
           "items": {
             "plutonium": "db92630e81a9d688d9b9631562d364ca45df571635c7a487f5493af4990493bd"
           }
-        },
-        "reviewed": {
-          "by": "reviewer-p1-01",
-          "at": "2026-12-03T10:29:08.095Z",
-          "agrees": true,
-          "rule": "e9105a8768be6d5142632acfa0b266988951c7ca4f60ee99ec739781596bc4ef",
-          "confidence": 0.75
         }
       },
       "why": "Nonmagical physical resistance, earthquake action with prone, passing through earth and ejection stun; data lacks most.",
@@ -20376,10 +20376,72 @@
           "confidence": 0.7,
           "keys": [],
           "similar": []
+        },
+        "drafted": {
+          "by": "drafter-p1r-02",
+          "at": "2026-12-03T10:38:45.292Z",
+          "core": "0.297.1",
+          "rule": "9fd4b97bd54ccc0f9421fcf8f09dd501915807a21163edc119fd9fe8185c1e37",
+          "person": true,
+          "because": "difficultTerrain"
+        },
+        "gates": {
+          "at": "2026-12-03T10:38:53.131Z",
+          "core": "0.297.1",
+          "rule": "9fd4b97bd54ccc0f9421fcf8f09dd501915807a21163edc119fd9fe8185c1e37",
+          "emits": "6dee7215afdf79ca445a93f0ecaf03215cfa86f404547a60b9c99f90e37ea33b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "43ea4862527e55f5286abb2dff14e4410ae51522deff2c5e7557c505286ff502"
+          }
         }
       },
       "why": "Blinded while in the wall and extra movement cost for crossing it; effect exists but no area trigger or cost.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Creatures inside the sand wall are blinded only while there, and moving through it costs triple.",
+        "entry": {
+          "zoneEffects": true,
+          "difficultTerrain": {
+            "cost": 3
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "its activity has no wall template and the item has no blinded effect to carry"
+          }
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "enter"
+            },
+            "expect": {
+              "condition": {
+                "applied": "blinded"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "xge:spell:wall-of-water",
