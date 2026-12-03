@@ -15373,15 +15373,16 @@
           "similar": []
         },
         "drafted": {
-          "by": "drafter-p1-01",
-          "at": "2026-12-03T10:24:06.862Z",
+          "by": "drafter-p1a-01",
+          "at": "2026-12-03T10:41:22.496Z",
           "core": "0.297.1",
-          "rule": "a6a776f13f6e6b19d0de97adf7e917934e19e4f66b8ddab6dc203b4c0e1bf77f"
+          "rule": "ac4a0b1056ab0e954ac50eb04b1115198dad59358fba63ba5e2266c0d00d7232",
+          "redrafted": true
         },
         "gates": {
-          "at": "2026-12-03T10:25:43.159Z",
+          "at": "2026-12-03T10:41:29.885Z",
           "core": "0.297.1",
-          "rule": "a6a776f13f6e6b19d0de97adf7e917934e19e4f66b8ddab6dc203b4c0e1bf77f",
+          "rule": "ac4a0b1056ab0e954ac50eb04b1115198dad59358fba63ba5e2266c0d00d7232",
           "emits": "4661c635dad385d327475ac6b998dc26d331e12fe04d27f9f488659aaa4cac0b",
           "passed": [
             "schema",
@@ -15399,7 +15400,7 @@
       "why": "Save when ending a turn near it, push away, bonus action to move it; data has ongoing save but no trigger or push.",
       "rule": {
         "handledIn": "table",
-        "adds": "A creature ending its turn by the dust devil makes the ongoing save again.",
+        "adds": "A creature that ends its turn next to the whirlwind is made to save again each turn.",
         "entry": {
           "triggers": [
             {
@@ -15419,7 +15420,7 @@
         "uncovered": [
           {
             "origin": "plutonium",
-            "because": "its one save activity lays no area for the zone to replay in"
+            "because": "its one save activity lays no area for a turn-end replay to use"
           }
         ],
         "assert": [
@@ -15456,8 +15457,12 @@
             "because": "no-key"
           },
           {
+            "unexpressed": "use-time-choice",
+            "count": 1
+          },
+          {
             "unexpressed": "no-key",
-            "count": 2
+            "count": 1
           }
         ]
       },
@@ -16719,15 +16724,16 @@
           "similar": []
         },
         "drafted": {
-          "by": "drafter-p1-01",
-          "at": "2026-12-03T10:24:06.862Z",
+          "by": "drafter-p1a-01",
+          "at": "2026-12-03T10:41:22.496Z",
           "core": "0.297.1",
-          "rule": "fac10d832a2672f76cc08aba5967d448667ea27b87b347835d4fa78764c9d0bf"
+          "rule": "da780fb0eebaabbec6d9291e131504e3a6f0ced7207f4a8413e41583e4aec941",
+          "redrafted": true
         },
         "gates": {
-          "at": "2026-12-03T10:25:43.161Z",
+          "at": "2026-12-03T10:41:29.887Z",
           "core": "0.297.1",
-          "rule": "fac10d832a2672f76cc08aba5967d448667ea27b87b347835d4fa78764c9d0bf",
+          "rule": "da780fb0eebaabbec6d9291e131504e3a6f0ced7207f4a8413e41583e4aec941",
           "emits": "805ed6fabaf32881ab64ff6a498dbee5facfe16cf352d2b221c096ead03b1493",
           "passed": [
             "schema",
@@ -16746,7 +16752,7 @@
       "why": "Failed save causes poison damage and a random 5 foot move without opportunity attacks; forced movement not in data.",
       "rule": {
         "handledIn": "table",
-        "adds": "A failed save moves the target 5 feet in a random direction.",
+        "adds": "A failed save moves the target 5 feet in a randomly rolled direction without provoking.",
         "entry": {
           "triggers": [
             {
@@ -16979,15 +16985,16 @@
           "similar": []
         },
         "drafted": {
-          "by": "drafter-p1-01",
-          "at": "2026-12-03T10:24:06.862Z",
+          "by": "drafter-p1a-01",
+          "at": "2026-12-03T10:41:22.496Z",
           "core": "0.297.1",
-          "rule": "b0afbdf261da9004dabc9fdcf4a14aced7d1a9f2920e7f793fdbb65d208dc919"
+          "rule": "c48a62721244e0dee663aff221b853c2800a3537e612b0fee2d5f6d1e82fa7ed",
+          "redrafted": true
         },
         "gates": {
-          "at": "2026-12-03T10:25:43.162Z",
+          "at": "2026-12-03T10:41:29.888Z",
           "core": "0.297.1",
-          "rule": "b0afbdf261da9004dabc9fdcf4a14aced7d1a9f2920e7f793fdbb65d208dc919",
+          "rule": "c48a62721244e0dee663aff221b853c2800a3537e612b0fee2d5f6d1e82fa7ed",
           "emits": "2e69ec4ceed5a1d747a627d30fc1b56af4bcc44b8df39a77a9a41d9890fd1616",
           "passed": [
             "schema",
@@ -17005,7 +17012,7 @@
       "why": "Immunity and resistance, icy difficult terrain around the caster, cone with halved speed on a failed save; effects need rules.",
       "rule": {
         "handledIn": "table",
-        "adds": "The speed penalty from the freezing cone lasts until the caster's next turn starts.",
+        "adds": "The slow from a failed save on the freezing cone ends when the caster's next turn begins.",
         "entry": {
           "effectEnds": {
             "WKqg3E2XlS5cOF63": "casterTurnStart"
@@ -17017,7 +17024,7 @@
         "uncovered": [
           {
             "origin": "plutonium",
-            "because": "its cone activity has no slow effect to end"
+            "because": "its item carries no effects: no slow, immunity or resistance to bind"
           }
         ],
         "assert": [
@@ -17027,6 +17034,16 @@
             },
             "expect": {
               "ends": "casterTurnStart"
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0.5
+              }
             }
           }
         ],

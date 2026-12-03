@@ -7214,8 +7214,8 @@
     "why": "Creatures ending a turn near it save; a fail deals damage and pushes, a success halves without push",
     "confidence": 0.75,
     "draft": {
-      "by": "drafter-p1-01",
-      "rule": "a6a776f13f6e6b19d0de97adf7e917934e19e4f66b8ddab6dc203b4c0e1bf77f",
+      "by": "drafter-p1a-01",
+      "rule": "ac4a0b1056ab0e954ac50eb04b1115198dad59358fba63ba5e2266c0d00d7232",
       "assert": [
         {
           "given": {
@@ -7253,13 +7253,17 @@
           "because": "no-key"
         },
         {
+          "unexpressed": "use-time-choice",
+          "count": 1
+        },
+        {
           "unexpressed": "no-key",
-          "count": 2
+          "count": 1
         }
       ]
     },
     "review": {
-      "rule": "a6a776f13f6e6b19d0de97adf7e917934e19e4f66b8ddab6dc203b4c0e1bf77f",
+      "rule": "ac4a0b1056ab0e954ac50eb04b1115198dad59358fba63ba5e2266c0d00d7232",
       "assert": [
         {
           "given": {
@@ -7375,6 +7379,13 @@
         "expect.damage.fraction=1;expect.damage.type=bludgeoning;given.roll=failedSave"
       ],
       "withFirst": true
+    },
+    "redraftedAgainst": {
+      "by": "drafter-p1a-01",
+      "at": "2026-12-03T10:41:22.496Z",
+      "result": "compared",
+      "agreesFirst": false,
+      "agreesSecond": false
     }
   },
   {
@@ -7384,8 +7395,8 @@
     "why": "Con save or poison damage and a random 5-foot move; nothing on a success",
     "confidence": 0.85,
     "draft": {
-      "by": "drafter-p1-01",
-      "rule": "fac10d832a2672f76cc08aba5967d448667ea27b87b347835d4fa78764c9d0bf",
+      "by": "drafter-p1a-01",
+      "rule": "da780fb0eebaabbec6d9291e131504e3a6f0ced7207f4a8413e41583e4aec941",
       "assert": [
         {
           "given": {
@@ -7410,7 +7421,7 @@
       ]
     },
     "review": {
-      "rule": "fac10d832a2672f76cc08aba5967d448667ea27b87b347835d4fa78764c9d0bf",
+      "rule": "da780fb0eebaabbec6d9291e131504e3a6f0ced7207f4a8413e41583e4aec941",
       "assert": [
         {
           "given": {
@@ -7500,6 +7511,13 @@
         "expect.damage.fraction=1;expect.damage.type=poison;given.roll=failedSave"
       ],
       "withFirst": true
+    },
+    "redraftedAgainst": {
+      "by": "drafter-p1a-01",
+      "at": "2026-12-03T10:41:22.496Z",
+      "result": "compared",
+      "agreesFirst": false,
+      "agreesSecond": false
     }
   },
   {
@@ -7618,8 +7636,8 @@
     "why": "Cold cone: half on a save; slowing on a fail lasts until the caster's next turn starts",
     "confidence": 0.7,
     "draft": {
-      "by": "drafter-p1-01",
-      "rule": "b0afbdf261da9004dabc9fdcf4a14aced7d1a9f2920e7f793fdbb65d208dc919",
+      "by": "drafter-p1a-01",
+      "rule": "c48a62721244e0dee663aff221b853c2800a3537e612b0fee2d5f6d1e82fa7ed",
       "assert": [
         {
           "given": {
@@ -7627,6 +7645,16 @@
           },
           "expect": {
             "ends": "casterTurnStart"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
           }
         }
       ],
@@ -7641,7 +7669,7 @@
       ]
     },
     "review": {
-      "rule": "b0afbdf261da9004dabc9fdcf4a14aced7d1a9f2920e7f793fdbb65d208dc919",
+      "rule": "c48a62721244e0dee663aff221b853c2800a3537e612b0fee2d5f6d1e82fa7ed",
       "assert": [
         {
           "given": {
@@ -7679,11 +7707,15 @@
         "expect.ends=casterTurnStart"
       ],
       "onlyReview": [
-        "expect.damage.fraction=0.5;expect.damage.type=cold;given.roll=savedSave",
         "expect.damage.fraction=1;expect.damage.type=cold;given.roll=failedSave"
       ],
       "baseline": [],
-      "detail": []
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0.5;given.roll=savedSave",
+          "review": "expect.damage.fraction=0.5;expect.damage.type=cold;given.roll=savedSave"
+        }
+      ]
     },
     "second": {
       "by": "reviewer-p1s-01",
@@ -7730,6 +7762,13 @@
         "expect.damage.fraction=1;expect.damage.type=cold;given.roll=failedSave"
       ],
       "withFirst": true
+    },
+    "redraftedAgainst": {
+      "by": "drafter-p1a-01",
+      "at": "2026-12-03T10:41:22.496Z",
+      "result": "compared",
+      "agreesFirst": false,
+      "agreesSecond": false
     }
   },
   {
@@ -8049,6 +8088,11 @@
         "expect.damage.fraction=1;expect.damage.type=bludgeoning;given.roll=failedSave"
       ],
       "withFirst": true
+    },
+    "redraftedAgainst": {
+      "by": "drafter-p1a-01",
+      "at": "2026-12-03T10:41:22.496Z",
+      "result": "rejected"
     }
   },
   {
@@ -8272,6 +8316,76 @@
       "onlyReview": [
         "expect.damage.fraction=1;expect.damage.type=bludgeoning;given.roll=failedSave",
         "expect.damage.fraction=1;expect.damage.type=lightning;given.roll=hit"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xge:spell:wall-of-sand",
+    "reason": "difficultTerrain",
+    "by": "reviewer-p2-01",
+    "why": "Zone with no save: being inside the sand gives blindness; the slowed movement and sight blocking have no word.",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-p1r-02",
+      "rule": "9fd4b97bd54ccc0f9421fcf8f09dd501915807a21163edc119fd9fe8185c1e37",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "condition": {
+              "applied": "blinded"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "9fd4b97bd54ccc0f9421fcf8f09dd501915807a21163edc119fd9fe8185c1e37",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "condition": {
+              "applied": "blinded"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.condition.applied=blinded;given.moment=enter"
+      ],
+      "onlyReview": [
+        "expect.condition.applied=blinded",
+        "expect.subjected=activity;given.moment=enter",
+        "expect.subjected=activity;given.moment=turnStart"
       ],
       "baseline": [],
       "detail": []
