@@ -161,10 +161,14 @@ export function bindSources(items, identifier, { monster } = {}) {
 }
 
 // A monster feature is named by the official item or by itself, never by a DDB Importer item (its names carry qualifiers).
-export const canonicalIdentifier = (items, name, kind) =>
-  items.find((i) => i.origin === "official" && i.match === "matched")?.identifier
-  ?? (kind === "monster" ? undefined : items.find((i) => i.origin === "ddb-importer" && i.match === "matched")?.identifier)
-  ?? slug(name);
+// An official item that stores no identifier (several packages ship such items) does not name the entry: dnd5e writes one
+// from the name when the item is created on a sheet, so the entry is named by the next origin or by its own name, and the
+// record's `sources` bind the official document to it. A monster feature keeps what it had (its identifier is scoped, R3).
+export const canonicalIdentifier = (items, name, kind) => {
+  const of = (origin) => items.find((i) => i.origin === origin && i.match === "matched")?.identifier;
+  if (kind === "monster") return of("official") ?? slug(name);
+  return of("official") || of("ddb-importer") || slug(name);
+};
 
 
 /**

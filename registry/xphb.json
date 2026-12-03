@@ -17178,6 +17178,13 @@
           "core": "0.297.1",
           "rule": "97243cdffd9138db1e7cd88f5539cc329a81ad04187c1b74b09d6c29f77aaff8"
         },
+        "reviewed": {
+          "by": "reviewer-w13-13",
+          "at": "2026-12-01T09:59:45.054Z",
+          "agrees": true,
+          "rule": "97243cdffd9138db1e7cd88f5539cc329a81ad04187c1b74b09d6c29f77aaff8",
+          "confidence": 0.8
+        },
         "gates": {
           "at": "2026-12-01T09:56:35.038Z",
           "core": "0.297.1",
@@ -17194,13 +17201,6 @@
           "items": {
             "official": "f521e894581f7d1ed6084eb7b235b2ab1267ca378f7a9b200ed5aca85c9ee9cf"
           }
-        },
-        "reviewed": {
-          "by": "reviewer-w13-13",
-          "at": "2026-12-01T09:59:45.054Z",
-          "agrees": true,
-          "rule": "97243cdffd9138db1e7cd88f5539cc329a81ad04187c1b74b09d6c29f77aaff8",
-          "confidence": 0.8
         }
       },
       "rule": {
@@ -27780,11 +27780,77 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-p1-10",
+          "at": "2026-12-03T10:24:15.888Z",
+          "core": "0.297.1",
+          "rule": "a522c13b74e0a5f3274b43a52c0e1fa74c8ea131a9c236545776618b0378e263",
+          "person": true,
+          "because": "ignoresResistance"
+        },
+        "gates": {
+          "at": "2026-12-03T10:25:43.513Z",
+          "core": "0.297.1",
+          "rule": "a522c13b74e0a5f3274b43a52c0e1fa74c8ea131a9c236545776618b0378e263",
+          "emits": "1443987c58587698512d7848fdbbaa25cbf7e6ac192f149914549c63e826b076",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "81538693cd5cdeb0a829c135ae05d22db6d8b2e7aaf0fd03f97901192dbdd254"
+          }
         }
       },
       "why": "Extra poison damage only when Cunning Strike Poison fails, ignoring resistance; data activity looks off (die size) and lacks the link and resistance bypass",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The envenomed poison damage is dealt through any poison resistance.",
+        "entry": {
+          "ignoresResistance": {
+            "types": [
+              "poison"
+            ],
+            "from": [
+              "JCB7zQI08np5YFon"
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 1,
+                "type": "poison"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0
+              }
+            }
+          }
+        ],
+        "origin": "Assassin 13"
+      },
+      "state": "gated"
     },
     {
       "key": "xphb:feature:rogue/assassin/17/death-strike",
@@ -49251,6 +49317,13 @@
           "core": "0.297.1",
           "rule": "9b5e2e86a9326f9729592c951ceec3304e37da334a76abeb521afb6536443ef7"
         },
+        "reviewed": {
+          "by": "reviewer-w13-14",
+          "at": "2026-12-01T09:59:45.680Z",
+          "agrees": true,
+          "rule": "9b5e2e86a9326f9729592c951ceec3304e37da334a76abeb521afb6536443ef7",
+          "confidence": 0.75
+        },
         "reading": {
           "at": "2026-12-01T09:56:35.052Z",
           "core": "0.297.1",
@@ -49282,13 +49355,6 @@
           "items": {
             "official": "b71d280edfd03e417fda051d4d592658a76d9257ba8bec628669950546f28a64"
           }
-        },
-        "reviewed": {
-          "by": "reviewer-w13-14",
-          "at": "2026-12-01T09:59:45.680Z",
-          "agrees": true,
-          "rule": "9b5e2e86a9326f9729592c951ceec3304e37da334a76abeb521afb6536443ef7",
-          "confidence": 0.75
         }
       },
       "why": "Fire damage to creatures hitting it in melee or starting a turn grappling it; trigger-based, data has a bare damage activity.",

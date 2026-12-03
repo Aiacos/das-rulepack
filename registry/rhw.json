@@ -7,7 +7,7 @@
       "kind": "background",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "haunted-one",
       "page": null,
       "srd": false,
       "text": {
@@ -42,6 +42,9 @@
       },
       "hint": "core-parts",
       "why": "Character-building background: ability scores, feat, skills, tool and gear choices, all carried by advancements; no combat rule in the text.",
+      "sources": {
+        "rhwHauntedOneodB": "haunted-one"
+      },
       "state": "triaged"
     },
     {
@@ -50,7 +53,7 @@
       "kind": "background",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "investigator",
       "page": null,
       "srd": false,
       "text": {
@@ -84,6 +87,9 @@
         }
       },
       "why": "Character-building background: ability scores, feat, skills, tool and gear choices, all carried by advancements; no combat rule in the text.",
+      "sources": {
+        "rhwInvestigatorz": "investigator"
+      },
       "state": "triaged"
     },
     {
@@ -92,7 +98,7 @@
       "kind": "background",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "mist-wanderer",
       "page": null,
       "srd": false,
       "text": {
@@ -127,6 +133,9 @@
       },
       "hint": "core-parts",
       "why": "Character-building background: ability scores, feat, skills, tool and gear choices, all carried by advancements; no combat rule in the text.",
+      "sources": {
+        "rhwMistWandererP": "mist-wanderer"
+      },
       "state": "triaged"
     },
     {
@@ -135,7 +144,7 @@
       "kind": "background",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "spirit-medium",
       "page": null,
       "srd": false,
       "text": {
@@ -170,6 +179,9 @@
       },
       "hint": "core-parts",
       "why": "Character-building background: ability scores, feat, skills, tool and gear choices, all carried by advancements; no combat rule in the text.",
+      "sources": {
+        "rhwSpiritMedium2": "spirit-medium"
+      },
       "state": "triaged"
     },
     {
@@ -685,7 +697,7 @@
       "edition": "2024",
       "owner": "Artificer/Reanimator",
       "level": 15,
-      "identifier": "",
+      "identifier": "refined-reanimation",
       "page": null,
       "srd": false,
       "text": {
@@ -722,6 +734,9 @@
         }
       },
       "why": "Life Transfer heals by the companion's current HP and kills it; the heal activity has no value and nothing ties it to the companion.",
+      "sources": {
+        "rhwRERefinedRebY": "refined-reanimation"
+      },
       "state": "triaged"
     },
     {
@@ -732,7 +747,7 @@
       "edition": "2024",
       "owner": "Artificer/Reanimator",
       "level": 3,
-      "identifier": "",
+      "identifier": "reanimated-companion",
       "page": null,
       "srd": false,
       "text": {
@@ -771,6 +786,9 @@
         }
       },
       "why": "Summon needs end conditions: ends on rest or dismissal, one companion at a time, dies with its owner, slot alternative; data only has a plain summon.",
+      "sources": {
+        "rhwRECompanionqV": "reanimated-companion"
+      },
       "state": "triaged"
     },
     {
@@ -781,7 +799,7 @@
       "edition": "2024",
       "owner": "Artificer/Reanimator",
       "level": 3,
-      "identifier": "",
+      "identifier": "reanimator-spells",
       "page": null,
       "srd": false,
       "text": {
@@ -815,6 +833,9 @@
         }
       },
       "why": "Always-prepared spell list granted by level; each spell is its own item.",
+      "sources": {
+        "rhwREReanimato6f": "reanimator-spells"
+      },
       "state": "triaged"
     },
     {
@@ -825,7 +846,7 @@
       "edition": "2024",
       "owner": "Artificer/Reanimator",
       "level": 3,
-      "identifier": "",
+      "identifier": "reanimators-skill-set",
       "page": null,
       "srd": false,
       "text": {
@@ -859,6 +880,9 @@
         }
       },
       "why": "Tool proficiency grant only; character building.",
+      "sources": {
+        "rhwRESkillSet6zT": "reanimators-skill-set"
+      },
       "state": "triaged"
     },
     {
@@ -869,7 +893,7 @@
       "edition": "2024",
       "owner": "Artificer/Reanimator",
       "level": 5,
-      "identifier": "",
+      "identifier": "strange-modifications",
       "page": null,
       "srd": false,
       "text": {
@@ -912,6 +936,9 @@
         }
       },
       "why": "Companion option choice made at creation; no combat effect resolved by this feature itself; options are not listed in the text.",
+      "sources": {
+        "rhwREStrangeMok1": "strange-modifications"
+      },
       "state": "triaged"
     },
     {
@@ -922,7 +949,7 @@
       "edition": "2024",
       "owner": "Artificer/Reanimator",
       "level": 9,
-      "identifier": "",
+      "identifier": "improved-reanimation",
       "page": null,
       "srd": false,
       "text": {
@@ -956,6 +983,9 @@
         }
       },
       "why": "Raises the Death Burst dice and makes the companion's necrotic damage ignore resistance; the data carries neither.",
+      "sources": {
+        "rhwREImprovedRlq": "improved-reanimation"
+      },
       "state": "triaged"
     },
     {
@@ -966,7 +996,7 @@
       "edition": "2024",
       "owner": "Artificer/Reanimator",
       "level": 9,
-      "identifier": "",
+      "identifier": "macabre-modifications",
       "page": null,
       "srd": false,
       "text": {
@@ -1009,6 +1039,9 @@
         }
       },
       "why": "Only raises the number of companion options chosen at creation and widens the list; a build-time choice, nothing to resolve.",
+      "sources": {
+        "rhwREMacabreMo23": "macabre-modifications"
+      },
       "state": "triaged"
     },
     {
@@ -1019,7 +1052,7 @@
       "edition": "2024",
       "owner": "Bard/College of Spirits",
       "level": 14,
-      "identifier": "",
+      "identifier": "mystical-connection",
       "page": null,
       "srd": false,
       "text": {
@@ -1046,6 +1079,9 @@
       ],
       "verdict": null,
       "evidence": {},
+      "sources": {
+        "rhwCSMysticalCK7": "mystical-connection"
+      },
       "state": "inventoried"
     },
     {
@@ -1056,7 +1092,7 @@
       "edition": "2024",
       "owner": "Bard/College of Spirits",
       "level": 3,
-      "identifier": "",
+      "identifier": "channeler",
       "page": null,
       "srd": false,
       "text": {
@@ -1092,6 +1128,9 @@
         }
       },
       "why": "Cantrip grant with a longer range, a gaming set proficiency and focus options; nothing acts in combat.",
+      "sources": {
+        "rhwCSChannelerlK": "channeler"
+      },
       "state": "triaged"
     },
     {
@@ -1102,7 +1141,7 @@
       "edition": "2024",
       "owner": "Bard/College of Spirits",
       "level": 3,
-      "identifier": "",
+      "identifier": "spirits-from-beyond",
       "page": null,
       "srd": false,
       "text": {
@@ -1148,6 +1187,9 @@
         }
       },
       "why": "Random spirit table of twelve effects channeled then unleashed with saves; activities only cover channeling and cost, not the table.",
+      "sources": {
+        "rhwCSSpiritsfrlf": "spirits-from-beyond"
+      },
       "state": "triaged"
     },
     {
@@ -1158,7 +1200,7 @@
       "edition": "2024",
       "owner": "Bard/College of Spirits",
       "level": 6,
-      "identifier": "",
+      "identifier": "empowered-channeling",
       "page": null,
       "srd": false,
       "text": {
@@ -1197,6 +1239,9 @@
         }
       },
       "why": "Once-per-turn d6 bonus on a spell's damage or healing, plus a free Spirit Guardians cast and a half cover rider with a rest limit.",
+      "sources": {
+        "rhwCSEmpoweredtO": "empowered-channeling"
+      },
       "state": "triaged"
     },
     {
@@ -1207,7 +1252,7 @@
       "edition": "2024",
       "owner": "Cleric/Grave Domain",
       "level": 17,
-      "identifier": "",
+      "identifier": "divine-reaper",
       "page": null,
       "srd": false,
       "text": {
@@ -1245,6 +1290,9 @@
         }
       },
       "why": "Second target for a necromancy spell on a Channel Divinity use, heal on enemy death with restore by slot; data lacks values and triggers.",
+      "sources": {
+        "rhwCSDivineRea8I": "divine-reaper"
+      },
       "state": "triaged"
     },
     {
@@ -1255,7 +1303,7 @@
       "edition": "2024",
       "owner": "Cleric/Grave Domain",
       "level": 3,
-      "identifier": "",
+      "identifier": "circle-of-mortality",
       "page": null,
       "srd": false,
       "text": {
@@ -1292,6 +1340,9 @@
         }
       },
       "why": "Once per turn extra necrotic damage on a wounded target that scales; healing dice maximized; the damage part has no dice.",
+      "sources": {
+        "rhwCSCircleofMOG": "circle-of-mortality"
+      },
       "state": "triaged"
     },
     {
@@ -1302,7 +1353,7 @@
       "edition": "2024",
       "owner": "Cleric/Grave Domain",
       "level": 3,
-      "identifier": "",
+      "identifier": "grave-domain-spells",
       "page": null,
       "srd": false,
       "text": {
@@ -1336,6 +1387,9 @@
         }
       },
       "why": "Always-prepared spell list granted by level; each spell is its own item.",
+      "sources": {
+        "rhwCSGraveDomaZF": "grave-domain-spells"
+      },
       "state": "triaged"
     },
     {
@@ -1346,7 +1400,7 @@
       "edition": "2024",
       "owner": "Cleric/Grave Domain",
       "level": 3,
-      "identifier": "",
+      "identifier": "path-to-the-grave",
       "page": null,
       "srd": false,
       "text": {
@@ -1385,6 +1439,9 @@
         }
       },
       "why": "Curse imposes disadvantage on attack rolls and saves until next turn and can end early for extra damage; data effect covers only saves and no cure/amount.",
+      "sources": {
+        "rhwCSPathtotheCb": "path-to-the-grave"
+      },
       "state": "triaged"
     },
     {
@@ -1395,7 +1452,7 @@
       "edition": "2024",
       "owner": "Cleric/Grave Domain",
       "level": 6,
-      "identifier": "",
+      "identifier": "sentinel-at-deaths-door",
       "page": null,
       "srd": false,
       "text": {
@@ -1431,6 +1488,9 @@
         }
       },
       "why": "Reaction halves an attack's damage and cancels critical effects, with a uses count; the activity has no halving.",
+      "sources": {
+        "rhwCSSentinelaOa": "sentinel-at-deaths-door"
+      },
       "state": "triaged"
     },
     {
@@ -1441,7 +1501,7 @@
       "edition": "2024",
       "owner": "Ranger/Hollow Warden",
       "level": 11,
-      "identifier": "",
+      "identifier": "rot-and-violence",
       "page": null,
       "srd": false,
       "text": {
@@ -1475,6 +1535,9 @@
         }
       },
       "why": "Adds Hit Point and reaction denial on a failed aura save, and lets two mastery properties apply at once; none of it is in the data.",
+      "sources": {
+        "rhwHWRotandVioEY": "rot-and-violence"
+      },
       "state": "triaged"
     },
     {
@@ -1485,7 +1548,7 @@
       "edition": "2024",
       "owner": "Ranger/Hollow Warden",
       "level": 15,
-      "identifier": "",
+      "identifier": "ancient-might",
       "page": null,
       "srd": false,
       "text": {
@@ -1524,6 +1587,9 @@
         }
       },
       "why": "Extra damage versus frightened targets toggled by hand, HP set on dropping to 0, slot restore, exhaustion immunity; trigger on 0 HP is missing.",
+      "sources": {
+        "rhwHWAncientMibA": "ancient-might"
+      },
       "state": "triaged"
     },
     {
@@ -1534,7 +1600,7 @@
       "edition": "2024",
       "owner": "Ranger/Hollow Warden",
       "level": 3,
-      "identifier": "",
+      "identifier": "hollow-warden-spells",
       "page": null,
       "srd": false,
       "text": {
@@ -1568,6 +1634,9 @@
         }
       },
       "why": "Always-prepared spell list granted by level; each spell is its own item.",
+      "sources": {
+        "rhwHWHollowWarnt": "hollow-warden-spells"
+      },
       "state": "triaged"
     },
     {
@@ -1578,7 +1647,7 @@
       "edition": "2024",
       "owner": "Ranger/Hollow Warden",
       "level": 3,
-      "identifier": "",
+      "identifier": "wrath-of-the-wild",
       "page": null,
       "srd": false,
       "text": {
@@ -1621,6 +1690,9 @@
         }
       },
       "why": "Transformation with AC bonus, reaction opportunity attack and a save aura at each turn start; the engine needs a recurring trigger.",
+      "sources": {
+        "rhwHWWrathofth3C": "wrath-of-the-wild"
+      },
       "state": "triaged"
     },
     {
@@ -1631,7 +1703,7 @@
       "edition": "2024",
       "owner": "Ranger/Hollow Warden",
       "level": 7,
-      "identifier": "",
+      "identifier": "hungering-might",
       "page": null,
       "srd": false,
       "text": {
@@ -1667,6 +1739,9 @@
         }
       },
       "why": "Con save bonus plus once-per-turn heal on a hit while Bloodied and transformed; the healing activity has no value and no trigger.",
+      "sources": {
+        "rhwHWHungeringoi": "hungering-might"
+      },
       "state": "triaged"
     },
     {
@@ -1677,7 +1752,7 @@
       "edition": "2024",
       "owner": "Rogue/Phantom",
       "level": 13,
-      "identifier": "",
+      "identifier": "ghost-walk",
       "page": null,
       "srd": false,
       "text": {
@@ -1716,6 +1791,9 @@
         }
       },
       "why": "Spectral form: attacks against you at disadvantage, force damage if ending turn inside something; effect carries fly only.",
+      "sources": {
+        "rhwPRGhostWalkKY": "ghost-walk"
+      },
       "state": "triaged"
     },
     {
@@ -1726,7 +1804,7 @@
       "edition": "2024",
       "owner": "Rogue/Phantom",
       "level": 17,
-      "identifier": "",
+      "identifier": "deaths-friend",
       "page": null,
       "srd": false,
       "text": {
@@ -1760,6 +1838,9 @@
         }
       },
       "why": "Extends Wails from the Grave to hit both creatures and grants a soul trinket when initiative is rolled; modifies other features.",
+      "sources": {
+        "rhwPRDeathsFriHo": "deaths-friend"
+      },
       "state": "triaged"
     },
     {
@@ -1770,7 +1851,7 @@
       "edition": "2024",
       "owner": "Rogue/Phantom",
       "level": 3,
-      "identifier": "",
+      "identifier": "wails-from-the-grave",
       "page": null,
       "srd": false,
       "text": {
@@ -1806,6 +1887,9 @@
         }
       },
       "why": "Half the sneak attack dice as necrotic damage to a second creature with limited uses; the damage part has no dice formula.",
+      "sources": {
+        "rhwPRWailsfromLz": "wails-from-the-grave"
+      },
       "state": "triaged"
     },
     {
@@ -1816,7 +1900,7 @@
       "edition": "2024",
       "owner": "Rogue/Phantom",
       "level": 3,
-      "identifier": "",
+      "identifier": "whispers-of-the-dead",
       "page": null,
       "srd": false,
       "text": {
@@ -1850,6 +1934,9 @@
         }
       },
       "why": "Proficiency swap on rest; no combat effect.",
+      "sources": {
+        "rhwPRWhispersodr": "whispers-of-the-dead"
+      },
       "state": "triaged"
     },
     {
@@ -1915,7 +2002,7 @@
       "edition": "2024",
       "owner": "Rogue/Phantom",
       "level": 9,
-      "identifier": "",
+      "identifier": "voice-of-death",
       "page": null,
       "srd": false,
       "text": {
@@ -1951,6 +2038,9 @@
         }
       },
       "why": "Cast activity with once per rest use already exists; the trinket target option is a choice made by hand at casting.",
+      "sources": {
+        "rhwPRVoiceofDesf": "voice-of-death"
+      },
       "state": "triaged"
     },
     {
@@ -1961,7 +2051,7 @@
       "edition": "2024",
       "owner": "Sorcerer/Shadow Sorcery",
       "level": 14,
-      "identifier": "",
+      "identifier": "shadow-walk",
       "page": null,
       "srd": false,
       "text": {
@@ -2001,6 +2091,9 @@
         }
       },
       "why": "Bonus action teleport only, restricted to dim light or darkness; movement with no roll or effect; the activity exists.",
+      "sources": {
+        "rhwSSShadowWalqT": "shadow-walk"
+      },
       "state": "triaged"
     },
     {
@@ -2011,7 +2104,7 @@
       "edition": "2024",
       "owner": "Sorcerer/Shadow Sorcery",
       "level": 18,
-      "identifier": "",
+      "identifier": "umbral-form",
       "page": null,
       "srd": false,
       "text": {
@@ -2043,6 +2136,9 @@
       ],
       "verdict": null,
       "evidence": {},
+      "sources": {
+        "rhwSSUmbralForQw": "umbral-form"
+      },
       "state": "inventoried"
     },
     {
@@ -2053,7 +2149,7 @@
       "edition": "2024",
       "owner": "Sorcerer/Shadow Sorcery",
       "level": 3,
-      "identifier": "",
+      "identifier": "power-of-shadow",
       "page": null,
       "srd": false,
       "text": {
@@ -2092,6 +2188,9 @@
         }
       },
       "why": "Strength of the Grave is a save with a damage-based DC and sets HP on success; data has a half-damage save and a bare heal, both wrong.",
+      "sources": {
+        "rhwSSPowerofShNG": "power-of-shadow"
+      },
       "state": "triaged"
     },
     {
@@ -2102,7 +2201,7 @@
       "edition": "2024",
       "owner": "Sorcerer/Shadow Sorcery",
       "level": 3,
-      "identifier": "",
+      "identifier": "shadow-spells",
       "page": null,
       "srd": false,
       "text": {
@@ -2136,6 +2235,9 @@
         }
       },
       "why": "Always-prepared spell list granted by level; each spell is its own item.",
+      "sources": {
+        "rhwSSShadowSpehm": "shadow-spells"
+      },
       "state": "triaged"
     },
     {
@@ -2146,7 +2248,7 @@
       "edition": "2024",
       "owner": "Sorcerer/Shadow Sorcery",
       "level": 6,
-      "identifier": "",
+      "identifier": "beasts-of-ill-omen",
       "page": null,
       "srd": false,
       "text": {
@@ -2183,6 +2285,9 @@
         }
       },
       "why": "Summon Beast cast with a points cost, optional no-concentration modification and disadvantage on saves near the creature.",
+      "sources": {
+        "rhwSSBeastsofIjA": "beasts-of-ill-omen"
+      },
       "state": "triaged"
     },
     {
@@ -2193,7 +2298,7 @@
       "edition": "2024",
       "owner": "Warlock/Undead Patron",
       "level": 10,
-      "identifier": "",
+      "identifier": "necrotic-husk",
       "page": null,
       "srd": false,
       "text": {
@@ -2222,6 +2327,9 @@
       ],
       "verdict": null,
       "evidence": {},
+      "sources": {
+        "rhwUPNecroticHYI": "necrotic-husk"
+      },
       "state": "inventoried"
     },
     {
@@ -2232,7 +2340,7 @@
       "edition": "2024",
       "owner": "Warlock/Undead Patron",
       "level": 14,
-      "identifier": "",
+      "identifier": "superior-dread",
       "page": null,
       "srd": false,
       "text": {
@@ -2266,6 +2374,9 @@
         }
       },
       "why": "Form-bound resistances, fly, incorporeal damage and spell component changes; the effects live on another feature.",
+      "sources": {
+        "rhwUPSuperiorDCk": "superior-dread"
+      },
       "state": "triaged"
     },
     {
@@ -2276,7 +2387,7 @@
       "edition": "2024",
       "owner": "Warlock/Undead Patron",
       "level": 3,
-      "identifier": "",
+      "identifier": "form-of-dread",
       "page": null,
       "srd": false,
       "text": {
@@ -2318,6 +2429,9 @@
         }
       },
       "why": "Transformation with temporary HP, frightened immunity and a once per turn frighten rider on hit; several riders beyond the activities.",
+      "sources": {
+        "rhwUPFormofDreOJ": "form-of-dread"
+      },
       "state": "triaged"
     },
     {
@@ -2328,7 +2442,7 @@
       "edition": "2024",
       "owner": "Warlock/Undead Patron",
       "level": 3,
-      "identifier": "",
+      "identifier": "undead-spells",
       "page": null,
       "srd": false,
       "text": {
@@ -2362,6 +2476,9 @@
         }
       },
       "why": "Always-prepared spell list granted by level; each spell is its own item.",
+      "sources": {
+        "rhwUPUndeadSpeQo": "undead-spells"
+      },
       "state": "triaged"
     },
     {
@@ -2372,7 +2489,7 @@
       "edition": "2024",
       "owner": "Warlock/Undead Patron",
       "level": 6,
-      "identifier": "",
+      "identifier": "grave-touched",
       "page": null,
       "srd": false,
       "text": {
@@ -2406,6 +2523,9 @@
         }
       },
       "why": "Necrotic ignores resistance, once-per-turn damage type change, an extra die while in form; data has only trait grants.",
+      "sources": {
+        "rhwUPGraveToucq1": "grave-touched"
+      },
       "state": "triaged"
     },
     {
@@ -2456,7 +2576,7 @@
       "kind": "item",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "arsonist-spirit",
       "page": null,
       "srd": false,
       "text": {
@@ -2492,6 +2612,9 @@
         }
       },
       "why": "Save activity with half on success, fire damage and one use per short rest already match the text.",
+      "sources": {
+        "rhwCSArsonistSF5": "arsonist-spirit"
+      },
       "state": "triaged"
     },
     {
@@ -2542,7 +2665,7 @@
       "kind": "item",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "avenger-spirit",
       "page": null,
       "srd": false,
       "text": {
@@ -2583,6 +2706,9 @@
         }
       },
       "why": "Damage rider on melee hits against the target until end of next turn; the effect carries no change, so a trigger rule is needed.",
+      "sources": {
+        "rhwCSAvengerSpv2": "avenger-spirit"
+      },
       "state": "triaged"
     },
     {
@@ -2633,7 +2759,7 @@
       "kind": "item",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "beloved-spirit",
       "page": null,
       "srd": false,
       "text": {
@@ -2669,6 +2795,9 @@
         }
       },
       "why": "Heal activity with a use consumed already covers the healing; the die and modifier are a roll formula.",
+      "sources": {
+        "rhwCSBelovedSp2V": "beloved-spirit"
+      },
       "state": "triaged"
     },
     {
@@ -2887,7 +3016,7 @@
       "kind": "item",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "brute-spirit",
       "page": null,
       "srd": false,
       "text": {
@@ -2926,6 +3055,9 @@
         }
       },
       "why": "Save and thunder damage exist, but the Prone condition on a failed save is missing from the activity effects in the only origin.",
+      "sources": {
+        "rhwCSBruteSpir1q": "brute-spirit"
+      },
       "state": "triaged"
     },
     {
@@ -3060,7 +3192,7 @@
       "kind": "item",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "coward-spirit",
       "page": null,
       "srd": false,
       "text": {
@@ -3101,6 +3233,9 @@
         }
       },
       "why": "Frightened status is not set on the effect (only a speed change); the action/bonus action limit and until-next-turn end need a data fix.",
+      "sources": {
+        "rhwCSCowardSpi34": "coward-spirit"
+      },
       "state": "triaged"
     },
     {
@@ -3511,7 +3646,7 @@
       "kind": "item",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "feral-pounce",
       "page": null,
       "srd": false,
       "text": {
@@ -3555,6 +3690,9 @@
         }
       },
       "why": "Once-per-turn rider letting an unarmed hit use both damage and shove is not expressed by the activities; slashing swap is present.",
+      "sources": {
+        "rhwFeralPounce7E": "feral-pounce"
+      },
       "state": "triaged"
     },
     {
@@ -3605,7 +3743,7 @@
       "kind": "item",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "fortune-teller-spirit",
       "page": null,
       "srd": false,
       "text": {
@@ -3646,6 +3784,9 @@
         }
       },
       "why": "Advantage effect is malformed: Charisma check is missing and Charisma save appears twice, so a data fix is needed.",
+      "sources": {
+        "rhwCSFortuneTeZz": "fortune-teller-spirit"
+      },
       "state": "triaged"
     },
     {
@@ -3907,7 +4048,7 @@
       "book": "RHW",
       "edition": "2024",
       "rarity": "uncommon",
-      "identifier": "",
+      "identifier": "harkons-bite",
       "page": null,
       "srd": false,
       "text": {
@@ -3948,8 +4089,7 @@
           },
           "differences": [
             "activityTypes"
-          ],
-          "identifierDiffers": true
+          ]
         },
         {
           "origin": "plutonium",
@@ -3969,6 +4109,9 @@
         }
       },
       "why": "Passive +1 to checks and saves is carried by the effect; the curse and werewolf control are DM-side, not combat resolution.",
+      "sources": {
+        "rhwHarkonsBite2Q": "harkons-bite"
+      },
       "state": "triaged"
     },
     {
@@ -4103,7 +4246,7 @@
       "kind": "item",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "magical-token",
       "page": null,
       "srd": false,
       "text": {
@@ -4137,6 +4280,9 @@
         }
       },
       "why": "Only a cross-reference to another item, no rule text of its own acting in combat.",
+      "sources": {
+        "rhwMagicalTokeX1": "magical-token"
+      },
       "state": "triaged"
     },
     {
@@ -4313,7 +4459,7 @@
       "kind": "item",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "priest-spirit",
       "page": null,
       "srd": false,
       "text": {
@@ -4349,6 +4495,9 @@
         }
       },
       "why": "Heal activity exists, but the text also ends one chosen tracked condition on the target; no activity or effect does that.",
+      "sources": {
+        "rhwCSPriestSpi36": "priest-spirit"
+      },
       "state": "triaged"
     },
     {
@@ -4441,7 +4590,7 @@
       "kind": "item",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "renegade-spirit",
       "page": null,
       "srd": false,
       "text": {
@@ -4477,6 +4626,9 @@
         }
       },
       "why": "Reaction teleport of the target: movement only, no roll or tracked effect to resolve.",
+      "sources": {
+        "rhwCSRenegadeSXD": "renegade-spirit"
+      },
       "state": "triaged"
     },
     {
@@ -4695,7 +4847,7 @@
       "kind": "item",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "shade-spirit",
       "page": null,
       "srd": false,
       "text": {
@@ -4734,6 +4886,9 @@
         }
       },
       "why": "Invisibility ends on attack, damage or spell, then a save-or-damage emanation triggers; the data has no end event.",
+      "sources": {
+        "rhwCSShadeSpirvt": "shade-spirit"
+      },
       "state": "triaged"
     },
     {
@@ -4742,7 +4897,7 @@
       "kind": "item",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "sharpshooter-spirit",
       "page": null,
       "srd": false,
       "text": {
@@ -4778,6 +4933,9 @@
         }
       },
       "why": "Plain damage activity with force type and a use consumed; the die roll is the player choice already carried by the activity.",
+      "sources": {
+        "rhwCSSharpshooGM": "sharpshooter-spirit"
+      },
       "state": "triaged"
     },
     {
@@ -5179,7 +5337,7 @@
       "kind": "item",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "trickster-spirit",
       "page": null,
       "srd": false,
       "text": {
@@ -5210,6 +5368,9 @@
       ],
       "verdict": null,
       "evidence": {},
+      "sources": {
+        "rhwCSTricksterO6": "trickster-spirit"
+      },
       "state": "inventoried"
     },
     {
@@ -5269,7 +5430,7 @@
       "kind": "item",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "vampiric-bite",
       "page": null,
       "srd": false,
       "text": {
@@ -5309,6 +5470,9 @@
         }
       },
       "why": "Replaces unarmed damage with a Con-based piercing bite and a bonus equal to damage dealt; activities cover it only partly, with no per-hit tie.",
+      "sources": {
+        "rhwVampiricBitnE": "vampiric-bite"
+      },
       "state": "triaged"
     },
     {
@@ -5359,7 +5523,7 @@
       "kind": "item",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "wayfarer-spirit",
       "page": null,
       "srd": false,
       "text": {
@@ -5404,6 +5568,9 @@
         }
       },
       "why": "Temp HP heal exists, but the speed bonus must end when those temp HP are gone and the data has no such end event.",
+      "sources": {
+        "rhwCSWayfarerSqp": "wayfarer-spirit"
+      },
       "state": "triaged"
     },
     {
@@ -31573,7 +31740,7 @@
       "book": "RHW",
       "edition": "2024",
       "owner": "Dhampir",
-      "identifier": "",
+      "identifier": "spider-climb-improvement",
       "page": null,
       "srd": false,
       "text": {
@@ -31609,6 +31776,9 @@
         }
       },
       "why": "The species item's movement effect already grants the climb speed and hands-free climbing; nothing else to resolve.",
+      "sources": {
+        "rhwSpiderClimb7F": "spider-climb-improvement"
+      },
       "state": "triaged"
     },
     {
@@ -31617,7 +31787,7 @@
       "kind": "species",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "hexblood",
       "page": null,
       "srd": false,
       "text": {
@@ -31651,6 +31821,9 @@
         }
       },
       "why": "Species shell: spells always prepared, size and darkvision are character-building grants; each spell resolves by its own item.",
+      "sources": {
+        "rhwHexbloodcXtyA": "hexblood"
+      },
       "state": "triaged"
     },
     {
@@ -31660,7 +31833,7 @@
       "book": "RHW",
       "edition": "2024",
       "owner": "Hexblood",
-      "identifier": "",
+      "identifier": "eerie-token",
       "page": null,
       "srd": false,
       "text": {
@@ -31705,6 +31878,9 @@
         }
       },
       "why": "Telepathy and remote sensing through a token are utility outside combat; no roll, damage or tracked condition to resolve beyond the item's own uses.",
+      "sources": {
+        "rhwEerieTokenSri": "eerie-token"
+      },
       "state": "triaged"
     },
     {
@@ -31713,7 +31889,7 @@
       "kind": "species",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "lupin",
       "page": null,
       "srd": false,
       "text": {
@@ -31747,6 +31923,9 @@
         }
       },
       "why": "Species shell: darkvision and a skill proficiency choice are character-building only.",
+      "sources": {
+        "rhwLupinobimTmkE": "lupin"
+      },
       "state": "triaged"
     },
     {
@@ -31756,7 +31935,7 @@
       "book": "RHW",
       "edition": "2024",
       "owner": "Lupin",
-      "identifier": "",
+      "identifier": "howl",
       "page": null,
       "srd": false,
       "text": {
@@ -31794,6 +31973,9 @@
         }
       },
       "why": "Save, template and uses exist, but the effect only touches saving throws: attack disadvantage and the end at the next turn start are missing.",
+      "sources": {
+        "rhwHowlA3f2I58L3": "howl"
+      },
       "state": "triaged"
     },
     {
@@ -31802,7 +31984,7 @@
       "kind": "species",
       "book": "RHW",
       "edition": "2024",
-      "identifier": "",
+      "identifier": "reborn",
       "page": null,
       "srd": false,
       "text": {
@@ -31836,6 +32018,9 @@
         }
       },
       "why": "Species shell: a chosen resistance type is a character-building choice made at creation.",
+      "sources": {
+        "rhwRebornPsaya7C": "reborn"
+      },
       "state": "triaged"
     },
     {
@@ -31845,7 +32030,7 @@
       "book": "RHW",
       "edition": "2024",
       "owner": "Reborn",
-      "identifier": "",
+      "identifier": "escaped-death",
       "page": null,
       "srd": false,
       "text": {
@@ -31881,6 +32066,9 @@
         }
       },
       "why": "The effect already sets advantage on death saving throws on the bearer, which is all the text says.",
+      "sources": {
+        "rhwEscapedDeatXY": "escaped-death"
+      },
       "state": "triaged"
     },
     {
@@ -31890,7 +32078,7 @@
       "book": "RHW",
       "edition": "2024",
       "owner": "Reborn",
-      "identifier": "",
+      "identifier": "everlasting",
       "page": null,
       "srd": false,
       "text": {
@@ -31924,6 +32112,9 @@
         }
       },
       "why": "Exhaustion immunity to environmental causes, no sleep and short rest are out of combat.",
+      "sources": {
+        "rhwEverlasting7o": "everlasting"
+      },
       "state": "triaged"
     },
     {
@@ -31933,7 +32124,7 @@
       "book": "RHW",
       "edition": "2024",
       "owner": "Reborn",
-      "identifier": "",
+      "identifier": "knowledge-from-a-past-life",
       "page": null,
       "srd": false,
       "text": {
@@ -31978,6 +32169,9 @@
         }
       },
       "why": "Adds a die to a failed ability check, a choice at the moment of use that changes a roll; data only has a uses-consuming utility activity with no bonus.",
+      "sources": {
+        "rhwKnowledgefraL": "knowledge-from-a-past-life"
+      },
       "state": "triaged"
     },
     {

@@ -88,6 +88,7 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 
 | Held rule | Kind | Page | Status |
 |---|---|---|---|
+| Envenom Weapons (Assassin 13) | Feature | p.134 | Held: not reviewed yet |
 | Stony Lethargy (Stone Only) (Construct Spirit) | Monster feature | p.324 | Held: review disagrees |
 | Festering Aura (Putrid Only) (Undead Spirit) | Monster feature | p.328 | Held: review disagrees |
 
@@ -496,18 +497,43 @@ Not published on Foundry.
 
 | Rule | Kind | Page | What the module adds | Handled in | Status |
 |---|---|---|---|---|---|
-| Shadow Blade | Spell | p.164 | The blade is in the caster's hand as soon as the spell is cast (created on the spot, or adopted when the item's own data conjures it), sized by the slot (2d8 / 3d8 / 4d8 / 5d8), and leaves with the concentration. Advantage against a target in dim light or darkness. A thrown blade dissipates at the end of the turn; casting the spell again while concentrating brings it back without a slot. | code + table | Played |
-| Frostbite | Spell | p.156 | Disadvantage on the target's next weapon attack before the end of its next turn, then the effect is spent. | table | Played |
-| Zephyr Strike | Spell | p.171 | The caster's movement provokes no opportunity attacks while the spell lasts. | table | Validated |
-| Psychic Scream | Spell | p.163 | A stunned target repeats the save at the end of each of its turns. | table | Played |
-| Holy Weapon | Spell | p.157 | A creature blinded by the burst repeats the save at the end of each of its turns. | table | Validated |
-| Earth Tremor | Spell | p.155 | No damage on a successful save (the imported data gives half). | table | Played |
-| Pyrotechnics | Spell | p.163 | Blinded by the fireworks ends at the end of the caster's next turn. | table | Validated |
-| Snare | Spell | p.165 | A restrained creature repeats the save at the end of each of its turns. | table | Validated |
-| Watery Sphere | Spell | p.170 | A restrained creature repeats the save at the end of each of its turns. | table | Validated |
-| Power Word Pain | Spell | p.163 | The target repeats the Constitution save at the end of each of its turns. | table | Validated |
-| Wall of Light | Spell | p.170 | A blinded creature repeats the save at the end of each of its turns. | table | Validated |
+| Shadow Blade | Spell | p.164 | The blade is in the caster's hand as soon as the spell is cast (created on the spot, or adopted when the item's own data conjures it), sized by the slot (2d8 / 3d8 / 4d8 / 5d8), and leaves with the concentration. Advantage against a target in dim light or darkness. A thrown blade dissipates at the end of the turn; casting the spell again while concentrating brings it back without a slot. Not checked on plutonium (the rule predates it). | code + table | Played |
+| Frostbite | Spell | p.156 | Disadvantage on the target's next weapon attack before the end of its next turn, then the effect is spent. Not checked on plutonium (the rule predates it). | table | Played |
+| Zephyr Strike | Spell | p.171 | The caster's movement provokes no opportunity attacks while the spell lasts. Not checked on plutonium (the rule predates it). | table | Validated |
+| Psychic Scream | Spell | p.163 | A stunned target repeats the save at the end of each of its turns. Not checked on plutonium (the rule predates it). | table | Played |
+| Holy Weapon | Spell | p.157 | A creature blinded by the burst repeats the save at the end of each of its turns. Not checked on plutonium (the rule predates it). | table | Validated |
+| Earth Tremor | Spell | p.155 | No damage on a successful save (the imported data gives half). Not checked on plutonium (the rule predates it). | table | Played |
+| Pyrotechnics | Spell | p.163 | Blinded by the fireworks ends at the end of the caster's next turn. Not checked on plutonium (the rule predates it). | table | Validated |
+| Snare | Spell | p.165 | A restrained creature repeats the save at the end of each of its turns. Not checked on plutonium (the rule predates it). | table | Validated |
+| Watery Sphere | Spell | p.170 | A restrained creature repeats the save at the end of each of its turns. Not checked on plutonium (the rule predates it). | table | Validated |
+| Power Word Pain | Spell | p.163 | The target repeats the Constitution save at the end of each of its turns. Not checked on plutonium (the rule predates it). | table | Validated |
+| Wall of Light | Spell | p.170 | A blinded creature repeats the save at the end of each of its turns. Not checked on plutonium (the rule predates it). | table | Validated |
 | Ghostly Gaze (Eldritch Invocation) | Sense | p.56 | A sight that walls do not stop within 30 ft, carried by the effect the invocation places on its user; off while the user is Blinded. | table | Played |
+
+Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
+
+| Held rule | Kind | Page | Status |
+|---|---|---|---|
+| Infernal Constitution | Feat | p.75 | Held: not reviewed yet |
+| Hidden Paths (Dreams 10) | Feature | p.22 | Held: not reviewed yet |
+| Storm's Fury (Storm 14) | Feature | p.51 | Held: not reviewed yet |
+| Arcane Deflection (War 2) | Feature | p.59 | Held: not reviewed yet |
+| Relentless Hex | Option | p.57 | Held: not reviewed yet |
+| Abi-Dalzim's Horrid Wilting | Spell | p.150 | Held: not reviewed yet |
+| Create Bonfire | Spell | p.152 | Held: not reviewed yet |
+| Dawn | Spell | p.153 | Held: not reviewed yet |
+| Dust Devil | Spell | p.154 | Held: not reviewed yet |
+| Gust | Spell | p.157 | Held: not reviewed yet |
+| Infestation | Spell | p.158 | Held: not reviewed yet |
+| Investiture of Flame | Spell | p.159 | Held: not reviewed yet |
+| Investiture of Ice | Spell | p.159 | Held: not reviewed yet |
+| Investiture of Stone | Spell | p.159 | Held: not reviewed yet |
+| Maddening Darkness | Spell | p.160 | Held: not reviewed yet |
+| Maelstrom | Spell | p.160 | Held: not reviewed yet |
+| Maximilian's Earthen Grasp | Spell | p.161 | Held: not reviewed yet |
+| Sickening Radiance | Spell | p.164 | Held: not reviewed yet |
+| Storm Sphere | Spell | p.166 | Held: not reviewed yet |
+| Whirlwind | Spell | p.171 | Held: not reviewed yet |
 
 ### AI · Acquisitions Incorporated (2019)
 
@@ -533,7 +559,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-152 rules: 95 played, 57 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 53 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 212 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 3, review disagrees 76, reviewer unsure 5, reviewer could not express it 21, the source gives no page: a person supplies it 4).
+152 rules: 95 played, 57 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 53 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 233 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 24, review disagrees 76, reviewer unsure 5, reviewer could not express it 21, the source gives no page: a person supplies it 4).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell
