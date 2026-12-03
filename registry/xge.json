@@ -689,6 +689,20 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "consult-the-spirits",
+          "docId": "1b0lmPVEUmELSglQ",
+          "activities": [
+            "castConThSpclass",
+            "addClairvoyance1"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "11e8f780c2ce83d29efc8723ac20991d4420d7b64cebdd2f1c70d5067fbe8f6f"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "consult-the-spirits",
@@ -733,6 +747,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "vengeful-ancestors",
+          "docId": "eHI16FPOTIt5V4e8",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "de03204f86ad104ee514844f1282670f1a756df0a8e836bd88a21dbde85c1ed4"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "vengeful-ancestors",
@@ -774,6 +799,19 @@
         "chars": 530
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "ancestral-protectors",
+          "docId": "AmoZFP4rsqz3hTaj",
+          "activities": [],
+          "effects": [
+            "TWiCCMvM4ubegaI1"
+          ],
+          "data": {
+            "sha256": "65dbd42ba64aa8f032892063257d2b2b7c8e8d53fe0ae1c74ee6a3d93f0fe85f"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -859,6 +897,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "spirit-shield",
+          "docId": "TkF62aVdp086UE6H",
+          "activities": [
+            "utilitySpShclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "0a724020ed7a7649391a8ed330a0c710120dec9997a1c207cfcb294a44bf51cf"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "spirit-shield",
@@ -902,6 +953,17 @@
         "chars": 212
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "shielding-storm",
+          "docId": "c5uTbhosAzsotuBX",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "ef752ad3506ed5b943b245e4d9ea97b9ae4a35dba1cd4f8bb40a2ff1841323ea"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -988,6 +1050,17 @@
         "chars": 161
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "raging-storm",
+          "docId": "RslK8q4de1uAcH5Z",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "79b7ae4faa8eda54d8f08b2152cd87eb8db997efa23137836988f35b0a0a3e7c"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -1251,6 +1324,20 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "storm-aura",
+          "docId": "Kb8N3nWiwZgCTM6u",
+          "activities": [
+            "healStoAuTuclNe0",
+            "addActivaAuraNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "dbeb76863fb32669fd3be42a504bc458c13e22b9e57b0651402493c63dc1de72"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "storm-aura",
@@ -1433,6 +1520,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "storm-soul",
+          "docId": "VKS6nsgBU4U0GKJs",
+          "activities": [
+            "utilityStSoclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "4c07f406709647cacc2c9fd8f88da544780738883ec18dfcfa09a757ad7e813d"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "storm-soul",
@@ -1526,6 +1626,23 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "zealous-presence",
+          "docId": "oMfga7dJFFbxfK83",
+          "activities": [
+            "utilityZePrclass",
+            "utilityZePrclNe0"
+          ],
+          "effects": [
+            "ar5tzEaeoZ453pSa",
+            "nwCNBBMxrtaWJopW"
+          ],
+          "data": {
+            "sha256": "475a422bc9045372b21b6c947f8c392b0b28433eb7fef96e5329a379182c8b2c"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "zealous-presence",
@@ -1571,6 +1688,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "rage-beyond-death",
+          "docId": "dysUmWiEh0OW8DDu",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "cd117092b3f9d56eabdba9cc344de8bd0984a47a0da3d51b130b99ab590ee751"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "rage-beyond-death",
@@ -1612,6 +1740,19 @@
         "chars": 353
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "divine-fury",
+          "docId": "BZ0sMKitCJFyTk9x",
+          "activities": [
+            "damageDivFuclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "95bdeda70ee23fde0bf0f0639474e0bb6a093098659562d19cf67edaa57965d0"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -1702,6 +1843,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "warrior-of-the-gods",
+          "docId": "dnYg2QkwL7inSQGY",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "3a82120a96c6e1c205806423096a1f305eec9cb1c268964fd81bd5c7d687a189"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "warrior-of-the-gods",
@@ -1743,6 +1895,19 @@
         "chars": 220
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "fanatical-focus",
+          "docId": "heZRan5GNscrn3pj",
+          "activities": [
+            "utilityFaFRclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "2aa361b2bb5cc3ebceec7959887bc70d43ddb12e5a93e3e105a592f3b027f502"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -1786,6 +1951,22 @@
         "chars": 773
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "unbreakable-majesty",
+          "docId": "VD6Re2vdwU5KynWv",
+          "activities": [
+            "utilityUnMaclass",
+            "addSave1IIIIIIII"
+          ],
+          "effects": [
+            "unjdftAygYEW8MDS"
+          ],
+          "data": {
+            "sha256": "d2886e29c05f73e60d51aad075e15ebb5f49eec040e9a3d07ab6da4a9dad5f62"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -1875,6 +2056,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "enthralling-performance",
+          "docId": "xHrU5GHf8LWsGXMi",
+          "activities": [
+            "saveEnthPerclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "dd11fb4139dc227b9584628eded934d781f630190923d54e2ec66248ec84c275"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "enthralling-performance",
@@ -1918,6 +2112,19 @@
         "chars": 775
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "mantle-of-inspiration",
+          "docId": "cbiv70IgOKla4Kep",
+          "activities": [
+            "healManOfInclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "ee8af03b53d4b5139d9a848ed86964004be3767d0455211a354bf504531592bc"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -1963,6 +2170,22 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "mantle-of-majesty",
+          "docId": "s0KkHZRnGU4C3N4f",
+          "activities": [
+            "utilityMaOMclass",
+            "addCastComman1II"
+          ],
+          "effects": [
+            "eAKQbKA7B2XjOoEI"
+          ],
+          "data": {
+            "sha256": "728c504109ef5fd5c570dcb471f37727d5c055991c1f37f7205459585c85e17a"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "mantle-of-majesty",
@@ -2007,6 +2230,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "masters-flourish",
+          "docId": "v6LMWUE6lxjVjbtx",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "6dffa25b5874a97ba7dee87e40b6ba31459839c16ce8b4b5c8e6be55a03d8236"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "masters-flourish",
@@ -2048,6 +2282,34 @@
         "chars": 403
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "blade-flourish",
+          "docId": "rbF2wb3cCBdi0oVU",
+          "activities": [
+            "damageDefFlclNe0",
+            "damageSlaFlclNe1",
+            "damageMobFlclNe2"
+          ],
+          "effects": [
+            "2CL0dkNZAlEPlfxB",
+            "56RawjMqn61aOshO",
+            "9yT13NrVPIDUmbgo",
+            "Eftf8FTaQXfECzvT",
+            "I9DbAsy6gte5Hzm7",
+            "LzDkKZQ4Ld16Dx28",
+            "UZrOeTVPb9Gahj9D",
+            "XamzH8QUz8XRTH62",
+            "eUrthXaol4c7oOcY",
+            "eWRIOBBFcNYEX6Ax",
+            "j1HSfw7BKt9qVm59",
+            "wxF2C24bfPzEgq1p"
+          ],
+          "data": {
+            "sha256": "478e1e6ef8ffb4d6d7e9d35a7e24fd2fd3e7840d3d5becdb4620c1e64bc18249"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -2092,6 +2354,17 @@
         "chars": 227
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "bonus-proficiencies",
+          "docId": "zT9PxgTyZt2QCiI7",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "e0e0b256efa6ce61ad66ac3c6facf35833e57ab4c47116e85fddd8cca389df9e"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -2221,6 +2494,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "fighting-style",
+          "docId": "Lx9U4L8Hd2ysCwUa",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "7224bb8c55d07434e694e642c651a6e6e4546246e426bd90c0d048d62cf135df"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "fighting-style",
@@ -2349,6 +2633,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "extra-attack",
+          "docId": "ZieFZD4Duk5RPpJW",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "e3b5cd251b9f2e3cf84e1706eb5047c6dc7180492e8c3032a8f23058c782303d"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "extra-attack",
@@ -2382,6 +2677,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "shadow-lore",
+          "docId": "jgMl0bzUpouAsCiV",
+          "activities": [
+            "saveShadLorclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "4c9f88e15f2fa9bf04a9bcfd0042d2e906acc7b065ed0f3a5e3f621529ffc682"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "shadow-lore",
@@ -2403,10 +2711,82 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "drafted": {
+          "by": "drafter-p4r-01",
+          "at": "2026-12-03T14:07:56.275Z",
+          "core": "0.297.1",
+          "rule": "3b042ae53dab6b0bff8e3668fa4c718407137f07fca85b91479ef69c4c454e16"
+        },
+        "gates": {
+          "at": "2026-12-03T14:08:07.823Z",
+          "core": "0.297.1",
+          "rule": "3b042ae53dab6b0bff8e3668fa4c718407137f07fca85b91479ef69c4c454e16",
+          "emits": "171208a6904becc440bd2e963adf82180aaa7d75b128f535c9cda117761ad0c5",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "4c9f88e15f2fa9bf04a9bcfd0042d2e906acc7b065ed0f3a5e3f621529ffc682"
+          }
         }
       },
       "why": "no item data; action whisper, Wis save with auto success cases, long charm of 8 hours ending on attack, long rest limit",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A failed save leaves the target charmed by the bard.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "failedSave",
+              "do": [
+                {
+                  "type": "status",
+                  "status": "charmed"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "its only activity is a utility one with no save, so no failed save to hang the charm on"
+          }
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "charmed"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "out-of-combat",
+            "count": 1
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 2
+          }
+        ],
+        "origin": "Whispers 14"
+      },
+      "state": "gated"
     },
     {
       "key": "xge:feature:bard/whispers/3/college-of-whispers",
@@ -2470,6 +2850,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "psychic-blades",
+          "docId": "WX8c9SBFFFNAWWzj",
+          "activities": [
+            "addDamage0IIIIII"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "bfa7bd2301269b7153bc0cf8cfc696bb46d155b532090be5ad5c33af595ef6e2"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "psychic-blades",
@@ -2513,6 +2906,19 @@
         "chars": 704
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "words-of-terror",
+          "docId": "noFi2MhoO9DBEBUR",
+          "activities": [
+            "saveWorOfTeclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "b61255646817fc35dfd854a78b6d30da3c728750e7c4b71f2234e38248273988"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -2558,6 +2964,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "mantle-of-whispers",
+          "docId": "bLk0AXicrc3dbcFZ",
+          "activities": [
+            "utilityMaOWclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "66ea18c0e0fdaadab7a757eeb647a75119eb7999aad06bffc71c58b58a875ba0"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "mantle-of-whispers",
@@ -2602,6 +3021,23 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "blessing-of-the-forge",
+          "docId": "v7NWqxTvYnD5dcOJ",
+          "activities": [
+            "enchantBOTFclass",
+            "enchantBOTFclclo"
+          ],
+          "effects": [
+            "glvGFrppeLaUnJxE",
+            "lMcBAv7fvUPUKQOE"
+          ],
+          "data": {
+            "sha256": "fd9c2004f0ee31aeb5fc6848eacd92208e56bf41bc2cd89fc848ce700dd3016a"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "blessing-of-the-forge",
@@ -2645,6 +3081,31 @@
         "chars": 98
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "bonus-proficiency",
+              "docId": "IIOUQPjp87lmb6QF"
+            },
+            {
+              "identifier": "bonus-proficiency",
+              "docId": "PJ5LeMbVQu5ZlAax"
+            },
+            {
+              "identifier": "bonus-proficiency",
+              "docId": "UgduJz7Sa3eWhB1y"
+            },
+            {
+              "identifier": "bonus-proficiency",
+              "docId": "pJRt4HMNRq7f2wKe"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -2732,6 +3193,20 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "saint-of-forge-and-fire",
+          "docId": "LUVimAMX57staool",
+          "activities": [],
+          "effects": [
+            "6MaZyWrmuEMWaFq0",
+            "GR0xnx9qJGnqfWb9"
+          ],
+          "data": {
+            "sha256": "a1d589dc9005b1217d822a88fff24fcb4b7a7b1497890574f1001bd5aed2d798"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "saint-of-forge-and-fire",
@@ -2774,6 +3249,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "channel-divinity-artisans-blessing",
+          "docId": "ecC6dLunk1lypgsh",
+          "activities": [
+            "utilityCDABclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "545c9747cd8ac016d19194a2a69033ed1a7d58c399af1a7429749af3a4a4e454"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "channel-divinity-artisans-blessing",
@@ -2814,6 +3302,19 @@
       "srd": false,
       "text": null,
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "channel-divinity-artisans-blessing",
+          "docId": "ecC6dLunk1lypgsh",
+          "activities": [
+            "utilityCDABclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "545c9747cd8ac016d19194a2a69033ed1a7d58c399af1a7429749af3a4a4e454"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -2894,6 +3395,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "soul-of-the-forge",
+          "docId": "WEDbfax45W7grCKW",
+          "activities": [],
+          "effects": [
+            "xkarP1mVJhCfc30t"
+          ],
+          "data": {
+            "sha256": "b911c47be8ec49efd830209e021255026de23f3ac2061dacba98fe1d175ca4b4"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "soul-of-the-forge",
@@ -2935,6 +3449,19 @@
         "chars": 307
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "divine-strike",
+          "docId": "YN6pLDAvsQgDOyJe",
+          "activities": [
+            "damageDivStclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "8dda71b0d64cb6359bf5fdf12261f083a7458c8b67fc79e1230d5108bce5c439"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -2979,6 +3506,19 @@
         "chars": 446
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "circle-of-mortality",
+          "docId": "DXLALzfNAQij1thF",
+          "activities": [
+            "castCirOfMoclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "7030884e1c92bbd46d17ac23a689b605d02aad5e46b5365ff3c87fb3b84d3432"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -3025,6 +3565,19 @@
         "chars": 608
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "eyes-of-the-grave",
+          "docId": "qcHFFTSnDrSfUosG",
+          "activities": [
+            "utilityEOTGclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "17fecad18fefcfb4cb54057b47c4e5da2ccf8436105db4b0547ae629bcdd2d7d"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -3114,6 +3667,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "keeper-of-souls",
+          "docId": "gblorQ2hgL6DZDk0",
+          "activities": [
+            "healKeeOfSoclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "662acc03717023190129dc7e21ab78d66f1754f7f86a30edf29b517c36948a68"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "keeper-of-souls",
@@ -3158,6 +3724,21 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "channel-divinity-path-to-the-grave",
+          "docId": "ISEgy4EkAlN8qkeu",
+          "activities": [
+            "utilityChanclass"
+          ],
+          "effects": [
+            "PjECC1iDOiOfIwf3"
+          ],
+          "data": {
+            "sha256": "80c23e5a7850ee775fdcdf9ac613786e1439a777128d514571ffe90f65225f7e"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "channel-divinity-path-to-the-grave",
@@ -3179,10 +3760,66 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "drafted": {
+          "by": "drafter-p4r-01",
+          "at": "2026-12-03T14:07:56.275Z",
+          "core": "0.297.1",
+          "rule": "6a3b827cb61d3606b9766cf164c02e1aecf3fa6d3bf2d988c9f8ec80d3aee13b"
+        },
+        "gates": {
+          "at": "2026-12-03T14:08:07.824Z",
+          "core": "0.297.1",
+          "rule": "6a3b827cb61d3606b9766cf164c02e1aecf3fa6d3bf2d988c9f8ec80d3aee13b",
+          "emits": "c6aeb99a6220e6c1edb496aa9cbdd6f7fa4131d0efb811422c7bb404e36f5286",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "80c23e5a7850ee775fdcdf9ac613786e1439a777128d514571ffe90f65225f7e"
+          }
         }
       },
       "why": "no item data; channel divinity curse: next hit by you or ally grants vulnerability to all damage of that attack then ends",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The curse lapses at the end of the cleric's next turn.",
+        "entry": {
+          "effectEnds": {
+            "PjECC1iDOiOfIwf3": "casterTurnEnd"
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "the item has no effect to time"
+          }
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "ends": "casterTurnEnd"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Grave 2"
+      },
+      "state": "gated"
     },
     {
       "key": "xge:feature:cleric/grave/3/channel-divinity-path-to-the-grave",
@@ -3198,6 +3835,21 @@
       "srd": false,
       "text": null,
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "channel-divinity-path-to-the-grave",
+          "docId": "ISEgy4EkAlN8qkeu",
+          "activities": [
+            "utilityChanclass"
+          ],
+          "effects": [
+            "PjECC1iDOiOfIwf3"
+          ],
+          "data": {
+            "sha256": "80c23e5a7850ee775fdcdf9ac613786e1439a777128d514571ffe90f65225f7e"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -3278,6 +3930,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "sentinel-at-deaths-door",
+          "docId": "y7HQXdqfdtqmkpBN",
+          "activities": [
+            "utilitySADDclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "5a1decad105bdac46187bef07aa3ef46a37476c553ac850cf6c6c50c5fd6bbce"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "sentinel-at-deaths-door",
@@ -3313,6 +3978,19 @@
         "chars": 99
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "potent-spellcasting",
+          "docId": "arydQZjiYr0wwymy",
+          "activities": [],
+          "effects": [
+            "P82bcdQgyskQsKVd"
+          ],
+          "data": {
+            "sha256": "28dc96163ba559f4cdb96bdfb1cf6c6834f9b537f1efc7273d168d7b03603a67"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -3356,6 +4034,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "hidden-paths",
+          "docId": "yqY6FpaKBLcPELpf",
+          "activities": [
+            "utilityHiPaclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "8e6513d2e5a0d56e4a34ede30c3a50966aa9a81ad850eacfcc7e90ee96188e69"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "hidden-paths",
@@ -3385,23 +4076,6 @@
           "rule": "9a534ec29d38bb001583c85d4b0eab1ce41c8066a840d8709e6f33b32441bcb4",
           "person": true,
           "because": "teleport"
-        },
-        "gates": {
-          "at": "2026-12-03T10:25:43.154Z",
-          "core": "0.297.1",
-          "rule": "9a534ec29d38bb001583c85d4b0eab1ce41c8066a840d8709e6f33b32441bcb4",
-          "emits": "39a1893806e7fd82fb1fd306c70d0978fbfdcd080c6ad712bff79589b884f703",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "plutonium": "2ea122dc74480559c08818c5c1bf0b243e2d9ac5c197606f0da05b7710264a5f"
-          }
         }
       },
       "why": "no item data; teleport bonus action or touch ally by action, uses equal to Wis mod, long rest recovery",
@@ -3438,7 +4112,7 @@
         ],
         "origin": "Dreams 10"
       },
-      "state": "gated"
+      "state": "drafted"
     },
     {
       "key": "xge:feature:druid/dreams/14/walker-in-dreams",
@@ -3457,6 +4131,21 @@
         "chars": 708
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "walker-in-dreams",
+          "docId": "whiGzj5zDllyQMPJ",
+          "activities": [
+            "addDream0IIIIIII",
+            "addScrying1IIIII",
+            "addTelepoCircle2"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "f9692b5213a67d157d53475638e154461c3bff3c5e861d55346646ddd2f6201e"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -3501,6 +4190,20 @@
         "chars": 596
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "balm-of-the-summer-court",
+          "docId": "8W5PCT3BQT5bEOFl",
+          "activities": [
+            "healBalOTSCclass",
+            "addTempHP1IIIIII"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "86de730b687d3651d1793f9c79c3c0fd47a34f4c1e5992623f2b8233fe33c015"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -3628,6 +4331,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "hearth-of-moonlight-and-shadow",
+          "docId": "540ZAg3eSinnWHXV",
+          "activities": [
+            "utilityHearclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "964a129f24ca4471f707279415f2117a5993fe1f4b86b56d884fea67096a681b"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "hearth-of-moonlight-and-shadow",
@@ -3672,6 +4388,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "guardian-spirit",
+          "docId": "SpP5jpzLOq3bEDSx",
+          "activities": [
+            "addTempHP0IIIIII"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "be3cb2d80ef3d2e61eb227bbd43732eaa1627dca863dc9abe5264c82d3980188"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "guardian-spirit",
@@ -3715,6 +4444,19 @@
         "chars": 682
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "faithful-summons",
+          "docId": "oIKgU39CwYmM0aaa",
+          "activities": [
+            "summonFaiSuclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "29323e617e14433c426ca86eb5ca9af776ab2f44959d758c8f25f374c05460fb"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -3804,6 +4546,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "speech-of-the-woods",
+          "docId": "ckdsPAsYnqAGyxws",
+          "activities": [
+            "utilitySOTWclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "b558b2a9b97d73059d1745812d02c81aecb253d7d6ba987594fa981400b53b78"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "speech-of-the-woods",
@@ -3845,6 +4600,22 @@
         "chars": 1760
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "spirit-totem",
+          "docId": "9CoEcl01xaatySvv",
+          "activities": [
+            "addBearTotem0III",
+            "addHawkSpirit1II",
+            "addUnicorSpirit2",
+            "addUniSpiBonHea3"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "ecfb3b6e51d45ff5bd230d077696015196ec839e7fca993844f6d52e34b16afc"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -3927,6 +4698,17 @@
         "chars": 418
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "mighty-summoner",
+          "docId": "cFttYWRSSRJKRMvj",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "4603dd41add09b800783fd47c8e0f0c1a6f432a279f0b6b0cb1e932aaf4e2b7b"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -4054,6 +4836,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "ever-ready-shot",
+          "docId": "ZS1FxynTfebmXMt2",
+          "activities": [
+            "utilityEvShclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "b2fc44cab9e1541e978165ddb42e388817d6fcc4992178640b7447362ac7c5ba"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "ever-ready-shot",
@@ -4138,6 +4933,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "arcane-archer",
+          "docId": "u9ZQAXwnFaDnbCdF",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "9f4a8417fb9740f6692b97dfdff95a3d0dda134fe8a7ca4a7527a7b387f1b547"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "arcane-archer",
@@ -4190,6 +4996,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "arcane-archer-lore",
+          "docId": "KRK8DbxTFgBTs09g",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "2df4eb0068b931d2b98d882bf2126b1ec08e25c56dcc4bc51b47d23ed9245645"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "arcane-archer-lore",
@@ -4232,6 +5049,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "arcane-shot",
+          "docId": "xEvPn9UiS2oqgsAy",
+          "activities": [
+            "utilityArShclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "cfed06239f8243514b774ecaedd590d36d835569d3fc89efbbcee86206065df1"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "arcane-shot",
@@ -4273,6 +5103,17 @@
         "chars": 319
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "arcane-shot-options",
+          "docId": "5K5nrxaG4pS3FQUK",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "7f6783e5b1cff0dfad238a123a28d39f28d9cf12b443483ad84f20646679123c"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -4359,6 +5200,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "curving-shot",
+          "docId": "Jto84Mj6rKifAMuh",
+          "activities": [
+            "utilityCuShclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "f18d384448265f7477f9225ab9a2a143e8f54208d06342234224e8fcc270754d"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "curving-shot",
@@ -4403,6 +5257,21 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "magic-arrow",
+          "docId": "6S5pIU6p4c61cXp2",
+          "activities": [
+            "enchantMaArclass"
+          ],
+          "effects": [
+            "VS3Q916gbttXaeVl"
+          ],
+          "data": {
+            "sha256": "d1a5cc10bd6d16844c672bbfa46b58444c2878cb31d4358cbe4e92b522584d05"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "magic-arrow",
@@ -4445,6 +5314,22 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "hold-the-line",
+          "docId": "BCA59cPRuyVPl5Zp",
+          "activities": [
+            "utilityHoTLclNe0"
+          ],
+          "effects": [
+            "ZLI9cs6Uv2QuWECd",
+            "wOpw7Ou9kmdK2sTn"
+          ],
+          "data": {
+            "sha256": "2fd4622f2ca179dcbc2ede7f4094fdc00108a1e2e72456de3d83f39c14ba1ae5"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "hold-the-line",
@@ -4486,6 +5371,19 @@
         "chars": 384
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "ferocious-charger",
+          "docId": "EGieY8RKXuE59QmD",
+          "activities": [
+            "saveFeroChaclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "1194779996021ae05588ee2ad6b784b4921eb22cb2a0cb362914b56423ee2a91"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -4531,6 +5429,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "vigilant-defender",
+          "docId": "g7K9HCWffNPAgAZq",
+          "activities": [
+            "utilityViDeclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "f59e6e3c4af31108edfff49f0b0c582397e3a450e4765a1636f48849f4f5a16a"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "vigilant-defender",
@@ -4574,6 +5485,17 @@
         "chars": 229
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "bonus-proficiency",
+          "docId": "IIOUQPjp87lmb6QF",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "0514807f6c4630dd92a620a7ae414a163bdd39592b201353d75473e930397191"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "ambiguous",
@@ -4621,6 +5543,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "born-to-the-saddle",
+          "docId": "oByBAHzKcA4eRND7",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "3e4b1d6fa95d8f61d1eb2e03da43a51ed2a3b47670347caebe2a1a208666b0eb"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "born-to-the-saddle",
@@ -4662,6 +5595,17 @@
         "chars": 463
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "cavalier",
+          "docId": "8TZ8RI3KD6Gq9AyA",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "d56add76c9206173fb1c2340cacb719d2a2774ee5213a99942d2f4d924d5448e"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -4707,6 +5651,22 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "unwavering-mark",
+          "docId": "He0DDqNwB3piEr5f",
+          "activities": [
+            "utilityUnMaclass",
+            "addBonusDamage1I"
+          ],
+          "effects": [
+            "d9pavVKYFm6rlDLu"
+          ],
+          "data": {
+            "sha256": "f6ac659df7c3e68dfd2d48386d9a7408d44df9dcaa27d3e51b954ce84aa40d40"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "unwavering-mark",
@@ -4750,6 +5710,19 @@
         "chars": 579
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "warding-maneuver",
+          "docId": "fbMC3QQ9tyW9WxOk",
+          "activities": [
+            "utilityWaMaclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "e278ef601c06d4703333e68b3d44013b735a29a83f43da0e855086a45142d2e8"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -4795,6 +5768,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "tireless-spirit",
+          "docId": "sAYIDCyV5c5yUD1j",
+          "activities": [
+            "utilityTiSpclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "90004f01459366e4cd5bf206900f280ed2c2e90e1d2406d32335f7f4685a3193"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "tireless-spirit",
@@ -4836,6 +5822,19 @@
         "chars": 347
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "rapid-strike",
+          "docId": "HXAfddCuLhecIl1h",
+          "activities": [
+            "utilityRaStclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "4072251f7b6bea38a6c73110572d44acb14d5cc57bde62765503d237863cd642"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -4879,6 +5878,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "strength-before-death",
+          "docId": "L8wmDQSyDINpBTlc",
+          "activities": [
+            "utilityStBDclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "91786152528823e2e007230d304663e7dc0b9bd9deadba23c47f24894702814e"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "strength-before-death",
@@ -4913,6 +5925,17 @@
         "chars": 212
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "bonus-proficiency",
+          "docId": "PJ5LeMbVQu5ZlAax",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "c13f095780e3f1601306011f48d654aa6fcd2963a8502bc40eb07ec499246afa"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "ambiguous",
@@ -4960,6 +5983,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "fighting-spirit",
+          "docId": "AIUXLdypAjcckNR5",
+          "activities": [
+            "healFighSpiclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "5686f8ae5acf4f7446f1d810f1ee32bfb15659decf342d6cda06401d8d66e7e1"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "fighting-spirit",
@@ -5003,6 +6039,17 @@
         "chars": 208
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "samurai",
+          "docId": "xggAk1JdiWIp9hnn",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "df5905ae16a2be4bcc519b016bf820077ced5b30705057858cbe85c33a661cd8"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -5048,6 +6095,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "elegant-courtier",
+          "docId": "5Sz4NVBjlq6WsLIn",
+          "activities": [],
+          "effects": [
+            "WAS7ntNS7I550nGF"
+          ],
+          "data": {
+            "sha256": "364b4b59a77db34e011d3d03e32ce59bae24e91b2ba6e126c673f72ff95de979"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "elegant-courtier",
@@ -5089,6 +6149,19 @@
         "chars": 251
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "drunkards-luck",
+          "docId": "FfooAWUzbgTSynk2",
+          "activities": [
+            "utilityDrLuclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "10f1010aee7bfaea17707289a6a16e079cc4191acaacc6a4c396972d587897a3"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -5134,6 +6207,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "intoxicated-frenzy",
+          "docId": "3lVWDwMobgfgZZX1",
+          "activities": [
+            "utilityInFrclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "291599a08d995cf61738b5d9e5b103c08d9a8de4f254958713ad9132ba613385"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "intoxicated-frenzy",
@@ -5175,6 +6261,17 @@
         "chars": 308
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "bonus-proficiencies",
+          "docId": "S8SnScrxJCTylD1W",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "385240d78da0c73fe25f13de0b24fe6ce623106f1c5a9fbf03f2d23c9f846aed"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -5218,6 +6315,21 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "drunken-technique",
+          "docId": "pYQgM6fKUe9G3u6O",
+          "activities": [
+            "utilityDrTeclass"
+          ],
+          "effects": [
+            "bzxRSCeOgFs1bRZZ"
+          ],
+          "data": {
+            "sha256": "0da05f6e0e84a9387d5728c344e1e3dccd196b307529d31fb38889e29be13a1f"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "drunken-technique",
@@ -5237,10 +6349,73 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "drafted": {
+          "by": "drafter-p4r-02",
+          "at": "2026-12-03T14:07:58.094Z",
+          "core": "0.297.1",
+          "rule": "a6ee138ece47301a0ee530853ecdbc7ecd829941566481b0c66071d9c8c62d32"
+        },
+        "gates": {
+          "at": "2026-12-03T14:08:07.825Z",
+          "core": "0.297.1",
+          "rule": "a6ee138ece47301a0ee530853ecdbc7ecd829941566481b0c66071d9c8c62d32",
+          "emits": "f61505f705cc8f4b1022132989d1c36c7e8f5c07b6beccaf0a91cdb28a9ff638",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "0da05f6e0e84a9387d5728c344e1e3dccd196b307529d31fb38889e29be13a1f"
+          }
         }
       },
       "why": "no item data; Flurry of Blows use grants Disengage and a speed bonus for the turn; trigger on another feature",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "While the technique's effect is on the monk this turn, its movement provokes no opportunity attacks.",
+        "entry": {
+          "noOpportunity": "whileEffect",
+          "effectEnds": {
+            "bzxRSCeOgFs1bRZZ": "currentTurnEnd"
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "the Plutonium item has no activity and no effect to carry the disengage"
+          }
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "denies": "opportunityAttacks"
+            }
+          },
+          {
+            "given": {},
+            "expect": {
+              "ends": "currentTurnEnd"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "table-ruling",
+            "count": 1
+          }
+        ],
+        "origin": "Drunken Master 3"
+      },
+      "state": "gated"
     },
     {
       "key": "xge:feature:monk/drunken-master/3/way-of-the-drunken-master",
@@ -5390,6 +6565,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "tipsy-sway",
+          "docId": "FNWhB92qr84RuZMh",
+          "activities": [
+            "utilityTiSwclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "4a791087761ab52010d191b2fc291276d21761818a73eb7b38046a1b4a96cbf0"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "tipsy-sway",
@@ -5436,6 +6624,23 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "sharpen-the-blade",
+          "docId": "vsvkfWZnc5nNtUke",
+          "activities": [
+            "enchantShTBclass"
+          ],
+          "effects": [
+            "1VmVma2vG0MsiBoP",
+            "G8eNFEeU8I36z5Mm",
+            "vE4Rujcno16aX1aw"
+          ],
+          "data": {
+            "sha256": "69555fa2ce92bff03edc42fd29e835057ac0fbcf8834d8bbc09be695b3979a15"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "sharpen-the-blade",
@@ -5479,6 +6684,19 @@
         "chars": 216
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "unerring-accuracy",
+          "docId": "MqSIYpixOhXDZJnG",
+          "activities": [
+            "utilityUnAcclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "eb2783500fda3e77bcc8008300d517dc90dda49a9f48f7607c5031aa02995884"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -5608,6 +6826,22 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "path-of-the-kensei",
+          "docId": "4DsX4xARPCcOJiIW",
+          "activities": [
+            "utilityAgPaclNe0",
+            "damageKenShclNe1"
+          ],
+          "effects": [
+            "iRiXZWnFh1F6wqNl"
+          ],
+          "data": {
+            "sha256": "5b91369915f8cab6bbae9ee74434d1c87fc7eb3a4e6e28fe0ddacb13017f9f77"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "path-of-the-kensei",
@@ -5697,6 +6931,20 @@
         "chars": 485
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "one-with-the-blade",
+          "docId": "Xt2egUEsBthoh4Id",
+          "activities": [
+            "utilityMaKWclNe0",
+            "damageDefStclNe1"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "de69bd3500e9f22d78b1c1a67e38f474fd0aa32fa4b43a0f9000abcecb59157c"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -5960,6 +7208,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "scornful-rebuke",
+          "docId": "5JvW4tuciefJgBzF",
+          "activities": [
+            "damageScoReclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "5b35db17979cc4a2e40dd85f06454918a168af0cbdc74c17444e06b45023a485"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "scornful-rebuke",
@@ -5979,10 +7240,77 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "drafted": {
+          "by": "drafter-p4r-02",
+          "at": "2026-12-03T14:07:58.094Z",
+          "core": "0.297.1",
+          "rule": "dec70ba0168ab280790c0ab945b9d37ea70208c39fa46ebcc92b5a1a2cfc7d4e"
+        },
+        "gates": {
+          "at": "2026-12-03T14:08:07.825Z",
+          "core": "0.297.1",
+          "rule": "dec70ba0168ab280790c0ab945b9d37ea70208c39fa46ebcc92b5a1a2cfc7d4e",
+          "emits": "4990e70fcc707c5dcb735bc4d1983f2493b2290e03b66c33fe87b2e08040de07",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "5b35db17979cc4a2e40dd85f06454918a168af0cbdc74c17444e06b45023a485"
+          }
         }
       },
       "why": "no item data; psychic damage to any creature that hits you, based on Charisma, unless incapacitated; trigger on hit",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Any creature that hits the paladin with an attack takes the feature's psychic damage.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "source",
+                  "activity": "damageScoReclass"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "the Plutonium item has no activity that deals the damage"
+          }
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "isHit"
+            },
+            "expect": {
+              "attackerTakes": "activity"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Conquest 15"
+      },
+      "state": "gated"
     },
     {
       "key": "xge:feature:paladin/conquest/20/invincible-conqueror",
@@ -6001,6 +7329,22 @@
         "chars": 485
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "invincible-conqueror",
+          "docId": "AAiukjC0o2m2LYZi",
+          "activities": [
+            "utilityInCoclNe0"
+          ],
+          "effects": [
+            "Bkdb0p83jBdKhPG7",
+            "bvAURkK5u2Gy8lmW"
+          ],
+          "data": {
+            "sha256": "c51d33ef6b535fe40567b941af6647cb9c199113bb7d82ee989aab8308e0c08d"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -6036,7 +7380,7 @@
       "edition": "2014",
       "owner": "Paladin/Conquest",
       "level": 3,
-      "identifier": "channel-divinity",
+      "identifier": "channel-divinity-paladin",
       "page": 37,
       "srd": false,
       "text": {
@@ -6045,6 +7389,22 @@
         "chars": 90
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "channel-divinity-paladin",
+          "docId": "nOhFQ60BKaWR9I9T",
+          "activities": [
+            "saveChanDCPclNe0",
+            "utilityCDGSclNe1"
+          ],
+          "effects": [
+            "T0Hb2RCJodTbISd2"
+          ],
+          "data": {
+            "sha256": "2653271e892880338a277d4de1a7219c0ff0ad2ecb3728e3677ed2ab01a13ecf"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "ambiguous",
@@ -6225,6 +7585,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "oath-spells",
+          "docId": "G25UK5eTMteS7AZf",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "275e6195e8598572d6cf82e38a81d64302bf5df2b36e8b0fd2df9b9e6150f905"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "ambiguous",
           "candidates": [
@@ -6313,6 +7684,20 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "aura-of-conquest",
+          "docId": "ztM7IX8XFclZgPGA",
+          "activities": [
+            "damageAurOCclass",
+            "addPlaceAura1III"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "560536a19b13785d41d7303d638435593ea6f81b428ffa273fe3225df8f801c3"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "aura-of-conquest",
@@ -6354,6 +7739,19 @@
         "chars": 240
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "protective-spirit",
+          "docId": "ZNMUAGgAtjhMp3Ww",
+          "activities": [
+            "healProtSpiclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "55a11b57e738714505aea2e5cd67a9e47c9c3253819e39e9c920a23ef18e1303"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -6399,6 +7797,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "emissary-of-redemption",
+          "docId": "fqUJe0Mug3Yahubv",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "fcc63639242a32d3715f588c36f8a2c80bdd9c3648ca9be84c9ba2b47d41a475"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "emissary-of-redemption",
@@ -6431,7 +7840,7 @@
       "edition": "2014",
       "owner": "Paladin/Redemption",
       "level": 3,
-      "identifier": "channel-divinity",
+      "identifier": "channel-divinity-paladin",
       "page": 38,
       "srd": false,
       "text": {
@@ -6440,6 +7849,20 @@
         "chars": 90
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "channel-divinity-paladin",
+          "docId": "XpoVPwhOpntqZBSz",
+          "activities": [
+            "utilityChanclNe0",
+            "saveChaDRTVclNe1"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "19c853c2ddecb5252e971a48f34015edea18eb9dc494f5892e620223c2838f80"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "ambiguous",
@@ -6566,6 +7989,17 @@
         "chars": 50
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "oath-spells",
+          "docId": "plY7Y9CvtAzxMcpB",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "85f800eb18f3d34c264aade329de1d845780b80f6f97049aba1fc80ba0ac309a"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "ambiguous",
@@ -6699,6 +8133,20 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "aura-of-the-guardian",
+          "docId": "yqvJYO0vDj96jbda",
+          "activities": [
+            "utilityAOTGclass",
+            "utilityAOTGclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "74c2f0a3661565739fee929749dd1060200abe8ae0b4d39e11c18e0e0205cf6b"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "aura-of-the-guardian",
@@ -6743,6 +8191,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "stalkers-flurry",
+          "docId": "nF06v7Lm1k1ph4ut",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "649096b71d32fb71ff28d2cd335c9291b0beb062fbd3905da261d2e37b29f7c7"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "stalkers-flurry",
@@ -6784,6 +8243,19 @@
         "chars": 326
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "shadowy-dodge",
+          "docId": "mlW89kD1mvo4aM86",
+          "activities": [
+            "utilityShDoclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "30ee66e702c2ac7b0d4781f796ade8c252d8b99e622ad6ad9462e4b3fbc20ffc"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -6830,6 +8302,23 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "dread-ambusher",
+          "docId": "CXch5XcO34kFL4DB",
+          "activities": [
+            "utilityDrAmclass",
+            "addBonusDamage1I"
+          ],
+          "effects": [
+            "6I98i3CpdMMG3pWE",
+            "fgMdTUhXlGtaV0cj"
+          ],
+          "data": {
+            "sha256": "a7b4db727924554739ada1bfda0a36dc470efb09178d8ff6878cf234e2888c70"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "dread-ambusher",
@@ -6875,6 +8364,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "gloom-stalker",
+          "docId": "xyr4cZICWKGVMQ7h",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "ee57a4321b70d3126963eb3177741552bba2b893c726ff896d3a0ac6b4fed624"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "gloom-stalker",
@@ -6919,6 +8419,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "gloom-stalker-magic",
+          "docId": "Ey598lT33hqs8AB9",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "0d412826b28e3dc39e33622a4d3a3803eb2e912db39f51ec006fe49cb9469c18"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "gloom-stalker-magic",
@@ -6960,6 +8471,19 @@
         "chars": 312
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "umbral-sight",
+          "docId": "Pvqvn7NAeurOyaM5",
+          "activities": [],
+          "effects": [
+            "ZRYqXmtI7xWN42DG"
+          ],
+          "data": {
+            "sha256": "fd75dfc151e52dd80e25788396d96e2ab2f65bde4c13848cf87dbab20b5b9d16"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -7003,6 +8527,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "iron-mind",
+          "docId": "M0DdMIXd3QfpAAm1",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "156fbd6dbcadec8725456cdec0683b4be1d1c6eba2c5cb7ad1954d28500fa26e"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "iron-mind",
@@ -7045,6 +8580,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "distant-strike",
+          "docId": "XOvKGeybrKR9Wr4Z",
+          "activities": [
+            "utilityDiStclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "0e2b347a546ae7b227006192255d07f6ff2789930f4147d5c6b61c91348ff33c"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "distant-strike",
@@ -7086,6 +8634,19 @@
         "chars": 282
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "spectral-defense",
+          "docId": "xIAqYeiClGs35bV9",
+          "activities": [
+            "utilitySpDeclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "503a3eb942b6454d24b4866e2c330faae2c8381b28954b3d42bc1089528d71d2"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -7131,6 +8692,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "detect-portal",
+          "docId": "hzxYiI4PVLnjo8ke",
+          "activities": [
+            "utilityDePoclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "ad539849f06d853ab6d17351fdc7572fc19e7cea61062d42cc257e1467893120"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "detect-portal",
@@ -7174,6 +8748,17 @@
         "chars": 453
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "horizon-walker",
+          "docId": "SvUcjhfCKGTGvMfk",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "5ccf2af40389b19b1fbbf7d666b4a583af6129709f3f0491bf4e32e87a792491"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -7219,6 +8804,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "horizon-walker-magic",
+          "docId": "JzpZzxnKqwN6hDl9",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "b88eedb5e5e06568417a536a10c6e8390bd3b11fe5a29764e837e06501185a0b"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "horizon-walker-magic",
@@ -7260,6 +8856,22 @@
         "chars": 428
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "planar-warrior",
+          "docId": "A6GVSZRrg7Sw1R8l",
+          "activities": [
+            "utilityPlWaclass",
+            "addDamage1IIIIII"
+          ],
+          "effects": [
+            "Hx2y6j1XwpTLtWl7"
+          ],
+          "data": {
+            "sha256": "378c9ff6a09e7ca3578b5a8b24e9d9fa60cbd6b08f71a0f8512e7f7676247780"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -7305,6 +8917,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "ethereal-step",
+          "docId": "NxixE0A8GZpdcDzG",
+          "activities": [
+            "castEtheSteclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "066133db2b327a656d1df5a90e1171d7dfc5fc06d5873720481e81bcbfb91189"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "ethereal-step",
@@ -7348,6 +8973,19 @@
         "chars": 414
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "magic-users-nemesis",
+          "docId": "paMWhch73TKHrpnI",
+          "activities": [
+            "saveMagiNemclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "9cf662e2e9ce4b0ab414a4e86e2573e837bacfac9a4d21a92b717c81866446c4"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -7393,6 +9031,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "slayers-counter",
+          "docId": "u3zjCYfJlaMDZiJ1",
+          "activities": [
+            "utilitySlCoclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "72e5ae9875a1b831e8d973f26d9bf4701f91f456865a2528f6ba51919febe450"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "slayers-counter",
@@ -7436,6 +9087,19 @@
         "chars": 571
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "hunters-sense",
+          "docId": "20MpL6acFVctEwwF",
+          "activities": [
+            "utilityHuSeclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "c8f6817e72a655214e3eececb5d22de1ae164568b7e424f26d7684b6a174f22d"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -7483,6 +9147,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "monster-slayer",
+          "docId": "7aOSGTOZPnEIATG3",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "afe74b6ad50b608f440034042fc4921a7470541b056f491f5db6efc0ee191b6e"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "monster-slayer",
@@ -7527,6 +9202,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "monster-slayer-magic",
+          "docId": "irZVzhyKoknEhEPC",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "f9c42497b723c2365153391c86d3c679f8e66bec25a3e5192f0a4b993f95fc8d"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "monster-slayer-magic",
@@ -7568,6 +9254,20 @@
         "chars": 436
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "slayers-prey",
+          "docId": "1uS4sbXjeh2W00tK",
+          "activities": [
+            "utilitySlPrclass",
+            "utilitySlPrclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "92b312d7ef23de5f3f604a95a8cd02fab9d1fc506d1dd6a94023e0a77db2e092"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -7613,6 +9313,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "supernatural-defense",
+          "docId": "USne46EREWooePxD",
+          "activities": [
+            "utilitySuDeclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "46fb0104078d51966d09cb16d82f9632045976f87ddf8a1c9894ec587a302cff"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "supernatural-defense",
@@ -7654,6 +9367,19 @@
         "chars": 553
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "unerring-eye",
+          "docId": "29jcxP4EYFU64dYT",
+          "activities": [
+            "utilityUnEyclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "8c961c43f9358b80a65a9b7f810bcabb95a80d23482d4d1c135daf84e1463608"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -7701,6 +9427,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "eye-for-weakness",
+          "docId": "Jr6PIY6TtpVrGx0c",
+          "activities": [
+            "damageEyeFWclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "6ea68222e9c13f9e56b3c37a33de03e80f972927aa36b146f6a8d0f9a82bef8b"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "eye-for-weakness",
@@ -7743,6 +9482,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "ear-for-deceit",
+          "docId": "GzA1mgHn566P3HKh",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "b38a6cb951bf82f0b8c4fd3431f967ae0afd5b0ed06379ef4b1d0c5b5e0fc78d"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "ear-for-deceit",
@@ -7784,6 +9534,20 @@
         "chars": 200
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "eye-for-detail",
+          "docId": "CYQynR2kL4wWgjx2",
+          "activities": [
+            "checkEyFoDeclass",
+            "checkEyFoDeclclo"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "ecc9725289d8b3b24c0d00a22d0fe0b89a301559382c5fd15a708ab8d1403c4d"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -7831,6 +9595,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "inquisitive",
+          "docId": "6SeFFoIRYVyghx51",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "af3a75fea3bf31a0cc761cab356b1051821678315b9857cf694a997ecb00e343"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "inquisitive",
@@ -7875,6 +9650,22 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "insightful-fighting",
+          "docId": "HkK5t6qlrDNsdPeQ",
+          "activities": [
+            "checkInsFigclass",
+            "checkInsFigclclo"
+          ],
+          "effects": [
+            "9mYHmQf3RS7SVXRr"
+          ],
+          "data": {
+            "sha256": "aeceada7967cc48929a2ce4a5cf529984936c7ecd2044ad9cb13bfc5d1fd8cc9"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "insightful-fighting",
@@ -7918,6 +9709,17 @@
         "chars": 165
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "steady-eye",
+          "docId": "pa71GLHUQqjczgZ8",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "05fccdc0db515b3c1fc9cde6d4b2b04479e570d8036733de73b341817d9b4559"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -8201,6 +10003,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "ambush-master",
+          "docId": "t7HndHMHxHnUFFsH",
+          "activities": [],
+          "effects": [
+            "M5GCyF0yj7bmL2da"
+          ],
+          "data": {
+            "sha256": "ed0d623fb16ed4f744c100165089e79d7c0df51256077e98abc7ffd16f0f7bda"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "ambush-master",
@@ -8242,6 +10057,19 @@
         "chars": 332
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "sudden-strike",
+          "docId": "JUIwlLvF4YunMZu6",
+          "activities": [
+            "utilitySuStclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "1033817c73da9da8a43f9e8d332c06c85232cb668456de03c368a73a06362fcc"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -8287,6 +10115,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "scout",
+          "docId": "r8u7bf2KsA9BC5Gq",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "572aad9920fa031da32cd078b2e0a2e4fe3bff861a8afa91f1e2b4b8bb4d9be7"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "scout",
@@ -8330,6 +10169,19 @@
         "chars": 218
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "skirmisher",
+          "docId": "9g4I08L1c9XTgjeT",
+          "activities": [
+            "utilitySkirclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "7733dd74377dbac0f77ae41e310c7e62734d83c2bd8afd329cad47fdb4dd7201"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -8375,6 +10227,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "survivalist",
+          "docId": "S5WhGVfvITlxqnGf",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "27eabd44013cc2c77bed843c74cd171fc7b708f4ca8cf8cc03c5f7d615f39b74"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "survivalist",
@@ -8416,6 +10279,19 @@
         "chars": 141
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "superior-mobility",
+          "docId": "DSRuaEL8Joy0DyCI",
+          "activities": [],
+          "effects": [
+            "DkiBL2gOIwzRrTb8"
+          ],
+          "data": {
+            "sha256": "9991738b248580630f32e5a7bee3a333a14cdeb3203077d1c17a3ba3fae5d170"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -8717,6 +10593,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "divine-magic",
+          "docId": "lgkoynA28P7TYtnh",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "70e5e57f7473f087e7d75349c6ebbce9942b7ca707a54c7fbbcc71b17664b627"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "divine-magic",
@@ -8758,6 +10645,17 @@
         "chars": 894
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "divine-soul",
+          "docId": "efr6eAVqiFIogL1U",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "d093ba546a23d04b52a6b53748e21eddf02d34e5073d7ccebc09427b48e4047b"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -8803,6 +10701,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "favored-by-the-gods",
+          "docId": "qAspoedIxzYWnQxd",
+          "activities": [
+            "utilityFBTGclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "5fe1338136560aa0a33de1f5ebfa5dcb082c9ad9dcf713e8c10c696e34b781fd"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "favored-by-the-gods",
@@ -8846,6 +10757,21 @@
         "chars": 455
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "otherworldly-wings",
+          "docId": "KfQzZYnWWw3JJiFm",
+          "activities": [
+            "utilityOtWiclNe0"
+          ],
+          "effects": [
+            "t5ieLBYJDYZOJJo3"
+          ],
+          "data": {
+            "sha256": "3697c3267f9864ad4a0033fd246712646eb5b6ab1a07d93992ea854b70201c67"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -8891,6 +10817,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "unearthly-recovery",
+          "docId": "pW3iemA5VJUH3KF0",
+          "activities": [
+            "healUneaRecclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "beb702fd767a0bc8cc9c968a9a79ba5f86e62725e19bb4bb5560abbc2668d143"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "unearthly-recovery",
@@ -8932,6 +10871,17 @@
       "text": null,
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "divine-soul",
+          "docId": "efr6eAVqiFIogL1U",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "d093ba546a23d04b52a6b53748e21eddf02d34e5073d7ccebc09427b48e4047b"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "divine-soul",
@@ -8972,6 +10922,19 @@
         "chars": 352
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "empowered-healing",
+          "docId": "foeKrWliIbiBwSkJ",
+          "activities": [
+            "utilityEmHeclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "c76da515b3f1b79b556dc3d0a37e2b708128b13b9649186db3ec8d6ef5f7a888"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -9016,6 +10979,21 @@
         "chars": 383
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "eyes-of-the-dark",
+          "docId": "uxavZqeIpUfixalx",
+          "activities": [
+            "grDarknessIIEOTD"
+          ],
+          "effects": [
+            "aMhldUV2gj8Jl4ER"
+          ],
+          "data": {
+            "sha256": "7966e18e3d7f6593d912512c737339c0cafa31f0c9d3e5c8a1fd31066fdb3153"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -9108,6 +11086,20 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "strength-of-the-grave",
+          "docId": "y8uR2E5ts1P2kqY2",
+          "activities": [
+            "saveStreOTGclass",
+            "addSavSucSpeUse1"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "e395eaa8b4890b5301257f5b3748ddf23d0dd2fbe670f89d15f8cfb2d6ef069f"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "strength-of-the-grave",
@@ -9152,6 +11144,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "shadow-walk",
+          "docId": "xYh1FDynAj0LXyS4",
+          "activities": [
+            "utilityShWaclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "0d594119fa6e0eeeb4b946a9ed007f4b07dc6780a161390969e43d3b2f42e2c6"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "shadow-walk",
@@ -9194,6 +11199,21 @@
         "chars": 487
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "umbral-form",
+          "docId": "q4P8Ll2O3pDWLJkt",
+          "activities": [
+            "utilityUmFoclass"
+          ],
+          "effects": [
+            "jbAEVgQCPGohLrFz"
+          ],
+          "data": {
+            "sha256": "196857569f582b383f4012a04e83548cedc50eb41f077a26dfb6e8cb4d91679e"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -9278,6 +11298,19 @@
         "chars": 1411
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "hound-of-ill-omen",
+          "docId": "XvOmc8CJc0l1tAjI",
+          "activities": [
+            "summonHoOIOclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "49c26f859ff9e09c218383accf61368187f282c401416cc4c384b97f91c4f780"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -9379,10 +11412,62 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "drafted": {
+          "by": "drafter-p4r-03",
+          "at": "2026-12-03T14:07:59.895Z",
+          "core": "0.297.1",
+          "rule": "243ad5ffde726103db89b017097d80adbcc92e7a73d035aa2a926c312351032e"
+        },
+        "gates": {
+          "at": "2026-12-03T14:08:07.826Z",
+          "core": "0.297.1",
+          "rule": "243ad5ffde726103db89b017097d80adbcc92e7a73d035aa2a926c312351032e",
+          "emits": "a58f5baa767aceca2b2ec8748be00d5614817d88a58356393ef18be3bbccd680",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "plutonium": "4d7b5aa5cf28185a92916f822836dc5dc157bcb2f00ebd9345ae038d62c6fd9c"
+          }
         }
       },
       "why": "no item data; Bonus action flight of 10 ft without opportunity attacks tied to casting a leveled spell.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The brief flight after using it draws no opportunity attacks.",
+        "entry": {
+          "noOpportunity": "afterUse"
+        },
+        "origins": [
+          "plutonium"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "denies": "opportunityAttacks"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          },
+          {
+            "unexpressed": "table-ruling",
+            "count": 1
+          }
+        ],
+        "origin": "Storm 1"
+      },
+      "state": "gated"
     },
     {
       "key": "xge:feature:sorcerer/storm/1/wind-speaker",
@@ -9729,6 +11814,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "bonus-cantrips",
+          "docId": "huvK1Js9TmZhZdLT",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "b68dfac1afa28381b951d2ac0eda4f46875adb3688f2240cf7efcdfb5d3f7513"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "bonus-cantrips",
@@ -9771,6 +11867,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "healing-light",
+          "docId": "m0R9KXU5CZRdG4BL",
+          "activities": [
+            "healHealLigclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "d28a619f2da3f74e790ffbea5e5decb4c268cece8e92ad9ba9722e919c26b8b3"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "healing-light",
@@ -9805,7 +11914,7 @@
       "edition": "2014",
       "owner": "Warlock/Celestial",
       "level": 1,
-      "identifier": "the-celestial",
+      "identifier": "celestial-patron",
       "page": 54,
       "srd": false,
       "text": {
@@ -9814,6 +11923,17 @@
         "chars": 965
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "celestial-patron",
+          "docId": "jJq8xCLv3iIEZgiL",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "d03124a85e25d356f200c46f1208561ad41f24bf9993b545ec5e2d23a5776e70"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -9825,7 +11945,8 @@
           "effects": [],
           "data": {
             "sha256": "bdd6e55f35bff64d07410ebf1f77390d226ceb1a73ea38988187e012bcac6e48"
-          }
+          },
+          "identifierDiffers": true
         }
       ],
       "verdict": "none",
@@ -9859,6 +11980,20 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "celestial-resilience",
+          "docId": "VVFXjgA1xdVrMPy5",
+          "activities": [
+            "healCeleResclass",
+            "addHealOthers1II"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "b3c1fc9dd28661bb245e5b32b5a69746dfe59bcfc6d760ec258cf1ca2d95e07b"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "celestial-resilience",
@@ -9891,6 +12026,22 @@
         "chars": 577
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "searing-vengeance",
+          "docId": "8SnetHtMJ7iWxA8A",
+          "activities": [
+            "utilitySeVeclass",
+            "addDamageRoll1II"
+          ],
+          "effects": [
+            "rzBppHkLrNuq3Syz"
+          ],
+          "data": {
+            "sha256": "f7936cf9eece3917e37d8c6ca34482ea0ba1e5669bcffd89e5a6e688c37f188a"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -9928,11 +12079,22 @@
       "owner": "Warlock/Celestial",
       "level": 3,
       "copyOf": "The Celestial",
-      "identifier": "the-celestial",
+      "identifier": "celestial-patron",
       "page": null,
       "srd": false,
       "text": null,
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "celestial-patron",
+          "docId": "jJq8xCLv3iIEZgiL",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "d03124a85e25d356f200c46f1208561ad41f24bf9993b545ec5e2d23a5776e70"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -9944,7 +12106,8 @@
           "effects": [],
           "data": {
             "sha256": "7287fe51c0f7bc472981f14b71cab3b92270693fd8863b456d6ac13ca0bbf36e"
-          }
+          },
+          "identifierDiffers": true
         }
       ],
       "verdict": "none",
@@ -9974,6 +12137,21 @@
         "chars": 314
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "radiant-soul",
+          "docId": "GkZpua9YwPBDW4Kg",
+          "activities": [
+            "damageRadSoclass"
+          ],
+          "effects": [
+            "ryt01gCwPZLyEIqM"
+          ],
+          "data": {
+            "sha256": "72ab26af92f83e32cc289c1f4ae8b44c52fa4593e4e498771f9395d2558a0144"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -10018,6 +12196,21 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "hex-warrior",
+          "docId": "XiDWclIAi9oxTCyg",
+          "activities": [
+            "enchantHeWaclass"
+          ],
+          "effects": [
+            "HPZkfSH9w1Ip6Idx"
+          ],
+          "data": {
+            "sha256": "e538e44d8681d7ed52a7928c162e13b6466f21f76b16fc0273b19099de3e6c1b"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "hex-warrior",
@@ -10060,6 +12253,22 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "hexblades-curse",
+          "docId": "yXhk1I3RVDSMzswd",
+          "activities": [
+            "utilityHeCuclass",
+            "addCursTargDies1"
+          ],
+          "effects": [
+            "v74UxTWVmfln2cqx"
+          ],
+          "data": {
+            "sha256": "7bb387efb668022e53e6d588311851f5db503ff33e216785c3a015119c47645c"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "hexblades-curse",
@@ -10094,7 +12303,7 @@
       "edition": "2014",
       "owner": "Warlock/Hexblade",
       "level": 1,
-      "identifier": "the-hexblade",
+      "identifier": "hexblade-patron",
       "page": 55,
       "srd": false,
       "text": {
@@ -10103,6 +12312,17 @@
         "chars": 991
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "hexblade-patron",
+          "docId": "FOXL5oCi8pJLEn8g",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "4363cd93fdec207f9ce1b9e42b20362fe6e580ec84d027715fae1d726fef4f07"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -10114,7 +12334,8 @@
           "effects": [],
           "data": {
             "sha256": "577acf54c7bc4acfd764a63725094e6338ce348bacea9134f0819952d8322ee2"
-          }
+          },
+          "identifierDiffers": true
         }
       ],
       "verdict": "none",
@@ -10147,6 +12368,19 @@
         "chars": 233
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "armor-of-hexes",
+          "docId": "8N1X0KU21GWahnbX",
+          "activities": [
+            "utilityArOHclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "95defcc5ad24e423b415b222a5022aa7555bafc4acb0747aa1154941b6e528a9"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -10192,6 +12426,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "master-of-hexes",
+          "docId": "l5nNbk0NeyEAc8Pb",
+          "activities": [
+            "utilityMaOHclNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "79d2aee4330971f6d62d79fb0a325f08283db0ba50a5fa8dc2b33646933d1e18"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "master-of-hexes",
@@ -10225,11 +12472,22 @@
       "owner": "Warlock/Hexblade",
       "level": 3,
       "copyOf": "The Hexblade",
-      "identifier": "the-hexblade",
+      "identifier": "hexblade-patron",
       "page": null,
       "srd": false,
       "text": null,
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "hexblade-patron",
+          "docId": "FOXL5oCi8pJLEn8g",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "4363cd93fdec207f9ce1b9e42b20362fe6e580ec84d027715fae1d726fef4f07"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -10241,7 +12499,8 @@
           "effects": [],
           "data": {
             "sha256": "977172d140d3a5d8840078336ee6477f8ddf4a770339255f5b4e497f745647fd"
-          }
+          },
+          "identifierDiffers": true
         }
       ],
       "verdict": "none",
@@ -10271,6 +12530,21 @@
         "chars": 749
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "accursed-specter",
+          "docId": "t3CNt06hRQ9JC33y",
+          "activities": [
+            "summonAccSpclass"
+          ],
+          "effects": [
+            "yvqDj5ZOOZW1e6p9"
+          ],
+          "data": {
+            "sha256": "813dab0ef98fda9edde9c86c40f055f723f1ce4297ac601d15d3726e424a5e78"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -10314,6 +12588,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "durable-magic",
+          "docId": "ZCzVrm85T4KYYnZd",
+          "activities": [],
+          "effects": [
+            "kbv8F9HvRAPIKoKK"
+          ],
+          "data": {
+            "sha256": "939b2c3789734d5d3e4527b37113a2defb62fc079fc3a9a8717c6b4070f94fa4"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "durable-magic",
@@ -10355,6 +12642,19 @@
         "chars": 295
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "deflecting-shroud",
+          "docId": "H3xAxnEM3riyM4es",
+          "activities": [
+            "addBonusDamage0I"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "0e6cc5a76c9b87ef8b198d118a5092ee0de1a6520472763ae5ef5d384a5e8ed6"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -10400,6 +12700,21 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "arcane-deflection",
+          "docId": "sWOEXTnXE5jNH5NL",
+          "activities": [
+            "utilityArDeclass"
+          ],
+          "effects": [
+            "xVU4ufiWSvbjDAVS"
+          ],
+          "data": {
+            "sha256": "5a3519688a951c73241416abf8d7a0c4c7e3d7a806005de85797666ead59e9b3"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "arcane-deflection",
@@ -10434,23 +12749,6 @@
           "agrees": true,
           "rule": "c8a86c489e8e076ce5afb66f1f000b4f6c76b5d1c48de7a244d6ace10b67baed",
           "confidence": 0.8
-        },
-        "gates": {
-          "at": "2026-12-03T10:25:43.156Z",
-          "core": "0.297.1",
-          "rule": "c8a86c489e8e076ce5afb66f1f000b4f6c76b5d1c48de7a244d6ace10b67baed",
-          "emits": "e074ce68a05e177c2dfd3b1079c065f3cdcdf1156d2a089b9c29903330db9404",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "plutonium": "fe4a1e089d5bbab5b50f4f8371ce2dcc82273caf32e7a1b77adb11f3dff65273"
-          }
         }
       },
       "why": "no item data; Reaction to a hit or failed save for AC or save bonus, then spell restriction until end of next turn.",
@@ -10494,7 +12792,7 @@
         ],
         "origin": "War 2"
       },
-      "state": "reviewed"
+      "state": "drafted"
     },
     {
       "key": "xge:feature:wizard/war/2/tactical-wit",
@@ -10513,6 +12811,19 @@
         "chars": 199
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "tactical-wit",
+          "docId": "o2dj1ho6nZChkuHY",
+          "activities": [],
+          "effects": [
+            "IN1mtqs40ZZhUiLn"
+          ],
+          "data": {
+            "sha256": "408b3d9ab565508a2b694b38f0677cbb825dabe89e223e7de2180d0adfcc2f82"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -10556,6 +12867,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "war-magic",
+              "docId": "21LwJJCgZgo1nIQC"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "war-magic",
@@ -10598,6 +12922,19 @@
       "text": null,
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "war-magic",
+              "docId": "21LwJJCgZgo1nIQC"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "war-magic",
@@ -10639,6 +12976,20 @@
         "chars": 758
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "power-surge",
+          "docId": "Y45pdcAdk64WMVMJ",
+          "activities": [
+            "utilityPoSuclass",
+            "addBonusDamage1I"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "3466bd42e8de21c7b8c9199b0198d4e4cae612b94151f187d0ecd65c13449c4b"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",

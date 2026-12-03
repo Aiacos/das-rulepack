@@ -510,7 +510,6 @@ Not published on Foundry.
 | Power Word Pain | Spell | p.163 | The target repeats the Constitution save at the end of each of its turns. Not checked on plutonium (the rule predates it). | table | Validated |
 | Wall of Light | Spell | p.170 | A blinded creature repeats the save at the end of each of its turns. Not checked on plutonium (the rule predates it). | table | Validated |
 | Ghostly Gaze (Eldritch Invocation) | Sense | p.56 | A sight that walls do not stop within 30 ft, carried by the effect the invocation places on its user; off while the user is Blinded. | table | Played |
-| Arcane Deflection (War 2) | Feature | p.59 | When hit, the wizard may react to raise its AC by 2 against that attack. Partial: 2 expectations left to the table (no-key 2). | table, partial | Validated |
 | Relentless Hex | Option | p.57 | The bonus action teleports the warlock up to 30 feet to a free space it can see. Partial: 2 expectations left to the table (table-ruling 1, target-state 1). | table, partial | Validated |
 | Gust | Spell | p.157 | A failed save pushes a Medium or smaller target 5 feet away from the caster. Partial: 2 expectations left to the table (out-of-combat 2). | table, partial | Validated |
 | Investiture of Stone | Spell | p.159 | A failed save against the tremor knocks the creature prone. Not covered on ddb-importer: its save already applies a prone effect. Partial: 2 expectations left to the table (no-key 2). | table, partial | Validated |
@@ -520,7 +519,11 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Held rule | Kind | Page | Status |
 |---|---|---|---|
 | Infernal Constitution | Feat | p.75 | Held: reviewer could not express it |
-| Hidden Paths (Dreams 10) | Feature | p.22 | Held: review disagrees |
+| Shadow Lore (Whispers 14) | Feature | p.16 | Held: not reviewed yet |
+| Channel Divinity: Path to the Grave (Grave 2) | Feature | p.19 | Held: not reviewed yet |
+| Drunken Technique (Drunken Master 3) | Feature | p.33 | Held: not reviewed yet |
+| Scornful Rebuke (Conquest 15) | Feature | p.37 | Held: not reviewed yet |
+| Tempestuous Magic (Storm 1) | Feature | p.51 | Held: not reviewed yet |
 | Storm's Fury (Storm 14) | Feature | p.51 | Held: review disagrees |
 | Abi-Dalzim's Horrid Wilting | Spell | p.150 | Held: review disagrees |
 | Create Bonfire | Spell | p.152 | Held: review disagrees |
@@ -561,7 +564,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-157 rules: 98 played, 59 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 57 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 230 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 92, reviewer unsure 5, reviewer could not express it 22, the source gives no page: a person supplies it 4).
+156 rules: 98 played, 58 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 56 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 234 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 9, review disagrees 91, reviewer unsure 5, reviewer could not express it 22, the source gives no page: a person supplies it 4).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

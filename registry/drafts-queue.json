@@ -6802,238 +6802,256 @@
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "casting two divination spells for free: exploration, no combat key fits",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xge:feature:barbarian/ancestral-guardian/14/vengeful-ancestors",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "returns force damage equal to what the shield prevented: no drafter key sends back an amount taken",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:barbarian/ancestral-guardian/3/ancestral-protectors",
     "reason": "code",
     "by": "drafter-p1-06",
     "why": "marks the first creature hit each turn while raging, hinders attacks on others and grants resistance: state across turns tied to rage",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:barbarian/ancestral-guardian/6/spirit-shield",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "a reaction that lowers damage dealt to someone else by dice: a damage reduction has no drafter key",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:barbarian/storm-herald/10/shielding-storm",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "shares a resistance picked elsewhere with chosen creatures in another feature aura; the item has no effect to carry it",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:barbarian/storm-herald/3/storm-aura",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "what the aura does depends on the environment chosen, given by separate options; firing on entering rage has no moment",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xge:feature:barbarian/zealot/14/rage-beyond-death",
     "reason": "code",
     "by": "drafter-p1-06",
     "why": "no unconsciousness at 0 HP and death postponed until rage ends: needs rage and death-save state",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:bard/glamour/14/unbreakable-majesty",
     "reason": "code",
     "by": "drafter-p1-06",
     "why": "first attack per turn against the bard forces a save that can redirect the attack: once-per-turn state and retargeting",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xge:feature:bard/glamour/3/mantle-of-inspiration",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "temporary HP scaling with level for chosen allies plus a free reaction move: no key for either",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:bard/glamour/6/mantle-of-majesty",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "repeated free castings of another spell, and an automatic failure for charmed targets: no type-based key fits",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:bard/swords/14/masters-flourish",
     "reason": "code",
     "by": "drafter-p1-06",
     "why": "swaps a spent inspiration die for a d6 roll: a resource choice at use time",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:bard/swords/3/blade-flourish",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "speed bonus on the Attack action and a once-per-turn option gate: no key, and the item has no activity data for it",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:bard/swords/3/defensive-flourish",
     "reason": "code",
     "by": "drafter-p1-06",
     "why": "spending an inspiration die on a hit for damage and an AC rise of the same roll: a prompt and a rolled value carried on",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:bard/swords/3/mobile-flourish",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "push distance set by a die roll and a reaction move after it: a rolled distance and the move have no shape",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:bard/swords/3/slashing-flourish",
     "reason": "code",
     "by": "drafter-p1-06",
     "why": "spending a die on a hit to damage the target and another chosen creature nearby: a prompt and a rolled value",
-    "confidence": 0.85
-  },
-  {
-    "key": "xge:feature:bard/whispers/14/shadow-lore",
-    "reason": "person",
-    "by": "drafter-p1-06",
-    "why": "the charm on a failed save is the main effect, but this item has no save and no effect, and data fixes are for official items only",
-    "confidence": 0.8
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:cleric/forge/1/blessing-of-the-forge",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "enchants gear after a long rest: out of combat, no key",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xge:feature:cleric/forge/17/saint-of-forge-and-fire",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "an immunity and a resistance that holds only in heavy armor against nonmagical hits: no key, no effect in the item",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:cleric/forge/6/soul-of-the-forge",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "a resistance and an AC bonus in heavy armor: passive traits the item has no effect for, no drafter key carries them",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xge:feature:cleric/grave/1/eyes-of-the-grave",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "senses undead nearby: detection, no combat key",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xge:feature:cleric/grave/17/keeper-of-souls",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "healing set off by an enemy dying nearby: a death trigger no moment names",
-    "confidence": 0.85
-  },
-  {
-    "key": "xge:feature:cleric/grave/2/channel-divinity-path-to-the-grave",
-    "reason": "code",
-    "by": "drafter-p1-06",
-    "why": "a curse that makes the next hit by anyone deal vulnerable damage then ends: state across creatures and turns",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:druid/dreams/14/walker-in-dreams",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "travel and scrying spells cast after a rest: out of combat",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xge:feature:druid/dreams/2/balm-of-the-summer-court",
     "reason": "code",
     "by": "drafter-p1-06",
     "why": "heals from a dice pool the druid spends a chosen number of: a pool and a use-time count",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:druid/shepherd/10/guardian-spirit",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "heals only summoned beasts or fey ending their turn in another feature aura: summons and another item zone",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:druid/shepherd/14/faithful-summons",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "summons beasts on dropping to 0 HP or being incapacitated: death trigger and a summon",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:druid/shepherd/2/spirit-totem",
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "a movable summoned aura with three spirit options and no effects in the item: no key",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:druid/shepherd/6/mighty-summoner",
     "reason": "code",
     "by": "drafter-p1-06",
     "why": "changes the hit points and weapons of creatures other spells summon: needs a hook on summons",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:fighter/arcane-archer/15/ever-ready-shot",
     "reason": "code",
     "by": "drafter-p1-06",
     "why": "regains a use of another feature on rolling initiative when empty: a resource of another item",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:fighter/arcane-archer/3/arcane-shot",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "a framework of options picked when an arrow lands; no activity or effect to bind",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:fighter/arcane-archer/7/curving-shot",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "a reroll against a new target after a miss has no drafter key",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:fighter/arcane-archer/7/magic-arrow",
     "reason": "engine",
     "by": "drafter-p1-07",
     "why": "engine lacks a key making an attack count as magical against nonmagical resistance",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xge:feature:fighter/cavalier/10/hold-the-line",
     "reason": "engine",
     "by": "drafter-p1-07",
     "why": "engine lacks a moment for moving within reach and a step setting speed to zero",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xge:feature:fighter/cavalier/15/ferocious-charger",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "the straight-line charge has no condition fact a drafter may write, and the save activity names no ability",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xge:feature:fighter/cavalier/18/vigilant-defender",
@@ -7066,294 +7084,320 @@
           "count": 2
         }
       ]
-    }
+    },
+    "reoffered": true
   },
   {
     "key": "xge:feature:fighter/cavalier/3/born-to-the-saddle",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "mount saves, landing and mounting costs: no drafter key",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:fighter/cavalier/3/unwavering-mark",
     "reason": "code",
     "by": "drafter-p1-07",
     "why": "a mark kept across turns with a later bonus-action attack and its own pool",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xge:feature:fighter/cavalier/7/warding-maneuver",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "a rolled d8 AC bonus for an ally and resistance after: no reaction shape fits",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:fighter/samurai/10/tireless-spirit",
     "reason": "code",
     "by": "drafter-p1-07",
     "why": "regaining a use of another feature at initiative when empty needs code",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xge:feature:fighter/samurai/15/rapid-strike",
     "reason": "code",
     "by": "drafter-p1-07",
     "why": "trading away advantage for an extra attack is a prompt at roll time",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xge:feature:fighter/samurai/3/fighting-spirit",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "self advantage for the turn and temporary hit points: no effect in the item to carry them",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:monk/drunken-master/11/drunkards-luck",
     "reason": "code",
     "by": "drafter-p1-07",
     "why": "cancelling disadvantage for points is a prompt at roll time",
-    "confidence": 0.8
-  },
-  {
-    "key": "xge:feature:monk/drunken-master/3/drunken-technique",
-    "reason": "person",
-    "by": "drafter-p1-07",
-    "why": "set off by using another feature; no activity of its own to bind",
-    "confidence": 0.85
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xge:feature:monk/drunken-master/6/redirect-attack",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "turning a miss into a hit on another creature has no admitted reaction shape",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:monk/kensei/11/sharpen-the-blade",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "a bonus scaled by points spent, laid on another weapon: no drafter key",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:monk/kensei/17/unerring-accuracy",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "rerolling a missed attack has no drafter key",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:monk/kensei/3/agile-parry",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "an AC bonus tied to holding a weapon, with no effect in the item",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:monk/kensei/3/kenseis-shot",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "extra damage on ranged hits with chosen weapons only: no fact for ranged or for those weapons",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:monk/kensei/6/one-with-the-blade",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "magical attacks and a paid extra die once a turn: no drafter key",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:monk/sun-soul/11/searing-sunburst",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "the Plutonium activity has no save and no damage, and data fixes are for the official item only",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:monk/sun-soul/17/sun-shield",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "no effect to carry the light and no damage activity for the retaliation",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:monk/sun-soul/3/radiant-sun-bolt",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "the Plutonium activity makes no attack; the bolt lives in the item data",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:monk/sun-soul/6/searing-arc-strike",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "casting another spell for points after the Attack action: no drafter key",
-    "confidence": 0.85
-  },
-  {
-    "key": "xge:feature:paladin/conquest/15/scornful-rebuke",
-    "reason": "person",
-    "by": "drafter-p1-07",
-    "why": "no activity carries the psychic damage, and a free damage formula is refused",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:paladin/conquest/20/invincible-conqueror",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "resistance, an extra attack and a wider crit range with no effect in the item to carry them",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:paladin/conquest/3/conquering-presence",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "the Plutonium activity has no save and no effect for the fear and its repeat save",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:paladin/conquest/3/guided-strike",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "a flat bonus chosen after seeing the attack roll has no drafter shape",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:paladin/conquest/7/aura-of-conquest",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "no activity for the aura damage and no key for zero speed on frightened foes",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:paladin/redemption/15/protective-spirit",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "healing at the end of the user's turn while low on hit points has no trigger shape",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:paladin/redemption/20/emissary-of-redemption",
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "resistance and retaliation switch off per creature until a long rest: state per creature; damage back equals half of what was taken",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:paladin/redemption/3/rebuke-the-violent",
     "reason": "engine",
     "by": "drafter-p1-08",
     "why": "radiant damage equal to the damage the attacker just dealt: no key carries an amount taken by another creature",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xge:feature:paladin/redemption/7/aura-of-the-guardian",
     "reason": "person",
     "by": "drafter-p1-08",
     "why": "taking another creature's damage in its place by reaction: the interpose step is not open to drafters",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:ranger/gloom-stalker/11/stalkers-flurry",
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "an extra weapon attack after a miss, once per turn, inside the same action: a follow-up attack needs turn state",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:ranger/horizon-walker/11/distant-strike",
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "teleports before each attack of the Attack action and a third attack after two targets: tied to the action, not to an item use",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:ranger/horizon-walker/15/spectral-defense",
     "reason": "person",
     "by": "drafter-p1-08",
     "why": "resistance to one attack's damage by reaction: the resist step is not admitted for drafters",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:ranger/horizon-walker/3/planar-warrior",
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "a chosen creature's next weapon hit this turn turns all damage to force and adds dice: needs a mark and turn state",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:ranger/horizon-walker/7/ethereal-step",
     "reason": "person",
     "by": "drafter-p1-08",
     "why": "casts another spell that ends at the end of the turn; the item has no effect id to end",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:ranger/monster-slayer/11/magic-users-nemesis",
     "reason": "person",
     "by": "drafter-p1-08",
     "why": "makes a seen spell or teleport fail on a failed save: a counter of that kind is not admitted",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:ranger/monster-slayer/15/slayers-counter",
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "a weapon attack before a save forced by the marked prey, the save succeeding on a hit: needs the mark and ordering",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:ranger/monster-slayer/3/slayers-prey",
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "a designated creature takes extra damage on the first weapon hit each turn: needs a mark and once-per-turn state",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:ranger/monster-slayer/7/supernatural-defense",
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "a die added to saves forced by the marked prey and to escapes from its grapple: needs the mark of another feature",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:rogue/inquisitive/17/eye-for-weakness",
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "extra sneak attack dice against a creature another feature applies to: needs that feature's state",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:rogue/inquisitive/3/insightful-fighting",
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "a contested check that lets sneak attack apply without advantage to one creature: sneak attack eligibility is not a key",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:rogue/mastermind/3/master-of-tactics",
     "reason": "person",
     "by": "drafter-p1-08",
     "why": "the Help action as a bonus action with a longer reach for aiding attacks: no key models Help",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:rogue/scout/13/ambush-master",
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "initiative advantage and advantage against the first creature hit in the first round: needs first-hit state",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:rogue/scout/17/sudden-strike",
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "an extra bonus attack after the Attack action with its own sneak attack rule per target: turn state",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:rogue/scout/3/skirmisher",
@@ -7388,210 +7432,200 @@
           "count": 1
         }
       ]
-    }
+    },
+    "reoffered": true
   },
   {
     "key": "xge:feature:rogue/scout/9/superior-mobility",
     "reason": "person",
     "by": "drafter-p1-08",
     "why": "the item's effect raises walking speed; extending it to climbing and swimming only when present has no key",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:rogue/swashbuckler/13/elegant-maneuver",
     "reason": "person",
     "by": "drafter-p1-08",
     "why": "advantage on the next Acrobatics or Athletics check this turn: no effect in the data and no key for one check",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:rogue/swashbuckler/17/master-duelist",
     "reason": "person",
     "by": "drafter-p1-08",
     "why": "rerolling a missed attack with advantage: the reroll step is not admitted for drafters",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:rogue/swashbuckler/3/fancy-footwork",
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "creatures attacked in melee this turn cannot make opportunity attacks against you: per-creature turn state",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:rogue/swashbuckler/3/rakish-audacity",
     "reason": "person",
     "by": "drafter-p1-08",
     "why": "an initiative bonus from Charisma and another sneak attack condition: no activity for rollBonus, no key for sneak attack",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:rogue/swashbuckler/9/panache",
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "contested check, then disadvantage against others and no opportunity attacks against others, or charm, with several endings",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:sorcerer/divine-soul/1/favored-by-the-gods",
     "reason": "person",
     "by": "drafter-p1-08",
     "why": "2d4 added after a failed save or missed attack: the activity shows no roll for rollBonus to carry",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:sorcerer/divine-soul/14/otherworldly-wings",
     "reason": "person",
     "by": "drafter-p1-08",
     "why": "a flying speed while the wings last: the data holds no effect to carry it",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:sorcerer/divine-soul/18/unearthly-recovery",
     "reason": "person",
     "by": "drafter-p1-08",
     "why": "regain half the hit point maximum below half hit points: the activity carries no healing and no fix is open to this origin",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:sorcerer/divine-soul/6/empowered-healing",
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "rerolling healing dice of a spell for self or a nearby ally, once per turn: no key for healing rerolls",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:sorcerer/shadow/1/eyes-of-the-dark",
     "reason": "engine",
     "by": "drafter-p3-01",
     "why": "grants a 120 ft sense and sight through its own magical gloom; no drafter key sets senses, and data fixes are official-only while the sole match is a Plutonium item with no effect",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:sorcerer/shadow/1/strength-of-the-grave",
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "on dropping to 0, a save with a DC from the damage taken keeps 1 hit point, barring radiant and criticals: death trigger",
-    "confidence": 0.85
-  },
-  {
-    "key": "xge:feature:sorcerer/storm/1/tempestuous-magic",
-    "reason": "low-confidence",
-    "by": "drafter-p1-08",
-    "why": "the short flight provokes no opportunity attacks; the tie to casting a leveled spell and the flight itself are left",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Flying by this bonus action provokes no opportunity attacks.",
-      "entry": {
-        "noOpportunity": "afterUse"
-      },
-      "origins": [
-        "plutonium"
-      ],
-      "assert": [
-        {
-          "given": {},
-          "expect": {
-            "denies": "opportunityAttacks"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "table-ruling",
-          "count": 1
-        },
-        {
-          "unexpressed": "no-key",
-          "count": 1
-        }
-      ]
-    }
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:sorcerer/storm/18/wind-soul",
     "reason": "person",
     "by": "drafter-p1-09",
     "why": "damage immunities, a flying speed and shared flight: no drafter key",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xge:feature:sorcerer/storm/6/heart-of-the-storm",
     "reason": "person",
     "by": "drafter-p1-09",
     "why": "the burst fires when the user starts casting its own spell, which no moment names; type picked each time",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xge:feature:warlock/celestial/1/healing-light",
     "reason": "person",
     "by": "drafter-p1-09",
     "why": "a die pool spent per heal, capped by an ability modifier: no drafter key",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xge:feature:warlock/hexblade/1/hex-warrior",
     "reason": "person",
     "by": "drafter-p1-09",
     "why": "proficiencies and an ability swap on one chosen weapon: no drafter key",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xge:feature:warlock/hexblade/1/hexblades-curse",
     "reason": "person",
     "by": "drafter-p1-09",
     "why": "damage bonus, wider critical range and healing on the target's death: no key, and the item has no effect",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:warlock/hexblade/10/armor-of-hexes",
     "reason": "person",
     "by": "drafter-p1-09",
     "why": "the miss depends on a d6 and on the attacker being the cursed one: no fact or shape says either",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:warlock/hexblade/14/master-of-hexes",
     "reason": "person",
     "by": "drafter-p1-09",
     "why": "moving a curse when its target dies: a death trigger no key expresses",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xge:feature:warlock/hexblade/6/accursed-specter",
     "reason": "person",
     "by": "drafter-p1-09",
     "why": "raising a bound creature on a kill: a summon, which a drafter does not write",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xge:feature:wizard/war/10/durable-magic",
     "reason": "person",
     "by": "drafter-p1-09",
     "why": "an AC and save bonus held only while concentrating: no key, and the item has no effect",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:wizard/war/14/deflecting-shroud",
     "reason": "person",
     "by": "drafter-p1-09",
     "why": "force damage to chosen creatures when another feature is used; the item activity has no damage",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:wizard/war/2/tactical-wit",
     "reason": "person",
     "by": "drafter-p1-09",
     "why": "an initiative bonus from an ability modifier: actor data, and the item has no activity for rollBonus",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feature:wizard/war/6/power-surge",
     "reason": "code",
     "by": "drafter-p1-09",
     "why": "a stored counter gained and spent across rests and turns: state no key keeps",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:item:clockwork-amulet",

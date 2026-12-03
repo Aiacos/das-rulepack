@@ -296,36 +296,6 @@ export const RULES = book(BOOK, [
   },
 
   {
-    "identifier": "arcane-deflection",
-    "name": "Arcane Deflection",
-    "page": 59,
-    "kind": "feature",
-    "status": "validated",
-    "handledIn": "table",
-    "origin": "War 2",
-    "adds": "When hit, the wizard may react to raise its AC by 2 against that attack.",
-    "entry": {
-      "triggers": [
-        {
-          "on": "isHit",
-          "do": [
-            {
-              "type": "use"
-            },
-            {
-              "type": "penalty",
-              "formula": "2"
-            }
-          ]
-        }
-      ]
-    },
-    "partial": {
-      "no-key": 2
-    }
-  },
-
-  {
     "identifier": "relentless-hex",
     "name": "Relentless Hex",
     "page": 57,
