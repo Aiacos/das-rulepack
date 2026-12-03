@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Shadow Blade: a blade conjured while one of the caster's own effects has enchanted all its other weapons (the
+  Bladesinger's Bladesong, whose Bladework lets a weapon use Intelligence) now receives the same enchantment, and loses it
+  when that effect ends. Played on a test world by script, not from a sheet.
 - Pipeline: an official item that stores an empty identifier no longer names its entry (it could never be ruled): the
   DDB Importer identifier or the slug of the name does, and `sources` bind the official document; monster features unchanged.
 - Pipeline: Plutonium is read as the third origin from a per-book dump (`plutonium.<book>.json`, written by a data-only

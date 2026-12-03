@@ -53,9 +53,9 @@ describe("Shadow Blade: enchantments shared with the caster's other weapons", ()
   const song = { _id: "e1", type: "enchantment", name: "Bladework", origin: `${A}.ActiveEffect.bbbbbbbbbbbbbbbb`, system: { changes: [1] } };
   const weapon = (id, effects = []) => ({ id, effects });
 
-  it("the blade gets an enchantment an effect of the actor put on every other weapon, without its id", () => {
+  it("the blade gets an enchantment an effect of the actor put on every other weapon, with the id it has there", () => {
     const out = sharedEnchantments([weapon("rapier", [song]), weapon("dagger", [{ ...song, _id: "e2" }]), weapon("blade")], "blade", A);
-    expect(out).toEqual([{ type: "enchantment", name: "Bladework", origin: song.origin, system: { changes: [1] } }]);
+    expect(out).toEqual([{ _id: "e1", type: "enchantment", name: "Bladework", origin: song.origin, system: { changes: [1] } }]);
   });
 
   it("nothing is copied when one other weapon lacks it, when the blade has it, or when it is disabled", () => {

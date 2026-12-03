@@ -70,7 +70,7 @@ async function ensureBlade(activity, level) {
 
 /**
  * The blade arrives after the caster's other weapons were enchanted by one of its own effects: it gets the same enchantments,
- * tied to that effect so they leave with it (core/shadow-blade.mjs `sharedEnchantments`).
+ * as they are on those weapons, so they leave with that effect (core/shadow-blade.mjs `sharedEnchantments`).
  * @param {Actor5e} actor
  * @param {Item5e} blade
  */
@@ -79,12 +79,9 @@ async function shareEnchantments(actor, blade) {
     .map(i => ({ id: i.id, effects: i.effects.map(e => ({ ...e.toObject(), type: e.type })) }));
   const missing = sharedEnchantments(weapons, blade.id, actor.uuid);
   if ( !missing.length ) return;
-  // dnd5e 6: the origin of an enchantment is given at creation and kept (`keepOrigin`), as its own enchant activity does.
-  const created = await blade.createEmbeddedDocuments("ActiveEffect", missing, { keepOrigin: true });
-  for ( const effect of created ) {
-    const origin = await fromUuid(effect.origin).catch(() => null);
-    await origin?.addDependent?.(effect);
-  }
+  // Same origin and same id as on the other weapons (`keepOrigin`, `keepId`): whatever removes them when the caster's effect
+  // ends (seen live with Bladesong: the copies with an id of their own stayed behind) removes the blade's as well.
+  await blade.createEmbeddedDocuments("ActiveEffect", missing, { keepOrigin: true, keepId: true });
 }
 
 /** dnd5e.postUseActivity: the spell was cast, or recast to call the blade back. */

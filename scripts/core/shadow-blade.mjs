@@ -106,7 +106,8 @@ export function bladeData({ level, name, img, moduleId, spellUuid, activityId })
  * @param {object[]} weapons  The actor's weapons as plain data: `{ id, effects: [{ type, origin, name, ... }] }`.
  * @param {string} bladeId    The blade's id.
  * @param {string} actorUuid  The actor's uuid (`Actor.<id>`, or a token actor's).
- * @returns {object[]}        The effects to create on the blade (plain data, without `_id`).
+ * @returns {object[]}        The effects to create on the blade: plain data, each with the `_id` it has on the other weapons
+ *                            (a source that removes its enchantments by that id then finds the blade's too).
  */
 export function sharedEnchantments(weapons, bladeId, actorUuid) {
   const others = (weapons ?? []).filter(w => w?.id !== bladeId);
@@ -122,8 +123,7 @@ export function sharedEnchantments(weapons, bladeId, actorUuid) {
     const key = keyOf(effect);
     if ( seen.has(key) || has(blade, key) || !others.every(w => has(w, key)) ) continue;
     seen.add(key);
-    const { _id, id, ...data } = effect;
-    out.push(data);
+    out.push({ ...effect });
   }
   return out;
 }
