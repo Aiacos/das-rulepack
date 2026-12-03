@@ -524,6 +524,7 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 
 | Held rule | Kind | Page | Status |
 |---|---|---|---|
+| Fade Away | Feat | p.74 | Held: review disagrees |
 | Infernal Constitution | Feat | p.75 | Held: reviewer could not express it |
 | Channel Divinity: Path to the Grave (Grave 2) | Feature | p.19 | Held: review disagrees |
 | Storm's Fury (Storm 14) | Feature | p.51 | Held: review disagrees |
@@ -566,7 +567,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-162 rules: 98 played, 64 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 62 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 230 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 92, reviewer unsure 5, reviewer could not express it 22, the source gives no page: a person supplies it 4).
+162 rules: 98 played, 64 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 62 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 231 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 93, reviewer unsure 5, reviewer could not express it 22, the source gives no page: a person supplies it 4).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

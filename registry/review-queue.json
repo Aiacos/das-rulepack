@@ -6727,14 +6727,92 @@
     }
   },
   {
+    "key": "xge:feat:fade-away",
+    "reason": "breaksOn",
+    "by": "reviewer-p5-01",
+    "why": "Reaction after taking damage turns the user invisible to the end of its next turn; one use per rest. Ending on attack/damage/save not expressible.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-p5r-01",
+      "rule": "5aea7e3cb46d36e0e91d602893f6a18afaafc5138b81225ca2c86e802a25fa38",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "condition": {
+              "applied": "invisible"
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=casterTurnEnd"
+      ]
+    },
+    "review": {
+      "rule": "5aea7e3cb46d36e0e91d602893f6a18afaafc5138b81225ca2c86e802a25fa38",
+      "assert": [
+        {
+          "given": {
+            "moment": "isDamaged"
+          },
+          "expect": {
+            "affects": "self"
+          }
+        },
+        {
+          "given": {
+            "moment": "isDamaged"
+          },
+          "expect": {
+            "condition": {
+              "applied": "invisible"
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "uses": {
+              "spent": 1
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.condition.applied=invisible"
+      ],
+      "onlyReview": [
+        "expect.affects=self;given.moment=isDamaged",
+        "expect.condition.applied=invisible;given.moment=isDamaged",
+        "expect.uses.spent=1"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
     "key": "xge:feat:infernal-constitution",
     "reason": "saveAdvantage",
-    "by": "reviewer-p1-02",
-    "why": "Damage resistances and advantage only on saves against one condition have no word; an unlimited advantage would overstate it",
+    "by": "reviewer-p5-01",
+    "why": "Passive damage resistances and advantage limited to saves against one condition: no word for resistance or for that save limit.",
     "confidence": 0.7,
     "draft": {
       "by": "drafter-p1-03",
-      "rule": "cbe2d9a6896589ab3b29c5e0c5a99b9ea256c0f507f6d5566868fd995aecfd61",
+      "rule": "afda21ab430ab3d4f116de378bb786ed0d87fcd3daa4e0b56f61cb2f47cb7514",
       "assert": [
         {
           "given": {},
@@ -6756,7 +6834,7 @@
       ]
     },
     "review": {
-      "rule": "cbe2d9a6896589ab3b29c5e0c5a99b9ea256c0f507f6d5566868fd995aecfd61",
+      "rule": "afda21ab430ab3d4f116de378bb786ed0d87fcd3daa4e0b56f61cb2f47cb7514",
       "assert": [],
       "agrees": false,
       "onlyDraft": [

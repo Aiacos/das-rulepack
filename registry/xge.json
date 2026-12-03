@@ -18,6 +18,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "bountiful-luck",
+          "docId": "sKtcA2gbOYAB2DK8",
+          "activities": [
+            "utilityBouLufNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "48c0be1d6554a4fef82be6e930e8669f17f6a949e5ddc78d8677fd00cfe2d7d9"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "bountiful-luck",
@@ -59,6 +72,21 @@
         "chars": 568
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "dragon-fear",
+          "docId": "igX28or3WoX7aAqQ",
+          "activities": [
+            "saveDragFearfeat"
+          ],
+          "effects": [
+            "s15xKtNjtqxZxRq7"
+          ],
+          "data": {
+            "sha256": "7e37442cf07a53e5df937035ff81e9ce22004682795df44d72ab7ebebc580fd0"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -102,6 +130,21 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "dragon-hide",
+          "docId": "7elJoRGbumPxj1T1",
+          "activities": [
+            "attackRetClafNe0"
+          ],
+          "effects": [
+            "BCcuDY3Q6lTBVs0H"
+          ],
+          "data": {
+            "sha256": "b80ab6176d26960c6c828066b1674885784f0ac25c913e53de0bee4bc038f809"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "dragon-hide",
@@ -144,6 +187,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "drow-high-magic",
+          "docId": "hhNkxC1nsQYAYZ4f",
+          "activities": [
+            "grDetecMagicDrHM"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "6a2089afed7a60cd3fa4eaaebad92004a47a54bc5fb24d23e93ca782403016d2"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "drow-high-magic",
@@ -183,6 +239,19 @@
         "chars": 300
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "dwarven-fortitude",
+          "docId": "5UhqtVZPWeVHnur9",
+          "activities": [
+            "utilityDwaFofNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "afe7d876464cd5a49f9551cd723b731008b9a0532b2f81a60c1e44d15a15f980"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -224,6 +293,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "elven-accuracy",
+          "docId": "xhlmjsUsFhQgBCQM",
+          "activities": [],
+          "effects": [
+            "QVD3p3XLce7HJmw5"
+          ],
+          "data": {
+            "sha256": "1c6e9c32534bf652b0f2f16a27e6d7567861bcf341d4a53051611f4a5b9904a3"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "elven-accuracy",
@@ -264,6 +346,21 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "fade-away",
+          "docId": "IIBNHbc2ZCWxIAOA",
+          "activities": [
+            "utilityFadAwfNe0"
+          ],
+          "effects": [
+            "pZwW3QnyFUmV85qJ"
+          ],
+          "data": {
+            "sha256": "89d8a4162663e075e1cb8d381a5cc915baf9e3dc27f3d25cafde396448a5ed6f"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "fade-away",
@@ -285,10 +382,74 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "drafted": {
+          "by": "drafter-p5r-01",
+          "at": "2026-12-03T14:18:09.114Z",
+          "core": "0.297.1",
+          "rule": "5aea7e3cb46d36e0e91d602893f6a18afaafc5138b81225ca2c86e802a25fa38",
+          "person": true,
+          "because": "breaksOn"
+        },
+        "gates": {
+          "at": "2026-12-03T14:18:15.763Z",
+          "core": "0.297.1",
+          "rule": "5aea7e3cb46d36e0e91d602893f6a18afaafc5138b81225ca2c86e802a25fa38",
+          "emits": "b86b6a6de1111a17983bdbb0aa015f61a3dd8e3f5035561aa624ef74b1b58739",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "89d8a4162663e075e1cb8d381a5cc915baf9e3dc27f3d25cafde396448a5ed6f"
+          }
         }
       },
       "why": "no item data; reaction after taking damage to turn invisible, ends on attack/damage/save force or next turn end; once per rest",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The invisibility ends at the end of the user's next turn, or sooner once it attacks, deals damage or forces a save.",
+        "entry": {
+          "effectEnds": {
+            "pZwW3QnyFUmV85qJ": "casterTurnEnd"
+          },
+          "breaksOn": [
+            "attack",
+            "damage",
+            "forcesSave"
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "no invisibility effect on this item for an ending to act on"
+          }
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "condition": {
+                "applied": "invisible"
+              }
+            }
+          },
+          {
+            "given": {},
+            "expect": {
+              "ends": "casterTurnEnd"
+            }
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "xge:feat:fey-teleportation",
@@ -305,6 +466,19 @@
         "chars": 539
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "fey-teleportation",
+          "docId": "rIUVJgnlIOnOJ0kg",
+          "activities": [
+            "grMistyStepIFeTe"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "b830247f1f6d4e7e22fc2862440936f8e63dd0d3fb46e4bba6a7680da57de213"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -345,6 +519,22 @@
         "chars": 614
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "flames-of-phlegethos",
+          "docId": "sy7DjgxncEYb5afB",
+          "activities": [
+            "utilityFlaOPfeat",
+            "addFlamesDamage1"
+          ],
+          "effects": [
+            "XWAkLSQzaW0GeraT"
+          ],
+          "data": {
+            "sha256": "2b9069526ec897ceb4b297300d2916627f053ff10eb77c6e543bff1dbbf9c7a3"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -388,6 +578,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "infernal-constitution",
+          "docId": "avHt6NyHSr9qe187",
+          "activities": [],
+          "effects": [
+            "LqGSRT0uvJVHTn1s"
+          ],
+          "data": {
+            "sha256": "b2825de9b2bcfdce4335f5899d199e690e6efd1c8b19937a2d3c55bb9431fcf4"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "infernal-constitution",
@@ -417,9 +620,9 @@
           "because": "saveAdvantage"
         },
         "gates": {
-          "at": "2026-12-03T10:25:43.153Z",
+          "at": "2026-12-03T14:18:15.763Z",
           "core": "0.297.1",
-          "rule": "cbe2d9a6896589ab3b29c5e0c5a99b9ea256c0f507f6d5566868fd995aecfd61",
+          "rule": "afda21ab430ab3d4f116de378bb786ed0d87fcd3daa4e0b56f61cb2f47cb7514",
           "emits": "cf461578d04cee25596519d739010d1fa10f6c5793b4db7ce51c88ebd73dee1d",
           "passed": [
             "schema",
@@ -463,6 +666,12 @@
             "unexpressed": "no-key",
             "count": 1
           }
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "matched after the rule was written: the rule was not read against this origin"
+          }
         ]
       },
       "state": "gated"
@@ -482,6 +691,20 @@
         "chars": 443
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "orcish-fury",
+          "docId": "wMMtKIzBPVtPxFkp",
+          "activities": [
+            "utilityOrcFAfNe0",
+            "utilityOFEDfeNe1"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "adb6dbb1b663571d4a256b369493fb542b7fa4d18f83ae1dcfac445b1d523f8b"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -525,6 +748,17 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "prodigy",
+          "docId": "CKawyA7OHV64cQQc",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "f91af51295a72de250d1f8262c60b51e235a42bdf4d294d282b2af76b48c7b6a"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "prodigy",
@@ -564,6 +798,19 @@
         "chars": 344
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "second-chance",
+          "docId": "6SZgm2FJvsRojCb6",
+          "activities": [
+            "utilitySecChfNe0"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "f75c677ccb22b2a439b4c7f72f7605b967f660eddc63bb40cdc9c8182fbd399f"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -607,6 +854,19 @@
       },
       "items": [
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "squat-nimbleness",
+          "docId": "TgZQz2PRfCZmeBob",
+          "activities": [],
+          "effects": [
+            "99wpHa0LVgx1h7gd"
+          ],
+          "data": {
+            "sha256": "358f9c8387ff152a2eeb9b4d1fb919fb5f93bfff0c328f44f30ac59a7a32425f"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "matched",
           "identifier": "squat-nimbleness",
@@ -646,6 +906,20 @@
         "chars": 407
       },
       "items": [
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "wood-elf-magic",
+          "docId": "5FoyAu4MuECGKO16",
+          "activities": [
+            "grLongstrideWoEM",
+            "grPassWitTraWoEM"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "0f08e9c52e1597406b9af88ccfb305cc875c40698f77e5176124808704e5b3ef"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "matched",
@@ -2718,6 +2992,13 @@
           "core": "0.297.1",
           "rule": "3b042ae53dab6b0bff8e3668fa4c718407137f07fca85b91479ef69c4c454e16"
         },
+        "reviewed": {
+          "by": "reviewer-p4-01",
+          "at": "2026-12-03T14:13:26.196Z",
+          "agrees": true,
+          "rule": "3b042ae53dab6b0bff8e3668fa4c718407137f07fca85b91479ef69c4c454e16",
+          "confidence": 0.75
+        },
         "gates": {
           "at": "2026-12-03T14:08:07.823Z",
           "core": "0.297.1",
@@ -2734,13 +3015,6 @@
           "items": {
             "ddb-importer": "4c9f88e15f2fa9bf04a9bcfd0042d2e906acc7b065ed0f3a5e3f621529ffc682"
           }
-        },
-        "reviewed": {
-          "by": "reviewer-p4-01",
-          "at": "2026-12-03T14:13:26.196Z",
-          "agrees": true,
-          "rule": "3b042ae53dab6b0bff8e3668fa4c718407137f07fca85b91479ef69c4c454e16",
-          "confidence": 0.75
         }
       },
       "why": "no item data; action whisper, Wis save with auto success cases, long charm of 8 hours ending on attack, long rest limit",
@@ -6386,6 +6660,13 @@
           "core": "0.297.1",
           "rule": "a6ee138ece47301a0ee530853ecdbc7ecd829941566481b0c66071d9c8c62d32"
         },
+        "reviewed": {
+          "by": "reviewer-p4-01",
+          "at": "2026-12-03T14:13:26.196Z",
+          "agrees": true,
+          "rule": "a6ee138ece47301a0ee530853ecdbc7ecd829941566481b0c66071d9c8c62d32",
+          "confidence": 0.8
+        },
         "gates": {
           "at": "2026-12-03T14:08:07.825Z",
           "core": "0.297.1",
@@ -6402,13 +6683,6 @@
           "items": {
             "ddb-importer": "0da05f6e0e84a9387d5728c344e1e3dccd196b307529d31fb38889e29be13a1f"
           }
-        },
-        "reviewed": {
-          "by": "reviewer-p4-01",
-          "at": "2026-12-03T14:13:26.196Z",
-          "agrees": true,
-          "rule": "a6ee138ece47301a0ee530853ecdbc7ecd829941566481b0c66071d9c8c62d32",
-          "confidence": 0.8
         }
       },
       "why": "no item data; Flurry of Blows use grants Disengage and a speed bonus for the turn; trigger on another feature",
@@ -7284,6 +7558,13 @@
           "core": "0.297.1",
           "rule": "dec70ba0168ab280790c0ab945b9d37ea70208c39fa46ebcc92b5a1a2cfc7d4e"
         },
+        "reviewed": {
+          "by": "reviewer-p4-01",
+          "at": "2026-12-03T14:13:26.196Z",
+          "agrees": true,
+          "rule": "dec70ba0168ab280790c0ab945b9d37ea70208c39fa46ebcc92b5a1a2cfc7d4e",
+          "confidence": 0.8
+        },
         "gates": {
           "at": "2026-12-03T14:08:07.825Z",
           "core": "0.297.1",
@@ -7300,13 +7581,6 @@
           "items": {
             "ddb-importer": "5b35db17979cc4a2e40dd85f06454918a168af0cbdc74c17444e06b45023a485"
           }
-        },
-        "reviewed": {
-          "by": "reviewer-p4-01",
-          "at": "2026-12-03T14:13:26.196Z",
-          "agrees": true,
-          "rule": "dec70ba0168ab280790c0ab945b9d37ea70208c39fa46ebcc92b5a1a2cfc7d4e",
-          "confidence": 0.8
         }
       },
       "why": "no item data; psychic damage to any creature that hits you, based on Charisma, unless incapacitated; trigger on hit",
@@ -11463,6 +11737,13 @@
           "core": "0.297.1",
           "rule": "243ad5ffde726103db89b017097d80adbcc92e7a73d035aa2a926c312351032e"
         },
+        "reviewed": {
+          "by": "reviewer-p4-01",
+          "at": "2026-12-03T14:13:26.196Z",
+          "agrees": true,
+          "rule": "243ad5ffde726103db89b017097d80adbcc92e7a73d035aa2a926c312351032e",
+          "confidence": 0.7
+        },
         "gates": {
           "at": "2026-12-03T14:08:07.826Z",
           "core": "0.297.1",
@@ -11479,13 +11760,6 @@
           "items": {
             "plutonium": "4d7b5aa5cf28185a92916f822836dc5dc157bcb2f00ebd9345ae038d62c6fd9c"
           }
-        },
-        "reviewed": {
-          "by": "reviewer-p4-01",
-          "at": "2026-12-03T14:13:26.196Z",
-          "agrees": true,
-          "rule": "243ad5ffde726103db89b017097d80adbcc92e7a73d035aa2a926c312351032e",
-          "confidence": 0.7
         }
       },
       "why": "no item data; Bonus action flight of 10 ft without opportunity attacks tied to casting a leveled spell.",
