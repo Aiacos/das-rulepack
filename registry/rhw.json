@@ -6856,6 +6856,14 @@
           "items": {
             "official": "4554df1f8f357efe1d897aa4267601bc9ea93d638ca3a45796d25fc59766c516"
           }
+        },
+        "played": {
+          "at": "2026-12-03T11:17:31.460Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-azalin-rex-action-paralyzing-touch",
+          "client": "gm",
+          "rule": "68d3e855237030126fec1dbd6f6cfd2ddf9732ffd48c449082f561427c08c483"
         }
       },
       "why": "Paralyzed until start of its next turn; engine does not read the end event here.",
@@ -6901,7 +6909,7 @@
         ],
         "origin": "Azalin Rex"
       },
-      "state": "reviewed"
+      "state": "played"
     },
     {
       "key": "rhw:monster:azalin-rex/action/spellcasting",
@@ -19140,6 +19148,14 @@
           "items": {
             "official": "df6c03fcf78eee82d889b17ceb4de28e98664abda2004e6cdc68a5b69f571697"
           }
+        },
+        "played": {
+          "at": "2026-12-03T11:17:31.460Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-madam-eva-action-radiant-flame",
+          "client": "gm",
+          "rule": "6c1f4872f70a5cca8b8d30fdb410214d1fe0af9f098d9797d2f16b0bb0ea16ab"
         }
       },
       "why": "blinded until the start of her next turn; the data has no end for it",
@@ -19179,7 +19195,7 @@
         ],
         "origin": "Madam Eva"
       },
-      "state": "reviewed"
+      "state": "played"
     },
     {
       "key": "rhw:monster:madam-eva/action/spellcasting",
@@ -20142,6 +20158,14 @@
           "items": {
             "official": "1d17053988337f59ab4f3a023abc3d07808c30b4bb4aacabe00b3c9374bec041"
           }
+        },
+        "played": {
+          "at": "2026-12-03T11:17:31.460Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-mist-wanderer-action-death-curse",
+          "client": "gm",
+          "rule": "df1de05af801581cd4dd6a08a786960595c21c1e38bc49e8ccfdcea2fe1174e3"
         }
       },
       "hint": "core-generic",
@@ -20192,7 +20216,7 @@
         ],
         "origin": "Mist Wanderer"
       },
-      "state": "reviewed"
+      "state": "played"
     },
     {
       "key": "rhw:monster:mist-wanderer/action/multiattack",
@@ -22964,6 +22988,14 @@
           "items": {
             "official": "c8da55dc41c65263ca9a6ceb312c8ce60d4847b886f7e5e23d639f17329e2a0b"
           }
+        },
+        "played": {
+          "at": "2026-12-03T11:17:31.460Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-ramya-vasavadan-legendary-words-of-silence",
+          "client": "gm",
+          "rule": "884c1828b165245c993deb2af67fd3059a6ed466c60728e38278bbcf3920eace"
         }
       },
       "why": "Save with half damage on success is present, but the curse (no speech or verbal spells until turn end) has no duration or restriction in data.",
@@ -23009,7 +23041,7 @@
         ],
         "origin": "Ramya Vasavadan"
       },
-      "state": "reviewed"
+      "state": "played"
     },
     {
       "key": "rhw:monster:ramya-vasavadan/reaction/parry",

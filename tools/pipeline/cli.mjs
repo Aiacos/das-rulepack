@@ -1822,11 +1822,16 @@ function scenariosCommand(args) {
   const own = packages.filter((p) => p.book && p.book.toUpperCase() === book).map((p) => p.id);
   const itemFiles = dumpsFor(dumpsDir, "official").filter((f) => !isActorFile(f));
   const packOf = packIndex(itemFiles.map((f) => [f, readDump(join(dumpsDir, f))]), own);
+  // The compendium of a creature of the book's own package: its pack of actors (the one named `actors` when a package also
+  // ships a fallback copy of the same actors).
+  const actorFiles = officialFilesFor(dumpsDir, packages, book).filter(isActorFile);
+  const actorPacks = packIndex(actorFiles.filter((f) => f.endsWith(".actors.json")).map((f) => [f, readDump(join(dumpsDir, f))]), own);
+  const actorPackOf = (id) => actorPacks(id) ?? packIndex(actorFiles.map((f) => [f, readDump(join(dumpsDir, f))]), own)(id);
   // The official item's structure, with each activity's reach: the rolls its effects are applied on, its damage types, its
   // activity kinds and templates, how far a pull may start (scenarios.mjs scenarioOf).
   const scenarioRecords = records.filter(generatesScenario);
   const structures = officialStructures(scenarioRecords, scenarioRecords.map((r) => r.key), dumpsDir, { reach: true });
-  const scenarioFor = (r) => scenarioOf(r, { packOf, structure: structures.get(r.key) ?? null });
+  const scenarioFor = (r) => scenarioOf(r, { packOf, actorPackOf, structure: structures.get(r.key) ?? null });
   if (modes[0] === "--plan") {
     const order = planOf(records, { packOf, structures });
     const manual = order.filter((p) => p.manual).length;

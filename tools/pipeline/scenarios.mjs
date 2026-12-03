@@ -221,7 +221,7 @@ function playedActivities(entry, activities, checks, structure) {
  * `{ check: <canonical assertion> }`; `checks` the number of checks the run makes when every assertion holds. `manual` when a
  * step has no interpreter; `manualBecause` names which (paths only).
  */
-export function scenarioOf(record, { packOf, structure = null } = {}) {
+export function scenarioOf(record, { packOf, actorPackOf, structure = null } = {}) {
   const rule = record.rule ?? {};
   const origins = Array.isArray(rule.origins) ? rule.origins : [];
   const origin = origins.includes("official") ? "official" : origins[0] ?? null;
@@ -231,8 +231,12 @@ export function scenarioOf(record, { packOf, structure = null } = {}) {
   const monsterDoc = record.kind === "monster" && official ? MONSTER_DOC.exec(item?.docId ?? "") : null;
   let setupItem;
   if (record.kind === "monster") {
+    // The runner looks a bare actor id up in the Monster Manual and the system's SRD pack only: a creature of another package
+    // is named by its compendium uuid as well (`actorUuid`), when `actorPackOf` (actor id → "<package>.<pack>") knows its pack.
+    const actorPack = monsterDoc && typeof actorPackOf === "function" ? actorPackOf(monsterDoc[1]) : null;
     setupItem = { origin, docId: item?.docId ?? null, uuid: null, kind: record.kind,
-      ...(monsterDoc ? { actor: monsterDoc[1], id: monsterDoc[2] } : {}) };
+      ...(monsterDoc ? { actor: monsterDoc[1], id: monsterDoc[2] } : {}),
+      ...(actorPack && !actorPack.startsWith("dnd-monster-manual.") ? { actorUuid: `Compendium.${actorPack}.Actor.${monsterDoc[1]}` } : {}) };
     if (!monsterDoc) because.add("setup.item");
   } else {
     const pack = item && official && typeof packOf === "function" ? packOf(item.docId) : null;

@@ -412,12 +412,12 @@ Published as an official Foundry VTT module (`dnd-ravenloft-horrors-within`).
 
 | Rule | Kind | Page | What the module adds | Handled in | Status |
 |---|---|---|---|---|---|
-| Paralyzing Touch (Azalin Rex) | Monster feature | p.62 | The paralysis from a hit lasts until the start of the user's next turn. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. | table | Validated |
+| Paralyzing Touch (Azalin Rex) | Monster feature | p.62 | The paralysis from a hit lasts until the start of the user's next turn. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. | table | Played |
 | Impossible Geometry (Cthulhu) | Monster feature | p.106 | A creature that starts its turn within the aura takes the item's damage. Partial: 1 expectation left to the table (no-key 1). | table, partial | Validated |
 | Crushing Insult (Harkon Lukas) | Monster feature | p.124 | The insult spares his allies: only creatures he picks must save. Partial: 4 expectations left to the table (form-change 1, no-key 1, target-state 1, use-limit 1). | table, partial | Validated |
 | Apocalyptic Visions (Madam Eva) | Monster feature | p.253 | The fear placed by a failed save lasts until the start of the user's next turn. | table | Validated |
-| Radiant Flame (Madam Eva) | Monster feature | p.253 | The blindness from a hit lasts until the start of the user's next turn. | table | Validated |
-| Words of Silence (Ramya Vasavadan) | Monster feature | p.116 | The curse placed on a failed save lasts until the end of the target's next turn. Partial: 1 expectation left to the table (no-key 1). | table, partial | Validated |
+| Radiant Flame (Madam Eva) | Monster feature | p.253 | The blindness from a hit lasts until the start of the user's next turn. | table | Played |
+| Words of Silence (Ramya Vasavadan) | Monster feature | p.116 | The curse placed on a failed save lasts until the end of the target's next turn. Partial: 1 expectation left to the table (no-key 1). | table, partial | Played |
 
 Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
 
@@ -561,7 +561,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-157 rules: 95 played, 62 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 57 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 230 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 92, reviewer unsure 5, reviewer could not express it 22, the source gives no page: a person supplies it 4).
+157 rules: 98 played, 59 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 57 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 230 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 92, reviewer unsure 5, reviewer could not express it 22, the source gives no page: a person supplies it 4).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

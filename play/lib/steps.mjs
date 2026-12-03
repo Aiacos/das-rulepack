@@ -79,7 +79,9 @@ export function scenario(json) {
 async function castOf(ctx, json) {
   const { item } = json.setup;
   if (item.kind === "monster") {
-    const caster = (await ctx.cast({ [CASTER]: item.actor }, { near: json.setup.near, disposition: 1 }))?.[CASTER] ?? null;
+    // A creature outside the Monster Manual is found by its compendium uuid (the runner resolves a bare id in two packs only).
+    const source = item.actorUuid ? [item.actorUuid, item.actor] : item.actor;
+    const caster = (await ctx.cast({ [CASTER]: source }, { near: json.setup.near, disposition: 1 }))?.[CASTER] ?? null;
     if (!caster) {
       ctx.expect(false, `no creature ${item.actor} on the server: nothing could be checked`);
       return null;
