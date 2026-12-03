@@ -3020,35 +3020,25 @@
     "reason": "low-confidence"
   },
   {
-    "key": "xge:feature:barbarian/storm-herald/6/desert",
-    "verdict": "entry",
-    "why": "no item data; fire resistance only if environment chosen, plus action to ignite objects; choice-dependent",
-    "confidence": 0.65,
-    "by": "reader-xge-002",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xge:feature:barbarian/storm-herald/6/sea",
-    "verdict": "entry",
-    "why": "no item data; lightning resistance if environment chosen, swim speed and underwater breathing",
-    "confidence": 0.65,
-    "by": "reader-xge-002",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xge:feature:barbarian/storm-herald/6/tundra",
-    "verdict": "entry",
-    "why": "no item data; cold resistance if environment chosen, action to freeze water; choice-dependent",
-    "confidence": 0.65,
-    "by": "reader-xge-002",
-    "reason": "low-confidence"
-  },
-  {
     "key": "xge:feature:bard/swords/6/extra-attack",
     "verdict": "data",
     "why": "no item data; plain extra attack, engine handles attack count from the standard feature; low certainty",
     "confidence": 0.65,
     "by": "reader-xge-002",
+    "reason": "disagreement",
+    "second": {
+      "verdict": "none",
+      "why": "Fixed count of attacks in the Attack action, a reminder for the player; nothing for the engine to resolve",
+      "confidence": 0.7,
+      "by": "reader-p2q-01"
+    }
+  },
+  {
+    "key": "xge:feature:cleric/grave/6/sentinel-at-deaths-door",
+    "verdict": "entry",
+    "why": "Reaction downgrades a critical hit on self or ally within 30 ft to a normal hit; plutonium has a generic utility with uses fixed at 1 instead of Wis mod per long rest.",
+    "confidence": 0.65,
+    "by": "reader-p2-01",
     "reason": "low-confidence"
   },
   {
@@ -3057,7 +3047,13 @@
     "why": "no item data; defines the option list and save DC for Arcane Shot; options need rules, text here is the lead-in",
     "confidence": 0.65,
     "by": "reader-xge-002",
-    "reason": "low-confidence"
+    "reason": "disagreement",
+    "second": {
+      "verdict": "none",
+      "why": "Intro text only: lists that options exist and how the save DC is computed; the options are their own entries. Plutonium DC already uses Int",
+      "confidence": 0.65,
+      "by": "reader-p2q-01"
+    }
   },
   {
     "key": "xge:feature:fighter/samurai/18/strength-before-death",
@@ -3065,31 +3061,13 @@
     "why": "no item data; extra turn on dropping to 0 HP via reaction interrupts turn order; needs scripting",
     "confidence": 0.6,
     "by": "reader-xge-003",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xge:feature:monk/drunken-master/6/leap-to-your-feet",
-    "verdict": "none",
-    "why": "no item data; stand-up movement cost reduction; minor movement rule, no automation need",
-    "confidence": 0.6,
-    "by": "reader-xge-003",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xge:feature:monk/drunken-master/6/tipsy-sway",
-    "verdict": "none",
-    "why": "no item data; intro line only; benefits are in separate text",
-    "confidence": 0.65,
-    "by": "reader-xge-003",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xge:feature:monk/kensei/3/path-of-the-kensei",
-    "verdict": "none",
-    "why": "no item data; weapon and tool choices, proficiencies; kensei weapon selection is character building",
-    "confidence": 0.65,
-    "by": "reader-xge-003",
-    "reason": "low-confidence"
+    "reason": "disagreement",
+    "second": {
+      "verdict": "engine",
+      "why": "Delaying unconsciousness at 0 HP and taking an extra turn that interrupts the current one; Core has no extra-turn insertion. Plutonium has only a reaction utility",
+      "confidence": 0.6,
+      "by": "reader-p2q-01"
+    }
   },
   {
     "key": "xge:feature:paladin/redemption/3/emissary-of-peace",
@@ -3097,31 +3075,13 @@
     "why": "no item data; bonus action: +5 to Persuasion checks for 10 minutes; no combat impact, uses channel divinity",
     "confidence": 0.6,
     "by": "reader-xge-003",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xge:feature:ranger/monster-slayer/3/hunters-sense",
-    "verdict": "none",
-    "why": "no item data; information gathering action about resistances; no automatable combat effect",
-    "confidence": 0.65,
-    "by": "reader-xge-003",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xge:feature:rogue/inquisitive/13/unerring-eye",
-    "verdict": "none",
-    "why": "no item data; out-of-combat sensing of illusions with limited uses; no damage or condition effect",
-    "confidence": 0.65,
-    "by": "reader-xge-003",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xge:feature:rogue/inquisitive/3/eye-for-detail",
-    "verdict": "none",
-    "why": "no item data; bonus action Perception or Investigation check, exploration utility",
-    "confidence": 0.65,
-    "by": "reader-xge-003",
-    "reason": "low-confidence"
+    "reason": "disagreement",
+    "second": {
+      "verdict": "none",
+      "why": "A bonus to a social skill check for a few minutes; no combat roll, damage or condition",
+      "confidence": 0.75,
+      "by": "reader-p2q-01"
+    }
   },
   {
     "key": "xge:feature:rogue/inquisitive/9/steady-eye",
@@ -3129,7 +3089,13 @@
     "why": "no item data; passive advantage on exploration checks, not combat",
     "confidence": 0.65,
     "by": "reader-xge-003",
-    "reason": "low-confidence"
+    "reason": "unsure-twice",
+    "second": {
+      "verdict": "none",
+      "why": "Advantage on perception/investigation checks after limited movement; ability checks the engine does not resolve in combat",
+      "confidence": 0.6,
+      "by": "reader-p2q-01"
+    }
   },
   {
     "key": "xge:feature:rogue/mastermind/13/misdirection",
@@ -3137,15 +3103,13 @@
     "why": "no item data; reaction to redirect an attack to a creature providing cover; retargeting an attack needs scripting",
     "confidence": 0.6,
     "by": "reader-xge-003",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xge:feature:sorcerer/shadow/1/eyes-of-the-dark",
-    "verdict": "entry",
-    "why": "no item data; Darkvision plus a spell castable with sorcery points or a slot with extra see-through benefit; choice at use.",
-    "confidence": 0.65,
-    "by": "reader-xge-004",
-    "reason": "low-confidence"
+    "reason": "unsure-twice",
+    "second": {
+      "verdict": "code",
+      "why": "Reaction that redirects an incoming attack to the creature giving cover; retargeting an attack needs a script. Plutonium has only a reaction utility",
+      "confidence": 0.6,
+      "by": "reader-p2q-01"
+    }
   },
   {
     "key": "xge:feature:sorcerer/shadow/6/hound-of-ill-omen",
@@ -3153,7 +3117,13 @@
     "why": "no item data; Bonus action summon for sorcery points using modified dire wolf stats, temp HP and movement and attack limits; may need script.",
     "confidence": 0.65,
     "by": "reader-xge-004",
-    "reason": "low-confidence"
+    "reason": "unsure-twice",
+    "second": {
+      "verdict": "entry",
+      "why": "Summon with end conditions, temp HP, sorcery point cost and target disadvantage on saves vs your spells within 5 ft; plutonium has only a utility activity",
+      "confidence": 0.6,
+      "by": "reader-p2q-01"
+    }
   },
   {
     "key": "xge:feature:warlock/celestial/10/celestial-resilience",
@@ -3161,7 +3131,13 @@
     "why": "no item data; Temp HP granted on finishing a rest to self and chosen creatures; rest-triggered, little combat relevance, unsure.",
     "confidence": 0.6,
     "by": "reader-xge-004",
-    "reason": "low-confidence"
+    "reason": "unsure-twice",
+    "second": {
+      "verdict": "entry",
+      "why": "Temp HP for self and up to five allies after a rest; plutonium item has no activity or effect to grant them",
+      "confidence": 0.6,
+      "by": "reader-p2q-01"
+    }
   },
   {
     "key": "xmm:monster:animal-lord/action/multiattack",

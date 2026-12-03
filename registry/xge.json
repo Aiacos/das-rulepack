@@ -1350,9 +1350,23 @@
           }
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "reader-p2q-01",
+          "at": "2026-12-03T11:19:52.606Z",
+          "confidence": 0.8,
+          "keys": [
+            "dataFixes"
+          ],
+          "first": {
+            "by": "reader-xge-002",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Grants fire resistance; plutonium item has only a generic utility activity and no passive effect, so the resistance is missing: data fix",
+      "state": "triaged"
     },
     {
       "key": "xge:feature:barbarian/storm-herald/6/sea",
@@ -1383,9 +1397,23 @@
           }
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "reader-p2q-01",
+          "at": "2026-12-03T11:19:52.606Z",
+          "confidence": 0.8,
+          "keys": [
+            "dataFixes"
+          ],
+          "first": {
+            "by": "reader-xge-002",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Lightning resistance and a swim speed; plutonium item has no activity and no effect, so the passive resistance is missing: data fix",
+      "state": "triaged"
     },
     {
       "key": "xge:feature:barbarian/storm-herald/6/storm-soul",
@@ -1462,9 +1490,23 @@
           }
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "reader-p2q-01",
+          "at": "2026-12-03T11:19:52.606Z",
+          "confidence": 0.8,
+          "keys": [
+            "dataFixes"
+          ],
+          "first": {
+            "by": "reader-xge-002",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Cold resistance missing from the plutonium item (one generic utility, no effect); the ice-making action is scenery only: data fix for the resistance",
+      "state": "triaged"
     },
     {
       "key": "xge:feature:barbarian/zealot/10/zealous-presence",
@@ -2951,10 +2993,20 @@
           }
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "reader-p2-01",
+          "at": "2026-12-03T11:19:53.196Z",
+          "confidence": 0.75,
+          "keys": [
+            "triggers"
+          ]
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Spell healing dice are maximized when the target is at 0 HP; plutonium has only a bare bonus-action utility, no rider. Spare the dying range/bonus action is a cast tweak.",
+      "state": "triaged"
     },
     {
       "key": "xge:feature:cleric/grave/1/eyes-of-the-grave",
@@ -5261,9 +5313,20 @@
           }
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "reader-p2q-01",
+          "at": "2026-12-03T11:19:52.606Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "reader-xge-003",
+            "confidence": 0.6
+          }
+        }
+      },
+      "why": "Only lowers the movement cost of standing up from prone; movement only, no roll or effect",
+      "state": "triaged"
     },
     {
       "key": "xge:feature:monk/drunken-master/6/redirect-attack",
@@ -5340,9 +5403,20 @@
           }
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "reader-p2q-01",
+          "at": "2026-12-03T11:19:52.606Z",
+          "confidence": 0.75,
+          "first": {
+            "by": "reader-xge-003",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Header text only; the actual benefits are separate sub-features",
+      "state": "triaged"
     },
     {
       "key": "xge:feature:monk/kensei/11/sharpen-the-blade",
@@ -5547,9 +5621,20 @@
           }
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "reader-p2q-01",
+          "at": "2026-12-03T11:19:52.606Z",
+          "confidence": 0.8,
+          "first": {
+            "by": "reader-xge-003",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Character-building: picking kensei weapons and tool proficiency; nothing acts in combat by itself",
+      "state": "triaged"
     },
     {
       "key": "xge:feature:monk/kensei/3/way-of-the-kensei",
@@ -7365,9 +7450,20 @@
           }
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "reader-p2q-01",
+          "at": "2026-12-03T11:19:52.606Z",
+          "confidence": 0.85,
+          "first": {
+            "by": "reader-xge-003",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Information only: learning a creature's damage immunities and resistances changes no roll",
+      "state": "triaged"
     },
     {
       "key": "xge:feature:ranger/monster-slayer/3/monster-slayer",
@@ -7572,9 +7668,20 @@
           }
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "reader-p2q-01",
+          "at": "2026-12-03T11:19:52.606Z",
+          "confidence": 0.85,
+          "first": {
+            "by": "reader-xge-003",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Sensing illusions and shapechangers nearby gives information only, no roll or effect",
+      "state": "triaged"
     },
     {
       "key": "xge:feature:rogue/inquisitive/17/eye-for-weakness",
@@ -7691,9 +7798,20 @@
           }
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "reader-p2q-01",
+          "at": "2026-12-03T11:19:52.606Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "reader-xge-003",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Lets a skill check be made as a bonus action; action economy for a check, no combat effect to resolve",
+      "state": "triaged"
     },
     {
       "key": "xge:feature:rogue/inquisitive/3/inquisitive",
@@ -8910,9 +9028,23 @@
           }
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "reader-p2q-01",
+          "at": "2026-12-03T11:19:52.606Z",
+          "confidence": 0.7,
+          "keys": [
+            "dataFixes"
+          ],
+          "first": {
+            "by": "reader-xge-004",
+            "confidence": 0.65
+          }
+        }
+      },
+      "why": "Darkvision 120 ft missing: plutonium item has no activity and no effect; also seeing through own darkness when cast with sorcery points",
+      "state": "triaged"
     },
     {
       "key": "xge:feature:sorcerer/shadow/1/shadow-magic",
@@ -9033,10 +9165,17 @@
           }
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "reader-p2-01",
+          "at": "2026-12-03T11:19:53.196Z",
+          "confidence": 0.8
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Bonus-action teleport between dimly lit or dark spaces: movement only, no roll and no effect to resolve.",
+      "state": "triaged"
     },
     {
       "key": "xge:feature:sorcerer/shadow/18/umbral-form",
@@ -9069,10 +9208,20 @@
           }
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "reader-p2-01",
+          "at": "2026-12-03T11:19:53.196Z",
+          "confidence": 0.8,
+          "keys": [
+            "dataFixes"
+          ]
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Plutonium utility has no effect: resistance to all but force/radiant for 1 minute, ending on incapacitation or dismissal, plus 6 sorcery point cost, all missing.",
+      "state": "triaged"
     },
     {
       "key": "xge:feature:sorcerer/shadow/3/shadow-magic",
@@ -14118,10 +14267,20 @@
           }
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "reader-p2-01",
+          "at": "2026-12-03T11:19:53.762Z",
+          "confidence": 0.8,
+          "keys": [
+            "triggers"
+          ]
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Both origins carry the per-type resistance effects; the extra 1d6 of the triggering type on the first melee hit next turn, then ending the spell, needs a one-shot rider.",
+      "state": "triaged"
     },
     {
       "key": "xge:spell:aganazzars-scorcher",
@@ -14446,10 +14605,21 @@
           }
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "reader-p2-01",
+          "at": "2026-12-03T11:19:53.762Z",
+          "confidence": 0.85,
+          "keys": [
+            "triggers",
+            "dataFixes"
+          ]
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Frightened needs a repeat Wis save at end of each turn and constructs/undead are immune; plutonium also lacks the frightened effect, ddb has it.",
+      "state": "triaged"
     },
     {
       "key": "xge:spell:ceremony",
