@@ -94,3 +94,36 @@ export function bladeData({ level, name, img, moduleId, spellUuid, activityId })
     flags: { [moduleId]: { shadowBlade: { spell: spellUuid, level: Math.floor(Number(level) || 2), thrown: false } } }
   };
 }
+
+/**
+ * The enchantments the blade should share with the caster's other weapons. A feature that changes how the bearer wields every
+ * weapon (the Bladesinger's Bladesong, Heroes of Faerûn p.26: Intelligence for the attack and damage rolls of a weapon the
+ * bearer is proficient with) is delivered by its source as an enchantment put on each weapon the bearer has AT THAT MOMENT. A
+ * blade conjured afterwards would miss it, although it is a weapon the caster is proficient with (XGE p.164).
+ *
+ * Kept narrow on purpose: only an enchantment whose origin is an effect of the actor itself, and that every other weapon of
+ * the actor carries. A spell cast on one weapon (its origin is an item's activity) is never copied.
+ * @param {object[]} weapons  The actor's weapons as plain data: `{ id, effects: [{ type, origin, name, ... }] }`.
+ * @param {string} bladeId    The blade's id.
+ * @param {string} actorUuid  The actor's uuid (`Actor.<id>`, or a token actor's).
+ * @returns {object[]}        The effects to create on the blade (plain data, without `_id`).
+ */
+export function sharedEnchantments(weapons, bladeId, actorUuid) {
+  const others = (weapons ?? []).filter(w => w?.id !== bladeId);
+  const blade = (weapons ?? []).find(w => w?.id === bladeId);
+  if ( !blade || !others.length || !actorUuid ) return [];
+  const ownEffect = origin => (typeof origin === "string") && origin.startsWith(`${actorUuid}.ActiveEffect.`);
+  const keyOf = e => `${e.origin}\u0001${e.name}`;
+  const has = (weapon, key) => (weapon.effects ?? []).some(e => (e.type === "enchantment") && (keyOf(e) === key));
+  const out = [];
+  const seen = new Set();
+  for ( const effect of others[0].effects ?? [] ) {
+    if ( (effect.type !== "enchantment") || effect.disabled || !ownEffect(effect.origin) ) continue;
+    const key = keyOf(effect);
+    if ( seen.has(key) || has(blade, key) || !others.every(w => has(w, key)) ) continue;
+    seen.add(key);
+    const { _id, id, ...data } = effect;
+    out.push(data);
+  }
+  return out;
+}

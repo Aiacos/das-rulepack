@@ -6,10 +6,12 @@
  *    concentration so it leaves with the spell.
  *  - An attack with the blade against a target in dim light or darkness is rolled with advantage.
  *  - A thrown blade dissipates when the turn ends (20 s later outside combat).
+ *  - The blade receives the enchantments an effect of the caster has put on all its other weapons (Bladesong's Bladework).
  */
 
 import { MODULE_ID, DAS_ID } from "./constants.mjs";
-import { SPELL_IDENTIFIER, bladeData, inShadow, isBladeIdentifier, isThrown, turnAdvanced } from "./core/shadow-blade.mjs";
+import { SPELL_IDENTIFIER, bladeData, inShadow, isBladeIdentifier, isThrown, sharedEnchantments, turnAdvanced }
+  from "./core/shadow-blade.mjs";
 
 const FLAG = "shadowBlade";
 const loc = key => game.i18n.localize(`DASRULEPACK.${key}`);
@@ -62,7 +64,27 @@ async function ensureBlade(activity, level) {
   if ( keep && !keep.getFlag(MODULE_ID, FLAG) ) {
     await keep.setFlag(MODULE_ID, FLAG, { spell: spell.uuid, level, thrown: false });
   }
+  if ( keep ) await shareEnchantments(actor, keep).catch(err => console.error(`${MODULE_ID} | Shadow Blade:`, err));
   return keep ?? null;
+}
+
+/**
+ * The blade arrives after the caster's other weapons were enchanted by one of its own effects: it gets the same enchantments,
+ * tied to that effect so they leave with it (core/shadow-blade.mjs `sharedEnchantments`).
+ * @param {Actor5e} actor
+ * @param {Item5e} blade
+ */
+async function shareEnchantments(actor, blade) {
+  const weapons = actor.items.filter(i => i.type === "weapon")
+    .map(i => ({ id: i.id, effects: i.effects.map(e => ({ ...e.toObject(), type: e.type })) }));
+  const missing = sharedEnchantments(weapons, blade.id, actor.uuid);
+  if ( !missing.length ) return;
+  // dnd5e 6: the origin of an enchantment is given at creation and kept (`keepOrigin`), as its own enchant activity does.
+  const created = await blade.createEmbeddedDocuments("ActiveEffect", missing, { keepOrigin: true });
+  for ( const effect of created ) {
+    const origin = await fromUuid(effect.origin).catch(() => null);
+    await origin?.addDependent?.(effect);
+  }
 }
 
 /** dnd5e.postUseActivity: the spell was cast, or recast to call the blade back. */

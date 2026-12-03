@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { diceForLevel, bladeData, inShadow, isThrown, isBladeIdentifier, turnAdvanced, BLADE_IDENTIFIER }
+import { diceForLevel, bladeData, inShadow, isThrown, isBladeIdentifier, sharedEnchantments, turnAdvanced, BLADE_IDENTIFIER }
   from "../scripts/core/shadow-blade.mjs";
 
 describe("Shadow Blade (XGE p.164)", () => {
@@ -45,5 +45,35 @@ describe("Shadow Blade (XGE p.164)", () => {
     expect(turnAdvanced({ round: 1, turn: 3 }, { round: 1, turn: 2 })).toBe(false);
     expect(turnAdvanced({ round: 2, turn: 0 }, { round: 1, turn: 3 })).toBe(false);
     expect(turnAdvanced({ round: 1, turn: 2 }, { round: 1, turn: 2 })).toBe(false);
+  });
+});
+
+describe("Shadow Blade: enchantments shared with the caster's other weapons", () => {
+  const A = "Actor.aaaaaaaaaaaaaaaa";
+  const song = { _id: "e1", type: "enchantment", name: "Bladework", origin: `${A}.ActiveEffect.bbbbbbbbbbbbbbbb`, system: { changes: [1] } };
+  const weapon = (id, effects = []) => ({ id, effects });
+
+  it("the blade gets an enchantment an effect of the actor put on every other weapon, without its id", () => {
+    const out = sharedEnchantments([weapon("rapier", [song]), weapon("dagger", [{ ...song, _id: "e2" }]), weapon("blade")], "blade", A);
+    expect(out).toEqual([{ type: "enchantment", name: "Bladework", origin: song.origin, system: { changes: [1] } }]);
+  });
+
+  it("nothing is copied when one other weapon lacks it, when the blade has it, or when it is disabled", () => {
+    expect(sharedEnchantments([weapon("rapier", [song]), weapon("dagger"), weapon("blade")], "blade", A)).toEqual([]);
+    expect(sharedEnchantments([weapon("rapier", [song]), weapon("blade", [{ ...song, _id: "e9" }])], "blade", A)).toEqual([]);
+    expect(sharedEnchantments([weapon("rapier", [{ ...song, disabled: true }]), weapon("blade")], "blade", A)).toEqual([]);
+  });
+
+  it("an enchantment cast on a weapon (its origin is an item's activity) or of another actor is never copied", () => {
+    const spell = { ...song, origin: `${A}.Item.cccccccccccccccc.Activity.dddddddddddddddd` };
+    const foreign = { ...song, origin: "Actor.zzzzzzzzzzzzzzzz.ActiveEffect.bbbbbbbbbbbbbbbb" };
+    expect(sharedEnchantments([weapon("rapier", [spell, foreign]), weapon("blade")], "blade", A)).toEqual([]);
+    expect(sharedEnchantments([weapon("rapier", [{ ...song, type: "base" }]), weapon("blade")], "blade", A)).toEqual([]);
+  });
+
+  it("without another weapon, without the blade or without an actor there is nothing to share", () => {
+    expect(sharedEnchantments([weapon("blade")], "blade", A)).toEqual([]);
+    expect(sharedEnchantments([weapon("rapier", [song])], "blade", A)).toEqual([]);
+    expect(sharedEnchantments([weapon("rapier", [song]), weapon("blade")], "blade", "")).toEqual([]);
   });
 });
