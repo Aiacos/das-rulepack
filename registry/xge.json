@@ -4076,6 +4076,23 @@
           "rule": "9a534ec29d38bb001583c85d4b0eab1ce41c8066a840d8709e6f33b32441bcb4",
           "person": true,
           "because": "teleport"
+        },
+        "gates": {
+          "at": "2026-12-03T14:10:27.095Z",
+          "core": "0.297.1",
+          "rule": "72e4e6be2f23432684b6981b43e5fe6c94a250b28785a51b5f9b301684af3ae9",
+          "emits": "39a1893806e7fd82fb1fd306c70d0978fbfdcd080c6ad712bff79589b884f703",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "plutonium": "2ea122dc74480559c08818c5c1bf0b243e2d9ac5c197606f0da05b7710264a5f"
+          }
         }
       },
       "why": "no item data; teleport bonus action or touch ally by action, uses equal to Wis mod, long rest recovery",
@@ -4110,9 +4127,15 @@
             "count": 1
           }
         ],
-        "origin": "Dreams 10"
+        "origin": "Dreams 10",
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "matched after the rule was written: the rule was not read against this origin"
+          }
+        ]
       },
-      "state": "drafted"
+      "state": "gated"
     },
     {
       "key": "xge:feature:druid/dreams/14/walker-in-dreams",
@@ -12749,6 +12772,23 @@
           "agrees": true,
           "rule": "c8a86c489e8e076ce5afb66f1f000b4f6c76b5d1c48de7a244d6ace10b67baed",
           "confidence": 0.8
+        },
+        "gates": {
+          "at": "2026-12-03T14:10:27.098Z",
+          "core": "0.297.1",
+          "rule": "01ca4a2a0c0ddb73f722e8cf6011282f43e9d25b8742a40473c0580867a034a0",
+          "emits": "e074ce68a05e177c2dfd3b1079c065f3cdcdf1156d2a089b9c29903330db9404",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "plutonium": "fe4a1e089d5bbab5b50f4f8371ce2dcc82273caf32e7a1b77adb11f3dff65273"
+          }
         }
       },
       "why": "no item data; Reaction to a hit or failed save for AC or save bonus, then spell restriction until end of next turn.",
@@ -12790,9 +12830,15 @@
             "count": 2
           }
         ],
-        "origin": "War 2"
+        "origin": "War 2",
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "matched after the rule was written: the rule was not read against this origin"
+          }
+        ]
       },
-      "state": "drafted"
+      "state": "gated"
     },
     {
       "key": "xge:feature:wizard/war/2/tactical-wit",

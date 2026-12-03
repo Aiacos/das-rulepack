@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Pipeline: `npm run pipeline -- uncover <BOOK>` lists in `rule.uncovered`, with one fixed reason, an origin that was
+  matched after a rule was written (a dump added later); the rule's gates, review and play are stale at once, as for any
+  edit. DDB Importer's class compendium is now read: 154 of Xanathar's 228 features have a D&D Beyond item.
 - Shadow Blade: a blade conjured while one of the caster's own effects has enchanted all its other weapons (the
   Bladesinger's Bladesong, whose Bladework lets a weapon use Intelligence) now receives the same enchantment, and loses it
   when that effect ends. Played on a test world by script, not from a sheet.

@@ -17,6 +17,7 @@ import {
 import { inventory, INVENTORY_KINDS } from "./inventory.mjs";
 import { embeddedIndex, poolOf } from "./settle.mjs";
 import { excludeReprint, resolveItem, ResolveError, RESOLVABLE } from "./resolve.mjs";
+import { uncoverLateOrigins } from "./uncover.mjs";
 import { undefinedWords } from "./definitions.mjs";
 import { loadCore } from "./core.mjs";
 import { engineComparison, engineReading, officialItemOf, readingEvidence } from "./engine-reading.mjs";
@@ -2020,10 +2021,25 @@ function coreVersion() {
   return JSON.parse(readFileSync(file, "utf8")).version;
 }
 
+// `uncover <BOOK>`: lists in `rule.uncovered` the origins matched after a rule was written (uncover.mjs). Prints the keys.
+function uncoverCommand(args) {
+  if (args.length !== 1 || args[0].startsWith("--")) throw new UsageError("Usage: uncover <BOOK>");
+  const found = loadBookOrFail(bookArg(args[0]));
+  const legacy = loadLegacy(REGISTRY);
+  const changed = [];
+  const records = found.records.map((r) => {
+    const next = uncoverLateOrigins(r, { legacy: legacy.has(r.key) });
+    if (next) changed.push(r.key);
+    return next ?? r;
+  });
+  if (changed.length) saveBook(REGISTRY, { book: found.book, note: found.note, records });
+  console.log(JSON.stringify({ uncovered: changed }, null, 2));
+}
+
 export const COMMANDS = {
   inventory: inventoryCommand, gates: gatesCommand, generate: generateCommand, triage: triageCommand, batch: batchCommand,
   ingest: ingestCommand, resolve: resolveCommand, "review-accept": reviewAcceptCommand, scenarios: scenariosCommand,
-  played: playedCommand
+  played: playedCommand, uncover: uncoverCommand
 };
 
 export async function main(argv) {
