@@ -293,5 +293,119 @@ export const RULES = book(BOOK, [
         "needs": "sight"
       }
     }
+  },
+
+  {
+    "identifier": "arcane-deflection",
+    "name": "Arcane Deflection",
+    "page": 59,
+    "kind": "feature",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "War 2",
+    "adds": "When hit, the wizard may react to raise its AC by 2 against that attack.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "do": [
+            {
+              "type": "use"
+            },
+            {
+              "type": "penalty",
+              "formula": "2"
+            }
+          ]
+        }
+      ]
+    },
+    "partial": {
+      "no-key": 2
+    }
+  },
+
+  {
+    "identifier": "relentless-hex",
+    "name": "Relentless Hex",
+    "page": 57,
+    "kind": "option",
+    "status": "validated",
+    "handledIn": "table",
+    "adds": "The bonus action teleports the warlock up to 30 feet to a free space it can see.",
+    "entry": {
+      "teleport": {
+        "distance": 30,
+        "units": "ft",
+        "activity": "dnd5eactivity005"
+      }
+    },
+    "partial": {
+      "table-ruling": 1,
+      "target-state": 1
+    }
+  },
+
+  {
+    "identifier": "gust",
+    "name": "Gust",
+    "page": 157,
+    "kind": "spell",
+    "status": "validated",
+    "handledIn": "table",
+    "adds": "A failed save pushes a Medium or smaller target 5 feet away from the caster.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "failedSave",
+          "if": {
+            "target.sizeAtMost": "med"
+          },
+          "do": [
+            {
+              "type": "move",
+              "mode": "push",
+              "distance": 5,
+              "units": "ft"
+            }
+          ]
+        }
+      ]
+    },
+    "partial": {
+      "out-of-combat": 2
+    }
+  },
+
+  {
+    "identifier": "investiture-of-stone",
+    "name": "Investiture of Stone",
+    "page": 159,
+    "kind": "spell",
+    "status": "validated",
+    "handledIn": "table",
+    "adds": "A failed save against the tremor knocks the creature prone.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "status",
+              "status": "prone"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "its save already applies a prone effect"
+      }
+    ],
+    "partial": {
+      "no-key": 2
+    }
   }
 ]);

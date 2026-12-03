@@ -336,6 +336,27 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "envenom-weapons",
+    "name": "Envenom Weapons",
+    "page": 134,
+    "kind": "feature",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "Assassin 13",
+    "adds": "The envenomed poison damage is dealt through any poison resistance.",
+    "entry": {
+      "ignoresResistance": {
+        "types": [
+          "poison"
+        ],
+        "from": [
+          "JCB7zQI08np5YFon"
+        ]
+      }
+    }
+  },
+
+  {
     "identifier": "thought-shield",
     "name": "Thought Shield",
     "page": 163,

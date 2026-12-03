@@ -10295,6 +10295,13 @@
           "items": {
             "plutonium": "fe4a1e089d5bbab5b50f4f8371ce2dcc82273caf32e7a1b77adb11f3dff65273"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-p1-02",
+          "at": "2026-12-03T10:29:10.182Z",
+          "agrees": true,
+          "rule": "c8a86c489e8e076ce5afb66f1f000b4f6c76b5d1c48de7a244d6ace10b67baed",
+          "confidence": 0.8
         }
       },
       "why": "no item data; Reaction to a hit or failed save for AC or save bonus, then spell restriction until end of next turn.",
@@ -10338,7 +10345,7 @@
         ],
         "origin": "War 2"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xge:feature:wizard/war/2/tactical-wit",
@@ -16224,6 +16231,13 @@
             "ddb-importer": "36594e36fbf015b31a53acb615ca364c002832b34adf066722aabf1ba12ccf17",
             "plutonium": "dbbbd522ef11897f46e9ef1a865c6fa52cb38fe202e0d5f9ef9d3470825405fe"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-p1-01",
+          "at": "2026-12-03T10:29:08.095Z",
+          "agrees": true,
+          "rule": "5f7448dcb736050ef0fb41500fc387fd2529001f149a6b1c7c93f282d2007a36",
+          "confidence": 0.7
         }
       },
       "why": "Save activity has no effect or damage; the push on a failed save and the choice among three effects at cast are not in the data.",
@@ -16273,7 +16287,7 @@
           }
         ]
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xge:spell:healing-spirit",
@@ -17100,6 +17114,13 @@
           "items": {
             "plutonium": "db92630e81a9d688d9b9631562d364ca45df571635c7a487f5493af4990493bd"
           }
+        },
+        "reviewed": {
+          "by": "reviewer-p1-01",
+          "at": "2026-12-03T10:29:08.095Z",
+          "agrees": true,
+          "rule": "e9105a8768be6d5142632acfa0b266988951c7ca4f60ee99ec739781596bc4ef",
+          "confidence": 0.75
         }
       },
       "why": "Nonmagical physical resistance, earthquake action with prone, passing through earth and ejection stun; data lacks most.",
@@ -17147,7 +17168,7 @@
           }
         ]
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "xge:spell:investiture-of-wind",

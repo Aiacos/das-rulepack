@@ -6680,6 +6680,1487 @@
     }
   },
   {
+    "key": "xge:feat:infernal-constitution",
+    "reason": "saveAdvantage",
+    "by": "reviewer-p1-02",
+    "why": "Damage resistances and advantage only on saves against one condition have no word; an unlimited advantage would overstate it",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-p1-03",
+      "rule": "cbe2d9a6896589ab3b29c5e0c5a99b9ea256c0f507f6d5566868fd995aecfd61",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "save",
+              "for": "self"
+            }
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "cbe2d9a6896589ab3b29c5e0c5a99b9ea256c0f507f6d5566868fd995aecfd61",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.roll.for=self;expect.roll.mode=advantage;expect.roll.on=save"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xge:feature:druid/dreams/10/hidden-paths",
+    "reason": "teleport",
+    "by": "reviewer-p1-02",
+    "why": "Self teleport spending one of its limited uses; moving a willing ally instead has no word",
+    "confidence": 0.65,
+    "draft": {
+      "by": "drafter-p1-06",
+      "rule": "9a534ec29d38bb001583c85d4b0eab1ce41c8066a840d8709e6f33b32441bcb4",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "teleports": "self"
+          }
+        }
+      ],
+      "implied": [
+        "expect.teleports=self"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        },
+        {
+          "unexpressed": "use-limit",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "9a534ec29d38bb001583c85d4b0eab1ce41c8066a840d8709e6f33b32441bcb4",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "teleports": "self"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "uses": {
+              "spent": 1
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.uses.spent=1"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xge:feature:sorcerer/storm/14/storms-fury",
+    "reason": "disagreement",
+    "by": "reviewer-p1-02",
+    "why": "Reaction to a melee hit: attacker failing a Str save is pushed away 20 ft; level-based damage is not in the activity",
+    "confidence": 0.65,
+    "draft": {
+      "by": "drafter-p1-09",
+      "rule": "aaaf50a9dddc76dd0f2a1b99119cfd0547ebe0ab052e0c8dae1acfcc156f2764",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "move": {
+              "mode": "push",
+              "distance": 20
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.move.distance=20;expect.move.mode=push;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "given": {
+            "moment": "isHit",
+            "activity": "melee"
+          },
+          "expect": {
+            "attackerTakes": "activity"
+          },
+          "because": "no-key"
+        }
+      ]
+    },
+    "review": {
+      "rule": "aaaf50a9dddc76dd0f2a1b99119cfd0547ebe0ab052e0c8dae1acfcc156f2764",
+      "assert": [
+        {
+          "given": {
+            "moment": "isHit",
+            "activity": "melee",
+            "roll": "failedSave"
+          },
+          "expect": {
+            "move": {
+              "mode": "push",
+              "distance": 20
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.move.distance=20;expect.move.mode=push;given.roll=failedSave"
+      ],
+      "onlyReview": [
+        "expect.move.distance=20;expect.move.mode=push;given.activity=melee;given.moment=isHit;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xge:option:relentless-hex",
+    "reason": "teleport",
+    "by": "reviewer-p1-02",
+    "why": "Bonus-action self teleport; the landing next to the cursed target cannot be stated as a limit",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-p1-04",
+      "rule": "d4940d7f1f089be5f0838694ceb578ff6cb264cb1020ea6147188e99a0e26036",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "teleports": "self"
+          }
+        }
+      ],
+      "implied": [
+        "expect.teleports=self"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "table-ruling",
+          "count": 1
+        },
+        {
+          "unexpressed": "target-state",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "d4940d7f1f089be5f0838694ceb578ff6cb264cb1020ea6147188e99a0e26036",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "teleports": "self"
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xge:spell:abi-dalzims-horrid-wilting",
+    "reason": "targets",
+    "by": "reviewer-p1-01",
+    "why": "Con save area: full necrotic on a fail, half on a success; plants roll the save at disadvantage",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-p1-01",
+      "rule": "8f3964e74906ed517562b945f9309078da4893372aafab7a616da152b78afa6c",
+      "assert": [
+        {
+          "given": {
+            "targetType": "construct"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        },
+        {
+          "given": {
+            "targetType": "undead"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        },
+        {
+          "given": {
+            "targetType": "plant"
+          },
+          "expect": {
+            "roll": {
+              "mode": "disadvantage",
+              "on": "save",
+              "for": "target"
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.roll.for=target;expect.roll.mode=disadvantage;expect.roll.on=save;given.targetType=plant"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        },
+        {
+          "unexpressed": "out-of-combat",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "8f3964e74906ed517562b945f9309078da4893372aafab7a616da152b78afa6c",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "necrotic"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "necrotic"
+            }
+          }
+        },
+        {
+          "given": {
+            "targetType": "plant"
+          },
+          "expect": {
+            "roll": {
+              "mode": "disadvantage",
+              "on": "save",
+              "for": "target"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.damage.fraction=0;given.targetType=construct",
+        "expect.damage.fraction=0;given.targetType=undead"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;expect.damage.type=necrotic;given.roll=savedSave",
+        "expect.damage.fraction=1;expect.damage.type=necrotic;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xge:spell:create-bonfire",
+    "reason": "selfZone",
+    "by": "reviewer-p1-01",
+    "why": "Fire zone: save on entering it once a turn or ending a turn in it; no damage on a success",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-p1-01",
+      "rule": "c4e89b2713a628bb2cd549e04959618d746d2ba099cb3836c7758868e6e7e1b1",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.subjected=activity;given.moment=enter",
+        "expect.subjected=activity;given.moment=turnEnd"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "out-of-combat",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "c4e89b2713a628bb2cd549e04959618d746d2ba099cb3836c7758868e6e7e1b1",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=fire;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xge:spell:dawn",
+    "reason": "selfZone",
+    "by": "reviewer-p1-01",
+    "why": "Sunlight cylinder: Con save on appearing and at the end of each turn inside; half on a success",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-p1-01",
+      "rule": "ea3667121619d7afa4bcb68c44721c96bf46a5b0175681a7ad90f7f06c980cba",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.subjected=activity;given.moment=turnEnd"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 2
+        }
+      ]
+    },
+    "review": {
+      "rule": "ea3667121619d7afa4bcb68c44721c96bf46a5b0175681a7ad90f7f06c980cba",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "radiant"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "radiant"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=radiant;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0.5;given.roll=savedSave",
+          "review": "expect.damage.fraction=0.5;expect.damage.type=radiant;given.roll=savedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "xge:spell:dust-devil",
+    "reason": "disagreement",
+    "by": "reviewer-p1-01",
+    "why": "Creatures ending a turn near it save; a fail deals damage and pushes, a success halves without push",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-p1-01",
+      "rule": "a6a776f13f6e6b19d0de97adf7e917934e19e4f66b8ddab6dc203b4c0e1bf77f",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.subjected=activity;given.moment=turnEnd"
+      ],
+      "leaves": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "move": {
+              "mode": "push",
+              "distance": 10
+            }
+          },
+          "because": "no-key"
+        },
+        {
+          "unexpressed": "no-key",
+          "count": 2
+        }
+      ]
+    },
+    "review": {
+      "rule": "a6a776f13f6e6b19d0de97adf7e917934e19e4f66b8ddab6dc203b4c0e1bf77f",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "bludgeoning"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "move": {
+              "mode": "push",
+              "distance": 10
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "bludgeoning"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=bludgeoning;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0.5;given.roll=savedSave",
+          "review": "expect.damage.fraction=0.5;expect.damage.type=bludgeoning;given.roll=savedSave"
+        }
+      ],
+      "left": [
+        {
+          "leaves": "expect.move.distance=10;expect.move.mode=push;given.roll=failedSave",
+          "review": "expect.move.distance=10;expect.move.mode=push;given.roll=failedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "xge:spell:infestation",
+    "reason": "disagreement",
+    "by": "reviewer-p1-01",
+    "why": "Con save or poison damage and a random 5-foot move; nothing on a success",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-p1-01",
+      "rule": "fac10d832a2672f76cc08aba5967d448667ea27b87b347835d4fa78764c9d0bf",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "move": {
+              "mode": "random",
+              "distance": 5
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.move.distance=5;expect.move.mode=random;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "target-state",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "fac10d832a2672f76cc08aba5967d448667ea27b87b347835d4fa78764c9d0bf",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "poison"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "move": {
+              "mode": "random",
+              "distance": 5
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=0;given.roll=savedSave",
+        "expect.damage.fraction=1;expect.damage.type=poison;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xge:spell:investiture-of-flame",
+    "reason": "light",
+    "by": "reviewer-p1-01",
+    "why": "Caster glows; nearby creatures burned on entering or ending a turn close; fire line halves on a save",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-p1-01",
+      "rule": "065a5eea751f344debaf809dc97fb5b17ff0c43f35448b68121e982d1ff8b573",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "sheds": "light"
+          }
+        }
+      ],
+      "implied": [
+        "expect.sheds=light"
+      ],
+      "leaves": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          },
+          "because": "no-key"
+        },
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          },
+          "because": "no-key"
+        }
+      ]
+    },
+    "review": {
+      "rule": "065a5eea751f344debaf809dc97fb5b17ff0c43f35448b68121e982d1ff8b573",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "sheds": "light"
+          }
+        },
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "fire"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;expect.damage.type=fire;given.roll=savedSave",
+        "expect.damage.fraction=1;expect.damage.type=fire;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": [],
+      "left": [
+        {
+          "leaves": "expect.subjected=activity;given.moment=enter",
+          "review": "expect.subjected=activity;given.moment=enter"
+        },
+        {
+          "leaves": "expect.subjected=activity;given.moment=turnEnd",
+          "review": "expect.subjected=activity;given.moment=turnEnd"
+        }
+      ]
+    }
+  },
+  {
+    "key": "xge:spell:investiture-of-ice",
+    "reason": "disagreement",
+    "by": "reviewer-p1-01",
+    "why": "Cold cone: half on a save; slowing on a fail lasts until the caster's next turn starts",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-p1-01",
+      "rule": "b0afbdf261da9004dabc9fdcf4a14aced7d1a9f2920e7f793fdbb65d208dc919",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=casterTurnStart"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 2
+        }
+      ]
+    },
+    "review": {
+      "rule": "b0afbdf261da9004dabc9fdcf4a14aced7d1a9f2920e7f793fdbb65d208dc919",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "cold"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "cold"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnStart"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=casterTurnStart"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;expect.damage.type=cold;given.roll=savedSave",
+        "expect.damage.fraction=1;expect.damage.type=cold;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xge:spell:maddening-darkness",
+    "reason": "selfZone",
+    "by": "reviewer-p1-01",
+    "why": "Darkness zone: Wis save when a creature starts its turn inside; half psychic on a success",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-p1-02",
+      "rule": "d6fcf6f84090c7a645ca36e7761bfd4b0e6db4c165e1ff86358d4e97de9cc849",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.subjected=activity;given.moment=turnStart"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 2
+        }
+      ]
+    },
+    "review": {
+      "rule": "d6fcf6f84090c7a645ca36e7761bfd4b0e6db4c165e1ff86358d4e97de9cc849",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "psychic"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "psychic"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=psychic;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0.5;given.roll=savedSave",
+          "review": "expect.damage.fraction=0.5;expect.damage.type=psychic;given.roll=savedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "xge:spell:maelstrom",
+    "reason": "difficultTerrain",
+    "by": "reviewer-p1-01",
+    "why": "Water zone: Str save at turn start inside; a fail deals damage and drags toward the center",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-p1-02",
+      "rule": "3de394cd262ae5793e8461e7f55ad0807032a169b937222947faf006f5380794",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.damage.fraction=0;given.roll=savedSave",
+        "expect.subjected=activity;given.moment=turnStart"
+      ],
+      "leaves": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "move": {
+              "mode": "pull",
+              "distance": 10
+            }
+          },
+          "because": "no-key"
+        }
+      ]
+    },
+    "review": {
+      "rule": "3de394cd262ae5793e8461e7f55ad0807032a169b937222947faf006f5380794",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "bludgeoning"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "move": {
+              "mode": "pull",
+              "distance": 10
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=bludgeoning;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": [],
+      "left": [
+        {
+          "leaves": "expect.move.distance=10;expect.move.mode=pull;given.roll=failedSave",
+          "review": "expect.move.distance=10;expect.move.mode=pull;given.roll=failedSave"
+        }
+      ]
+    }
+  },
+  {
+    "key": "xge:spell:maximilians-earthen-grasp",
+    "reason": "disagreement",
+    "by": "reviewer-p1-01",
+    "why": "Grab: fail means damage and restrained; the crush on a restrained target halves on a success",
+    "confidence": 0.65,
+    "draft": {
+      "by": "drafter-p1-02",
+      "rule": "de208a306e9a86eef668f152a8a62caa1bfaaf804bc50d5f687bb421fa4c0244",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.condition.applied=restrained;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 2
+        }
+      ]
+    },
+    "review": {
+      "rule": "de208a306e9a86eef668f152a8a62caa1bfaaf804bc50d5f687bb421fa4c0244",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "bludgeoning"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave",
+            "targetStatus": "restrained"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "bludgeoning"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;expect.damage.type=bludgeoning;given.roll=savedSave;given.targetStatus=restrained",
+        "expect.damage.fraction=1;expect.damage.type=bludgeoning;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xge:spell:sickening-radiance",
+    "reason": "light",
+    "by": "reviewer-p1-01",
+    "why": "Zone save on entry once a turn or turn start; a fail deals radiant damage and makes the creature glow",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-p1-02",
+      "rule": "28e64d88f4dacc1e3fdf87d01d405b1cfb9d73d23aa5f7f802e4a38f3ee0ebe0",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "sheds": "light"
+          }
+        }
+      ],
+      "implied": [
+        "expect.damage.fraction=0;given.roll=savedSave",
+        "expect.sheds=light",
+        "expect.subjected=activity;given.moment=enter",
+        "expect.subjected=activity;given.moment=turnStart"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 2
+        },
+        {
+          "unexpressed": "ongoing-effect",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "28e64d88f4dacc1e3fdf87d01d405b1cfb9d73d23aa5f7f802e4a38f3ee0ebe0",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "radiant"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "sheds": "light"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.sheds=light"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=radiant;given.roll=failedSave",
+        "expect.sheds=light;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xge:spell:storm-sphere",
+    "reason": "difficultTerrain",
+    "by": "reviewer-p1-01",
+    "why": "Sphere save on appearing and at turn end inside, nothing on a success; lightning bolt attack on a hit",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-p1-02",
+      "rule": "3476aef21fe12648fe8de4d5ecb90f23ccfe645061e47f63648cf78ac8aa8479",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.damage.fraction=0;given.roll=savedSave",
+        "expect.subjected=activity;given.moment=turnEnd"
+      ],
+      "leaves": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "attack",
+              "for": "self"
+            }
+          },
+          "because": "target-state"
+        },
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "3476aef21fe12648fe8de4d5ecb90f23ccfe645061e47f63648cf78ac8aa8479",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "bludgeoning"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "lightning"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=bludgeoning;given.roll=failedSave",
+        "expect.damage.fraction=1;expect.damage.type=lightning;given.roll=hit"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "xge:spell:whirlwind",
+    "reason": "selfZone",
+    "by": "reviewer-p1-01",
+    "why": "Dex save when entering or being swept over, half on a success; the restraint needs a second save, not sayable",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-p1-02",
+      "rule": "8c086a616ae48e2d0071a3420f9884dfdff239b9346876f0962ad0c529ae7489",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.subjected=activity;given.moment=enter"
+      ],
+      "leaves": [
+        {
+          "given": {
+            "roll": "failedSave",
+            "targetSizeAtMost": "lg"
+          },
+          "expect": {
+            "condition": {
+              "applied": "restrained"
+            }
+          },
+          "because": "no-key"
+        },
+        {
+          "unexpressed": "no-key",
+          "count": 3
+        }
+      ]
+    },
+    "review": {
+      "rule": "8c086a616ae48e2d0071a3420f9884dfdff239b9346876f0962ad0c529ae7489",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "bludgeoning"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "bludgeoning"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=bludgeoning;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0.5;given.roll=savedSave",
+          "review": "expect.damage.fraction=0.5;expect.damage.type=bludgeoning;given.roll=savedSave"
+        }
+      ]
+    }
+  },
+  {
     "key": "xmm:monster:aboleth/action/dominate-mind",
     "reason": "disagreement",
     "by": "reviewer-x001",
@@ -12709,6 +14190,72 @@
         "expect.ends=bearerTurnEnd;given.roll=failedSave"
       ],
       "onlyReview": []
+    }
+  },
+  {
+    "key": "xphb:feature:rogue/assassin/13/envenom-weapons",
+    "reason": "ignoresResistance",
+    "by": "reviewer-p1-02",
+    "why": "Extra poison damage only when the poisoning save fails; resistance bypass has no word",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-p1-10",
+      "rule": "a522c13b74e0a5f3274b43a52c0e1fa74c8ea131a9c236545776618b0378e263",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "poison"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "a522c13b74e0a5f3274b43a52c0e1fa74c8ea131a9c236545776618b0378e263",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "poison"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
     }
   },
   {
