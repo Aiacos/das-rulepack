@@ -9,7 +9,8 @@ Data for every non-official spell imported by DDB Importer (activity and effect 
 - [ ] Feats and class features from DDB Importer: need an imported character (it fills no compendium with them).
 - [ ] Plutonium as a third origin for the spells, items and creature features already there.
 - [ ] 2014 items, as files of their own.
-- [ ] `tests/pipeline/second-review.test.mjs` fails instead of being skipped when `DAS_CORE` is not set (found 2026-12-03).
+- [x] `tests/pipeline/second-review.test.mjs` fails instead of being skipped when `DAS_CORE` is not set (found and fixed
+      2026-12-03).
 
 ## Rulebook pipeline
 
@@ -28,7 +29,9 @@ After the pilot (`docs/pilot-xphb-spells.md`):
 - [x] `npm run resolve` settles an ambiguous match by hand; reprints are recorded and checked by the ids gate.
 - [ ] The one ambiguous DDB Importer match (`xphb:spell:flaming-sphere`): the official module and the dataset agree on the
       school, DDB Importer's item has another one — same entry, importer data to be reported; settle it with `resolve`.
-- [ ] Plutonium: dump its items and run the check; every Plutonium match is `unchecked` for now.
+- [x] Plutonium as a read origin of the pipeline, from a per-book dump (`plutonium.<book>.json`; `docs/PIPELINE.md`, "The
+      Plutonium origin"), with `resolve` for its ambiguous matches (2026-12-03).
+- [ ] Plutonium: write the per-book dumps and run inventory on them; a book without a dump stays `unchecked`.
 - [ ] 2,209 entries have the verdict `entry` and no rule yet: drafting is built (`batch draft`, `ingest --draft`); run it.
 - [x] Second-reader sample (200 entries, three kinds): same verdict on 88%, same answer to "needs a rule or not" on 96.5% —
       `docs/reader-agreement.md`. Spells, species and older books are not sampled yet.

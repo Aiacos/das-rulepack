@@ -16,7 +16,7 @@ text itself lives in a local cache outside the repository.
 | Variable | What it points at |
 |---|---|
 | `RULEPACK_DATASET` | the 5etools `data/` folder (not needed for a book that exists only as a Foundry package, Ruling R51) |
-| `RULEPACK_DUMPS` | a folder of `<package>.<pack>.json` dumps, each a JSON array of Foundry documents |
+| `RULEPACK_DUMPS` | a folder of `<package>.<pack>.json` dumps, each a JSON array of Foundry documents (`ddb.*.json`: DDB Importer; `plutonium.<book>.json`: Plutonium, see "The Plutonium origin") |
 | `RULEPACK_TEXT` | the text cache: files `<sha256>.txt`, one per entry text |
 | `DAS_CORE` | a clone of the DAS · Core engine (read only) |
 | `RULEPACK_REGISTRY` | optional: the registry folder, default `registry/` of this repository |
@@ -70,8 +70,9 @@ The numbers 1, 2, 4, 7 are the stage numbers of the design
    flag, canonical `identifier`, text fingerprint, and per origin the matched item with its activity and effect ids. The
    text goes into the cache. Official candidates come only from the dump files of the book's own package
    (`docs/foundry-modules.json`); a difference in level, school or edition makes a match `ambiguous`, other differences
-   are kept on the matched item as `differences`. Re-running it refreshes the fingerprints and the `srd` flag; it never
-   touches a verdict.
+   are kept on the matched item as `differences`. The Plutonium item is read only for a book that has a Plutonium dump (see
+   "The Plutonium origin"); otherwise it is `unchecked`. Re-running it refreshes the fingerprints and the `srd` flag; it
+   never touches a verdict.
 2. **Triage** has three parts.
    - `triage` applies `autoTriage` to the records of the book that have no verdict (an existing verdict is never
      overwritten), in this order:
@@ -183,7 +184,8 @@ The numbers 1, 2, 4, 7 are the stage numbers of the design
    - `batch draft` is stage 3a, described in "Brief for a drafter agent" below.
    - `batch triage ... --structure <private dir>` also writes `<private dir>/<batch id>.structure.json`:
      `{ batch, entries: { <key>: { <origin>: <structure> | null } } }`, one origin per matched item (`null` when the dumps do
-     not hold its document, always so for `plutonium`); an entry with no matched item is left out. It needs `RULEPACK_DUMPS`.
+     not hold its document; a Plutonium item is read from the book's `plutonium.<book>.json`, and an `unchecked` one is no
+     matched item); an entry with no matched item is left out. It needs `RULEPACK_DUMPS`.
      The document is looked up by the item's docId and, when the item records one, its data fingerprint (`data.sha256`);
      only documents of a type the pipeline reads are indexed (items, class, subclass, race, background, actors: never a
      journal entry or page that shares the id), and a document that cannot be found that way is `null`, never another one.
@@ -1102,7 +1104,9 @@ the source"). It needs the text, hence `RULEPACK_TEXT` at cut time (without the 
 text is never in the batch: it is in the private cache, named by `textSha`. `batch draft` also writes
 `<dir>/<book>-draft-report.json`: the batches, the entries cut, each reason a record was left out with its count, and the `why`
 withheld (counts only). It refuses, writing nothing, a book whose package has no dump files, or that has monster records to cut
-and no actor in its dumps. The numbering continues after the highest `<book>-draft-<NNN>` among the batch files and the
+and no actor in its dumps. A book that no package maps to (`docs/foundry-modules.json`) has no official item: it is cut on the
+items of the other origins (DDB Importer, Plutonium); with monster records to cut it is refused, having no actor.
+The numbering continues after the highest `<book>-draft-<NNN>` among the batch files and the
 `<book>-draft-<NNN>.results.json` files of `<dir>`.
 
 `--redraft` (Ruling R32) drafts again, once, the monster rules that change the engine's reading: drafted before the drafter
@@ -2682,11 +2686,43 @@ keys, text cache, triage, batches and gates are the same:
   gates quote; many documents carry no page (`noPage`), and a rule of a record with no page is held (`no-page`), never emitted
   until a person sets one.
 
+## 🧩 The Plutonium origin
+
+Plutonium is the third origin of a record's items, after `official` and `ddb-importer`. The pipeline reads it from a dump,
+never from a world:
+
+- **The dump.** One file per book, `plutonium.<book code in lower case>.json` in `RULEPACK_DUMPS` (`plutonium.xge.json`),
+  a JSON array of the item documents Plutonium would create for that book. It is written outside this repository by a
+  data-only import, which turns the 5etools data into document data and creates nothing in a world.
+  Like every dump it is premium data and is never committed. Its files are no official package's: they are neither the
+  official candidates of a book nor reprints.
+- **The identifier.** Plutonium stores no `system.identifier` on most items; dnd5e writes one from the name when the item
+  is created, and the engine reads that one. The summary of a Plutonium document therefore takes the slug of its name when
+  it stores none (an official or DDB Importer document keeps exactly what it stores).
+- **Effects without an id.** An effect no activity applies has no `_id` until the item is created: it cannot be cited,
+  so it is left out of the item's `effects` (no rule can name it), while the data fingerprint (`data.sha256`) still covers
+  it, so a change to it is still a data change.
+- **Who grants a feature.** A Plutonium dump has no class document whose advancement grants a feature: the import copies
+  the dataset's `className`, `subclassShortName` and `level` into `flags.rulepack`, and matching reads the owner from there
+  as it reads an official grant (a granting document of the dump, if there is one, wins).
+- **No dump, nothing known.** A book without a Plutonium dump keeps `{ "origin": "plutonium", "match": "unchecked" }` on
+  every record, as before; so does an entry that the dump has nothing of the name for, and every monster feature (its item
+  would be embedded in an actor; the dump holds none). With a dump, the item is matched like the DDB Importer one: against
+  the dump, compared with the official item when there is one, `ambiguous` for a person to settle with `resolve`.
+- **Adding a dump reopens gates.** A matched Plutonium item is a matched origin like the others: inventory reports a data
+  change for each record that gains one (its `evidence.gates` goes), and the ids gate requires every matched origin to be in
+  `rule.origins` or `rule.uncovered` (Ruling R5). So the rules already written for that book stay `drafted` until each
+  either covers the Plutonium item or lists it uncovered with a reason. Plutonium binds no `sources`: its document ids are
+  not a package's; an item whose identifier differs from the record's is flagged `identifierDiffers`, and a rule that names
+  the origin reaches it only through an alias (`rule.alsoAs`).
+
 ## 🤝 Settling matches, sources and reprints
 
 - **`resolve`** settles an item that matching left `ambiguous`:
   `npm run resolve -- <key> <origin> --doc <docId> --because "<one line>" [--by <handle>] [--force]`, or `--absent` instead of
-  `--doc`. `<origin>` is `official` or `ddb-importer`. `--doc` needs `RULEPACK_DUMPS` (it reads the document's ids and data
+  `--doc`. `<origin>` is `official`, `ddb-importer` or `plutonium` (never `plutonium` for a monster feature, whose Plutonium
+  item is not read; a Plutonium item is ambiguous only for a book with a Plutonium dump). `--doc` needs `RULEPACK_DUMPS` (it
+  reads the document's ids and data
   fingerprint from the book's dumps). The docId must be one of the item's listed `candidates`; with `--force`, any document of
   the origin's dumps whose type fits the kind (and an item that is not ambiguous can be re-settled). `--because` is mandatory:
   one printable line of at most 200 characters. `--by` is a handle like ingest's (default `maintainer`). It writes the item as
@@ -2719,7 +2755,8 @@ keys, text cache, triage, batches and gates are the same:
   a DAS · Core identifier, or one that is not kebab-case; null when the item is already reached. The schema refuses an alias
   equal to the record's own identifier or listed twice; the `unique` gate refuses one shared with another rule or Core.
 - **Reprints.** The official item of every kind but monsters gets `reprints: [{ package, docId, sameIds, missing? }]` for each
-  other official package (any dump file that is not of the book's package, does not start with `ddb.` or `dnd5e.`, and is not
+  other official package (any dump file that is not of the book's package, does not start with `ddb.`, `plutonium.` or
+  `dnd5e.`, and is not
   an actor pack) that holds the same document id in a document of one of the record kind's types (a journal page or a
   document of another kind that shares the id is not a reprint).
   `sameIds` compares the sets of activity ids and effect ids; when they differ,
@@ -2745,7 +2782,8 @@ Rulings of this milestone, in short:
   feature of the creature claims that item, the feature is `matched` with `differences: ["section"]`; two features competing
   for one item stay `absent` (disagreeing) or `ambiguous` (agreeing).
 - **Settled items keep their reason.** A settled item keeps the `differences` of the chosen document against the entry (edition,
-  rarity, structure against the official item for ddb-importer), so `report.differing` still lists it. `resolve` accepts any
+  rarity, structure against the official item for ddb-importer and plutonium), so `report.differing` still lists it.
+  `resolve` accepts any
   listed candidate whatever its type; `--force` is limited to the kind's types (plus `subclass` for a feature that names its
   subclass) and, for a monster, to the actors of its own creature. `--absent` on a matched item needs `--force` and then
   sticks while the document's data is unchanged.

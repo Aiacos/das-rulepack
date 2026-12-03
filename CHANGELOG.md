@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Pipeline: Plutonium is read as the third origin from a per-book dump (`plutonium.<book>.json`, written by a data-only
+  import outside the repository); a book without one stays `unchecked`, its ambiguous matches are settled with `resolve`.
 - Selector fixtures for DAS · Core (`fixtures/selectors/`): twelve 2024 Player's Handbook spells as the official module
   and DDB Importer bring them, with the id each role selector must resolve to on each. Ids and data only, no text.
   They follow the maintainer's full grammar: words for ability, damage type and attack, rank last, `/effect` for the
