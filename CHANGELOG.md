@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Pipeline (Ruling R52): a book with no Foundry package (Xanathar's) can have engineered rules, written for its DDB Importer
+  items and played with the item lent from DDB Importer's world compendium; data fixes and monster features stay out.
 - Pipeline: `npm run pipeline -- uncover <BOOK>` lists in `rule.uncovered`, with one fixed reason, an origin that was
   matched after a rule was written (a dump added later); the rule's gates, review and play are stale at once, as for any
   edit. DDB Importer's class compendium is now read: 154 of Xanathar's 228 features have a D&D Beyond item.

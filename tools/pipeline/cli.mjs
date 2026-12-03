@@ -46,7 +46,7 @@ import { cachedText, forbiddenKeyIn } from "./intake.mjs";
 import { reachesOf, structureOf } from "./structure.mjs";
 import {
   generatesScenario, handWrittenProblems, isHandWrittenModule, packIndex, planOf, scenarioFiles, scenarioIdOf, scenarioOf,
-  SCENARIO_STATES, stampedHandWritten
+  SCENARIO_STATES, stampedHandWritten, ddbWorldPackIndex
 } from "./scenarios.mjs";
 import { engineeredFileProblem, ingestEngineered } from "./engineered.mjs";
 import { parseRunnerLog, playedFrom } from "./played.mjs";
@@ -1816,7 +1816,7 @@ function scenariosCommand(args) {
   const records = loadRegistry(REGISTRY).flatMap((b) => b.records).filter((r) => r.book === book);
   const dir = join(PLAY, book.toLowerCase());
   const present = existsSync(dir) ? readdirSync(dir).filter((f) => /\.(json|mjs)$/.test(f)) : [];
-  const hand = handWrittenFiles(dir, present, records);
+  const hand = handWrittenFiles(dir, present, records, dumpsDir);
   if (modes[0] === "--stamp-handwritten") return stampHandWritten(book, dir, hand);
   // The compendium of an official item: the pack (a dump file of items, not actors) that holds its docId.
   const { packages } = JSON.parse(readFileSync(join(ROOT, "docs", "foundry-modules.json"), "utf8"));
@@ -1871,13 +1871,20 @@ function scenariosCommand(args) {
 
 // Ruling R43: the hand-written scenarios of a play folder: each slug whose `.mjs` starts with HANDWRITTEN_MARK or whose
 // `.json` says `handWritten: true`, as `{ slug, files, json, record, problems }` (handWrittenProblems, with the entry's text
-// when RULEPACK_TEXT has it, for `covers`).
-function handWrittenFiles(dir, present, records) {
+// when RULEPACK_TEXT has it, for `covers`; Ruling R52: the world packs of the DDB Importer dumps, read only when a hand-written
+// scenario's rule is engineered against its DDB Importer item).
+function handWrittenFiles(dir, present, records, dumpsDir) {
   const read = (f) => (present.includes(f) ? readFileSync(join(dir, f), "utf8") : null);
   const parse = (text) => { try { return JSON.parse(text); } catch { return undefined; } };
   const slugs = [...new Set(present.map((f) => f.replace(/\.(json|mjs)$/, "")))].sort();
   const byKey = new Map(records.map((r) => [r.key, r]));
   const textOf = process.env.RULEPACK_TEXT ? cachedText(process.env.RULEPACK_TEXT) : () => null;
+  let ddbPacks;
+  const ddbPackOf = (docId) => {
+    ddbPacks ??= ddbWorldPackIndex(dumpsFor(dumpsDir, "ddb-importer").filter((f) => !isActorFile(f))
+      .map((f) => [f, readDump(join(dumpsDir, f))]));
+    return ddbPacks(docId);
+  };
   const out = [];
   for (const slug of slugs) {
     const module = read(`${slug}.mjs`);
@@ -1890,11 +1897,12 @@ function handWrittenFiles(dir, present, records) {
       continue;
     }
     const record = byKey.get(json?.key) ?? null;
-    const problems = handWrittenProblems(json, { record, module, text: record ? textOf(record) ?? undefined : undefined });
+    const problems = handWrittenProblems(json, { record, module, text: record ? textOf(record) ?? undefined : undefined,
+      ddbPackOf });
     if (record && json.scenario === scenarioIdOf(record) && `${slug}` !== scenarioIdOf(record).split("/")[1]) {
       problems.push(`the files must be named ${scenarioIdOf(record).split("/")[1]}.json and .mjs`);
     }
-    out.push({ slug, files, json, record, problems });
+    out.push({ slug, files, json, record, problems, ddbPackOf });
   }
   return out;
 }
@@ -1914,7 +1922,7 @@ function stampHandWritten(book, dir, hand) {
         stamped.push(`${book.toLowerCase()}/${h.slug}.json`);
       }
       const after = handWrittenProblems(JSON.parse(text), { record: h.record, module: h.files.includes(`${h.slug}.mjs`)
-        ? readFileSync(join(dir, `${h.slug}.mjs`), "utf8") : null });
+        ? readFileSync(join(dir, `${h.slug}.mjs`), "utf8") : null, ddbPackOf: h.ddbPackOf });
       problems.push(...after.map((problem) => ({ file: `${book.toLowerCase()}/${h.slug}`, problem })));
     } else problems.push(...h.problems.map((problem) => ({ file: `${book.toLowerCase()}/${h.slug}`, problem })));
   }

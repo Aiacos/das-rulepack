@@ -2410,7 +2410,8 @@ date. `evidence.person` is untouched: it stays the owners'. On an engineered rul
   12, each named by the entry, none an id of the record's own items, each a document of the dumps when they are read:
   `ids: other item <id> is in no dump`); typed data fixes (`FIX_PATHS`, `FIX_TYPES`, no `create`, official only, never a
   monster feature); the 8-word quotation limit on every prose field; unique identifiers; the official origin only (every
-  other matched origin goes in `uncovered`, "engineered against the official item only (Ruling R43)");
+  other matched origin goes in `uncovered`, "engineered against the official item only (Ruling R43)"; for a book with no
+  Foundry package, the DDB Importer item instead: Ruling R52 below);
 - **prose**: `adds` (as any rule) and what the rule leaves to the table, either `leaves` in its closed shape (Ruling R25) or,
   since an engineered rule's remainder often has no closed word, `engineered.leavesNote`: one own-words line of printable
   ASCII of at most 200 characters, read by the quotation check; not both. Each `otherItems[].why` is such a line too.
@@ -2432,7 +2433,8 @@ is private (it is not committed), exactly:
 (one line of at most 200 characters, no 8-word quotation) and not stored. The whole file is refused (exit 2) when it has
 another field, `by` is not an engineer's handle or is an owner's (case aside), or it holds a key named `__proto__`,
 `constructor` or `prototype`. A result is written only on a record that is `entry`, has no rule, is not legacy and waits in
-neither `queue.json` nor `review-queue.json`, has its text in the cache and a matched official item; the rule is `{
+neither `queue.json` nor `review-queue.json`, has its text in the cache and a matched official item (or, Ruling R52, the
+DDB Importer item of a book with no package); the rule is `{
 handledIn: "table", adds, entry, origins: ["official"], uncovered?, leaves?, engineered }`, completed as a draft is
 (`draft.mjs` `ruledRecord`: aliases, origin label, a monster feature's identifier and source). A result that fails any gate
 (the gates' own functions on the record as it would be written, the `unique` clashes included: an engineered rule has no
@@ -2535,6 +2537,58 @@ with `tst-spell-frost-glimmer.json` `{ "scenario": "tst/tst-spell-frost-glimmer"
 **Cost if wrong** (Ruling R43): the proof is one play of one situation, written by the same engineer who wrote the rule. It
 shows the rule does what the engineer meant, not that the engineer read the book right: nothing independent reads the text
 against the entry. That is why `docs/RULES.md` flags every engineered rule for the owner's eye.
+
+### Engineered against the DDB Importer item (Ruling R52)
+
+A book that no Foundry package carries (`docs/foundry-modules.json` maps no package to it, e.g. XGE) has no official item,
+so Ruling R43 alone could never engineer one of its records. Its items exist in a world as DDB Importer items: dump
+`ddb.<pack>.json`, origin `ddb-importer`, world compendium `world.<pack>`. Under Ruling R52 an engineered rule may be
+written for that item instead, on these conditions (`engineered.mjs` `ingestEngineered`, checked again by the gates):
+
+- the record has **no matched official item** (one that has keeps Ruling R43 exactly), its book has **no package**
+  (`gates.mjs` `packagedBooksOf`: the schema gate fails the rule if the book is later given one), it is **not a monster
+  feature**, and it has a matched `ddb-importer` item;
+- the rule is `{ handledIn: "table", adds, entry, origins: ["ddb-importer"], uncovered: [every other matched origin,
+  because "engineered against the DDB Importer item only (Ruling R52)"], leaves?, engineered: { by, at, otherItems?,
+  leavesNote? } }`; an engineered rule names `["official"]` or `["ddb-importer"]`, never anything else;
+- every other limit of Ruling R43 holds: the schema, the engine's `validateEntry`, the ids gate (now on the DDB Importer
+  item: every id is one of its activities or effects, or an `otherItems` id), the quotation limit, unique identifiers, no
+  `evidence.drafted`. **Data fixes are refused** (`dataFixes: never on a Ruling R52 rule`): they repair official data only.
+
+The results file is the same as for Ruling R43 (`npm run ingest -- <results-file> --engineered`); the ingest chooses the
+origin. States and emission are those of Ruling R43: gated, held `not-played` until a play of its hand-written scenario
+about the current fingerprint is recorded, then emitted as `played`.
+
+**Its hand-written scenario** follows the contract above, with one more check: the module lends the DDB Importer item
+from the world compendium, by the uuid `Compendium.world.<pack>.Item.<docId>`, where `<pack>` is the dump file's name less
+`ddb.` and `.json` (dump `ddb.ddb-base-world-ddb-spells.json` is the compendium `world.ddb-base-world-ddb-spells`) and
+`<docId>` the matched `ddb-importer` item's docId. `npm run scenarios -- <BOOK> --check` (and `--stamp-handwritten`) fails
+the module when no string of it is that uuid (the pack read from `RULEPACK_DUMPS`; `scenarios.mjs` `worldUuidProblems`), or
+when a `Compendium.world.` string is not of that form. The world must hold the compendium (DDB Importer fills it); the
+runner reads the item from any compendium by its uuid. The JSON is unchanged. An invented example (`tsn`, a book with no
+package; the key, ids and words are made up), for a spell with one save activity:
+
+```js
+// hand-written (Ruling R43)
+import { handWritten } from "../lib/handwritten.mjs";
+const json = (await import("./tsn-spell-wizzle-spark.json", { with: { type: "json" } })).default;
+const ITEM = "Compendium.world.ddb-base-world-ddb-spells.Item.Dd11Dd22Dd33Dd44";
+// covers: one quux fails the save against the spark and carries its effect.
+export default handWritten(json, async (h) => {
+  const caster = await h.caster();
+  const target = await h.target("mmBanditCaptain0");
+  if (!target) return;
+  const itemId = await h.give(caster, ITEM, { spell: true });
+  const use = { caster, itemId, activityId: "Ad11Bd22Cd33Dd44", targets: [target] };
+  if (!(await h.useUntil("failedSave", use, target))) return;   // fewer checks than declared: the stamp is withheld
+  h.expect((await h.effectsFrom(target, itemId)).length === 1, "the spark's effect is on the target");
+});
+```
+
+with `tsn-spell-wizzle-spark.json` `{ "scenario": "tsn/tsn-spell-wizzle-spark", "key": "tsn:spell:wizzle-spark", "rule":
+"<64 hex>", "handWritten": true, "checks": 1, "covers": "one quux fails the save and carries the spark's effect" }`; the
+first line stays `// hand-written (Ruling R43)`, and `rule` is set by `--stamp-handwritten` once the module is read
+against the rule.
 
 ## 🏛️ Legacy rules
 

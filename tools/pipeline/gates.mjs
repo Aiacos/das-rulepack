@@ -20,8 +20,8 @@ import {
   ACTOR_ITEM_REFUSED, boundBySource, identifierProblems, isActorItemKey, reaches, SHARED_EMBEDDED, unaccountedOrigins
 } from "./identifiers.mjs";
 import {
-  capabilityProblems, checkDraftKeys, conditionProblemsOf, engineeredKeyProblems, isStructural, KEY_UNKNOWN_TO_ENGINE,
-  singleSlotKeys, unknownEntryKeys, unknownToEngine, wardProblemsOf, zoneProblemsOf
+  capabilityProblems, checkDraftKeys, conditionProblemsOf, engineeredKeyProblems, isEngineeredDdb, isStructural,
+  KEY_UNKNOWN_TO_ENGINE, singleSlotKeys, unknownEntryKeys, unknownToEngine, wardProblemsOf, zoneProblemsOf
 } from "./draft-keys.mjs";
 import { assertProblems } from "./assert.mjs";
 import { leavesProblems } from "./leaves.mjs";
@@ -124,11 +124,32 @@ function draftProblems(record, context) {
   if (isEngineered(record.rule)) {
     const by = record.rule.engineered.by;
     const owner = typeof by === "string" && (ownersOf(context) ?? []).some((o) => String(o).toLowerCase() === by.toLowerCase());
+    const packaged = isEngineeredDdb(originsOf(record.rule)) && packagedBooksOf(context).has(String(record.book).toUpperCase());
     return [...(owner ? ["rule.engineered.by: an owner's handle: an owner signs evidence.person, never an engineered rule"] : []),
+      ...(packaged ? [`origins: ${record.book} has a Foundry package: an engineered rule is written for its official item`
+        + " (Ruling R43); Ruling R52 is for a book with none"] : []),
       ...engineeredKeyProblems(entry, { origins: originsOf(record.rule), kind: record.kind })];
   }
   return checkDraftKeys(entry, { origins: originsOf(record.rule), kind: record.kind });
 }
+
+/**
+ * Ruling R52: the books (upper-case codes) that docs/foundry-modules.json maps a Foundry package to: `context.packagedBooks`
+ * (a Set) when given, else read from the repository (`context.root`, default this checkout) once.
+ */
+export function packagedBooksOf(context) {
+  if (context?.packagedBooks instanceof Set) return context.packagedBooks;
+  const root = context?.root ?? REPO;
+  if (!PACKAGED.has(root)) {
+    const { packages } = JSON.parse(readFileSync(join(root, "docs", "foundry-modules.json"), "utf8"));
+    PACKAGED.set(root, packagedBooks(packages));
+  }
+  return PACKAGED.get(root);
+}
+/** The upper-case book codes of `packages` ([{ id, book }], docs/foundry-modules.json) that name a book. */
+export const packagedBooks = (packages) => new Set((Array.isArray(packages) ? packages : [])
+  .map((p) => p?.book).filter((b) => typeof b === "string" && b).map((b) => b.toUpperCase()));
+const PACKAGED = new Map();
 
 // Ruling R35: an `<actor id>.<item id>` source of a ruled record, against the engine in use (loadCore `actorItemSources`, asked
 // of its own validateSources): an older engine refuses the key, and the rule could not bind its creature's feature.

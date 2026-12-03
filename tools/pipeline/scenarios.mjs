@@ -24,6 +24,7 @@ import { REACTION_MOMENTS } from "./reactions.mjs";
 import { isEngineered, isScenarioId } from "./schema.mjs";
 import { isPlainLine } from "./assert.mjs";
 import { quotationCheck, RULE_QUOTE_WORDS } from "./gates.mjs";
+import { isEngineeredDdb } from "./draft-keys.mjs";
 
 // The denials play/lib/steps.mjs observes (an engine stat, or the caster's freed turn). Ruling R34: `healing` and `tempHp`
 // have no interpreter (the runner deals no damage and heals nobody after the use): `expect.denies.<word>`, manual.
@@ -337,9 +338,11 @@ export const isHandWrittenModule = (text) => typeof text === "string" && text.sp
  * scenario id; `checks` an integer from 1 to HANDWRITTEN_CHECKS_MAX; `covers` one own-words line of at most COVERS_MAX
  * characters that does not quote the entry's `text` (when given); its `record` (the registry's record of `key`) engineered,
  * its scenario id the record's, `rule` the fingerprint of the record's rule as it is; its `module` (the text of the sibling
- * .mjs, when looked for: undefined skips it, null is a missing file) marked with HANDWRITTEN_MARK.
+ * .mjs, when looked for: undefined skips it, null is a missing file) marked with HANDWRITTEN_MARK. Ruling R52: the module of a
+ * rule engineered against its DDB Importer item names that item by its world compendium uuid (worldUuidProblems, with
+ * `ddbPackOf`: docId → the world pack, ddbWorldPackIndex).
  */
-export function handWrittenProblems(json, { record, module, text } = {}) {
+export function handWrittenProblems(json, { record, module, text, ddbPackOf } = {}) {
   if (!isObject(json)) return ["the JSON must be an object"];
   const out = [];
   const extra = Object.keys(json).filter((k) => !HANDWRITTEN_FIELDS.includes(k));
@@ -369,6 +372,44 @@ export function handWrittenProblems(json, { record, module, text } = {}) {
   }
   if (module === null) out.push(`no hand-written module beside the JSON (its first line ${HANDWRITTEN_MARK})`);
   else if (module !== undefined && !isHandWrittenModule(module)) out.push(`module: its first line must be ${HANDWRITTEN_MARK}`);
+  if (isObject(record) && record.key === json.key && isEngineered(record.rule) && isEngineeredDdb(record.rule.origins)
+    && typeof module === "string") out.push(...worldUuidProblems(record, module, ddbPackOf));
+  return out;
+}
+
+// Ruling R52: an engineered rule written for the DDB Importer item is played with that item, lent from the world compendium
+// DDB Importer fills: dump `ddb.<pack>.json` is the compendium `world.<pack>`, the item's uuid
+// `Compendium.world.<pack>.Item.<docId>`.
+export const WORLD_ITEM_UUID = /^Compendium\.world\.([A-Za-z0-9_-]+)\.Item\.([A-Za-z0-9]{16})$/;
+const WORLD_UUID_IN = /Compendium\.world\.[^\s"'`)\]}]*/g;
+/** The world compendium uuid of a DDB Importer item of the world pack `pack`. */
+export const worldItemUuid = (pack, docId) => `Compendium.world.${pack}.Item.${docId}`;
+/** `(docId) => "<pack>" | null`: the world pack of a DDB Importer item, from the `ddb.<pack>.json` dump files (packIndex). */
+export function ddbWorldPackIndex(fileDocs) {
+  const index = packIndex(fileDocs.filter(([file]) => file.startsWith("ddb.")));
+  return (docId) => index(docId)?.slice("ddb.".length) ?? null;
+}
+
+/**
+ * Ruling R52: what is wrong with how a hand-written module names the DDB Importer item of its rule, or []: every world
+ * compendium uuid it holds has the form `Compendium.world.<pack>.Item.<16-character id>`, and one of them is the matched DDB
+ * Importer item's (its docId; its pack too when `ddbPackOf` knows it).
+ */
+export function worldUuidProblems(record, module, ddbPackOf) {
+  const item = (record.items ?? []).find((i) => i?.origin === "ddb-importer" && i.match === "matched");
+  if (!item) return ["Ruling R52: the record has no matched DDB Importer item to lend"];
+  const named = [...new Set(String(module).match(WORLD_UUID_IN) ?? [])];
+  const out = named.filter((u) => !WORLD_ITEM_UUID.test(u))
+    .map((u) => `module: ${u.slice(0, 120)} is not Compendium.world.<pack>.Item.<16-character id>`);
+  const pack = typeof ddbPackOf === "function" ? ddbPackOf(item.docId) : null;
+  const fits = named.some((u) => {
+    const m = WORLD_ITEM_UUID.exec(u);
+    return m && m[2] === item.docId && (!pack || m[1] === pack);
+  });
+  if (!fits) {
+    out.push(`module: a Ruling R52 rule lends its DDB Importer item from the world compendium: name `
+      + `${worldItemUuid(pack ?? "<pack>", item.docId)}`);
+  }
   return out;
 }
 
