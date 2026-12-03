@@ -52,10 +52,13 @@ export default handWritten(json, async (h) => {
   h.expect(!!regionId, "check 2: the cast lays the whirlwind's zone");
   if (!regionId) return;
 
-  // No resolution to settle: the zone is movable once the engine has written its lasting state on the region.
+  // No resolution to settle: the zone is movable once the engine has written its lasting state on the region. The engine
+  // publishes this query under its interface API (dnd5e-combat.mjs: `api.ui = uiApi`; ui/api.mjs `movableZone`), not at the
+  // root of the module's api.
   const MOVABLE = `const a = ${h.actorOf(caster)}?.items.get(${JSON.stringify(itemId)})
     ?.system.activities.get(${JSON.stringify(CAST)});
-    return a ? game.modules.get("dnd5e-combat").api.movableZone(a) : null;`;
+    const ask = game.modules.get("dnd5e-combat")?.api?.ui?.movableZone;
+    return (a && typeof ask === "function") ? ask(a) : null;`;
   let movable = null;
   await h.until(async () => (movable = await h.script(MOVABLE)) === true, 16);
   h.log(`movable zone: ${movable}`);

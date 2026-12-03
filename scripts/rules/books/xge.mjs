@@ -522,6 +522,27 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "bones-of-the-earth",
+    "name": "Bones of the Earth",
+    "page": 150,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "A creature that succeeds on the Dexterity save against a pillar is not lifted and takes no damage at all, where the imported item would still halve the crushing damage.",
+    "entry": {
+      "saveDamage": {
+        "saveBonOfTheEarI": "none"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "chaos-bolt",
     "name": "Chaos Bolt",
     "page": 151,
@@ -789,6 +810,84 @@ export const RULES = book(BOOK, [
     "partial": {
       "out-of-combat": 2
     }
+  },
+
+  {
+    "identifier": "illusory-dragon",
+    "name": "Illusory Dragon",
+    "page": 157,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The summoned illusion takes no turn of its own and moves only on its caster's turn, at most 60 feet per turn.",
+    "entry": {
+      "summon": {
+        "initiative": "none",
+        "pilot": {
+          "cost": "free",
+          "distance": 60,
+          "units": "ft"
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "immolation",
+    "name": "Immolation",
+    "page": 158,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "A failed save leaves a one-minute burning mark on the target that glows 30/60 ft; at each of its turn ends it saves again, 4d6 fire on a failure, the mark gone on a success.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "mark",
+              "mark": "immolation-burning",
+              "label": "EnFeu.PrendFeu",
+              "seconds": 60
+            }
+          ]
+        },
+        {
+          "on": "endOfTurn",
+          "via": "effect",
+          "do": [
+            {
+              "type": "resave"
+            },
+            {
+              "type": "damage",
+              "to": "bearer",
+              "formula": "4d6",
+              "damageType": "fire"
+            }
+          ]
+        }
+      ],
+      "light": {
+        "on": "effect",
+        "bright": 30,
+        "dim": 60,
+        "units": "ft"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
   },
 
   {
@@ -1111,6 +1210,88 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "mental-prison",
+    "name": "Mental Prison",
+    "page": 161,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The cast deals 5d10 psychic in full whatever the save, restrains the target when it fails, and drops the caster's concentration when it succeeds.",
+    "entry": {
+      "noDamage": [
+        "saveMentalPrison"
+      ],
+      "triggers": [
+        {
+          "on": [
+            "failedSave",
+            "savedSave"
+          ],
+          "do": [
+            {
+              "type": "damage",
+              "formula": "5d10",
+              "damageType": "psychic"
+            }
+          ]
+        },
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "status",
+              "status": "restrained"
+            }
+          ]
+        }
+      ],
+      "endsWhen": {
+        "unaffected": "failedSave"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "negative-energy-flood",
+    "name": "Negative Energy Flood",
+    "page": 163,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Routes the spell by creature type: the necrotic save activity spares undead, and the temporary hit point activity spares anyone who is not undead.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "any": [
+            {
+              "activity.id": "saveNegaEnerFloo",
+              "target.creatureType": "undead"
+            },
+            {
+              "activity.id": "addUndeadTarget1",
+              "not": {
+                "target.creatureType": "undead"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "shadow-of-moil",
     "name": "Shadow of Moil",
     "page": 164,
@@ -1384,6 +1565,64 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "tensers-transformation",
+    "name": "Tenser's Transformation",
+    "page": 168,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Casting leaves a concentration-bound marker on the caster; while it lasts, simple and martial weapon attacks roll with advantage and weapon hits add 2d12 force.",
+    "entry": {
+      "trace": {
+        "activity": "utilityTenseTran",
+        "show": true
+      },
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "if": {
+            "source.hasEffect": "tensers-transformation",
+            "activity.weaponKind": [
+              "simpleM",
+              "simpleR",
+              "martialM",
+              "martialR"
+            ]
+          },
+          "do": [
+            {
+              "type": "advantage"
+            }
+          ]
+        },
+        {
+          "on": "preDamageRoll",
+          "via": "effect",
+          "if": {
+            "source.hasEffect": "tensers-transformation",
+            "activity.isAttack": true,
+            "activity.isWeapon": true
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "2d12",
+              "damageType": "force"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "wall-of-sand",
     "name": "Wall of Sand",
     "page": 170,
@@ -1419,6 +1658,110 @@ export const RULES = book(BOOK, [
     "adds": "The zone laid by either the straight wall or the ring becomes magical difficult terrain.",
     "entry": {
       "difficultTerrain": {}
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "warding-wind",
+    "name": "Warding Wind",
+    "page": 170,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "While the caster concentrates on it, ranged weapon attacks the caster makes at, or suffers from, a creature beyond 10 feet roll with disadvantage.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "if": {
+            "activity.isAttack": true,
+            "activity.isWeapon": true,
+            "activity.isMelee": false,
+            "source.hasEffect": "warding-wind",
+            "not": {
+              "target.within": {
+                "distance": 10,
+                "units": "ft"
+              }
+            }
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            }
+          ]
+        },
+        {
+          "on": "preAttackRoll",
+          "defends": true,
+          "if": {
+            "activity.isAttack": true,
+            "activity.isWeapon": true,
+            "activity.isMelee": false,
+            "target.hasEffect": "warding-wind",
+            "not": {
+              "target.within": {
+                "distance": 10,
+                "units": "ft"
+              }
+            }
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "whirlwind",
+    "name": "Whirlwind",
+    "page": 171,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The cast lays a 10 ft radius zone; walking in or being swept over replays the Ongoing Save; recasting moves it 30 ft; only Large or smaller foes get held.",
+    "entry": {
+      "selfZone": {
+        "saveWhirlwindIII": {
+          "type": "circle",
+          "size": 10,
+          "units": "ft"
+        }
+      },
+      "triggers": [
+        {
+          "on": "enter",
+          "do": [
+            {
+              "type": "replay",
+              "activity": "ddbWhirlwZoneSa1"
+            }
+          ]
+        }
+      ],
+      "movable": {
+        "distance": 30,
+        "units": "ft"
+      },
+      "effectsIf": {
+        "target.sizeAtMost": "lg"
+      }
     },
     "uncovered": [
       {

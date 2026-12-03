@@ -6,7 +6,8 @@ const ITEM = "Compendium.world.ddb-base-world-ddb-spells.Item.ddbImmolation14I";
 const CAST = "saveImmolationII";
 const FOE = "mmBanditCaptain0";
 const HP = 100;
-// covers: a foe that fails the cast save is left burning (an effect of the spell that sheds light); at the end of its turn
+const MARK = "immolation-burning";
+// covers: a foe that fails the cast save is left burning (the rule's mark, which sheds light); at the end of its turn
 // it saves again, takes 4d6 fire on a failure and keeps burning, and the burning ends on a success. The foe's Dexterity
 // saves are forced (a large malus, then a large bonus), so nothing rests on the dice. The item's own data has no effect:
 // without the rule nothing stays on the foe and nothing happens at its turn's end.
@@ -34,16 +35,22 @@ export default handWritten(json, async (h) => {
   const cast = await h.useUntil("failedSave", { caster, itemId, activityId: CAST, targets: [foe] }, foe);
   if (!cast) return;
   const since = cast.used.usageMessageId;
-  const burning = async () => (await h.effectsFrom(foe, itemId)).filter((e) => !e.disabled);
+  // The burning is the engine's mark (flags["dnd5e-combat"].mark, set by applyMarkToToken), read on the live actor. The
+  // top-level `origin` of an effect placed on a target does not name the caster's item on dnd5e 6.1, so `h.effectsFrom`
+  // (which filters on it) finds nothing even when the mark is there: that is why the first play counted zero.
+  const MARKS = `const a = ${actor};
+    return (a?.effects?.contents ?? []).filter((e) => !e.disabled && e.getFlag("dnd5e-combat", "mark") === ${JSON.stringify(MARK)})
+      .map((e) => ({ id: e.id, name: e.name, origin: e.origin ?? null, activity: e.system?.origin?.activity ?? null }));`;
+  const burning = async () => (await h.script(MARKS)) ?? [];
   await h.until(async () => (await burning()).length > 0, 12);
   const placed = await burning();
-  h.log(`cast: ${cast.outcome(foe)}, effects of the spell on the foe: ${JSON.stringify(placed.map((e) => e.name))}`);
+  h.log(`cast: ${cast.outcome(foe)}, hit points ${await h.hp(foe)}, burning marks on the foe: ${JSON.stringify(placed)}`);
   h.expect(placed.length === 1, "check 1: a failed save at the cast leaves one burning effect of the spell on the foe");
   if (!placed.length) return;
 
   // 2. The burning effect makes the foe shed light (bright, and dim twice as far).
   const LIT = `const a = ${actor};
-    const own = (a?.effects?.contents ?? []).filter((e) => String(e.origin ?? "").includes(${JSON.stringify(`Item.${itemId}`)}));
+    const own = (a?.effects?.contents ?? []).filter((e) => e.getFlag("dnd5e-combat", "mark") === ${JSON.stringify(MARK)});
     const changes = own.flatMap((e) => (e.system?.changes ?? e.changes ?? []));
     const of = (k) => changes.filter((c) => c.key === k).map((c) => Number(c.value));
     return { effects: own.length, bright: of("token.light.bright"), dim: of("token.light.dim") };`;

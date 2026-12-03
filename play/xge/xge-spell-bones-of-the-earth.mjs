@@ -17,6 +17,10 @@ export default handWritten(json, async (h) => {
   await h.setHp(foe, 100);
   await h.pause(1000);
 
+  // The lent item's dnd5e identifier, read on the game master's page: the engine names an effect's source item by it.
+  const identifier = await h.script(`const i = ${h.actorOf(caster)}?.items.get(${JSON.stringify(itemId)});
+    return i?.identifier ?? i?.system?.identifier ?? null;`);
+
   // Every region a pillar leaves on the scene is removed after the run (the scene's regions before the first use are kept).
   const REGIONS = "return canvas.scene.regions.map((r) => r.id);";
   const before = new Set((await h.script(REGIONS)) ?? []);
@@ -33,6 +37,17 @@ export default handWritten(json, async (h) => {
     area: { shape: "rectangle", ...(await ctx.box(foe)) } };
   const hpOf = async () => { const v = await h.hp(foe); return typeof v === "number" ? v : Number(v?.value); };
 
+  // The foe's restraining effects that come from the lent item. dnd5e 6.1 records an applied effect's source under
+  // `system.origin` (item, activity), so the engine's own reading of each effect's source item is asked, not the bare
+  // `origin` field (empty on effects dnd5e places on a target, which is why the first play counted none).
+  const restrainedByItem = async () => {
+    const all = (await ctx.engine("effectOrigins", { tokenId: foe.id })) ?? [];
+    const mark = `Item.${itemId}`;
+    return all.filter((e) => !e.disabled && (e.statuses ?? []).includes("restrained")
+      && ((identifier && e.identifier === identifier)
+        || [e.origin, e.systemOrigin?.item, e.systemOrigin?.activity].some((u) => String(u ?? "").includes(mark))));
+  };
+
   // 1. A success: the rule gives no damage (the item alone would deal half of 6d6, at least 3).
   const saved = await h.useUntil("savedSave", use, foe);
   if (!saved) return;
@@ -46,11 +61,11 @@ export default handWritten(json, async (h) => {
   const failed = await h.useUntil("failedSave", use, foe);
   if (!failed) return;
   await h.until(async () => (await hpOf()) < 100, 10);
-  await h.until(async () => h.hasStatus(foe, "restrained"), 10);
+  await h.until(async () => (await restrainedByItem()).length > 0, 10);
   const failedHp = await hpOf();
-  const restrained = await h.hasStatus(foe, "restrained");
-  const fromItem = (await h.effectsFrom(foe, itemId)).length;
-  h.log(`failed: hit points ${failedHp}, restrained ${restrained}, effects from the item ${fromItem}`);
-  h.expect(failedHp < 100 && restrained && fromItem >= 1,
+  const fromItem = await restrainedByItem();
+  h.log(`failed: hit points ${failedHp}, identifier ${identifier}, restraining effects of the item `
+    + JSON.stringify(fromItem.map((e) => ({ id: e.id, identifier: e.identifier }))));
+  h.expect(failedHp < 100 && fromItem.length >= 1,
     "check 2: a foe that fails is hurt and restrained by the item's effect");
 });

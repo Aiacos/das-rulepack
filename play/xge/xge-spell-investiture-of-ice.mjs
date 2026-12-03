@@ -5,10 +5,11 @@ const json = (await import("./xge-spell-investiture-of-ice.json", { with: { type
 const ITEM = "Compendium.world.ddb-base-world-ddb-spells.Item.ddbInvesOfIce14I";
 const CAST = "ddbInvestIceCast";
 const CONE = "ddbInvestIceCone";
+const ENCH = "ddbInvestIceEnch";
 const SLOW = "WKqg3E2XlS5cOF63";
 const FOE = "mmBanditCaptain0";
 
-// covers: once the spell is cast (its enchantment switched on), the cold cone can be used; a foe that fails the cone's save
+// covers: once the spell is cast and its enchantment of itself laid (profile ENCH switched on), the cold cone can be used; a foe that fails the cone's save
 // carries the slow through its own turn, and loses it when the caster's turn returns.
 export default handWritten(json, async (h) => {
   const { ctx } = h;
@@ -47,6 +48,14 @@ export default handWritten(json, async (h) => {
   if (cast.regionId) {
     ctx.restore(() => ctx.call("delete-scene-object", { type: "Region", objectId: cast.regionId }).catch(() => {}));
   }
+
+  // The connector's use turns dnd5e's follow-up actions off (`subsequentActions`), so the spell's enchantment of itself is never
+  // laid by the cast alone: it is laid here as dnd5e would lay it (the engine's "enchant" probe, as repasse-o9h does for the
+  // Scroll of Protection). The engine switches the profile on in place on the spell and creates its riders (the cone).
+  const ench = await ctx.engine("enchant", { tokenId: caster.id, itemId, activityId: CAST, targetItemId: itemId, profile: ENCH })
+    .catch((err) => ({ error: err.message }));
+  h.log(`self enchantment: ${JSON.stringify(ench)}`);
+  await h.pause(1500);
 
   // The cone becomes usable once the enchantment is on: the visible one is used (its own id first).
   let cones = [];

@@ -35,8 +35,12 @@ export default handWritten(json, async (h) => {
   await ctx.call("move-token", { tokenId: foe.id, x: at.x + grid, y: at.y, elevation: at.elevation ?? 0 });
   await h.pause(1000);
 
-  // The spell, cast with no weapon in hand yet.
-  await h.use({ caster, itemId, activityId: CAST, targets: [] });
+  // The spell, cast with no weapon in hand yet. Its activity is a utility that rolls nothing and writes no resolution, so the
+  // use is NOT settled (h.use would wait 30 s for a resolution that never comes): the marker is awaited instead.
+  const cast = await ctx.use({ tokenId: caster.id, itemId, activityId: CAST, targetTokenIds: [], consume: false });
+  if (cast?.used === false || !cast?.usageMessageId) {
+    throw new Error(`the use of activity ${CAST} was refused (${cast?.reason ?? cast?.error ?? "no usage message"})`);
+  }
   await h.until(async () => (await traces()).length > 0, 12);
   const marks = await traces();
   h.log(`after the cast: ${marks.length} marker effect(s) on the caster`);

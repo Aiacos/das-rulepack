@@ -52,10 +52,18 @@ export default handWritten(json, async (h) => {
   if (!lent) { h.expect(false, "the ranged weapon could not be handed to the caster"); return; }
   ctx.restore(() => h.script(DROP(caster.id, lent)).catch(() => null));
 
-  // The wind is raised: the use is settled, and whatever zone the item's own data lays is removed after the run.
-  const cast = await h.use({ caster, itemId, activityId: CAST, targets: [] });
-  if (cast.used?.regionId) {
-    ctx.restore(() => ctx.call("delete-scene-object", { type: "Region", objectId: cast.used.regionId }).catch(() => {}));
+  // The wind is raised. Its Cast activity is a utility that rolls nothing: its resolution never reaches a terminal step, so the
+  // use is not waited on (ctx.settle would time out, as it did). As the held zone scenarios do, the 10-foot emanation is laid
+  // by the connector around the caster (half a square plus two), the dnd5e template off, and the region removed afterwards.
+  const box = await ctx.box(caster);
+  const used = await ctx.use({ tokenId: caster.id, itemId, activityId: CAST, targetTokenIds: [], consume: false,
+    usageConfig: { create: { measuredTemplate: false } },
+    area: { shape: "circle", x: box.x + box.width / 2, y: box.y + box.height / 2, radius: 2.5 * grid } });
+  if (used?.used === false || !used?.usageMessageId) {
+    throw new Error(`the use of activity ${CAST} was refused (${used?.reason ?? used?.error ?? "no usage message"})`);
+  }
+  if (used.regionId) {
+    ctx.restore(() => ctx.call("delete-scene-object", { type: "Region", objectId: used.regionId }).catch(() => {}));
   }
   const holding = await h.until(async () => (await h.effectsFrom(caster, itemId)).length > 0, 12);
   h.log(`cast: concentration ${holding ? "held" : "missing"}; weapon ${bow.name}; spell "${spellName}"`);
@@ -63,13 +71,21 @@ export default handWritten(json, async (h) => {
 
   const fromWind = (r) => (r?.disadvantage ?? []).some((x) => x === `content.${spellName}`);
   const reasons = (attackerId, targetId, weapon) => ctx.engine("attackReasons", { attackerId, targetId, itemId: weapon });
+  // The foe is moved `squares` squares from the caster, along the first of the four directions it really reaches (a square
+  // held by another creature or behind a wall is refused); false when none is reached.
   const placeFoe = async (squares) => {
-    await ctx.call("move-token", { tokenId: foe.id, x: spot.x + squares * grid, y: spot.y, elevation: spot.elevation ?? 0 });
-    await h.pause(1200);
+    for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+      const to = { x: spot.x + dx * squares * grid, y: spot.y + dy * squares * grid };
+      await ctx.call("move-token", { tokenId: foe.id, ...to, elevation: spot.elevation ?? 0 }).catch(() => null);
+      await h.pause(1200);
+      const at = await ctx.position(foe);
+      if (at.x === to.x && at.y === to.y) return true;
+    }
+    return false;
   };
 
   // Six squares away (30 feet): outside the wind, so every crossbow shot between the two crosses it.
-  await placeFoe(6);
+  if (!(await placeFoe(6))) { h.expect(false, "the foe could not be placed 30 feet from the caster"); return; }
   const inbound = await reasons(foe.id, caster.id, bow.id);
   h.log(`30 ft, shot at the caster: ${JSON.stringify(inbound?.disadvantage ?? null)}`);
   h.expect(fromWind(inbound), "check 1: a crossbow shot from 30 feet into the wind at the caster has the wind's disadvantage");
@@ -78,7 +94,7 @@ export default handWritten(json, async (h) => {
   h.expect(fromWind(outbound), "check 2: the caster's crossbow shot out of the wind at 30 feet has the wind's disadvantage");
 
   // Two squares away (10 feet): the shooter stands inside the wind, nothing crosses it.
-  await placeFoe(2);
+  if (!(await placeFoe(2))) { h.expect(false, "the foe could not be placed 10 feet from the caster"); return; }
   const near = await reasons(foe.id, caster.id, bow.id);
   const nearOut = await reasons(caster.id, foe.id, lent);
   h.log(`10 ft: in ${JSON.stringify(near?.disadvantage ?? null)}, out ${JSON.stringify(nearOut?.disadvantage ?? null)}`);
@@ -86,7 +102,7 @@ export default handWritten(json, async (h) => {
     "check 3: inside the wind, 10 feet from the caster, neither shot takes the wind's disadvantage");
 
   // The spell ends: the far shot is plain again.
-  await placeFoe(6);
+  if (!(await placeFoe(6))) { h.expect(false, "the foe could not be placed 30 feet from the caster again"); return; }
   const ended = await h.script(END(caster.id, itemId));
   await h.until(async () => (await h.effectsFrom(caster, itemId)).length === 0, 12);
   const after = await reasons(foe.id, caster.id, bow.id);

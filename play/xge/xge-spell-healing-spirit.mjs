@@ -29,7 +29,8 @@ const BUDGET = (actor, itemId) => `const a = ${actor}; const ab = a.system.attri
   const act = a.items.get(${JSON.stringify(itemId)})?.system.activities.get(${JSON.stringify(CAST)});
   return { ability: ab ?? null, mod, activityMod: act?.getRollData?.()?.mod ?? null, heals: Math.max(2, 1 + mod) };`;
 const ZONE = (regionId) => `const r = canvas.scene.regions.get(${JSON.stringify(regionId)});
-  return r ? { alive: true, fired: Number(r.getFlag("dnd5e-combat", "area")?.fired) || 0 } : { alive: false, fired: null };`;
+  const st = r?.getFlag("dnd5e-combat", "area");
+  return r ? { alive: true, lasting: !!st?.usage, fired: Number(st?.fired) || 0 } : { alive: false, lasting: false, fired: null };`;
 
 // covers: the spirit's square heals an ally that walks in or starts its turn there, skips a foe and an undead, and vanishes
 // once its budget of heals is spent.
@@ -60,15 +61,21 @@ export default handWritten(json, async (h) => {
   const spot = await h.script(FREE(friend.id));
   if (!spot) { h.expect(false, "check 1: no empty square for the spirit"); return; }
   const grid = await ctx.gridSize();
-  const cast = await h.use({ caster, itemId, activityId: CAST, targets: [], consume: false,
+  // The cast activity only lays the square (a utility with nobody under it): the engine opens no resolution for it, so the
+  // use is NOT settled (h.use would wait 30 s for a resolution that never comes) — the zone's own state is read instead.
+  const used = await ctx.use({ tokenId: caster.id, itemId, activityId: CAST, targetTokenIds: [], consume: false,
+    usageConfig: { create: { measuredTemplate: false } },
     area: { shape: "rectangle", x: spot.x, y: spot.y, width: grid, height: grid } });
-  const regionId = cast.used?.regionId ?? null;
+  if (used?.used === false || !used?.usageMessageId) {
+    throw new Error(`the use of activity ${CAST} was refused (${used?.reason ?? used?.error ?? "no usage message"})`);
+  }
+  const regionId = used.regionId ?? null;
   if (regionId) ctx.restore(() => ctx.call("delete-scene-object", { type: "Region", objectId: regionId }).catch(() => {}));
-  const since = cast.used.usageMessageId;
-  await h.pause(1500);
-  const zone0 = regionId ? await h.script(ZONE(regionId)) : null;
+  const since = used.usageMessageId;
+  let zone0 = null;
+  if (regionId) await h.until(async () => (zone0 = await h.script(ZONE(regionId)))?.lasting === true, 12);
   h.log(`cast: region ${regionId ?? "none"}, ${JSON.stringify(zone0)}`);
-  h.expect(!!regionId && zone0?.alive === true, "check 1: the cast leaves the spirit's lasting square");
+  h.expect(!!regionId && zone0?.alive === true && zone0?.lasting === true, "check 1: the cast leaves the spirit's lasting square");
   if (!regionId) return;
 
   // The zone's replays, by creature and moment.

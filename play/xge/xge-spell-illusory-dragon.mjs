@@ -5,6 +5,9 @@ const json = (await import("./xge-spell-illusory-dragon.json", { with: { type: "
 const ITEM = "Compendium.world.ddb-base-world-ddb-spells.Item.ddbIllusoDrago14";
 const SUMMON = "summonIllusDrago";
 const FOE = "mmBanditCaptain0";
+// The creature the play puts on the scene in place of the importer's own illusion: which one does not matter to the rule
+// (the cap comes from the rule's pilot distance, not from the creature's speed). Monster Manual 2025, else SRD 2024.
+const STAND_IN = "mmShadowDragon00";
 const CELLS = 12;   // 60 feet in 5-foot squares (the scene's own unit, whatever it is, gives the same count)
 
 // covers: the summoned dragon, piloted by its caster, may move 12 squares on the caster's turn, none on the foe's turn, and
@@ -34,6 +37,28 @@ export default handWritten(json, async (h) => {
       return true;`);
   });
 
+  // The importer's summon profile names a creature of its own summons compendium; on the test world dnd5e could not place
+  // it (placeSummons: "Cannot read properties of undefined (reading 'unique')"). The lent copy of the spell is pointed at a
+  // stand-in creature the world has, always, so the first placement is the one that works (a failed one logs a console
+  // error the runner counts). What the profile named is logged for the record.
+  const standIn = await h.script(`const id = ${JSON.stringify(STAND_IN)};
+    const pack = ["dnd-monster-manual.actors", "dnd5e.actors24"].find((p) => game.packs.get(p)?.index?.has(id));
+    return pack ? \`Compendium.\${pack}.Actor.\${id}\` : null;`);
+  if (!standIn) { h.expect(false, `no creature ${STAND_IN} on the server: nothing could be checked`); return; }
+  const profile = await h.script(`const item = ${h.actorOf(caster)}?.items.get(${JSON.stringify(itemId)});
+    const a = item?.system.activities.get(${JSON.stringify(SUMMON)});
+    if (!a) return { found: false };
+    const first = a.profiles?.[0] ?? null;
+    const named = first?.uuid ? await fromUuid(first.uuid).catch(() => null) : null;
+    const profiles = item.toObject().system.activities[${JSON.stringify(SUMMON)}].profiles ?? [];
+    if (profiles.length) { profiles[0].uuid = ${JSON.stringify(standIn)}; profiles[0].count = "1"; profiles.splice(1); }
+    else profiles.push({ _id: foundry.utils.randomID(), count: "1", name: "", uuid: ${JSON.stringify(standIn)} });
+    await item.update({ ${JSON.stringify(`system.activities.${SUMMON}.profiles`)}: profiles });
+    return { found: true, mode: a.summon?.mode ?? "", uuid: first?.uuid ?? null, resolved: !!named,
+      named: named ? { type: named.documentName, prototypeToken: !!named.prototypeToken } : null };`);
+  h.log(`summon profile: ${JSON.stringify(profile)}`);
+  if (!profile?.found) { h.expect(false, "the spell's summon activity could not be found"); return; }
+
   // A combat with fixed initiatives (the caster at 20, the foe at 10), on the caster's turn.
   if (!(await h.combat(caster, foe))) return;
   await h.pause(800);
@@ -48,9 +73,10 @@ export default handWritten(json, async (h) => {
   }
 
   // The dragon is placed two squares below the caster (the row to the east holds the arena's own tokens).
-  const s = await ctx.engine("summonAt", { tokenId: caster.id, itemId, activityId: SUMMON, x: p.x, y: p.y + 2 * grid });
+  const s = await ctx.engine("summonAt", { tokenId: caster.id, itemId, activityId: SUMMON, actorUuid: standIn,
+    x: p.x, y: p.y + 2 * grid }).catch((err) => ({ error: err.message }));
   const dragon = s?.tokens?.[0];
-  if (!dragon) { h.expect(false, "the dragon could not be summoned"); return; }
+  if (!dragon) { h.log(`summonAt: ${JSON.stringify(s)}`); h.expect(false, "the dragon could not be summoned"); return; }
   summoned.push(dragon.id);
   await h.pause(2500);
   const turns = await h.script("return (game.combat?.turns ?? []).map((c) => c.tokenId);");

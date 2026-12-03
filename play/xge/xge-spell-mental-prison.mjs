@@ -42,8 +42,10 @@ export default handWritten(json, async (h) => {
       await dropConcentration();
       await clearFoe(foeEffects);
       await h.setHp(foe, 100);
+      await h.pause(500);
+      const start = await liveHp();
       const done = await h.use(use);
-      if (done.outcome(foe) === roll) return done;
+      if (done.outcome(foe) === roll) return { ...done, start };
     }
     h.expect(false, `no ${roll} in ${TRIES} tries (activity ${ACTIVITY})`);
     return null;
@@ -61,20 +63,28 @@ export default handWritten(json, async (h) => {
     }, 16);
     return found ? (found.rolls ?? []).reduce((s, r) => s + (Number(r?.total) || 0), 0) : null;
   };
+  // The hit points dnd5e itself works with: the prepared value, held to the creature's maximum. The token's stored value
+  // (h.hp) can sit above that maximum after setHp(100), and damage is taken from the held value, so 100 is not the start.
+  const liveHp = async () => Number(await h.script(`const a = ${h.actorOf(foe)};
+    return a?.system?.attributes?.hp?.value ?? null;`));
   const damageChecks = async (done, label) => {
     const rolled = await outcomeDamage(done.used.usageMessageId);
     await h.pause(1000);
-    const lost = 100 - Number(await h.hp(foe));
+    const after = await liveHp();
+    const lost = done.start - after;
+    // A creature at 0 cannot lose more than it had: the loss is the roll, or every hit point left when the roll is larger.
+    const expected = Number.isFinite(rolled) ? Math.min(rolled, done.start) : null;
     const own = done.of(foe)?.damage?.applied ?? null;
-    h.log(`${label}: outcome damage ${rolled ?? "none"}, hit points lost ${lost}, item's own damage ${own ?? "none"}`);
-    return { rolled, lost, own };
+    h.log(`${label}: outcome damage ${rolled ?? "none"}, hit points ${done.start} -> ${after} (lost ${lost}),`
+      + ` item's own damage ${own ?? "none"}`);
+    return { rolled, lost, expected, own };
   };
 
   // A foe that succeeds: full 5d10, no restraint, the spell ends.
   const saved = await castUntil("savedSave");
   if (!saved) return;
   const s = await damageChecks(saved, "saved");
-  h.expect(Number.isFinite(s.rolled) && s.rolled >= 5 && s.rolled <= 50 && s.lost === s.rolled && !(Number(s.own) > 0),
+  h.expect(Number.isFinite(s.rolled) && s.rolled >= 5 && s.rolled <= 50 && s.lost === s.expected && !(Number(s.own) > 0),
     "check 1: on a success the foe takes the whole 5d10 psychic, and the item's own damage roll is not applied");
   h.expect(!(await h.hasStatus(foe, "restrained")), "check 2: a foe that succeeds is not restrained");
   const ended = await h.until(async () => (await concentrations()).length === 0, 16);
@@ -86,7 +96,7 @@ export default handWritten(json, async (h) => {
   const f = await damageChecks(failed, "failed");
   const bound = await h.until(() => h.hasStatus(foe, "restrained"), 12);
   h.expect(bound, "check 4: a foe that fails is restrained");
-  h.expect(Number.isFinite(f.rolled) && f.rolled >= 5 && f.rolled <= 50 && f.lost === f.rolled && !(Number(f.own) > 0),
+  h.expect(Number.isFinite(f.rolled) && f.rolled >= 5 && f.rolled <= 50 && f.lost === f.expected && !(Number(f.own) > 0),
     "check 5: on a failure the foe takes 5d10 psychic, not the item's 15d10");
   await h.pause(1500);
   h.expect((await concentrations()).length === 1, "check 6: the caster still concentrates on the spell after a failed save");

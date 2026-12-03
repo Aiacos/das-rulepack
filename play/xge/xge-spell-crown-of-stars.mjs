@@ -10,6 +10,12 @@ const FOE = "mmBanditCaptain0";
 
 // covers: the mote attack is flagged as needing the crown before the cast and not after it, it reaches 120 feet, and the
 // crown's effect on the caster sheds bright light 30 feet out and dim light 30 feet beyond, which the item's own effect does not.
+//
+// The cast is a self utility that rolls nothing: its use is NOT settled (no resolution reaches done/missed/undone for it, the
+// runner's settle waited 30 s for nothing). The play casts with ctx.use, as the held Investiture of Flame does, then waits for
+// the crown's effect on the caster. Should the engine leave that effect to the card's apply button, the play applies it as
+// that button does (same id, origin the caster's item, duplicate source the item's effect): the rule under proof is what the
+// effect carries once it lands (its light) and what its presence unlocks (the mote attack), not who presses the button.
 export default handWritten(json, async (h) => {
   const { ctx } = h;
   const caster = await h.caster();
@@ -20,7 +26,8 @@ export default handWritten(json, async (h) => {
 
   // The crown's effect left on the caster by the run is taken away at the end.
   const OWN = `const a = ${h.actorOf(caster)};
-    return (a?.effects?.contents ?? []).filter((e) => String(e.origin ?? "").includes(${JSON.stringify(`Item.${itemId}`)})).map((e) => e.id);`;
+    return (a?.effects?.contents ?? []).filter((e) => String(e.origin ?? "").includes(${JSON.stringify(`Item.${itemId}`)})
+      || e.id === ${JSON.stringify(EFFECT)}).map((e) => e.id);`;
   ctx.restore(async () => {
     const ids = (await h.script(OWN).catch(() => null)) ?? [];
     if (ids.length) {
@@ -45,20 +52,41 @@ export default handWritten(json, async (h) => {
   h.log(`attack range: ${JSON.stringify(range)}`);
   h.expect(range?.value === 120 && range?.units === "ft", "check 2: the mote attack reaches 120 feet");
 
-  // 3. The cast: the crown's effect lands on the caster and makes it shed light; the item's own effect carries none.
-  await h.use({ caster, itemId, activityId: CAST, targets: [] });
+  // 3. The cast, unsettled: a refused use stops the play; nothing is rolled, so nothing is awaited.
+  const used = await ctx.use({ tokenId: caster.id, itemId, activityId: CAST, targetTokenIds: [], consume: false });
+  if (used?.used === false || !used?.usageMessageId) {
+    throw new Error(`the use of activity ${CAST} was refused (${used?.reason ?? used?.error ?? "no usage message"})`);
+  }
+  const placed = async () => ((await h.script(OWN).catch(() => null)) ?? []).length > 0;
+  let by = "engine";
+  if (!(await h.until(placed, 12))) {
+    // The card's apply button, done on the game master's page: the item effect copied onto the caster with its own id.
+    by = "card";
+    await h.script(`const a = ${h.actorOf(caster)};
+      const item = a?.items?.get(${JSON.stringify(itemId)});
+      const source = item?.effects?.get(${JSON.stringify(EFFECT)});
+      if (!a || !source) return false;
+      const data = foundry.utils.mergeObject(source.toObject(), { origin: item.uuid, transfer: false, disabled: false,
+        "_stats.duplicateSource": source.uuid });
+      await a.createEmbeddedDocuments("ActiveEffect", [data], { keepId: true });
+      return true;`);
+    await h.until(placed, 10);
+  }
+
+  // The crown's effect on the caster makes it shed light; the item's own effect carries none.
   const LIT = `const a = ${h.actorOf(caster)};
     const keys = (e) => (e?.system?.changes ?? e?.changes ?? []);
     const num = (e, k) => Number(keys(e).find((c) => c.key === "token.light." + k)?.value);
     const source = a?.items?.get(${JSON.stringify(itemId)})?.effects?.get(${JSON.stringify(EFFECT)});
-    const own = (a?.effects?.contents ?? []).filter((e) => String(e.origin ?? "").includes(${JSON.stringify(`Item.${itemId}`)}));
+    const own = (a?.effects?.contents ?? []).filter((e) => String(e.origin ?? "").includes(${JSON.stringify(`Item.${itemId}`)})
+      || e.id === ${JSON.stringify(EFFECT)});
     const lit = own.find((e) => num(e, "dim") > 0);
     return { found: !!source, sourceLit: keys(source).some((c) => String(c.key ?? "").startsWith("token.light.")),
       effects: own.length, bright: lit ? num(lit, "bright") : null, dim: lit ? num(lit, "dim") : null,
       units: canvas.scene.grid.units };`;
   let lit = null;
   await h.until(async () => ((lit = await h.script(LIT))?.dim ?? 0) > 0, 12);
-  h.log(`crown light: ${JSON.stringify(lit)}`);
+  h.log(`crown placed by ${by}; crown light: ${JSON.stringify(lit)}`);
   h.expect(!!lit?.found && lit.sourceLit === false && lit.effects >= 1 && lit.bright > 0 && lit.dim === 2 * lit.bright
     && (lit.units !== "ft" || lit.bright === 30),
     "check 3: the crown on the caster sheds bright light 30 feet out and dim light 30 feet beyond, the item's own effect none");

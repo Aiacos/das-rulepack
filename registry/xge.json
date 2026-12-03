@@ -17117,6 +17117,14 @@
           "items": {
             "ddb-importer": "cfeef642995325349d20762746a080237285786a933991ce0c7be782ae47592a"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:21:11.550Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-bones-of-the-earth",
+          "client": "gm",
+          "rule": "7cb05630de211ceec1145f571f7bb88640e0fc8a72fc42d788c73ef5b389b381"
         }
       },
       "why": "Pillar lift, optional failed save, obstacle crush damage plus restraint and escape check; data only has a generic save.",
@@ -17143,7 +17151,7 @@
           "leavesNote": "Ceiling checks: a failed save always crushes and restrains; uncrushed lifting, pillar AC and hit points, rubble terrain, the escape check and choosing to fail are for the GM."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:catapult",
@@ -19796,6 +19804,14 @@
           "items": {
             "ddb-importer": "80bbe5e7057d22363f4ad8ae24d568448c2a845b0ee953f3902832b702cd394e"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:28:38.121Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-illusory-dragon",
+          "client": "gm",
+          "rule": "c2fac2ed3abce915c4d3922dc35ff4076fabca4073369fdf9dabb993b4032196"
         }
       },
       "why": "Fear save with repeat when out of sight, breath with chosen damage type, immunity and illusion check; data lacks these.",
@@ -19827,7 +19843,7 @@
           "leavesNote": "Fear resave vs. sight of the dragon, cone from its space, damage type pick, its immunities, Study check and advantage; a move with no breath still costs the bonus action."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:immolation",
@@ -19897,6 +19913,14 @@
           "items": {
             "ddb-importer": "f879245485b9afac9f06bc3635df834ac869cb0d17dc95b9c8a8ed16974b9581"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:30:10.077Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-immolation",
+          "client": "gm",
+          "rule": "c417f1297649c291be4e928855792b4621a975b2eff3b2c3368a8e6de0302a3d"
         }
       },
       "why": "Repeat Dex save at the end of each turn with damage and spell end on success, light, no extinguishing; data lacks the repeat.",
@@ -19954,7 +19978,7 @@
           "leavesNote": "Ending the burn early when the caster's concentration drops, and turning a creature the spell kills to ash, stay with the table."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:infernal-calling",
@@ -21491,6 +21515,14 @@
           "items": {
             "ddb-importer": "8564e616c2dd9b4bf0d499ec725f68f6e8d392a7c34c6cfa039e30e86b516474"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:33:09.588Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-mental-prison",
+          "client": "gm",
+          "rule": "0ddbdab5678039cb2087fdecbbd6bc2f8fc6919aa5862165248372bff87f282a"
         }
       },
       "why": "Psychic damage on either save result, restraint on failure, and heavy damage if the target leaves or attacks through; data lacks it.",
@@ -21544,7 +21576,7 @@
           "leavesNote": "Charm-immune targets passing automatically, the blindness and deafness beyond the cell, the 10d10 breakout damage, and lifting Restrained when the spell ends are for the GM."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:mighty-fortress",
@@ -21787,6 +21819,14 @@
           "items": {
             "ddb-importer": "6135a1a674f54506e7429ef6d3f853c6a351722b2b3abe918b1551e3bb7c1a0c"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:34:39.364Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-negative-energy-flood",
+          "client": "gm",
+          "rule": "9ffc03f7e7c6988c38d6a4f5349aa03be53ed77ebecc0db353640abc5bed4585"
         }
       },
       "why": "Undead target gets temporary HP instead of a save and a slain target rises as a zombie; data lacks the conditional branch.",
@@ -21826,7 +21866,7 @@
           "leavesNote": "Raising a slain foe as a zombie at the start of the caster's next turn, and that zombie's behaviour, stay with the table through the item's summon activity."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:power-word-pain",
@@ -23704,6 +23744,14 @@
           "items": {
             "ddb-importer": "1b6c13d83bc6560c5205766a1a475a90da14910a9b3b62a0228ff4b387d1c5f1"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:35:55.313Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-tensers-transformation",
+          "client": "gm",
+          "rule": "c4f7366f33aee0376fac71dc0c2abcf83107fd1c4e6965922b9a63e5415bdd31"
         }
       },
       "why": "Large set of self buffs: temporary HP, advantage on weapon attacks, extra force damage, extra attack, exhaustion save at end.",
@@ -23767,7 +23815,7 @@
           "leavesNote": "The 50 temporary hit points, weapon, armor and save proficiencies, the second attack, the ban on casting, and the end-of-spell Constitution save against exhaustion."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:thunder-step",
@@ -24550,6 +24598,14 @@
           "items": {
             "ddb-importer": "99d980bfd2b80a73eaa8750a0a818eefe8b6fad963d908c21d8455cd0e4a463b"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:37:13.324Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-warding-wind",
+          "client": "gm",
+          "rule": "0d965e45b762e53585a84ae4beba94bd494b5fb656de4ec58acca22b317a8163"
         }
       },
       "why": "Moving wind zone with deafness, difficult terrain and ranged attack disadvantage in or out; data has no effects.",
@@ -24616,7 +24672,7 @@
           "leavesNote": "The moving 10-foot zone itself: deafness inside, difficult terrain for others, flames and fog, and ranged shots that cross the wind without involving the caster."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:watery-sphere",
@@ -24780,6 +24836,14 @@
           "items": {
             "ddb-importer": "4b8ffbafd6c65a010c4f49564c4f90fc1691672dfc20b188d8cac970d811d03d"
           }
+        },
+        "played": {
+          "at": "2026-12-03T16:39:16.033Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-whirlwind",
+          "client": "gm",
+          "rule": "3169ac760712bffa815b115e520dc8b9e7fe6a413c6e9ddd479a57a546d65a51"
         }
       },
       "why": "Save on entering or being entered by the whirlwind, restraint on a failed Strength save, movement and escape check; trigger missing.",
@@ -24828,7 +24892,7 @@
           "leavesNote": "The extra Strength save before the hold, the 30 ft height, lifting 5 ft each turn, carrying held foes, the fall, the escape check and the 3d6x10 ft throw, and sucked-up objects stay with the GM."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xge:spell:word-of-radiance",
