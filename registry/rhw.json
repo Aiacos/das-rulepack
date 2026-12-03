@@ -32257,24 +32257,32 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-05",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.65,
-          "first": {
-            "by": "triage-w14-18",
-            "confidence": 0.6
-          },
-          "second": {
-            "by": "triage-w14s-05",
-            "confidence": 0.65
-          },
-          "via": "bulk-unsure"
+          "by": "rule",
+          "at": "2026-12-03T13:14:17.850Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Adds a die to a failed ability check, a choice at the moment of use that changes a roll; data only has a uses-consuming utility activity with no bonus.",
+            "triaged": {
+              "by": "triage-w14s-05",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.65,
+              "first": {
+                "by": "triage-w14-18",
+                "confidence": 0.6
+              },
+              "second": {
+                "by": "triage-w14s-05",
+                "confidence": 0.65
+              },
+              "via": "bulk-unsure"
+            }
+          }
         }
       },
-      "why": "Adds a die to a failed ability check, a choice at the moment of use that changes a roll; data only has a uses-consuming utility activity with no bonus.",
+      "why": "DAS · Core has an entry under this identifier",
       "sources": {
         "rhwKnowledgefraL": "knowledge-from-a-past-life"
       },
