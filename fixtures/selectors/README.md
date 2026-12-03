@@ -12,8 +12,12 @@ two tools bring it into a world. One file per origin and per book; the shape was
 | `official.dungeon-masters-guide.json` | *Dungeon Master's Guide* (2024) | 12 magic items | the official Foundry module | 3.0.0 |
 | `ddb-importer.dungeon-masters-guide.json` | the same | the same | DDB Importer | 7.5.11 |
 
+| `official.players-handbook.character-options.json` | *Player's Handbook* (2024) | 14 feats, 23 class and subclass features | the official Foundry module | 3.0.0 |
+| `plutonium.players-handbook.character-options.json` | the same | the same | Plutonium (5etools data) | 2.20.6 |
+
 One pair of files per book: `originVersion` is the version of that book's module, and `book` names it. The two files of the
-*Player's Handbook* keep their first names.
+*Player's Handbook* keep their first names. Feats and class features are a `part` of that book with files of their own,
+because their second origin is not the same (see below).
 
 The files hold document ids, activity and effect types, and the data a selector discriminates on (save and check abilities,
 damage types, attack type and classification, statuses). No name, no description, nothing from the books.
@@ -49,10 +53,19 @@ hold, mixing layouts that agree with layouts that differ (an activity split in t
 - **Creature features** are items embedded in a creature. The same feature sits on several creatures: on the official side
   every copy is the same document (same ids), and an identifier whose copies differ was left out; on the DDB Importer side
   every copy has the same layout, with ids of its own, and the file holds the first one.
-- **Feats and class features are missing.** DDB Importer fills no compendium with them: they arrive only with an imported
-  character, and none was available to read. They will come as files of their own when one is.
+- **Feats and class features** have Plutonium as their second origin, not DDB Importer. DDB Importer fills no compendium
+  with them: they arrive only with an imported character, and none was available to read. Plutonium imports them from the
+  5etools data; its shapes were read with a data-only import, which creates nothing in the world. Three things differ from
+  the other files:
+  - Plutonium stores no identifier on most of them. The key is the official identifier of the same feature, matched by the
+    slug of its name; whether the engine recognises the imported item under it is not something these files say.
+  - Its activity ids are fixed (`dnd5eactivity000`…), and so are the ids of the effects an activity applies. An effect no
+    activity applies has no id until the item is created, and Foundry then gives it a random one: the file carries a
+    placeholder, `plutoniumeffect0`, numbered by position.
+  - An identifier that two official features share was left out.
 - **Names are not carried.** The engine also reads the name of an activity or effect (`@utility:create-ward`); the fixtures
   hold no name, so no expectation asks for one, and a fallback written with a name cannot be checked here.
-- **Stored data, unrepaired.** The official Net's save applies an effect id that is not on the item (the Core repairs it
-  with a data fix): the fixture keeps the stored reference, so `@save/effect` is expected not to resolve there.
+- **Stored data, unrepaired.** An official activity may apply an effect that is not on its item: the Net's save (the Core
+  repairs it with a data fix) and several class features, whose activities point at ids ending in `REMOTE`. The files keep
+  the stored reference, so a `/effect` selector is expected not to resolve there.
 - A word the grammar cannot write (a status in camelCase) is never asked.

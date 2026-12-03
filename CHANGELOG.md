@@ -10,6 +10,9 @@
   Monster Manual creature features and twelve Dungeon Master's Guide magic items, each on both origins, in one pair of
   files per book (`<origin>.<book>.json`, with a `book` key). 429 selectors per origin in all. Feats and class features
   are not there: DDB Importer brings them only with an imported character.
+- Selector fixtures, third batch: fourteen feats and twenty-three class and subclass features of the Player's Handbook, as
+  the official module and Plutonium (5etools data) bring them, in a pair of files of their own (`part` key). 307 selectors
+  per origin. An effect Plutonium leaves without an id until creation carries a placeholder.
 - Pipeline: inventory reads the three books that exist only as an official Foundry package (Ravenloft: The Horrors
   Within, Arcana Unleashed, World of Warcraft) from the package's own documents, without the 5etools dataset (Ruling R51).
 - Checked against DAS · Core 0.297.1: the engine reads the 1,404 swept entries exactly as 0.296.0 did; no rule changes.

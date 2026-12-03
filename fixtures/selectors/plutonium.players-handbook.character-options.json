@@ -1,0 +1,1460 @@
+{
+  "origin": "plutonium",
+  "originVersion": "2.20.6",
+  "book": "players-handbook",
+  "part": "character-options",
+  "items": {
+    "boon-of-energy-resistance": {
+      "identifier": "boon-of-energy-resistance",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "boonOfEnergyResi",
+            "boonOfEnergyRes1",
+            "boonOfEnergyRes2",
+            "boonOfEnergyRes3",
+            "boonOfEnergyRes4",
+            "boonOfEnergyRes5",
+            "boonOfEnergyRes6",
+            "boonOfEnergyRes7",
+            "boonOfEnergyRes8"
+          ]
+        },
+        {
+          "id": "dnd5eactivity001",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "acid",
+            "bludgeoning",
+            "cold",
+            "fire",
+            "force",
+            "lightning",
+            "necrotic",
+            "piercing",
+            "poison",
+            "psychic",
+            "radiant",
+            "slashing",
+            "thunder"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "id": "boonOfEnergyResi",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "boonOfEnergyRes1",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "boonOfEnergyRes2",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "boonOfEnergyRes3",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "boonOfEnergyRes4",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "boonOfEnergyRes5",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "boonOfEnergyRes6",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "boonOfEnergyRes7",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "boonOfEnergyRes8",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:acid": "dnd5eactivity001",
+        "@any:bludgeoning": "dnd5eactivity001",
+        "@any:cold": "dnd5eactivity001",
+        "@any:fire": "dnd5eactivity001",
+        "@any:force": "dnd5eactivity001",
+        "@any:lightning": "dnd5eactivity001",
+        "@any:necrotic": "dnd5eactivity001",
+        "@any:piercing": "dnd5eactivity001",
+        "@any:poison": "dnd5eactivity001",
+        "@any:psychic": "dnd5eactivity001",
+        "@any:radiant": "dnd5eactivity001",
+        "@any:slashing": "dnd5eactivity001",
+        "@any:thunder": "dnd5eactivity001",
+        "@effect": null,
+        "@save": "dnd5eactivity001",
+        "@save:2": null,
+        "@save:acid": "dnd5eactivity001",
+        "@save:bludgeoning": "dnd5eactivity001",
+        "@save:cold": "dnd5eactivity001",
+        "@save:dex": "dnd5eactivity001",
+        "@save:fire": "dnd5eactivity001",
+        "@save:force": "dnd5eactivity001",
+        "@save:lightning": "dnd5eactivity001",
+        "@save:necrotic": "dnd5eactivity001",
+        "@save:piercing": "dnd5eactivity001",
+        "@save:poison": "dnd5eactivity001",
+        "@save:psychic": "dnd5eactivity001",
+        "@save:radiant": "dnd5eactivity001",
+        "@save:slashing": "dnd5eactivity001",
+        "@save:thunder": "dnd5eactivity001",
+        "@utility": "dnd5eactivity000",
+        "@utility/effect": null,
+        "@utility:2": null
+      }
+    },
+    "boon-of-fate": {
+      "identifier": "boon-of-fate",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "dnd5eactivity000",
+        "@utility:2": null
+      }
+    },
+    "boon-of-recovery": {
+      "identifier": "boon-of-recovery",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "heal",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "healing"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "dnd5eactivity001",
+          "type": "heal",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "healing"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:healing": null,
+        "@heal": null,
+        "@heal:2": "dnd5eactivity001",
+        "@heal:healing": null,
+        "@heal:healing:2": "dnd5eactivity001"
+      }
+    },
+    "boon-of-speed": {
+      "identifier": "boon-of-speed",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity005",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "id": "plutoniumeffect0",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "plutoniumeffect0",
+        "@utility": "dnd5eactivity005",
+        "@utility:2": null
+      }
+    },
+    "boon-of-the-night-spirit": {
+      "identifier": "boon-of-the-night-spirit",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "boonOfTheNightSp"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "plutoniumeffect0",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "boonOfTheNightSp",
+          "sort": 0,
+          "statuses": [
+            "invisible"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": null,
+        "@effect:invisible": "boonOfTheNightSp",
+        "@utility": "dnd5eactivity000",
+        "@utility/effect": "boonOfTheNightSp",
+        "@utility/effect:invisible": "boonOfTheNightSp",
+        "@utility:2": null
+      }
+    },
+    "charger": {
+      "identifier": "charger",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "damage",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "acid",
+            "bludgeoning",
+            "cold",
+            "fire",
+            "force",
+            "lightning",
+            "necrotic",
+            "piercing",
+            "poison",
+            "psychic",
+            "radiant",
+            "slashing",
+            "thunder"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:acid": "dnd5eactivity000",
+        "@any:bludgeoning": "dnd5eactivity000",
+        "@any:cold": "dnd5eactivity000",
+        "@any:fire": "dnd5eactivity000",
+        "@any:force": "dnd5eactivity000",
+        "@any:lightning": "dnd5eactivity000",
+        "@any:necrotic": "dnd5eactivity000",
+        "@any:piercing": "dnd5eactivity000",
+        "@any:poison": "dnd5eactivity000",
+        "@any:psychic": "dnd5eactivity000",
+        "@any:radiant": "dnd5eactivity000",
+        "@any:slashing": "dnd5eactivity000",
+        "@any:thunder": "dnd5eactivity000",
+        "@damage": "dnd5eactivity000",
+        "@damage:2": null,
+        "@damage:acid": "dnd5eactivity000",
+        "@damage:bludgeoning": "dnd5eactivity000",
+        "@damage:cold": "dnd5eactivity000",
+        "@damage:fire": "dnd5eactivity000",
+        "@damage:force": "dnd5eactivity000",
+        "@damage:lightning": "dnd5eactivity000",
+        "@damage:necrotic": "dnd5eactivity000",
+        "@damage:piercing": "dnd5eactivity000",
+        "@damage:poison": "dnd5eactivity000",
+        "@damage:psychic": "dnd5eactivity000",
+        "@damage:radiant": "dnd5eactivity000",
+        "@damage:slashing": "dnd5eactivity000",
+        "@damage:thunder": "dnd5eactivity000"
+      }
+    },
+    "defensive-duelist": {
+      "identifier": "defensive-duelist",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "defensiveDuelist"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "defensiveDuelist",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "defensiveDuelist",
+        "@utility": "dnd5eactivity000",
+        "@utility/effect": "defensiveDuelist",
+        "@utility:2": null
+      }
+    },
+    "interception": {
+      "identifier": "interception",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "heal",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "healing"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:healing": "dnd5eactivity000",
+        "@heal": "dnd5eactivity000",
+        "@heal:2": null,
+        "@heal:healing": "dnd5eactivity000"
+      }
+    },
+    "lucky": {
+      "identifier": "lucky",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "dnd5eactivity001",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": null,
+        "@utility:2": "dnd5eactivity001"
+      }
+    },
+    "mage-slayer": {
+      "identifier": "mage-slayer",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "dnd5eactivity000",
+        "@utility:2": null
+      }
+    },
+    "protection": {
+      "identifier": "protection",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "protectionxxxxxx"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "protectionxxxxxx",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "protectionxxxxxx",
+        "@utility": "dnd5eactivity000",
+        "@utility/effect": "protectionxxxxxx",
+        "@utility:2": null
+      }
+    },
+    "sentinel": {
+      "identifier": "sentinel",
+      "type": "feat",
+      "activities": [],
+      "effects": [
+        {
+          "id": "plutoniumeffect0",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "plutoniumeffect0"
+      }
+    },
+    "shield-master": {
+      "identifier": "shield-master",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "str"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "shieldMasterxxxx"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "shieldMasterxxxx",
+          "sort": 0,
+          "statuses": [
+            "prone"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "shieldMasterxxxx",
+        "@effect:prone": "shieldMasterxxxx",
+        "@save": "dnd5eactivity000",
+        "@save/effect": "shieldMasterxxxx",
+        "@save/effect:prone": "shieldMasterxxxx",
+        "@save:2": null,
+        "@save:str": "dnd5eactivity000"
+      }
+    },
+    "skulker": {
+      "identifier": "skulker",
+      "type": "feat",
+      "activities": [],
+      "effects": [
+        {
+          "id": "plutoniumeffect0",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "plutoniumeffect0"
+      }
+    },
+    "action-surge": {
+      "identifier": "action-surge",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "dnd5eactivity000",
+        "@utility:2": null
+      }
+    },
+    "arcane-ward": {
+      "identifier": "arcane-ward",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "dnd5eactivity001",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "dnd5eactivity002",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "dnd5eactivity003",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": null,
+        "@utility:2": "dnd5eactivity001"
+      }
+    },
+    "aura-of-warding": {
+      "identifier": "aura-of-warding",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "auraOfWardingxxx"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "auraOfWardingxxx",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "auraOfWardingxxx",
+        "@utility": "dnd5eactivity000",
+        "@utility/effect": "auraOfWardingxxx",
+        "@utility:2": null
+      }
+    },
+    "brutal-strike": {
+      "identifier": "brutal-strike",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "damage",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "acid",
+            "bludgeoning",
+            "cold",
+            "fire",
+            "force",
+            "lightning",
+            "necrotic",
+            "piercing",
+            "poison",
+            "psychic",
+            "radiant",
+            "slashing",
+            "thunder"
+          ],
+          "attack": null,
+          "effects": [
+            "brutalStrikexxxx"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "brutalStrikexxxx",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:acid": "dnd5eactivity000",
+        "@any:bludgeoning": "dnd5eactivity000",
+        "@any:cold": "dnd5eactivity000",
+        "@any:fire": "dnd5eactivity000",
+        "@any:force": "dnd5eactivity000",
+        "@any:lightning": "dnd5eactivity000",
+        "@any:necrotic": "dnd5eactivity000",
+        "@any:piercing": "dnd5eactivity000",
+        "@any:poison": "dnd5eactivity000",
+        "@any:psychic": "dnd5eactivity000",
+        "@any:radiant": "dnd5eactivity000",
+        "@any:slashing": "dnd5eactivity000",
+        "@any:thunder": "dnd5eactivity000",
+        "@damage": "dnd5eactivity000",
+        "@damage/effect": "brutalStrikexxxx",
+        "@damage:2": null,
+        "@damage:acid": "dnd5eactivity000",
+        "@damage:bludgeoning": "dnd5eactivity000",
+        "@damage:cold": "dnd5eactivity000",
+        "@damage:fire": "dnd5eactivity000",
+        "@damage:force": "dnd5eactivity000",
+        "@damage:lightning": "dnd5eactivity000",
+        "@damage:necrotic": "dnd5eactivity000",
+        "@damage:piercing": "dnd5eactivity000",
+        "@damage:poison": "dnd5eactivity000",
+        "@damage:psychic": "dnd5eactivity000",
+        "@damage:radiant": "dnd5eactivity000",
+        "@damage:slashing": "dnd5eactivity000",
+        "@damage:thunder": "dnd5eactivity000",
+        "@effect": "brutalStrikexxxx",
+        "@utility": null,
+        "@utility/effect": null,
+        "@utility:2": null
+      }
+    },
+    "countercharm": {
+      "identifier": "countercharm",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "dnd5eactivity000",
+        "@utility:2": null
+      }
+    },
+    "cunning-action": {
+      "identifier": "cunning-action",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "dnd5eactivity001",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "dnd5eactivity002",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "cunningActionxxx"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "cunningActionxxx",
+          "sort": 0,
+          "statuses": [
+            "hiding"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "cunningActionxxx",
+        "@effect:hiding": "cunningActionxxx",
+        "@effect:invisible": null,
+        "@utility": null,
+        "@utility/effect": null,
+        "@utility/effect:hiding": null,
+        "@utility/effect:invisible": null,
+        "@utility:2": "dnd5eactivity001"
+      }
+    },
+    "cunning-strike": {
+      "identifier": "cunning-strike",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "damage",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "acid",
+            "bludgeoning",
+            "cold",
+            "fire",
+            "force",
+            "lightning",
+            "necrotic",
+            "piercing",
+            "poison",
+            "psychic",
+            "radiant",
+            "slashing",
+            "thunder"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:acid": "dnd5eactivity000",
+        "@any:bludgeoning": "dnd5eactivity000",
+        "@any:cold": "dnd5eactivity000",
+        "@any:fire": "dnd5eactivity000",
+        "@any:force": "dnd5eactivity000",
+        "@any:lightning": "dnd5eactivity000",
+        "@any:necrotic": "dnd5eactivity000",
+        "@any:piercing": "dnd5eactivity000",
+        "@any:poison": "dnd5eactivity000",
+        "@any:psychic": "dnd5eactivity000",
+        "@any:radiant": "dnd5eactivity000",
+        "@any:slashing": "dnd5eactivity000",
+        "@any:thunder": "dnd5eactivity000",
+        "@damage": "dnd5eactivity000",
+        "@damage:2": null,
+        "@damage:acid": "dnd5eactivity000",
+        "@damage:bludgeoning": "dnd5eactivity000",
+        "@damage:cold": "dnd5eactivity000",
+        "@damage:fire": "dnd5eactivity000",
+        "@damage:force": "dnd5eactivity000",
+        "@damage:lightning": "dnd5eactivity000",
+        "@damage:necrotic": "dnd5eactivity000",
+        "@damage:piercing": "dnd5eactivity000",
+        "@damage:poison": "dnd5eactivity000",
+        "@damage:psychic": "dnd5eactivity000",
+        "@damage:radiant": "dnd5eactivity000",
+        "@damage:slashing": "dnd5eactivity000",
+        "@damage:thunder": "dnd5eactivity000",
+        "@save": null,
+        "@save/effect": null,
+        "@save:2": null,
+        "@save:con": null,
+        "@save:dex": null,
+        "@utility": null,
+        "@utility:2": null
+      }
+    },
+    "dark-ones-blessing": {
+      "identifier": "dark-ones-blessing",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "heal",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "temphp"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:temphp": "dnd5eactivity000",
+        "@heal": "dnd5eactivity000",
+        "@heal:2": null,
+        "@heal:temphp": "dnd5eactivity000"
+      }
+    },
+    "deflect-attacks": {
+      "identifier": "deflect-attacks",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "heal",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "healing"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "dnd5eactivity001",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "bludgeoning",
+            "piercing",
+            "slashing"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:acid": null,
+        "@any:bludgeoning": "dnd5eactivity001",
+        "@any:cold": null,
+        "@any:fire": null,
+        "@any:force": null,
+        "@any:healing": "dnd5eactivity000",
+        "@any:lightning": null,
+        "@any:necrotic": null,
+        "@any:piercing": "dnd5eactivity001",
+        "@any:poison": null,
+        "@any:psychic": null,
+        "@any:radiant": null,
+        "@any:slashing": "dnd5eactivity001",
+        "@any:thunder": null,
+        "@heal": "dnd5eactivity000",
+        "@heal:2": null,
+        "@heal:healing": "dnd5eactivity000",
+        "@save": "dnd5eactivity001",
+        "@save:2": null,
+        "@save:acid": null,
+        "@save:bludgeoning": "dnd5eactivity001",
+        "@save:bludgeoning:2": null,
+        "@save:cold": null,
+        "@save:dex": "dnd5eactivity001",
+        "@save:dex:2": null,
+        "@save:fire": null,
+        "@save:force": null,
+        "@save:lightning": null,
+        "@save:necrotic": null,
+        "@save:piercing": "dnd5eactivity001",
+        "@save:piercing:2": null,
+        "@save:poison": null,
+        "@save:psychic": null,
+        "@save:radiant": null,
+        "@save:slashing": "dnd5eactivity001",
+        "@save:slashing:2": null,
+        "@save:thunder": null
+      }
+    },
+    "divine-intervention": {
+      "identifier": "divine-intervention",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "dnd5eactivity000",
+        "@utility:2": null
+      }
+    },
+    "dread-ambusher": {
+      "identifier": "dread-ambusher",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "damage",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "psychic"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "dnd5eactivity001",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "dreadAmbusherxxx"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "plutoniumeffect0",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "dreadAmbusherxxx",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:psychic": "dnd5eactivity000",
+        "@damage": "dnd5eactivity000",
+        "@damage:2": null,
+        "@damage:psychic": "dnd5eactivity000",
+        "@damage:psychic:2": null,
+        "@effect": null,
+        "@save": null,
+        "@save/effect": null,
+        "@save:2": null,
+        "@save:wis": null,
+        "@utility": "dnd5eactivity001",
+        "@utility/effect": "dreadAmbusherxxx",
+        "@utility:2": null
+      }
+    },
+    "fast-movement": {
+      "identifier": "fast-movement",
+      "type": "feat",
+      "activities": [],
+      "effects": [
+        {
+          "id": "plutoniumeffect0",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "plutoniumeffect0"
+      }
+    },
+    "hurl-through-hell": {
+      "identifier": "hurl-through-hell",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "cha"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "psychic"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "dnd5eactivity001",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:psychic": "dnd5eactivity000",
+        "@save": "dnd5eactivity000",
+        "@save/effect": null,
+        "@save:2": null,
+        "@save:cha": "dnd5eactivity000",
+        "@save:psychic": "dnd5eactivity000",
+        "@utility": "dnd5eactivity001",
+        "@utility:2": null
+      }
+    },
+    "illusory-self": {
+      "identifier": "illusory-self",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "dnd5eactivity001",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": null,
+        "@utility:2": "dnd5eactivity001"
+      }
+    },
+    "indomitable": {
+      "identifier": "indomitable",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "dnd5eactivity000",
+        "@utility:2": null
+      }
+    },
+    "intimidating-presence": {
+      "identifier": "intimidating-presence",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "wis"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "intimidatingPres"
+          ]
+        },
+        {
+          "id": "dnd5eactivity001",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "id": "intimidatingPres",
+          "sort": 0,
+          "statuses": [
+            "frightened"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "intimidatingPres",
+        "@effect:frightened": "intimidatingPres",
+        "@save": "dnd5eactivity000",
+        "@save/effect": "intimidatingPres",
+        "@save/effect:frightened": "intimidatingPres",
+        "@save:2": null,
+        "@save:wis": "dnd5eactivity000",
+        "@utility": "dnd5eactivity001",
+        "@utility:2": null
+      }
+    },
+    "lay-on-hands": {
+      "identifier": "lay-on-hands",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "heal",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "healing"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "dnd5eactivity001",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:healing": "dnd5eactivity000",
+        "@heal": "dnd5eactivity000",
+        "@heal:2": null,
+        "@heal:healing": "dnd5eactivity000",
+        "@utility": "dnd5eactivity001",
+        "@utility:2": null
+      }
+    },
+    "mindless-rage": {
+      "identifier": "mindless-rage",
+      "type": "feat",
+      "activities": [],
+      "effects": [
+        {
+          "id": "plutoniumeffect0",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "plutoniumeffect0",
+        "@utility": null,
+        "@utility/effect": null,
+        "@utility:2": null
+      }
+    },
+    "monks-focus": {
+      "identifier": "monks-focus",
+      "type": "feat",
+      "activities": [],
+      "effects": [],
+      "expects": {
+        "@any:temphp": null,
+        "@heal": null,
+        "@heal/effect": null,
+        "@heal:2": null,
+        "@heal:temphp": null,
+        "@utility": null,
+        "@utility/effect": null,
+        "@utility:2": null
+      }
+    },
+    "natures-veil": {
+      "identifier": "natures-veil",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "naturesVeilxxxxx"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "naturesVeilxxxxx",
+          "sort": 0,
+          "statuses": [
+            "invisible"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "naturesVeilxxxxx",
+        "@effect:invisible": "naturesVeilxxxxx",
+        "@utility": "dnd5eactivity000",
+        "@utility/effect": "naturesVeilxxxxx",
+        "@utility/effect:invisible": "naturesVeilxxxxx",
+        "@utility:2": null
+      }
+    },
+    "open-hand-technique": {
+      "identifier": "open-hand-technique",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "openHandTechniqu"
+          ]
+        },
+        {
+          "id": "dnd5eactivity001",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "str"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "dnd5eactivity002",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "openHandTechniq1"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "openHandTechniqu",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "openHandTechniq1",
+          "sort": 0,
+          "statuses": [
+            "prone"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": null,
+        "@effect:prone": "openHandTechniq1",
+        "@save": null,
+        "@save/effect": null,
+        "@save/effect:prone": null,
+        "@save:2": "dnd5eactivity002",
+        "@save:dex": "dnd5eactivity002",
+        "@save:str": "dnd5eactivity001",
+        "@utility": "dnd5eactivity000",
+        "@utility/effect": "openHandTechniqu",
+        "@utility:2": null
+      }
+    },
+    "preserve-life": {
+      "identifier": "preserve-life",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "heal",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "healing"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:healing": "dnd5eactivity000",
+        "@heal": "dnd5eactivity000",
+        "@heal:2": null,
+        "@heal:healing": "dnd5eactivity000"
+      }
+    },
+    "projected-ward": {
+      "identifier": "projected-ward",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "dnd5eactivity000",
+        "@utility:2": null
+      }
+    }
+  }
+}

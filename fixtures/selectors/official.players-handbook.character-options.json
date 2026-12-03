@@ -1,0 +1,1704 @@
+{
+  "origin": "official",
+  "originVersion": "3.0.0",
+  "book": "players-handbook",
+  "part": "character-options",
+  "items": {
+    "boon-of-energy-resistance": {
+      "identifier": "boon-of-energy-resistance",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "vjZUyHXkFxNgcvoS",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "07g1g9xccdFmBwyg",
+            "6qXA1gcGkOc1uBXD",
+            "UCKEyBs27AFWpWkQ",
+            "Jd6Qr8AHwIZHXCb3",
+            "Tzk4OKX0U6eYeX9i",
+            "yK1Ian5Wj9x8zWHf",
+            "vJvQbFUgIehWQ82j",
+            "eDF4I0i2xCfhtZY4",
+            "kG9rwau6X3DOyyk3"
+          ]
+        },
+        {
+          "id": "gAfgFNKzMbpNdfae",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "acid",
+            "bludgeoning",
+            "cold",
+            "fire",
+            "force",
+            "lightning",
+            "necrotic",
+            "piercing",
+            "poison",
+            "psychic",
+            "radiant",
+            "slashing",
+            "thunder"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "id": "07g1g9xccdFmBwyg",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "6qXA1gcGkOc1uBXD",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "Jd6Qr8AHwIZHXCb3",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "Tzk4OKX0U6eYeX9i",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "UCKEyBs27AFWpWkQ",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "eDF4I0i2xCfhtZY4",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "kG9rwau6X3DOyyk3",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "vJvQbFUgIehWQ82j",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "yK1Ian5Wj9x8zWHf",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:acid": "gAfgFNKzMbpNdfae",
+        "@any:bludgeoning": "gAfgFNKzMbpNdfae",
+        "@any:cold": "gAfgFNKzMbpNdfae",
+        "@any:fire": "gAfgFNKzMbpNdfae",
+        "@any:force": "gAfgFNKzMbpNdfae",
+        "@any:lightning": "gAfgFNKzMbpNdfae",
+        "@any:necrotic": "gAfgFNKzMbpNdfae",
+        "@any:piercing": "gAfgFNKzMbpNdfae",
+        "@any:poison": "gAfgFNKzMbpNdfae",
+        "@any:psychic": "gAfgFNKzMbpNdfae",
+        "@any:radiant": "gAfgFNKzMbpNdfae",
+        "@any:slashing": "gAfgFNKzMbpNdfae",
+        "@any:thunder": "gAfgFNKzMbpNdfae",
+        "@effect": null,
+        "@save": "gAfgFNKzMbpNdfae",
+        "@save:2": null,
+        "@save:acid": "gAfgFNKzMbpNdfae",
+        "@save:bludgeoning": "gAfgFNKzMbpNdfae",
+        "@save:cold": "gAfgFNKzMbpNdfae",
+        "@save:dex": "gAfgFNKzMbpNdfae",
+        "@save:fire": "gAfgFNKzMbpNdfae",
+        "@save:force": "gAfgFNKzMbpNdfae",
+        "@save:lightning": "gAfgFNKzMbpNdfae",
+        "@save:necrotic": "gAfgFNKzMbpNdfae",
+        "@save:piercing": "gAfgFNKzMbpNdfae",
+        "@save:poison": "gAfgFNKzMbpNdfae",
+        "@save:psychic": "gAfgFNKzMbpNdfae",
+        "@save:radiant": "gAfgFNKzMbpNdfae",
+        "@save:slashing": "gAfgFNKzMbpNdfae",
+        "@save:thunder": "gAfgFNKzMbpNdfae",
+        "@utility": "vjZUyHXkFxNgcvoS",
+        "@utility/effect": null,
+        "@utility:2": null
+      }
+    },
+    "boon-of-fate": {
+      "identifier": "boon-of-fate",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "BSFYZ98EvNknWsaE",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "BSFYZ98EvNknWsaE",
+        "@utility:2": null
+      }
+    },
+    "boon-of-recovery": {
+      "identifier": "boon-of-recovery",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "Ir62HahPS9t1dkkL",
+          "type": "heal",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "healing"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "Cc6ikGHpI2HshR5w",
+          "type": "heal",
+          "sort": -100000,
+          "save": null,
+          "check": null,
+          "damage": [
+            "healing"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:healing": null,
+        "@heal": null,
+        "@heal:2": "Ir62HahPS9t1dkkL",
+        "@heal:healing": null,
+        "@heal:healing:2": "Ir62HahPS9t1dkkL"
+      }
+    },
+    "boon-of-speed": {
+      "identifier": "boon-of-speed",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "MD9GSkARB6OaFYhq",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "id": "0NnhKk6NqkYKbRTJ",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "0NnhKk6NqkYKbRTJ",
+        "@utility": "MD9GSkARB6OaFYhq",
+        "@utility:2": null
+      }
+    },
+    "boon-of-the-night-spirit": {
+      "identifier": "boon-of-the-night-spirit",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "z2BNb47xtdCmqViA",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "Zusz9sywPycPxb1N"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "Zusz9sywPycPxb1N",
+          "sort": 0,
+          "statuses": [
+            "invisible"
+          ],
+          "enchantment": false
+        },
+        {
+          "id": "f6JofmGpxquX9bqb",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": null,
+        "@effect:invisible": "Zusz9sywPycPxb1N",
+        "@utility": "z2BNb47xtdCmqViA",
+        "@utility/effect": "Zusz9sywPycPxb1N",
+        "@utility/effect:invisible": "Zusz9sywPycPxb1N",
+        "@utility:2": null
+      }
+    },
+    "charger": {
+      "identifier": "charger",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "54afnEMKfBkQaByQ",
+          "type": "damage",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "acid",
+            "bludgeoning",
+            "cold",
+            "fire",
+            "force",
+            "lightning",
+            "necrotic",
+            "piercing",
+            "poison",
+            "psychic",
+            "radiant",
+            "slashing",
+            "thunder"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:acid": "54afnEMKfBkQaByQ",
+        "@any:bludgeoning": "54afnEMKfBkQaByQ",
+        "@any:cold": "54afnEMKfBkQaByQ",
+        "@any:fire": "54afnEMKfBkQaByQ",
+        "@any:force": "54afnEMKfBkQaByQ",
+        "@any:lightning": "54afnEMKfBkQaByQ",
+        "@any:necrotic": "54afnEMKfBkQaByQ",
+        "@any:piercing": "54afnEMKfBkQaByQ",
+        "@any:poison": "54afnEMKfBkQaByQ",
+        "@any:psychic": "54afnEMKfBkQaByQ",
+        "@any:radiant": "54afnEMKfBkQaByQ",
+        "@any:slashing": "54afnEMKfBkQaByQ",
+        "@any:thunder": "54afnEMKfBkQaByQ",
+        "@damage": "54afnEMKfBkQaByQ",
+        "@damage:2": null,
+        "@damage:acid": "54afnEMKfBkQaByQ",
+        "@damage:bludgeoning": "54afnEMKfBkQaByQ",
+        "@damage:cold": "54afnEMKfBkQaByQ",
+        "@damage:fire": "54afnEMKfBkQaByQ",
+        "@damage:force": "54afnEMKfBkQaByQ",
+        "@damage:lightning": "54afnEMKfBkQaByQ",
+        "@damage:necrotic": "54afnEMKfBkQaByQ",
+        "@damage:piercing": "54afnEMKfBkQaByQ",
+        "@damage:poison": "54afnEMKfBkQaByQ",
+        "@damage:psychic": "54afnEMKfBkQaByQ",
+        "@damage:radiant": "54afnEMKfBkQaByQ",
+        "@damage:slashing": "54afnEMKfBkQaByQ",
+        "@damage:thunder": "54afnEMKfBkQaByQ"
+      }
+    },
+    "defensive-duelist": {
+      "identifier": "defensive-duelist",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "PTNsSgiAfLVoBcXV",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "v0DJP66nvRVtxUos"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "v0DJP66nvRVtxUos",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "v0DJP66nvRVtxUos",
+        "@utility": "PTNsSgiAfLVoBcXV",
+        "@utility/effect": "v0DJP66nvRVtxUos",
+        "@utility:2": null
+      }
+    },
+    "interception": {
+      "identifier": "interception",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "Hjm3PZRt6NdVXiFa",
+          "type": "heal",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "healing"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:healing": "Hjm3PZRt6NdVXiFa",
+        "@heal": "Hjm3PZRt6NdVXiFa",
+        "@heal:2": null,
+        "@heal:healing": "Hjm3PZRt6NdVXiFa"
+      }
+    },
+    "lucky": {
+      "identifier": "lucky",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "DEX2YgxfqdMse2bT",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "jBTnM51FdGwjlBuK",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": null,
+        "@utility:2": "jBTnM51FdGwjlBuK"
+      }
+    },
+    "mage-slayer": {
+      "identifier": "mage-slayer",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "hPeMN85cO9DEPDCI",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "hPeMN85cO9DEPDCI",
+        "@utility:2": null
+      }
+    },
+    "protection": {
+      "identifier": "protection",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "8RRNln3LeSbeDlnn",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "oSby0tJpvySxGrjY"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "oSby0tJpvySxGrjY",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "oSby0tJpvySxGrjY",
+        "@utility": "8RRNln3LeSbeDlnn",
+        "@utility/effect": "oSby0tJpvySxGrjY",
+        "@utility:2": null
+      }
+    },
+    "sentinel": {
+      "identifier": "sentinel",
+      "type": "feat",
+      "activities": [],
+      "effects": [
+        {
+          "id": "B0d2x2p98X9D3vRh",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "B0d2x2p98X9D3vRh"
+      }
+    },
+    "shield-master": {
+      "identifier": "shield-master",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "VjSe0vA0dmGhNDAA",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "str"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "m64AIEGFby1NYtQb"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "m64AIEGFby1NYtQb",
+          "sort": 0,
+          "statuses": [
+            "prone"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "m64AIEGFby1NYtQb",
+        "@effect:prone": "m64AIEGFby1NYtQb",
+        "@save": "VjSe0vA0dmGhNDAA",
+        "@save/effect": "m64AIEGFby1NYtQb",
+        "@save/effect:prone": "m64AIEGFby1NYtQb",
+        "@save:2": null,
+        "@save:str": "VjSe0vA0dmGhNDAA"
+      }
+    },
+    "skulker": {
+      "identifier": "skulker",
+      "type": "feat",
+      "activities": [],
+      "effects": [
+        {
+          "id": "6moNnOl0izLMgVNl",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "UISGaeQxKRgJJuG0",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": null
+      }
+    },
+    "action-surge": {
+      "identifier": "action-surge",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "jtpVG47zPBUI0CZ5",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "jtpVG47zPBUI0CZ5",
+        "@utility:2": null
+      }
+    },
+    "arcane-ward": {
+      "identifier": "arcane-ward",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "Hha69hPMTYWhDE4A",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "jiueqesjid1T7uCk",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "bzJ9CvhHEhMJMBH5",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "gfUOIb6wmIKrXloQ",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": null,
+        "@utility:2": "jiueqesjid1T7uCk"
+      }
+    },
+    "aura-of-warding": {
+      "identifier": "aura-of-warding",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "pGIlNWqXIujEn8e3",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "eJVeoCZ0lno8xK6O"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "eJVeoCZ0lno8xK6O",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "eJVeoCZ0lno8xK6O",
+        "@utility": "pGIlNWqXIujEn8e3",
+        "@utility/effect": "eJVeoCZ0lno8xK6O",
+        "@utility:2": null
+      }
+    },
+    "brutal-strike": {
+      "identifier": "brutal-strike",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "nN5gsB6AcSQ4uQPN",
+          "type": "damage",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "acid",
+            "bludgeoning",
+            "cold",
+            "fire",
+            "force",
+            "lightning",
+            "necrotic",
+            "piercing",
+            "poison",
+            "psychic",
+            "radiant",
+            "slashing",
+            "thunder"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "WKgVJp5AQRLqOlDh",
+          "type": "utility",
+          "sort": 100000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "l33Ty0yfpOXRiLve",
+          "type": "utility",
+          "sort": 200000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "bg9jWpPRIJ0Q2vPY"
+          ]
+        },
+        {
+          "id": "vcAdrcmUKQWA68QT",
+          "type": "utility",
+          "sort": 300000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "uacly0JAXLVwAS6y"
+          ]
+        },
+        {
+          "id": "MP1qQsApCj19F2M5",
+          "type": "utility",
+          "sort": 400000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "tUyuyTQGmpUqMcFe",
+            "Q0ou16II1WEcCdyW"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "Q0ou16II1WEcCdyW",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "bg9jWpPRIJ0Q2vPY",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "uacly0JAXLVwAS6y",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:acid": "nN5gsB6AcSQ4uQPN",
+        "@any:bludgeoning": "nN5gsB6AcSQ4uQPN",
+        "@any:cold": "nN5gsB6AcSQ4uQPN",
+        "@any:fire": "nN5gsB6AcSQ4uQPN",
+        "@any:force": "nN5gsB6AcSQ4uQPN",
+        "@any:lightning": "nN5gsB6AcSQ4uQPN",
+        "@any:necrotic": "nN5gsB6AcSQ4uQPN",
+        "@any:piercing": "nN5gsB6AcSQ4uQPN",
+        "@any:poison": "nN5gsB6AcSQ4uQPN",
+        "@any:psychic": "nN5gsB6AcSQ4uQPN",
+        "@any:radiant": "nN5gsB6AcSQ4uQPN",
+        "@any:slashing": "nN5gsB6AcSQ4uQPN",
+        "@any:thunder": "nN5gsB6AcSQ4uQPN",
+        "@damage": "nN5gsB6AcSQ4uQPN",
+        "@damage/effect": null,
+        "@damage:2": null,
+        "@damage:acid": "nN5gsB6AcSQ4uQPN",
+        "@damage:bludgeoning": "nN5gsB6AcSQ4uQPN",
+        "@damage:cold": "nN5gsB6AcSQ4uQPN",
+        "@damage:fire": "nN5gsB6AcSQ4uQPN",
+        "@damage:force": "nN5gsB6AcSQ4uQPN",
+        "@damage:lightning": "nN5gsB6AcSQ4uQPN",
+        "@damage:necrotic": "nN5gsB6AcSQ4uQPN",
+        "@damage:piercing": "nN5gsB6AcSQ4uQPN",
+        "@damage:poison": "nN5gsB6AcSQ4uQPN",
+        "@damage:psychic": "nN5gsB6AcSQ4uQPN",
+        "@damage:radiant": "nN5gsB6AcSQ4uQPN",
+        "@damage:slashing": "nN5gsB6AcSQ4uQPN",
+        "@damage:thunder": "nN5gsB6AcSQ4uQPN",
+        "@effect": null,
+        "@utility": null,
+        "@utility/effect": null,
+        "@utility:2": "l33Ty0yfpOXRiLve"
+      }
+    },
+    "countercharm": {
+      "identifier": "countercharm",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "dnd5eactivity000",
+        "@utility:2": null
+      }
+    },
+    "cunning-action": {
+      "identifier": "cunning-action",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "NtS3iThuWWwm8O62",
+          "type": "utility",
+          "sort": 100000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "AeCciDTvw3kS583a",
+          "type": "utility",
+          "sort": 300000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "NiI5qEhg9TepZxMh",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "YLfpwyCVUObRTopP"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "YLfpwyCVUObRTopP",
+          "sort": 0,
+          "statuses": [
+            "hiding",
+            "invisible"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "YLfpwyCVUObRTopP",
+        "@effect:hiding": "YLfpwyCVUObRTopP",
+        "@effect:invisible": "YLfpwyCVUObRTopP",
+        "@utility": null,
+        "@utility/effect": null,
+        "@utility/effect:hiding": null,
+        "@utility/effect:invisible": null,
+        "@utility:2": "NtS3iThuWWwm8O62"
+      }
+    },
+    "cunning-strike": {
+      "identifier": "cunning-strike",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "n64fvJMT9fPUy7DH",
+          "type": "save",
+          "sort": 100000,
+          "save": {
+            "abilities": [
+              "con"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "DeiwvVBHEbREMOTE"
+          ]
+        },
+        {
+          "id": "dWcCw1vTWRMx4YzD",
+          "type": "save",
+          "sort": 200000,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "L4bvlNSJ5oREMOTE"
+          ]
+        },
+        {
+          "id": "m2bRZ1YeD3yf9nV7",
+          "type": "utility",
+          "sort": 300000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:acid": null,
+        "@any:bludgeoning": null,
+        "@any:cold": null,
+        "@any:fire": null,
+        "@any:force": null,
+        "@any:lightning": null,
+        "@any:necrotic": null,
+        "@any:piercing": null,
+        "@any:poison": null,
+        "@any:psychic": null,
+        "@any:radiant": null,
+        "@any:slashing": null,
+        "@any:thunder": null,
+        "@damage": null,
+        "@damage:2": null,
+        "@damage:acid": null,
+        "@damage:bludgeoning": null,
+        "@damage:cold": null,
+        "@damage:fire": null,
+        "@damage:force": null,
+        "@damage:lightning": null,
+        "@damage:necrotic": null,
+        "@damage:piercing": null,
+        "@damage:poison": null,
+        "@damage:psychic": null,
+        "@damage:radiant": null,
+        "@damage:slashing": null,
+        "@damage:thunder": null,
+        "@save": null,
+        "@save/effect": null,
+        "@save:2": "dWcCw1vTWRMx4YzD",
+        "@save:con": "n64fvJMT9fPUy7DH",
+        "@save:dex": "dWcCw1vTWRMx4YzD",
+        "@utility": "m2bRZ1YeD3yf9nV7",
+        "@utility:2": null
+      }
+    },
+    "dark-ones-blessing": {
+      "identifier": "dark-ones-blessing",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "p3YSnjGDlLIbiLpC",
+          "type": "heal",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "temphp"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:temphp": "p3YSnjGDlLIbiLpC",
+        "@heal": "p3YSnjGDlLIbiLpC",
+        "@heal:2": null,
+        "@heal:temphp": "p3YSnjGDlLIbiLpC"
+      }
+    },
+    "deflect-attacks": {
+      "identifier": "deflect-attacks",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "rQwRKkuZ7WhnB7v7",
+          "type": "heal",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "healing"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "dJv36KHyIVsbD00p",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "bludgeoning",
+            "piercing",
+            "slashing"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "Idc1BbOMH5CiZis0",
+          "type": "save",
+          "sort": 100000,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "acid",
+            "bludgeoning",
+            "cold",
+            "fire",
+            "force",
+            "lightning",
+            "necrotic",
+            "piercing",
+            "poison",
+            "psychic",
+            "radiant",
+            "slashing",
+            "thunder"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:acid": "Idc1BbOMH5CiZis0",
+        "@any:bludgeoning": null,
+        "@any:cold": "Idc1BbOMH5CiZis0",
+        "@any:fire": "Idc1BbOMH5CiZis0",
+        "@any:force": "Idc1BbOMH5CiZis0",
+        "@any:healing": "rQwRKkuZ7WhnB7v7",
+        "@any:lightning": "Idc1BbOMH5CiZis0",
+        "@any:necrotic": "Idc1BbOMH5CiZis0",
+        "@any:piercing": null,
+        "@any:poison": "Idc1BbOMH5CiZis0",
+        "@any:psychic": "Idc1BbOMH5CiZis0",
+        "@any:radiant": "Idc1BbOMH5CiZis0",
+        "@any:slashing": null,
+        "@any:thunder": "Idc1BbOMH5CiZis0",
+        "@heal": "rQwRKkuZ7WhnB7v7",
+        "@heal:2": null,
+        "@heal:healing": "rQwRKkuZ7WhnB7v7",
+        "@save": null,
+        "@save:2": "Idc1BbOMH5CiZis0",
+        "@save:acid": "Idc1BbOMH5CiZis0",
+        "@save:bludgeoning": null,
+        "@save:bludgeoning:2": "Idc1BbOMH5CiZis0",
+        "@save:cold": "Idc1BbOMH5CiZis0",
+        "@save:dex": null,
+        "@save:dex:2": "Idc1BbOMH5CiZis0",
+        "@save:fire": "Idc1BbOMH5CiZis0",
+        "@save:force": "Idc1BbOMH5CiZis0",
+        "@save:lightning": "Idc1BbOMH5CiZis0",
+        "@save:necrotic": "Idc1BbOMH5CiZis0",
+        "@save:piercing": null,
+        "@save:piercing:2": "Idc1BbOMH5CiZis0",
+        "@save:poison": "Idc1BbOMH5CiZis0",
+        "@save:psychic": "Idc1BbOMH5CiZis0",
+        "@save:radiant": "Idc1BbOMH5CiZis0",
+        "@save:slashing": null,
+        "@save:slashing:2": "Idc1BbOMH5CiZis0",
+        "@save:thunder": "Idc1BbOMH5CiZis0"
+      }
+    },
+    "divine-intervention": {
+      "identifier": "divine-intervention",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "dnd5eactivity000",
+        "@utility:2": null
+      }
+    },
+    "dread-ambusher": {
+      "identifier": "dread-ambusher",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "DMVf7FTyTC2HCAf9",
+          "type": "damage",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "psychic"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "R5Vq2As7MZSnfYzL",
+          "type": "utility",
+          "sort": -100000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "MFog5fJxkSCrXOuY"
+          ]
+        },
+        {
+          "id": "NGiX54LWGJGvMMwL",
+          "type": "damage",
+          "sort": 100000,
+          "save": null,
+          "check": null,
+          "damage": [
+            "psychic"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "lTFP8ReMvpLlxoKg",
+          "type": "save",
+          "sort": 200000,
+          "save": {
+            "abilities": [
+              "wis"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "c63Z7OHbnzREMOTE"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "MFog5fJxkSCrXOuY",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        },
+        {
+          "id": "x1wPKl1K2XexAGkC",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@any:psychic": null,
+        "@damage": null,
+        "@damage:2": "NGiX54LWGJGvMMwL",
+        "@damage:psychic": null,
+        "@damage:psychic:2": "NGiX54LWGJGvMMwL",
+        "@effect": null,
+        "@save": "lTFP8ReMvpLlxoKg",
+        "@save/effect": null,
+        "@save:2": null,
+        "@save:wis": "lTFP8ReMvpLlxoKg",
+        "@utility": "R5Vq2As7MZSnfYzL",
+        "@utility/effect": "MFog5fJxkSCrXOuY",
+        "@utility:2": null
+      }
+    },
+    "fast-movement": {
+      "identifier": "fast-movement",
+      "type": "feat",
+      "activities": [],
+      "effects": [
+        {
+          "id": "Ln2upWfCALSwthX1",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "Ln2upWfCALSwthX1"
+      }
+    },
+    "hurl-through-hell": {
+      "identifier": "hurl-through-hell",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "vIY5Deb2vCh5POdP",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "cha"
+            ]
+          },
+          "check": null,
+          "damage": [
+            "psychic"
+          ],
+          "attack": null,
+          "effects": [
+            "nPpLxVmqDSREMOTE"
+          ]
+        },
+        {
+          "id": "0e3VQjiAyCisCoxN",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:psychic": "vIY5Deb2vCh5POdP",
+        "@save": "vIY5Deb2vCh5POdP",
+        "@save/effect": null,
+        "@save:2": null,
+        "@save:cha": "vIY5Deb2vCh5POdP",
+        "@save:psychic": "vIY5Deb2vCh5POdP",
+        "@utility": "0e3VQjiAyCisCoxN",
+        "@utility:2": null
+      }
+    },
+    "illusory-self": {
+      "identifier": "illusory-self",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "DEHSJ0MTQQkQ99wp",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "gagI2mmliCrnEv6w",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": null,
+        "@utility:2": "gagI2mmliCrnEv6w"
+      }
+    },
+    "indomitable": {
+      "identifier": "indomitable",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "84EBzlT1nDmNqhqM",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "84EBzlT1nDmNqhqM",
+        "@utility:2": null
+      }
+    },
+    "intimidating-presence": {
+      "identifier": "intimidating-presence",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "ZRHT8mOlea6T8XpP",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "wis"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "3LofAPFLZJMQJirN"
+          ]
+        },
+        {
+          "id": "Qr0vi4CEDfbdMNMa",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [
+        {
+          "id": "3LofAPFLZJMQJirN",
+          "sort": 0,
+          "statuses": [
+            "frightened"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "3LofAPFLZJMQJirN",
+        "@effect:frightened": "3LofAPFLZJMQJirN",
+        "@save": "ZRHT8mOlea6T8XpP",
+        "@save/effect": "3LofAPFLZJMQJirN",
+        "@save/effect:frightened": "3LofAPFLZJMQJirN",
+        "@save:2": null,
+        "@save:wis": "ZRHT8mOlea6T8XpP",
+        "@utility": "Qr0vi4CEDfbdMNMa",
+        "@utility:2": null
+      }
+    },
+    "lay-on-hands": {
+      "identifier": "lay-on-hands",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "gXZh9aGHcywV9huC",
+          "type": "heal",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "healing"
+          ],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "K6UeXQwTyDHWvis8",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:healing": "gXZh9aGHcywV9huC",
+        "@heal": "gXZh9aGHcywV9huC",
+        "@heal:2": null,
+        "@heal:healing": "gXZh9aGHcywV9huC",
+        "@utility": "K6UeXQwTyDHWvis8",
+        "@utility:2": null
+      }
+    },
+    "mindless-rage": {
+      "identifier": "mindless-rage",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "ZRnAQqrljKUkjX3X",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "Y9LOXK6Q4vot2cxi"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "Y9LOXK6Q4vot2cxi",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "Y9LOXK6Q4vot2cxi",
+        "@utility": "ZRnAQqrljKUkjX3X",
+        "@utility/effect": "Y9LOXK6Q4vot2cxi",
+        "@utility:2": null
+      }
+    },
+    "monks-focus": {
+      "identifier": "monks-focus",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "2ghJTBhilLrFn9xT",
+          "type": "utility",
+          "sort": -100000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "7xj7b6e8tDznDSrE",
+          "type": "utility",
+          "sort": 300000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "s4ICA7r2jpREMOTE",
+            "YIFZ91amdhREMOTE"
+          ]
+        },
+        {
+          "id": "EFzidO6yAapw8d60",
+          "type": "utility",
+          "sort": 200000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "g6EsrygI3mREMOTE"
+          ]
+        },
+        {
+          "id": "0MuRZ0Ur95xQTKFq",
+          "type": "utility",
+          "sort": 400000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "pGmNwB1r9AREMOTE"
+          ]
+        },
+        {
+          "id": "Iv2YrISquTZWEjjN",
+          "type": "utility",
+          "sort": 500000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "dpu7JGuLcHREMOTE",
+            "0KmRUEKMbyREMOTE"
+          ]
+        },
+        {
+          "id": "r0ou3Al6Dn3tgUC6",
+          "type": "utility",
+          "sort": 50000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "KpoKztsxm5yuJWk6",
+          "type": "heal",
+          "sort": 350000,
+          "save": null,
+          "check": null,
+          "damage": [
+            "temphp"
+          ],
+          "attack": null,
+          "effects": [
+            "6391LFme34REMOTE",
+            "qt1lHOyWJJREMOTE"
+          ]
+        },
+        {
+          "id": "R3sqnBDwAjve0FvW",
+          "type": "utility",
+          "sort": 600000,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "0rFfxtDAWtREMOTE",
+            "c4WKXznfQhREMOTE"
+          ]
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:temphp": "KpoKztsxm5yuJWk6",
+        "@heal": "KpoKztsxm5yuJWk6",
+        "@heal/effect": null,
+        "@heal:2": null,
+        "@heal:temphp": "KpoKztsxm5yuJWk6",
+        "@utility": null,
+        "@utility/effect": null,
+        "@utility:2": "r0ou3Al6Dn3tgUC6"
+      }
+    },
+    "natures-veil": {
+      "identifier": "natures-veil",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "E54BKGckr7WLLLqf",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "NOSQczI2MCQ5Ha8F"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "NOSQczI2MCQ5Ha8F",
+          "sort": 0,
+          "statuses": [
+            "invisible"
+          ],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "NOSQczI2MCQ5Ha8F",
+        "@effect:invisible": "NOSQczI2MCQ5Ha8F",
+        "@utility": "E54BKGckr7WLLLqf",
+        "@utility/effect": "NOSQczI2MCQ5Ha8F",
+        "@utility/effect:invisible": "NOSQczI2MCQ5Ha8F",
+        "@utility:2": null
+      }
+    },
+    "open-hand-technique": {
+      "identifier": "open-hand-technique",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "1jdSaWanuRrdkVs3",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "uQ474o5Wsv3sEAJK"
+          ]
+        },
+        {
+          "id": "XoaS0RtDCGAqrQsf",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "str"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        },
+        {
+          "id": "5Qgc0K3TfuonkPIG",
+          "type": "save",
+          "sort": 0,
+          "save": {
+            "abilities": [
+              "dex"
+            ]
+          },
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": [
+            "CwqWlqGeoCREMOTE"
+          ]
+        }
+      ],
+      "effects": [
+        {
+          "id": "uQ474o5Wsv3sEAJK",
+          "sort": 0,
+          "statuses": [],
+          "enchantment": false
+        }
+      ],
+      "expects": {
+        "@effect": "uQ474o5Wsv3sEAJK",
+        "@effect:prone": null,
+        "@save": null,
+        "@save/effect": null,
+        "@save/effect:prone": null,
+        "@save:2": "5Qgc0K3TfuonkPIG",
+        "@save:dex": "5Qgc0K3TfuonkPIG",
+        "@save:str": "XoaS0RtDCGAqrQsf",
+        "@utility": "1jdSaWanuRrdkVs3",
+        "@utility/effect": "uQ474o5Wsv3sEAJK",
+        "@utility:2": null
+      }
+    },
+    "preserve-life": {
+      "identifier": "preserve-life",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "dnd5eactivity000",
+          "type": "heal",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [
+            "healing"
+          ],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@any:healing": "dnd5eactivity000",
+        "@heal": "dnd5eactivity000",
+        "@heal:2": null,
+        "@heal:healing": "dnd5eactivity000"
+      }
+    },
+    "projected-ward": {
+      "identifier": "projected-ward",
+      "type": "feat",
+      "activities": [
+        {
+          "id": "THaODa86JJaeoWfL",
+          "type": "utility",
+          "sort": 0,
+          "save": null,
+          "check": null,
+          "damage": [],
+          "attack": null,
+          "effects": []
+        }
+      ],
+      "effects": [],
+      "expects": {
+        "@utility": "THaODa86JJaeoWfL",
+        "@utility:2": null
+      }
+    }
+  }
+}

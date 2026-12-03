@@ -17,23 +17,19 @@ const KEYS = {
   effect: ["enchantment", "id", "sort", "statuses"]
 };
 const keys = o => Object.keys(o).sort();
-// Stored data as it is: the official Net's save applies an effect id that is not on the item (the Core repairs it with a data
-// fix). The fixture keeps it, so `@save/effect` must not resolve there. Any other dangling reference is a mistake of ours.
-const DANGLING = { "official.json": { net: "cMQAYD7OnCQK6Ux9" } };
+const setOf = ({ book, part }) => part ? `.${book}.${part}` : book === "players-handbook" ? "" : `.${book}`;
 
 describe("selector fixtures", () => {
   it("there is one file per origin and per book, named after them", () => {
     expect(files.length).toBeGreaterThanOrEqual(2);
-    // The Player's Handbook keeps the two names the Core copied first; every other book adds its name.
-    for ( const f of files ) {
-      const { origin, book } = read(f);
-      expect(f).toBe(book === "players-handbook" ? `${origin}.json` : `${origin}.${book}.json`);
-    }
+    // The Player's Handbook keeps the two names the Core copied first; every other book adds its name, and a part of a book
+    // read on other origins than the rest of it (feats and class features) adds the part's.
+    for ( const f of files ) expect(f).toBe(`${read(f).origin}${setOf(read(f))}.json`);
   });
 
   it.each(files)("%s holds ids, types and discriminating data only", f => {
     const file = read(f);
-    expect(keys(file)).toEqual(KEYS.file);
+    expect(keys(file).filter(k => k !== "part")).toEqual(KEYS.file);
     expect(file.originVersion).toMatch(/^\d+\.\d+\.\d+$/);
     for ( const item of Object.values(file.items) ) {
       expect(keys(item)).toEqual(KEYS.item);
@@ -51,13 +47,13 @@ describe("selector fixtures", () => {
     }
   });
 
-  it.each(files)("%s: an activity applies effects of its own item, an expected id is on the item", f => {
+  it.each(files)("%s: an activity applies effect ids, an expected id is on the item", f => {
     for ( const [identifier, item] of Object.entries(read(f).items) ) {
       const activities = new Set(item.activities.map(a => a.id));
       const effects = new Set(item.effects.map(e => e.id));
-      for ( const a of item.activities ) for ( const id of a.effects ) {
-        expect(effects.has(id) || DANGLING[f]?.[identifier] === id, `${identifier} ${a.id}`).toBe(true);
-      }
+      // Stored data as it is: an official activity may apply an effect that is not on its item (the Net, several class features).
+      // The reference is kept; what must hold is that no selector is expected to resolve to such an id.
+      for ( const a of item.activities ) for ( const id of a.effects ) expect(id, `${identifier} ${a.id}`).toMatch(ID);
       for ( const [selector, id] of Object.entries(item.expects) ) {
         expect(selector).toMatch(/^@[a-z]+(:[a-z0-9-]+)*(\/effect(:[a-z0-9-]+)?)?$/);
         if ( id !== null ) expect((/^@effect|\/effect/.test(selector) ? effects : activities).has(id), `${identifier} ${selector}`).toBe(true);
@@ -65,9 +61,9 @@ describe("selector fixtures", () => {
     }
   });
 
-  it("for one book, every origin has the same items and asks the same selectors of each", () => {
+  it("for one book (or part of one), every origin has the same items and asks the same selectors of each", () => {
     const books = new Map();
-    for ( const file of files.map(read) ) books.set(file.book, [...(books.get(file.book) ?? []), file]);
+    for ( const file of files.map(read) ) books.set(setOf(file), [...(books.get(setOf(file)) ?? []), file]);
     for ( const [book, [first, ...others]] of books ) {
       expect(others.length, book).toBeGreaterThanOrEqual(1);
       for ( const other of others ) {
