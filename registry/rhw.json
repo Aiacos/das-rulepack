@@ -14535,7 +14535,7 @@
       "edition": "2024",
       "owner": "Harkon Lukas",
       "section": "trait",
-      "identifier": "regeneration",
+      "identifier": "rhw-harkon-lukas-regeneration",
       "page": 124,
       "srd": false,
       "text": {
@@ -14568,11 +14568,85 @@
           "by": "triage-w14-09",
           "at": "2026-12-01T10:51:46.864Z",
           "confidence": 0.75
+        },
+        "drafted": {
+          "by": "drafter-p2r-03",
+          "at": "2026-12-03T10:54:32.634Z",
+          "core": "0.297.1",
+          "rule": "696bc242c9c86afd4a5853a61770f1d2e9faed6ca63ad92919ebc4dcf8c63493",
+          "person": true,
+          "because": "atTurnStart"
+        },
+        "reading": {
+          "at": "2026-12-03T10:54:40.961Z",
+          "core": "0.297.1",
+          "rule": "696bc242c9c86afd4a5853a61770f1d2e9faed6ca63ad92919ebc4dcf8c63493",
+          "item": "373b33623b69afefa0d35a6a66f9f7c22d709751bc97f33389f4a8eb6c1a621c",
+          "delta": [
+            "atTurnStart"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "regeneration",
+          "carried": [
+            "regeneration"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-03T10:54:40.961Z",
+          "core": "0.297.1",
+          "rule": "696bc242c9c86afd4a5853a61770f1d2e9faed6ca63ad92919ebc4dcf8c63493",
+          "emits": "10e8d043b61ece2ee8b8f556a7ff4d7d1208752666921dfdc81b3d04652030ff",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "373b33623b69afefa0d35a6a66f9f7c22d709751bc97f33389f4a8eb6c1a621c"
+          }
         }
       },
       "hint": "core-generic",
       "why": "Healing at each of his turn starts when above 0 hit points; the heal activity is not auto-fired at turn start.",
-      "state": "triaged"
+      "sources": {
+        "gbS2gQliagtjCkRr": "rhw-harkon-lukas-regeneration"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Its regeneration heal is used automatically when its turn begins.",
+        "entry": {
+          "atTurnStart": {
+            "activity": "5cGvjZJIJVicjJ3d"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "startOfTurn"
+            },
+            "expect": {
+              "affects": "self"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "trigger-filter",
+            "count": 1
+          }
+        ],
+        "origin": "Harkon Lukas"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:hazlik/action/arcane-burst",

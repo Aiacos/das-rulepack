@@ -3798,6 +3798,53 @@
         "expect.damage.fraction=1;given.roll=failedSave"
       ],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-p2s-01",
+      "at": "2026-12-03T10:54:35.379Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.85,
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "psychic"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "stunned"
+            },
+            "ends": "casterTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "psychic"
+            }
+          }
+        }
+      ],
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;expect.damage.type=psychic;given.roll=savedSave"
+      ],
+      "withFirst": true
     }
   },
   {

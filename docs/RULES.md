@@ -425,6 +425,7 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 |---|---|---|---|
 | Flyby | Monster feature | p.243 | Held: the engine already does it |
 | Forbidden Knowledge (Azalin Rex) | Monster feature | p.62 | Held: the engine already does it |
+| Regeneration (Harkon Lukas) | Monster feature | p.124 | Held: not reviewed yet |
 | Death Curse (Mist Wanderer) | Monster feature | p.256 | Held: the engine already does it |
 | Swarm (Swarm of Infesting Insects) | Monster feature | p.271 | Held: the engine already does it |
 | Swarm (Swarm of Zombie Limbs) | Monster feature | p.282 | Held: the engine already does it |
@@ -560,7 +561,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-157 rules: 95 played, 62 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 57 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 229 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 3, review disagrees 92, reviewer unsure 5, reviewer could not express it 22, the source gives no page: a person supplies it 4).
+157 rules: 95 played, 62 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 57 of them partial (part of the entry left to the table). 64 of them engineered (Ruling R43): proven by a recorded play, not by a review. 230 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 92, reviewer unsure 5, reviewer could not express it 22, the source gives no page: a person supplies it 4).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell
