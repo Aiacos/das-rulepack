@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Shadow Blade: for a caster whose melee weapons are spellcasting foci (the 2024 Bladesinger's Training in War and Song),
+  the conjured blade is marked as a focus too, so a spell with Somatic and Material components can be cast with it in
+  hand. Played on a test world by script.
 - Pipeline, Ruling R53: `npm run pipeline -- withdraw <key> --by engineer-<name>` takes away a drafted rule that waits in
   the review queue, so that the entry can be written again as an engineered rule proven by a recorded play. Nothing is
   accepted by it: the withdrawn rule ships nothing.

@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { diceForLevel, bladeData, inShadow, isThrown, isBladeIdentifier, sharedEnchantments, turnAdvanced, BLADE_IDENTIFIER }
+import { diceForLevel, bladeData, bladeIsFocus, inShadow, isThrown, isBladeIdentifier, sharedEnchantments, turnAdvanced, BLADE_IDENTIFIER }
   from "../scripts/core/shadow-blade.mjs";
 
 describe("Shadow Blade (XGE p.164)", () => {
@@ -75,5 +75,19 @@ describe("Shadow Blade: enchantments shared with the caster's other weapons", ()
     expect(sharedEnchantments([weapon("blade")], "blade", A)).toEqual([]);
     expect(sharedEnchantments([weapon("rapier", [song])], "blade", A)).toEqual([]);
     expect(sharedEnchantments([weapon("rapier", [song]), weapon("blade")], "blade", "")).toEqual([]);
+  });
+});
+
+describe("Shadow Blade: a spellcasting focus for a caster whose melee weapons are foci", () => {
+  it("is one for the 2024 feature, by its identifier and the rules it states", () => {
+    expect(bladeIsFocus([{ identifier: "bladesong", rules: "2024" }, { identifier: "training-in-war-and-song", rules: "2024" }])).toBe(true);
+  });
+
+  it("is not for the earlier printing of the same feature, for another feature, or for no feature", () => {
+    expect(bladeIsFocus([{ identifier: "training-in-war-and-song", rules: "2014" }])).toBe(false);
+    expect(bladeIsFocus([{ identifier: "training-in-war-and-song" }])).toBe(false);
+    expect(bladeIsFocus([{ identifier: "war-caster", rules: "2024" }])).toBe(false);
+    expect(bladeIsFocus([])).toBe(false);
+    expect(bladeIsFocus(undefined)).toBe(false);
   });
 });

@@ -7,10 +7,11 @@
  *  - An attack with the blade against a target in dim light or darkness is rolled with advantage.
  *  - A thrown blade dissipates when the turn ends (20 s later outside combat).
  *  - The blade receives the enchantments an effect of the caster has put on all its other weapons (Bladesong's Bladework).
+ *  - For a caster whose melee weapons are spellcasting foci (the 2024 Bladesinger), the blade is one too.
  */
 
 import { MODULE_ID, DAS_ID } from "./constants.mjs";
-import { SPELL_IDENTIFIER, bladeData, inShadow, isBladeIdentifier, isThrown, sharedEnchantments, turnAdvanced }
+import { SPELL_IDENTIFIER, bladeData, bladeIsFocus, inShadow, isBladeIdentifier, isThrown, sharedEnchantments, turnAdvanced }
   from "./core/shadow-blade.mjs";
 
 const FLAG = "shadowBlade";
@@ -65,7 +66,22 @@ async function ensureBlade(activity, level) {
     await keep.setFlag(MODULE_ID, FLAG, { spell: spell.uuid, level, thrown: false });
   }
   if ( keep ) await shareEnchantments(actor, keep).catch(err => console.error(`${MODULE_ID} | Shadow Blade:`, err));
+  if ( keep ) await markAsFocus(actor, keep).catch(err => console.error(`${MODULE_ID} | Shadow Blade:`, err));
   return keep ?? null;
+}
+
+/**
+ * The blade is a spellcasting focus when its caster's melee weapons are (core/shadow-blade.mjs `bladeIsFocus`): dnd5e and
+ * DAS · Core read that from the weapon's `foc` property.
+ * @param {Actor5e} actor
+ * @param {Item5e} blade
+ */
+async function markAsFocus(actor, blade) {
+  if ( blade.system.properties?.has?.("foc") ) return;
+  const features = actor.items.filter(i => i.type === "feat")
+    .map(i => ({ identifier: i.system.identifier, rules: i.system.source?.rules }));
+  if ( !bladeIsFocus(features) ) return;
+  await blade.update({ "system.properties": [...blade.system.properties, "foc"] });
 }
 
 /**

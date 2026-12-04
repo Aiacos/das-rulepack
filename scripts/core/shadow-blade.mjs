@@ -127,3 +127,17 @@ export function sharedEnchantments(weapons, bladeId, actorUuid) {
   }
   return out;
 }
+
+/** The feature that makes a melee weapon its bearer is proficient with a spellcasting focus (Heroes of Faerûn p.27). */
+export const WEAPON_FOCUS_FEATURE = "training-in-war-and-song";
+
+/**
+ * Is the blade a spellcasting focus for this caster? The Bladesinger of Heroes of Faerûn (2024 rules) may use a melee weapon it
+ * is proficient with as a focus for its Wizard spells, and the blade counts as a simple melee weapon its caster is proficient
+ * with (XGE p.164). The earlier printing of the subclass has a feature of the same name that says nothing of the kind, so the
+ * feature must state the 2024 rules.
+ * @param {Array<{identifier?: string, rules?: string}>} features  The caster's features as plain data.
+ */
+export function bladeIsFocus(features) {
+  return (features ?? []).some(f => (f?.identifier === WEAPON_FOCUS_FEATURE) && (String(f?.rules ?? "") === "2024"));
+}
