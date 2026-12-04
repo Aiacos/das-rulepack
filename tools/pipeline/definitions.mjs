@@ -80,6 +80,8 @@ const DEFINED = {
     startOfTurn: def("The creature starts its turn (no area involved).", MOMENT_FROM),
     endOfTurn: def("The creature ends its turn (no area involved).", MOMENT_FROM),
     originTurnStart: def("The creature that placed the effect starts its turn.", MOMENT_FROM),
+    movesWillingly: def("The bearer of the effect has moved of its own accord, all moves added up while it carries the effect,"
+      + " at least the declaration's distance; being pushed, pulled, carried or teleported does not count.", MOMENT_FROM),
     preAttackRoll: def("The creature is about to make an attack roll against the target.", MOMENT_FROM),
     castsSpell: def("A hostile creature within range and in sight casts a spell.", MOMENT_FROM),
     isMissed: def("An attack has just missed the creature.", MOMENT_FROM),

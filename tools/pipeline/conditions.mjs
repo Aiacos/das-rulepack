@@ -69,7 +69,24 @@ export const EXCLUDED_FACTS = Object.freeze({
   "source.seesTarget": "vision holds by default when vision is off or no token is placed: neither review nor play tells",
   "target.seesSource": "vision holds by default when vision is off or no token is placed: neither review nor play tells",
   "source.allyNearTarget": "an ally of the user near the target: no reader asked for it, and a scenario stages no ally",
-  "target.hasTempHp": "no reader asked for it, and temporary hit points have no word in the assertion vocabulary"
+  "target.hasTempHp": "no reader asked for it, and temporary hit points have no word in the assertion vocabulary",
+  // Listed in the engine's catalogue since DAS · Core 0.298.0 (core/recipes.mjs FACTS, "lot 6"). Left out until a ruling admits
+  // them with a given word each: none of them has one in the assertion vocabulary yet.
+  "source.hasFeature": "its argument is an identifier (a feature of the user): a free string, a person's to write",
+  "source.inBrightLight": "the light where the user stands: no given word says a light level, and a scenario stages none",
+  "source.inDimLight": "the light where the user stands: no given word says a light level, and a scenario stages none",
+  "source.inDarkness": "the light where the user stands: no given word says a light level, and a scenario stages none",
+  "target.inBrightLight": "the light where the target stands: no given word says a light level, and a scenario stages none",
+  "target.inDimLight": "the light where the target stands: no given word says a light level, and a scenario stages none",
+  "target.inDarkness": "the light where the target stands: no given word says a light level, and a scenario stages none",
+  "target.allied": "the target is on the user's side: no given word says an ally target, and no reader asked for it",
+  "target.hasNotActed": "the target has not acted yet this combat: turn order has no given word, and no reader asked for it",
+  "target.speedZero": "the target's Speed is 0: no given word says a speed, and no reader asked for it",
+  "target.atZero": "the target is at 0 hit points: targetHp has no word for it, and no reader asked for it",
+  "target.grappledBySource": "the target is grappled by the user itself: targetStatus does not say who grapples",
+  "target.immuneTo": "the target is immune to a condition: an immunity has no given word, and no reader asked for it",
+  "combat.firstRound": "the first round of a combat: no given word says a round, and a scenario stages no new combat",
+  "spell.castLevelAtLeast": "the level a spell is cast at: no given word says a slot level, and no reader asked for it"
 });
 
 const isObject = (v) => v !== null && typeof v === "object" && !Array.isArray(v);

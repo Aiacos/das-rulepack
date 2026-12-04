@@ -24,9 +24,9 @@ const COMMITTED = {
   // core/recipes.mjs FACT_ARG_OPTIONS.size (Ruling R30: `given.targetSizeAtMost`, the argument of target.sizeAtMost).
   size: ["tiny", "sm", "med", "lg", "huge", "grg"],
   moment: ["isHit", "isDamaged", "leavesReach", "enemyDisengages", "enter", "turnStart", "turnEnd", "moves", "preDamageRoll",
-    "hit", "failedSave", "savedSave", "startOfTurn", "endOfTurn", "originTurnStart", "preAttackRoll", "castsSpell", "isMissed",
-    "enemyTurnEnd", "isTargeted", "isAttacked", "enemyAttacks", "allyAttacks", "gainsCondition", "allyIsHit", "allyIsDamaged",
-    "enemyAttacked", "falls", "allyFalls", "savesAgainst", "inArea"]
+    "hit", "failedSave", "savedSave", "startOfTurn", "endOfTurn", "originTurnStart", "movesWillingly", "preAttackRoll",
+    "castsSpell", "isMissed", "enemyTurnEnd", "isTargeted", "isAttacked", "enemyAttacks", "allyAttacks", "gainsCondition",
+    "allyIsHit", "allyIsDamaged", "enemyAttacked", "falls", "allyFalls", "savesAgainst", "inArea"]
 };
 const PACK = { roll: ROLLS, affects: AFFECTS, denies: DENIES, rollMode: ROLL_MODES, rollOn: ROLL_ON, rollFor: ROLL_FOR,
   fraction: FRACTIONS.map(String), leavesBecause: LEAVE_REASONS, given: GIVEN_FIELDS, targetHp: TARGET_HP,

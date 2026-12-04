@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Pipeline: the engine's new trigger moment `movesWillingly` (the bearer of an effect has moved of its own accord, all
+  moves added up, at least a given distance while carrying it; pushed, pulled, carried or teleported does not count) has
+  its definition for drafters and reviewers, so the batch commands run again on DAS · Core 0.298.0. The fifteen condition
+  facts the engine now lists in its catalogue (light levels, `target.allied`, `target.atZero`, `combat.firstRound`,
+  `spell.castLevelAtLeast` and others) and the declaration fields `distance` and `fromMark` are named as not a drafter's,
+  each with why; no drafter word changes.
+
 - Shadow Blade: for a caster whose melee weapons are spellcasting foci (the 2024 Bladesinger's Training in War and Song),
   the conjured blade is marked as a focus too, so a spell with Somatic and Material components can be cast with it in
   hand. Played on a test world by script.

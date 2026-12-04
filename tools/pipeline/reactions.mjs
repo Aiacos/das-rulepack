@@ -117,6 +117,8 @@ export const EXCLUDED_REACTION = Object.freeze({
   "triggers.reaction.free": "a reaction that costs no reaction (a riposte inside a parry): which reaction it belongs to has no"
     + " word, and alone it would fire on every miss",
   "triggers.reaction.defends": "a preAttackRoll declaration of the target's item: not a hit or a miss",
+  "triggers.reaction.distance": "how far the bearer must move of its own accord: for movesWillingly only, not a reaction",
+  "triggers.reaction.fromMark": "a declaration that rides on a mark the engine places on a hit: needs via, which is refused",
   "step.use.advantage": "the reaction's attack is rolled with advantage: no word for it",
   "step.use.consume": "the reaction uses nothing of itself (a pool pays): no word for what pays",
   "step.use.free": "the use costs no reaction: which reaction it belongs to has no word",
