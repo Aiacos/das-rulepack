@@ -33558,42 +33558,16 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "code",
-      "rule": {
-        "handledIn": "code",
-        "adds": "Casting it makes one melee attack with a weapon you hold (you choose if you hold several). From 5th level the attack adds 1d8 thunder on a hit (2d8 at 11th, 3d8 at 17th). A target that is hit is sheathed until the start of your next turn: if it moves 5 feet or more of its own will, it takes 1d8 thunder (one more die at 5th, 11th and 17th) and the spell ends. Pushes and pulls by the engine do not set it off.",
-        "code": "scripts/blade-cantrips.mjs",
-        "origins": [
-          "ddb-importer"
-        ]
-      },
-      "legacy": true,
-      "legacyStatus": "played",
+      "verdict": "core",
       "evidence": {
-        "gates": {
-          "at": "2026-11-30T22:15:52.295Z",
-          "core": "0.297.1",
-          "rule": "dd1a11a9a05e32b8c0bbe3b9264d37f1c4a13d003a9236e2fd26d3d7c47e5e63",
-          "emits": "bfd518fc2d8fdb25789bf4a3d8161ad04d26e227f2a29f4eddf8db3ee9b5aee3",
-          "passed": [
-            "schema",
-            "validator",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "noted": [
-            "ids"
-          ],
-          "items": {
-            "ddb-importer": "4d7582231a5e2c37fe979ed22f54f57c4fa0c96731dbb51732c079c031abf43d"
-          }
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-04T10:30:00.000Z"
         }
       },
-      "order": 0,
-      "note": "Booming Blade and Green-Flame Blade have no entry: the whole rule is in scripts/blade-cantrips.mjs (Foundry glue) and\nscripts/core/blade-cantrips.mjs (pure rules), which recognise the two spells by their identifier.",
+      "why": "DAS · Core has an entry under this identifier",
       "srd": false,
-      "state": "drafted"
+      "state": "triaged"
     },
     {
       "key": "tce:spell:dream-of-the-blue-veil",

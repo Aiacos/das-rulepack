@@ -42,7 +42,7 @@ Install and enable DAS · Core (`dnd5e-combat`) first: the pack only adds rules 
 ## ✨ What it covers
 
 <!-- auto:summary -->
-**202 rules** from **15 rulebooks**: 138 played in a running world, 64 validated by the engine's
+**201 rules** from **15 rulebooks**: 137 played in a running world, 64 validated by the engine's
 validator but not played.
 The full list, book by book — what each rule adds, where it is handled, how far it was checked: **[docs/RULES.md](https://github.com/Aiacos/das-rulepack/blob/master/docs/RULES.md)**.
 <!-- /auto:summary -->
@@ -70,8 +70,8 @@ The counts and their methods are in `docs/books.json`; the "This pack" column is
 
 | | Books | Entries | DAS · Core | This pack | Core + pack | Monsters resolved |
 |---|---:|---:|---:|---:|---|---:|
-| **All rulebooks** | **43** | **8022** | **2465** | **196 (+4)** | `███████░░░░░░░░░░░░░` 33% | **1232 / 2620** |
-| A. Official Foundry module | 10 | 3754 | 1266 | 133 (+3) | `███████░░░░░░░░░░░░░` 37% | 546 / 841 |
+| **All rulebooks** | **43** | **8022** | **2465** | **195 (+4)** | `███████░░░░░░░░░░░░░` 33% | **1232 / 2620** |
+| A. Official Foundry module | 10 | 3754 | 1266 | 132 (+3) | `███████░░░░░░░░░░░░░` 37% | 546 / 841 |
 | B. Not on Foundry | 33 | 4268 | 1199 | 63 (+1) | `██████░░░░░░░░░░░░░░` 30% | 686 / 1779 |
 
 Entries are spells, class and subclass features, feats, species traits, options, items and monsters. A monster is one entry, counted under DAS · Core when it is fully resolved (no feature of its stat block left open); the last column repeats that share, which is already in the totals and the bars.
@@ -82,7 +82,7 @@ DAS · Core itself automates the official modules it was written against (see th
 
 | Code | Title | Year | Group | Foundry module | Entries | DAS · Core | This pack | Core + pack | Monsters resolved |
 |---|---|---|---|---|---:|---:|---:|---|---:|
-| TCE | Tasha's Cauldron of Everything | 2020 | supplement | `dnd-tashas-cauldron` | 463 | 59 | 8 | `█░░░░░░░░░` 14% | 5 / 20 |
+| TCE | Tasha's Cauldron of Everything | 2020 | supplement | `dnd-tashas-cauldron` | 463 | 59 | 7 | `█░░░░░░░░░` 14% | 5 / 20 |
 | XDMG | Dungeon Master's Guide (2024) | 2024 | core | `dnd-dungeon-masters-guide` | 586 | 117 | 2 | `██░░░░░░░░` 20% | 1 / 2 |
 | XPHB | Player's Handbook (2024) | 2024 | core | `dnd-players-handbook` | 1119 | 519 | 16 (+3) | `█████░░░░░` 48% | 7 / 15 |
 | EFA | Eberron: Forge of the Artificer | 2025 | setting | `dnd-forge-artificer` | 114 | 15 | 11 | `██░░░░░░░░` 23% | 15 / 27 |
@@ -92,7 +92,7 @@ DAS · Core itself automates the official modules it was written against (see th
 | AU | Arcana Unleashed | 2026 | — | `dnd-arcana-unleashed` | 238 | 20 | 1 | `█░░░░░░░░░` 9% | 20 / 38 |
 | RHW | Ravenloft: The Horrors Within | 2026 | — | `dnd-ravenloft-horrors-within` | 132 | 71 | 6 | `██████░░░░` 58% | 37 / 69 |
 | WOW | Dungeons & Dragons: World of Warcraft | 2026 | — | `dnd-world-warcraft` | 405 | 73 | 11 | `██░░░░░░░░` 21% | 69 / 125 |
-| **Total** | 10 books |  |  |  | **3754** | **1266** | **133 (+3)** | `████░░░░░░` 37% | **546 / 841** |
+| **Total** | 10 books |  |  |  | **3754** | **1266** | **132 (+3)** | `████░░░░░░` 37% | **546 / 841** |
 
 Not in the rulebook catalogue, measured from the module itself and counted like any other book: Ravenloft: The Horrors Within (RHW; version 2.0.0, the module's own compendia, read from the test world, 2026-11-20); Arcana Unleashed (AU; version 1.0.2, the module's own compendia, read from the files of the installed package, 2026-11-20); Dungeons & Dragons: World of Warcraft (WOW; version 1.1.0, the module's own compendia, read from the files of the installed package, 2026-11-20).
 
@@ -150,7 +150,7 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
-| Spells | 21 | 10 | 6 | `████████░░` 76% |
+| Spells | 21 | 10 | 5 | `███████░░░` 71% |
 | Class and subclass features | 276 | 30 | 2 | `█░░░░░░░░░` 12% |
 | Feats | 15 | 5 | 0 | `███░░░░░░░` 33% |
 | Options (invocations, metamagic, manoeuvres…) | 47 | 8 | 0 | `██░░░░░░░░` 17% |
@@ -661,16 +661,18 @@ Counts of 2026-11-19, monsters of 2026-11-20 (docs/books.json); packages read on
 
 ## ⚠️ Known limitations
 
-Booming Blade and Green-Flame Blade act on creatures the player does not own, so part of them runs on the active GM's
-client, which checks again what it reads: see [What the GM's client does on a player's behalf](https://github.com/Aiacos/das-rulepack/blob/master/docs/GM-CLIENT.md).
+Green-Flame Blade acts on a creature the player does not own, so part of it runs on the active GM's client, which checks
+again what it reads: see [What the GM's client does on a player's behalf](https://github.com/Aiacos/das-rulepack/blob/master/docs/GM-CLIENT.md).
 
-- Booming Blade, Green-Flame Blade: the cast is counted by the engine as an attack with the weapon, not as a spell. A caster
-  with Extra Attack is therefore still offered the other attacks of the Attack action, which the spell does not give; a
-  Counterspell or a silence does not stop it; the components are not checked. A way to tell the engine that such a cast
-  takes the Magic action is one of the blocks asked for in issue #69.
-- Booming Blade, Green-Flame Blade: the first activity of the spell is replaced by the attack; the other activities of the
-  imported item (its hand-rolled damage) stay as they are and are not needed.
-- Booming Blade: a teleport is not counted as moving. Outside combat the energy lasts 6 seconds of world time.
+- Booming Blade is no longer handled by the pack: DAS · Core ships its own rule for it since 0.298.0, and the pack registers
+  nothing under an identifier the engine has rules for (docs/PIPELINE.md, Ruling R50). On an older DAS · Core the spell is
+  left as the imported item gives it.
+- Green-Flame Blade: the cast is counted by the engine as an attack with the weapon, not as a spell. A caster with Extra
+  Attack is therefore still offered the other attacks of the Attack action, which the spell does not give; a Counterspell or
+  a silence does not stop it; the components are not checked. A way to tell the engine that such a cast takes the Magic
+  action is one of the blocks asked for in issue #69.
+- Green-Flame Blade: the first activity of the spell is replaced by the attack; the other activities of the imported item
+  (its hand-rolled damage) stay as they are and are not needed.
 - Green-Flame Blade: the second creature is chosen among the tokens within 5 feet of the target, the caster excepted; whether
   the caster can see it is left to the table.
 
@@ -686,7 +688,7 @@ client, which checks again what it reads: see [What the GM's client does on a pl
 - Otto's Irresistible Dance (2014): the Disadvantage on Dexterity saving throws is not automated.
 - Tasha's Cauldron of Everything now has an official Foundry module. The pack's rules for its spells were written against
   the items imported by DDB Importer and were not checked against the official module's items: the rules that name an
-  activity or an effect id may do nothing on them (Booming Blade and Green-Flame Blade go by identifier alone).
+  activity or an effect id may do nothing on them (Green-Flame Blade goes by identifier alone).
 - Life Sense, Ghostly Gaze: they need DAS · Core 0.287.0 or later (the `sense` key). They were played on features made by
   hand that carry the identifier, not on an imported creature or an imported invocation.
 - Maximilian's Earthen Grasp, Whirlwind, Wrath of Nature, Bones of the Earth: no rule yet. Getting free of them takes an action and an
@@ -717,7 +719,7 @@ docs/
   PIPELINE.md              how to run the rulebook pipeline
 registry/
   <code>.json              one record per rulebook entry, rules included: the source of the book modules
-  legacy.json              the 24 rules that predate the pipeline, with a fingerprint of each as migrated
+  legacy.json              the 23 rules that predate the pipeline, with a fingerprint of each as migrated
 tools/books-progress.mjs   writes the generated blocks of this README and of docs/RULES.md (`npm run books`)
 tools/pipeline/            the rulebook pipeline: inventory, triage, gates, generation of the book modules
 tests/
@@ -739,13 +741,13 @@ record of a book comes from the inventory (`npm run inventory -- <BOOK> <kind|al
 spells, feats, optional features, class and subclass features, species and their traits, backgrounds, items and monster
 features. A rule is a record whose verdict is `entry` or `code` and that carries a `rule`; drafting that `rule` through
 the pipeline is not built yet, so a person writes it into the record and the gates check it. `sense` records exist only
-among the legacy rules: inventory never produces one. The 24 rules that predate the pipeline are
+among the legacy rules: inventory never produces one. The 23 rules that predate the pipeline are
 *legacy* (`registry/legacy.json`): editing in place anything the module emits for one (its rule, identifier, name, book,
 page, kind, verdict, status or `alsoIn`) makes the gates fail and `build:rules` refuse, until it is redone through the
 pipeline (docs/PIPELINE.md, "Legacy rules"). A book of group A or B is laid out the same way; the
 group comes from `docs/foundry-modules.json` alone.
 
-**Rules handled in code** (Shadow Blade, the blade cantrips, Psychic Veil, Dreadful Strikes) keep their code where it was:
+**Rules handled in code** (Shadow Blade, Green-Flame Blade, Psychic Veil, Dreadful Strikes) keep their code where it was:
 `scripts/<rule>.mjs` for the Foundry hooks and `scripts/core/<rule>.mjs` for the pure rules. Only their metadata (and their
 entry, when they have one) sits in the registry and the generated book module, which names the script in `code`. Moving
 the scripts under a per-book

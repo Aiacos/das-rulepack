@@ -1,5 +1,5 @@
 // What the pack must register, derived from registry/ at test time with the generator's own functions (not a test file: no
-// `.test.` in its name). The tests that pin the 24 legacy rules compare against a list written in the test; every other rule is
+// `.test.` in its name). The tests that pin the 23 legacy rules compare against a list written in the test; every other rule is
 // checked against this, so a rule added through the pipeline needs no edit of a test, only `npm run build:rules`.
 import { readdirSync, readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";

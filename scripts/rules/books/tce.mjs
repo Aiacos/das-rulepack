@@ -10,19 +10,6 @@ import { book } from "../book.mjs";
 export const BOOK = "TCE";
 
 export const RULES = book(BOOK, [
-  // Booming Blade and Green-Flame Blade have no entry: the whole rule is in scripts/blade-cantrips.mjs (Foundry glue) and
-  // scripts/core/blade-cantrips.mjs (pure rules), which recognise the two spells by their identifier.
-  {
-    "identifier": "booming-blade",
-    "name": "Booming Blade",
-    "page": 106,
-    "kind": "spell",
-    "status": "played",
-    "handledIn": "code",
-    "adds": "Casting it makes one melee attack with a weapon you hold (you choose if you hold several). From 5th level the attack adds 1d8 thunder on a hit (2d8 at 11th, 3d8 at 17th). A target that is hit is sheathed until the start of your next turn: if it moves 5 feet or more of its own will, it takes 1d8 thunder (one more die at 5th, 11th and 17th) and the spell ends. Pushes and pulls by the engine do not set it off.",
-    "code": "scripts/blade-cantrips.mjs"
-  },
-
   {
     "identifier": "green-flame-blade",
     "name": "Green-Flame Blade",

@@ -69,7 +69,8 @@ describe("progress by rulebook", () => {
       expect(f.core + f.pack, b.code).toBeLessThanOrEqual(f.total);
     }
     expect(figures(book("XGE"))).toMatchObject({ pack: 61, refined: 0 });
-    // The audit does not see the two legacy rules handled in code alone; the pipeline keeps adding rules to this book.
+    // The audit does not see the legacy rule handled in code alone (Green-Flame Blade); the pipeline keeps adding rules to
+    // this book.
     expect(figures(book("TCE"))).toMatchObject({ audit: 3 });
     expect(figures(book("TCE")).pack).toBeGreaterThanOrEqual(5);
     // The pipeline keeps adding rules to this book: its three completed engine entries are pinned, its own rules counted.

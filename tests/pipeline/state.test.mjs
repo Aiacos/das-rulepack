@@ -66,12 +66,12 @@ describe("stateOf and rule-stamped evidence", () => {
     expect(stateOf(edited)).toBe("drafted");
   });
 
-  // Legacy pin: the records that claim `legacy` are the 24 keys of registry/legacy.json, each in the state it had.
-  it("legacy states unchanged for the 24", () => {
+  // Legacy pin: the records that claim `legacy` are the 23 keys of registry/legacy.json, each in the state it had.
+  it("legacy states unchanged for the 23", () => {
     const { records, legacyKeys } = fromRegistry();
     const ruled = records.filter((r) => r.rule && r.legacy === true);
     expect(ruled.map((r) => r.key).sort()).toEqual(legacyKeys);
-    expect(ruled).toHaveLength(24);
+    expect(ruled).toHaveLength(23);
     for (const r of ruled) {
       expect(r.legacy, r.key).toBe(true);
       // The state saved in the registry was derived before rule-stamped evidence existed.

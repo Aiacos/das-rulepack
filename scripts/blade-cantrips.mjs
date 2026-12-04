@@ -1,21 +1,22 @@
 /**
- * Booming Blade and Green-Flame Blade — Foundry glue. The rules are in core/blade-cantrips.mjs.
+ * Green-Flame Blade — Foundry glue. The rules are in core/blade-cantrips.mjs.
  *
  * The imported items carry "damage" activities meant to be clicked by hand after an attack. Here using the spell
  * makes one melee attack with a weapon the caster holds.
  *
  *  - Caster's client: the use of the spell is replaced by the weapon's attack, whose chat card is marked; from 5th level the
  *    extra dice are added to the weapon's damage roll.
- *  - Active GM's client: when the engine has settled that attack and it hit, the booming energy is placed on the target
- *    (Booming Blade), or the caster is asked which creature the fire leaps to (Green-Flame Blade). Everything that touches
- *    another creature is done here, from what the engine recorded on the card — never from numbers sent by a player.
- *  - Active GM's client: a sheathed target that moves 5 feet or more of its own will takes the thunder damage; the energy
- *    leaves at the start of the caster's next turn.
+ *  - When the engine has settled that attack and it hit, the caster is asked which creature the fire leaps to; the active
+ *    GM's client applies it. Everything that touches another creature is done there, from what the engine recorded on the
+ *    card — never from numbers sent by a player.
+ *
+ * Booming Blade was handled here too until DAS · Core 0.298.0, which ships its own rule for it (identifier `booming-blade`):
+ * by Ruling R50 the pack registers and handles nothing under an identifier the engine has rules for, so this file no longer
+ * touches that spell.
  */
 
 import { MODULE_ID, DAS_ID } from "./constants.mjs";
-import { BLADE_CANTRIPS, hitFormula, leapFormula, moveDice, hitTargets, withinLeap, movedEnough, carriedMove }
-  from "./core/blade-cantrips.mjs";
+import { BLADE_CANTRIPS, hitFormula, leapFormula, hitTargets, withinLeap } from "./core/blade-cantrips.mjs";
 
 const LEAP_QUERY = `${MODULE_ID}.greenFlameLeap`;
 const loc = (key, data) => data ? game.i18n.format(`DASRULEPACK.${key}`, data) : game.i18n.localize(`DASRULEPACK.${key}`);
@@ -133,21 +134,6 @@ async function trusted(message, mark) {
   return { kind: mark.kind, spell: spell.uuid, level: casterLevel(actor) };
 }
 
-/** Active GM: the booming energy on the target that was hit. */
-async function sheathe(message, mark, tokenUuid) {
-  const token = await fromUuid(tokenUuid);
-  const spell = await fromUuid(mark.spell);
-  if ( !token?.actor || !spell?.actor ) return;
-  const old = token.actor.effects.filter(e => e.flags?.[MODULE_ID]?.booming).map(e => e.id);
-  if ( old.length ) await token.actor.deleteEmbeddedDocuments("ActiveEffect", old);
-  await token.actor.createEmbeddedDocuments("ActiveEffect", [{
-    name: loc("Blade.Sheathed"), img: spell.img, origin: spell.uuid, duration: { rounds: 1 },
-    description: loc("Blade.SheathedHint", { dice: moveDice(mark.level) }),
-    flags: { [MODULE_ID]: { booming: { caster: spell.actor.uuid, dice: moveDice(mark.level), token: token.uuid, from: { x: token.x, y: token.y },
-      time: game.time.worldTime } } }
-  }]);
-}
-
 /** Active GM: an attack marked as a blade cantrip has just been settled by the engine. */
 async function onSettledForGM(message) {
   const settled = settledBlade(message);
@@ -156,9 +142,8 @@ async function onSettledForGM(message) {
   const { hits } = settled;
   const mark = await trusted(message, settled.mark);
   if ( !mark ) return message.setFlag(MODULE_ID, "blade", { ...settled.mark, done: true });
-  // Booming Blade ends here; Green-Flame Blade stays open until the leap is chosen (or there is nothing to leap to).
-  if ( (mark.kind === "booming-blade") || !hits.length ) await message.setFlag(MODULE_ID, "blade", { ...mark, done: true });
-  if ( (mark.kind === "booming-blade") && hits.length ) await sheathe(message, mark, hits[0]);
+  // A hit stays open until the leap is chosen; a miss (nothing to leap from) ends here.
+  if ( !hits.length ) await message.setFlag(MODULE_ID, "blade", { ...mark, done: true });
 }
 
 /** The creatures the fire can leap to: within 5 feet of the target, not the target, not the caster's own token. */
@@ -221,55 +206,6 @@ function onUpdateMessage(message) {
   if ( message.isAuthor ) askLeap(message).catch(err => console.error(`${MODULE_ID} | Green-Flame Blade:`, err));
 }
 
-/* -------------------------------------------- */
-/*  Booming energy                              */
-/* -------------------------------------------- */
-
-const boomingOf = actor => actor?.effects.find(e => e.flags?.[MODULE_ID]?.booming) ?? null;
-
-/** updateToken, active GM: a sheathed creature moves of its own will. */
-function onUpdateToken(token, changes, options) {
-  if ( !isActiveGM() || !(("x" in changes) || ("y" in changes)) ) return;
-  // Pushed, pulled, carried or teleported: the engine's own marks, then the waypoints of the movement Foundry records.
-  if ( options?.[DAS_ID]?.forced || options?.[DAS_ID]?.forcedMove ) return;
-  if ( carriedMove((options?._movement?.[token.id] ?? token.movement)?.passed?.waypoints) ) return;
-  const effect = boomingOf(token.actor);
-  const state = effect?.flags?.[MODULE_ID]?.booming;
-  if ( !state || (state.token !== token.uuid) || state.spent ) return;
-  if ( !movedEnough(state.from, { x: changes.x ?? token.x, y: changes.y ?? token.y }, gridOf(token.parent)) ) return;
-  boom(token, effect, state).catch(err => console.error(`${MODULE_ID} | Booming Blade:`, err));
-}
-
-/** The thunder damage, once, and the spell ends. */
-async function boom(token, effect, state) {
-  await effect.setFlag(MODULE_ID, "booming", { ...state, spent: true });
-  const roll = await new Roll(`${state.dice}d8`).evaluate();
-  await roll.toMessage({ speaker: ChatMessage.getSpeaker({ token }), flavor: loc("Blade.BoomFlavor", { target: token.name }) });
-  await token.actor.applyDamage([{ value: roll.total, type: "thunder" }]);
-  if ( token.actor.effects.has(effect.id) ) await effect.delete();
-}
-
-/** combatTurnChange, active GM: the energy leaves at the start of the caster's next turn. */
-function onTurnChange(combat, prior, current) {
-  if ( !isActiveGM() ) return;
-  const forward = (current.round > prior.round) || ((current.round === prior.round) && (current.turn > prior.turn));
-  const caster = combat.combatants.get(current.combatantId)?.actor?.uuid;
-  if ( !forward || !caster ) return;
-  for ( const combatant of combat.combatants ) {
-    const effect = boomingOf(combatant.actor);
-    if ( effect?.flags[MODULE_ID].booming.caster === caster ) effect.delete().catch(() => null);
-  }
-}
-
-/** updateWorldTime, active GM: outside combat the energy lasts a round. */
-function onWorldTime(worldTime) {
-  if ( !isActiveGM() || game.combat?.started ) return;
-  for ( const token of canvas?.scene?.tokens ?? [] ) {
-    const effect = boomingOf(token.actor);
-    if ( effect && ((worldTime - (effect.flags[MODULE_ID].booming.time ?? worldTime)) >= 6) ) effect.delete().catch(() => null);
-  }
-}
-
 export function registerBladeCantripsInit() {
   CONFIG.queries[LEAP_QUERY] = handleLeap;
 }
@@ -278,7 +214,4 @@ export function registerBladeCantrips() {
   Hooks.on("dnd5e.preUseActivity", onPreUseActivity);
   Hooks.on("dnd5e.preRollDamageV2", onPreRollDamage);
   Hooks.on("updateChatMessage", onUpdateMessage);
-  Hooks.on("updateToken", onUpdateToken);
-  Hooks.on("combatTurnChange", onTurnChange);
-  Hooks.on("updateWorldTime", onWorldTime);
 }

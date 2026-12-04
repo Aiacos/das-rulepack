@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Aligned with DAS · Core 0.298.0. Booming Blade is withdrawn from the pack: the engine now ships its own rule for it
+  (identifier `booming-blade`: on a hit, the target takes thunder damage if it then moves of its own accord), and by
+  Ruling R50 the pack registers and handles nothing under an identifier the engine has rules for. Its record keeps only the
+  verdict `core`, it is no longer a legacy rule (23 remain), and `scripts/blade-cantrips.mjs` no longer touches the spell
+  (no sheathing effect, no movement, turn or world-time hook); its three language strings are gone. Green-Flame Blade is
+  handled exactly as before. A world on a DAS · Core older than 0.298.0 loses the pack's Booming Blade handling: the spell
+  is left as the imported item gives it. 201 rules.
 - Pipeline: the engine's new trigger moment `movesWillingly` (the bearer of an effect has moved of its own accord, all
   moves added up, at least a given distance while carrying it; pushed, pulled, carried or teleported does not count) has
   its definition for drafters and reviewers, so the batch commands run again on DAS · Core 0.298.0. The fifteen condition

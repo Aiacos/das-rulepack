@@ -2,8 +2,7 @@ import { describe, it, expect } from "vitest";
 import { readFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { BLADE_CANTRIPS, hitDice, moveDice, hitFormula, leapFormula, feetBetween, gapFeet, withinLeap, movedEnough, hitTargets,
-  carriedMove }
+import { BLADE_CANTRIPS, hitDice, hitFormula, leapFormula, gapFeet, withinLeap, hitTargets }
   from "../scripts/core/blade-cantrips.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -11,14 +10,10 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const grid = { size: 100, distance: 5 };
 const at = (i, j, width=1, height=1) => ({ x: i * 100, y: j * 100, width, height });
 
-describe("Booming Blade and Green-Flame Blade (TCE p.106-107)", () => {
+describe("Green-Flame Blade (TCE p.107)", () => {
   it("extra dice on a hit: none before 5th level, then 1d8, 2d8 at 11th, 3d8 at 17th", () => {
     expect([1, 4, 5, 10, 11, 16, 17, 20].map(hitDice)).toEqual([0, 0, 1, 1, 2, 2, 3, 3]);
     expect([1, 5, 11, 17].map(hitFormula)).toEqual([null, "1d8", "2d8", "3d8"]);
-  });
-
-  it("thunder for moving: 1d8, then 2d8 at 5th, 3d8 at 11th, 4d8 at 17th", () => {
-    expect([1, 4, 5, 11, 17].map(moveDice)).toEqual([1, 1, 2, 3, 4]);
   });
 
   it("the leaping fire is the spellcasting modifier, plus the dice from 5th level", () => {
@@ -30,18 +25,19 @@ describe("Booming Blade and Green-Flame Blade (TCE p.106-107)", () => {
     expect(leapFormula(1, -1)).toBe("0");   // never negative damage
   });
 
-  it("the two cantrips and their damage types", () => {
-    expect(BLADE_CANTRIPS["booming-blade"].type).toBe("thunder");
+  it("Green-Flame Blade alone, its fire typed; Booming Blade is DAS · Core's since 0.298.0 (Ruling R50)", () => {
+    expect(Object.keys(BLADE_CANTRIPS)).toEqual(["green-flame-blade"]);
     expect(BLADE_CANTRIPS["green-flame-blade"].type).toBe("fire");
+    expect(Object.hasOwn(BLADE_CANTRIPS, "booming-blade")).toBe(false);
   });
 
-  it("a sheathed target sets off the energy by moving 5 feet or more, diagonals included", () => {
-    expect(feetBetween(at(2, 2), at(3, 2), grid)).toBe(5);
-    expect(feetBetween(at(2, 2), at(3, 3), grid)).toBe(5);
-    expect(movedEnough(at(2, 2), at(2, 2), grid)).toBe(false);
-    expect(movedEnough(at(2, 2), { x: 240, y: 200 }, grid)).toBe(false);   // nudged within its square
-    expect(movedEnough(at(2, 2), at(3, 2), grid)).toBe(true);
-    expect(movedEnough(at(2, 2), at(2, 4), grid)).toBe(true);
+  it("the glue leaves Booming Blade to the engine: no sheathing effect, no movement or turn hook", () => {
+    const source = readFileSync(resolve(HERE, "../scripts/blade-cantrips.mjs"), "utf8");
+    expect(source).not.toMatch(/["']booming-blade["']/);
+    expect(source).not.toMatch(/flags\?\.\[MODULE_ID\]\?\.booming|booming:/);
+    for (const hook of ["updateToken", "combatTurnChange", "updateWorldTime"]) {
+      expect(source, hook).not.toMatch(new RegExp(`Hooks\\.on\\("${hook}"`));
+    }
   });
 
   it("the fire leaps only to a creature within 5 feet of the target", () => {
@@ -75,12 +71,7 @@ describe("translations", () => {
       expect(holes(it_[key]), key).toEqual(holes(en[key]));
     }
   });
-  it("a displacement or a teleport is not the creature's own walk; the deprecated teleport option is not read", () => {
-    expect(carriedMove([{ action: "walk" }, { action: "jump" }])).toBe(false);
-    expect(carriedMove([{ action: "walk" }, { action: "displace" }])).toBe(true);
-    expect(carriedMove([{ action: "blink" }])).toBe(true);
-    expect(carriedMove(null)).toBe(false);
-    expect(carriedMove([{}])).toBe(false);
+  it("the deprecated teleport option is not read", () => {
     const source = readFileSync(resolve(HERE, "../scripts/blade-cantrips.mjs"), "utf8");
     expect(source).not.toMatch(/options\?*\.teleport/);
   });

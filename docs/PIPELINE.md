@@ -2603,7 +2603,7 @@ engineer's handle, never an owner's. Nothing is accepted by it: the entry ships 
 
 ## 🏛️ Legacy rules
 
-The 24 rules that shipped before the pipeline were migrated into the registry as they were: `legacy: true`, their old
+The rules that shipped before the pipeline (24, now 23) were migrated into the registry as they were: `legacy: true`, their old
 status in `legacyStatus`, no text fingerprint and no item data (`text: null`, `items: []`). `registry/legacy.json` is the
 list of them: an object `{ "<record key>": "<SHA-256 fingerprint of the record at migration>" }`. The fingerprint
 (`legacyFingerprint` in `tools/pipeline/registry.mjs`) covers everything the generated module emits for the rule:
@@ -2612,7 +2612,7 @@ list of them: an object `{ "<record key>": "<SHA-256 fingerprint of the record a
 A record has **legacy standing** only when it says `legacy: true`, its key is in `legacy.json` and the fingerprint of the
 record as it is now is the one stored there. With standing, the gates note what cannot be checked without item data or text
 (`ids`, `fixes`, `text` land in `evidence.gates.noted`, not in `passed`) instead of failing, and `build:rules` emits the
-rule with its old status. That is why the 24 show the state `drafted` (the gates have not all *passed*) and still ship.
+rule with its old status. That is why the 23 show the state `drafted` (the gates have not all *passed*) and still ship.
 Without standing (a key not listed, or any of the fingerprinted fields edited since migration: a status raised from
 `validated` to `played`, a new identifier, another page…) the gates fail in every mode (`legacy: <key> changed since
 migration`) and `build:rules` refuses to write anything, naming the record. Evidence is not fingerprinted, so a legacy
@@ -2628,9 +2628,15 @@ edits its `rule`, removes `legacy` and `legacyStatus` and its key from `legacy.j
 the gates pass on it and it is uncontested (Ruling R27: reviewed, or stamped and agreed; status `validated`). Editing a
 legacy record in place without that, in anything the module emits, is refused.
 
-**The tests and the legacy rules.** The tests that check what the module ships do it in two halves. The 24 legacy rules
+A rule also leaves legacy when DAS · Core comes to ship rules under its identifier: by Ruling R50 the pack then registers
+and handles nothing there, so the rule is withdrawn whole. Its record loses `rule`, `legacy`, `legacyStatus` and its gates
+evidence, its key leaves `legacy.json`, and it takes the verdict the triage rules give such an identifier (`core`,
+`evidence.triaged.by: "rule"`, state `triaged`); the code that handled it stops acting on it, and the legacy pins in the
+tests count one rule fewer. Booming Blade (TCE) left that way when DAS · Core 0.298.0 shipped `booming-blade`.
+
+**The tests and the legacy rules.** The tests that check what the module ships do it in two halves. The 23 legacy rules
 are pinned as they were: their registered identifiers (written out in `tests/registration.test.mjs`) and entries (its
-snapshot), their saved states, their 10 `code` and `origin` values, their rule → record → rule round trip and their
+snapshot), their saved states, their 9 `code` and `origin` values, their rule → record → rule round trip and their
 properties, each test failing if a legacy rule changes. Every other rule is derived from registry/ at test time
 (`tests/derived.mjs`, with `ruleFromRecord` and `sourcesOf`): the registered table and `sources` are exactly what the
 registry emits, each emitted rule is the shipped one with the same properties, reads its record back and passes the

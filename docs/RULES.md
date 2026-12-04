@@ -20,7 +20,6 @@ Published as an official Foundry VTT module (`dnd-tashas-cauldron`).
 
 | Rule | Kind | Page | What the module adds | Handled in | Status |
 |---|---|---|---|---|---|
-| Booming Blade | Spell | p.106 | Casting it makes one melee attack with a weapon you hold (you choose if you hold several). From 5th level the attack adds 1d8 thunder on a hit (2d8 at 11th, 3d8 at 17th). A target that is hit is sheathed until the start of your next turn: if it moves 5 feet or more of its own will, it takes 1d8 thunder (one more die at 5th, 11th and 17th) and the spell ends. Pushes and pulls by the engine do not set it off. Not checked on official (the rule predates it). | code | Played |
 | Green-Flame Blade | Spell | p.107 | Casting it makes one melee attack with a weapon you hold. From 5th level the attack adds 1d8 fire on a hit (2d8 at 11th, 3d8 at 17th). On a hit you choose a creature within 5 feet of the target: it takes fire damage equal to your spellcasting modifier, plus the same dice. Not checked on official (the rule predates it). | code | Played |
 | Lightning Lure | Spell | p.107 | On a failed save the target is pulled up to 10 ft toward the caster. The imported item's target (a "0-foot emanation" that never contains anyone) is corrected to one creature. Not checked on official (the rule predates it). | table | Played |
 | Tasha's Mind Whip | Spell | p.115 | No reactions until the end of the target's next turn; on that turn, an action or a bonus action, not both. Not checked on official (the rule predates it). | table | Played |
@@ -594,7 +593,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-202 rules: 138 played, 64 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 62 of them partial (part of the entry left to the table). 104 of them engineered (Ruling R43): proven by a recorded play, not by a review. 218 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 79, reviewer unsure 5, reviewer could not express it 22, engineered (Ruling R43): no recorded play yet 1, the source gives no page: a person supplies it 4).
+201 rules: 137 played, 64 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 62 of them partial (part of the entry left to the table). 104 of them engineered (Ruling R43): proven by a recorded play, not by a review. 218 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 79, reviewer unsure 5, reviewer could not express it 22, engineered (Ruling R43): no recorded play yet 1, the source gives no page: a person supplies it 4).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell
@@ -602,8 +601,9 @@ brought in by another tool keeps the engine's general rules only. The class feat
 ids of the official module, the same ids DAS · Core's own entries cite: there the pack completes an entry the engine already
 has.
 
-Shadow Blade, Booming Blade and Green-Flame Blade are handled in code and recognised by their dnd5e identifier alone, so they
-work whatever tool imported the spell. Psychic Veil and Dreadful Strikes are completed in code too, on top of their entry.
+Shadow Blade and Green-Flame Blade are handled in code and recognised by their dnd5e identifier alone, so they work whatever
+tool imported the spell. Booming Blade was handled the same way until DAS · Core 0.298.0, which ships its own rule for it.
+Psychic Veil and Dreadful Strikes are completed in code too, on top of their entry.
 
 The module also declares Plutonium to DAS · Core's world diagnostic as an item importer (`scripts/importers.mjs`), on an
 engine that has `api.diagnostic.registerImporter`.
