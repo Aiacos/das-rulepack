@@ -3203,98 +3203,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-21",
-          "at": "2026-12-01T10:51:36.194Z",
-          "confidence": 0.85
-        },
-        "drafted": {
-          "by": "drafter-w14-16",
-          "at": "2026-12-01T11:00:11.437Z",
-          "core": "0.297.1",
-          "rule": "5ac1682b34810cd4aae76eeeb5e7d1381fbed87a086939df27a3a5424e682467",
-          "person": true,
-          "because": "endsWhen"
-        },
-        "gates": {
-          "at": "2026-12-05T20:53:36.257Z",
-          "core": "0.299.0",
-          "rule": "5ac1682b34810cd4aae76eeeb5e7d1381fbed87a086939df27a3a5424e682467",
-          "emits": "dc5a4673e46e345d9d5e27c7709046b6591765fe89cde25a96cb487ef4992fa0",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "ece6f7e4ac64c522da6f3e89649ecae38100a79cf78b74f3f9b524291cae8e78"
-          }
+          "by": "rule",
+          "at": "2026-12-05T22:40:00.000Z"
         }
       },
-      "why": "Save and one-minute charm exist; the end events (distance, senses, damage) are missing from the effect.",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The charm drops as soon as the target and the wizard are more than 10 feet apart.",
-        "entry": {
-          "endsWhen": {
-            "apart": {
-              "distance": 10,
-              "units": "ft"
-            }
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "charmed"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "incapacitated"
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "ends": "isDamaged"
-            },
-            "because": "no-key"
-          },
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          },
-          {
-            "unexpressed": "table-ruling",
-            "count": 1
-          }
-        ],
-        "origin": "Enchanter 3"
-      },
-      "state": "gated"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:feature:wizard/enchanter/6/split-enchantment",
@@ -4063,80 +3980,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-23",
-          "at": "2026-12-01T10:51:37.308Z",
-          "confidence": 0.85
-        },
-        "drafted": {
-          "by": "drafter-w14-15",
-          "at": "2026-12-01T11:00:10.493Z",
-          "core": "0.297.1",
-          "rule": "4a26bd6fe8c13fddc2cfb914751cbe1e0ba1d8c4daf54995ced985cb8026d808"
-        },
-        "gates": {
-          "at": "2026-12-05T20:53:36.259Z",
-          "core": "0.299.0",
-          "rule": "4a26bd6fe8c13fddc2cfb914751cbe1e0ba1d8c4daf54995ced985cb8026d808",
-          "emits": "0a3c0266e0fdc24a070364f759d8ec724f7619e572abeb6fb02e3c54622e3111",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "3abd3e29124f23da1040596178d62163adf89906258a532cc1c4d8db7eb0c05a"
-          }
+          "by": "rule",
+          "at": "2026-12-05T22:40:00.000Z"
         }
       },
-      "why": "Both incapacitating command words need a save repeated every turn that ends the effect; the data only applies the status once. Charge costs and the cast are present.",
-      "rule": {
-        "handledIn": "table",
-        "adds": "Each turn end, a creature the bellows incapacitated rolls the save anew and shakes it off on a success.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "endOfTurn",
-              "via": "effect",
-              "fromEffect": "lET9dr2tVh5q6NWj",
-              "do": [
-                {
-                  "type": "resave"
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "incapacitated"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "ends": "endOfTurn"
-            }
-          }
-        ]
-      },
-      "state": "gated"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:item:blood-amulet",
@@ -8000,23 +7852,25 @@
           "rule": "66647434398038f30f6bc4de2b9b8da81d7d4f696324daafe5bf995e3cc03710"
         },
         "reading": {
-          "at": "2026-12-05T20:53:36.273Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.241Z",
+          "core": "0.300.1",
           "rule": "66647434398038f30f6bc4de2b9b8da81d7d4f696324daafe5bf995e3cc03710",
           "item": "610399f124982c885501d5e619f5e4fe2ed4e34ed3ada17681206c1a27f1d0f1",
-          "delta": [
+          "delta": [],
+          "same": [
             "saveDisadvantageFor"
           ],
-          "same": [],
           "changes": [],
           "triggers": "none",
           "original": "overwhelming-radiance",
-          "carried": [],
+          "carried": [
+            "saveDisadvantageFor"
+          ],
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.273Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.242Z",
+          "core": "0.300.1",
           "rule": "66647434398038f30f6bc4de2b9b8da81d7d4f696324daafe5bf995e3cc03710",
           "emits": "6c2551f13e25265070315a799d6b649810761700fb1715ddfb04fde11acb6363",
           "passed": [
@@ -15743,23 +15597,6 @@
           "at": "2026-12-01T11:00:09.545Z",
           "core": "0.297.1",
           "rule": "23795b84e5ca9d3003ca4f2fc5291397ff3d7a63dc0b6bca657c9c7af57d761a"
-        },
-        "gates": {
-          "at": "2026-12-05T20:53:36.283Z",
-          "core": "0.299.0",
-          "rule": "23795b84e5ca9d3003ca4f2fc5291397ff3d7a63dc0b6bca657c9c7af57d761a",
-          "emits": "f5d0bff348744d4f529c698bb921354b413c508b33ababd75d1e3abc99805fc8",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "1f2717414648c783eb797b35c368dcfba01833fe7c9a46ce4ce41ca10c5e7f26"
-          }
         }
       },
       "why": "charmer is chosen at use (self or ally) and the charm ends early on charmer actions; data has neither",
@@ -15805,7 +15642,7 @@
           }
         ]
       },
-      "state": "gated"
+      "state": "drafted"
     },
     {
       "key": "au:option:bursting-shot",
@@ -15933,74 +15770,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-30",
-          "at": "2026-12-01T10:51:41.193Z",
-          "confidence": 0.75
-        },
-        "drafted": {
-          "by": "drafter-w14-14",
-          "at": "2026-12-01T11:00:09.545Z",
-          "core": "0.297.1",
-          "rule": "fa0efa3dc4d3f2bd334f8ecad2ca044a63bbe78143a125115e5e883bb9a0edf5",
-          "person": true,
-          "because": "actionEnds"
-        },
-        "gates": {
-          "at": "2026-12-05T20:53:36.284Z",
-          "core": "0.299.0",
-          "rule": "fa0efa3dc4d3f2bd334f8ecad2ca044a63bbe78143a125115e5e883bb9a0edf5",
-          "emits": "d8104fbc8dd8738b938ff23b4a43177505494d568b6ac28b5097ac8c921da61f",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "46ac663484359f6b9e30ca6671f1416c4ec31fa4e655501b48c3e7f630c2103b"
-          }
+          "by": "rule",
+          "at": "2026-12-05T22:40:00.000Z"
         }
       },
-      "why": "restraint also ends when the option is used again on another target; the escape check is present but the end condition is not",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The restrained creature may spend an action on a check to break free and end the effect.",
-        "entry": {
-          "actionEnds": {
-            "4Jp3GPgCrdWibAr0": {
-              "by": "bearer",
-              "roll": "check"
-            }
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "restrained"
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 2
-          }
-        ]
-      },
-      "state": "gated"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:option:piercing-shot",
@@ -16274,83 +16052,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-31",
-          "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.8
-        },
-        "drafted": {
-          "by": "drafter-w14-11",
-          "at": "2026-12-01T11:00:07.043Z",
-          "core": "0.297.1",
-          "rule": "5ac53914fed3f78be761c58e3446b4e083abc773fe9a1abf8e5fe9dbfc8308cb",
-          "person": true,
-          "because": "actionEnds"
-        },
-        "gates": {
-          "at": "2026-12-05T20:53:36.288Z",
-          "core": "0.299.0",
-          "rule": "5ac53914fed3f78be761c58e3446b4e083abc773fe9a1abf8e5fe9dbfc8308cb",
-          "emits": "9feb5325c67d90756353fd15ffdd51e21000fc0d505276a54c6676bd19d6a5c3",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "0908a2e91f75075e332d3c03f8a1e06766f1b52baa2c4c410234da4ca354b1c6"
-          }
+          "by": "rule",
+          "at": "2026-12-05T22:40:00.000Z"
         }
       },
-      "why": "Unconscious ends on damage or being shaken; full duration grants short rest benefit and a long-rest immunity; data has only the status.",
-      "rule": {
-        "handledIn": "table",
-        "adds": "Another creature can use its action to wake a sleeping target, ending the effect on it.",
-        "entry": {
-          "actionEnds": {
-            "f3Jeh6DvzX1HEpFL": {
-              "by": "other",
-              "verb": "wake"
-            }
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {},
-            "expect": {
-              "condition": {
-                "applied": "unconscious"
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "given": {},
-            "expect": {
-              "ends": "isDamaged"
-            },
-            "because": "no-key"
-          },
-          {
-            "unexpressed": "out-of-combat",
-            "count": 1
-          },
-          {
-            "unexpressed": "immunity-after-save",
-            "count": 1
-          }
-        ]
-      },
-      "state": "gated"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:spell:detonate",
@@ -16919,106 +16629,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-31",
-          "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.9
-        },
-        "drafted": {
-          "by": "drafter-w14-11",
-          "at": "2026-12-01T11:00:07.043Z",
-          "core": "0.297.1",
-          "rule": "a890d5e50324d098c055b5bd14f7700c06a4372d9e1817ede8e6bbac0b7e46a8"
-        },
-        "gates": {
-          "at": "2026-12-05T20:53:36.289Z",
-          "core": "0.299.0",
-          "rule": "a890d5e50324d098c055b5bd14f7700c06a4372d9e1817ede8e6bbac0b7e46a8",
-          "emits": "de84761c5e00eb6049665a4b02bb76833ab966888836ebead35982f2239ebd60",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "bc0cb2876c1f992d71e13e1aca3ec0a17c3ad68f77171ec7cecd70cd5cc9bd3c"
-          }
+          "by": "rule",
+          "at": "2026-12-05T22:40:00.000Z"
         }
       },
-      "why": "Disadvantage on d20 tests with a repeat save at end of each turn ending the spell; data lacks the repeat.",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The target rolls the save again when each of its turns ends and is freed on a success.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "endOfTurn",
-              "via": "effect",
-              "fromEffect": "LpY5fdZDWtbNmGXR",
-              "do": [
-                {
-                  "type": "resave"
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "roll": {
-                "mode": "disadvantage",
-                "on": "attack",
-                "for": "target"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "roll": {
-                "mode": "disadvantage",
-                "on": "save",
-                "for": "target"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "roll": {
-                "mode": "disadvantage",
-                "on": "check",
-                "for": "target"
-              }
-            }
-          },
-          {
-            "given": {
-              "moment": "endOfTurn"
-            },
-            "expect": {
-              "ends": "savedSave"
-            }
-          }
-        ]
-      },
-      "state": "gated"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:spell:invulnerability",
@@ -17668,76 +17287,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-31",
-          "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.88
-        },
-        "drafted": {
-          "by": "drafter-w14-12",
-          "at": "2026-12-01T11:00:08.019Z",
-          "core": "0.297.1",
-          "rule": "9c399549f93ad83275ff75ad06a44becd54bc92af876a18ce5ebb59c9818a010"
-        },
-        "gates": {
-          "at": "2026-12-05T20:53:36.290Z",
-          "core": "0.299.0",
-          "rule": "9c399549f93ad83275ff75ad06a44becd54bc92af876a18ce5ebb59c9818a010",
-          "emits": "588952d7b2c2a23307787051a9a1afc996641a2d9a0fe6e1404e917bf329fd3b",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "689148f91420dfa234806b42cc2d0568dfe885efe4a8c38f57aa0eec0ac2eecb"
-          }
+          "by": "rule",
+          "at": "2026-12-05T22:40:00.000Z"
         }
       },
-      "why": "Halved speed, no dash, repeat save at end of each turn ending the spell; data lacks the repeat and dash block.",
-      "rule": {
-        "handledIn": "table",
-        "adds": "A slowed target saves again when each of its turns ends and shakes the effect off on a success.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "endOfTurn",
-              "via": "effect",
-              "fromEffect": "AnCCtvz0Cgz1YOrj",
-              "do": [
-                {
-                  "type": "resave"
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "ends": "savedSave"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          }
-        ]
-      },
-      "state": "gated"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:spell:vision-of-elapsing-eons",

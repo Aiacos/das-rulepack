@@ -752,31 +752,6 @@ export const RULES = book(BOOK, [
   },
 
   {
-    "identifier": "enervation",
-    "name": "Enervation",
-    "page": 155,
-    "kind": "spell",
-    "status": "played",
-    "handledIn": "table",
-    "adds": "Every hit of the spell heals its caster by half the necrotic harm dealt, and a cast the target saves against drops the concentration.",
-    "entry": {
-      "lifesteal": {
-        "damageType": "necrotic",
-        "fraction": 0.5
-      },
-      "endsWhen": {
-        "unaffected": "failedSave"
-      }
-    },
-    "uncovered": [
-      {
-        "origin": "plutonium",
-        "because": "engineered against the DDB Importer item only (Ruling R52)"
-      }
-    ]
-  },
-
-  {
     "identifier": "flame-arrows",
     "name": "Flame Arrows",
     "page": 156,
@@ -1350,40 +1325,6 @@ export const RULES = book(BOOK, [
       ],
       "endsWhen": {
         "unaffected": "failedSave"
-      }
-    },
-    "uncovered": [
-      {
-        "origin": "plutonium",
-        "because": "engineered against the DDB Importer item only (Ruling R52)"
-      }
-    ]
-  },
-
-  {
-    "identifier": "negative-energy-flood",
-    "name": "Negative Energy Flood",
-    "page": 163,
-    "kind": "spell",
-    "status": "played",
-    "handledIn": "table",
-    "adds": "Routes the spell by creature type: the necrotic save activity spares undead, and the temporary hit point activity spares anyone who is not undead.",
-    "entry": {
-      "targets": {
-        "unaffectedIf": {
-          "any": [
-            {
-              "activity.id": "saveNegaEnerFloo",
-              "target.creatureType": "undead"
-            },
-            {
-              "activity.id": "addUndeadTarget1",
-              "not": {
-                "target.creatureType": "undead"
-              }
-            }
-          ]
-        }
       }
     },
     "uncovered": [

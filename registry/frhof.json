@@ -1754,8 +1754,8 @@
           "confidence": 0.8
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.424Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.438Z",
+          "core": "0.300.1",
           "rule": "3a90522e1bdc899faf34ebcaf0aec3bc924367dc0ce5397a5758e5a0d7738db4",
           "emits": "aaaa1562e46c6958c85999a443d674fd41dfc67536d4f4716e6c0605bad341ae",
           "passed": [
@@ -2068,8 +2068,8 @@
           "confidence": 0.8
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.425Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.439Z",
+          "core": "0.300.1",
           "rule": "2bb1117a880889fe154a0df447fa346d1a41b93b74dac29dad822d052db94dea",
           "emits": "71c1b0849fcae3a5c40310899f1b04d94cfa8a66da347068cc00cc8acda168aa",
           "passed": [
@@ -2779,8 +2779,8 @@
           "because": "ignoresResistance"
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.426Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.441Z",
+          "core": "0.300.1",
           "rule": "c3f0ea0a805a7bdb7ae7404119554b12e0889818102e810201b4b7f60f45083c",
           "emits": "f1a2b41e832f4760f013d41300b2a2f082afcdff5d2592f011e4e198661d4e6d",
           "passed": [
@@ -3266,8 +3266,8 @@
           "rule": "27a5b76eed64f1f31ecc6ed8eb9b90369ef496242366671de5162ae4eecc1e76"
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.427Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.442Z",
+          "core": "0.300.1",
           "rule": "27a5b76eed64f1f31ecc6ed8eb9b90369ef496242366671de5162ae4eecc1e76",
           "emits": "40926016e3d7d48dbf5c25c8e1cb5d4b30702d1d6f6e35d069b557a1261dc6f7",
           "passed": [
@@ -3434,8 +3434,8 @@
           "because": "breaksOn"
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.427Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.443Z",
+          "core": "0.300.1",
           "rule": "6b91a5a8a5ceb1420c17bad4ea04f748f994d9dd93790aa6bc3dd31f895cbd93",
           "emits": "69418081b4898a8d5b0e8cca5c6b37f615967908d9f1fc78535e8ce4338e20eb",
           "passed": [
@@ -4992,8 +4992,8 @@
           "because": "emanation"
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.429Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.445Z",
+          "core": "0.300.1",
           "rule": "8b651125dc879c884de19309c531c46e88552e5f7cf8c728ed71cb26d44360ee",
           "emits": "867b38301953fce14946bbcaed79ce2b249a6580dce136b7de9f848e7ef5f346",
           "passed": [
@@ -5727,8 +5727,8 @@
           "rule": "7b914c7d0ae06c622e285ebcf10da4b5d16a2fa7848008df32e8de81c39ed2cf"
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.430Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.446Z",
+          "core": "0.300.1",
           "rule": "7b914c7d0ae06c622e285ebcf10da4b5d16a2fa7848008df32e8de81c39ed2cf",
           "emits": "edf911f208ecd9ca57034e5b8e1aa4c77c6bf84e238f43c017e0dfb88f4f1360",
           "passed": [
@@ -6435,9 +6435,17 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-05T22:25:01.347Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feature-wizard-bladesinger-3-bladesong",
+          "client": "gm",
+          "rule": "acec1ab93dffdb8a5ce081d960cdb376ea3d6f972a37c96429c2769757fa2fe9"
+        },
         "gates": {
-          "at": "2026-12-05T20:53:36.431Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.448Z",
+          "core": "0.300.1",
           "rule": "acec1ab93dffdb8a5ce081d960cdb376ea3d6f972a37c96429c2769757fa2fe9",
           "emits": "3e182f4fd8b94f37dbc7999fa89209c7649240b277c8e69327f701aef6692d4f",
           "passed": [
@@ -6451,14 +6459,6 @@
           "items": {
             "official": "bef9abdb5cc2d742899d2bff165860621c9738b0c9d61852fe25966d8b04d931"
           }
-        },
-        "played": {
-          "at": "2026-12-05T22:25:01.347Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "frhof/frhof-feature-wizard-bladesinger-3-bladesong",
-          "client": "gm",
-          "rule": "acec1ab93dffdb8a5ce081d960cdb376ea3d6f972a37c96429c2769757fa2fe9"
         }
       },
       "why": "Ends early on incapacitated, armor or shield, or two-handed attack; skill advantage and concentration bonus; conditional limits.",
@@ -8320,8 +8320,8 @@
           "because": "selfZone"
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.433Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.450Z",
+          "core": "0.300.1",
           "rule": "8c787202ba96acd190c4135d3afcc70b88236533b4a87663248264cd3bde3cde",
           "emits": "6afa0eb631e2d27b291981c1b5ab57571d04c8776d7dabbe20551c6e469ad0ae",
           "passed": [
@@ -8808,8 +8808,8 @@
           "because": "aura"
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.434Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.451Z",
+          "core": "0.300.1",
           "rule": "ce864cc6566a75deb6a1d5e4328655882e012ea255c598ccbb867e9b1bff37f7",
           "emits": "b92ce90f2c217eed3cd3c0d3aceccc99b59ae7a33877534bafbfae7ab9507084",
           "passed": [
@@ -9032,8 +9032,8 @@
           "because": "selfZone"
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.435Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.451Z",
+          "core": "0.300.1",
           "rule": "d16c8a837eb5877e93ceb727b3d14ae31b8af0c88a45da38665307c576ba3ec9",
           "emits": "0285a3567f0e762449e7e8a71065714d93ddab4eafec6c06228fc2719267b7d0",
           "passed": [
@@ -9236,8 +9236,8 @@
           "rule": "3398361599a0e8ed11383e60dc2352805c50c66567925bb2d81ae1bef38216e6"
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.436Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.452Z",
+          "core": "0.300.1",
           "rule": "3398361599a0e8ed11383e60dc2352805c50c66567925bb2d81ae1bef38216e6",
           "emits": "a4c2a5710521a9aef6f1558ab632ea1ce1cc418b75c7b46ec7fa41d0a958c781",
           "passed": [
@@ -9770,8 +9770,8 @@
           "confidence": 0.75
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.437Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.453Z",
+          "core": "0.300.1",
           "rule": "9024103d0eeaa7b4c04ef75e349e8800a382feecd31cf088bbb9ae3b70af1eae",
           "emits": "0fe283a09734674cd0af7c9cefa8a53f7fd5cb615b0b82ceebb2b4800099553a",
           "passed": [
@@ -10022,8 +10022,8 @@
           "because": "selfZone"
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.437Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.454Z",
+          "core": "0.300.1",
           "rule": "5d54d0daaed43b08da26465a91d88fd2ec489c054c5126213a912ad830aee987",
           "emits": "5ce979520be0c93c2e9095dd15c404aab2d3bdbe8fabd7235382825040e05886",
           "passed": [
@@ -10216,8 +10216,8 @@
           "rule": "829e55fe2cb1b41423649255c2fa3ad8e4eabab9b047fc6d0c87acc6f85bd36c"
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.438Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.455Z",
+          "core": "0.300.1",
           "rule": "829e55fe2cb1b41423649255c2fa3ad8e4eabab9b047fc6d0c87acc6f85bd36c",
           "emits": "d97d797830a95b5584747a03417e21e252070ebde904930c25fe66df39ae015f",
           "passed": [
@@ -10398,8 +10398,8 @@
           "rule": "98c8198960093f667bb512714fa512d49f8d39601b0cbdae4b6c52d1804e6dbe"
         },
         "gates": {
-          "at": "2026-12-05T20:53:36.438Z",
-          "core": "0.299.0",
+          "at": "2026-12-05T22:37:37.456Z",
+          "core": "0.300.1",
           "rule": "98c8198960093f667bb512714fa512d49f8d39601b0cbdae4b6c52d1804e6dbe",
           "emits": "8294e00d23956863107b3380ff87f7f68c1f01da7f6917dea981ddee14b9b4e1",
           "passed": [

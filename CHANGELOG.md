@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Aligned with DAS · Core 0.300.1 (Arcana Unleashed automated in the engine). By Ruling R50 seven rules are withdrawn
+  whole, the engine now shipping an entry under their identifier that covers what the pack's did: Catnap, Inflict Doubt,
+  Uncertain Footing, Grasping Shot, Hypnotic Presence, Bellows of Strangulation (none of them shipped yet) and Enervation
+  (shipped, played). Their records keep only the verdict `core`. Three more identifiers are now the engine's and wait for
+  a person's decision, held by the `unique` gate meanwhile: Beguiling Shot and Negative Energy Flood (the pack's rule
+  says something the engine's entry does not; Negative Energy Flood no longer ships) and Power Word Pain (a legacy rule).
+- Pipeline: the ten new trigger moments of DAS · Core 0.300.x have their definitions; its new step, declaration, aura and
+  ward fields are named as not admitted, each with why.
+- Bladesong (Heroes of Faerûn): the song ends when its wizard puts on armor or is Incapacitated. Played.
 - Aligned with DAS · Core 0.298.0. Booming Blade is withdrawn from the pack: the engine now ships its own rule for it
   (identifier `booming-blade`: on a hit, the target takes thunder damage if it then moves of its own accord), and by
   Ruling R50 the pack registers and handles nothing under an identifier the engine has rules for. Its record keeps only the
