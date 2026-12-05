@@ -99,7 +99,20 @@ const DEFINED = {
     allyFalls: def("Another creature is about to take falling damage.", MOMENT_FROM),
     savesAgainst: def("The creature has just succeeded on a saving throw against a hostile creature's activity.",
       MOMENT_FROM),
-    inArea: def("The creature, caught in another creature's area activity, is about to take its damage.", MOMENT_FROM)
+    inArea: def("The creature, caught in another creature's area activity, is about to take its damage.", MOMENT_FROM),
+    attacks: def("The creature itself is about to make an attack roll.", MOMENT_FROM),
+    allySaves: def("An allied creature is about to make a saving throw that the engine asks for.", MOMENT_FROM),
+    enemySaves: def("A hostile creature is about to make a saving throw that the engine asks for.", MOMENT_FROM),
+    attackHits: def("The creature's own attack has just hit.", MOMENT_FROM),
+    attackMisses: def("The creature's own attack has just missed.", MOMENT_FROM),
+    dealsDamage: def("The creature has just dealt damage with an activity the engine resolved.", MOMENT_FROM),
+    becomesBloodied: def("The creature's Hit Points have just fallen to half its maximum or less, without reaching 0,"
+      + " whatever the cause.", MOMENT_FROM),
+    seesDrop: def("Another creature that the creature can see has just dropped to 0 Hit Points, whatever the cause.",
+      MOMENT_FROM),
+    helpsCheck: def("The creature has just used the Help action on an allied creature's ability check.", MOMENT_FROM),
+    takesDamage: def("The creature itself is about to take damage the engine applies, the amount known, before it is applied.",
+      MOMENT_FROM)
   },
   // `given.moment` beside the engine's MOMENTS (Ruling R33, zones.mjs AURA_MOMENTS): the moments of an aura that acts
   // (core/emanation.mjs EMANATION_MOMENTS; runtime/emanations.mjs: one use on every creature reached, at the bearer's turn).

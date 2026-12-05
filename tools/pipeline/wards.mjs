@@ -66,7 +66,12 @@ export const EXCLUDED_WARD = Object.freeze({
     + " the damage, a person's to write",
   "choice.grapple": "the escape DC of that grapple: only with choice.outcome, which is a person's",
   "globe.everywhere": "the antimagic field (spells from anywhere, none cast inside), which the system's own antimagic"
-    + " status also does: two sources of one rule, a person's"
+    + " status also does: two sources of one rule, a person's",
+  "wardsAtZero.activity": "the object form (an activity used in place of dropping to 0): the drafter's ward is `true` only,"
+    + " the rest is a person's",
+  "wardsAtZero.for": "whom that activity is used for: only with wardsAtZero.activity, which is a person's",
+  "wardsAtZero.summonedBy": "the ward of a creature's summon: no word for a summon",
+  "wardsAtZero.teleport": "the move that comes with that activity: only with wardsAtZero.activity, which is a person's"
 });
 
 /**

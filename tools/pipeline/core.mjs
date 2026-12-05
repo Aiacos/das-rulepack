@@ -63,21 +63,27 @@ export function vocabularyOf(modules, facts) {
 
 // The quoted words of the first `[...]` list that follows `anchor` in `source` and matches `pattern` (a closing piece of
 // code: `].includes(key)`), or null when the anchor or the list is not found.
-function listAfter(source, anchor, pattern) {
+// A list may add a named list of another file (`[...[ "a", … ], ...NAME]`): `named[NAME]` gives its words, else null.
+function listAfter(source, anchor, pattern, named = {}) {
   const start = source.indexOf(anchor);
   if (start < 0) return null;
   const m = source.slice(start).match(pattern);
-  return m ? [...m[1].matchAll(/"([A-Za-z]+)"/g)].map((x) => x[1]) : null;
+  if (!m) return null;
+  const words = [...m[1].matchAll(/"([A-Za-z]+)"/g)].map((x) => x[1]);
+  if (!m[2]) return words;
+  return Array.isArray(named[m[2]]) ? [...words, ...named[m[2]]] : null;
 }
 /**
  * Ruling R33: the fields and words the engine's validators of the zone and aura keys accept, read as text from their own
  * lists (core/content/steps.mjs validateAura, annex.mjs validateEmanation, entry.mjs `saveAutoSuccess`, `selfZone`,
  * `zoneAffects`): `{ aura, emanation, emanationAffects, saveAutoSuccess, templateTypes, zoneAffects }`, or null when one of
- * them is not found (a test then fails: the pack's shapes were checked against lists the engine no longer writes so).
+ * them is not found (a test then fails: the pack's shapes were checked against lists the engine no longer writes so). The
+ * aura's list may add the engine's CARRIED_AURA_KEYS (core/summon-source.mjs), given in `named`.
  */
-export function zoneFieldsOf({ steps, annex, entry }) {
+export function zoneFieldsOf({ steps, annex, entry, named = {} }) {
   const out = {
-    aura: listAfter(steps, "export function validateAura", /\[([^\]]*)\]\.includes\(key\)/),
+    aura: listAfter(steps, "export function validateAura",
+      /\[(?:\.\.\.\[)?([^\]]*)\](?:,\s*\.\.\.([A-Z_]+)\])?\.includes\(key\)/, named),
     emanation: listAfter(annex, "export function validateEmanation", /\[([^\]]*)\]\.includes\(key\)/),
     emanationAffects: listAfter(annex, "export function validateEmanation", /"affects" in e\) && !\[([^\]]*)\]/),
     saveAutoSuccess: listAfter(entry, '"saveAutoSuccess" in entry', /const keys = \[([^\]]*)\]/),
@@ -312,6 +318,9 @@ export async function loadCore(dir) {
     ? await load(dir, "core/emanation.mjs") : {};
   const emanationMoments = Array.isArray(emanation.EMANATION_MOMENTS) ? [...emanation.EMANATION_MOMENTS] : [];
   const auraAffects = Array.isArray(enums.AURA_AFFECTS) ? [...enums.AURA_AFFECTS] : [];
+  const summonSource = existsSync(join(dir, "module", "scripts", "core", "summon-source.mjs"))
+    ? await load(dir, "core/summon-source.mjs") : {};
+  const named = Array.isArray(summonSource.CARRIED_AURA_KEYS) ? { CARRIED_AURA_KEYS: [...summonSource.CARRIED_AURA_KEYS] } : {};
   let zoneFields;
   const readZoneFields = () => {
     if (zoneFields === undefined) {
@@ -319,7 +328,7 @@ export async function loadCore(dir) {
         const path = join(dir, "module", "scripts", "core", "content", f);
         return existsSync(path) ? readFileSync(path, "utf8") : "";
       };
-      zoneFields = zoneFieldsOf({ steps: text("steps.mjs"), annex: text("annex.mjs"), entry: text("entry.mjs") });
+      zoneFields = zoneFieldsOf({ steps: text("steps.mjs"), annex: text("annex.mjs"), entry: text("entry.mjs"), named });
     }
     return zoneFields;
   };

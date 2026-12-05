@@ -85,7 +85,7 @@ describe("Ruling R38: the reaction, teleport and light keys a drafter may write"
       expect(why, what).toMatch(/^[\x20-\x7e]{20,400}$/);
     }
     for (const what of Object.keys(EXCLUDED_REACTION)) {
-      expect(what, what).toMatch(/^(reactions|teleport|light|triggers\.reaction|step\.(use|penalty|miss|damage))\.[A-Za-z.]+$/);
+      expect(what, what).toMatch(/^(reactions|teleport|swapPlaces|light|triggers\.reaction|step\.(use|penalty|miss|damage))\.[A-Za-z.]+$/);
     }
   });
 

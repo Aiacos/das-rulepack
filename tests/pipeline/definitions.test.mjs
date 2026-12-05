@@ -25,8 +25,9 @@ const COMMITTED = {
   size: ["tiny", "sm", "med", "lg", "huge", "grg"],
   moment: ["isHit", "isDamaged", "leavesReach", "enemyDisengages", "enter", "turnStart", "turnEnd", "moves", "preDamageRoll",
     "hit", "failedSave", "savedSave", "startOfTurn", "endOfTurn", "originTurnStart", "movesWillingly", "preAttackRoll",
-    "castsSpell", "isMissed", "enemyTurnEnd", "isTargeted", "isAttacked", "enemyAttacks", "allyAttacks", "gainsCondition",
-    "allyIsHit", "allyIsDamaged", "enemyAttacked", "falls", "allyFalls", "savesAgainst", "inArea"]
+    "castsSpell", "isMissed", "enemyTurnEnd", "isTargeted", "isAttacked", "enemyAttacks", "allyAttacks", "attacks", "allySaves",
+    "enemySaves", "gainsCondition", "allyIsHit", "allyIsDamaged", "enemyAttacked", "falls", "allyFalls", "savesAgainst",
+    "inArea", "attackHits", "attackMisses", "dealsDamage", "becomesBloodied", "seesDrop", "helpsCheck", "takesDamage"]
 };
 const PACK = { roll: ROLLS, affects: AFFECTS, denies: DENIES, rollMode: ROLL_MODES, rollOn: ROLL_ON, rollFor: ROLL_FOR,
   fraction: FRACTIONS.map(String), leavesBecause: LEAVE_REASONS, given: GIVEN_FIELDS, targetHp: TARGET_HP,

@@ -65,9 +65,10 @@ describe("Ruling R34: the choice, barrier and ward keys a drafter may write", ()
   it("the closed lists and bounds: one effect, spell levels 0 to 9, the excluded fields", () => {
     expect(CHOICE_EFFECTS).toEqual(["one"]);
     expect(SPELL_LEVELS).toEqual({ min: 0, max: 9 });
-    expect(Object.keys(EXCLUDED_WARD).sort()).toEqual(["choice.grapple", "choice.outcome", "choice.prompt", "globe.everywhere"]);
+    expect(Object.keys(EXCLUDED_WARD).sort()).toEqual(["choice.grapple", "choice.outcome", "choice.prompt", "globe.everywhere",
+      "wardsAtZero.activity", "wardsAtZero.for", "wardsAtZero.summonedBy", "wardsAtZero.teleport"]);
     for (const [what, why] of Object.entries(EXCLUDED_WARD)) {
-      expect(what, what).toMatch(/^(choice|globe)\.[A-Za-z]+$/);
+      expect(what, what).toMatch(/^(choice|globe|wardsAtZero)\.[A-Za-z]+$/);
       expect(why, what).toMatch(/^[\x20-\x7e]{20,240}$/);
     }
   });
@@ -385,9 +386,16 @@ describe.skipIf(!CORE)("against the DAS_CORE clone", () => {
       if (!fit("globe", e.globe)) { expect(Object.hasOwn(e.globe, "everywhere"), id).toBe(true); continue; }
       expect(impliedAsserts({ globe: e.globe }), id).toEqual([BARRED("spells", { spellLevelAtMost: e.globe.maxLevel })]);
     }
-    for (const k of ["blocksHealing", "wardsConditions", "wardsAtZero"]) {
+    for (const k of ["blocksHealing", "wardsConditions"]) {
       expect(of(k).length, k).toBeGreaterThan(0);
       for (const [id, e] of of(k)) expect(fit(k, e[k]), `${k} ${id}`).toBe(true);
+    }
+    // A ward at 0 Hit Points is `true` for a drafter; the object form names only fields excluded with why.
+    const wards = of("wardsAtZero");
+    expect(wards.filter(([, e]) => fit("wardsAtZero", e.wardsAtZero)).length).toBeGreaterThan(0);
+    for (const [id, e] of wards) {
+      if (fit("wardsAtZero", e.wardsAtZero)) continue;
+      for (const f of Object.keys(e.wardsAtZero)) expect(Object.hasOwn(EXCLUDED_WARD, `wardsAtZero.${f}`), `${id} ${f}`).toBe(true);
     }
   });
 });
