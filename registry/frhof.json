@@ -6451,6 +6451,14 @@
           "items": {
             "official": "bef9abdb5cc2d742899d2bff165860621c9738b0c9d61852fe25966d8b04d931"
           }
+        },
+        "played": {
+          "at": "2026-12-05T22:25:01.347Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feature-wizard-bladesinger-3-bladesong",
+          "client": "gm",
+          "rule": "acec1ab93dffdb8a5ce081d960cdb376ea3d6f972a37c96429c2769757fa2fe9"
         }
       },
       "why": "Ends early on incapacitated, armor or shield, or two-handed attack; skill advantage and concentration bonus; conditional limits.",
@@ -6474,7 +6482,7 @@
         },
         "origin": "Bladesinger 3"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "frhof:feature:wizard/bladesinger/3/training-in-war-and-song",

@@ -173,6 +173,7 @@ Published as an official Foundry VTT module (`dnd-heroes-faerun`).
 |---|---|---|---|---|---|
 | Cult of the Dragon Initiate | Feat | p.37 | The fright from a failed save ends at the close of the user's following turn. Partial: 2 expectations left to the table (immunity-after-save 1, no-key 1). | table, partial | Validated |
 | Fairy Trickster | Feat | p.39 | A flustered target rolls its saves at a disadvantage until the user's following turn is over. Partial: 2 expectations left to the table (no-key 1, table-ruling 1). | table, partial | Validated |
+| Bladesong (Bladesinger 3) | Feature | p.26 | The engine removes the active Bladesong effect when its wizard puts on body armor or gains an incapacitating condition. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Manual: no-armor check to start, ending on a shield or on a two-handed weapon attack. Intelligence on weapon rolls comes from the module's own script, not from this rule. | table | Played |
 | Doomtide | Spell | p.144 | Creatures entering the fog or ending a turn in it save again; the save penalty ends after the target's next turn. Not covered on ddb-importer: the area and replay are set on the official activity only. Partial: 3 expectations left to the table (no-key 2, out-of-combat 1). | table, partial | Validated |
 | Songal's Elemental Suffusion | Spell | p.145 | Each of the caster's turns starts with a burst that makes chosen creatures nearby save or be knocked prone. Not covered on ddb-importer: the emanation names one activity id; the official item holds it. Partial: 3 expectations left to the table (no-key 1, use-time-choice 2). | table, partial | Validated |
 
@@ -185,7 +186,6 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Moon's Inspiration (Moon 3) | Feature | p.17 | Held: review disagrees |
 | Frozen Haunt (Winter Walker 15) | Feature | p.22 | Held: review disagrees |
 | Strike Fear (Scion of the Three 9) | Feature | p.23 | Held: review disagrees |
-| Bladesong (Bladesinger 3) | Feature | p.26 | Held: engineered (Ruling R43): no recorded play yet |
 | Cacophonic Shield | Spell | p.143 | Held: review disagrees |
 | Dirge | Spell | p.144 | Held: review disagrees |
 | Elminster's Effulgent Spheres | Spell | p.144 | Held: review disagrees |
@@ -594,7 +594,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-201 rules: 137 played, 64 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 62 of them partial (part of the entry left to the table). 104 of them engineered (Ruling R43): proven by a recorded play, not by a review. 219 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 79, reviewer unsure 5, reviewer could not express it 22, engineered (Ruling R43): no recorded play yet 2, the source gives no page: a person supplies it 4).
+202 rules: 138 played, 64 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 62 of them partial (part of the entry left to the table). 105 of them engineered (Ruling R43): proven by a recorded play, not by a review. 218 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 83, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 79, reviewer unsure 5, reviewer could not express it 22, engineered (Ruling R43): no recorded play yet 1, the source gives no page: a person supplies it 4).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

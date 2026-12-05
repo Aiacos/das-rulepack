@@ -43,6 +43,23 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "bladesong",
+    "name": "Bladesong",
+    "page": 26,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Bladesinger 3",
+    "adds": "The engine removes the active Bladesong effect when its wizard puts on body armor or gains an incapacitating condition.",
+    "entry": {
+      "endsWhen": {
+        "armor": "any",
+        "incapacitated": "bearer"
+      }
+    }
+  },
+
+  {
     "identifier": "doomtide",
     "name": "Doomtide",
     "page": 144,
