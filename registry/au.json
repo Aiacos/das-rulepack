@@ -15585,64 +15585,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-30",
-          "at": "2026-12-01T10:51:41.193Z",
-          "confidence": 0.8
-        },
-        "drafted": {
-          "by": "drafter-w14-14",
-          "at": "2026-12-01T11:00:09.545Z",
-          "core": "0.297.1",
-          "rule": "23795b84e5ca9d3003ca4f2fc5291397ff3d7a63dc0b6bca657c9c7af57d761a"
+          "by": "rule",
+          "at": "2026-12-06T00:10:00.000Z"
         }
       },
-      "why": "charmer is chosen at use (self or ally) and the charm ends early on charmer actions; data has neither",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The charm placed on a failed save lasts until the shooter's next turn begins.",
-        "entry": {
-          "effectEnds": {
-            "RkjKhCmKERMklnBP": "casterTurnStart"
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "charmed"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "ends": "casterTurnStart"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "use-time-choice",
-            "count": 1
-          },
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          }
-        ]
-      },
-      "state": "drafted"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:option:bursting-shot",
