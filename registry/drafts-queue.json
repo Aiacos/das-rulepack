@@ -8529,22 +8529,6 @@
     "confidence": 0.8
   },
   {
-    "key": "xmm:monster:gulthias-blight/action/life-draining-root",
-    "reason": "person",
-    "by": "drafter-q001",
-    "why": "engine reads turn damage and drain; escape DC, size limit and blight healing have no assertable key",
-    "confidence": 0.75,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:haunting-revenant/action/invitation",
-    "reason": "person",
-    "by": "drafter-v006",
-    "why": "teleporting into the creature and being held inside it: no drafter key",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xmm:monster:haunting-revenant/trait/haunted-zone",
     "reason": "person",
     "by": "drafter-v006",
@@ -8588,14 +8572,6 @@
     "by": "drafter-w13-43",
     "why": "a tier on failing by 5 and an unconscious state ended by damage: no drafter key; the data applies both effects on any failure",
     "confidence": 0.85
-  },
-  {
-    "key": "xmm:monster:hook-horror/action/hook",
-    "reason": "person",
-    "by": "drafter-v007",
-    "why": "forced movement whose direction the attacker picks, size-gated; no key offers that choice",
-    "confidence": 0.75,
-    "reoffered": true
   },
   {
     "key": "xmm:monster:horned-devil/action/infernal-tail",
@@ -8658,13 +8634,6 @@
     "confidence": 0.85
   },
   {
-    "key": "xmm:monster:juvenile-shadow-dragon/trait/living-shadow",
-    "reason": "engine",
-    "by": "drafter-w13-44",
-    "why": "resistance that holds only in dim light or darkness needs a lighting condition on a passive effect: no drafter key",
-    "confidence": 0.85
-  },
-  {
     "key": "xmm:monster:knight/reaction/parry",
     "reason": "person",
     "by": "drafter-v007",
@@ -8678,14 +8647,6 @@
     "by": "drafter-w13-44",
     "why": "advantage when an ally stands next to the target: that fact is not offered and no drafter step grants advantage",
     "confidence": 0.85
-  },
-  {
-    "key": "xmm:monster:kraken/action/fling",
-    "reason": "person",
-    "by": "drafter-v007",
-    "why": "save, half damage and prone are in the data; the throw needs a grappled target and a chosen space",
-    "confidence": 0.85,
-    "reoffered": true
   },
   {
     "key": "xmm:monster:kuo-toa-whip/action/pincer-staff",

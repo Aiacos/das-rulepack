@@ -25,6 +25,8 @@
 - 2025 Monster Manual, six more engineered rules for monster features, each played: Blazing Light (adult brass dragon),
   Cold Gale (ancient silver dragon), Portent (cyclops oracle), Crush (darkmantle), Ink Cloud (giant octopus) and Incite
   Rampage (gnoll pack lord).
+- 2025 Monster Manual, five more engineered rules for monster features, each played: Life-Draining Root (gulthias blight),
+  Invitation (haunting revenant), Hook (hook horror), Living Shadow (juvenile shadow dragon) and Fling (kraken).
 - Scenario library: a combat now starts on the first creature's turn (an initiative set after the start left the turn on
   whichever creature had it).
 - Aligned with DAS · Core 0.301.0: the new `sunlight` field of a light is named as not admitted.

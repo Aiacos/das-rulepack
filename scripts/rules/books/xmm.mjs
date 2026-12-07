@@ -1339,6 +1339,52 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-gulthias-blight-life-draining-root",
+    "name": "Life-Draining Root",
+    "page": 45,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Gulthias Blight",
+    "adds": "A Gargantuan creature is out of reach of the roots: the use leaves it unaffected, with no save, damage, grapple or drain.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "not": {
+            "target.sizeAtMost": "huge"
+          }
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "xmm-haunting-revenant-invitation",
+    "name": "Invitation",
+    "page": 260,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Haunting Revenant",
+    "adds": "A creature that fails the save is moved into the revenant's space, carried along whenever the revenant moves, and let out when the revenant dies.",
+    "entry": {
+      "swallow": true
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-haunting-revenant-object-slam",
     "name": "Object Slam",
     "page": 260,
@@ -1357,6 +1403,42 @@ export const RULES = book(BOOK, [
           "do": [
             {
               "type": "advantage"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "xmm-hook-horror-hook",
+    "name": "Hook",
+    "page": 173,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Hook Horror",
+    "adds": "A hook hit shoves a Large or smaller creature one square away from the hook horror.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "hit",
+          "if": {
+            "activity.id": "HP0PRe5sNXTOzaD1",
+            "target.sizeAtMost": "lg"
+          },
+          "do": [
+            {
+              "type": "move",
+              "mode": "push",
+              "distance": 5,
+              "units": "ft"
             }
           ]
         }
@@ -1429,6 +1511,57 @@ export const RULES = book(BOOK, [
     "partial": {
       "immunity-after-save": 1,
       "no-key": 2
+    }
+  },
+
+  {
+    "identifier": "xmm-juvenile-shadow-dragon-living-shadow",
+    "name": "Living Shadow",
+    "page": 275,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Juvenile Shadow Dragon",
+    "adds": "The trait's resistances turn on only while the juvenile dragon's token stands in dim light or darkness, and off in bright light.",
+    "entry": {
+      "effectWhile": {
+        "boNhrUtzyo91oCNw": {
+          "if": {
+            "light": [
+              "dim",
+              "dark"
+            ]
+          }
+        }
+      }
+    },
+    "carries": {
+      "from": "living-shadow",
+      "keys": [
+        "drawsOnEnd",
+        "effectEnds",
+        "gmAlert",
+        "onNatural1"
+      ]
+    }
+  },
+
+  {
+    "identifier": "xmm-kraken-fling",
+    "name": "Fling",
+    "page": 187,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Kraken",
+    "adds": "The engine's legality window flags (forceable) a Fling aimed at a creature the kraken is not grappling, or one bigger than Large.",
+    "entry": {
+      "targets": {
+        "requires": {
+          "target.grappledBySource": true,
+          "target.sizeAtMost": "lg"
+        }
+      }
     }
   },
 
