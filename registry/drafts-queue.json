@@ -1323,6 +1323,13 @@
     "confidence": 0.8
   },
   {
+    "key": "frhof:feat:boon-of-bloodshed",
+    "reason": "engine",
+    "by": "drafter-w13-15",
+    "why": "no moment for a seen enemy dropping to 0 and no fact for the user itself being bloodied",
+    "confidence": 0.85
+  },
+  {
     "key": "frhof:feat:boon-of-bountiful-health",
     "reason": "engine",
     "by": "drafter-w13-15",
@@ -1348,6 +1355,13 @@
     "reason": "person",
     "by": "drafter-w13-15",
     "why": "a change of form with temporary hit points from the form: changesForm is not a drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "frhof:feat:boon-of-fortunes-favor",
+    "reason": "engine",
+    "by": "drafter-w13-15",
+    "why": "no drafter key rerolls a failed saving throw",
     "confidence": 0.85
   },
   {
@@ -1412,6 +1426,13 @@
         }
       ]
     }
+  },
+  {
+    "key": "frhof:feat:boon-of-the-soul-drinker",
+    "reason": "engine",
+    "by": "drafter-w13-15",
+    "why": "the reaction fires when an enemy drops to 0 hit points: no moment names it",
+    "confidence": 0.85
   },
   {
     "key": "frhof:feat:cold-caster",
@@ -1498,52 +1519,11 @@
     "confidence": 0.8
   },
   {
-    "key": "frhof:feat:orders-resilience",
-    "reason": "low-confidence",
+    "key": "frhof:feat:purple-dragon-commandant",
+    "reason": "person",
     "by": "drafter-w13-16",
-    "why": "allies within 5 feet share the Strength save edge through an aura of the item's effect; standing cheaply has no key",
-    "confidence": 0.6,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Allies adjacent to the bearer get the item's Strength save advantage while they stay close.",
-      "entry": {
-        "aura": {
-          "radius": 5,
-          "units": "ft",
-          "affects": "ally",
-          "effect": "8CWcRgBFuOrNl3K2"
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {},
-          "expect": {
-            "roll": {
-              "mode": "advantage",
-              "on": "save",
-              "for": "ally"
-            }
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "no-key",
-          "count": 1
-        },
-        {
-          "unexpressed": "target-state",
-          "count": 1
-        },
-        {
-          "unexpressed": "trigger-filter",
-          "count": 1
-        }
-      ]
-    }
+    "why": "temp HP is the item's data; advantage on own attacks while bloodied needs an advantage step no drafter may write",
+    "confidence": 0.8
   },
   {
     "key": "frhof:feat:street-justice",
@@ -1560,13 +1540,6 @@
     "confidence": 0.8
   },
   {
-    "key": "frhof:feat:zhentarim-tactics",
-    "reason": "person",
-    "by": "drafter-w13-16",
-    "why": "an attack back on being hit in melee has no reaction shape (counterattack is on a miss only) and the item has no activity",
-    "confidence": 0.8
-  },
-  {
     "key": "frhof:feature:bard/moon/6/blessing-of-moonlight",
     "reason": "person",
     "by": "drafter-w13-18",
@@ -1574,32 +1547,11 @@
     "confidence": 0.8
   },
   {
-    "key": "frhof:feature:cleric/knowledge/3/mind-magic",
-    "reason": "person",
-    "by": "drafter-w13-18",
-    "why": "casting a chosen prepared spell for free: no key; the data already carries the cost",
-    "confidence": 0.85
-  },
-  {
     "key": "frhof:feature:fighter/banneret/10/rallying-surge",
     "reason": "person",
     "by": "drafter-w13-18",
     "why": "allies spend reactions to attack or move on another feature's use: no key",
     "confidence": 0.85
-  },
-  {
-    "key": "frhof:feature:fighter/banneret/15/shared-resilience",
-    "reason": "person",
-    "by": "drafter-w13-18",
-    "why": "an ally rerolls a failed save with a bonus: rerolls are not admitted",
-    "confidence": 0.85
-  },
-  {
-    "key": "frhof:feature:fighter/banneret/18/inspiring-commander",
-    "reason": "person",
-    "by": "drafter-w13-18",
-    "why": "the item's data already grants both immunities, and the wider area comes from a scale on the other features",
-    "confidence": 0.8
   },
   {
     "key": "frhof:feature:paladin/noble-genies/15/elemental-rebuke",
@@ -1765,13 +1717,6 @@
     "confidence": 0.85
   },
   {
-    "key": "frhof:spell:alustriels-mooncloak",
-    "reason": "person",
-    "by": "drafter-w13-14",
-    "why": "the ally aura of cover and resistance has no item effect to carry it, and the save-turned-success reaction has no key",
-    "confidence": 0.8
-  },
-  {
     "key": "frhof:spell:backlash",
     "reason": "person",
     "by": "drafter-w13-14",
@@ -1797,13 +1742,6 @@
     "reason": "person",
     "by": "drafter-w13-14",
     "why": "the retaliation rides an effect on a touched creature; a declaration carried by an effect on another creature is not admitted",
-    "confidence": 0.8
-  },
-  {
-    "key": "frhof:spell:elminsters-elusion",
-    "reason": "person",
-    "by": "drafter-w13-14",
-    "why": "advantage on saves against spells and magic, and no damage on a successful half-damage save: no drafter key for either",
     "confidence": 0.8
   },
   {

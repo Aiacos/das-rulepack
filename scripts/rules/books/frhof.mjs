@@ -155,6 +155,35 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "orders-resilience",
+    "name": "Order's Resilience",
+    "page": 40,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Allies standing next to the bearer roll Strength saves with Advantage while the bearer is not Incapacitated, and the bearer gets up from Prone for 5 feet of movement.",
+    "entry": {
+      "aura": {
+        "radius": 5,
+        "units": "ft",
+        "affects": "ally",
+        "includeSelf": false,
+        "changes": [
+          {
+            "key": "system.abilities.str.save.roll.mode",
+            "value": "1",
+            "type": "add"
+          }
+        ]
+      },
+      "quickStand": {
+        "value": 5,
+        "units": "ft"
+      }
+    }
+  },
+
+  {
     "identifier": "purple-dragon-rook",
     "name": "Purple Dragon Rook",
     "page": 38,
@@ -233,6 +262,99 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "zhentarim-tactics",
+    "name": "Zhentarim Tactics",
+    "page": 41,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "When an adjacent foe lands a melee attack on the bearer, a reaction window offers a weapon attack back at that foe.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "if": {
+            "activity.isMelee": true,
+            "target.within": {
+              "distance": 5,
+              "units": "ft"
+            }
+          },
+          "do": [
+            {
+              "type": "use",
+              "target": "source",
+              "weapon": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "mind-magic",
+    "name": "Mind Magic",
+    "page": 18,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Knowledge 3",
+    "adds": "Using the feature holds a free cast: the next cleric spell of level 5 or lower goes off with no slot and no further action cost.",
+    "entry": {
+      "freeCast": {
+        "activity": "Ts5TP2YdViveWsE5",
+        "maxLevel": 5,
+        "class": "cleric"
+      }
+    }
+  },
+
+  {
+    "identifier": "shared-resilience",
+    "name": "Shared Resilience",
+    "page": 20,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Banneret 15",
+    "adds": "An ally in sight within 60 ft that fails a save is offered the bearer's reaction: Indomitable is spent and the save is rolled again plus Fighter level, kept.",
+    "entry": {
+      "rollBonus": {
+        "activity": "odvr99wLYvE8pPWI",
+        "on": [
+          "save"
+        ],
+        "reroll": {
+          "bonus": "@classes.fighter.levels"
+        },
+        "others": {
+          "range": 60,
+          "units": "ft",
+          "allies": true
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "inspiring-commander",
+    "name": "Inspiring Commander",
+    "page": 20,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Banneret 18",
+    "adds": "Keeps immunity to Charmed and Frightened on the fighter while the feature is on the sheet.",
+    "entry": {
+      "grantsConditionImmunities": [
+        "charmed",
+        "frightened"
+      ]
+    }
+  },
+
+  {
     "identifier": "bladesong",
     "name": "Bladesong",
     "page": 26,
@@ -247,6 +369,52 @@ export const RULES = book(BOOK, [
         "incapacitated": "bearer"
       }
     }
+  },
+
+  {
+    "identifier": "mooncloak",
+    "name": "Alustriel's Mooncloak",
+    "page": 142,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "While concentration holds, the caster and allies within 20 ft carry cold, lightning and radiant resistance; using Liberation or Respite ends the spell.",
+    "entry": {
+      "aura": {
+        "whileActive": true,
+        "includeSelf": true,
+        "affects": "ally",
+        "radius": 20,
+        "units": "ft",
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "value": "cold",
+            "type": "add"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "lightning",
+            "type": "add"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "radiant",
+            "type": "add"
+          }
+        ]
+      },
+      "endsOnUse": [
+        "u7YrWJiA4zbcZxIl",
+        "95HbnfbFvxge1NHP"
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
   },
 
   {
@@ -292,6 +460,27 @@ export const RULES = book(BOOK, [
       "no-key": 2,
       "out-of-combat": 1
     }
+  },
+
+  {
+    "identifier": "elusion",
+    "name": "Elminster's Elusion",
+    "page": 144,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The creature carrying the cast ward rolls its saves against spells and magic effects with Advantage.",
+    "entry": {
+      "saveAdvantage": [
+        "magic"
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
   },
 
   {
