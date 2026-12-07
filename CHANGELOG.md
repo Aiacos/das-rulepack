@@ -11,6 +11,9 @@
 - 2024 Player's Handbook, four more engineered rules, each played on the test world: Spell Thief, Tides of Chaos
   (Advantage taken before the bearer's own attack; the use back after a spell cast with a slot), Bend Luck and Expert
   Divination.
+- Xanathar's Guide, Second Chance played, three checks (the attacker rerolls, one use spent), and Warding Maneuver played,
+  four checks (a d8 on the AC against that blow, half damage when it still lands). Both scenarios now wait for the blow to be
+  resolved before reading it.
 - Monster Manual, Steal Body (intellect devourer) played, three checks: only an incapacitated Small or Medium humanoid or
   beast at 10 hit points or fewer makes the save. Xanathar's Guide, Dwarven Fortitude played, three checks, with a player
   character as caster (an NPC spends no Hit Die): the heal takes the Dodge action and the turn's action.

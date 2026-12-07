@@ -445,6 +445,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-07T23:10:28.850Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-feat-dwarven-fortitude",
+          "client": "gm",
+          "rule": "7a6bd92c90cdeee0a7f360586783f73dbfd6c0e01deb5c296097e0ceb46ba701"
+        },
         "gates": {
           "at": "2026-12-07T23:06:03.681Z",
           "core": "0.301.0",
@@ -461,14 +469,6 @@
           "items": {
             "ddb-importer": "afe7d876464cd5a49f9551cd723b731008b9a0532b2f81a60c1e44d15a15f980"
           }
-        },
-        "played": {
-          "at": "2026-12-07T23:10:28.850Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xge/xge-feat-dwarven-fortitude",
-          "client": "gm",
-          "rule": "7a6bd92c90cdeee0a7f360586783f73dbfd6c0e01deb5c296097e0ceb46ba701"
         }
       },
       "why": "no item data; on Dodge action spend a Hit Die to heal, a choice made at use time on a trigger",
@@ -1124,10 +1124,72 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "played": {
+          "at": "2026-12-07T23:17:46.407Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-feat-second-chance",
+          "client": "gm",
+          "rule": "352605af6d9d898a2bd575f57978aa539fec7f1d6d44c572b5c00354f3f8d9d3"
+        },
+        "gates": {
+          "at": "2026-12-07T23:11:57.658Z",
+          "core": "0.301.0",
+          "rule": "352605af6d9d898a2bd575f57978aa539fec7f1d6d44c572b5c00354f3f8d9d3",
+          "emits": "4898ab8277aafd97f98f17ee77986f1d2c0d2244a606c704352bcd0fa098f791",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "f75c677ccb22b2a439b4c7f72f7605b967f660eddc63bb40cdc9c8182fbd399f"
+          }
         }
       },
       "why": "no item data; reaction forcing an attacker to reroll a hit, recharged on initiative or rest",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "When the bearer is hit by an attacker it sees, it is offered the feat's reaction; taken, the attacker rerolls and the new roll is judged.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "if": {
+                "target.seesSource": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "utilitySecChfNe0"
+                },
+                {
+                  "type": "reroll"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xge-r1-03",
+          "at": "2026-12-07T23:11:47.652Z",
+          "leavesNote": "Recovery on rolling initiative and on a rest is the item's own uses data; the table checks the DDB import carries it."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:feat:squat-nimbleness",
@@ -7005,10 +7067,108 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-07T23:19:24.541Z",
+          "core": "0.301.0",
+          "rule": "e95628edfe85742126c55a6621f4d76fa92269e90864592b535d0dda5b3188d8",
+          "emits": "2c275eeedc8a30943c2d7bfeee3c4d3f6adeb139c67fd6770d29555dc9ee904c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "e278ef601c06d4703333e68b3d44013b735a29a83f43da0e855086a45142d2e8"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T23:27:21.334Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-feature-fighter-cavalier-7-warding-maneuver",
+          "client": "gm",
+          "rule": "e95628edfe85742126c55a6621f4d76fa92269e90864592b535d0dda5b3188d8"
         }
       },
       "why": "no item data; reaction die added to AC of an ally hit, then resistance if still hit; limited uses by Con",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Reaction window when the bearer, or a seen creature beside it, is hit: one use spent, a d8 added to the AC against that blow, and half damage if it still lands.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "utilityWaMaclass",
+                  "target": "self"
+                },
+                {
+                  "type": "penalty",
+                  "formula": "1d8"
+                },
+                {
+                  "type": "halve"
+                }
+              ]
+            },
+            {
+              "on": "allyIsHit",
+              "if": {
+                "target.nearSelf": {
+                  "distance": 5,
+                  "units": "ft"
+                },
+                "target.isSelf": false,
+                "self.seesTarget": true,
+                "any": [
+                  {
+                    "self.hasShield": true
+                  },
+                  {
+                    "self.wieldsWeapon": true
+                  }
+                ]
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "utilityWaMaclass",
+                  "target": "target"
+                },
+                {
+                  "type": "penalty",
+                  "formula": "1d8"
+                },
+                {
+                  "type": "halve"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xge-r3-01",
+          "at": "2026-12-07T23:19:14.684Z",
+          "leavesNote": "Holding a melee weapon or shield is not checked when the bearer itself is hit, and a ranged weapon passes for the ally case; halving stacks with a resistance the target already has."
+        },
+        "origin": "Cavalier 7"
+      },
+      "state": "played"
     },
     {
       "key": "xge:feature:fighter/samurai/10/tireless-spirit",

@@ -68,7 +68,7 @@ describe("progress by rulebook", () => {
       expect(f.pack + f.refined + f.uncounted.length, b.code).toBe(RULES.filter(rule => rule.book === b.code).length);
       expect(f.core + f.pack, b.code).toBeLessThanOrEqual(f.total);
     }
-    expect(figures(book("XGE"))).toMatchObject({ pack: 92, refined: 0 });
+    expect(figures(book("XGE"))).toMatchObject({ pack: 94, refined: 0 });
     // The audit does not see the legacy rule handled in code alone (Green-Flame Blade); the pipeline keeps adding rules to
     // this book.
     expect(figures(book("TCE"))).toMatchObject({ audit: 3 });
@@ -161,7 +161,7 @@ describe("progress by rulebook", () => {
       expect(block, b.code).toContain(`<summary><b>${b.code}</b> · ${b.name} — `);
     }
     const xge = Object.fromEntries(parts(book("XGE")).map(part => [part.kind, part.pack]));
-    expect(xge).toMatchObject({ spell: 53, option: 2, feature: 32 });   // Ghostly Gaze is counted with the options
+    expect(xge).toMatchObject({ spell: 53, option: 2, feature: 33 });   // Ghostly Gaze is counted with the options
     expect(block).toContain("| Spells | 95 | 11 | 53 | `███████░░░` 67% |");
     const m = book("XGE").kinds.monster;
     expect(block).toContain(`| Monsters (fully resolved) | ${m.total} | ${m.core} | 0 | ${bar(m.core, m.total)} |`);

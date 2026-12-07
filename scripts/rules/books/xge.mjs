@@ -452,6 +452,41 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "second-chance",
+    "name": "Second Chance",
+    "page": 75,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "When the bearer is hit by an attacker it sees, it is offered the feat's reaction; taken, the attacker rerolls and the new roll is judged.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "if": {
+            "target.seesSource": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "utilitySecChfNe0"
+            },
+            {
+              "type": "reroll"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "ancestral-protectors",
     "name": "Ancestral Protectors",
     "page": 9,
@@ -873,6 +908,77 @@ export const RULES = book(BOOK, [
       "endsWhen": {
         "incapacitated": "caster"
       }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "warding-maneuver",
+    "name": "Warding Maneuver",
+    "page": 30,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Cavalier 7",
+    "adds": "Reaction window when the bearer, or a seen creature beside it, is hit: one use spent, a d8 added to the AC against that blow, and half damage if it still lands.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "do": [
+            {
+              "type": "use",
+              "activity": "utilityWaMaclass",
+              "target": "self"
+            },
+            {
+              "type": "penalty",
+              "formula": "1d8"
+            },
+            {
+              "type": "halve"
+            }
+          ]
+        },
+        {
+          "on": "allyIsHit",
+          "if": {
+            "target.nearSelf": {
+              "distance": 5,
+              "units": "ft"
+            },
+            "target.isSelf": false,
+            "self.seesTarget": true,
+            "any": [
+              {
+                "self.hasShield": true
+              },
+              {
+                "self.wieldsWeapon": true
+              }
+            ]
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "utilityWaMaclass",
+              "target": "target"
+            },
+            {
+              "type": "penalty",
+              "formula": "1d8"
+            },
+            {
+              "type": "halve"
+            }
+          ]
+        }
+      ]
     },
     "uncovered": [
       {
