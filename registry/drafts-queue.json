@@ -7718,50 +7718,6 @@
     "confidence": 0.8
   },
   {
-    "key": "xmm:monster:ancient-brass-dragon/action/sleep-breath",
-    "reason": "low-confidence",
-    "by": "drafter-w13-39",
-    "why": "another creature can end the sleep by spending an action to wake the sleeper; unsure the engine's tally applies this effect rather than a bare status",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Another creature may spend its action to wake a sleeper and end the unconscious effect.",
-      "entry": {
-        "actionEnds": {
-          "eiPsvHBjVi4pRHqJ": {
-            "by": "other",
-            "verb": "wake"
-          }
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "condition": {
-              "applied": "incapacitated"
-            }
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "save-margin",
-          "count": 1
-        },
-        {
-          "unexpressed": "ongoing-effect",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
     "key": "xmm:monster:ancient-brass-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-39",
@@ -9263,14 +9219,6 @@
     "by": "drafter-v013",
     "why": "an armor bonus against the triggering melee attack only: no drafter step for it",
     "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:water-elemental/action/whelm",
-    "reason": "person",
-    "by": "drafter-v013",
-    "why": "data already deals the damage and applies both conditions; size, capacity, suffocation and the grapple-bound damage have no drafter key",
-    "confidence": 0.8,
     "reoffered": true
   },
   {

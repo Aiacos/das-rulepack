@@ -11658,7 +11658,7 @@
       "edition": "2024",
       "owner": "Ancient Brass Dragon",
       "section": "action",
-      "identifier": "sleep-breath",
+      "identifier": "xmm-ancient-brass-dragon-sleep-breath",
       "page": 56,
       "srd": true,
       "text": {
@@ -11682,7 +11682,8 @@
           ],
           "data": {
             "sha256": "ba7f302a3581d91b0a131f80120caa4eddd4538674e725d1bca649b6740f1262"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -11699,7 +11700,8 @@
           ],
           "data": {
             "sha256": "5fe0a6aa8d8e73425105ede48c9d7402d05b52ebc04403f210e033cd1b3be292"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -11736,9 +11738,91 @@
               "outcome": "second-unsure"
             }
           }
+        },
+        "reading": {
+          "at": "2026-12-07T13:14:05.180Z",
+          "core": "0.301.0",
+          "rule": "d49d10a141f32d3f976431eccfffb0408f3ad0100c9d74763a844fc9bad6e67f",
+          "item": "ba7f302a3581d91b0a131f80120caa4eddd4538674e725d1bca649b6740f1262",
+          "delta": [
+            "actionEnds",
+            "effectDurations",
+            "failMargins"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "sleep-breath",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T13:14:05.180Z",
+          "core": "0.301.0",
+          "rule": "d49d10a141f32d3f976431eccfffb0408f3ad0100c9d74763a844fc9bad6e67f",
+          "emits": "9b075e2ae98375885b363d411b1a2d683ce241aeac495e97de885eedaad5bf5b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ba7f302a3581d91b0a131f80120caa4eddd4538674e725d1bca649b6740f1262"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T13:18:43.902Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-ancient-brass-dragon-action-sleep-breath",
+          "client": "gm",
+          "rule": "d49d10a141f32d3f976431eccfffb0408f3ad0100c9d74763a844fc9bad6e67f"
         }
       },
-      "state": "triaged"
+      "sources": {
+        "mmAncientBrassDr.mmSleepBreath000": "xmm-ancient-brass-dragon-sleep-breath"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The sleep of the second save lands only on a creature that misses the DC by 2 or more, lasts ten minutes rather than the item's one, and a neighbour can spend its action to wake the sleeper.",
+        "entry": {
+          "failMargins": {
+            "eiPsvHBjVi4pRHqJ": {
+              "min": 2
+            }
+          },
+          "actionEnds": {
+            "eiPsvHBjVi4pRHqJ": {
+              "by": "other",
+              "verb": "wake"
+            }
+          },
+          "effectDurations": {
+            "eiPsvHBjVi4pRHqJ": {
+              "seconds": 600
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r8-03",
+          "at": "2026-12-07T13:13:48.984Z",
+          "leavesNote": "The repeat save at the end of the drowsy turn is not rolled by itself: the table uses the item's second save on creatures still under the first effect."
+        },
+        "origin": "Ancient Brass Dragon"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:ancient-brass-dragon/legendary/blazing-light",
@@ -153053,6 +153137,14 @@
             }
           }
         },
+        "played": {
+          "at": "2026-12-07T13:06:08.168Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-vampire-action-bite-bat-or-vampire-form-only",
+          "client": "gm",
+          "rule": "2a3fa677ce1b9b35d1362fee6461131c82350c570ca7758b280cef39baeff676"
+        },
         "reading": {
           "at": "2026-12-07T12:59:31.032Z",
           "core": "0.301.0",
@@ -153084,14 +153176,6 @@
           "items": {
             "official": "4fa82f9a2ac6f805f7fb0f787bc0849f6c058a874afeffaad7d94cb7bc567741"
           }
-        },
-        "played": {
-          "at": "2026-12-07T13:06:08.168Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-vampire-action-bite-bat-or-vampire-form-only",
-          "client": "gm",
-          "rule": "2a3fa677ce1b9b35d1362fee6461131c82350c570ca7758b280cef39baeff676"
         }
       },
       "sources": {
@@ -154587,6 +154671,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T13:09:10.445Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-violet-fungus-necrohulk-bonus-absorb-body",
+          "client": "gm",
+          "rule": "aab77db52f84026970a2dacf7c329cdc8c5a26cd43c1aabfab7139dd5165c590"
+        },
         "reading": {
           "at": "2026-12-07T12:59:31.039Z",
           "core": "0.301.0",
@@ -154619,14 +154711,6 @@
           "items": {
             "official": "9179c6c72cfad3e846167e0ad7757ee1dd3b2eff6747df67c4cffcfa6550d644"
           }
-        },
-        "played": {
-          "at": "2026-12-07T13:09:10.445Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-violet-fungus-necrohulk-bonus-absorb-body",
-          "client": "gm",
-          "rule": "aab77db52f84026970a2dacf7c329cdc8c5a26cd43c1aabfab7139dd5165c590"
         }
       },
       "why": "Pull target into the monster, grafted state with save disadvantage, moves along, healing on death, escape check; data is thin.",
@@ -156909,7 +156993,7 @@
       "edition": "2024",
       "owner": "Water Elemental",
       "section": "action",
-      "identifier": "whelm",
+      "identifier": "xmm-water-elemental-whelm",
       "page": 322,
       "srd": true,
       "text": {
@@ -157003,11 +157087,81 @@
             ],
             "restated": true
           }
+        },
+        "reading": {
+          "at": "2026-12-07T13:14:05.679Z",
+          "core": "0.301.0",
+          "rule": "6f6beeeb051a84b6d15c3d16ef43dd3fd6d64029dbd935d94e4f52272439bd8c",
+          "item": "3fc3b041134f31385cab2fd1dcd9df287e251841df6becf85872b2a0a299de86",
+          "delta": [
+            "actionEnds",
+            "escapeCheck"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "mm-whelm",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T13:14:05.679Z",
+          "core": "0.301.0",
+          "rule": "6f6beeeb051a84b6d15c3d16ef43dd3fd6d64029dbd935d94e4f52272439bd8c",
+          "emits": "2511aea811cc33b69d50971b9462fc7d2714f35bad2de7f5626369dda93d3974",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "3fc3b041134f31385cab2fd1dcd9df287e251841df6becf85872b2a0a299de86"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T13:20:22.100Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-water-elemental-action-whelm",
+          "client": "gm",
+          "rule": "6f6beeeb051a84b6d15c3d16ef43dd3fd6d64029dbd935d94e4f52272439bd8c"
         }
       },
       "why": "Recharge save with grapple, restrained, suffocation, start-of-turn damage, capacity limit and pull-out check; needs a rule.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmWhelm000000000": "xmm-water-elemental-whelm"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Another creature next to a held victim can spend its action on a Str (Athletics) DC 14 check; on a success the hold effect is removed.",
+        "entry": {
+          "actionEnds": {
+            "rN76liiHkUoMRMJN": {
+              "by": "other",
+              "roll": "check"
+            }
+          },
+          "escapeCheck": {
+            "ability": "str",
+            "skill": "ath",
+            "dc": 14
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r8-01",
+          "at": "2026-12-07T13:13:52.207Z",
+          "leavesNote": "The holding limit (one Large or two Medium-or-smaller victims) and suffocation for creatures that cannot breathe water stay with the GM."
+        },
+        "origin": "Water Elemental"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:water-elemental/trait/freeze",

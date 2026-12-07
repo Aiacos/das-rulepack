@@ -246,6 +246,41 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-ancient-brass-dragon-sleep-breath",
+    "name": "Sleep Breath",
+    "page": 56,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Ancient Brass Dragon",
+    "adds": "The sleep of the second save lands only on a creature that misses the DC by 2 or more, lasts ten minutes rather than the item's one, and a neighbour can spend its action to wake the sleeper.",
+    "entry": {
+      "actionEnds": {
+        "eiPsvHBjVi4pRHqJ": {
+          "by": "other",
+          "verb": "wake"
+        }
+      },
+      "effectDurations": {
+        "eiPsvHBjVi4pRHqJ": {
+          "seconds": 600
+        }
+      },
+      "failMargins": {
+        "eiPsvHBjVi4pRHqJ": {
+          "min": 2
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-ancient-copper-dragon-giggling-magic",
     "name": "Giggling Magic",
     "page": 80,
@@ -2508,6 +2543,30 @@ export const RULES = book(BOOK, [
         "because": "DDB Importer monster features: world ids and generic identifiers"
       }
     ]
+  },
+
+  {
+    "identifier": "xmm-water-elemental-whelm",
+    "name": "Whelm",
+    "page": 322,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Water Elemental",
+    "adds": "Another creature next to a held victim can spend its action on a Str (Athletics) DC 14 check; on a success the hold effect is removed.",
+    "entry": {
+      "actionEnds": {
+        "rN76liiHkUoMRMJN": {
+          "by": "other",
+          "roll": "check"
+        }
+      },
+      "escapeCheck": {
+        "ability": "str",
+        "skill": "ath",
+        "dc": 14
+      }
+    }
   },
 
   {

@@ -28,6 +28,8 @@
   Invitation (haunting revenant), Hook (hook horror), Living Shadow (juvenile shadow dragon) and Fling (kraken).
 - 2025 Monster Manual, five more engineered rules for monster features, each played: Injecting Claw (red slaad), Vow of
   Revenge (revenant), Fiendish Blood (sahuagin baron), Bite (vampire) and Absorb Body (violet fungus necrohulk).
+- 2025 Monster Manual, two more engineered rules for monster features, each played: Whelm (water elemental) and Sleep
+  Breath (ancient brass dragon).
 - Three monster records recorded as played on 2026-12-07 return to their queued state: Cold Gale (ancient silver dragon),
   Ink Cloud (giant octopus) and Inferno Blast (salamander inferno master). The generator never emitted their rules (the
   engine already does the first two; the third changes the engine's reading and waits for a person), so their scenarios
