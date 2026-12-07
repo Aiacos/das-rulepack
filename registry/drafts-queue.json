@@ -1582,64 +1582,6 @@
     "confidence": 0.8
   },
   {
-    "key": "frhof:feature:ranger/winter-walker/3/frigid-explorer",
-    "reason": "low-confidence",
-    "by": "drafter-w13-18",
-    "why": "cold damage ignores resistance; the extra cold strike is capped once a turn",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Cold damage of the ranger ignores resistance; the extra cold strike can be used once per turn.",
-      "entry": {
-        "ignoresResistance": {
-          "types": [
-            "cold"
-          ]
-        },
-        "usageLimits": {
-          "bQf7P1Vm6SA0UXXv": {
-            "oncePerTurn": true
-          }
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "damageType": "cold"
-          },
-          "expect": {
-            "damage": {
-              "fraction": 1,
-              "type": "cold"
-            }
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "given": {
-            "roll": "hit",
-            "activity": "weapon"
-          },
-          "expect": {
-            "damage": {
-              "fraction": 1,
-              "type": "cold"
-            }
-          },
-          "because": "no-key"
-        },
-        {
-          "unexpressed": "trigger-filter",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
     "key": "frhof:feature:ranger/winter-walker/3/hunters-rime",
     "reason": "person",
     "by": "drafter-w13-18",

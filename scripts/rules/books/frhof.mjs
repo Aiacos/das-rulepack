@@ -355,6 +355,58 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "frigid-explorer",
+    "name": "Frigid Explorer",
+    "page": 21,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Winter Walker 3",
+    "adds": "The ranger resists cold; cold from its weapon attacks, ranger spells and this feature goes through cold resistance; a weapon hit adds 1d4 cold (1d6 from ranger 11), once a turn.",
+    "entry": {
+      "grantsResistances": [
+        "cold"
+      ],
+      "ignoresResistance": {
+        "types": [
+          "cold"
+        ],
+        "if": {
+          "any": [
+            {
+              "activity.isWeapon": true,
+              "activity.isAttack": true
+            },
+            {
+              "activity.classSpell": "ranger"
+            },
+            {
+              "activity.identifier": "frigid-explorer"
+            }
+          ]
+        }
+      },
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "oncePerTurn": true,
+          "if": {
+            "activity.isWeapon": true,
+            "activity.isAttack": true
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "1d(4 + 2 * min(1, floor(@classes.ranger.levels / 11)))",
+              "damageType": "cold"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "bladesong",
     "name": "Bladesong",
     "page": 26,
