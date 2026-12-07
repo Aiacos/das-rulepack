@@ -6433,6 +6433,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T09:01:37.478Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-barbarian-zealot-14-rage-of-the-gods",
+          "client": "gm",
+          "rule": "f92c8896f6eb083409dd4e63f4bc8402a6e1584a0ebd995b18ffa557e51152d9"
+        },
         "gates": {
           "at": "2026-12-07T08:37:26.325Z",
           "core": "0.301.0",
@@ -6449,14 +6457,6 @@
           "items": {
             "official": "09999017ef1ca970137f80f450d3a36f4ee2ede5e8421455603ced90672b561a"
           }
-        },
-        "played": {
-          "at": "2026-12-07T09:01:37.478Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-barbarian-zealot-14-rage-of-the-gods",
-          "client": "gm",
-          "rule": "f92c8896f6eb083409dd4e63f4bc8402a6e1584a0ebd995b18ffa557e51152d9"
         }
       },
       "why": "Rage-activated 1 minute form ending at 0 HP, once per long rest, plus reaction revive of an ally; data has resistances and flight only.",
@@ -27776,11 +27776,70 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T09:16:37.227Z",
+          "core": "0.301.0",
+          "rule": "998104bfd45d73c4c3ff0a291b83e9b114fcbb1dfb34492f0b1b1845c3dcc5ee",
+          "emits": "673cd16f2d79e1235983e591c7aa00fc2c567929038710f9fedd3cfc0e0b1c11",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "045f4cfb6f0d59aab15b853cd4a9d09d6979c30af373fa69e4b580cbb0ad4809"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T09:22:04.626Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-rogue-arcane-trickster-17-spell-thief",
+          "client": "gm",
+          "rule": "998104bfd45d73c4c3ff0a291b83e9b114fcbb1dfb34492f0b1b1845c3dcc5ee"
         }
       },
       "why": "Reaction after a spell hits you: Int save, negate and steal spell for 8 hours; data has a save activity and use but no negation or steal effect",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "When a spell attack hits the rogue, its reaction is offered: the caster rolls the feature's Intelligence save, and a failure turns the hit into a miss.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "if": {
+                "activity.isSpell": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "7I3f9ys0j2gdTnMs",
+                  "target": "source"
+                },
+                {
+                  "type": "miss",
+                  "ifSourceFails": true
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xphb-r3-03",
+          "at": "2026-12-07T09:16:22.051Z",
+          "leavesNote": "Spells that reach the rogue without an attack roll (saves, areas, automatic effects), learning the stolen spell for 8 hours and barring the caster from it stay at the table."
+        },
+        "origin": "Arcane Trickster 17"
+      },
+      "state": "played"
     },
     {
       "key": "xphb:feature:rogue/arcane-trickster/3/arcane-trickster",
@@ -30279,6 +30338,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T09:07:19.067Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-sorcerer-aberrant-18-warping-implosion",
+          "client": "gm",
+          "rule": "8900a4dab12f3009bf4edd544edbb8912e34c4232d4a8c67c48d68820c57ae4f"
+        },
         "gates": {
           "at": "2026-12-07T08:37:26.344Z",
           "core": "0.301.0",
@@ -30295,14 +30362,6 @@
           "items": {
             "official": "cdb32bc1090a4d09fb350693d82abe64f11965cb7dc48f5c5d966bf72ab8c1dd"
           }
-        },
-        "played": {
-          "at": "2026-12-07T09:07:19.067Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-sorcerer-aberrant-18-warping-implosion",
-          "client": "gm",
-          "rule": "8900a4dab12f3009bf4edd544edbb8912e34c4232d4a8c67c48d68820c57ae4f"
         }
       },
       "why": "data lacks the save ability, the teleport, the pull effect and the once-per-rest use with a point-cost restore",
@@ -31403,11 +31462,72 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T09:16:37.232Z",
+          "core": "0.301.0",
+          "rule": "af8f1b3a30b7d691a3b056ebff20b7d6d9cc3ca13004ff9f02a17153350844e8",
+          "emits": "b87c485976094795fac3594efda9d18feca6c0cafdb8cd2eade15ddcbbb45125",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "72f4a0b66e045493f0102f1cfb60966ddf0d15533a8a5a1954b9df81031a1298"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T09:28:38.487Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-sorcerer-wild-magic-3-tides-of-chaos",
+          "client": "gm",
+          "rule": "af8f1b3a30b7d691a3b056ebff20b7d6d9cc3ca13004ff9f02a17153350844e8"
         }
       },
       "why": "Advantage on a d20 test chosen before rolling, recharged by a slot cast with a surge; data only tracks uses",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Before each of its own attack rolls the holder is offered the feature's use, costing no Reaction, for Advantage; a leveled spell cast with a slot then gives the spent use back.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "attacks",
+              "free": true,
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "VwxyNnyFJvpQKxmx",
+                  "target": "self",
+                  "free": true
+                },
+                {
+                  "type": "advantage"
+                }
+              ]
+            }
+          ],
+          "afterCast": {
+            "regain": true,
+            "slot": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xphb-r3-04",
+          "at": "2026-12-07T09:16:24.348Z",
+          "leavesNote": "Advantage on ability checks and saving throws, the forced Wild Magic Surge roll after the recharging cast, and the Sorcerer-spell limit on that cast stay with the table."
+        },
+        "origin": "Wild Magic 3"
+      },
+      "state": "played"
     },
     {
       "key": "xphb:feature:sorcerer/wild-magic/3/wild-magic-sorcery",
@@ -31562,11 +31682,86 @@
               "use-time-choice"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T09:16:37.233Z",
+          "core": "0.301.0",
+          "rule": "29506c104d7b25a1a6a8e3a611e5bbba6b4318e3053bedff13d3bbcce88600dc",
+          "emits": "4a80f027b92377da7b0c8b5cc7b9bcd77c8edf26df8a96811793b1e5d0e222e0",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "358e60edb23c5b27903b972cd3c595647c06aca9b83a3fe5ad5aa3350a5dadf6"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T09:25:23.929Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-sorcerer-wild-magic-6-bend-luck",
+          "client": "gm",
+          "rule": "29506c104d7b25a1a6a8e3a611e5bbba6b4318e3053bedff13d3bbcce88600dc"
         }
       },
       "why": "Reaction on another creature d20 roll adding or subtracting 1d4 for a point cost; data lacks the roll modification",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "When a seen attacker hits the sorcerer or another creature, the reaction is offered: paid with a Sorcery Point, a d4 is subtracted and the hit rejudged.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "if": {
+                "target.seesSource": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "8Q7zyRRAkbJ1D7kl"
+                },
+                {
+                  "type": "penalty",
+                  "formula": "1d4"
+                }
+              ]
+            },
+            {
+              "on": "allyIsHit",
+              "if": {
+                "self.seesSource": true,
+                "target.isSelf": false
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "8Q7zyRRAkbJ1D7kl"
+                },
+                {
+                  "type": "penalty",
+                  "formula": "1d4"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xphb-r3-05",
+          "at": "2026-12-07T09:16:13.634Z",
+          "leavesNote": "The d4 added as a bonus to another creature's roll, and the penalty on saves, ability checks or attacks that missed, stay with the table."
+        },
+        "origin": "Wild Magic 6"
+      },
+      "state": "played"
     },
     {
       "key": "xphb:feature:warlock/1/eldritch-invocation-options",
@@ -35122,11 +35317,57 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T09:16:37.235Z",
+          "core": "0.301.0",
+          "rule": "36634a8e6f379dc4b75bfe5ccbb260df14b0b9eb80d3b6d95ada97e3ab3d4dd2",
+          "emits": "52c1867079287e07646ec8a4d7b338445714b04ffddcb6ed0220720904c2046e",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "d79036b6acc221b4863d9921210e598c991a5b8e2767408b50f672b9e52bb592"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T09:26:39.367Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-wizard-diviner-6-expert-divination",
+          "client": "gm",
+          "rule": "36634a8e6f379dc4b75bfe5ccbb260df14b0b9eb80d3b6d95ada97e3ab3d4dd2"
         }
       },
       "why": "slot regain only when casting a divination spell at level 2+, limited to lower slot; data has just a manual refund",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "After a Divination spell cast from a slot of level 2 or higher, the engine offers the item's slot-refund activity.",
+        "entry": {
+          "afterCast": {
+            "activity": "HZIR8HHHfIskUV5P",
+            "school": "div",
+            "slot": true,
+            "minLevel": 2
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xphb-r3-07",
+          "at": "2026-12-07T09:16:17.681Z",
+          "leavesNote": "The offer always refunds a level 1 slot (the activity at its base); to recover a higher slot (still below the one spent, at most 5) answer No and use the activity by hand."
+        },
+        "origin": "Diviner 6"
+      },
+      "state": "played"
     },
     {
       "key": "xphb:feature:wizard/evoker/10/empowered-evocation",
@@ -69835,6 +70076,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T09:05:08.542Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-spell-leomunds-tiny-hut",
+          "client": "gm",
+          "rule": "11139ba112bab1d0ed80151e36d47432b823d844bdc78b9034778ef5b01670e6"
+        },
         "gates": {
           "at": "2026-12-07T08:37:26.364Z",
           "core": "0.301.0",
@@ -69851,14 +70100,6 @@
           "items": {
             "official": "c8e160aade0783dc2f9fc7e950388592719394d7d3b3818aa9f0cc8bb1bd283d"
           }
-        },
-        "played": {
-          "at": "2026-12-07T09:05:08.542Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xphb/xphb-spell-leomunds-tiny-hut",
-          "client": "gm",
-          "rule": "11139ba112bab1d0ed80151e36d47432b823d844bdc78b9034778ef5b01670e6"
         }
       },
       "why": "entry: ends early if caster leaves or recasts, and blocks low-level spells; utility activity has no effect or end event",

@@ -10143,13 +10143,6 @@
     "confidence": 0.85
   },
   {
-    "key": "xphb:feature:rogue/arcane-trickster/17/spell-thief",
-    "reason": "engine",
-    "by": "drafter-w13-35",
-    "why": "negating an incoming spell and learning it need engine support no key gives",
-    "confidence": 0.85
-  },
-  {
     "key": "xphb:feature:rogue/assassin/17/death-strike",
     "reason": "person",
     "by": "drafter-w13-35",
@@ -10206,24 +10199,10 @@
     "confidence": 0.85
   },
   {
-    "key": "xphb:feature:sorcerer/wild-magic/3/tides-of-chaos",
-    "reason": "code",
-    "by": "drafter-w13-36",
-    "why": "advantage the player opts into before a roll, recharged by a later slot spell that forces a surge: state across turns and a prompt",
-    "confidence": 0.75
-  },
-  {
     "key": "xphb:feature:sorcerer/wild-magic/3/wild-magic-surge",
     "reason": "code",
     "by": "drafter-w13-36",
     "why": "a d20 after a slot spell that may roll the surge table: a random table the engine does not have",
-    "confidence": 0.85
-  },
-  {
-    "key": "xphb:feature:sorcerer/wild-magic/6/bend-luck",
-    "reason": "engine",
-    "by": "drafter-w13-36",
-    "why": "a reaction adding or subtracting 1d4 to another creature's d20 after it rolls: no step or declaration for it",
     "confidence": 0.85
   },
   {
@@ -10238,13 +10217,6 @@
     "reason": "person",
     "by": "drafter-w13-36",
     "why": "a summon spell changed at casting and bonus damage against hexed targets: summons and effects of other items are not drafter keys",
-    "confidence": 0.85
-  },
-  {
-    "key": "xphb:feature:wizard/diviner/6/expert-divination",
-    "reason": "code",
-    "by": "drafter-w13-36",
-    "why": "regaining a lower slot after casting a divination spell with a slot of level 2 or more: slot bookkeeping the engine lacks",
     "confidence": 0.85
   },
   {

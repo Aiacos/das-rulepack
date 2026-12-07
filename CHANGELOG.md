@@ -8,6 +8,9 @@
   with the illusion beside the target, the cleric away) and Magic Jar (the caster's body: no Reactions, Speed 0).
 - 2024 Player's Handbook, three more engineered rules, each played on the test world: Leomund's Tiny Hut, Rage of the Gods
   and Warping Implosion (the area laid on the sorcerer's space, a failed save drawn toward it, the 120-foot teleport).
+- 2024 Player's Handbook, four more engineered rules, each played on the test world: Spell Thief, Tides of Chaos
+  (Advantage taken before the bearer's own attack; the use back after a spell cast with a slot), Bend Luck and Expert
+  Divination.
 - Aligned with DAS · Core 0.301.0: the new `sunlight` field of a light is named as not admitted.
 - Aligned with DAS · Core 0.300.1 (Arcana Unleashed automated in the engine). By Ruling R50 seven rules are withdrawn
   whole, the engine now shipping an entry under their identifier that covers what the pack's did: Catnap, Inflict Doubt,

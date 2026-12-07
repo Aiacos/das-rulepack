@@ -466,6 +466,38 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "spell-thief",
+    "name": "Spell Thief",
+    "page": 133,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Arcane Trickster 17",
+    "adds": "When a spell attack hits the rogue, its reaction is offered: the caster rolls the feature's Intelligence save, and a failure turns the hit into a miss.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "if": {
+            "activity.isSpell": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "7I3f9ys0j2gdTnMs",
+              "target": "source"
+            },
+            {
+              "type": "miss",
+              "ifSourceFails": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "envenom-weapons",
     "name": "Envenom Weapons",
     "page": 134,
@@ -540,6 +572,88 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "tides-of-chaos",
+    "name": "Tides of Chaos",
+    "page": 149,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Wild Magic 3",
+    "adds": "Before each of its own attack rolls the holder is offered the feature's use, costing no Reaction, for Advantage; a leveled spell cast with a slot then gives the spent use back.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "attacks",
+          "free": true,
+          "do": [
+            {
+              "type": "use",
+              "activity": "VwxyNnyFJvpQKxmx",
+              "target": "self",
+              "free": true
+            },
+            {
+              "type": "advantage"
+            }
+          ]
+        }
+      ],
+      "afterCast": {
+        "regain": true,
+        "slot": true
+      }
+    }
+  },
+
+  {
+    "identifier": "bend-luck",
+    "name": "Bend Luck",
+    "page": 149,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Wild Magic 6",
+    "adds": "When a seen attacker hits the sorcerer or another creature, the reaction is offered: paid with a Sorcery Point, a d4 is subtracted and the hit rejudged.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "if": {
+            "target.seesSource": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "8Q7zyRRAkbJ1D7kl"
+            },
+            {
+              "type": "penalty",
+              "formula": "1d4"
+            }
+          ]
+        },
+        {
+          "on": "allyIsHit",
+          "if": {
+            "self.seesSource": true,
+            "target.isSelf": false
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "8Q7zyRRAkbJ1D7kl"
+            },
+            {
+              "type": "penalty",
+              "formula": "1d4"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "thought-shield",
     "name": "Thought Shield",
     "page": 163,
@@ -568,6 +682,25 @@ export const RULES = book(BOOK, [
           ]
         }
       ]
+    }
+  },
+
+  {
+    "identifier": "expert-divination",
+    "name": "Expert Divination",
+    "page": 173,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Diviner 6",
+    "adds": "After a Divination spell cast from a slot of level 2 or higher, the engine offers the item's slot-refund activity.",
+    "entry": {
+      "afterCast": {
+        "activity": "HZIR8HHHfIskUV5P",
+        "school": "div",
+        "slot": true,
+        "minLevel": 2
+      }
     }
   },
 
