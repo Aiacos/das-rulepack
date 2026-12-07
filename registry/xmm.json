@@ -70094,7 +70094,7 @@
       "edition": "2024",
       "owner": "Giant Hyena",
       "section": "bonus",
-      "identifier": "xmm-giant-hyena-rampage",
+      "identifier": "rampage",
       "page": 357,
       "srd": true,
       "text": {
@@ -70114,8 +70114,7 @@
           "effects": [],
           "data": {
             "sha256": "c624d6975435ac0669670521038dedee50f8800ac40cc939dfc18a862be6bc58"
-          },
-          "embeddedShared": true
+          }
         },
         {
           "origin": "ddb-importer",
@@ -70160,91 +70159,11 @@
               "follow-up-action"
             ]
           }
-        },
-        "reading": {
-          "at": "2026-12-07T11:53:57.887Z",
-          "core": "0.301.0",
-          "rule": "0408c74c7a93359b6f3dd9612c7636397b424ab87e1567f20436f6290f14f857",
-          "item": "c624d6975435ac0669670521038dedee50f8800ac40cc939dfc18a862be6bc58",
-          "delta": [
-            "movesAfter",
-            "triggers"
-          ],
-          "same": [],
-          "changes": [],
-          "triggers": "superset",
-          "original": "rampage",
-          "carried": [],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-07T11:53:57.887Z",
-          "core": "0.301.0",
-          "rule": "0408c74c7a93359b6f3dd9612c7636397b424ab87e1567f20436f6290f14f857",
-          "emits": "cef69d65fdaa45143a04e45b61e4a1c20816933e0247962af6f2a2456c62d98e",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "c624d6975435ac0669670521038dedee50f8800ac40cc939dfc18a862be6bc58"
-          }
-        },
-        "played": {
-          "at": "2026-12-07T12:13:42.086Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-giant-hyena-bonus-rampage",
-          "client": "gm",
-          "rule": "0408c74c7a93359b6f3dd9612c7636397b424ab87e1567f20436f6290f14f857"
         }
       },
       "why": "Bonus-action trigger after damaging a Bloodied target, move and bite; once per day; data lacks the trigger.",
       "hint": "beyond-engine",
-      "sources": {
-        "mmGiantHyena0000.mmRampage0000000": "xmm-giant-hyena-rampage"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "After the hyena damages a foe that carries Bloodied, it is offered the feature for its Bonus Action; using it spends the daily use and grants half its Speed of extra movement.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "dealsDamage",
-              "free": true,
-              "if": {
-                "source.hasStatus": "bloodied"
-              },
-              "do": [
-                {
-                  "type": "use",
-                  "activity": "BnHr5C9OxhQv8tBC",
-                  "target": "self",
-                  "cost": "bonus"
-                }
-              ]
-            }
-          ],
-          "movesAfter": {
-            "item": "xmm-giant-hyena-rampage",
-            "disengage": false
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-xmm-r4-05",
-          "at": "2026-12-07T11:53:41.889Z",
-          "leavesNote": "The Bite after the move is made by hand. The offer also comes when that same damage first made the foe Bloodied (the engine reads the state after damage): the GM declines it then."
-        },
-        "origin": "Giant Hyena"
-      },
-      "state": "played"
+      "state": "triaged"
     },
     {
       "key": "xmm:monster:giant-lizard/action/bite",

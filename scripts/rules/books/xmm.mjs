@@ -1118,40 +1118,6 @@ export const RULES = book(BOOK, [
   },
 
   {
-    "identifier": "xmm-giant-hyena-rampage",
-    "name": "Rampage",
-    "page": 357,
-    "kind": "monster",
-    "status": "played",
-    "handledIn": "table",
-    "origin": "Giant Hyena",
-    "adds": "After the hyena damages a foe that carries Bloodied, it is offered the feature for its Bonus Action; using it spends the daily use and grants half its Speed of extra movement.",
-    "entry": {
-      "movesAfter": {
-        "item": "xmm-giant-hyena-rampage",
-        "disengage": false
-      },
-      "triggers": [
-        {
-          "on": "dealsDamage",
-          "free": true,
-          "if": {
-            "source.hasStatus": "bloodied"
-          },
-          "do": [
-            {
-              "type": "use",
-              "activity": "BnHr5C9OxhQv8tBC",
-              "target": "self",
-              "cost": "bonus"
-            }
-          ]
-        }
-      ]
-    }
-  },
-
-  {
     "identifier": "xmm-giant-octopus-tentacles",
     "name": "Tentacles",
     "page": 358,

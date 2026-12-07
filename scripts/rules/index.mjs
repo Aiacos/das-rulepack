@@ -95,7 +95,6 @@ export const SOURCES = Object.freeze({
   "mmGalebDuhr00000.mmAvalancheSlam0": "xmm-galeb-duhr-avalanche-slam",
   "mmGiantApe000000.mmLeap0000000000": "xmm-giant-ape-leap",
   "mmGiantCrocodile.mmBite0000000000": "xmm-giant-crocodile-bite",
-  "mmGiantHyena0000.mmRampage0000000": "xmm-giant-hyena-rampage",
   "mmGiantOctopus00.mmTentacles00000": "xmm-giant-octopus-tentacles",
   "mmGibberingMouth.mmBite0000000000": "xmm-gibbering-mouther-bite",
   "mmGrell000000000.mmAbduct00000000": "xmm-grell-abduct",
