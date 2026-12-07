@@ -93,6 +93,27 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rage-of-the-gods",
+    "name": "Rage of the Gods",
+    "page": 57,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Zealot 14",
+    "adds": "The divine form can only be taken while the barbarian rages (forceable warning otherwise) and its effect is removed when the barbarian falls to 0 HP.",
+    "entry": {
+      "usageLimits": {
+        "L33U6oEzv0vPpPHj": {
+          "whileEffect": "rage"
+        }
+      },
+      "endsWhen": {
+        "zeroHp": "bearer"
+      }
+    }
+  },
+
+  {
     "identifier": "inspiring-movement",
     "name": "Inspiring Movement",
     "page": 64,
@@ -466,6 +487,59 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "warping-implosion",
+    "name": "Warping Implosion",
+    "page": 146,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Aberrant 18",
+    "adds": "Using Implode teleports the sorcerer up to 120 ft, its area stays on the vacated space, foes failing the save are pulled toward it; it costs the action and the use.",
+    "entry": {
+      "teleport": {
+        "activity": "vzZYiRx2QTrcZ2gY",
+        "distance": 120,
+        "units": "ft",
+        "area": "left"
+      },
+      "usageLimits": {
+        "vzZYiRx2QTrcZ2gY": {
+          "cost": "action"
+        }
+      },
+      "triggers": [
+        {
+          "on": "failedSave",
+          "if": {
+            "activity.id": "vzZYiRx2QTrcZ2gY"
+          },
+          "do": [
+            {
+              "type": "move",
+              "mode": "pull",
+              "distance": 30,
+              "units": "ft",
+              "toward": "area"
+            }
+          ]
+        }
+      ],
+      "dataFixes": [
+        {
+          "path": "system.activities.vzZYiRx2QTrcZ2gY.consumption.targets",
+          "from": [],
+          "value": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "thought-shield",
     "name": "Thought Shield",
     "page": 163,
@@ -560,6 +634,30 @@ export const RULES = book(BOOK, [
     "partial": {
       "target-state": 1
     }
+  },
+
+  {
+    "identifier": "leomunds-tiny-hut",
+    "name": "Leomund's Tiny Hut",
+    "page": 291,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Casting leaves a timed mark on the caster; while it lasts, spells of level 3 or lower cast from outside 10 feet of the caster cannot affect anyone within that radius.",
+    "entry": {
+      "trace": true,
+      "globe": {
+        "radius": 10,
+        "units": "ft",
+        "maxLevel": 3
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
   },
 
   {

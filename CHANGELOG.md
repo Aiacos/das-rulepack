@@ -6,6 +6,8 @@
   (a Bonus Action weapon attack offered after an action spell), Tandem Footwork (the die offered and added at the bard's
   Initiative), Unbreakable Majesty (the attacker's save decides whether its hit misses), Improved Duplicity (Advantage
   with the illusion beside the target, the cleric away) and Magic Jar (the caster's body: no Reactions, Speed 0).
+- 2024 Player's Handbook, three more engineered rules, each played on the test world: Leomund's Tiny Hut, Rage of the Gods
+  and Warping Implosion (the area laid on the sorcerer's space, a failed save drawn toward it, the 120-foot teleport).
 - Aligned with DAS · Core 0.301.0: the new `sunlight` field of a light is named as not admitted.
 - Aligned with DAS · Core 0.300.1 (Arcana Unleashed automated in the engine). By Ruling R50 seven rules are withdrawn
   whole, the engine now shipping an entry under their identifier that covers what the pack's did: Catnap, Inflict Doubt,

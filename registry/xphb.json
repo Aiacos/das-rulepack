@@ -6432,11 +6432,59 @@
               "death-trigger"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T08:37:26.325Z",
+          "core": "0.301.0",
+          "rule": "f92c8896f6eb083409dd4e63f4bc8402a6e1584a0ebd995b18ffa557e51152d9",
+          "emits": "44a7e764c4220f8bb9daa615ef7029412c5d85c3a03836a1ec0ae99a1e0f4e26",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "09999017ef1ca970137f80f450d3a36f4ee2ede5e8421455603ced90672b561a"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T09:01:37.478Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-barbarian-zealot-14-rage-of-the-gods",
+          "client": "gm",
+          "rule": "f92c8896f6eb083409dd4e63f4bc8402a6e1584a0ebd995b18ffa557e51152d9"
         }
       },
       "why": "Rage-activated 1 minute form ending at 0 HP, once per long rest, plus reaction revive of an ally; data has resistances and flight only.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The divine form can only be taken while the barbarian rages (forceable warning otherwise) and its effect is removed when the barbarian falls to 0 HP.",
+        "entry": {
+          "usageLimits": {
+            "L33U6oEzv0vPpPHj": {
+              "whileEffect": "rage"
+            }
+          },
+          "endsWhen": {
+            "zeroHp": "bearer"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xphb-r2-07",
+          "at": "2026-12-07T08:37:16.876Z",
+          "leavesNote": "Revivification (reaction setting a nearby creature's HP instead of dropping to 0) is by hand; taking the form later in a Rage than its start is not refused."
+        },
+        "origin": "Zealot 14"
+      },
+      "state": "played"
     },
     {
       "key": "xphb:feature:barbarian/zealot/3/divine-fury",
@@ -8016,6 +8064,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T08:25:00.210Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-bard-dance-6-tandem-footwork",
+          "client": "gm",
+          "rule": "0890ac90d120e8aff07557bbf30a1341e68ba7116739135455410a9886feacea"
+        },
         "gates": {
           "at": "2026-12-07T08:12:31.013Z",
           "core": "0.301.0",
@@ -8032,14 +8088,6 @@
           "items": {
             "official": "856a90e4596cf18a536b1f045efada9ef4842cdb775678f089434284bcd16747"
           }
-        },
-        "played": {
-          "at": "2026-12-07T08:25:00.210Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-bard-dance-6-tandem-footwork",
-          "client": "gm",
-          "rule": "0890ac90d120e8aff07557bbf30a1341e68ba7116739135455410a9886feacea"
         }
       },
       "why": "Triggered on rolling initiative, spends a use, die roll becomes an initiative bonus for allies in range; data lacks the trigger and bonus.",
@@ -8697,6 +8745,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T08:20:12.670Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-bard-valor-14-battle-magic",
+          "client": "gm",
+          "rule": "3a7d4f31193a410376be4cfa499714593571827196cf302e7c9b34506d6e8ff8"
+        },
         "gates": {
           "at": "2026-12-07T08:12:31.015Z",
           "core": "0.301.0",
@@ -8713,14 +8769,6 @@
           "items": {
             "official": "f3c88e166f0f7189c9d91784d7d38faf75eedba812598eed558a0fe2d9e0bf2b"
           }
-        },
-        "played": {
-          "at": "2026-12-07T08:20:12.670Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-bard-valor-14-battle-magic",
-          "client": "gm",
-          "rule": "3a7d4f31193a410376be4cfa499714593571827196cf302e7c9b34506d6e8ff8"
         }
       },
       "why": "Bonus Action weapon attack after casting an action-time spell; trigger rule, data has no activity or effect.",
@@ -10827,6 +10875,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T08:26:11.926Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-cleric-trickery-17-improved-duplicity",
+          "client": "gm",
+          "rule": "67bf3048c945a4498de18340fd3e3087f2be6bfb6cec9b747ac72aa9995700e8"
+        },
         "gates": {
           "at": "2026-12-07T08:12:31.016Z",
           "core": "0.301.0",
@@ -10843,14 +10899,6 @@
           "items": {
             "official": "ecbf96d40c2ee8047638d0a346a93f66e0a0542feca66b55b0e1049b807af527"
           }
-        },
-        "played": {
-          "at": "2026-12-07T08:26:11.926Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-cleric-trickery-17-improved-duplicity",
-          "client": "gm",
-          "rule": "67bf3048c945a4498de18340fd3e3087f2be6bfb6cec9b747ac72aa9995700e8"
         }
       },
       "why": "Advantage on attacks vs a creature near the illusion, plus healing when it ends; data only has a bare heal.",
@@ -30230,11 +30278,91 @@
               "follow-up-action"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T08:37:26.344Z",
+          "core": "0.301.0",
+          "rule": "8900a4dab12f3009bf4edd544edbb8912e34c4232d4a8c67c48d68820c57ae4f",
+          "emits": "65dda27025a9db747c27f1088b00370a90fcef2fdbfa8512f643237865622065",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "cdb32bc1090a4d09fb350693d82abe64f11965cb7dc48f5c5d966bf72ab8c1dd"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T09:07:19.067Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-sorcerer-aberrant-18-warping-implosion",
+          "client": "gm",
+          "rule": "8900a4dab12f3009bf4edd544edbb8912e34c4232d4a8c67c48d68820c57ae4f"
         }
       },
       "why": "data lacks the save ability, the teleport, the pull effect and the once-per-rest use with a point-cost restore",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Using Implode teleports the sorcerer up to 120 ft, its area stays on the vacated space, foes failing the save are pulled toward it; it costs the action and the use.",
+        "entry": {
+          "teleport": {
+            "activity": "vzZYiRx2QTrcZ2gY",
+            "distance": 120,
+            "units": "ft",
+            "area": "left"
+          },
+          "usageLimits": {
+            "vzZYiRx2QTrcZ2gY": {
+              "cost": "action"
+            }
+          },
+          "triggers": [
+            {
+              "on": "failedSave",
+              "if": {
+                "activity.id": "vzZYiRx2QTrcZ2gY"
+              },
+              "do": [
+                {
+                  "type": "move",
+                  "mode": "pull",
+                  "distance": 30,
+                  "units": "ft",
+                  "toward": "area"
+                }
+              ]
+            }
+          ],
+          "dataFixes": [
+            {
+              "path": "system.activities.vzZYiRx2QTrcZ2gY.consumption.targets",
+              "from": [],
+              "value": [
+                {
+                  "type": "itemUses",
+                  "value": "1"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xphb-r2-03",
+          "at": "2026-12-07T08:37:18.194Z",
+          "leavesNote": "The pull stops beside the sorcerer if the save resolves before the jump; using Warp alone still teleports with no implosion; restoring the use with Sorcery Points stays as in the data."
+        },
+        "origin": "Aberrant 18"
+      },
+      "state": "played"
     },
     {
       "key": "xphb:feature:sorcerer/aberrant/3/aberrant-sorcery",
@@ -69706,11 +69834,62 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T08:37:26.364Z",
+          "core": "0.301.0",
+          "rule": "11139ba112bab1d0ed80151e36d47432b823d844bdc78b9034778ef5b01670e6",
+          "emits": "dd9e835035804b83ece47b3fd936977727cfbd2b37cf02a2ea4b42404a58752f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c8e160aade0783dc2f9fc7e950388592719394d7d3b3818aa9f0cc8bb1bd283d"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T09:05:08.542Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-spell-leomunds-tiny-hut",
+          "client": "gm",
+          "rule": "11139ba112bab1d0ed80151e36d47432b823d844bdc78b9034778ef5b01670e6"
         }
       },
       "why": "entry: ends early if caster leaves or recasts, and blocks low-level spells; utility activity has no effect or end event",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Casting leaves a timed mark on the caster; while it lasts, spells of level 3 or lower cast from outside 10 feet of the caster cannot affect anyone within that radius.",
+        "entry": {
+          "trace": true,
+          "globe": {
+            "radius": 10,
+            "units": "ft",
+            "maxLevel": 3
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xphb-r2-06",
+          "at": "2026-12-07T08:37:15.528Z",
+          "leavesNote": "Barring outsiders, one-way opacity, interior light and weather, failing when too small, and ending when the caster steps out or recasts stay with the GM."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xphb:spell:lesser-restoration",
@@ -70510,6 +70689,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T08:28:43.612Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-spell-magic-jar",
+          "client": "gm",
+          "rule": "6358bbfc04c84662a0ec293553480be6bebe81a472b91b6a9ce8364c16a3f2d1"
+        },
         "gates": {
           "at": "2026-12-07T08:12:31.045Z",
           "core": "0.301.0",
@@ -70526,14 +70713,6 @@
           "items": {
             "official": "b7efb4dea974fab64848d278dd93d7cb23d4375eaed8de3226f41cea90c8779e"
           }
-        },
-        "played": {
-          "at": "2026-12-07T08:28:43.612Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xphb/xphb-spell-magic-jar",
-          "client": "gm",
-          "rule": "6358bbfc04c84662a0ec293553480be6bebe81a472b91b6a9ce8364c16a3f2d1"
         }
       },
       "why": "entry: possession save, soul trapping, incapacitated host, ending on death and return rules need timing beyond the activities",
