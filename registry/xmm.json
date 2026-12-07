@@ -5382,7 +5382,7 @@
       "edition": "2024",
       "owner": "Adult Copper Dragon",
       "section": "legendary",
-      "identifier": "giggling-magic",
+      "identifier": "xmm-adult-copper-dragon-giggling-magic",
       "page": 79,
       "srd": true,
       "text": {
@@ -5404,7 +5404,8 @@
           ],
           "data": {
             "sha256": "385cdbcde3731b654ea056f56eddef56cd84f8600d849926b4bf79da3abf435f"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -5419,7 +5420,8 @@
           ],
           "data": {
             "sha256": "9bcc1e85be27d36acdcf16590901278659f582ecc2a20d452b6298f55cb31350"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -5454,11 +5456,86 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T10:52:32.831Z",
+          "core": "0.301.0",
+          "rule": "221206ceca96045432fd31e4b1861a37506c7761dfae6777bfd8f9e90a703dee",
+          "item": "385cdbcde3731b654ea056f56eddef56cd84f8600d849926b4bf79da3abf435f",
+          "delta": [
+            "choice",
+            "effectEnds"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "giggling-magic",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T10:52:32.831Z",
+          "core": "0.301.0",
+          "rule": "221206ceca96045432fd31e4b1861a37506c7761dfae6777bfd8f9e90a703dee",
+          "emits": "8f1844698dc3877dde86f941f61210e1fa6493ded056b90aa349d3eb86bb97bb",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "385cdbcde3731b654ea056f56eddef56cd84f8600d849926b4bf79da3abf435f"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T10:58:49.013Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-adult-copper-dragon-legendary-giggling-magic",
+          "client": "gm",
+          "rule": "221206ceca96045432fd31e4b1861a37506c7761dfae6777bfd8f9e90a703dee"
         }
       },
       "why": "Subtracts a die from every D20 test until end of next turn; data effect covers checks and attacks but not saves",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmAdultCopperDra.mmGigglingMagic0": "xmm-adult-copper-dragon-giggling-magic"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A failed save now places the item's d6 penalty effect on the target, lasting until the end of the target's next turn.",
+        "entry": {
+          "choice": {
+            "pool": {
+              "Ttrajc4RC5Ut7pkj": [
+                "kJRvXVPZ8vkRrrsa"
+              ]
+            }
+          },
+          "effectEnds": {
+            "kJRvXVPZ8vkRrrsa": "bearerTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r1-01",
+          "at": "2026-12-07T10:52:05.471Z",
+          "leavesNote": "Nothing else: damage, save and the once-per-turn lock are already played by the item's data and the engine's legendary gate."
+        },
+        "origin": "Adult Copper Dragon"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:adult-copper-dragon/legendary/mind-jolt",
@@ -12982,7 +13059,7 @@
       "edition": "2024",
       "owner": "Ancient Copper Dragon",
       "section": "legendary",
-      "identifier": "giggling-magic",
+      "identifier": "xmm-ancient-copper-dragon-giggling-magic",
       "page": 80,
       "srd": true,
       "text": {
@@ -13004,7 +13081,8 @@
           ],
           "data": {
             "sha256": "651b53bdefd04a94b725d39d7cae5ef9feb0bb8c04fced95fed849193e213140"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -13019,7 +13097,8 @@
           ],
           "data": {
             "sha256": "aee6802376f17c0e9b7eb47f5254288191ef3d40551e12a4b3f8dfd44829c4b6"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -13054,11 +13133,120 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T10:52:32.862Z",
+          "core": "0.301.0",
+          "rule": "7c0c2449aea6150c168ca3c93450a0b3dd4e68346f2efb8ebc42eb4a00811b9b",
+          "item": "651b53bdefd04a94b725d39d7cae5ef9feb0bb8c04fced95fed849193e213140",
+          "delta": [
+            "choice",
+            "effectChanges",
+            "effectEnds"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "giggling-magic",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T10:52:32.862Z",
+          "core": "0.301.0",
+          "rule": "7c0c2449aea6150c168ca3c93450a0b3dd4e68346f2efb8ebc42eb4a00811b9b",
+          "emits": "5d6f7f748da49dad3866e36ee4a2a93495abdf55b7cb57f7479664b7f4e20963",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "651b53bdefd04a94b725d39d7cae5ef9feb0bb8c04fced95fed849193e213140"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T11:00:23.931Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-ancient-copper-dragon-legendary-giggling-magic",
+          "client": "gm",
+          "rule": "7c0c2449aea6150c168ca3c93450a0b3dd4e68346f2efb8ebc42eb4a00811b9b"
         }
       },
       "why": "Save activity has no linked effect although a 1d8 penalty effect exists on the item; once-per-round lockout and end-of-next-turn expiry also need a rule",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmAncientCopperD.mmGigglingMagic0": "xmm-ancient-copper-dragon-giggling-magic"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A failed Charisma save now places the Giggling effect, with a d8 penalty in place of the data's d6, kept until the bearer's following turn is over.",
+        "entry": {
+          "choice": {
+            "pool": {
+              "Ttrajc4RC5Ut7pkj": [
+                "3W5EIHf9CRJQ3NyK"
+              ]
+            }
+          },
+          "effectChanges": {
+            "3W5EIHf9CRJQ3NyK": [
+              {
+                "key": "system.bonuses.abilities.check",
+                "type": "add",
+                "value": "-1d8",
+                "replace": true
+              },
+              {
+                "key": "system.bonuses.msak.attack",
+                "type": "add",
+                "value": "-1d8",
+                "replace": true
+              },
+              {
+                "key": "system.bonuses.mwak.attack",
+                "type": "add",
+                "value": "-1d8",
+                "replace": true
+              },
+              {
+                "key": "system.bonuses.rsak.attack",
+                "type": "add",
+                "value": "-1d8",
+                "replace": true
+              },
+              {
+                "key": "system.bonuses.rwak.attack",
+                "type": "add",
+                "value": "-1d8",
+                "replace": true
+              }
+            ]
+          },
+          "effectEnds": {
+            "3W5EIHf9CRJQ3NyK": "bearerTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r1-02",
+          "at": "2026-12-07T10:52:08.372Z"
+        },
+        "origin": "Ancient Copper Dragon"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:ancient-copper-dragon/legendary/mind-jolt",
@@ -64075,7 +64263,7 @@
       "edition": "2024",
       "owner": "Galeb Duhr",
       "section": "action",
-      "identifier": "avalanche-slam",
+      "identifier": "xmm-galeb-duhr-avalanche-slam",
       "page": 127,
       "srd": false,
       "text": {
@@ -64096,7 +64284,8 @@
           "effects": [],
           "data": {
             "sha256": "6fc98b3ca8b1013dc6a84749828cb1c02708f9d09a90a20d722bbe9af92d9dac"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -64115,7 +64304,8 @@
           },
           "differences": [
             "statuses"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -64156,11 +64346,90 @@
               "table-ruling"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T10:52:33.049Z",
+          "core": "0.301.0",
+          "rule": "a6d8f2f2b21e41b5e3e649397654ccd76986ceaf979d3a7e0057a2b921ee8d79",
+          "item": "6fc98b3ca8b1013dc6a84749828cb1c02708f9d09a90a20d722bbe9af92d9dac",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "avalanche-slam",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T10:52:33.049Z",
+          "core": "0.301.0",
+          "rule": "a6d8f2f2b21e41b5e3e649397654ccd76986ceaf979d3a7e0057a2b921ee8d79",
+          "emits": "036d84308e81f9f8824e8109c96147967972f8e94786e36c763447216bcc13f2",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "6fc98b3ca8b1013dc6a84749828cb1c02708f9d09a90a20d722bbe9af92d9dac"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T11:01:56.364Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-galeb-duhr-action-avalanche-slam",
+          "client": "gm",
+          "rule": "a6d8f2f2b21e41b5e3e649397654ccd76986ceaf979d3a7e0057a2b921ee8d79"
         }
       },
       "why": "Extra damage and prone only if size limit and a straight 20 ft move beforehand; data lacks the condition.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmGalebDuhr00000.mmAvalancheSlam0": "xmm-galeb-duhr-avalanche-slam"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A hit with the charge variant of the slam knocks a Large or smaller target Prone.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "hit",
+              "if": {
+                "activity.id": "M8ntOH8iSnEUaYhj",
+                "target.sizeAtMost": "lg"
+              },
+              "do": [
+                {
+                  "type": "status",
+                  "status": "prone"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r1-02",
+          "at": "2026-12-07T10:52:11.163Z",
+          "leavesNote": "If the GM picks the charge variant by hand against a Huge or bigger target, its extra 2d6 still lands; drop it at the table."
+        },
+        "origin": "Galeb Duhr"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:gargoyle/action/claw",
@@ -69358,7 +69627,7 @@
       "edition": "2024",
       "owner": "Giant Octopus",
       "section": "action",
-      "identifier": "tentacles",
+      "identifier": "xmm-giant-octopus-tentacles",
       "page": 358,
       "srd": true,
       "text": {
@@ -69381,7 +69650,8 @@
           ],
           "data": {
             "sha256": "eaee855f348a74ebdcaf170df543048f685aeb935e8416fcf5f221f79fc224f1"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -69397,7 +69667,8 @@
           ],
           "data": {
             "sha256": "8d2824c5b6c412517bdd89bed5fd6682fe89dda4820f7ccc608f1e0989b2f516"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -69435,11 +69706,78 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T10:52:33.070Z",
+          "core": "0.301.0",
+          "rule": "472ebc160417852ea7e3f87f04e3165342b45eb5e2235ba750d872279bf54c63",
+          "item": "eaee855f348a74ebdcaf170df543048f685aeb935e8416fcf5f221f79fc224f1",
+          "delta": [
+            "grapples"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "tentacles",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T10:52:33.070Z",
+          "core": "0.301.0",
+          "rule": "472ebc160417852ea7e3f87f04e3165342b45eb5e2235ba750d872279bf54c63",
+          "emits": "34a46eead62f93ac7402cb787fa68270900c5f004cdc5f0c47b702665ebd3222",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "eaee855f348a74ebdcaf170df543048f685aeb935e8416fcf5f221f79fc224f1"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T11:03:53.481Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-giant-octopus-action-tentacles",
+          "client": "gm",
+          "rule": "472ebc160417852ea7e3f87f04e3165342b45eb5e2235ba750d872279bf54c63"
         }
       },
       "why": "Grapple on a hit with escape DC and size limit, possibly restraint; data lacks the riders.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmGiantOctopus00.mmTentacles00000": "xmm-giant-octopus-tentacles"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The octopus holds a single creature at a time: a fresh grapple by its tentacles releases whoever they held before.",
+        "entry": {
+          "grapples": {
+            "one": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r1-03",
+          "at": "2026-12-07T10:52:14.020Z",
+          "leavesNote": "Nothing beyond the hold limit; hit, damage, size gate, escape DC and the Restrained status come from the item and the engine's text reading."
+        },
+        "origin": "Giant Octopus"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:giant-octopus/reaction/ink-cloud",
@@ -116457,7 +116795,7 @@
       "edition": "2024",
       "owner": "Pixie Wonderbringer",
       "section": "action",
-      "identifier": "faerie-dust",
+      "identifier": "xmm-pixie-wonderbringer-faerie-dust",
       "page": 244,
       "srd": false,
       "text": {
@@ -116480,7 +116818,8 @@
           ],
           "data": {
             "sha256": "b07939fc8b2e813d6a1e534d7b36d6d1fa129f2c8cb529bf6c31ba341a850271"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "plutonium",
@@ -116515,11 +116854,73 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T10:52:33.198Z",
+          "core": "0.301.0",
+          "rule": "6a50e545ec8f7d4e7b1246e740acba974c733ad646fa094b458cda1fa408e8ae",
+          "item": "b07939fc8b2e813d6a1e534d7b36d6d1fa129f2c8cb529bf6c31ba341a850271",
+          "delta": [
+            "effectEnds"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "faerie-dust",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T10:52:33.198Z",
+          "core": "0.301.0",
+          "rule": "6a50e545ec8f7d4e7b1246e740acba974c733ad646fa094b458cda1fa408e8ae",
+          "emits": "3c98854b292c3035d3bcd4bdee7519b6d879e5da5299e4873eb091c99ae3272c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b07939fc8b2e813d6a1e534d7b36d6d1fa129f2c8cb529bf6c31ba341a850271"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T11:06:51.426Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-pixie-wonderbringer-action-faerie-dust",
+          "client": "gm",
+          "rule": "6a50e545ec8f7d4e7b1246e740acba974c733ad646fa094b458cda1fa408e8ae"
         }
       },
       "why": "Choice of charmed or poisoned at use time until its next turn; data lists both effects without a choice.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmPixieWonderbri.mmFaerieDust0000": "xmm-pixie-wonderbringer-faerie-dust"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Whichever of the two conditions lands on a hit now drops off as soon as the wonderbringer begins its following turn.",
+        "entry": {
+          "effectEnds": {
+            "CfdgxlE2FD4F1rL6": "casterTurnStart",
+            "IYnaRAbPSikYHp99": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r1-04",
+          "at": "2026-12-07T10:52:19.619Z",
+          "leavesNote": "Damage and the attack come from the item; the engine's text reading already asks which one condition to place."
+        },
+        "origin": "Pixie Wonderbringer"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:pixie-wonderbringer/action/multiattack",
@@ -116757,7 +117158,7 @@
       "edition": "2024",
       "owner": "Pixie",
       "section": "action",
-      "identifier": "faerie-dust",
+      "identifier": "xmm-pixie-faerie-dust",
       "page": 244,
       "srd": false,
       "text": {
@@ -116780,7 +117181,8 @@
           ],
           "data": {
             "sha256": "8e63e2a1177f7c09f451ec06e9dca04878d335f0b45cc556e9d13fd61c20be48"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "plutonium",
@@ -116815,11 +117217,73 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T10:52:33.200Z",
+          "core": "0.301.0",
+          "rule": "ef897e43b964951f5116527b9a3f9353bf280db84979138149c64b9a294524c2",
+          "item": "8e63e2a1177f7c09f451ec06e9dca04878d335f0b45cc556e9d13fd61c20be48",
+          "delta": [
+            "effectEnds"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "faerie-dust",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T10:52:33.200Z",
+          "core": "0.301.0",
+          "rule": "ef897e43b964951f5116527b9a3f9353bf280db84979138149c64b9a294524c2",
+          "emits": "005ec27e597d1808b05e3b5027eb6c44c062b1abe304b145d419cfe8f135b716",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "8e63e2a1177f7c09f451ec06e9dca04878d335f0b45cc556e9d13fd61c20be48"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T11:05:18.141Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-pixie-action-faerie-dust",
+          "client": "gm",
+          "rule": "ef897e43b964951f5116527b9a3f9353bf280db84979138149c64b9a294524c2"
         }
       },
       "why": "Choice of charmed or poisoned at use time until its next turn; data lists both effects without a choice.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmPixie000000000.mmFaerieDust0000": "xmm-pixie-faerie-dust"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Whichever of the two conditions lands on a hit now drops off as soon as the pixie begins its following turn.",
+        "entry": {
+          "effectEnds": {
+            "CfdgxlE2FD4F1rL6": "casterTurnStart",
+            "IYnaRAbPSikYHp99": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r1-04",
+          "at": "2026-12-07T10:52:16.945Z",
+          "leavesNote": "Damage and the attack come from the item; the engine's text reading already asks which one condition to place."
+        },
+        "origin": "Pixie"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:pixie/trait/magic-resistance",

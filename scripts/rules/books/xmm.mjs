@@ -33,6 +33,35 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-adult-copper-dragon-giggling-magic",
+    "name": "Giggling Magic",
+    "page": 79,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Adult Copper Dragon",
+    "adds": "A failed save now places the item's d6 penalty effect on the target, lasting until the end of the target's next turn.",
+    "entry": {
+      "choice": {
+        "pool": {
+          "Ttrajc4RC5Ut7pkj": [
+            "kJRvXVPZ8vkRrrsa"
+          ]
+        }
+      },
+      "effectEnds": {
+        "kJRvXVPZ8vkRrrsa": "bearerTurnEnd"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-adult-gold-dragon-banish",
     "name": "Banish",
     "page": 145,
@@ -91,6 +120,69 @@ export const RULES = book(BOOK, [
             "value": "-1"
           }
         ]
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "xmm-ancient-copper-dragon-giggling-magic",
+    "name": "Giggling Magic",
+    "page": 80,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Ancient Copper Dragon",
+    "adds": "A failed Charisma save now places the Giggling effect, with a d8 penalty in place of the data's d6, kept until the bearer's following turn is over.",
+    "entry": {
+      "choice": {
+        "pool": {
+          "Ttrajc4RC5Ut7pkj": [
+            "3W5EIHf9CRJQ3NyK"
+          ]
+        }
+      },
+      "effectChanges": {
+        "3W5EIHf9CRJQ3NyK": [
+          {
+            "key": "system.bonuses.abilities.check",
+            "type": "add",
+            "value": "-1d8",
+            "replace": true
+          },
+          {
+            "key": "system.bonuses.msak.attack",
+            "type": "add",
+            "value": "-1d8",
+            "replace": true
+          },
+          {
+            "key": "system.bonuses.mwak.attack",
+            "type": "add",
+            "value": "-1d8",
+            "replace": true
+          },
+          {
+            "key": "system.bonuses.rsak.attack",
+            "type": "add",
+            "value": "-1d8",
+            "replace": true
+          },
+          {
+            "key": "system.bonuses.rwak.attack",
+            "type": "add",
+            "value": "-1d8",
+            "replace": true
+          }
+        ]
+      },
+      "effectEnds": {
+        "3W5EIHf9CRJQ3NyK": "bearerTurnEnd"
       }
     },
     "uncovered": [
@@ -656,6 +748,40 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-galeb-duhr-avalanche-slam",
+    "name": "Avalanche Slam",
+    "page": 127,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Galeb Duhr",
+    "adds": "A hit with the charge variant of the slam knocks a Large or smaller target Prone.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "hit",
+          "if": {
+            "activity.id": "M8ntOH8iSnEUaYhj",
+            "target.sizeAtMost": "lg"
+          },
+          "do": [
+            {
+              "type": "status",
+              "status": "prone"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-giant-ape-leap",
     "name": "Leap",
     "page": 354,
@@ -730,6 +856,28 @@ export const RULES = book(BOOK, [
     "partial": {
       "target-state": 1
     }
+  },
+
+  {
+    "identifier": "xmm-giant-octopus-tentacles",
+    "name": "Tentacles",
+    "page": 358,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Giant Octopus",
+    "adds": "The octopus holds a single creature at a time: a fresh grapple by its tentacles releases whoever they held before.",
+    "entry": {
+      "grapples": {
+        "one": true
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
   },
 
   {
@@ -1297,6 +1445,40 @@ export const RULES = book(BOOK, [
         "because": "DDB Importer monster features: world ids and generic identifiers"
       }
     ]
+  },
+
+  {
+    "identifier": "xmm-pixie-wonderbringer-faerie-dust",
+    "name": "Faerie Dust",
+    "page": 244,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Pixie Wonderbringer",
+    "adds": "Whichever of the two conditions lands on a hit now drops off as soon as the wonderbringer begins its following turn.",
+    "entry": {
+      "effectEnds": {
+        "CfdgxlE2FD4F1rL6": "casterTurnStart",
+        "IYnaRAbPSikYHp99": "casterTurnStart"
+      }
+    }
+  },
+
+  {
+    "identifier": "xmm-pixie-faerie-dust",
+    "name": "Faerie Dust",
+    "page": 244,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Pixie",
+    "adds": "Whichever of the two conditions lands on a hit now drops off as soon as the pixie begins its following turn.",
+    "entry": {
+      "effectEnds": {
+        "CfdgxlE2FD4F1rL6": "casterTurnStart",
+        "IYnaRAbPSikYHp99": "casterTurnStart"
+      }
+    }
   },
 
   {

@@ -7655,41 +7655,6 @@
     "confidence": 0.85
   },
   {
-    "key": "xmm:monster:adult-copper-dragon/legendary/giggling-magic",
-    "reason": "low-confidence",
-    "by": "drafter-w13-39",
-    "why": "the d6 penalty effect lasts to the end of the target's next turn; it is not linked to the save activity in the data, and the reuse limit has no word",
-    "confidence": 0.6,
-    "draft": {
-      "handledIn": "table",
-      "adds": "The die penalty on checks and attacks ends at the end of the target's next turn.",
-      "entry": {
-        "effectEnds": {
-          "kJRvXVPZ8vkRrrsa": "bearerTurnEnd"
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "ends": "bearerTurnEnd"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "use-limit",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
     "key": "xmm:monster:adult-gold-dragon/action/weakening-breath",
     "reason": "person",
     "by": "drafter-w13-39",
@@ -7823,13 +7788,6 @@
     "by": "drafter-w13-40",
     "why": "a move followed by one named attack: a chained action no drafter key says",
     "confidence": 0.9
-  },
-  {
-    "key": "xmm:monster:ancient-copper-dragon/legendary/giggling-magic",
-    "reason": "person",
-    "by": "drafter-w13-40",
-    "why": "the penalty effect is not linked to the save activity and a monster feature takes no data fix; the d8 penalty and the lockout have no key",
-    "confidence": 0.8
   },
   {
     "key": "xmm:monster:ancient-copper-dragon/legendary/pounce",
@@ -8336,13 +8294,6 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:galeb-duhr/action/avalanche-slam",
-    "reason": "person",
-    "by": "drafter-w13-41",
-    "why": "prone and extra damage need a straight charge before the hit; no condition fact says it, and the prone is the main effect",
-    "confidence": 0.75
-  },
-  {
     "key": "xmm:monster:gelatinous-cube/action/engulf",
     "reason": "low-confidence",
     "by": "drafter-w13-42",
@@ -8487,13 +8438,6 @@
     "by": "drafter-w13-42",
     "why": "a bonus move and bite after hurting a bloodied foe: a follow-up action no drafter key offers",
     "confidence": 0.85
-  },
-  {
-    "key": "xmm:monster:giant-octopus/action/tentacles",
-    "reason": "person",
-    "by": "drafter-w13-42",
-    "why": "the attack deals slashing where the text says bludgeoning; no drafter key retypes damage on a monster feature",
-    "confidence": 0.8
   },
   {
     "key": "xmm:monster:giant-octopus/reaction/ink-cloud",

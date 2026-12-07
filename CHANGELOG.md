@@ -16,6 +16,9 @@
   Spellfire Spark and Tyro of the Gauntlet.
 - Heroes of Faerûn, seven more engineered rules, each played on the test world: Order's Resilience, Zhentarim Tactics,
   Mind Magic, Shared Resilience, Inspiring Commander, Alustriel's Mooncloak, Elminster's Elusion and Frigid Explorer.
+- 2025 Monster Manual, six engineered rules for monster features, each played on the test world: Giggling Magic (adult
+  and ancient copper dragon), Avalanche Slam (galeb duhr), Tentacles (giant octopus) and Faerie Dust (pixie and pixie
+  wonderbringer).
 - Aligned with DAS · Core 0.301.0: the new `sunlight` field of a light is named as not admitted.
 - Aligned with DAS · Core 0.300.1 (Arcana Unleashed automated in the engine). By Ruling R50 seven rules are withdrawn
   whole, the engine now shipping an entry under their identifier that covers what the pack's did: Catnap, Inflict Doubt,
