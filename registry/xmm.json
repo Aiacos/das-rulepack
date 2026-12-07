@@ -124206,6 +124206,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T12:52:15.283Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-red-slaad-action-injecting-claw",
+          "client": "gm",
+          "rule": "00cd9beba1eda0c9f5962f945b9bea83119b03706ec85317ad7f54da76669546"
+        },
         "reading": {
           "at": "2026-12-07T12:45:17.763Z",
           "core": "0.301.0",
@@ -124237,14 +124245,6 @@
           "items": {
             "official": "b4c93838954a5b23c296cff089b63fe9502113f0a2042040d09cae7ee4bc8e46"
           }
-        },
-        "played": {
-          "at": "2026-12-07T12:52:15.283Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-red-slaad-action-injecting-claw",
-          "client": "gm",
-          "rule": "00cd9beba1eda0c9f5962f945b9bea83119b03706ec85317ad7f54da76669546"
         }
       },
       "why": "Conditional on target type and not already cursed; delayed long-term curse with tadpole; data gives only a save and generic effect.",
@@ -125402,6 +125402,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T12:53:32.011Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-revenant-bonus-vow-of-revenge",
+          "client": "gm",
+          "rule": "34b66b3535439257c3e838def81724e56126b37ac70ed4882ccec39192959e94"
+        },
         "reading": {
           "at": "2026-12-07T12:45:17.769Z",
           "core": "0.301.0",
@@ -125433,14 +125441,6 @@
           "items": {
             "official": "96ab18c41e9ab2fb785b042b205e1bdbe2e5ac7bb7871cdd57b2255cb3ba6035"
           }
-        },
-        "played": {
-          "at": "2026-12-07T12:53:32.011Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-revenant-bonus-vow-of-revenge",
-          "client": "gm",
-          "rule": "34b66b3535439257c3e838def81724e56126b37ac70ed4882ccec39192959e94"
         }
       },
       "why": "Curse ends when the use is spent on a different creature; end-on-event and tracking of the target needed.",
@@ -127500,6 +127500,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T12:54:52.656Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-sahuagin-baron-reaction-fiendish-blood",
+          "client": "gm",
+          "rule": "82edf2339e0ecc8806d00f9543bb96c76bd8b0c146ff603f91a3e2ad2741f350"
+        },
         "reading": {
           "at": "2026-12-07T12:45:17.777Z",
           "core": "0.301.0",
@@ -127532,14 +127540,6 @@
           "items": {
             "official": "940b6ed815b56956c02590f969c79d2afaf938d6ee9237a4f00f7281779a1dc6"
           }
-        },
-        "played": {
-          "at": "2026-12-07T12:54:52.656Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-sahuagin-baron-reaction-fiendish-blood",
-          "client": "gm",
-          "rule": "82edf2339e0ecc8806d00f9543bb96c76bd8b0c146ff603f91a3e2ad2741f350"
         }
       },
       "why": "Reaction on taking piercing or slashing damage, emanation save, acid damage and a lasting curse with several riders",
@@ -128771,6 +128771,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T12:56:34.635Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-salamander-inferno-master-action-inferno-blast",
+          "client": "gm",
+          "rule": "1903b3d7ef6bf270d3321efaa5770ae3a63d9f7e7ed7063eedd6a4d2d7353e72"
+        },
         "reading": {
           "at": "2026-12-07T12:45:17.783Z",
           "core": "0.301.0",
@@ -128802,14 +128810,6 @@
           "items": {
             "official": "b4d44e37e15daa97b465dad07f9182d87e6144708f7e989cfe7c47401fe2fe6c"
           }
-        },
-        "played": {
-          "at": "2026-12-07T12:56:34.635Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-salamander-inferno-master-action-inferno-blast",
-          "client": "gm",
-          "rule": "1903b3d7ef6bf270d3321efaa5770ae3a63d9f7e7ed7063eedd6a4d2d7353e72"
         }
       },
       "why": "Recharge area save with ongoing burn at turn start replacing normal burning and exhaustion per tick; data lacks the ongoing part",
@@ -153201,7 +153201,7 @@
       "edition": "2024",
       "owner": "Vampire",
       "section": "action",
-      "identifier": "bite",
+      "identifier": "xmm-vampire-bite-bat-or-vampire-form-only",
       "page": 317,
       "srd": true,
       "text": {
@@ -153222,7 +153222,8 @@
           "effects": [],
           "data": {
             "sha256": "4fa82f9a2ac6f805f7fb0f787bc0849f6c058a874afeffaad7d94cb7bc567741"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -153279,9 +153280,85 @@
               "outcome": "second-unsure"
             }
           }
+        },
+        "reading": {
+          "at": "2026-12-07T12:59:31.032Z",
+          "core": "0.301.0",
+          "rule": "2a3fa677ce1b9b35d1362fee6461131c82350c570ca7758b280cef39baeff676",
+          "item": "4fa82f9a2ac6f805f7fb0f787bc0849f6c058a874afeffaad7d94cb7bc567741",
+          "delta": [
+            "targets"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "bite",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T12:59:31.032Z",
+          "core": "0.301.0",
+          "rule": "2a3fa677ce1b9b35d1362fee6461131c82350c570ca7758b280cef39baeff676",
+          "emits": "9427ca825dbd88285dbc0f5cc7d55a41e04a575e2b0ff49c0c64f9152bee2982",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "4fa82f9a2ac6f805f7fb0f787bc0849f6c058a874afeffaad7d94cb7bc567741"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T13:06:08.168Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-vampire-action-bite-bat-or-vampire-form-only",
+          "client": "gm",
+          "rule": "2a3fa677ce1b9b35d1362fee6461131c82350c570ca7758b280cef39baeff676"
         }
       },
-      "state": "triaged"
+      "sources": {
+        "mmVampire0000000.mmBite0000000000": "xmm-vampire-bite-bat-or-vampire-form-only"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The bite's save activity leaves a creature that is not Grappled, Incapacitated or Restrained unaffected: no save, no damage, no drain.",
+        "entry": {
+          "targets": {
+            "unaffectedIf": {
+              "activity.id": "ngPzlEI5pVSdBv86",
+              "not": {
+                "target.hasStatus": [
+                  "grappled",
+                  "incapacitated",
+                  "restrained"
+                ]
+              }
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r7-06",
+          "at": "2026-12-07T12:59:14.718Z",
+          "leavesNote": "A willing target without those conditions is refused too: the GM forces the use. Using it only in bat or vampire form and the spawn rising later stay manual; the drain is the engine's."
+        },
+        "origin": "Vampire"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:vampire/action/grave-strike-vampire-form-only",
@@ -154638,7 +154715,7 @@
       "edition": "2024",
       "owner": "Violet Fungus Necrohulk",
       "section": "bonus",
-      "identifier": "absorb-body",
+      "identifier": "xmm-violet-fungus-necrohulk-absorb-body",
       "page": 126,
       "srd": false,
       "text": {
@@ -154681,7 +154758,8 @@
           },
           "differences": [
             "activityTypes"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -154736,11 +154814,100 @@
               "self-healing"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T12:59:31.039Z",
+          "core": "0.301.0",
+          "rule": "aab77db52f84026970a2dacf7c329cdc8c5a26cd43c1aabfab7139dd5165c590",
+          "item": "9179c6c72cfad3e846167e0ad7757ee1dd3b2eff6747df67c4cffcfa6550d644",
+          "delta": [
+            "effectChanges",
+            "targets"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "absorb-body",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T12:59:31.039Z",
+          "core": "0.301.0",
+          "rule": "aab77db52f84026970a2dacf7c329cdc8c5a26cd43c1aabfab7139dd5165c590",
+          "emits": "128dd3fc3c435e56e24c13135d47a9fed959db3525b6caf9b4fccf24f6f4af0f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "9179c6c72cfad3e846167e0ad7757ee1dd3b2eff6747df67c4cffcfa6550d644"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T13:09:10.445Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-violet-fungus-necrohulk-bonus-absorb-body",
+          "client": "gm",
+          "rule": "aab77db52f84026970a2dacf7c329cdc8c5a26cd43c1aabfab7139dd5165c590"
         }
       },
       "why": "Pull target into the monster, grafted state with save disadvantage, moves along, healing on death, escape check; data is thin.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmAbsorbBody0000": "xmm-violet-fungus-necrohulk-absorb-body"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The grafting save spares a creature bigger than Medium or smaller than Small, and the graft effect gives Disadvantage on Constitution saves.",
+        "entry": {
+          "effectChanges": {
+            "Z9dVR5kgA8vzELCo": [
+              {
+                "key": "system.abilities.con.save.roll.mode",
+                "type": "add",
+                "value": "-1"
+              }
+            ]
+          },
+          "targets": {
+            "unaffectedIf": {
+              "activity.id": "YqWqaRXxaKFCH6P8",
+              "any": [
+                {
+                  "not": {
+                    "target.sizeAtMost": "med"
+                  }
+                },
+                {
+                  "target.sizeAtMost": "tiny"
+                }
+              ]
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r7-08",
+          "at": "2026-12-07T12:59:20.558Z",
+          "leavesNote": "Pulling the victim into the necrohulk's space, one graft at a time, dragging it along, the 10 HP regained on its death, sight, and the escape move stay with the GM."
+        },
+        "origin": "Violet Fungus Necrohulk"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:violet-fungus/action/multiattack",

@@ -9184,13 +9184,6 @@
     "confidence": 0.8
   },
   {
-    "key": "xmm:monster:vampire/action/bite-bat-or-vampire-form-only",
-    "reason": "person",
-    "by": "drafter-w13-45",
-    "why": "drain is read by the engine; the willing-or-held target limit and spawn rising on death have no key",
-    "confidence": 0.8
-  },
-  {
     "key": "xmm:monster:vampire/bonus/shape-shift",
     "reason": "person",
     "by": "drafter-w13-46",
@@ -9233,14 +9226,6 @@
     "by": "drafter-v012",
     "why": "the item applies the grapple; damage on the held creature turns and the lock on repeat attacks have no drafter key",
     "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:violet-fungus-necrohulk/bonus/absorb-body",
-    "reason": "code",
-    "by": "drafter-v012",
-    "why": "a grafted state that drags the target along, weakens its saves, heals on death and can be broken by others: needs code",
-    "confidence": 0.85,
     "reoffered": true
   },
   {
