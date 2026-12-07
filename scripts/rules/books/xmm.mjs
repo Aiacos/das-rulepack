@@ -125,6 +125,29 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-adult-brass-dragon-blazing-light",
+    "name": "Blazing Light",
+    "page": 55,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Adult Brass Dragon",
+    "adds": "After the legendary use, the next spell up to level 3 the dragon casts that turn needs no slot and no action, so the out-of-turn cast raises no budget issue.",
+    "entry": {
+      "freeCast": {
+        "activity": "nDYA7LhyZoOMrX6k",
+        "maxLevel": 3
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-adult-copper-dragon-giggling-magic",
     "name": "Giggling Magic",
     "page": 79,
@@ -663,6 +686,62 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-cyclops-oracle-portent",
+    "name": "Portent",
+    "page": 88,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Cyclops Oracle",
+    "adds": "After a missed attack, failed save or check by the oracle or a creature it sees, offers its reaction die; the higher d20 stands.",
+    "entry": {
+      "rollBonus": {
+        "activity": "4pPRsHy9QaQvVgqt",
+        "on": [
+          "attack",
+          "save",
+          "check"
+        ],
+        "luck": true,
+        "others": {
+          "range": 300,
+          "units": "ft"
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "xmm-darkmantle-crush",
+    "name": "Crush",
+    "page": 90,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Darkmantle",
+    "adds": "The covered creature can spend its action on a DC 13 Strength (Athletics) check to pull the darkmantle off, removing the Blinded and suffocating effect.",
+    "entry": {
+      "actionEnds": {
+        "xoOyjbkZSz44HMbD": {
+          "by": "bearer",
+          "roll": "check"
+        }
+      },
+      "escapeCheck": {
+        "ability": "str",
+        "skill": "ath",
+        "dc": 13
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-darkmantle-darkness-aura",
     "name": "Darkness Aura",
     "page": 90,
@@ -1039,6 +1118,40 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-giant-hyena-rampage",
+    "name": "Rampage",
+    "page": 357,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Giant Hyena",
+    "adds": "After the hyena damages a foe that carries Bloodied, it is offered the feature for its Bonus Action; using it spends the daily use and grants half its Speed of extra movement.",
+    "entry": {
+      "movesAfter": {
+        "item": "xmm-giant-hyena-rampage",
+        "disengage": false
+      },
+      "triggers": [
+        {
+          "on": "dealsDamage",
+          "free": true,
+          "if": {
+            "source.hasStatus": "bloodied"
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "BnHr5C9OxhQv8tBC",
+              "target": "self",
+              "cost": "bonus"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "xmm-giant-octopus-tentacles",
     "name": "Tentacles",
     "page": 358,
@@ -1157,6 +1270,22 @@ export const RULES = book(BOOK, [
     },
     "partial": {
       "no-key": 2
+    }
+  },
+
+  {
+    "identifier": "xmm-gnoll-pack-lord-incite-rampage",
+    "name": "Incite Rampage",
+    "page": 140,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Gnoll Pack Lord",
+    "adds": "Using the action on a targeted creature lets that creature's next weapon attack this turn be paid with its Reaction instead of its action.",
+    "entry": {
+      "commandStrike": {
+        "activity": "KFhSwaFqmCUTBUTF"
+      }
     }
   },
 

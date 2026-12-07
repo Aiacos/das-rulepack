@@ -7634,13 +7634,6 @@
     "confidence": 0.8
   },
   {
-    "key": "xmm:monster:adult-brass-dragon/legendary/blazing-light",
-    "reason": "person",
-    "by": "drafter-w13-39",
-    "why": "the whole effect is a spell cast from the creature's spellcasting; nothing on this item to bind",
-    "confidence": 0.85
-  },
-  {
     "key": "xmm:monster:adult-copper-dragon/action/acid-breath",
     "reason": "person",
     "by": "drafter-w13-39",
@@ -7823,13 +7816,6 @@
     "by": "drafter-w13-40",
     "why": "a move followed by one named attack: a chained action no drafter key says",
     "confidence": 0.9
-  },
-  {
-    "key": "xmm:monster:ancient-silver-dragon/legendary/cold-gale",
-    "reason": "person",
-    "by": "drafter-w13-40",
-    "why": "the engine already reads it; only the once-until-its-next-turn lockout remains, which no key says",
-    "confidence": 0.8
   },
   {
     "key": "xmm:monster:ancient-silver-dragon/legendary/pounce",
@@ -8041,27 +8027,11 @@
     "confidence": 0.75
   },
   {
-    "key": "xmm:monster:cyclops-oracle/reaction/portent",
-    "reason": "code",
-    "by": "drafter-v002",
-    "why": "replaces a d20 test of self or a seen ally with a fresh roll at the user's choice: needs a prompt and a roll swap",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xmm:monster:cyclops-sentry/reaction/limited-foresight",
     "reason": "person",
     "by": "drafter-v002",
     "why": "reaction that hampers the incoming attack and gives timed advantage against the attacker: no drafter step for either",
     "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:darkmantle/action/crush",
-    "reason": "code",
-    "by": "drafter-v002",
-    "why": "attachment state that follows the target, a conditional blind tied to advantage, and a detach check: needs state across turns",
-    "confidence": 0.85,
     "reoffered": true
   },
   {
@@ -8371,20 +8341,6 @@
     "confidence": 0.8
   },
   {
-    "key": "xmm:monster:giant-hyena/bonus/rampage",
-    "reason": "person",
-    "by": "drafter-w13-42",
-    "why": "a bonus move and bite after hurting a bloodied foe: a follow-up action no drafter key offers",
-    "confidence": 0.85
-  },
-  {
-    "key": "xmm:monster:giant-octopus/reaction/ink-cloud",
-    "reason": "person",
-    "by": "drafter-w13-42",
-    "why": "an obscuring cube kept a minute, a self move and an underwater limit: no drafter key or fact",
-    "confidence": 0.8
-  },
-  {
     "key": "xmm:monster:giant-rat/trait/pack-tactics",
     "reason": "person",
     "by": "drafter-w13-42",
@@ -8463,14 +8419,6 @@
     "by": "drafter-w13-43",
     "why": "a chained move and extra attack after damaging a bloodied foe: no drafter key for a follow-up action",
     "confidence": 0.85
-  },
-  {
-    "key": "xmm:monster:gnoll-pack-lord/action/incite-rampage",
-    "reason": "code",
-    "by": "drafter-v005",
-    "why": "grants another creature a reaction attack: a prompt to that creature's controller",
-    "confidence": 0.85,
-    "reoffered": true
   },
   {
     "key": "xmm:monster:gnoll-pack-lord/bonus/rampage",

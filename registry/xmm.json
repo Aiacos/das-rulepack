@@ -2224,6 +2224,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T11:41:57.618Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-abominable-yeti-trait-fear-of-fire",
+          "client": "gm",
+          "rule": "e83a6ba54c4c0a92b2ddc4d1fc3dcaaea25fe75ead05fc51f4922a1d53bf7f58"
+        },
         "reading": {
           "at": "2026-12-07T11:38:03.350Z",
           "core": "0.301.0",
@@ -2257,14 +2265,6 @@
           "items": {
             "official": "97422c345e5b92ff5dd7e1b54259998d7145039f76b9a472b86924ae300063ed"
           }
-        },
-        "played": {
-          "at": "2026-12-07T11:41:57.618Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-abominable-yeti-trait-fear-of-fire",
-          "client": "gm",
-          "rule": "e83a6ba54c4c0a92b2ddc4d1fc3dcaaea25fe75ead05fc51f4922a1d53bf7f58"
         }
       },
       "why": "Triggered by taking fire damage, then disadvantage on attacks and checks until end of next turn; a trigger-based timed effect",
@@ -3960,7 +3960,7 @@
       "edition": "2024",
       "owner": "Adult Brass Dragon",
       "section": "legendary",
-      "identifier": "blazing-light",
+      "identifier": "xmm-adult-brass-dragon-blazing-light",
       "page": 55,
       "srd": true,
       "text": {
@@ -3980,7 +3980,8 @@
           "effects": [],
           "data": {
             "sha256": "35c37e4abd9f579cd0023ad6c0f376845a0001586d58143820cc5c94b65024f6"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -3996,7 +3997,8 @@
           },
           "differences": [
             "activityTypes"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -4024,11 +4026,79 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T11:53:27.465Z",
+          "core": "0.301.0",
+          "rule": "504310c9c16ecf39598339837aee7c47484e7369d54cd7f90577b101f3b14db1",
+          "item": "35c37e4abd9f579cd0023ad6c0f376845a0001586d58143820cc5c94b65024f6",
+          "delta": [
+            "freeCast"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "blazing-light",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T11:53:27.465Z",
+          "core": "0.301.0",
+          "rule": "504310c9c16ecf39598339837aee7c47484e7369d54cd7f90577b101f3b14db1",
+          "emits": "882630019648e917cc9d6287164c72a846d8e08b9490a648957317142b087b48",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "35c37e4abd9f579cd0023ad6c0f376845a0001586d58143820cc5c94b65024f6"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T11:58:34.832Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-adult-brass-dragon-legendary-blazing-light",
+          "client": "gm",
+          "rule": "504310c9c16ecf39598339837aee7c47484e7369d54cd7f90577b101f3b14db1"
         }
       },
       "why": "Data lacks a cast activity; the entry is a bare use marker for a Scorching Ray cast",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmAdultBrassDrag.mmBlazingLight00": "xmm-adult-brass-dragon-blazing-light"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "After the legendary use, the next spell up to level 3 the dragon casts that turn needs no slot and no action, so the out-of-turn cast raises no budget issue.",
+        "entry": {
+          "freeCast": {
+            "activity": "nDYA7LhyZoOMrX6k",
+            "maxLevel": 3
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r3-02",
+          "at": "2026-12-07T11:53:08.669Z",
+          "leavesNote": "The GM still casts the ray from the Spellcasting feature by hand right after; the engine does not restrict the held cast to that one spell."
+        },
+        "origin": "Adult Brass Dragon"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:adult-brass-dragon/legendary/pounce",
@@ -16040,7 +16110,7 @@
       "edition": "2024",
       "owner": "Ancient Silver Dragon",
       "section": "legendary",
-      "identifier": "cold-gale",
+      "identifier": "xmm-ancient-silver-dragon-cold-gale",
       "page": 280,
       "srd": true,
       "text": {
@@ -16060,7 +16130,8 @@
           "effects": [],
           "data": {
             "sha256": "ae9b97280874eb837c7b279581ad82232c78d8a46fb8b291f4bcd96dbdaff137"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -16073,7 +16144,8 @@
           "effects": [],
           "data": {
             "sha256": "e9d41a931007cb543af6b64dc10f656d06e9c469b22faf467b1f4ca5c869b8c6"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -16110,9 +16182,86 @@
               "outcome": "second-unsure"
             }
           }
+        },
+        "reading": {
+          "at": "2026-12-07T11:53:27.503Z",
+          "core": "0.301.0",
+          "rule": "ca74bb318100722558c2cdcb783e326c6f3669e531ad8cd1ca5f1783a06a1bff",
+          "item": "ae9b97280874eb837c7b279581ad82232c78d8a46fb8b291f4bcd96dbdaff137",
+          "delta": [],
+          "same": [
+            "triggers"
+          ],
+          "changes": [],
+          "triggers": "same",
+          "original": "cold-gale",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T11:53:27.503Z",
+          "core": "0.301.0",
+          "rule": "ca74bb318100722558c2cdcb783e326c6f3669e531ad8cd1ca5f1783a06a1bff",
+          "emits": "72d5ded9a2c82c6e7210745f11ec5fff9a480273489b096ee15b4549cafdec47",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ae9b97280874eb837c7b279581ad82232c78d8a46fb8b291f4bcd96dbdaff137"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T12:00:04.927Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-ancient-silver-dragon-legendary-cold-gale",
+          "client": "gm",
+          "rule": "ca74bb318100722558c2cdcb783e326c6f3669e531ad8cd1ca5f1783a06a1bff"
         }
       },
-      "state": "triaged"
+      "sources": {
+        "mmAncientSilverD.mmColdGale000000": "xmm-ancient-silver-dragon-cold-gale"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A failed save shoves the creature 30 ft away from the dragon.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "failedSave",
+              "do": [
+                {
+                  "type": "move",
+                  "mode": "push",
+                  "distance": 30,
+                  "units": "ft"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r3-04",
+          "at": "2026-12-07T11:53:11.623Z",
+          "leavesNote": "No shorter shove is offered (always the full 30 ft); the once-per-round lock is left to the engine's own reading of the item description (runtime/turn.mjs)."
+        },
+        "origin": "Ancient Silver Dragon"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:ancient-silver-dragon/legendary/pounce",
@@ -44412,7 +44561,7 @@
       "edition": "2024",
       "owner": "Cyclops Oracle",
       "section": "reaction",
-      "identifier": "portent",
+      "identifier": "xmm-cyclops-oracle-portent",
       "page": 88,
       "srd": false,
       "text": {
@@ -44461,11 +44610,82 @@
               "use-time-choice"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T11:53:27.622Z",
+          "core": "0.301.0",
+          "rule": "d1dddde1977f8a278d0fd05422562406200b1c6af0848c33ecd84decb71e39bd",
+          "item": "e6a87ada8fc01eed73a3f17a60683dc0f3c6205621270e533307b365f4197f72",
+          "delta": [
+            "rollBonus"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "mm-portent",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T11:53:27.622Z",
+          "core": "0.301.0",
+          "rule": "d1dddde1977f8a278d0fd05422562406200b1c6af0848c33ecd84decb71e39bd",
+          "emits": "1917e05918a1fe8551b9e5856ebab95ccff21e36b53e05261c1e2e40e07fdce6",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "e6a87ada8fc01eed73a3f17a60683dc0f3c6205621270e533307b365f4197f72"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T12:01:40.594Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-cyclops-oracle-reaction-portent",
+          "client": "gm",
+          "rule": "d1dddde1977f8a278d0fd05422562406200b1c6af0848c33ecd84decb71e39bd"
         }
       },
       "why": "Reaction replacing a d20 of the cyclops or an ally with a rolled choice; needs a roll-replacement rule.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmPortent0000000": "xmm-cyclops-oracle-portent"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "After a missed attack, failed save or check by the oracle or a creature it sees, offers its reaction die; the higher d20 stands.",
+        "entry": {
+          "rollBonus": {
+            "activity": "4pPRsHy9QaQvVgqt",
+            "on": [
+              "attack",
+              "save",
+              "check"
+            ],
+            "luck": true,
+            "others": {
+              "range": 300,
+              "units": "ft"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r3-07",
+          "at": "2026-12-07T11:53:14.704Z",
+          "leavesNote": "Recharge: the official activity spends no use, so mark the use spent by hand. Range 300 ft stands in for sight. Decline offers on foes' rolls. A success is never offered."
+        },
+        "origin": "Cyclops Oracle"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:cyclops-oracle/trait/spellcasting",
@@ -45409,7 +45629,7 @@
       "edition": "2024",
       "owner": "Darkmantle",
       "section": "action",
-      "identifier": "crush",
+      "identifier": "xmm-darkmantle-crush",
       "page": 90,
       "srd": true,
       "text": {
@@ -45450,7 +45670,8 @@
           },
           "differences": [
             "statuses"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -45479,11 +45700,87 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T11:53:27.626Z",
+          "core": "0.301.0",
+          "rule": "859fd30747480a4aea92b270b99d6ca4316fb6bd845fa560fdc0224e0d47953d",
+          "item": "994c9e83430863d9e3ae81851a0ff29776a50c725873bf7498d76f022e0e846d",
+          "delta": [
+            "actionEnds",
+            "escapeCheck"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "crush",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T11:53:27.626Z",
+          "core": "0.301.0",
+          "rule": "859fd30747480a4aea92b270b99d6ca4316fb6bd845fa560fdc0224e0d47953d",
+          "emits": "901f65162f3b1e4683620a22b3237e60ed13190b4d3e6d8f6547626c83908613",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "994c9e83430863d9e3ae81851a0ff29776a50c725873bf7498d76f022e0e846d"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T12:03:10.225Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-darkmantle-action-crush",
+          "client": "gm",
+          "rule": "859fd30747480a4aea92b270b99d6ca4316fb6bd845fa560fdc0224e0d47953d"
         }
       },
       "why": "Attach rider: blinded and suffocating only if target is Medium or smaller and attack had advantage; speed 0, detach check or movement ends it.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmCrush000000000": "xmm-darkmantle-crush"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The covered creature can spend its action on a DC 13 Strength (Athletics) check to pull the darkmantle off, removing the Blinded and suffocating effect.",
+        "entry": {
+          "actionEnds": {
+            "xoOyjbkZSz44HMbD": {
+              "by": "bearer",
+              "roll": "check"
+            }
+          },
+          "escapeCheck": {
+            "ability": "str",
+            "skill": "ath",
+            "dc": 13
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r3-08",
+          "at": "2026-12-07T11:53:17.490Z",
+          "leavesNote": "Covering only after an attack with Advantage, the darkmantle's Speed 0 and riding its host, its attacks limited to the host with Advantage, and detaching itself for 5 ft stay with the GM."
+        },
+        "origin": "Darkmantle"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:darkmantle/action/darkness-aura",
@@ -69797,7 +70094,7 @@
       "edition": "2024",
       "owner": "Giant Hyena",
       "section": "bonus",
-      "identifier": "rampage",
+      "identifier": "xmm-giant-hyena-rampage",
       "page": 357,
       "srd": true,
       "text": {
@@ -69817,7 +70114,8 @@
           "effects": [],
           "data": {
             "sha256": "c624d6975435ac0669670521038dedee50f8800ac40cc939dfc18a862be6bc58"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -69862,11 +70160,91 @@
               "follow-up-action"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T11:53:57.887Z",
+          "core": "0.301.0",
+          "rule": "0408c74c7a93359b6f3dd9612c7636397b424ab87e1567f20436f6290f14f857",
+          "item": "c624d6975435ac0669670521038dedee50f8800ac40cc939dfc18a862be6bc58",
+          "delta": [
+            "movesAfter",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "rampage",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T11:53:57.887Z",
+          "core": "0.301.0",
+          "rule": "0408c74c7a93359b6f3dd9612c7636397b424ab87e1567f20436f6290f14f857",
+          "emits": "cef69d65fdaa45143a04e45b61e4a1c20816933e0247962af6f2a2456c62d98e",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c624d6975435ac0669670521038dedee50f8800ac40cc939dfc18a862be6bc58"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T12:13:42.086Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-giant-hyena-bonus-rampage",
+          "client": "gm",
+          "rule": "0408c74c7a93359b6f3dd9612c7636397b424ab87e1567f20436f6290f14f857"
         }
       },
       "why": "Bonus-action trigger after damaging a Bloodied target, move and bite; once per day; data lacks the trigger.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmGiantHyena0000.mmRampage0000000": "xmm-giant-hyena-rampage"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "After the hyena damages a foe that carries Bloodied, it is offered the feature for its Bonus Action; using it spends the daily use and grants half its Speed of extra movement.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "dealsDamage",
+              "free": true,
+              "if": {
+                "source.hasStatus": "bloodied"
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "BnHr5C9OxhQv8tBC",
+                  "target": "self",
+                  "cost": "bonus"
+                }
+              ]
+            }
+          ],
+          "movesAfter": {
+            "item": "xmm-giant-hyena-rampage",
+            "disengage": false
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r4-05",
+          "at": "2026-12-07T11:53:41.889Z",
+          "leavesNote": "The Bite after the move is made by hand. The offer also comes when that same damage first made the foe Bloodied (the engine reads the state after damage): the GM declines it then."
+        },
+        "origin": "Giant Hyena"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:giant-lizard/action/bite",
@@ -70156,7 +70534,7 @@
       "edition": "2024",
       "owner": "Giant Octopus",
       "section": "reaction",
-      "identifier": "ink-cloud",
+      "identifier": "xmm-giant-octopus-ink-cloud",
       "page": 358,
       "srd": true,
       "text": {
@@ -70176,7 +70554,8 @@
           "effects": [],
           "data": {
             "sha256": "e5c052aa6a338f87b99a5793a887bf4e9a484f1b3d118118a3f89ef8084a88f8"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -70189,7 +70568,8 @@
           "effects": [],
           "data": {
             "sha256": "d705230aaee4cbaf6bf01f6eb2461bb61b98147effcf820833c96e5c961c8bac"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -70219,11 +70599,86 @@
             ],
             "restated": true
           }
+        },
+        "reading": {
+          "at": "2026-12-07T11:53:57.891Z",
+          "core": "0.301.0",
+          "rule": "0d6033bed16ff8c170821ca151e1127aab65a1086c0b52042bb5a5ec9ea8cb9a",
+          "item": "e5c052aa6a338f87b99a5793a887bf4e9a484f1b3d118118a3f89ef8084a88f8",
+          "delta": [],
+          "same": [
+            "triggers"
+          ],
+          "changes": [],
+          "triggers": "same",
+          "original": "ink-cloud",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T11:53:57.891Z",
+          "core": "0.301.0",
+          "rule": "0d6033bed16ff8c170821ca151e1127aab65a1086c0b52042bb5a5ec9ea8cb9a",
+          "emits": "f565f30fcdbc8f9b9424f9c70012ab435ad91b578ab3f3d6020f7a99f714fd9c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "e5c052aa6a338f87b99a5793a887bf4e9a484f1b3d118118a3f89ef8084a88f8"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T12:09:31.380Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-giant-octopus-reaction-ink-cloud",
+          "client": "gm",
+          "rule": "0d6033bed16ff8c170821ca151e1127aab65a1086c0b52042bb5a5ec9ea8cb9a"
         }
       },
       "why": "Reaction triggered by damage underwater with area obscurement and movement; data lacks the trigger.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmGiantOctopus00.mmInkCloud000000": "xmm-giant-octopus-ink-cloud"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The giant octopus is offered its Ink Cloud reaction each time it loses Hit Points.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isDamaged",
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "1MiIPcVuCpfgBIkS"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r4-06",
+          "at": "2026-12-07T11:53:44.717Z",
+          "leavesNote": "Whether it is underwater, the swim after the ink, and the ink cube staying dark for a minute (or until a current clears it) are left to the GM."
+        },
+        "origin": "Giant Octopus"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:giant-octopus/trait/water-breathing",
@@ -76394,7 +76849,7 @@
       "edition": "2024",
       "owner": "Gnoll Pack Lord",
       "section": "action",
-      "identifier": "incite-rampage",
+      "identifier": "xmm-gnoll-pack-lord-incite-rampage",
       "page": 140,
       "srd": false,
       "text": {
@@ -76456,11 +76911,72 @@
               "target-state"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T11:53:57.908Z",
+          "core": "0.301.0",
+          "rule": "5e7fd1d766abe9eb3455a12668654baa88ac8df89e806a21d715762a3dfdf1d6",
+          "item": "fb08cfa378234bbd2836ced05484e791b8fbabb4b5520ef271116c83cfe1d049",
+          "delta": [
+            "commandStrike"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "incite-rampage",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T11:53:57.908Z",
+          "core": "0.301.0",
+          "rule": "5e7fd1d766abe9eb3455a12668654baa88ac8df89e806a21d715762a3dfdf1d6",
+          "emits": "7eb3a920258827ebd523182c60bd41ec395ffe9485734e528508f4f08c72a9b0",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "fb08cfa378234bbd2836ced05484e791b8fbabb4b5520ef271116c83cfe1d049"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T12:10:58.662Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-gnoll-pack-lord-action-incite-rampage",
+          "client": "gm",
+          "rule": "5e7fd1d766abe9eb3455a12668654baa88ac8df89e806a21d715762a3dfdf1d6"
         }
       },
       "why": "Grants another creature a reaction attack; targeting by feature and the reaction are not in the data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmInciteRampage0": "xmm-gnoll-pack-lord-incite-rampage"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Using the action on a targeted creature lets that creature's next weapon attack this turn be paid with its Reaction instead of its action.",
+        "entry": {
+          "commandStrike": {
+            "activity": "KFhSwaFqmCUTBUTF"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r4-07",
+          "at": "2026-12-07T11:53:47.530Z",
+          "leavesNote": "Only a creature with the Rampage bonus action may be chosen, the gnoll must see it, and the strike must be melee: the table checks these; the engine accepts any target and any weapon attack."
+        },
+        "origin": "Gnoll Pack Lord"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:gnoll-pack-lord/action/multiattack",

@@ -22,6 +22,9 @@
 - 2025 Monster Manual, seven more engineered rules for monster features, each played: Fear of Fire (yeti and abominable
   yeti), Smother (animated rug of smothering), Lightning Blade (balor), Attach (cloaker), Bite (worg) and Sleep Breath
   (young brass dragon).
+- 2025 Monster Manual, seven more engineered rules for monster features, each played: Blazing Light (adult brass dragon),
+  Cold Gale (ancient silver dragon), Portent (cyclops oracle), Crush (darkmantle), Rampage (giant hyena), Ink Cloud (giant
+  octopus) and Incite Rampage (gnoll pack lord).
 - Scenario library: a combat now starts on the first creature's turn (an initiative set after the start left the turn on
   whichever creature had it).
 - Aligned with DAS · Core 0.301.0: the new `sunlight` field of a light is named as not admitted.
