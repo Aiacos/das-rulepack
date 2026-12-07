@@ -7627,13 +7627,6 @@
     "confidence": 0.8
   },
   {
-    "key": "xmm:monster:abominable-yeti/trait/fear-of-fire",
-    "reason": "person",
-    "by": "drafter-w13-39",
-    "why": "a self penalty set off by fire damage taken: no admitted step applies the item's effect to its bearer on that moment",
-    "confidence": 0.8
-  },
-  {
     "key": "xmm:monster:adult-blue-dragon/legendary/cloaked-flight",
     "reason": "person",
     "by": "drafter-w13-39",
@@ -7861,14 +7854,6 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:animated-rug-of-smothering/action/smother",
-    "reason": "person",
-    "by": "drafter-q001",
-    "why": "grapple instead of damage by choice, size gate, per-turn damage while grappled and damage sharing: needs code",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xmm:monster:ankheg/action/bite",
     "reason": "person",
     "by": "drafter-w13-40",
@@ -7905,45 +7890,6 @@
     "by": "drafter-r001",
     "why": "engine reads the size-limited pull; the prone rides the item's effect with no size bound, which no monster key may narrow (data problem)",
     "confidence": 0.75
-  },
-  {
-    "key": "xmm:monster:balor/action/lightning-blade",
-    "reason": "low-confidence",
-    "by": "drafter-q001",
-    "why": "no reactions on a hit; the item has no effect to carry it, so its end at the balor's next turn start is left out",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "A hit stops the target from reacting.",
-      "entry": {
-        "noReactions": true
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "roll": "hit"
-          },
-          "expect": {
-            "denies": "reactions"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "given": {
-            "roll": "hit"
-          },
-          "expect": {
-            "ends": "casterTurnStart"
-          },
-          "because": "no-key"
-        }
-      ]
-    },
-    "reoffered": true
   },
   {
     "key": "xmm:monster:bandit-captain/reaction/parry",
@@ -8071,14 +8017,6 @@
     "by": "drafter-w13-41",
     "why": "a d6 at turn start while bloodied and a lasting compelled behaviour: state across turns",
     "confidence": 0.85
-  },
-  {
-    "key": "xmm:monster:cloaker/action/attach",
-    "reason": "person",
-    "by": "drafter-v001",
-    "why": "the hit already blinds; attaching, damage sharing and detaching have no drafter key",
-    "confidence": 0.85,
-    "reoffered": true
   },
   {
     "key": "xmm:monster:cloaker/trait/phantasms",
@@ -9567,13 +9505,6 @@
     "confidence": 0.9
   },
   {
-    "key": "xmm:monster:worg/action/bite",
-    "reason": "person",
-    "by": "drafter-w13-46",
-    "why": "advantage on the next attack against the target has no drafter key",
-    "confidence": 0.85
-  },
-  {
     "key": "xmm:monster:wraith/trait/incorporeal-movement",
     "reason": "person",
     "by": "drafter-w13-46",
@@ -9586,77 +9517,6 @@
     "by": "drafter-w13-47",
     "why": "the engine already reads the paralysis end and the hour-long immunity; only the cold-immune exemption is left, and no offered fact or key says it",
     "confidence": 0.8
-  },
-  {
-    "key": "xmm:monster:yeti/trait/fear-of-fire",
-    "reason": "person",
-    "by": "drafter-w13-47",
-    "why": "no drafter step puts a timed attack and check penalty on the yeti itself when fire hurts it; monster features take no data fix",
-    "confidence": 0.8
-  },
-  {
-    "key": "xmm:monster:young-brass-dragon/action/sleep-breath",
-    "reason": "low-confidence",
-    "by": "drafter-w13-47",
-    "why": "adds the wake-up by a nearby creature and the one-minute sleep; the margin rule differs from the engine's second-failure tally, left",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "A creature next to a sleeper can spend its action to wake it; the deep sleep lasts one minute at most.",
-      "entry": {
-        "actionEnds": {
-          "9t5G87DeDyAF22dr": {
-            "by": "other",
-            "verb": "wake"
-          },
-          "eiPsvHBjVi4pRHqJ": {
-            "by": "other",
-            "verb": "wake"
-          }
-        },
-        "effectDurations": {
-          "eiPsvHBjVi4pRHqJ": {
-            "seconds": 60
-          }
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "condition": {
-              "applied": "incapacitated"
-            }
-          }
-        },
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "ends": "bearerTurnEnd"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "condition": {
-              "applied": "unconscious"
-            }
-          },
-          "because": "save-margin"
-        }
-      ]
-    }
   },
   {
     "key": "xmm:monster:young-gold-dragon/action/weakening-breath",

@@ -33,6 +33,98 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-abominable-yeti-fear-of-fire",
+    "name": "Fear of Fire",
+    "page": 340,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Abominable Yeti",
+    "adds": "Fire damage taken puts the trait's effect on the yeti, filled with Disadvantage on its attacks and checks, ending when its next turn ends.",
+    "entry": {
+      "effectChanges": {
+        "DlLIQcFMyuDN66X0": [
+          {
+            "key": "system.abilities.str.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.str.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.dex.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.dex.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.con.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.con.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.int.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.int.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.wis.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.wis.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.cha.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.cha.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      },
+      "effectEnds": {
+        "DlLIQcFMyuDN66X0": "bearerTurnEnd"
+      },
+      "onDamageTaken": {
+        "types": [
+          "fire"
+        ],
+        "effect": "DlLIQcFMyuDN66X0"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-adult-copper-dragon-giggling-magic",
     "name": "Giggling Magic",
     "page": 79,
@@ -216,6 +308,28 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-animated-rug-of-smothering-smother",
+    "name": "Smother",
+    "page": 17,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Animated Rug of Smothering",
+    "adds": "The rug holds a single victim: smothering a new creature releases the earlier one, its blinding and restraint ending with the hold.",
+    "entry": {
+      "grapples": {
+        "one": true
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-arch-hag-tongue-twister",
     "name": "Tongue Twister",
     "page": 21,
@@ -232,6 +346,42 @@ export const RULES = book(BOOK, [
         "chance": 100,
         "component": "vocal"
       }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "xmm-balor-lightning-blade",
+    "name": "Lightning Blade",
+    "page": 26,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Balor",
+    "adds": "A landed blade leaves an engine mark on the target that bars its Reactions; the mark falls away when the balor's next turn begins.",
+    "entry": {
+      "effectEnds": {
+        "mark:xmm-balor-lightning-blade": "casterTurnStart"
+      },
+      "noReactions": true,
+      "triggers": [
+        {
+          "on": "hit",
+          "do": [
+            {
+              "type": "mark",
+              "mark": "xmm-balor-lightning-blade",
+              "label": "Lecture.Mecanique.restrictions",
+              "seconds": 6
+            }
+          ]
+        }
+      ]
     },
     "uncovered": [
       {
@@ -454,6 +604,36 @@ export const RULES = book(BOOK, [
     "partial": {
       "no-key": 1
     }
+  },
+
+  {
+    "identifier": "xmm-cloaker-attach",
+    "name": "Attach",
+    "page": 73,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Cloaker",
+    "adds": "The attached creature can spend its action on a DC 14 Strength (Athletics) check to remove the cloaker's Blinded attachment.",
+    "entry": {
+      "actionEnds": {
+        "m1rBdxxAM8FGk5gI": {
+          "by": "bearer",
+          "roll": "check"
+        }
+      },
+      "escapeCheck": {
+        "ability": "str",
+        "skill": "ath",
+        "dc": 14
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
   },
 
   {
@@ -1957,6 +2137,186 @@ export const RULES = book(BOOK, [
     "adds": "The +4 to AC of this reaction holds for the triggering attack only, not for the rest of the round.",
     "entry": {
       "forOneAttack": true
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "xmm-worg-bite",
+    "name": "Bite",
+    "page": 335,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Worg",
+    "adds": "A bite that lands marks its victim; whoever next rolls to attack that creature gets Advantage and uses the mark up, and an unused mark is gone once the worg's turn comes back.",
+    "entry": {
+      "effectEnds": {
+        "mark:xmm-worg-bite": "casterTurnStart"
+      },
+      "triggers": [
+        {
+          "on": "hit",
+          "do": [
+            {
+              "type": "mark",
+              "mark": "xmm-worg-bite",
+              "label": "Marque.MorsureWorg",
+              "seconds": 6
+            }
+          ]
+        },
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "fromMark": "xmm-worg-bite",
+          "if": {
+            "target.hasMark": "xmm-worg-bite"
+          },
+          "do": [
+            {
+              "type": "advantage"
+            },
+            {
+              "type": "consume",
+              "side": "target"
+            }
+          ]
+        }
+      ]
+    },
+    "carries": {
+      "from": "bite",
+      "keys": [
+        "drain"
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "xmm-yeti-fear-of-fire",
+    "name": "Fear of Fire",
+    "page": 339,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Yeti",
+    "adds": "Taking fire damage puts the trait's effect on the yeti, filled with Disadvantage on its attacks and ability checks, and it lasts until its next turn is over.",
+    "entry": {
+      "effectChanges": {
+        "DlLIQcFMyuDN66X0": [
+          {
+            "key": "system.abilities.str.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.str.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.dex.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.dex.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.con.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.con.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.int.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.int.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.wis.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.wis.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.cha.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.cha.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      },
+      "effectEnds": {
+        "DlLIQcFMyuDN66X0": "bearerTurnEnd"
+      },
+      "onDamageTaken": {
+        "types": [
+          "fire"
+        ],
+        "effect": "DlLIQcFMyuDN66X0"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "xmm-young-brass-dragon-sleep-breath",
+    "name": "Sleep Breath",
+    "page": 54,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Young Brass Dragon",
+    "adds": "The sleep of the second save lands only on a creature that misses the DC by 2 or more, and a neighbour can spend its action to wake a sleeper.",
+    "entry": {
+      "actionEnds": {
+        "eiPsvHBjVi4pRHqJ": {
+          "by": "other",
+          "verb": "wake"
+        }
+      },
+      "failMargins": {
+        "eiPsvHBjVi4pRHqJ": {
+          "min": 2
+        }
+      }
     },
     "uncovered": [
       {

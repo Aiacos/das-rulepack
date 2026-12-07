@@ -2119,7 +2119,7 @@
       "edition": "2024",
       "owner": "Abominable Yeti",
       "section": "trait",
-      "identifier": "fear-of-fire",
+      "identifier": "xmm-abominable-yeti-fear-of-fire",
       "page": 340,
       "srd": false,
       "text": {
@@ -2144,7 +2144,8 @@
           },
           "differences": [
             "section"
-          ]
+          ],
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -2159,7 +2160,8 @@
           ],
           "data": {
             "sha256": "21169719a3a60e7c65b8f2f8b77f56c8db94b1fceeab30b5917481501b274933"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -2221,11 +2223,150 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T11:38:03.350Z",
+          "core": "0.301.0",
+          "rule": "e83a6ba54c4c0a92b2ddc4d1fc3dcaaea25fe75ead05fc51f4922a1d53bf7f58",
+          "item": "97422c345e5b92ff5dd7e1b54259998d7145039f76b9a472b86924ae300063ed",
+          "delta": [
+            "effectChanges",
+            "effectEnds",
+            "onDamageTaken"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "fear-of-fire",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T11:38:03.350Z",
+          "core": "0.301.0",
+          "rule": "e83a6ba54c4c0a92b2ddc4d1fc3dcaaea25fe75ead05fc51f4922a1d53bf7f58",
+          "emits": "8168712f0285ddc83fee1597c94d0bc445dbdd5c4128b42dbbdfc79bea671775",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "97422c345e5b92ff5dd7e1b54259998d7145039f76b9a472b86924ae300063ed"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T11:41:57.618Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-abominable-yeti-trait-fear-of-fire",
+          "client": "gm",
+          "rule": "e83a6ba54c4c0a92b2ddc4d1fc3dcaaea25fe75ead05fc51f4922a1d53bf7f58"
         }
       },
       "why": "Triggered by taking fire damage, then disadvantage on attacks and checks until end of next turn; a trigger-based timed effect",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmAbominableYeti.mmFearOfFire0000": "xmm-abominable-yeti-fear-of-fire"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Fire damage taken puts the trait's effect on the yeti, filled with Disadvantage on its attacks and checks, ending when its next turn ends.",
+        "entry": {
+          "onDamageTaken": {
+            "types": [
+              "fire"
+            ],
+            "effect": "DlLIQcFMyuDN66X0"
+          },
+          "effectEnds": {
+            "DlLIQcFMyuDN66X0": "bearerTurnEnd"
+          },
+          "effectChanges": {
+            "DlLIQcFMyuDN66X0": [
+              {
+                "key": "system.abilities.str.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.str.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.dex.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.dex.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.con.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.con.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.int.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.int.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.wis.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.wis.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.cha.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.cha.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r1-01",
+          "at": "2026-12-07T11:37:53.046Z",
+          "leavesNote": "Nothing else: the item's manual utility activity is left as it is and is not needed in play."
+        },
+        "origin": "Abominable Yeti"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:adult-black-dragon/action/acid-breath",
@@ -5457,6 +5598,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T10:58:49.013Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-adult-copper-dragon-legendary-giggling-magic",
+          "client": "gm",
+          "rule": "221206ceca96045432fd31e4b1861a37506c7761dfae6777bfd8f9e90a703dee"
+        },
         "reading": {
           "at": "2026-12-07T10:52:32.831Z",
           "core": "0.301.0",
@@ -5489,14 +5638,6 @@
           "items": {
             "official": "385cdbcde3731b654ea056f56eddef56cd84f8600d849926b4bf79da3abf435f"
           }
-        },
-        "played": {
-          "at": "2026-12-07T10:58:49.013Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-adult-copper-dragon-legendary-giggling-magic",
-          "client": "gm",
-          "rule": "221206ceca96045432fd31e4b1861a37506c7761dfae6777bfd8f9e90a703dee"
         }
       },
       "why": "Subtracts a die from every D20 test until end of next turn; data effect covers checks and attacks but not saves",
@@ -13134,6 +13275,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T11:00:23.931Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-ancient-copper-dragon-legendary-giggling-magic",
+          "client": "gm",
+          "rule": "7c0c2449aea6150c168ca3c93450a0b3dd4e68346f2efb8ebc42eb4a00811b9b"
+        },
         "reading": {
           "at": "2026-12-07T10:52:32.862Z",
           "core": "0.301.0",
@@ -13167,14 +13316,6 @@
           "items": {
             "official": "651b53bdefd04a94b725d39d7cae5ef9feb0bb8c04fced95fed849193e213140"
           }
-        },
-        "played": {
-          "at": "2026-12-07T11:00:23.931Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-ancient-copper-dragon-legendary-giggling-magic",
-          "client": "gm",
-          "rule": "7c0c2449aea6150c168ca3c93450a0b3dd4e68346f2efb8ebc42eb4a00811b9b"
         }
       },
       "why": "Save activity has no linked effect although a 1d8 penalty effect exists on the item; once-per-round lockout and end-of-next-turn expiry also need a rule",
@@ -18254,7 +18395,7 @@
       "edition": "2024",
       "owner": "Animated Rug of Smothering",
       "section": "action",
-      "identifier": "smother",
+      "identifier": "xmm-animated-rug-of-smothering-smother",
       "page": 17,
       "srd": true,
       "text": {
@@ -18299,7 +18440,8 @@
           "differences": [
             "activityTypes",
             "damageTypes"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -18337,11 +18479,78 @@
               }
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-07T11:16:35.911Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-animated-rug-of-smothering-action-smother",
+          "client": "gm",
+          "rule": "e0c873154484f9a47f159d8208ff3169bcba87c6cb5be5262f22a38e4d3cb343"
+        },
+        "reading": {
+          "at": "2026-12-07T11:10:01.761Z",
+          "core": "0.301.0",
+          "rule": "e0c873154484f9a47f159d8208ff3169bcba87c6cb5be5262f22a38e4d3cb343",
+          "item": "3853fcd116acad84e1e6c1da130c49ad0b187a03a6ae3555d749f2d05f1185be",
+          "delta": [
+            "grapples"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "smother",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T11:10:01.761Z",
+          "core": "0.301.0",
+          "rule": "e0c873154484f9a47f159d8208ff3169bcba87c6cb5be5262f22a38e4d3cb343",
+          "emits": "ae481627766b3f974267bfaae430812ae7d821f8e1743b39d3b617064916b6fe",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "3853fcd116acad84e1e6c1da130c49ad0b187a03a6ae3555d749f2d05f1185be"
+          }
         }
       },
       "why": "Grapple rider with escape DC, size limit, ongoing damage each turn, one target limit, and damage sharing; data has a flat condition bundle",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmSmother0000000": "xmm-animated-rug-of-smothering-smother"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The rug holds a single victim: smothering a new creature releases the earlier one, its blinding and restraint ending with the hold.",
+        "entry": {
+          "grapples": {
+            "one": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r2-03",
+          "at": "2026-12-07T11:09:23.709Z",
+          "leavesNote": "Damage or smother is not offered as a choice (a hit applies both); the action is not barred while smothering; the rug's halved damage shared with its victim is manual."
+        },
+        "origin": "Animated Rug of Smothering"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:ankheg/action/acid-spray",
@@ -23113,7 +23322,7 @@
       "edition": "2024",
       "owner": "Balor",
       "section": "action",
-      "identifier": "lightning-blade",
+      "identifier": "xmm-balor-lightning-blade",
       "page": 26,
       "srd": true,
       "text": {
@@ -23148,7 +23357,8 @@
           ],
           "data": {
             "sha256": "e463b8f2df60ac608518871a75fb251722fd83b00a1be8deb5d597db7d368aaa"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -23191,11 +23401,93 @@
               }
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-07T11:19:42.032Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-balor-action-lightning-blade",
+          "client": "gm",
+          "rule": "0771f39b8aa7176340082c19055047107e8d64f6d45372fca6bc1e1141efb86b"
+        },
+        "reading": {
+          "at": "2026-12-07T11:10:01.772Z",
+          "core": "0.301.0",
+          "rule": "0771f39b8aa7176340082c19055047107e8d64f6d45372fca6bc1e1141efb86b",
+          "item": "6af8bf1815b2745d19c1b252ffc6499b6650a2fc3978a8c3552ca5022c929cfe",
+          "delta": [
+            "effectEnds",
+            "noReactions",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "lightning-blade",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T11:10:01.772Z",
+          "core": "0.301.0",
+          "rule": "0771f39b8aa7176340082c19055047107e8d64f6d45372fca6bc1e1141efb86b",
+          "emits": "2ce32bc069abf2739b98bdeac112546fd5af148bf6033cd2060d7d429f908359",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "6af8bf1815b2745d19c1b252ffc6499b6650a2fc3978a8c3552ca5022c929cfe"
+          }
         }
       },
       "why": "Target loses reactions until the start of the next turn; data lacks this effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmLightningBlade": "xmm-balor-lightning-blade"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A landed blade leaves an engine mark on the target that bars its Reactions; the mark falls away when the balor's next turn begins.",
+        "entry": {
+          "noReactions": true,
+          "triggers": [
+            {
+              "on": "hit",
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "xmm-balor-lightning-blade",
+                  "label": "Lecture.Mecanique.restrictions",
+                  "seconds": 6
+                }
+              ]
+            }
+          ],
+          "effectEnds": {
+            "mark:xmm-balor-lightning-blade": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r2-04",
+          "at": "2026-12-07T11:09:29.207Z"
+        },
+        "origin": "Balor"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:balor/action/multiattack",
@@ -39911,7 +40203,7 @@
       "edition": "2024",
       "owner": "Cloaker",
       "section": "action",
-      "identifier": "attach",
+      "identifier": "xmm-cloaker-attach",
       "page": 73,
       "srd": true,
       "text": {
@@ -39950,7 +40242,8 @@
           ],
           "data": {
             "sha256": "2f6141de3e5d1c3a34400a43293f5b37157795dd4ec9c80ed911971a6d8b1312"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -39979,11 +40272,87 @@
               "use-limit"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-07T11:28:17.128Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-cloaker-action-attach",
+          "client": "gm",
+          "rule": "abc2a20c22a338745d03d66ceea831271ca80468b5afe9afe30a6cca299f769d"
+        },
+        "reading": {
+          "at": "2026-12-07T11:10:01.880Z",
+          "core": "0.301.0",
+          "rule": "abc2a20c22a338745d03d66ceea831271ca80468b5afe9afe30a6cca299f769d",
+          "item": "c30a1ddf5442c681b177e7bb760fc35184eb80d6a12ebb15e13c512e306d7c60",
+          "delta": [
+            "actionEnds",
+            "escapeCheck"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "attach",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T11:10:01.880Z",
+          "core": "0.301.0",
+          "rule": "abc2a20c22a338745d03d66ceea831271ca80468b5afe9afe30a6cca299f769d",
+          "emits": "129807329a560125707fa4328b66d3a54af551e6a0683490bacc85eafe09cff9",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c30a1ddf5442c681b177e7bb760fc35184eb80d6a12ebb15e13c512e306d7c60"
+          }
         }
       },
       "why": "Attach rider: size limit, blinded while attached, damage sharing, detach rules; data has only the blinded status.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmAttach00000000": "xmm-cloaker-attach"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The attached creature can spend its action on a DC 14 Strength (Athletics) check to remove the cloaker's Blinded attachment.",
+        "entry": {
+          "actionEnds": {
+            "m1rBdxxAM8FGk5gI": {
+              "by": "bearer",
+              "roll": "check"
+            }
+          },
+          "escapeCheck": {
+            "ability": "str",
+            "skill": "ath",
+            "dc": 14
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r2-08",
+          "at": "2026-12-07T11:09:43.171Z",
+          "leavesNote": "Damage split between cloaker and host, the one-host limit, detaching for 5 ft of movement, and a nearby ally's detach attempt stay with the GM."
+        },
+        "origin": "Cloaker"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:cloaker/action/multiattack",
@@ -64347,6 +64716,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T11:01:56.364Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-galeb-duhr-action-avalanche-slam",
+          "client": "gm",
+          "rule": "a6d8f2f2b21e41b5e3e649397654ccd76986ceaf979d3a7e0057a2b921ee8d79"
+        },
         "reading": {
           "at": "2026-12-07T10:52:33.049Z",
           "core": "0.301.0",
@@ -64378,14 +64755,6 @@
           "items": {
             "official": "6fc98b3ca8b1013dc6a84749828cb1c02708f9d09a90a20d722bbe9af92d9dac"
           }
-        },
-        "played": {
-          "at": "2026-12-07T11:01:56.364Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-galeb-duhr-action-avalanche-slam",
-          "client": "gm",
-          "rule": "a6d8f2f2b21e41b5e3e649397654ccd76986ceaf979d3a7e0057a2b921ee8d79"
         }
       },
       "why": "Extra damage and prone only if size limit and a straight 20 ft move beforehand; data lacks the condition.",
@@ -69707,6 +70076,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T11:03:53.481Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-giant-octopus-action-tentacles",
+          "client": "gm",
+          "rule": "472ebc160417852ea7e3f87f04e3165342b45eb5e2235ba750d872279bf54c63"
+        },
         "reading": {
           "at": "2026-12-07T10:52:33.070Z",
           "core": "0.301.0",
@@ -69738,14 +70115,6 @@
           "items": {
             "official": "eaee855f348a74ebdcaf170df543048f685aeb935e8416fcf5f221f79fc224f1"
           }
-        },
-        "played": {
-          "at": "2026-12-07T11:03:53.481Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-giant-octopus-action-tentacles",
-          "client": "gm",
-          "rule": "472ebc160417852ea7e3f87f04e3165342b45eb5e2235ba750d872279bf54c63"
         }
       },
       "why": "Grapple on a hit with escape DC and size limit, possibly restraint; data lacks the riders.",
@@ -116855,6 +117224,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T11:06:51.426Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-pixie-wonderbringer-action-faerie-dust",
+          "client": "gm",
+          "rule": "6a50e545ec8f7d4e7b1246e740acba974c733ad646fa094b458cda1fa408e8ae"
+        },
         "reading": {
           "at": "2026-12-07T10:52:33.198Z",
           "core": "0.301.0",
@@ -116886,14 +117263,6 @@
           "items": {
             "official": "b07939fc8b2e813d6a1e534d7b36d6d1fa129f2c8cb529bf6c31ba341a850271"
           }
-        },
-        "played": {
-          "at": "2026-12-07T11:06:51.426Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-pixie-wonderbringer-action-faerie-dust",
-          "client": "gm",
-          "rule": "6a50e545ec8f7d4e7b1246e740acba974c733ad646fa094b458cda1fa408e8ae"
         }
       },
       "why": "Choice of charmed or poisoned at use time until its next turn; data lists both effects without a choice.",
@@ -117218,6 +117587,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T11:05:18.141Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-pixie-action-faerie-dust",
+          "client": "gm",
+          "rule": "ef897e43b964951f5116527b9a3f9353bf280db84979138149c64b9a294524c2"
+        },
         "reading": {
           "at": "2026-12-07T10:52:33.200Z",
           "core": "0.301.0",
@@ -117249,14 +117626,6 @@
           "items": {
             "official": "8e63e2a1177f7c09f451ec06e9dca04878d335f0b45cc556e9d13fd61c20be48"
           }
-        },
-        "played": {
-          "at": "2026-12-07T11:05:18.141Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-pixie-action-faerie-dust",
-          "client": "gm",
-          "rule": "ef897e43b964951f5116527b9a3f9353bf280db84979138149c64b9a294524c2"
         }
       },
       "why": "Choice of charmed or poisoned at use time until its next turn; data lists both effects without a choice.",
@@ -159961,7 +160330,7 @@
       "edition": "2024",
       "owner": "Worg",
       "section": "action",
-      "identifier": "bite",
+      "identifier": "xmm-worg-bite",
       "page": 335,
       "srd": true,
       "text": {
@@ -159981,7 +160350,8 @@
           "effects": [],
           "data": {
             "sha256": "40ec9638b1ba2c6f26b89521e09b8909b8b19d19bc0119d391207c41b79604ed"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -159994,7 +160364,8 @@
           "effects": [],
           "data": {
             "sha256": "3d0f96a7b780e15051dfb129253752ee221064f3eed0a3707c626b0306cb22af"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -160044,11 +160415,111 @@
               "no-key"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-07T11:30:30.433Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-worg-action-bite",
+          "client": "gm",
+          "rule": "7da77f897dc16b7715b61a7a17face9bad23b4b2c33f4e4500158aaa4af4db78"
+        },
+        "reading": {
+          "at": "2026-12-07T11:10:02.302Z",
+          "core": "0.301.0",
+          "rule": "7da77f897dc16b7715b61a7a17face9bad23b4b2c33f4e4500158aaa4af4db78",
+          "item": "40ec9638b1ba2c6f26b89521e09b8909b8b19d19bc0119d391207c41b79604ed",
+          "delta": [
+            "effectEnds",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "bite",
+          "carried": [
+            "drain"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T11:10:02.302Z",
+          "core": "0.301.0",
+          "rule": "7da77f897dc16b7715b61a7a17face9bad23b4b2c33f4e4500158aaa4af4db78",
+          "emits": "a39b502a0555be937c7f7dffc56a959d0e0d9ff4b1a4a60332cc7f7e2015a23f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "40ec9638b1ba2c6f26b89521e09b8909b8b19d19bc0119d391207c41b79604ed"
+          }
         }
       },
       "why": "Next attack against the target before the worg's next turn has advantage; data has no effect for it",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmWorg0000000000.mmBite0000000000": "xmm-worg-bite"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A bite that lands marks its victim; whoever next rolls to attack that creature gets Advantage and uses the mark up, and an unused mark is gone once the worg's turn comes back.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "hit",
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "xmm-worg-bite",
+                  "label": "Marque.MorsureWorg",
+                  "seconds": 6
+                }
+              ]
+            },
+            {
+              "on": "preAttackRoll",
+              "via": "effect",
+              "fromMark": "xmm-worg-bite",
+              "if": {
+                "target.hasMark": "xmm-worg-bite"
+              },
+              "do": [
+                {
+                  "type": "advantage"
+                },
+                {
+                  "type": "consume",
+                  "side": "target"
+                }
+              ]
+            }
+          ],
+          "effectEnds": {
+            "mark:xmm-worg-bite": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r2-01",
+          "at": "2026-12-07T11:09:45.934Z",
+          "leavesNote": "The mark has no localized label of its own in the engine, so its name may show as a raw key; out of combat it lasts six seconds of world time."
+        },
+        "origin": "Worg"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:wraith/action/create-specter",
@@ -161298,7 +161769,7 @@
       "edition": "2024",
       "owner": "Yeti",
       "section": "trait",
-      "identifier": "fear-of-fire",
+      "identifier": "xmm-yeti-fear-of-fire",
       "page": 339,
       "srd": false,
       "text": {
@@ -161323,7 +161794,8 @@
           },
           "differences": [
             "section"
-          ]
+          ],
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -161338,7 +161810,8 @@
           ],
           "data": {
             "sha256": "48793a2a83ae530c5b6de52a9c51a19e2f0fc89fa1f3aeb096cda027d92f9beb"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -161400,11 +161873,149 @@
               }
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-07T11:37:51.154Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-yeti-trait-fear-of-fire",
+          "client": "gm",
+          "rule": "15288d25dbb794f8f5773a04ef1978557a4164ac99e427053eb5f2bde00f74f6"
+        },
+        "reading": {
+          "at": "2026-12-07T11:10:02.307Z",
+          "core": "0.301.0",
+          "rule": "15288d25dbb794f8f5773a04ef1978557a4164ac99e427053eb5f2bde00f74f6",
+          "item": "97422c345e5b92ff5dd7e1b54259998d7145039f76b9a472b86924ae300063ed",
+          "delta": [
+            "effectChanges",
+            "effectEnds",
+            "onDamageTaken"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "fear-of-fire",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T11:10:02.307Z",
+          "core": "0.301.0",
+          "rule": "15288d25dbb794f8f5773a04ef1978557a4164ac99e427053eb5f2bde00f74f6",
+          "emits": "30a8c154eee17c1b91a6df18e1f5b5f5f4f825b02a888f6078f5de04f818f149",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "97422c345e5b92ff5dd7e1b54259998d7145039f76b9a472b86924ae300063ed"
+          }
         }
       },
       "why": "Reaction to taking fire damage: disadvantage until end of next turn; data has an effect but no trigger",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmYeti0000000000.mmFearOfFire0000": "xmm-yeti-fear-of-fire"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Taking fire damage puts the trait's effect on the yeti, filled with Disadvantage on its attacks and ability checks, and it lasts until its next turn is over.",
+        "entry": {
+          "onDamageTaken": {
+            "types": [
+              "fire"
+            ],
+            "effect": "DlLIQcFMyuDN66X0"
+          },
+          "effectEnds": {
+            "DlLIQcFMyuDN66X0": "bearerTurnEnd"
+          },
+          "effectChanges": {
+            "DlLIQcFMyuDN66X0": [
+              {
+                "key": "system.abilities.str.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.str.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.dex.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.dex.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.con.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.con.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.int.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.int.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.wis.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.wis.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.cha.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.cha.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r2-01",
+          "at": "2026-12-07T11:09:48.847Z"
+        },
+        "origin": "Yeti"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:yochlol/action/caustic-lash",
@@ -162639,7 +163250,7 @@
       "edition": "2024",
       "owner": "Young Brass Dragon",
       "section": "action",
-      "identifier": "sleep-breath",
+      "identifier": "xmm-young-brass-dragon-sleep-breath",
       "page": 54,
       "srd": true,
       "text": {
@@ -162663,7 +163274,8 @@
           ],
           "data": {
             "sha256": "72df38f50eb075cf73a209d405738901730e5737d13824c339a394b1099255ba"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -162680,7 +163292,8 @@
           ],
           "data": {
             "sha256": "34badc1f93d3ad62831da375ba8c8bbc87902fddd4e4e9996f84429a4f5d4d31"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -162709,11 +163322,87 @@
               "no-key"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-07T11:33:18.000Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-young-brass-dragon-action-sleep-breath",
+          "client": "gm",
+          "rule": "9392d8b3783d18dfccf6d0d62c1f31cde425becd357188a13a0698c996e1ea64"
+        },
+        "reading": {
+          "at": "2026-12-07T11:10:02.313Z",
+          "core": "0.301.0",
+          "rule": "9392d8b3783d18dfccf6d0d62c1f31cde425becd357188a13a0698c996e1ea64",
+          "item": "72df38f50eb075cf73a209d405738901730e5737d13824c339a394b1099255ba",
+          "delta": [
+            "actionEnds",
+            "failMargins"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "sleep-breath",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T11:10:02.313Z",
+          "core": "0.301.0",
+          "rule": "9392d8b3783d18dfccf6d0d62c1f31cde425becd357188a13a0698c996e1ea64",
+          "emits": "3f9b462be47f19eed606d21916cdfb9abf2b4ce26a62ffc4908f80198ae1080c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "72df38f50eb075cf73a209d405738901730e5737d13824c339a394b1099255ba"
+          }
         }
       },
       "why": "Repeated save at end of next turn, escalation to unconscious, ends on damage or being woken: needs a rule.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmYoungBrassDrag.mmSleepBreath000": "xmm-young-brass-dragon-sleep-breath"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The sleep of the second save lands only on a creature that misses the DC by 2 or more, and a neighbour can spend its action to wake a sleeper.",
+        "entry": {
+          "failMargins": {
+            "eiPsvHBjVi4pRHqJ": {
+              "min": 2
+            }
+          },
+          "actionEnds": {
+            "eiPsvHBjVi4pRHqJ": {
+              "by": "other",
+              "verb": "wake"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r2-01",
+          "at": "2026-12-07T11:09:51.634Z",
+          "leavesNote": "The repeated save at the end of the drowsy turn is not rolled by itself: the table uses the item's second save on those still under the first effect."
+        },
+        "origin": "Young Brass Dragon"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:young-bronze-dragon/action/lightning-breath",

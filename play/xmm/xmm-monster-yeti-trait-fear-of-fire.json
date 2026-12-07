@@ -1,0 +1,8 @@
+{
+  "scenario": "xmm/xmm-monster-yeti-trait-fear-of-fire",
+  "key": "xmm:monster:yeti/trait/fear-of-fire",
+  "rule": "15288d25dbb794f8f5773a04ef1978557a4164ac99e427053eb5f2bde00f74f6",
+  "handWritten": true,
+  "checks": 5,
+  "covers": "Bludgeoning damage places nothing; fire damage places the filled effect on the yeti, kept through its turn start and gone once its turn ends."
+}

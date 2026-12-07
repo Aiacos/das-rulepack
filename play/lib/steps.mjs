@@ -327,6 +327,9 @@ export async function combatReady(env, roles, n) {
         }
         const round = Number((await combatOf(ctx))?.round);
         if (!(round >= 1)) why = `it has not started (round ${Number.isFinite(round) ? round : "none"})`;
+        // An initiative set once the combat has started reorders the combatants but leaves the turn on the same one: when
+        // that is the target, one turn on gives the caster the turn the scenarios count on.
+        if (!why && (await currentToken(ctx)) === roles.target.id && !(await advance(ctx))) why = "the turn never came to the first creature";
       }
     } catch (e) {
       why = String(e?.message ?? e).slice(0, 160);
