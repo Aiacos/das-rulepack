@@ -28,6 +28,11 @@
   Invitation (haunting revenant), Hook (hook horror), Living Shadow (juvenile shadow dragon) and Fling (kraken).
 - 2025 Monster Manual, five more engineered rules for monster features, each played: Injecting Claw (red slaad), Vow of
   Revenge (revenant), Fiendish Blood (sahuagin baron), Bite (vampire) and Absorb Body (violet fungus necrohulk).
+- Xanathar's Guide to Everything, twenty-four more engineered rules against the DDB Importer items, each played on the
+  test world: Arcane Shot, Ever-Ready Shot, Magic Arrow, Hold the Line, Ferocious Charger, Unwavering Mark, Saint of Forge
+  and Fire, Soul of the Forge, Aura of the Guardian, Distant Strike, Magic-User's Nemesis, One with the Blade, Planar
+  Warrior, Protective Spirit, Sharpen the Blade, Spectral Defense, Tireless Spirit, Accursed Specter, Durable Magic,
+  Skirmisher, Superior Mobility, Power Surge, Life Transference and Transmute Rock.
 - Xanathar's Guide to Everything, six engineered rules for feats and subclass features, written against the DDB Importer
   item and each played: Bountiful Luck, Dragon Fear, Dragon Hide, Ancestral Protectors (Path of the Ancestral Guardian),
   Blade Flourish and Master's Flourish (College of Swords).

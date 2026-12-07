@@ -42,7 +42,7 @@ Install and enable DAS · Core (`dnd5e-combat`) first: the pack only adds rules 
 ## ✨ What it covers
 
 <!-- auto:summary -->
-**265 rules** from **14 rulebooks**: 202 played in a running world, 63 validated by the engine's
+**289 rules** from **14 rulebooks**: 226 played in a running world, 63 validated by the engine's
 validator but not played.
 The full list, book by book — what each rule adds, where it is handled, how far it was checked: **[docs/RULES.md](https://github.com/Aiacos/das-rulepack/blob/master/docs/RULES.md)**.
 <!-- /auto:summary -->
@@ -70,9 +70,9 @@ The counts and their methods are in `docs/books.json`; the "This pack" column is
 
 | | Books | Entries | DAS · Core | This pack | Core + pack | Monsters resolved |
 |---|---:|---:|---:|---:|---|---:|
-| **All rulebooks** | **43** | **8022** | **2465** | **259 (+4)** | `███████░░░░░░░░░░░░░` 34% | **1232 / 2620** |
+| **All rulebooks** | **43** | **8022** | **2465** | **283 (+4)** | `███████░░░░░░░░░░░░░` 34% | **1232 / 2620** |
 | A. Official Foundry module | 10 | 3754 | 1266 | 192 (+3) | `████████░░░░░░░░░░░░` 39% | 546 / 841 |
-| B. Not on Foundry | 33 | 4268 | 1199 | 67 (+1) | `██████░░░░░░░░░░░░░░` 30% | 686 / 1779 |
+| B. Not on Foundry | 33 | 4268 | 1199 | 91 (+1) | `██████░░░░░░░░░░░░░░` 30% | 686 / 1779 |
 
 Entries are spells, class and subclass features, feats, species traits, options, items and monsters. A monster is one entry, counted under DAS · Core when it is fully resolved (no feature of its stat block left open); the last column repeats that share, which is already in the totals and the bars.
 
@@ -110,7 +110,7 @@ The content of these books reaches the table through importers, with no rules at
 | SCAG | Sword Coast Adventurer's Guide | 2015 | setting | 39 | 2 | 0 | `█░░░░░░░░░` 5% | — |
 | VGM | Volo's Guide to Monsters | 2016 | supplement | 150 | 57 | 0 | `████░░░░░░` 38% | 57 / 143 |
 | OGA | One Grung Above | 2017 | supplement-alt | 1 | 0 | 0 | `░░░░░░░░░░` 0% | — |
-| XGE | Xanathar's Guide to Everything | 2017 | supplement | 379 | 26 | 65 | `██░░░░░░░░` 24% | 1 / 2 |
+| XGE | Xanathar's Guide to Everything | 2017 | supplement | 379 | 26 | 89 | `███░░░░░░░` 30% | 1 / 2 |
 | GGR | Guildmasters' Guide to Ravnica | 2018 | setting | 121 | 25 | 0 | `██░░░░░░░░` 21% | 25 / 79 |
 | MTF | Mordenkainen's Tome of Foes | 2018 | supplement | 145 | 40 | 0 | `███░░░░░░░` 28% | 40 / 140 |
 | AI | Acquisitions Incorporated | 2019 | supplement | 52 | 14 | 1 | `███░░░░░░░` 29% | 13 / 22 |
@@ -137,7 +137,7 @@ The content of these books reaches the table through importers, with no rules at
 | ABH | Astarion's Book of Hungers | 2025 | supplement-alt | 21 | 2 | 0 | `█░░░░░░░░░` 10% | 2 / 5 |
 | LFL | Lorwyn: First Light | 2025 | setting-alt | 12 | 5 | 0 | `████░░░░░░` 42% | 5 / 8 |
 | NF | Netheril's Fall | 2025 | setting-alt | 14 | 6 | 0 | `████░░░░░░` 43% | 6 / 6 |
-| **Total** | 33 books |  |  | **4268** | **1199** | **67 (+1)** | `███░░░░░░░` 30% | **686 / 1779** |
+| **Total** | 33 books |  |  | **4268** | **1199** | **91 (+1)** | `███░░░░░░░` 30% | **686 / 1779** |
 
 ### Each rulebook, part by part
 
@@ -349,12 +349,12 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 </details>
 
 <details>
-<summary><b>XGE</b> · Xanathar's Guide to Everything — <code>██░░░░░░░░</code> 24%</summary>
+<summary><b>XGE</b> · Xanathar's Guide to Everything — <code>███░░░░░░░</code> 30%</summary>
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
-| Spells | 95 | 11 | 51 | `███████░░░` 65% |
-| Class and subclass features | 202 | 13 | 9 | `█░░░░░░░░░` 11% |
+| Spells | 95 | 11 | 53 | `███████░░░` 67% |
+| Class and subclass features | 202 | 13 | 31 | `██░░░░░░░░` 22% |
 | Feats | 15 | 0 | 3 | `██░░░░░░░░` 20% |
 | Options (invocations, metamagic, manoeuvres…) | 22 | 1 | 2 | `█░░░░░░░░░` 14% |
 | Items | 43 | 0 | 0 | `░░░░░░░░░░` 0% |

@@ -572,6 +572,72 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "saint-of-forge-and-fire",
+    "name": "Saint of Forge and Fire",
+    "page": 18,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Forge 17",
+    "adds": "The engine switches the item's physical resistance effect on only while the cleric wears heavy armor, and off otherwise; fire immunity stays the item's own.",
+    "entry": {
+      "effectWhile": {
+        "6MaZyWrmuEMWaFq0": {
+          "if": {
+            "armor": [
+              "heavy"
+            ]
+          }
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "soul-of-the-forge",
+    "name": "Soul of the Forge",
+    "page": 18,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Forge 6",
+    "adds": "Fire resistance is kept on the bearer at all times, while the item's +1 AC effect is switched on only when the worn body armor is heavy.",
+    "entry": {
+      "grantsResistances": [
+        "fire"
+      ],
+      "effectWhile": {
+        "xkarP1mVJhCfc30t": {
+          "if": {
+            "armor": [
+              "heavy"
+            ]
+          },
+          "changes": [
+            {
+              "key": "system.attributes.ac.bonus",
+              "type": "add",
+              "value": "1"
+            }
+          ]
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "hidden-paths",
     "name": "Hidden Paths",
     "page": 22,
@@ -600,6 +666,181 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "ever-ready-shot",
+    "name": "Ever-Ready Shot",
+    "page": 28,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Arcane Archer 15",
+    "adds": "The item's Regain 1 Use activity is stopped by the engine's warning while the Arcane Shot pool still holds a use.",
+    "entry": {
+      "usageLimits": {
+        "utilityEvShclass": {
+          "whenEmpty": "arcane-shot"
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "arcane-shot",
+    "name": "Arcane Shot",
+    "page": 28,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Arcane Archer 3",
+    "adds": "In combat the item's Arcane Shot activity is allowed once on each of the archer's turns; a second use that turn is stopped by the engine's warning.",
+    "entry": {
+      "usageLimits": {
+        "utilityArShclNe0": {
+          "oncePerTurn": true
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "magic-arrow",
+    "name": "Magic Arrow",
+    "page": 28,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Arcane Archer 7",
+    "adds": "The archer picks one of their own weapons for the item's magical enchantment, the use costs no action, and the enchantment is removed right after the next attack with that weapon, hit or miss.",
+    "entry": {
+      "enchantTarget": "ownWeapon",
+      "oneAttack": true,
+      "usageLimits": {
+        "enchantMaArclass": {
+          "cost": "free"
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "hold-the-line",
+    "name": "Hold the Line",
+    "page": 30,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Cavalier 10",
+    "adds": "When the cavalier's reaction attack hits a creature, the item's Held effect (speed multiplied by zero, ending with that creature's turn) is placed on it.",
+    "entry": {
+      "haltOnReaction": {
+        "effect": "wOpw7Ou9kmdK2sTn"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "ferocious-charger",
+    "name": "Ferocious Charger",
+    "page": 30,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Cavalier 15",
+    "adds": "On an attack hit the engine offers the feature once per turn; taken, the target rolls the item's Strength save and is knocked Prone when it fails.",
+    "entry": {
+      "hitRider": {
+        "save": "saveFeroChaclass",
+        "oncePerTurn": true
+      },
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "status",
+              "status": "prone"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "unwavering-mark",
+    "name": "Unwavering Mark",
+    "page": 30,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Cavalier 3",
+    "adds": "The mark the feature places on a creature is removed as soon as the fighter who placed it becomes Incapacitated, unconscious or dead.",
+    "entry": {
+      "endsWhen": {
+        "incapacitated": "caster"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "tireless-spirit",
+    "name": "Tireless Spirit",
+    "page": 31,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Samurai 10",
+    "adds": "At the bearer's first Initiative of a combat, Fighting Spirit with no use left gets one use back.",
+    "entry": {
+      "regainOnInitiative": {
+        "item": "fighting-spirit",
+        "upTo": 1
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "drunken-technique",
     "name": "Drunken Technique",
     "page": 33,
@@ -623,6 +864,59 @@ export const RULES = book(BOOK, [
     "partial": {
       "table-ruling": 1
     }
+  },
+
+  {
+    "identifier": "sharpen-the-blade",
+    "name": "Sharpen the Blade",
+    "page": 34,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Kensei 11",
+    "adds": "A new use of the feature ends the weapon enchantment its earlier use laid, so only one weapon holds the bonus at a time.",
+    "entry": {
+      "endsWhen": {
+        "reused": true
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "one-with-the-blade",
+    "name": "One with the Blade",
+    "page": 34,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Kensei 6",
+    "adds": "A simple or martial weapon hit offers Deft Strike once per turn: one Ki use spent, the Martial Arts die for the monk's level added in the weapon's damage type.",
+    "entry": {
+      "hitRider": {
+        "pays": "ki",
+        "formula": "1d(4 + 2 * min(1, floor(@classes.monk.levels / 5)) + 2 * min(1, floor(@classes.monk.levels / 11)) + 2 * min(1, floor(@classes.monk.levels / 17)))",
+        "weaponDamage": true,
+        "oncePerTurn": true,
+        "weapons": [
+          "simpleM",
+          "simpleR",
+          "martialM",
+          "martialR"
+        ]
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
   },
 
   {
@@ -660,6 +954,296 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "protective-spirit",
+    "name": "Protective Spirit",
+    "page": 38,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Redemption 15",
+    "adds": "At the close of each of its own combat turns, a bloodied paladin not incapacitated has the item's heal rolled on itself automatically.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "endOfTurn",
+          "if": {
+            "all": [
+              {
+                "target.bloodied": true
+              },
+              {
+                "not": {
+                  "target.hasStatus": [
+                    "incapacitated",
+                    "paralyzed",
+                    "petrified",
+                    "stunned",
+                    "unconscious"
+                  ]
+                }
+              }
+            ]
+          },
+          "do": [
+            {
+              "type": "damage",
+              "to": "self",
+              "activity": "healProtSpiclass"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "aura-of-the-guardian",
+    "name": "Aura of the Guardian",
+    "page": 38,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Redemption 7",
+    "adds": "Reaction window when a non-hostile creature within 10 ft is about to take damage: the paladin takes that damage in its place.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "allyIsDamaged",
+          "if": {
+            "target.nearSelf": {
+              "distance": 10,
+              "units": "ft"
+            }
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "utilityAOTGclass"
+            },
+            {
+              "type": "interpose"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "distant-strike",
+    "name": "Distant Strike",
+    "page": 42,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Horizon Walker 11",
+    "adds": "Using the feature's activity opens a self-teleport of up to 10 feet to a free space in sight.",
+    "entry": {
+      "teleport": {
+        "distance": 10,
+        "units": "ft",
+        "activity": "utilityDiStclNe0"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "spectral-defense",
+    "name": "Spectral Defense",
+    "page": 42,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Horizon Walker 15",
+    "adds": "When an attack hits the ranger, its reaction is offered; taken, the damage of that one attack is halved.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "do": [
+            {
+              "type": "use",
+              "activity": "utilitySpDeclNe0"
+            },
+            {
+              "type": "halve"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "planar-warrior",
+    "name": "Planar Warrior",
+    "page": 42,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Horizon Walker 3",
+    "adds": "The first weapon hit each turn on a creature carrying this ranger's mark gains 1d8 force (2d8 from ranger level 11); the mark ends with the turn it was placed in.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "oncePerTurn": true,
+          "if": {
+            "activity.isWeapon": true,
+            "target.hasEffectFrom": "planar-warrior"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "(1 + min(1, floor(@classes.ranger.levels / 11)))d8",
+              "damageType": "force"
+            }
+          ]
+        }
+      ],
+      "effectEnds": {
+        "Hx2y6j1XwpTLtWl7": "currentTurnEnd"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "magic-users-nemesis",
+    "name": "Magic-User's Nemesis",
+    "page": 43,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Monster Slayer 11",
+    "adds": "A hostile spell cast in sight within 60 ft opens a reaction window; the bearer's Wisdom save activity targets the caster and a failed save stops the spell.",
+    "entry": {
+      "ranges": {
+        "saveMagiNemclNe0": {
+          "value": 60,
+          "units": "ft"
+        }
+      },
+      "triggers": [
+        {
+          "on": "castsSpell",
+          "if": {
+            "target.seesSource": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "saveMagiNemclNe0",
+              "target": "source"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "skirmisher",
+    "name": "Skirmisher",
+    "page": 47,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Scout 3",
+    "adds": "The scout is offered the reaction of this item as soon as a hostile creature adjacent to it finishes its turn.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "enemyTurnEnd",
+          "if": {
+            "source.nearSelf": {
+              "distance": 5,
+              "units": "ft"
+            }
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "utilitySkirclNe0"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "superior-mobility",
+    "name": "Superior Mobility",
+    "page": 47,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Scout 9",
+    "adds": "The item's effect gives +10 ft through the movement bonus, which dnd5e adds only to speeds above zero, so a scout without a climb or swim speed gains none.",
+    "entry": {
+      "effectWhile": {
+        "DkiBL2gOIwzRrTb8": {
+          "changes": [
+            {
+              "key": "system.attributes.movement.bonus",
+              "type": "add",
+              "value": "10"
+            }
+          ]
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "tempestuous-magic",
     "name": "Tempestuous Magic",
     "page": 51,
@@ -675,6 +1259,64 @@ export const RULES = book(BOOK, [
       "no-key": 1,
       "table-ruling": 1
     }
+  },
+
+  {
+    "identifier": "accursed-specter",
+    "name": "Accursed Specter",
+    "page": 55,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Hexblade 6",
+    "adds": "The bound specter joins a running fight with an initiative roll of its own, and leaves the scene when its warlock finishes a long rest.",
+    "entry": {
+      "summon": {
+        "initiative": "own",
+        "endsOnLongRest": true
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "durable-magic",
+    "name": "Durable Magic",
+    "page": 59,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "War 10",
+    "adds": "The item's own +2 AC and saving throw effect is switched on while the wizard holds concentration on a spell of any school, and off otherwise.",
+    "entry": {
+      "effectWhile": {
+        "kbv8F9HvRAPIKoKK": {
+          "if": {
+            "concentratingOn": [
+              "abj",
+              "con",
+              "div",
+              "enc",
+              "evo",
+              "ill",
+              "nec",
+              "trs"
+            ]
+          }
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
   },
 
   {
@@ -711,6 +1353,44 @@ export const RULES = book(BOOK, [
     "partial": {
       "no-key": 2
     }
+  },
+
+  {
+    "identifier": "power-surge",
+    "name": "Power Surge",
+    "page": 59,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "War 6",
+    "adds": "Before the damage of a wizard spell, once per turn, the wizard may spend one stored surge to add force damage of half its wizard level.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "oncePerTurn": true,
+          "ask": {
+            "uses": "addBonusDamage1I"
+          },
+          "if": {
+            "activity.classSpell": "wizard"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "floor(@classes.wizard.levels / 2)",
+              "damageType": "force"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
   },
 
   {
@@ -1379,6 +2059,32 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "life-transference",
+    "name": "Life Transference",
+    "page": 160,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Casting rolls the caster's own necrotic toll and applies it to the caster, ignoring resistance and immunity.",
+    "entry": {
+      "hpCost": {
+        "formula": "4d8",
+        "damageType": "necrotic",
+        "irreducible": true,
+        "activities": [
+          "utilityLifeTrans"
+        ]
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "maddening-darkness",
     "name": "Maddening Darkness",
     "page": 160,
@@ -1898,6 +2604,27 @@ export const RULES = book(BOOK, [
             }
           ]
         }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "transmute-rock",
+    "name": "Transmute Rock",
+    "page": 169,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The Mud to Rock save no longer rolls 4d8 bludgeoning; a failed save still leaves the creature restrained in the stone.",
+    "entry": {
+      "noDamage": [
+        "saveTransmRockII"
       ]
     },
     "uncovered": [

@@ -6655,22 +6655,6 @@
     "reoffered": true
   },
   {
-    "key": "xge:feature:cleric/forge/17/saint-of-forge-and-fire",
-    "reason": "person",
-    "by": "drafter-p1-06",
-    "why": "an immunity and a resistance that holds only in heavy armor against nonmagical hits: no key, no effect in the item",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:cleric/forge/6/soul-of-the-forge",
-    "reason": "person",
-    "by": "drafter-p1-06",
-    "why": "a resistance and an AC bonus in heavy armor: passive traits the item has no effect for, no drafter key carries them",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "xge:feature:cleric/grave/1/eyes-of-the-grave",
     "reason": "person",
     "by": "drafter-p1-06",
@@ -6735,51 +6719,11 @@
     "reoffered": true
   },
   {
-    "key": "xge:feature:fighter/arcane-archer/15/ever-ready-shot",
-    "reason": "code",
-    "by": "drafter-p1-06",
-    "why": "regains a use of another feature on rolling initiative when empty: a resource of another item",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:fighter/arcane-archer/3/arcane-shot",
-    "reason": "person",
-    "by": "drafter-p1-07",
-    "why": "a framework of options picked when an arrow lands; no activity or effect to bind",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xge:feature:fighter/arcane-archer/7/curving-shot",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "a reroll against a new target after a miss has no drafter key",
     "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:fighter/arcane-archer/7/magic-arrow",
-    "reason": "engine",
-    "by": "drafter-p1-07",
-    "why": "engine lacks a key making an attack count as magical against nonmagical resistance",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:fighter/cavalier/10/hold-the-line",
-    "reason": "engine",
-    "by": "drafter-p1-07",
-    "why": "engine lacks a moment for moving within reach and a step setting speed to zero",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:fighter/cavalier/15/ferocious-charger",
-    "reason": "person",
-    "by": "drafter-p1-07",
-    "why": "the straight-line charge has no condition fact a drafter may write, and the save activity names no ability",
-    "confidence": 0.8,
     "reoffered": true
   },
   {
@@ -6825,27 +6769,11 @@
     "reoffered": true
   },
   {
-    "key": "xge:feature:fighter/cavalier/3/unwavering-mark",
-    "reason": "code",
-    "by": "drafter-p1-07",
-    "why": "a mark kept across turns with a later bonus-action attack and its own pool",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "xge:feature:fighter/cavalier/7/warding-maneuver",
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "a rolled d8 AC bonus for an ally and resistance after: no reaction shape fits",
     "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:fighter/samurai/10/tireless-spirit",
-    "reason": "code",
-    "by": "drafter-p1-07",
-    "why": "regaining a use of another feature at initiative when empty needs code",
-    "confidence": 0.8,
     "reoffered": true
   },
   {
@@ -6881,14 +6809,6 @@
     "reoffered": true
   },
   {
-    "key": "xge:feature:monk/kensei/11/sharpen-the-blade",
-    "reason": "person",
-    "by": "drafter-p1-07",
-    "why": "a bonus scaled by points spent, laid on another weapon: no drafter key",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xge:feature:monk/kensei/17/unerring-accuracy",
     "reason": "person",
     "by": "drafter-p1-07",
@@ -6909,14 +6829,6 @@
     "reason": "person",
     "by": "drafter-p1-07",
     "why": "extra damage on ranged hits with chosen weapons only: no fact for ranged or for those weapons",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:monk/kensei/6/one-with-the-blade",
-    "reason": "person",
-    "by": "drafter-p1-07",
-    "why": "magical attacks and a paid extra die once a turn: no drafter key",
     "confidence": 0.85,
     "reoffered": true
   },
@@ -6985,14 +6897,6 @@
     "reoffered": true
   },
   {
-    "key": "xge:feature:paladin/redemption/15/protective-spirit",
-    "reason": "person",
-    "by": "drafter-p1-07",
-    "why": "healing at the end of the user's turn while low on hit points has no trigger shape",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xge:feature:paladin/redemption/20/emissary-of-redemption",
     "reason": "code",
     "by": "drafter-p1-08",
@@ -7009,14 +6913,6 @@
     "reoffered": true
   },
   {
-    "key": "xge:feature:paladin/redemption/7/aura-of-the-guardian",
-    "reason": "person",
-    "by": "drafter-p1-08",
-    "why": "taking another creature's damage in its place by reaction: the interpose step is not open to drafters",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xge:feature:ranger/gloom-stalker/11/stalkers-flurry",
     "reason": "code",
     "by": "drafter-p1-08",
@@ -7025,42 +6921,10 @@
     "reoffered": true
   },
   {
-    "key": "xge:feature:ranger/horizon-walker/11/distant-strike",
-    "reason": "code",
-    "by": "drafter-p1-08",
-    "why": "teleports before each attack of the Attack action and a third attack after two targets: tied to the action, not to an item use",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:ranger/horizon-walker/15/spectral-defense",
-    "reason": "person",
-    "by": "drafter-p1-08",
-    "why": "resistance to one attack's damage by reaction: the resist step is not admitted for drafters",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:ranger/horizon-walker/3/planar-warrior",
-    "reason": "code",
-    "by": "drafter-p1-08",
-    "why": "a chosen creature's next weapon hit this turn turns all damage to force and adds dice: needs a mark and turn state",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xge:feature:ranger/horizon-walker/7/ethereal-step",
     "reason": "person",
     "by": "drafter-p1-08",
     "why": "casts another spell that ends at the end of the turn; the item has no effect id to end",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:ranger/monster-slayer/11/magic-users-nemesis",
-    "reason": "person",
-    "by": "drafter-p1-08",
-    "why": "makes a seen spell or teleport fail on a failed save: a counter of that kind is not admitted",
     "confidence": 0.85,
     "reoffered": true
   },
@@ -7125,50 +6989,6 @@
     "reason": "code",
     "by": "drafter-p1-08",
     "why": "an extra bonus attack after the Attack action with its own sneak attack rule per target: turn state",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:rogue/scout/3/skirmisher",
-    "reason": "low-confidence",
-    "by": "drafter-p1-08",
-    "why": "the movement provokes no opportunity attacks; the reaction when an enemy ends its turn adjacent and half speed are left",
-    "confidence": 0.6,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Moving by this reaction provokes no opportunity attacks.",
-      "entry": {
-        "noOpportunity": "afterUse"
-      },
-      "origins": [
-        "plutonium"
-      ],
-      "assert": [
-        {
-          "given": {},
-          "expect": {
-            "denies": "opportunityAttacks"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "table-ruling",
-          "count": 1
-        },
-        {
-          "unexpressed": "no-key",
-          "count": 1
-        }
-      ]
-    },
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:rogue/scout/9/superior-mobility",
-    "reason": "person",
-    "by": "drafter-p1-08",
-    "why": "the item's effect raises walking speed; extending it to climbing and swimming only when present has no key",
     "confidence": 0.85,
     "reoffered": true
   },
@@ -7317,22 +7137,6 @@
     "reoffered": true
   },
   {
-    "key": "xge:feature:warlock/hexblade/6/accursed-specter",
-    "reason": "person",
-    "by": "drafter-p1-09",
-    "why": "raising a bound creature on a kill: a summon, which a drafter does not write",
-    "confidence": 0.9,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:wizard/war/10/durable-magic",
-    "reason": "person",
-    "by": "drafter-p1-09",
-    "why": "an AC and save bonus held only while concentrating: no key, and the item has no effect",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xge:feature:wizard/war/14/deflecting-shroud",
     "reason": "person",
     "by": "drafter-p1-09",
@@ -7345,14 +7149,6 @@
     "reason": "person",
     "by": "drafter-p1-09",
     "why": "an initiative bonus from an ability modifier: actor data, and the item has no activity for rollBonus",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:wizard/war/6/power-surge",
-    "reason": "code",
-    "by": "drafter-p1-09",
-    "why": "a stored counter gained and spent across rests and turns: state no key keeps",
     "confidence": 0.85,
     "reoffered": true
   },
@@ -7525,14 +7321,6 @@
     "reoffered": true
   },
   {
-    "key": "xge:spell:life-transference",
-    "reason": "person",
-    "by": "drafter-p1-01",
-    "why": "damage to the caster and twice as much healing to another: no key",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xge:spell:primordial-ward",
     "reason": "person",
     "by": "drafter-p1-02",
@@ -7546,14 +7334,6 @@
     "by": "drafter-p1-02",
     "why": "an animated object under command is a summon no drafter key writes",
     "confidence": 0.9,
-    "reoffered": true
-  },
-  {
-    "key": "xge:spell:transmute-rock",
-    "reason": "person",
-    "by": "drafter-p1-02",
-    "why": "two modes mixed across both items' activities; a zone for the mud mode would replay on the other",
-    "confidence": 0.7,
     "reoffered": true
   },
   {
