@@ -253,7 +253,7 @@ export const RULES = book(BOOK, [
     "status": "played",
     "handledIn": "table",
     "origin": "Ancient Brass Dragon",
-    "adds": "The sleep of the second save lands only on a creature that misses the DC by 2 or more, lasts ten minutes rather than the item's one, and a neighbour can spend its action to wake the sleeper.",
+    "adds": "The sleep lasts ten minutes rather than the item's one, and a neighbour can spend its action to wake the sleeper.",
     "entry": {
       "actionEnds": {
         "eiPsvHBjVi4pRHqJ": {
@@ -264,11 +264,6 @@ export const RULES = book(BOOK, [
       "effectDurations": {
         "eiPsvHBjVi4pRHqJ": {
           "seconds": 600
-        }
-      },
-      "failMargins": {
-        "eiPsvHBjVi4pRHqJ": {
-          "min": 2
         }
       }
     },
@@ -3052,17 +3047,12 @@ export const RULES = book(BOOK, [
     "status": "played",
     "handledIn": "table",
     "origin": "Young Brass Dragon",
-    "adds": "The sleep of the second save lands only on a creature that misses the DC by 2 or more, and a neighbour can spend its action to wake a sleeper.",
+    "adds": "A neighbour can spend its action to wake a creature the breath put to sleep.",
     "entry": {
       "actionEnds": {
         "eiPsvHBjVi4pRHqJ": {
           "by": "other",
           "verb": "wake"
-        }
-      },
-      "failMargins": {
-        "eiPsvHBjVi4pRHqJ": {
-          "min": 2
         }
       }
     },

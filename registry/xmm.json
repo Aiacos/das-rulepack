@@ -11739,23 +11739,14 @@
             }
           }
         },
-        "played": {
-          "at": "2026-12-07T13:18:43.902Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-ancient-brass-dragon-action-sleep-breath",
-          "client": "gm",
-          "rule": "d49d10a141f32d3f976431eccfffb0408f3ad0100c9d74763a844fc9bad6e67f"
-        },
         "reading": {
-          "at": "2026-12-07T13:14:05.180Z",
+          "at": "2026-12-07T22:46:47.046Z",
           "core": "0.301.0",
-          "rule": "d49d10a141f32d3f976431eccfffb0408f3ad0100c9d74763a844fc9bad6e67f",
+          "rule": "d94980f57cdc4dd8f6f625860c6fa77d536a40ef524edfd4d3a3da1a2e7cc1d5",
           "item": "ba7f302a3581d91b0a131f80120caa4eddd4538674e725d1bca649b6740f1262",
           "delta": [
             "actionEnds",
-            "effectDurations",
-            "failMargins"
+            "effectDurations"
           ],
           "same": [],
           "changes": [],
@@ -11765,9 +11756,9 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-07T13:14:05.180Z",
+          "at": "2026-12-07T22:46:47.046Z",
           "core": "0.301.0",
-          "rule": "d49d10a141f32d3f976431eccfffb0408f3ad0100c9d74763a844fc9bad6e67f",
+          "rule": "d94980f57cdc4dd8f6f625860c6fa77d536a40ef524edfd4d3a3da1a2e7cc1d5",
           "emits": "9b075e2ae98375885b363d411b1a2d683ce241aeac495e97de885eedaad5bf5b",
           "passed": [
             "schema",
@@ -11780,6 +11771,14 @@
           "items": {
             "official": "ba7f302a3581d91b0a131f80120caa4eddd4538674e725d1bca649b6740f1262"
           }
+        },
+        "played": {
+          "at": "2026-12-07T22:52:15.205Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-ancient-brass-dragon-action-sleep-breath",
+          "client": "gm",
+          "rule": "d94980f57cdc4dd8f6f625860c6fa77d536a40ef524edfd4d3a3da1a2e7cc1d5"
         }
       },
       "sources": {
@@ -11787,13 +11786,8 @@
       },
       "rule": {
         "handledIn": "table",
-        "adds": "The sleep of the second save lands only on a creature that misses the DC by 2 or more, lasts ten minutes rather than the item's one, and a neighbour can spend its action to wake the sleeper.",
+        "adds": "The sleep lasts ten minutes rather than the item's one, and a neighbour can spend its action to wake the sleeper.",
         "entry": {
-          "failMargins": {
-            "eiPsvHBjVi4pRHqJ": {
-              "min": 2
-            }
-          },
           "actionEnds": {
             "eiPsvHBjVi4pRHqJ": {
               "by": "other",
@@ -11817,7 +11811,7 @@
         ],
         "engineered": {
           "by": "engineer-opus-xmm-r8-03",
-          "at": "2026-12-07T13:13:48.984Z",
+          "at": "2026-12-07T22:46:37.004Z",
           "leavesNote": "The repeat save at the end of the drowsy turn is not rolled by itself: the table uses the item's second save on creatures still under the first effect."
         },
         "origin": "Ancient Brass Dragon"
@@ -17178,6 +17172,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T22:27:18.976Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-animal-lord-action-animal-spirit",
+          "client": "gm",
+          "rule": "d5125b5d03cafd9a42fa010b4f306809286d5d6d3942dc86ee9e50cd8f61fb60"
+        },
         "reading": {
           "at": "2026-12-07T22:22:17.098Z",
           "core": "0.301.0",
@@ -17212,14 +17214,6 @@
           "items": {
             "official": "6442600682b109ae0408628e0b9931cd49e4678e5cbdf0c2554256ae30def4b5"
           }
-        },
-        "played": {
-          "at": "2026-12-07T22:27:18.976Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-animal-lord-action-animal-spirit",
-          "client": "gm",
-          "rule": "d5125b5d03cafd9a42fa010b4f306809286d5d6d3942dc86ee9e50cd8f61fb60"
         }
       },
       "why": "Variant-dependent rider chosen per lord type: temporary hit points, advantage against target, disadvantage on attacks and checks; data only has partial effects",
@@ -165222,22 +165216,13 @@
             ]
           }
         },
-        "played": {
-          "at": "2026-12-07T11:33:18.000Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-young-brass-dragon-action-sleep-breath",
-          "client": "gm",
-          "rule": "9392d8b3783d18dfccf6d0d62c1f31cde425becd357188a13a0698c996e1ea64"
-        },
         "reading": {
-          "at": "2026-12-07T11:10:02.313Z",
+          "at": "2026-12-07T22:46:47.626Z",
           "core": "0.301.0",
-          "rule": "9392d8b3783d18dfccf6d0d62c1f31cde425becd357188a13a0698c996e1ea64",
+          "rule": "1b1a23a4c4ad64e6208c3c7c66e8f538e0a50a70802568727aff962eff7a3530",
           "item": "72df38f50eb075cf73a209d405738901730e5737d13824c339a394b1099255ba",
           "delta": [
-            "actionEnds",
-            "failMargins"
+            "actionEnds"
           ],
           "same": [],
           "changes": [],
@@ -165247,9 +165232,9 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-07T11:10:02.313Z",
+          "at": "2026-12-07T22:46:47.626Z",
           "core": "0.301.0",
-          "rule": "9392d8b3783d18dfccf6d0d62c1f31cde425becd357188a13a0698c996e1ea64",
+          "rule": "1b1a23a4c4ad64e6208c3c7c66e8f538e0a50a70802568727aff962eff7a3530",
           "emits": "3f9b462be47f19eed606d21916cdfb9abf2b4ce26a62ffc4908f80198ae1080c",
           "passed": [
             "schema",
@@ -165262,6 +165247,14 @@
           "items": {
             "official": "72df38f50eb075cf73a209d405738901730e5737d13824c339a394b1099255ba"
           }
+        },
+        "played": {
+          "at": "2026-12-07T22:50:42.390Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-young-brass-dragon-action-sleep-breath",
+          "client": "gm",
+          "rule": "1b1a23a4c4ad64e6208c3c7c66e8f538e0a50a70802568727aff962eff7a3530"
         }
       },
       "why": "Repeated save at end of next turn, escalation to unconscious, ends on damage or being woken: needs a rule.",
@@ -165271,13 +165264,8 @@
       },
       "rule": {
         "handledIn": "table",
-        "adds": "The sleep of the second save lands only on a creature that misses the DC by 2 or more, and a neighbour can spend its action to wake a sleeper.",
+        "adds": "A neighbour can spend its action to wake a creature the breath put to sleep.",
         "entry": {
-          "failMargins": {
-            "eiPsvHBjVi4pRHqJ": {
-              "min": 2
-            }
-          },
           "actionEnds": {
             "eiPsvHBjVi4pRHqJ": {
               "by": "other",
@@ -165296,7 +165284,7 @@
         ],
         "engineered": {
           "by": "engineer-opus-xmm-r2-01",
-          "at": "2026-12-07T11:09:51.634Z",
+          "at": "2026-12-07T22:46:32.700Z",
           "leavesNote": "The repeated save at the end of the drowsy turn is not rolled by itself: the table uses the item's second save on those still under the first effect."
         },
         "origin": "Young Brass Dragon"

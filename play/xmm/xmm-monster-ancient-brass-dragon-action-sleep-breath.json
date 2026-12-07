@@ -1,8 +1,8 @@
 {
   "scenario": "xmm/xmm-monster-ancient-brass-dragon-action-sleep-breath",
   "key": "xmm:monster:ancient-brass-dragon/action/sleep-breath",
-  "rule": "d49d10a141f32d3f976431eccfffb0408f3ad0100c9d74763a844fc9bad6e67f",
+  "rule": "d94980f57cdc4dd8f6f625860c6fa77d536a40ef524edfd4d3a3da1a2e7cc1d5",
   "handWritten": true,
-  "checks": 5,
-  "covers": "A second save missed by exactly 1 leaves the target awake; one missed by 2 or more puts it to sleep for ten minutes; a creature beside it then wakes it with its action."
+  "checks": 4,
+  "covers": "Forced d20: a second save failed by exactly 1 puts the target to sleep for ten minutes; a creature beside it wakes it with its action."
 }

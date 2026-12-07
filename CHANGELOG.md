@@ -11,6 +11,9 @@
 - 2024 Player's Handbook, four more engineered rules, each played on the test world: Spell Thief, Tides of Chaos
   (Advantage taken before the bearer's own attack; the use back after a spell cast with a slot), Bend Luck and Expert
   Divination.
+- **Corrected**, Monster Manual: Sleep Breath of the young and the ancient brass dragon. Their rules kept awake a creature
+  that failed the second save by exactly 1: the rulebook has no such margin (its two failures are two successive saves). The
+  margin is gone, both were played again; the ancient dragon's ten minutes and the wake by a neighbour are unchanged.
 - Monster Manual, Animal Spirit (animal lord) played, seven checks: its Advantage against the marked prey named the item by
   the identifier of its data (the case the new `unique` check refuses); it names the bound one now.
 - Four more engineered rules played after their scenarios were repaired (hit points written above a creature's maximum were

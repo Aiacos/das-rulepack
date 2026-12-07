@@ -10,8 +10,8 @@ const ITEM = "mmSleepBreath000";
 const SECOND = "EZma0lCmQeTuVuAL";
 const OTHER = "mmBanditCaptain0";
 
-// covers: a second save failed by exactly 1 leaves the target awake; one failed by 2 or more puts it to sleep; a creature
-// beside it then wakes it with its action.
+// covers: a second save failed by exactly 1 puts the target to sleep; a creature beside it then wakes it with its
+// action. (The rule as first written kept a failure by 1 awake: the item's text has no such margin.)
 export default handWritten(json, async (h) => {
   const { ctx } = h;
   const cast = await h.cast({ creature: CREATURE }, { near: "Cible lointaine", disposition: -1 });
@@ -20,7 +20,6 @@ export default handWritten(json, async (h) => {
   const { sleeper, waker } = others ?? {};
   if (!dragon || !sleeper || !waker) { h.expect(false, "the creatures could not be placed"); return; }
   await h.pause(1000);
-  await h.setHp(sleeper, 100);
 
   // The save's DC, read on the dragon's own item, and the sleeper's Constitution saving throw modifier.
   const dc = Number(await h.script(`const a = ${h.actorOf(dragon)}?.items.get(${JSON.stringify(ITEM)})
@@ -38,29 +37,22 @@ export default handWritten(json, async (h) => {
     return { outcome: done.outcome(sleeper), margin: Number.isFinite(total) ? dc - total : null };
   };
 
-  // A failure by exactly 1: the sleeper stays awake.
+  // The second save failed by exactly 1: any failure puts the sleeper to sleep (the item's text has no margin).
   const near = dc - 1 - bonus;
   const narrow = (near >= 2 && near <= 19) ? await breathe(near) : { outcome: null, margin: null };
-  const awake = !(await asleep());
-  h.log(`forced d20 ${near}: ${narrow.outcome}, failed by ${narrow.margin}, awake ${awake}`);
-  h.expect(narrow.outcome === "failedSave" && narrow.margin === 1 && awake,
-    "check 1: a second save failed by exactly 1 does not put the target to sleep");
-
-  // A natural 1, a failure by 2 or more: the sleeper is Unconscious.
-  const wide = await breathe(1);
   const slept = await asleep();
-  h.log(`forced d20 1: ${wide.outcome}, failed by ${wide.margin}, Unconscious ${slept}`);
-  h.expect(wide.outcome === "failedSave" && wide.margin >= 2 && slept,
-    "check 2: a second save failed by 2 or more puts the target to sleep");
+  h.log(`forced d20 ${near}: ${narrow.outcome}, failed by ${narrow.margin}, Unconscious ${slept}`);
+  h.expect(narrow.outcome === "failedSave" && narrow.margin === 1 && slept,
+    "check 1: a second save failed, even by 1, puts the target to sleep");
   if (!slept) return;
 
   // Another creature may end the sleep with its action; doing so (it steps beside the sleeper) wakes it.
   const endings = await ctx.engine("endings", { tokenId: sleeper.id });
   const offered = (endings?.byOther ?? []).filter((e) => e.by === "other");
   h.log(`endings another creature can bring on the sleeper: ${offered.map((e) => `${e.name} (${e.item})`).join(", ") || "none"}`);
-  h.expect(offered.length >= 1, "check 3: the sleep is listed as ended by another creature's action");
+  h.expect(offered.length >= 1, "check 2: the sleep is listed as ended by another creature's action");
   const woken = await ctx.engine("actionEnd", { tokenId: waker.id, targetId: sleeper.id });
   const up = await h.until(async () => !(await asleep()), 10);
   h.log(`wake: done ${woken?.done}, awake ${up}`);
-  h.expect(woken?.done === true && up, "check 4: a creature that takes its action to wake the sleeper ends the Unconscious effect");
+  h.expect(woken?.done === true && up, "check 3: a creature that takes its action to wake the sleeper ends the Unconscious effect");
 });
