@@ -805,11 +805,113 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T15:45:49.297Z",
+          "core": "0.301.0",
+          "rule": "064c7d77bb41bc0037bc77005d1fab3bd4be1fc30f0ee8a00e50093f28c9d245",
+          "emits": "da9f68be470085b323e805b4b92e8340164b78bb4debfa0fa3b97fc6eb2d63e6",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "bb888ddbb30a8f51416c0a4e00fc45c1aabfaea14d620433540d075fae24fa08"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T15:52:27.319Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-feat-aberrant-dragonmark",
+          "client": "gm",
+          "rule": "064c7d77bb41bc0037bc77005d1fab3bd4be1fc30f0ee8a00e50093f28c9d245"
         }
       },
       "why": "Reaction d4 on a failed Con save has no effect in data; Surge parity rule and hit die roll outcomes need handling at cast time.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "After a failed Constitution save the bearer is offered the feat's reaction die, added to the total; the feat's one long-rest use pays for it.",
+        "entry": {
+          "rollBonus": {
+            "activity": "YX4AZokwMKxkmXs6",
+            "on": [
+              "save"
+            ],
+            "abilities": [
+              "con"
+            ]
+          },
+          "dataFixes": [
+            {
+              "path": "system.activities.YX4AZokwMKxkmXs6.consumption.targets",
+              "from": [],
+              "value": [
+                {
+                  "type": "itemUses",
+                  "value": "1"
+                }
+              ]
+            },
+            {
+              "path": "system.activities.aK8PGlVRd7LqK0gE.consumption.targets",
+              "from": [
+                {
+                  "type": "itemUses",
+                  "value": "1"
+                },
+                {
+                  "type": "hitDice",
+                  "target": "largest",
+                  "value": "1"
+                }
+              ],
+              "value": [
+                {
+                  "type": "hitDice",
+                  "target": "largest",
+                  "value": "1"
+                }
+              ]
+            },
+            {
+              "path": "system.activities.sgkP7k9KXARWFCRd.consumption.targets",
+              "from": [
+                {
+                  "type": "itemUses",
+                  "value": "1"
+                },
+                {
+                  "type": "hitDice",
+                  "target": "smallest",
+                  "value": "1"
+                }
+              ],
+              "value": [
+                {
+                  "type": "hitDice",
+                  "target": "smallest",
+                  "value": "1"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r1-01",
+          "at": "2026-12-07T15:45:27.389Z",
+          "leavesNote": "Choosing the sorcerer cantrip and level 1 spell, and the hit die surge after that spell (even: temp HP, odd: force damage on a nearby creature) stay manual."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "efa:feat:boon-of-siberys",
@@ -1776,11 +1878,78 @@
               }
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T15:45:49.303Z",
+          "core": "0.301.0",
+          "rule": "68240e92359fc22415ecb3f337f8111db57d8da478dd5a1c7357a48fa54ec83f",
+          "emits": "b68b368980792e72e284c3534f8f58975b3199f75607058b4b8408681d204d10",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "7e8f65f60a518b0e6f6401dc5b41d421a7da83c37a762130c60f5ee8968465fc"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T15:54:11.679Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-feat-greater-mark-of-warding",
+          "client": "gm",
+          "rule": "68240e92359fc22415ecb3f337f8111db57d8da478dd5a1c7357a48fa54ec83f"
         }
       },
       "why": "Reaction to impose disadvantage on an attack roll against self or ally within range, limited uses; the activity has no effect, data lacks it.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Before a hostile attack roll aimed at the bearer, or at a creature the bearer sees within 30 ft, the bearer may spend a use and its Reaction for Disadvantage on it.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "enemyAttacks",
+              "if": {
+                "any": [
+                  {
+                    "target.isSelf": true
+                  },
+                  {
+                    "target.nearSelf": {
+                      "distance": 30,
+                      "units": "ft"
+                    },
+                    "self.seesTarget": true
+                  }
+                ]
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "OCRu1ygKpnRDNk2P"
+                },
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r1-04",
+          "at": "2026-12-07T15:45:36.392Z",
+          "leavesNote": "Nothing beyond the reaction window: the bigger intuition die is the item's own scale upgrade, and long-rest recovery of uses is in the item data."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "efa:feat:mark-of-detection",
@@ -2733,11 +2902,58 @@
               "use-limit"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T15:45:49.308Z",
+          "core": "0.301.0",
+          "rule": "9069c6650113d0896fe24b5e9a88e70695e226b2281f33a1e2cbbf8ee2cf05b2",
+          "emits": "fba0d9d7b270871aab3b21a0fe7a95a6b562c5bff3c558f0e7658665c3748b0f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "5945a2a8630cfd1e42e0c4b7f1784324396eda68ed2d77986cec98ae3553021a"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T15:55:22.060Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-11-spell-storing-item",
+          "client": "gm",
+          "rule": "9069c6650113d0896fe24b5e9a88e70695e226b2281f33a1e2cbbf8ee2cf05b2"
         }
       },
       "why": "Stored spell in an item: others cast it, once per creature turn, limited charges, concentration. Data has only a cast stub.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The stored-spell cast activity gets a use count of two per point of the artificer's Intelligence modifier instead of a flat ten.",
+        "entry": {
+          "dataFixes": [
+            {
+              "path": "system.activities.366lWSoyJhOQVMR1.uses.max",
+              "from": "10",
+              "value": "2 * @abilities.int.mod"
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r1-05",
+          "at": "2026-12-07T15:45:39.967Z",
+          "leavesNote": "Choosing and linking the stored spell, letting another holder cast it, the per-turn limit, refilling uses on a new store, and the floor of two uses for a low Intelligence stay manual."
+        },
+        "origin": "Artificer 11"
+      },
+      "state": "played"
     },
     {
       "key": "efa:feature:artificer/12/ability-score-improvement",
@@ -3080,11 +3296,54 @@
               "death-trigger"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T15:45:49.312Z",
+          "core": "0.301.0",
+          "rule": "6a494f6b42053e91e5172ecbdb521f3552df765b0ac10a655560399ad7121c8d",
+          "emits": "65c1fda0304a77bf277cb8b38215811f755a14fb622f278b2891b6dff4c539b3",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "8124378fa28f7144d590f4d94698b766d903caf83f45b602bcff805a4840efd9"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T15:56:43.361Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-20-soul-of-artifice",
+          "client": "gm",
+          "rule": "6a494f6b42053e91e5172ecbdb521f3552df765b0ac10a655560399ad7121c8d"
         }
       },
       "why": "Trigger when dropped to 0 HP: sacrifice created items to set HP to a computed value. Data lacks that trigger and formula.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Dropping to 0 Hit Points without dying, the artificer is asked whether to use Cheat Death; yes plays its heal and the artificer stands at 20 Hit Points.",
+        "entry": {
+          "atZero": {
+            "activity": "k3npdfdvnyNijhx8"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r1-05",
+          "at": "2026-12-07T15:45:38.295Z",
+          "leavesNote": "Removing the replicated items given up, standing at 20 per item when more than one is given up, checking that such items exist, and the Magical Guidance refresh stay with the table."
+        },
+        "origin": "Artificer 20"
+      },
+      "state": "played"
     },
     {
       "key": "efa:feature:artificer/3/artificer-subclass",
@@ -3329,11 +3588,62 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T15:45:49.313Z",
+          "core": "0.301.0",
+          "rule": "cea2ff69fa105b83bc0c78a0141351cb8dc7917f9469f454d0bac5489181669b",
+          "emits": "6ea64b739890b82c691fd99358797a641750f04f00e1644fcb6fa16c10ebf388",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "49df351afd49c678e7ff6577fde915a117bb5081e45b26083d3f6160f9097e0f"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T15:58:06.681Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-7-flash-of-genius",
+          "client": "gm",
+          "rule": "cea2ff69fa105b83bc0c78a0141351cb8dc7917f9469f454d0bac5489181669b"
         }
       },
       "why": "Reaction to add a bonus to another creature failed check or save within range; trigger and use-time choice. Data has only a stub activity.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Offers the artificer, after a failed save or check by itself or a creature within 30 ft, the feature's Reaction adding its roll to the total.",
+        "entry": {
+          "rollBonus": {
+            "activity": "bNm07lCl2t08mOyh",
+            "on": [
+              "save",
+              "check"
+            ],
+            "others": {
+              "range": 30,
+              "units": "ft"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r1-06",
+          "at": "2026-12-07T15:45:34.364Z",
+          "leavesNote": "Own checks are offered at once, even when the DC is unknown or already met; other creatures' checks only with a known DC. Decline for foes; unseen creatures count as seen when sight is unknown."
+        },
+        "origin": "Artificer 7"
+      },
+      "state": "played"
     },
     {
       "key": "efa:feature:artificer/8/ability-score-improvement",
@@ -3463,11 +3773,81 @@
               "use-limit"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T15:45:49.315Z",
+          "core": "0.301.0",
+          "rule": "e84cfa33acc10241b622c06c01e7dee170aafaa4ddfee101f89705911dfcca3d",
+          "emits": "5a99034e20208071db6e02777c417e600cf3e5560740744b2636caf626cc3fef",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "0ec95698faef216a592036421da6d349e847e91dd307e0b25a0191b5f9482d57"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T15:59:59.424Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-alchemist-15-chemical-mastery",
+          "client": "gm",
+          "rule": "e84cfa33acc10241b622c06c01e7dee170aafaa4ddfee101f89705911dfcca3d"
         }
       },
       "why": "Once per turn extra force damage on certain spell damage types, resistances and poison immunity, free cast. Data lacks resistances and the limit.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Acid and Poison Resistance and Poisoned immunity on the actor; on its own turn, once, 2d8 Force added to an Artificer spell's acid, fire or poison damage roll without an area.",
+        "entry": {
+          "grantsResistances": [
+            "acid",
+            "poison"
+          ],
+          "grantsConditionImmunities": [
+            "poisoned"
+          ],
+          "triggers": [
+            {
+              "on": "preDamageRoll",
+              "oncePerTurn": true,
+              "if": {
+                "activity.classSpell": "artificer",
+                "activity.dealsType": [
+                  "acid",
+                  "fire",
+                  "poison"
+                ],
+                "source.onOwnTurn": true,
+                "activity.areaShape": null
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "2d8",
+                  "damageType": "force"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r1-06",
+          "at": "2026-12-07T15:45:32.556Z",
+          "leavesNote": "Area spells: add the 2d8 Force to one target by hand. The extra damage is added, not offered. Leave the item's own Eruption damage activity unused. Out of combat nothing is added."
+        },
+        "origin": "Alchemist 15"
+      },
+      "state": "played"
     },
     {
       "key": "efa:feature:artificer/alchemist/3/alchemist",
@@ -3739,11 +4119,107 @@
               "use-time-choice"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T15:45:49.317Z",
+          "core": "0.301.0",
+          "rule": "e79ae6a45fdfb29819f44e91a16b52edd8109df92729ed176eade9a7d0fe6239",
+          "emits": "b583ef9447d85cc44defa814b093b462c2cac98e200807a9232bd1f0f35a12c5",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "66bd1d579808d6250f3ab31811951f10a09ecd95dad6f65f42a5c9749d2ed848"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:01:28.985Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-alchemist-5-alchemical-savant",
+          "client": "gm",
+          "rule": "e79ae6a45fdfb29819f44e91a16b52edd8109df92729ed176eade9a7d0fe6239"
         }
       },
       "why": "Bonus to one roll of a spell cast with a focus, only for healing or certain damage types. Existing effect is unconditional.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Adds the Intelligence modifier (at least 1) as an extra part to the first acid, fire or poison damage roll of each spell the artificer casts.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preDamageRoll",
+              "oncePerCast": true,
+              "if": {
+                "activity.isSpell": true,
+                "activity.dealsType": "acid",
+                "not": {
+                  "activity.enchantedBy": "alchemical-savant"
+                }
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "max(1, @abilities.int.mod)",
+                  "damageType": "acid"
+                }
+              ]
+            },
+            {
+              "on": "preDamageRoll",
+              "oncePerCast": true,
+              "if": {
+                "activity.isSpell": true,
+                "activity.dealsType": "fire",
+                "not": {
+                  "activity.enchantedBy": "alchemical-savant"
+                }
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "max(1, @abilities.int.mod)",
+                  "damageType": "fire"
+                }
+              ]
+            },
+            {
+              "on": "preDamageRoll",
+              "oncePerCast": true,
+              "if": {
+                "activity.isSpell": true,
+                "activity.dealsType": "poison",
+                "not": {
+                  "activity.enchantedBy": "alchemical-savant"
+                }
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "max(1, @abilities.int.mod)",
+                  "damageType": "poison"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r1-07",
+          "at": "2026-12-07T15:45:29.165Z",
+          "leavesNote": "The table checks the spell was cast through Alchemist's Supplies as focus; the healing half stays on the item's manual Bonus Healing activity."
+        },
+        "origin": "Alchemist 5"
+      },
+      "state": "played"
     },
     {
       "key": "efa:feature:artificer/alchemist/9/restorative-reagents",
@@ -4791,11 +5267,68 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T15:45:49.320Z",
+          "core": "0.301.0",
+          "rule": "b2545c2d60b33e581178d4a7cc433f33eb7fe43501167985607c3563aa0bc665",
+          "emits": "b144042004f1995185b13546c794a93aad41dc6675c5d8ed55bfacefd4faf158",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b05ae4b828e0f0b477890cc2d2d2b3c137f85f445ea90d5a27ec4a3a840aa722"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:03:07.928Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-artillerist-5-arcane-firearm",
+          "client": "gm",
+          "rule": "b2545c2d60b33e581178d4a7cc433f33eb7fe43501167985607c3563aa0bc665"
         }
       },
       "why": "Spells cast through the marked focus add a rolled bonus to one damage roll; data lacks any damage bonus effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A d8 of the spell's own damage type joins one damage roll of each Artificer spell its bearer casts, once per cast.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preDamageRoll",
+              "oncePerCast": true,
+              "if": {
+                "activity.isSpell": true,
+                "activity.classSpell": "artificer"
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "1d8",
+                  "damageType": "weapon"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r1-08",
+          "at": "2026-12-07T15:45:30.865Z",
+          "leavesNote": "The engine cannot tell the focus used: every Artificer spell gets the d8, so drop it when the firearm is not used. Carving the sigils is manual; a Critical Hit doubles the d8."
+        },
+        "origin": "Artillerist 5"
+      },
+      "state": "played"
     },
     {
       "key": "efa:feature:artificer/artillerist/9/explosive-cannon",
@@ -5538,11 +6071,54 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T15:46:43.470Z",
+          "core": "0.301.0",
+          "rule": "e997c6711fb63995542a8e098f4b920ded886a03b99fdae23ef9c6e8210a42d2",
+          "emits": "64fd33d66cc4cc77a5c7bac53f51853df5e1b150eda584a8b585bee3dff63bdd",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "4773d6e478295116748a38dffffc2f83a593a24deb1cc4e50618f615f6e9191e"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:23:16.758Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-cartographer-3-adventurers-atlas",
+          "client": "gm",
+          "rule": "e997c6711fb63995542a8e098f4b920ded886a03b99fdae23ef9c6e8210a42d2"
         }
       },
       "why": "Map holders get initiative bonus (data) but also ignore sight and cover when targeting each other; map creation limits. Data lacks targeting.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Making a new set of maps removes every map the previous use handed out, on all creatures of the scene.",
+        "entry": {
+          "endsWhen": {
+            "reused": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r3-02",
+          "at": "2026-12-07T15:46:32.034Z",
+          "leavesNote": "Holders targeting each other without sight or cover, knowing each other's position, and maps ending when the cartographer dies stay with the table."
+        },
+        "origin": "Cartographer 3"
+      },
+      "state": "played"
     },
     {
       "key": "efa:feature:artificer/cartographer/3/cartographer",
@@ -6427,11 +7003,75 @@
               "target-size"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T15:46:43.473Z",
+          "core": "0.301.0",
+          "rule": "d815465c5d3092cb3bab3c004fd0c4971ba205bdf07a193144e98d76cc6061d3",
+          "emits": "33d74e233f5eac15655cc4a5e62becffe469b4ba34600c3a0a0706f499b28b0f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "9f246dc04bc0c0af746dc9da39711ee87d3f364e6429e6737b69f5ac74474b7b"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:24:43.446Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-item-repulsion-shield",
+          "client": "gm",
+          "rule": "d815465c5d3092cb3bab3c004fd0c4971ba205bdf07a193144e98d76cc6061d3"
         }
       },
       "why": "Data lacks the +1 AC bonus (no effect) and the reaction to push a Large or smaller melee attacker 15 feet needs a trigger and size limit.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "When a melee attack from an adjacent creature hits the bearer of the held shield, its Repulse reaction is offered and spends a charge.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "if": {
+                "activity.isMelee": true,
+                "target.within": {
+                  "distance": 5,
+                  "units": "ft"
+                }
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "3gSdu9dIv7WqWQI4",
+                  "target": "source"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r3-02",
+          "at": "2026-12-07T15:46:33.910Z",
+          "leavesNote": "The 15-foot push of the attacker, the Large-or-smaller size limit, and the +1 AC are applied by the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "efa:item:spell-refueling-ring",
@@ -7175,7 +7815,7 @@
       "edition": "2024",
       "owner": "Cannith Artificer",
       "section": "action",
-      "identifier": "battering-mace",
+      "identifier": "efa-cannith-artificer-battering-mace",
       "page": 80,
       "srd": false,
       "text": {
@@ -7212,7 +7852,8 @@
           ],
           "data": {
             "sha256": "a639bb0087d83c9b701fc1c1e6e8d0034fd998140f19892dd68728059b635e07"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -7250,11 +7891,77 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T15:46:26.898Z",
+          "core": "0.301.0",
+          "rule": "23b419403602ee736b8dc731ea87c0a3c9d45cf8b8912dc28e5de7a0f3055789",
+          "item": "7c289841a02a9f98a495615b6eceff5e03ef487332c0be01f2ab8e1f0d6b671f",
+          "delta": [
+            "effectsIf"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "battering-mace",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T15:46:26.898Z",
+          "core": "0.301.0",
+          "rule": "23b419403602ee736b8dc731ea87c0a3c9d45cf8b8912dc28e5de7a0f3055789",
+          "emits": "1370c1048c2bfeec190e73eda326702696ba1c808075cfae6e485e389541ae16",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "7c289841a02a9f98a495615b6eceff5e03ef487332c0be01f2ab8e1f0d6b671f"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:05:03.246Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-cannith-artificer-action-battering-mace",
+          "client": "gm",
+          "rule": "23b419403602ee736b8dc731ea87c0a3c9d45cf8b8912dc28e5de7a0f3055789"
         }
       },
       "why": "Prone only against Large or smaller targets: size-limited rider; the effect is applied without a size check.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "jr6TkHSsoKgb5G31": "efa-cannith-artificer-battering-mace"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The mace's Prone effect lands only on a creature of Large size or below; Huge and Gargantuan ones just take the damage.",
+        "entry": {
+          "effectsIf": {
+            "target.sizeAtMost": "lg"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r2-01",
+          "at": "2026-12-07T15:45:54.853Z"
+        },
+        "origin": "Cannith Artificer"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:cannith-artificer/action/multiattack",
@@ -9886,7 +10593,7 @@
       "edition": "2024",
       "owner": "Kundarak Warden",
       "section": "action",
-      "identifier": "",
+      "identifier": "efa-kundarak-warden-arcane-whip",
       "page": 81,
       "srd": false,
       "text": {
@@ -9947,11 +10654,72 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T15:46:26.932Z",
+          "core": "0.301.0",
+          "rule": "1f486fd1c58625d43769dc9d6209deaa02c2c303e45c33de6ca74791a710dd4a",
+          "item": "67ae778e8d1cf31b886f6389509b6f584c5efd37a6c06893b103bc7452e1e2d8",
+          "delta": [
+            "effectsIf"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "arcane-whip",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T15:46:26.932Z",
+          "core": "0.301.0",
+          "rule": "1f486fd1c58625d43769dc9d6209deaa02c2c303e45c33de6ca74791a710dd4a",
+          "emits": "28048a64f90fe617ac502201b12c70667583b6d82abcb0707799dcbd908b4734",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "67ae778e8d1cf31b886f6389509b6f584c5efd37a6c06893b103bc7452e1e2d8"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:08:03.237Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-kundarak-warden-action-arcane-whip",
+          "client": "gm",
+          "rule": "1f486fd1c58625d43769dc9d6209deaa02c2c303e45c33de6ca74791a710dd4a"
         }
       },
       "why": "Prone only to Medium or smaller, extra force damage only if already Prone; conditional riders not checked by data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "FbsMcR48cEN40KB5": "efa-kundarak-warden-arcane-whip"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A whip hit knocks its target Prone only when that target is Medium or smaller; a Large or bigger one keeps standing.",
+        "entry": {
+          "effectsIf": {
+            "target.sizeAtMost": "med"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r2-03",
+          "at": "2026-12-07T15:46:00.377Z",
+          "leavesNote": "Against a target already Prone the GM picks the item's second attack for the extra Force damage; the engine does not pick it."
+        },
+        "origin": "Kundarak Warden"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:kundarak-warden/action/multiattack",
@@ -10344,7 +11112,7 @@
       "edition": "2024",
       "owner": "Lyrandar Scion",
       "section": "action",
-      "identifier": "",
+      "identifier": "efa-lyrandar-scion-thunderbolt",
       "page": 82,
       "srd": false,
       "text": {
@@ -10406,11 +11174,71 @@
               "trigger-filter"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T15:46:26.935Z",
+          "core": "0.301.0",
+          "rule": "66d6c383efe79c6fa045f50803b24708f7dce8b367f731e5b4e92e7179094d50",
+          "item": "f9fa27ac40388843a1dfbe5d1f3b579744b951716cdb22660b0e60d45558a06b",
+          "delta": [
+            "effectsIf"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "thunderbolt",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T15:46:26.935Z",
+          "core": "0.301.0",
+          "rule": "66d6c383efe79c6fa045f50803b24708f7dce8b367f731e5b4e92e7179094d50",
+          "emits": "9bc3e47895565c5055bafa287e0e6e088d8a3c843f561c21de73d05d5dc8b53b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "f9fa27ac40388843a1dfbe5d1f3b579744b951716cdb22660b0e60d45558a06b"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:09:55.420Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-lyrandar-scion-action-thunderbolt",
+          "client": "gm",
+          "rule": "66d6c383efe79c6fa045f50803b24708f7dce8b367f731e5b4e92e7179094d50"
         }
       },
       "why": "Deafened applies only on a critical hit; the effect is attached without a crit condition.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "Rha7Aaoc8aTqUXEX": "efa-lyrandar-scion-thunderbolt"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The Deafened effect of the attack lands only when the hit is a critical one; an ordinary hit deals its damage alone.",
+        "entry": {
+          "effectsIf": {
+            "hit.critical": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r2-04",
+          "at": "2026-12-07T15:46:02.242Z"
+        },
+        "origin": "Lyrandar Scion"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:lyrandar-scion/trait/feather-fall",
@@ -10563,7 +11391,7 @@
       "edition": "2024",
       "owner": "Medani Inquisitive",
       "section": "action",
-      "identifier": "",
+      "identifier": "efa-medani-inquisitive-crooked-staff",
       "page": 82,
       "srd": false,
       "text": {
@@ -10623,9 +11451,81 @@
               "outcome": "second-unsure"
             }
           }
+        },
+        "reading": {
+          "at": "2026-12-07T15:46:26.937Z",
+          "core": "0.301.0",
+          "rule": "c943e7dd96c1fdad85062f4695027f294d4dfad9ba6a65244af6c9eb1389454d",
+          "item": "5c40b9c6072574d452671a76ce401cba8cb89bd5041e27daa6db46723f871ef9",
+          "delta": [
+            "targets"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "crooked-staff",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T15:46:26.937Z",
+          "core": "0.301.0",
+          "rule": "c943e7dd96c1fdad85062f4695027f294d4dfad9ba6a65244af6c9eb1389454d",
+          "emits": "f40c1441cf8c6e71dd2ab574daad25b7a1c672bdb6c1263af165dba853c6f299",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "5c40b9c6072574d452671a76ce401cba8cb89bd5041e27daa6db46723f871ef9"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:11:06.252Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-medani-inquisitive-action-crooked-staff",
+          "client": "gm",
+          "rule": "c943e7dd96c1fdad85062f4695027f294d4dfad9ba6a65244af6c9eb1389454d"
         }
       },
-      "state": "triaged"
+      "sources": {
+        "EvhGH1ScD1fYVTrq": "efa-medani-inquisitive-crooked-staff"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The variant attack carrying the extra radiant dice is refused (forceable) against a target that is not already lying Prone.",
+        "entry": {
+          "targets": {
+            "requires": {
+              "any": [
+                {
+                  "not": {
+                    "activity.id": "s3vzbCzZmeEwxgJE"
+                  }
+                },
+                {
+                  "target.hasStatus": "prone"
+                }
+              ]
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r2-04",
+          "at": "2026-12-07T15:46:04.174Z",
+          "leavesNote": "Choosing the radiant variant instead of the plain attack against a target that already lies Prone is left to the GM."
+        },
+        "origin": "Medani Inquisitive"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:medani-inquisitive/action/inquisitive-eye",
@@ -10635,7 +11535,7 @@
       "edition": "2024",
       "owner": "Medani Inquisitive",
       "section": "action",
-      "identifier": "",
+      "identifier": "efa-medani-inquisitive-inquisitive-eye",
       "page": 82,
       "srd": false,
       "text": {
@@ -10696,11 +11596,87 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T15:46:26.942Z",
+          "core": "0.301.0",
+          "rule": "2418dde8783660ee6a89305ea41dd441f37575a193b01870b30bcd3dc87fca8d",
+          "item": "0852ed5549df05c7ffc8db65716218b992c7336415ee26a6841c2a3926e28def",
+          "delta": [
+            "endsWhen",
+            "knownToOrigin",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "inquisitive-eye",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T15:46:26.942Z",
+          "core": "0.301.0",
+          "rule": "2418dde8783660ee6a89305ea41dd441f37575a193b01870b30bcd3dc87fca8d",
+          "emits": "1f3fbce207a864675a15068a0360c9204dd75676cc3644acd10f1a8888a1ab59",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "0852ed5549df05c7ffc8db65716218b992c7336415ee26a6841c2a3926e28def"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:12:44.447Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-medani-inquisitive-action-inquisitive-eye",
+          "client": "gm",
+          "rule": "2418dde8783660ee6a89305ea41dd441f37575a193b01870b30bcd3dc87fca8d"
         }
       },
       "why": "Mark grants advantage vs marked target, blocks hiding and Invisible benefit, ends after a minute or on reuse; data has a status only.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "iBdt405I7XLGhuLy": "efa-medani-inquisitive-inquisitive-eye"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The inquisitive rolls its attacks with Advantage against a creature carrying its mark, that creature cannot hide from it nor use Invisible against it, and a new use ends the old mark.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "if": {
+                "target.hasEffectFrom": "efa-medani-inquisitive-inquisitive-eye"
+              },
+              "do": [
+                {
+                  "type": "advantage"
+                }
+              ]
+            }
+          ],
+          "knownToOrigin": true,
+          "endsWhen": {
+            "reused": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r2-04",
+          "at": "2026-12-07T15:46:06.047Z"
+        },
+        "origin": "Medani Inquisitive"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:medani-inquisitive/action/multiattack",
@@ -10758,7 +11734,7 @@
       "edition": "2024",
       "owner": "Medani Inquisitive",
       "section": "reaction",
-      "identifier": "",
+      "identifier": "efa-medani-inquisitive-spontaneous-barrier",
       "page": 82,
       "srd": false,
       "text": {
@@ -10816,11 +11792,101 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T15:46:26.945Z",
+          "core": "0.301.0",
+          "rule": "4cc8b6b1a645fd8892ad21d824897e7db3a30971e0f8fc16ab64188fcb429bfe",
+          "item": "38b3924893fcc1c6d55a502d4af536177bc78853bc6a9b5de1982c405298fc5d",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "spontaneous-barrier",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T15:46:26.945Z",
+          "core": "0.301.0",
+          "rule": "4cc8b6b1a645fd8892ad21d824897e7db3a30971e0f8fc16ab64188fcb429bfe",
+          "emits": "84ace71b56994edfb31bae4f3b77283c234a871bf42fdcfc80a62a4fb626458d",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "38b3924893fcc1c6d55a502d4af536177bc78853bc6a9b5de1982c405298fc5d"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:14:22.101Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-medani-inquisitive-reaction-spontaneous-barrier",
+          "client": "gm",
+          "rule": "4cc8b6b1a645fd8892ad21d824897e7db3a30971e0f8fc16ab64188fcb429bfe"
         }
       },
       "why": "Reaction adding 2 AC to self or ally against a triggering hit; data lacks the AC bonus effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "V96NNhQ5MqRt2mcX": "efa-medani-inquisitive-spontaneous-barrier"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "When the medani or a seen ally is hit, the reaction is offered; taken, it spends the use and the hit is judged again with 2 more AC.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "MD4aICoWG0wDP78Q"
+                },
+                {
+                  "type": "penalty",
+                  "formula": "2"
+                }
+              ]
+            },
+            {
+              "on": "allyIsHit",
+              "if": {
+                "target.isSelf": false,
+                "self.seesTarget": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "MD4aICoWG0wDP78Q",
+                  "target": "target"
+                },
+                {
+                  "type": "penalty",
+                  "formula": "2"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r2-05",
+          "at": "2026-12-07T15:46:07.920Z"
+        },
+        "origin": "Medani Inquisitive"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:medani-inquisitive/trait/spellcasting",
@@ -10928,7 +11994,7 @@
       "edition": "2024",
       "owner": "Orien Enforcer",
       "section": "action",
-      "identifier": "",
+      "identifier": "efa-orien-enforcer-lightning-cage",
       "page": 83,
       "srd": false,
       "text": {
@@ -10984,11 +12050,88 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T15:46:26.948Z",
+          "core": "0.301.0",
+          "rule": "46a4e8a9c013c6eca8809068c30deaa2bb3df33a77e50c33f2395cce69be9d19",
+          "item": "66e86e3428d0c7737d0db76b5acd758141aeeb7e6f525e390d92e5c09beca362",
+          "delta": [
+            "effectEnds",
+            "triggers"
+          ],
+          "same": [
+            "noReactions"
+          ],
+          "changes": [],
+          "triggers": "superset",
+          "original": "lightning-cage",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T15:46:26.948Z",
+          "core": "0.301.0",
+          "rule": "46a4e8a9c013c6eca8809068c30deaa2bb3df33a77e50c33f2395cce69be9d19",
+          "emits": "d1c967dd6f117e9028ce5b1bccc21fa0808831bc5c42eacfe76c4418695eb155",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "66e86e3428d0c7737d0db76b5acd758141aeeb7e6f525e390d92e5c09beca362"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:15:54.554Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-orien-enforcer-action-lightning-cage",
+          "client": "gm",
+          "rule": "46a4e8a9c013c6eca8809068c30deaa2bb3df33a77e50c33f2395cce69be9d19"
         }
       },
       "why": "Save for half damage plus no Reactions until the end of its next turn; data carries damage but no effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "b5zpTgAy7494LDeW": "efa-orien-enforcer-lightning-cage"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature that fails the save gets an engine mark barring its Reactions; the mark ends when the enforcer's following turn ends.",
+        "entry": {
+          "noReactions": true,
+          "effectEnds": {
+            "mark:efa-orien-enforcer-lightning-cage": "casterTurnEnd"
+          },
+          "triggers": [
+            {
+              "on": "failedSave",
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "efa-orien-enforcer-lightning-cage",
+                  "label": "Lecture.Mecanique.restrictions",
+                  "seconds": 12
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r2-05",
+          "at": "2026-12-07T15:46:09.769Z"
+        },
+        "origin": "Orien Enforcer"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:orien-enforcer/action/multiattack",
@@ -11163,7 +12306,7 @@
       "edition": "2024",
       "owner": "Sentinel Marshal",
       "section": "action",
-      "identifier": "",
+      "identifier": "efa-sentinel-marshal-longsword",
       "page": 83,
       "srd": false,
       "text": {
@@ -11232,11 +12375,91 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T15:46:26.951Z",
+          "core": "0.301.0",
+          "rule": "53289c22e57c738b4689e023eee7a6567ba1063e5efdb5d94f9e1567e4502ec3",
+          "item": "1df8bb7cd2687626895291143adcf3fa3cd444c525fadb2148d6c6ff7e79d86d",
+          "delta": [
+            "effectEnds",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "longsword",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T15:46:26.951Z",
+          "core": "0.301.0",
+          "rule": "53289c22e57c738b4689e023eee7a6567ba1063e5efdb5d94f9e1567e4502ec3",
+          "emits": "6b0aba673b765ee430bd84dcdab9f98863e45dd40edc5a577c11eee48c96ba47",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "1df8bb7cd2687626895291143adcf3fa3cd444c525fadb2148d6c6ff7e79d86d"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:17:58.532Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-sentinel-marshal-action-longsword",
+          "client": "gm",
+          "rule": "53289c22e57c738b4689e023eee7a6567ba1063e5efdb5d94f9e1567e4502ec3"
         }
       },
       "why": "Disadvantage on the next attack roll before a set time; effect has no keys, so the data lacks the actual modifier.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "WoHnqFrL9QuOcKAM": "efa-sentinel-marshal-longsword"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature the longsword hits rolls its own next attack with Disadvantage, which spends the effect; left unspent, the effect is removed as the marshal's turn begins.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "via": "effect",
+              "fromEffect": "IzI1zdIszog5y8Ct",
+              "if": {
+                "source.hasEffect": "efa-sentinel-marshal-longsword"
+              },
+              "do": [
+                {
+                  "type": "disadvantage"
+                },
+                {
+                  "type": "consume",
+                  "side": "source"
+                }
+              ]
+            }
+          ],
+          "effectEnds": {
+            "IzI1zdIszog5y8Ct": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r2-06",
+          "at": "2026-12-07T15:46:11.519Z"
+        },
+        "origin": "Sentinel Marshal"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:sentinel-marshal/action/multiattack",
@@ -12045,7 +13268,7 @@
       "edition": "2024",
       "owner": "Steel Defender",
       "section": "reaction",
-      "identifier": "",
+      "identifier": "efa-steel-defender-deflect-attack",
       "page": 19,
       "srd": false,
       "text": {
@@ -12065,7 +13288,8 @@
           "effects": [],
           "data": {
             "sha256": "fa5b7e1ba0b811f43fa870bab6094b27b9ef2c0a31cd875ec9f4e4f05e9ff44d"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "plutonium",
@@ -12108,11 +13332,91 @@
               "trigger-filter"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T15:46:26.958Z",
+          "core": "0.301.0",
+          "rule": "5bc7ae8a5ed5cfcc2af53bd812706f4861524baa7b709a2dd1c50ee4e42f9b07",
+          "item": "fa5b7e1ba0b811f43fa870bab6094b27b9ef2c0a31cd875ec9f4e4f05e9ff44d",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "deflect-attack",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T15:46:26.958Z",
+          "core": "0.301.0",
+          "rule": "5bc7ae8a5ed5cfcc2af53bd812706f4861524baa7b709a2dd1c50ee4e42f9b07",
+          "emits": "da0e45e651bc4cd9f662572317d9604d8ed3951665579f55eecaaf2a41d73df6",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "fa5b7e1ba0b811f43fa870bab6094b27b9ef2c0a31cd875ec9f4e4f05e9ff44d"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:20:49.293Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-steel-defender-reaction-deflect-attack",
+          "client": "gm",
+          "rule": "5bc7ae8a5ed5cfcc2af53bd812706f4861524baa7b709a2dd1c50ee4e42f9b07"
         }
       },
       "why": "Reaction imposing disadvantage on a nearby attacker vs another target; data has an empty reaction utility, no effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "efaSteelDefender.KBYgxiZh6rWCyrhh": "efa-steel-defender-deflect-attack"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "When a hostile creature beside the defender attacks someone else, the defender is offered its Reaction before the roll, and taking it gives that roll Disadvantage.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "enemyAttacks",
+              "if": {
+                "source.nearSelf": {
+                  "distance": 5,
+                  "units": "ft"
+                },
+                "target.isSelf": false,
+                "self.seesSource": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "11kJk1v3IUKw2UvM"
+                },
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r2-06",
+          "at": "2026-12-07T15:46:15.542Z",
+          "leavesNote": "Only attackers hostile to the defender open the window; an attack by a creature on the defender's own side is left to the GM."
+        },
+        "origin": "Steel Defender"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:steel-defender/trait/steel-bond",
@@ -12827,7 +14131,7 @@
       "edition": "2024",
       "owner": "Tharashk Hunter",
       "section": "bonus",
-      "identifier": "",
+      "identifier": "efa-tharashk-hunter-mark-of-tharashk",
       "page": 85,
       "srd": false,
       "text": {
@@ -12879,11 +14183,88 @@
               "use-limit"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T15:46:26.963Z",
+          "core": "0.301.0",
+          "rule": "e708c7fce697fd47fd0293b2f6576ea31d0f9f9b5eefbb4d65bba29f9c46a523",
+          "item": "7b76495af4eafb9ce2cf81ce2a14be3f155e0bd8cf103464c3c9d7e2b2d3c792",
+          "delta": [
+            "endsWhen",
+            "knownToOrigin",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "mark-of-tharashk",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T15:46:26.963Z",
+          "core": "0.301.0",
+          "rule": "e708c7fce697fd47fd0293b2f6576ea31d0f9f9b5eefbb4d65bba29f9c46a523",
+          "emits": "5d6326b2f29ccb3c9a60ad0524b840453f19ba2860bedb0aaf19ea69195916de",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "7b76495af4eafb9ce2cf81ce2a14be3f155e0bd8cf103464c3c9d7e2b2d3c792"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:22:03.823Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-tharashk-hunter-bonus-mark-of-tharashk",
+          "client": "gm",
+          "rule": "e708c7fce697fd47fd0293b2f6576ea31d0f9f9b5eefbb4d65bba29f9c46a523"
         }
       },
       "why": "Mark gives attacker advantage and negates target invisibility against it, ends on events; data has only a marked status.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "M2fIEIcFCTNU8JJr": "efa-tharashk-hunter-mark-of-tharashk"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Hunter rolls with Advantage against the creature it marked, Invisible does not shield that creature from it, and a new mark ends the old one.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "if": {
+                "target.hasEffectFrom": "efa-tharashk-hunter-mark-of-tharashk"
+              },
+              "do": [
+                {
+                  "type": "advantage"
+                }
+              ]
+            }
+          ],
+          "knownToOrigin": true,
+          "endsWhen": {
+            "reused": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r2-08",
+          "at": "2026-12-07T15:46:17.505Z",
+          "leavesNote": "Removing the mark when its bearer dies is left to the GM; knownToOrigin also stops the marked creature from hiding from the hunter (2024 hiding is Invisible)."
+        },
+        "origin": "Tharashk Hunter"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:tharashk-hunter/reaction/uncanny-dodge",
@@ -13311,7 +14692,7 @@
       "edition": "2024",
       "owner": "Vadalis Heir",
       "section": "action",
-      "identifier": "",
+      "identifier": "efa-vadalis-heir-lunar-wisp",
       "page": 85,
       "srd": false,
       "text": {
@@ -13388,11 +14769,94 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T15:47:01.915Z",
+          "core": "0.301.0",
+          "rule": "4738614ecf1e0a52d715f5b99fbfb15544dd0fae2b05596b72e8cd3ac677dbd0",
+          "item": "99124292f2260b07bac6753e35c91bc45c864b7d4f49a9022b70b01c9c710c27",
+          "delta": [
+            "effectEnds",
+            "light",
+            "revealsInvisible",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "lunar-wisp",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T15:47:01.915Z",
+          "core": "0.301.0",
+          "rule": "4738614ecf1e0a52d715f5b99fbfb15544dd0fae2b05596b72e8cd3ac677dbd0",
+          "emits": "e9edc5196895574a93b177251291264fdad718c16ed124a123ec8f903fc3f39b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "99124292f2260b07bac6753e35c91bc45c864b7d4f49a9022b70b01c9c710c27"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:26:23.047Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-vadalis-heir-action-lunar-wisp",
+          "client": "gm",
+          "rule": "4738614ecf1e0a52d715f5b99fbfb15544dd0fae2b05596b72e8cd3ac677dbd0"
         }
       },
       "why": "data lacks the rider: no light emission and no ban on benefiting from invisibility, no end at next turn; entry: missing end of effect",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "1UWcQihgGEWHVBuV": "efa-vadalis-heir-lunar-wisp"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature struck by the wisp carries an engine mark that makes it glow dimly for 10 ft and suspends any invisibility it has; the mark drops when the heir's following turn is over.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "hit",
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "efa-vadalis-heir-lunar-wisp",
+                  "label": "Marque.LunarWisp",
+                  "seconds": 12
+                }
+              ]
+            }
+          ],
+          "effectEnds": {
+            "mark:efa-vadalis-heir-lunar-wisp": "casterTurnEnd"
+          },
+          "light": {
+            "on": "effect",
+            "dim": 10,
+            "units": "ft"
+          },
+          "revealsInvisible": true
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r4-01",
+          "at": "2026-12-07T15:46:48.823Z",
+          "leavesNote": "The item's own Invisible effect is never placed (no activity links it). The attack's data still reads self range with a 10 ft template; range is the GM's call. The mark label has no translation."
+        },
+        "origin": "Vadalis Heir"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:vadalis-heir/action/multiattack",
@@ -13507,7 +14971,7 @@
       "edition": "2024",
       "owner": "Vadalis Heir",
       "section": "bonus",
-      "identifier": "",
+      "identifier": "efa-vadalis-heir-spur-beast",
       "page": 85,
       "srd": false,
       "text": {
@@ -13555,11 +15019,78 @@
               "follow-up-action"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T15:47:01.919Z",
+          "core": "0.301.0",
+          "rule": "4ce07bae2f3cd274a40f3b4c1c0a598a9bea0d35de082d68f7eff8ab73dbbd28",
+          "item": "940c603db3548a65580432be80e51e6c99b43ee478baab98f327a5a711db06ae",
+          "delta": [
+            "commandStrike",
+            "targets"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "spur-beast",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T15:47:01.919Z",
+          "core": "0.301.0",
+          "rule": "4ce07bae2f3cd274a40f3b4c1c0a598a9bea0d35de082d68f7eff8ab73dbbd28",
+          "emits": "05a8791bb89d8fc7b21c59ca09e82a7bc7e8f471d6b66e584442f6f1cdde9290",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "940c603db3548a65580432be80e51e6c99b43ee478baab98f327a5a711db06ae"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T16:27:46.604Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-vadalis-heir-bonus-spur-beast",
+          "client": "gm",
+          "rule": "4ce07bae2f3cd274a40f3b4c1c0a598a9bea0d35de082d68f7eff8ab73dbbd28"
         }
       },
       "why": "Lets a Beast ally spend its reaction to move and attack; data lacks it (empty utility, no effect).",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "auSo2QetyWkCGUCR": "efa-vadalis-heir-spur-beast"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Using the feature on a Beast records an order in its turn budget: its next weapon attack during this turn is paid with its Reaction rather than an action; a non-Beast target raises a type warning.",
+        "entry": {
+          "commandStrike": {
+            "activity": "qQU6m36m5S6FPTIn"
+          },
+          "targets": {
+            "types": [
+              "beast"
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r4-01",
+          "at": "2026-12-07T15:46:50.680Z",
+          "leavesNote": "The half-Speed move the spurred creature may make is not granted by the engine, and its ordered attack is not limited to melee; both stay with the GM, as does the sight check."
+        },
+        "origin": "Vadalis Heir"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:vadalis-heir/trait/pack-tactics",

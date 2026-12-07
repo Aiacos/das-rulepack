@@ -553,13 +553,6 @@
     "confidence": 0.9
   },
   {
-    "key": "efa:feat:aberrant-dragonmark",
-    "reason": "code",
-    "by": "drafter-w13-24",
-    "why": "a reactive die added only to Constitution saves and a hit-die outcome split by odd or even need facts no drafter key holds",
-    "confidence": 0.75
-  },
-  {
     "key": "efa:feat:greater-mark-of-detection",
     "reason": "person",
     "by": "drafter-w13-24",
@@ -623,32 +616,11 @@
     "confidence": 0.8
   },
   {
-    "key": "efa:feat:greater-mark-of-warding",
-    "reason": "person",
-    "by": "drafter-w13-24",
-    "why": "disadvantage imposed by reaction on an enemy attack against the bearer or a nearby ally has no drafter step or declaration",
-    "confidence": 0.8
-  },
-  {
     "key": "efa:feat:potent-dragonmark",
     "reason": "person",
     "by": "drafter-w13-24",
     "why": "an extra spell slot limited to the mark's spells and always-prepared spells are spellcasting data, no drafter key",
     "confidence": 0.85
-  },
-  {
-    "key": "efa:feature:artificer/11/spell-storing-item",
-    "reason": "code",
-    "by": "drafter-w13-27",
-    "why": "another holder casts the stored spell, with a per-holder turn limit and a use count tied to Intelligence: state no key tracks",
-    "confidence": 0.8
-  },
-  {
-    "key": "efa:feature:artificer/20/soul-of-artifice",
-    "reason": "code",
-    "by": "drafter-w13-27",
-    "why": "a drop to 0 HP spending replicated items for a set HP value needs a player prompt and a death trigger; the rest refresh is out of combat",
-    "confidence": 0.8
   },
   {
     "key": "efa:feature:artificer/6/magic-item-tinker",
@@ -658,32 +630,11 @@
     "confidence": 0.85
   },
   {
-    "key": "efa:feature:artificer/7/flash-of-genius",
-    "reason": "engine",
-    "by": "drafter-w13-27",
-    "why": "a reaction adding Intelligence to any creature's failed check or save in range: no reaction declaration reacts to a failed roll",
-    "confidence": 0.75
-  },
-  {
-    "key": "efa:feature:artificer/alchemist/15/chemical-mastery",
-    "reason": "person",
-    "by": "drafter-w13-27",
-    "why": "resistances and poison immunity already come from the advancement; the once-a-turn force burst hinges on the damage type a spell deals, which no fact says",
-    "confidence": 0.75
-  },
-  {
     "key": "efa:feature:artificer/alchemist/3/experimental-elixir",
     "reason": "person",
     "by": "drafter-w13-27",
     "why": "random elixirs from a table, made at rest and drunk later, have no effects in the data and no key",
     "confidence": 0.85
-  },
-  {
-    "key": "efa:feature:artificer/alchemist/5/alchemical-savant",
-    "reason": "person",
-    "by": "drafter-w13-27",
-    "why": "a bonus to one healing or acid, fire or poison roll only when the supplies are the focus: no fact for the focus, no key for one roll",
-    "confidence": 0.8
   },
   {
     "key": "efa:feature:artificer/armorer/15/perfected-armor",
@@ -714,13 +665,6 @@
     "confidence": 0.85
   },
   {
-    "key": "efa:feature:artificer/artillerist/5/arcane-firearm",
-    "reason": "person",
-    "by": "drafter-w13-27",
-    "why": "a d8 added to one damage roll of spells cast through one focus: no fact for the focus, no key for one roll",
-    "confidence": 0.8
-  },
-  {
     "key": "efa:feature:artificer/artillerist/9/explosive-cannon",
     "reason": "person",
     "by": "drafter-w13-27",
@@ -742,25 +686,11 @@
     "confidence": 0.8
   },
   {
-    "key": "efa:feature:artificer/cartographer/3/adventurers-atlas",
-    "reason": "person",
-    "by": "drafter-w13-27",
-    "why": "targeting another map holder without sight or cover has no key; the initiative die is already the item's effect",
-    "confidence": 0.85
-  },
-  {
     "key": "efa:item:mind-sharpener",
     "reason": "person",
     "by": "drafter-w13-26",
     "why": "turning a failed concentration save into a success by reaction: no fact limits it to concentration saves; official match ambiguous",
     "confidence": 0.75
-  },
-  {
-    "key": "efa:item:repulsion-shield",
-    "reason": "person",
-    "by": "drafter-w13-26",
-    "why": "reactive shove of the attacker: no reaction declaration pushes, a plain step spends neither reaction nor charge; the AC bonus has no effect to fix",
-    "confidence": 0.8
   },
   {
     "key": "efa:item:spell-refueling-ring",
@@ -782,13 +712,6 @@
     "by": "drafter-w13-28",
     "why": "moving through bigger creatures' spaces is a movement allowance: no drafter key",
     "confidence": 0.9
-  },
-  {
-    "key": "efa:monster:cannith-artificer/action/battering-mace",
-    "reason": "person",
-    "by": "drafter-w13-28",
-    "why": "item effect knocks prone on every hit; limiting it by size needs unlinking the effect, not allowed here",
-    "confidence": 0.75
   },
   {
     "key": "efa:monster:daask-bruiser/reaction/smackback",
@@ -861,60 +784,11 @@
     "confidence": 0.85
   },
   {
-    "key": "efa:monster:kundarak-warden/action/arcane-whip",
-    "reason": "person",
-    "by": "drafter-w13-28",
-    "why": "item effect knocks prone on every hit regardless of size, and the bonus against prone targets is a separate activity",
-    "confidence": 0.75
-  },
-  {
-    "key": "efa:monster:lyrandar-scion/action/thunderbolt",
-    "reason": "person",
-    "by": "drafter-w13-28",
-    "why": "the deafening effect is linked to every hit; a critical-only rider needs a fact not offered",
-    "confidence": 0.8
-  },
-  {
-    "key": "efa:monster:medani-inquisitive/action/crooked-staff",
-    "reason": "person",
-    "by": "drafter-w13-28",
-    "why": "item effect knocks prone on every hit regardless of size, and the bonus against prone targets is a separate activity",
-    "confidence": 0.75
-  },
-  {
-    "key": "efa:monster:medani-inquisitive/action/inquisitive-eye",
-    "reason": "person",
-    "by": "drafter-w13-28",
-    "why": "the mark's advantage for the user and its anti-hiding parts have no key",
-    "confidence": 0.85
-  },
-  {
-    "key": "efa:monster:orien-enforcer/action/lightning-cage",
-    "reason": "person",
-    "by": "drafter-w13-29",
-    "why": "the engine reads the reaction ban; its end needs an effect the item does not have",
-    "confidence": 0.75
-  },
-  {
-    "key": "efa:monster:sentinel-marshal/action/longsword",
-    "reason": "person",
-    "by": "drafter-w13-29",
-    "why": "the rider is disadvantage on the target's next attack; no drafter key says it and the effect holds no change",
-    "confidence": 0.8
-  },
-  {
     "key": "efa:monster:sivis-scribe/trait/words-of-reason",
     "reason": "person",
     "by": "drafter-w13-29",
     "why": "an ally aura of save advantage against two conditions needs an effect the item lacks; no key carries it",
     "confidence": 0.8
-  },
-  {
-    "key": "efa:monster:steel-defender/reaction/deflect-attack",
-    "reason": "engine",
-    "by": "drafter-w13-29",
-    "why": "a reaction that gives disadvantage to an attack on someone else has no reaction declaration",
-    "confidence": 0.85
   },
   {
     "key": "efa:monster:steel-defender/trait/steel-bond",
@@ -938,31 +812,10 @@
     "confidence": 0.85
   },
   {
-    "key": "efa:monster:tharashk-hunter/bonus/mark-of-tharashk",
-    "reason": "person",
-    "by": "drafter-w13-29",
-    "why": "advantage against the marked creature and its lost invisibility need a mark fact drafters cannot write",
-    "confidence": 0.8
-  },
-  {
     "key": "efa:monster:umbragen-shadow-walker/trait/fey-ancestry",
     "reason": "person",
     "by": "drafter-w13-29",
     "why": "immunity to sleep caused by magic: no status word for it, unconscious would be too broad",
-    "confidence": 0.85
-  },
-  {
-    "key": "efa:monster:vadalis-heir/action/lunar-wisp",
-    "reason": "person",
-    "by": "drafter-w13-29",
-    "why": "the only effect sets invisible, against the text, and is not linked to the attack; no data fix on a monster feature",
-    "confidence": 0.8
-  },
-  {
-    "key": "efa:monster:vadalis-heir/bonus/spur-beast",
-    "reason": "person",
-    "by": "drafter-w13-29",
-    "why": "a beast ally spends its reaction to move and attack: no drafter key",
     "confidence": 0.85
   },
   {

@@ -28,6 +28,11 @@
   Invitation (haunting revenant), Hook (hook horror), Living Shadow (juvenile shadow dragon) and Fling (kraken).
 - 2025 Monster Manual, five more engineered rules for monster features, each played: Injecting Claw (red slaad), Vow of
   Revenge (revenant), Fiendish Blood (sahuagin baron), Bite (vampire) and Absorb Body (violet fungus necrohulk).
+- Eberron: Forge of the Artificer, twenty-two engineered rules against the official items (feats, artificer features,
+  magic items and monster features), each played on the test world: Aberrant Dragonmark, Greater Mark of Warding,
+  Spell-Storing Item, Soul of Artifice, Flash of Genius, Chemical Mastery, Alchemical Savant, Arcane Firearm,
+  Adventurer's Atlas, Repulsion Shield, Battering Mace, Arcane Whip, Thunderbolt, Crooked Staff, Inquisitive Eye,
+  Spontaneous Barrier, Lightning Cage, Longsword, Deflect Attack, Mark of Tharashk, Lunar Wisp and Spur Beast.
 - Ravenloft: The Horrors Within, twelve engineered rules for monster features against the official items, each played on
   the test world: Hand of Fate, Smother, Warp, Overhanging Branches, Headless Wail, Bolster Allies, Curse of the All-Seeing
   Eye, Metabolic Control, Trapped Ground, Illusory Disguise, Silver Sword Cane and Suction Burst.

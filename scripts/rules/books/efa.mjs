@@ -5,6 +5,81 @@ export const BOOK = "EFA";
 
 export const RULES = book(BOOK, [
   {
+    "identifier": "aberrant-dragonmark",
+    "name": "Aberrant Dragonmark",
+    "page": 39,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "After a failed Constitution save the bearer is offered the feat's reaction die, added to the total; the feat's one long-rest use pays for it.",
+    "entry": {
+      "rollBonus": {
+        "activity": "YX4AZokwMKxkmXs6",
+        "on": [
+          "save"
+        ],
+        "abilities": [
+          "con"
+        ]
+      },
+      "dataFixes": [
+        {
+          "path": "system.activities.YX4AZokwMKxkmXs6.consumption.targets",
+          "from": [],
+          "value": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "path": "system.activities.aK8PGlVRd7LqK0gE.consumption.targets",
+          "from": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            },
+            {
+              "type": "hitDice",
+              "target": "largest",
+              "value": "1"
+            }
+          ],
+          "value": [
+            {
+              "type": "hitDice",
+              "target": "largest",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "path": "system.activities.sgkP7k9KXARWFCRd.consumption.targets",
+          "from": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            },
+            {
+              "type": "hitDice",
+              "target": "smallest",
+              "value": "1"
+            }
+          ],
+          "value": [
+            {
+              "type": "hitDice",
+              "target": "smallest",
+              "value": "1"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "greater-aberrant-mark",
     "name": "Greater Aberrant Mark",
     "page": 43,
@@ -38,6 +113,218 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "greater-warding",
+    "name": "Greater Mark of Warding",
+    "page": 45,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Before a hostile attack roll aimed at the bearer, or at a creature the bearer sees within 30 ft, the bearer may spend a use and its Reaction for Disadvantage on it.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "enemyAttacks",
+          "if": {
+            "any": [
+              {
+                "target.isSelf": true
+              },
+              {
+                "target.nearSelf": {
+                  "distance": 30,
+                  "units": "ft"
+                },
+                "self.seesTarget": true
+              }
+            ]
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "OCRu1ygKpnRDNk2P"
+            },
+            {
+              "type": "disadvantage"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "spell-storing-item",
+    "name": "Spell-Storing Item",
+    "page": 11,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Artificer 11",
+    "adds": "The stored-spell cast activity gets a use count of two per point of the artificer's Intelligence modifier instead of a flat ten.",
+    "entry": {
+      "dataFixes": [
+        {
+          "path": "system.activities.366lWSoyJhOQVMR1.uses.max",
+          "from": "10",
+          "value": "2 * @abilities.int.mod"
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "soul-of-artifice",
+    "name": "Soul of Artifice",
+    "page": 11,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Artificer 20",
+    "adds": "Dropping to 0 Hit Points without dying, the artificer is asked whether to use Cheat Death; yes plays its heal and the artificer stands at 20 Hit Points.",
+    "entry": {
+      "atZero": {
+        "activity": "k3npdfdvnyNijhx8"
+      }
+    }
+  },
+
+  {
+    "identifier": "flash-of-genius",
+    "name": "Flash of Genius",
+    "page": 10,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Artificer 7",
+    "adds": "Offers the artificer, after a failed save or check by itself or a creature within 30 ft, the feature's Reaction adding its roll to the total.",
+    "entry": {
+      "rollBonus": {
+        "activity": "bNm07lCl2t08mOyh",
+        "on": [
+          "save",
+          "check"
+        ],
+        "others": {
+          "range": 30,
+          "units": "ft"
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "chemical-mastery",
+    "name": "Chemical Mastery",
+    "page": 14,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Alchemist 15",
+    "adds": "Acid and Poison Resistance and Poisoned immunity on the actor; on its own turn, once, 2d8 Force added to an Artificer spell's acid, fire or poison damage roll without an area.",
+    "entry": {
+      "grantsResistances": [
+        "acid",
+        "poison"
+      ],
+      "grantsConditionImmunities": [
+        "poisoned"
+      ],
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "oncePerTurn": true,
+          "if": {
+            "activity.classSpell": "artificer",
+            "activity.dealsType": [
+              "acid",
+              "fire",
+              "poison"
+            ],
+            "source.onOwnTurn": true,
+            "activity.areaShape": null
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "2d8",
+              "damageType": "force"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "alchemical-savant",
+    "name": "Alchemical Savant",
+    "page": 14,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Alchemist 5",
+    "adds": "Adds the Intelligence modifier (at least 1) as an extra part to the first acid, fire or poison damage roll of each spell the artificer casts.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "oncePerCast": true,
+          "if": {
+            "activity.isSpell": true,
+            "activity.dealsType": "acid",
+            "not": {
+              "activity.enchantedBy": "alchemical-savant"
+            }
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "max(1, @abilities.int.mod)",
+              "damageType": "acid"
+            }
+          ]
+        },
+        {
+          "on": "preDamageRoll",
+          "oncePerCast": true,
+          "if": {
+            "activity.isSpell": true,
+            "activity.dealsType": "fire",
+            "not": {
+              "activity.enchantedBy": "alchemical-savant"
+            }
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "max(1, @abilities.int.mod)",
+              "damageType": "fire"
+            }
+          ]
+        },
+        {
+          "on": "preDamageRoll",
+          "oncePerCast": true,
+          "if": {
+            "activity.isSpell": true,
+            "activity.dealsType": "poison",
+            "not": {
+              "activity.enchantedBy": "alchemical-savant"
+            }
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "max(1, @abilities.int.mod)",
+              "damageType": "poison"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "eldritch-cannon",
     "name": "Eldritch Cannon",
     "page": 16,
@@ -55,6 +342,36 @@ export const RULES = book(BOOK, [
           "units": "hour"
         }
       }
+    }
+  },
+
+  {
+    "identifier": "arcane-firearm",
+    "name": "Arcane Firearm",
+    "page": 17,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Artillerist 5",
+    "adds": "A d8 of the spell's own damage type joins one damage roll of each Artificer spell its bearer casts, once per cast.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "oncePerCast": true,
+          "if": {
+            "activity.isSpell": true,
+            "activity.classSpell": "artificer"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "1d8",
+              "damageType": "weapon"
+            }
+          ]
+        }
+      ]
     }
   },
 
@@ -89,6 +406,22 @@ export const RULES = book(BOOK, [
       "hitRider": {
         "damage": "0hcKJHtmBWEpsMcJ",
         "oncePerTurn": true
+      }
+    }
+  },
+
+  {
+    "identifier": "adventurers-atlas",
+    "name": "Adventurer's Atlas",
+    "page": 20,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Cartographer 3",
+    "adds": "Making a new set of maps removes every map the previous use handed out, on all creatures of the scene.",
+    "entry": {
+      "endsWhen": {
+        "reused": true
       }
     }
   },
@@ -149,6 +482,65 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "repulsion-shield",
+    "name": "Repulsion Shield",
+    "page": 112,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "When a melee attack from an adjacent creature hits the bearer of the held shield, its Repulse reaction is offered and spends a charge.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "if": {
+            "activity.isMelee": true,
+            "target.within": {
+              "distance": 5,
+              "units": "ft"
+            }
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "3gSdu9dIv7WqWQI4",
+              "target": "source"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "efa-cannith-artificer-battering-mace",
+    "name": "Battering Mace",
+    "page": 80,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Cannith Artificer",
+    "adds": "The mace's Prone effect lands only on a creature of Large size or below; Huge and Gargantuan ones just take the damage.",
+    "entry": {
+      "effectsIf": {
+        "target.sizeAtMost": "lg"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "efa-emerald-claw-commander-flail",
     "name": "Flail",
     "page": 90,
@@ -185,6 +577,326 @@ export const RULES = book(BOOK, [
     "partial": {
       "no-key": 1,
       "trigger-filter": 1
+    }
+  },
+
+  {
+    "identifier": "efa-kundarak-warden-arcane-whip",
+    "name": "Arcane Whip",
+    "page": 81,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Kundarak Warden",
+    "adds": "A whip hit knocks its target Prone only when that target is Medium or smaller; a Large or bigger one keeps standing.",
+    "entry": {
+      "effectsIf": {
+        "target.sizeAtMost": "med"
+      }
+    }
+  },
+
+  {
+    "identifier": "efa-lyrandar-scion-thunderbolt",
+    "name": "Thunderbolt",
+    "page": 82,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Lyrandar Scion",
+    "adds": "The Deafened effect of the attack lands only when the hit is a critical one; an ordinary hit deals its damage alone.",
+    "entry": {
+      "effectsIf": {
+        "hit.critical": true
+      }
+    }
+  },
+
+  {
+    "identifier": "efa-medani-inquisitive-crooked-staff",
+    "name": "Crooked Staff",
+    "page": 82,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Medani Inquisitive",
+    "adds": "The variant attack carrying the extra radiant dice is refused (forceable) against a target that is not already lying Prone.",
+    "entry": {
+      "targets": {
+        "requires": {
+          "any": [
+            {
+              "not": {
+                "activity.id": "s3vzbCzZmeEwxgJE"
+              }
+            },
+            {
+              "target.hasStatus": "prone"
+            }
+          ]
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "efa-medani-inquisitive-inquisitive-eye",
+    "name": "Inquisitive Eye",
+    "page": 82,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Medani Inquisitive",
+    "adds": "The inquisitive rolls its attacks with Advantage against a creature carrying its mark, that creature cannot hide from it nor use Invisible against it, and a new use ends the old mark.",
+    "entry": {
+      "endsWhen": {
+        "reused": true
+      },
+      "knownToOrigin": true,
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "if": {
+            "target.hasEffectFrom": "efa-medani-inquisitive-inquisitive-eye"
+          },
+          "do": [
+            {
+              "type": "advantage"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "efa-medani-inquisitive-spontaneous-barrier",
+    "name": "Spontaneous Barrier",
+    "page": 82,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Medani Inquisitive",
+    "adds": "When the medani or a seen ally is hit, the reaction is offered; taken, it spends the use and the hit is judged again with 2 more AC.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "do": [
+            {
+              "type": "use",
+              "activity": "MD4aICoWG0wDP78Q"
+            },
+            {
+              "type": "penalty",
+              "formula": "2"
+            }
+          ]
+        },
+        {
+          "on": "allyIsHit",
+          "if": {
+            "target.isSelf": false,
+            "self.seesTarget": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "MD4aICoWG0wDP78Q",
+              "target": "target"
+            },
+            {
+              "type": "penalty",
+              "formula": "2"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "efa-orien-enforcer-lightning-cage",
+    "name": "Lightning Cage",
+    "page": 83,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Orien Enforcer",
+    "adds": "A creature that fails the save gets an engine mark barring its Reactions; the mark ends when the enforcer's following turn ends.",
+    "entry": {
+      "effectEnds": {
+        "mark:efa-orien-enforcer-lightning-cage": "casterTurnEnd"
+      },
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "mark",
+              "mark": "efa-orien-enforcer-lightning-cage",
+              "label": "Lecture.Mecanique.restrictions",
+              "seconds": 12
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "efa-sentinel-marshal-longsword",
+    "name": "Longsword",
+    "page": 83,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Sentinel Marshal",
+    "adds": "A creature the longsword hits rolls its own next attack with Disadvantage, which spends the effect; left unspent, the effect is removed as the marshal's turn begins.",
+    "entry": {
+      "effectEnds": {
+        "IzI1zdIszog5y8Ct": "casterTurnStart"
+      },
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "fromEffect": "IzI1zdIszog5y8Ct",
+          "if": {
+            "source.hasEffect": "efa-sentinel-marshal-longsword"
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            },
+            {
+              "type": "consume",
+              "side": "source"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "efa-steel-defender-deflect-attack",
+    "name": "Deflect Attack",
+    "page": 19,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Steel Defender",
+    "adds": "When a hostile creature beside the defender attacks someone else, the defender is offered its Reaction before the roll, and taking it gives that roll Disadvantage.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "enemyAttacks",
+          "if": {
+            "source.nearSelf": {
+              "distance": 5,
+              "units": "ft"
+            },
+            "target.isSelf": false,
+            "self.seesSource": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "11kJk1v3IUKw2UvM"
+            },
+            {
+              "type": "disadvantage"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "efa-tharashk-hunter-mark-of-tharashk",
+    "name": "Mark of Tharashk",
+    "page": 85,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Tharashk Hunter",
+    "adds": "Hunter rolls with Advantage against the creature it marked, Invisible does not shield that creature from it, and a new mark ends the old one.",
+    "entry": {
+      "endsWhen": {
+        "reused": true
+      },
+      "knownToOrigin": true,
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "if": {
+            "target.hasEffectFrom": "efa-tharashk-hunter-mark-of-tharashk"
+          },
+          "do": [
+            {
+              "type": "advantage"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "efa-vadalis-heir-lunar-wisp",
+    "name": "Lunar Wisp",
+    "page": 85,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Vadalis Heir",
+    "adds": "A creature struck by the wisp carries an engine mark that makes it glow dimly for 10 ft and suspends any invisibility it has; the mark drops when the heir's following turn is over.",
+    "entry": {
+      "effectEnds": {
+        "mark:efa-vadalis-heir-lunar-wisp": "casterTurnEnd"
+      },
+      "light": {
+        "on": "effect",
+        "dim": 10,
+        "units": "ft"
+      },
+      "revealsInvisible": true,
+      "triggers": [
+        {
+          "on": "hit",
+          "do": [
+            {
+              "type": "mark",
+              "mark": "efa-vadalis-heir-lunar-wisp",
+              "label": "Marque.LunarWisp",
+              "seconds": 12
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "efa-vadalis-heir-spur-beast",
+    "name": "Spur Beast",
+    "page": 85,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Vadalis Heir",
+    "adds": "Using the feature on a Beast records an order in its turn budget: its next weapon attack during this turn is paid with its Reaction rather than an action; a non-Beast target raises a type warning.",
+    "entry": {
+      "commandStrike": {
+        "activity": "qQU6m36m5S6FPTIn"
+      },
+      "targets": {
+        "types": [
+          "beast"
+        ]
+      }
     }
   },
 
