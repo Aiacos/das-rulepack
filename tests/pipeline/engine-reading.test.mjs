@@ -526,6 +526,13 @@ describe("a rule that names an item another rule of the same owner has renamed",
       triggers: [{ if: { "self.hasEffect": ["c", "d"] } }], "target.hasStatus": "prone" })].sort()).toEqual(["a", "b", "c", "d"]);
   });
 
+  it("reads the attacker-specific forms too (the effect a creature carries from its target)", () => {
+    expect([...namedItems({ triggers: [{ if: { "source.hasEffectFromTarget": "e" } },
+      { if: { any: [{ "source.hasEffectFromTargetOrSummon": { item: "f" } }] } }] })].sort()).toEqual(["e", "f"]);
+    const own = naming({ triggers: [{ on: "preAttackRoll", if: { "source.hasEffectFromTarget": "strike" } }] });
+    expect(renamedItemClashes([own]).map(([r]) => r.key)).toEqual([own.key]);
+  });
+
   it("refuses the plain identifier of a sibling's item, and of the rule's own item", () => {
     const sibling = naming({ effectsIf: { not: { "target.hasEffectFrom": "curse" } } });
     const [[record, message]] = renamedItemClashes([feature("curse"), sibling]);

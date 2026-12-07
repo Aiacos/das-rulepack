@@ -8668,7 +8668,7 @@
       "edition": "2024",
       "owner": "Dreaming Dark Infiltrator",
       "section": "bonus",
-      "identifier": "mind-curse",
+      "identifier": "efa-dreaming-dark-infiltrator-mind-curse",
       "page": 59,
       "srd": false,
       "text": {
@@ -8732,11 +8732,84 @@
               "target-state"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T23:35:09.503Z",
+          "core": "0.301.0",
+          "rule": "1f72fd06c957649c9db32ba904e5f1c8d0e352fa8c44e22d92728678f6dc3e10",
+          "item": "a68d0054fbece3c408c7dc8ec2f64ac792355ad07a38fbde62251546d439d027",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "mind-curse",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T23:35:09.503Z",
+          "core": "0.301.0",
+          "rule": "1f72fd06c957649c9db32ba904e5f1c8d0e352fa8c44e22d92728678f6dc3e10",
+          "emits": "245e6669985e9639ff63c7eaf0d12ffb9074e1a95d72ea6ddfc9b322b552f73e",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "a68d0054fbece3c408c7dc8ec2f64ac792355ad07a38fbde62251546d439d027"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T23:40:42.803Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-dreaming-dark-infiltrator-bonus-mind-curse",
+          "client": "gm",
+          "rule": "1f72fd06c957649c9db32ba904e5f1c8d0e352fa8c44e22d92728678f6dc3e10"
         }
       },
       "why": "Bonus-action curse with disadvantage against the caster, repeat save on rest, only on a creature hit this turn; data holds a status only.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "Y4Nr1fWPuaomtwSw": "efa-dreaming-dark-infiltrator-mind-curse"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature carrying the item's Cursed effect rolls its attacks against the infiltrator that placed it with Disadvantage.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "via": "effect",
+              "fromEffect": "10BIFpH7mRVbppNi",
+              "if": {
+                "source.hasEffectFromTarget": "efa-dreaming-dark-infiltrator-mind-curse"
+              },
+              "do": [
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r2-02",
+          "at": "2026-12-07T23:35:00.185Z",
+          "leavesNote": "The GM picks only a creature the Mind Blade hit this turn, tracks the infiltrator's plane-wide knowledge of its location, and runs the repeat save after each Short or Long Rest."
+        },
+        "origin": "Dreaming Dark Infiltrator"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:dreaming-dark-infiltrator/trait/spellcasting",
@@ -15478,6 +15551,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T19:35:39.643Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-vulkoori-venom-priest-bonus-intensify-poison",
+          "client": "gm",
+          "rule": "0986a630a8f9d1f2bedd3de2ab75992f4473507d816e95b33b3cdf9d103dc727"
+        },
         "reading": {
           "at": "2026-12-07T18:35:59.039Z",
           "core": "0.301.0",
@@ -15509,14 +15590,6 @@
           "items": {
             "official": "1881f1fc9cfdac939ffe5602b9308fc37a46ade00693a1a9851bd873580e0722"
           }
-        },
-        "played": {
-          "at": "2026-12-07T19:35:39.643Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-vulkoori-venom-priest-bonus-intensify-poison",
-          "client": "gm",
-          "rule": "0986a630a8f9d1f2bedd3de2ab75992f4473507d816e95b33b3cdf9d103dc727"
         }
       },
       "why": "Damages only creatures already poisoned inside the aura; data has an area damage activity with no poisoned filter.",

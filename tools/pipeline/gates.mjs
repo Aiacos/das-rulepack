@@ -633,7 +633,7 @@ export function rebindingClashes(records, coreIdentifiers = new Set()) {
 }
 
 // The condition facts that name an item by its identifier: the effect on a creature that comes from that item.
-const NAMES_AN_ITEM = /^(?:target|source|self)\.hasEffect(?:From)?$/;
+const NAMES_AN_ITEM = /^(?:target|source|self)\.hasEffect(?:From(?:Target(?:OrSummon)?)?)?$/;
 /** The item identifiers the conditions of an entry name (`"target.hasEffect": "x"`, or `{ item: "x" }`), at any depth. */
 export function namedItems(node, out = new Set()) {
   if (Array.isArray(node)) for (const child of node) namedItems(child, out);

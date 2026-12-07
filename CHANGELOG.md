@@ -11,6 +11,9 @@
 - 2024 Player's Handbook, four more engineered rules, each played on the test world: Spell Thief, Tides of Chaos
   (Advantage taken before the bearer's own attack; the use back after a spell cast with a slot), Bend Luck and Expert
   Divination.
+- Forge of the Artificer, Mind Curse (Dreaming Dark infiltrator) played, four checks: the cursed creature attacks the
+  infiltrator with Disadvantage, nobody else. Its rule named the feature by its plain identifier, which a ruled monster feature
+  no longer answers to; the gate that catches this now also reads the attacker-specific conditions.
 - Xanathar's Guide, Second Chance played, three checks (the attacker rerolls, one use spent), and Warding Maneuver played,
   four checks (a d8 on the AC against that blow, half damage when it still lands). Both scenarios now wait for the blow to be
   resolved before reading it.

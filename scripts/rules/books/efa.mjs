@@ -541,6 +541,34 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "efa-dreaming-dark-infiltrator-mind-curse",
+    "name": "Mind Curse",
+    "page": 59,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Dreaming Dark Infiltrator",
+    "adds": "A creature carrying the item's Cursed effect rolls its attacks against the infiltrator that placed it with Disadvantage.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "fromEffect": "10BIFpH7mRVbppNi",
+          "if": {
+            "source.hasEffectFromTarget": "efa-dreaming-dark-infiltrator-mind-curse"
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "efa-emerald-claw-commander-flail",
     "name": "Flail",
     "page": 90,

@@ -77,6 +77,7 @@ export const SOURCES = Object.freeze({
   "WcutGghv3XelsrRx": "fraif-karas-chembryl-withdraw",
   "WoHnqFrL9QuOcKAM": "efa-sentinel-marshal-longsword",
   "X2TcdltZnddvrAvV": "rhw-ez-davenir-bolster-allies",
+  "Y4Nr1fWPuaomtwSw": "efa-dreaming-dark-infiltrator-mind-curse",
   "auSo2QetyWkCGUCR": "efa-vadalis-heir-spur-beast",
   "b5zpTgAy7494LDeW": "efa-orien-enforcer-lightning-cage",
   "c90Cl09SbCpES3bd": "rhw-viktra-mordenheim-syringe",
