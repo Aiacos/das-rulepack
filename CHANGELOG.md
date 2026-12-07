@@ -11,6 +11,9 @@
 - 2024 Player's Handbook, four more engineered rules, each played on the test world: Spell Thief, Tides of Chaos
   (Advantage taken before the bearer's own attack; the use back after a spell cast with a slot), Bend Luck and Expert
   Divination.
+- Eight more engineered rules that had been set aside, each now played on the test world after their scenarios were repaired
+  the same way: Monster Manual: Decay, Elemental Claw, Rampage, Drop (piercer), Veil of Shadow; Xanathar: Hexblade's Curse;
+  Ravenloft: Syringe; Forge of the Artificer: Intensify Poison. Scenario library: `use` takes `rollDamage`.
 - Heroes of Faerûn, seven more engineered rules, each played on the test world: Boon of Bloodshed, Boon of Fortune's Favor,
   Boon of the Soul Drinker, Purple Dragon Commandant, Elemental Rebuke, Fortifying Soul and Spellfire Flare. They had been
   written earlier and set aside because their scenarios did not hold; the rules were right, the scenarios were not (hit points

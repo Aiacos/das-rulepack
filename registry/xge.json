@@ -14114,10 +14114,94 @@
           "confidence": 0.8,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-07T18:32:56.375Z",
+          "core": "0.301.0",
+          "rule": "238c5658209e0db4c43faac1d2603e47fe6c119103b3489bec6dbecad8290365",
+          "emits": "66c246c9b369c5cc71ff4e6d3f4004cd45fc019bf08bb4f42a7abe87a4e74152",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "7bb387efb668022e53e6d588311851f5db503ff33e216785c3a015119c47645c"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T19:35:40.198Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-feature-warlock-hexblade-1-hexblades-curse",
+          "client": "gm",
+          "rule": "238c5658209e0db4c43faac1d2603e47fe6c119103b3489bec6dbecad8290365"
         }
       },
       "why": "no item data; Bonus action curse with damage bonus, wider crit range, heal on death, ends on events, once per rest.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Proficiency bonus added to damage rolls against the creature this warlock cursed; the item's heal offered free when that creature drops to 0; the curse ends if the warlock is Incapacitated.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preDamageRoll",
+              "if": {
+                "activity.type": [
+                  "attack",
+                  "save",
+                  "damage"
+                ],
+                "target.hasEffectFrom": "hexblades-curse"
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "@prof",
+                  "damageType": "weapon"
+                }
+              ]
+            },
+            {
+              "on": "seesDrop",
+              "free": true,
+              "if": {
+                "source.hasEffectFromTarget": "hexblades-curse"
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "addCursTargDies1",
+                  "target": "self",
+                  "free": true
+                }
+              ]
+            }
+          ],
+          "endsWhen": {
+            "incapacitated": "caster"
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xge-r4-07",
+          "at": "2026-12-07T18:32:43.682Z",
+          "leavesNote": "The wider critical range (19-20) against the cursed creature, and ending the curse when that creature dies, stay with the table; the heal is also offered if the cursed creature only falls unconscious."
+        },
+        "origin": "Hexblade 1"
+      },
+      "state": "played"
     },
     {
       "key": "xge:feature:warlock/hexblade/1/the-hexblade",
@@ -14969,6 +15053,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-07T15:07:16.504Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-feature-wizard-war-6-power-surge",
+          "client": "gm",
+          "rule": "079453c35c62e8118ace7c041c58400c6953b97c5fd1ee88dc0562b7ad3fa768"
+        },
         "gates": {
           "at": "2026-12-07T15:02:11.102Z",
           "core": "0.301.0",
@@ -14985,14 +15077,6 @@
           "items": {
             "ddb-importer": "3466bd42e8de21c7b8c9199b0198d4e4cae612b94151f187d0ecd65c13449c4b"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:07:16.504Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xge/xge-feature-wizard-war-6-power-surge",
-          "client": "gm",
-          "rule": "079453c35c62e8118ace7c041c58400c6953b97c5fd1ee88dc0562b7ad3fa768"
         }
       },
       "why": "no item data; Stored surge counter with gain triggers and spending for extra force damage once per turn.",
@@ -22434,6 +22518,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-07T15:08:35.545Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-life-transference",
+          "client": "gm",
+          "rule": "b65ec24d6465faad2e7f1b970b9c69eb23675631400142365b03326d5865c9f1"
+        },
         "gates": {
           "at": "2026-12-07T15:02:11.120Z",
           "core": "0.301.0",
@@ -22450,14 +22542,6 @@
           "items": {
             "ddb-importer": "6fed0830923132158a537d6a18b35a3eb5229a9afe05580496f5fe2adfd44541"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:08:35.545Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xge/xge-spell-life-transference",
-          "client": "gm",
-          "rule": "b65ec24d6465faad2e7f1b970b9c69eb23675631400142365b03326d5865c9f1"
         }
       },
       "why": "Caster takes necrotic damage that cannot be reduced and the target heals twice that; data has no damage or healing.",
@@ -25822,6 +25906,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-07T15:09:59.259Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-transmute-rock",
+          "client": "gm",
+          "rule": "9b27246235a6445e5bc5aeb1c0d171893d5ce470366e427274207aaea5aeca6d"
+        },
         "gates": {
           "at": "2026-12-07T15:02:11.134Z",
           "core": "0.301.0",
@@ -25838,14 +25930,6 @@
           "items": {
             "ddb-importer": "bf09fb201225a7ef9cee466a39c682ba20111c93eb2efef05f4305ce98984e4b"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:09:59.259Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xge/xge-spell-transmute-rock",
-          "client": "gm",
-          "rule": "9b27246235a6445e5bc5aeb1c0d171893d5ce470366e427274207aaea5aeca6d"
         }
       },
       "why": "Two modes with mud movement cost, saves on entry, restraint, falling mud damage and breakable rock; data lacks many parts.",

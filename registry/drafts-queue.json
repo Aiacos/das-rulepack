@@ -833,13 +833,6 @@
     "confidence": 0.85
   },
   {
-    "key": "efa:monster:vulkoori-venom-priest/bonus/intensify-poison",
-    "reason": "person",
-    "by": "drafter-w13-29",
-    "why": "the area damage strikes only poisoned creatures; no key filters an activity's targets by condition",
-    "confidence": 0.8
-  },
-  {
     "key": "efa:monster:vulkoori-venom-priest/trait/fey-ancestry",
     "reason": "person",
     "by": "drafter-w13-29",
@@ -6885,14 +6878,6 @@
     "reoffered": true
   },
   {
-    "key": "xge:feature:warlock/hexblade/1/hexblades-curse",
-    "reason": "person",
-    "by": "drafter-p1-09",
-    "why": "damage bonus, wider critical range and healing on the target's death: no key, and the item has no effect",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xge:feature:warlock/hexblade/10/armor-of-hexes",
     "reason": "person",
     "by": "drafter-p1-09",
@@ -7435,14 +7420,6 @@
     "confidence": 0.8
   },
   {
-    "key": "xmm:monster:blob-of-annihilation/legendary/decay",
-    "reason": "person",
-    "by": "drafter-q002",
-    "why": "damage to engulfed creatures only is data; the engulfed filter and the per-round reuse limit have no key",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "xmm:monster:blob-of-annihilation/trait/astral-implosion",
     "reason": "person",
     "by": "drafter-q002",
@@ -7577,14 +7554,6 @@
     "by": "drafter-v003",
     "why": "one of four effects picked by a die, with burning, zero speed, a cloud and burial: no key",
     "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:elemental-cultist/action/elemental-claw",
-    "reason": "person",
-    "by": "drafter-v003",
-    "why": "a forced move whose direction the user picks, limited by target size: no key fits",
-    "confidence": 0.8,
     "reoffered": true
   },
   {
@@ -7806,13 +7775,6 @@
     "by": "drafter-w13-42",
     "why": "the charge is its own activity picked by the user; its size limit cannot be scoped to that activity alone",
     "confidence": 0.8
-  },
-  {
-    "key": "xmm:monster:giant-hyena/bonus/rampage",
-    "reason": "person",
-    "by": "drafter-w13-42",
-    "why": "a bonus move and bite after hurting a bloodied foe: a follow-up action no drafter key offers",
-    "confidence": 0.85
   },
   {
     "key": "xmm:monster:giant-octopus/reaction/ink-cloud",
@@ -8304,14 +8266,6 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:piercer/action/drop",
-    "reason": "person",
-    "by": "drafter-v009",
-    "why": "the data already rolls the save and its damage; the self fall reduction and the beneath-only target have no key",
-    "confidence": 0.75,
-    "reoffered": true
-  },
-  {
     "key": "xmm:monster:pirate-captain/action/rapier",
     "reason": "engine",
     "by": "drafter-v009",
@@ -8407,14 +8361,6 @@
     "by": "drafter-w13-45",
     "why": "a move then a chained attack with another feature: no drafter key for either",
     "confidence": 0.85
-  },
-  {
-    "key": "xmm:monster:shadow-dragon/legendary/veil-of-shadow",
-    "reason": "person",
-    "by": "drafter-v010",
-    "why": "the damage is data; running another feature and the lockout until its next turn have no drafter key",
-    "confidence": 0.85,
-    "reoffered": true
   },
   {
     "key": "xmm:monster:shield-guardian/trait/bound",

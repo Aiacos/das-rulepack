@@ -1262,6 +1262,63 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "hexblades-curse",
+    "name": "Hexblade's Curse",
+    "page": 55,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Hexblade 1",
+    "adds": "Proficiency bonus added to damage rolls against the creature this warlock cursed; the item's heal offered free when that creature drops to 0; the curse ends if the warlock is Incapacitated.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "if": {
+            "activity.type": [
+              "attack",
+              "save",
+              "damage"
+            ],
+            "target.hasEffectFrom": "hexblades-curse"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "@prof",
+              "damageType": "weapon"
+            }
+          ]
+        },
+        {
+          "on": "seesDrop",
+          "free": true,
+          "if": {
+            "source.hasEffectFromTarget": "hexblades-curse"
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "addCursTargDies1",
+              "target": "self",
+              "free": true
+            }
+          ]
+        }
+      ],
+      "endsWhen": {
+        "incapacitated": "caster"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "accursed-specter",
     "name": "Accursed Specter",
     "page": 55,

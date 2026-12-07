@@ -6362,6 +6362,14 @@
           "at": "2026-12-01T10:51:45.144Z",
           "confidence": 0.72
         },
+        "played": {
+          "at": "2026-12-07T15:21:02.451Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-ankhtepot-legendary-hand-of-fate",
+          "client": "gm",
+          "rule": "2982b0d27f05bc43a7061a95e33f628f3279effe8b7bb6358d24ad2f5c8cc742"
+        },
         "reading": {
           "at": "2026-12-07T15:13:52.377Z",
           "core": "0.301.0",
@@ -6393,14 +6401,6 @@
           "items": {
             "official": "c73dd99ad4b6068be055f4a4df03360a769fdf4ac146b0eb34fdb109d9bac40f"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:21:02.451Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-ankhtepot-legendary-hand-of-fate",
-          "client": "gm",
-          "rule": "2982b0d27f05bc43a7061a95e33f628f3279effe8b7bb6358d24ad2f5c8cc742"
         }
       },
       "why": "Save with half damage plus forced push or pull and a self lockout the data lacks.",
@@ -8061,6 +8061,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T15:22:58.458Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-boneless-action-smother",
+          "client": "gm",
+          "rule": "d3f2d44c9da25b925bfdeab47d698597f9fee4334bb80308b12c2547a8dbee2c"
+        },
         "reading": {
           "at": "2026-12-07T15:13:52.385Z",
           "core": "0.301.0",
@@ -8092,14 +8100,6 @@
           "items": {
             "official": "a446b99a2bb1d35c0169e4869b30e2e2c411e8c27833356c2900c4119d394271"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:22:58.458Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-boneless-action-smother",
-          "client": "gm",
-          "rule": "d3f2d44c9da25b925bfdeab47d698597f9fee4334bb80308b12c2547a8dbee2c"
         }
       },
       "why": "Official data and engine read give the turn-start damage and conditions; missing the one-grapple-at-a-time limit, the size cap and the no-reuse restriction.",
@@ -10009,6 +10009,14 @@
           },
           "via": "bulk-unsure"
         },
+        "played": {
+          "at": "2026-12-07T15:24:40.057Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-cthulhu-bonus-warp",
+          "client": "gm",
+          "rule": "feb24bd4754c3d9fb97734515e15288639923435f0ad653947cf1cea8144e6e3"
+        },
         "reading": {
           "at": "2026-12-07T15:13:52.397Z",
           "core": "0.301.0",
@@ -10040,14 +10048,6 @@
           "items": {
             "official": "9f358c4d92ec7b49a6401a50b27335ae8bda66df44fd9729351deec7efb80e6a"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:24:40.057Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-cthulhu-bonus-warp",
-          "client": "gm",
-          "rule": "feb24bd4754c3d9fb97734515e15288639923435f0ad653947cf1cea8144e6e3"
         }
       },
       "why": "Teleport taking grappled creatures along and the burst around the departure space are not in data; Prone limited to Large or smaller.",
@@ -10764,6 +10764,14 @@
           "at": "2026-12-01T10:51:45.712Z",
           "confidence": 0.7
         },
+        "played": {
+          "at": "2026-12-07T15:25:59.760Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-deaths-head-tree-trait-overhanging-branches",
+          "client": "gm",
+          "rule": "98f290f211b9559d73ecb26468040ab8b7dbe4a819ac32da78ffb3bc9ccc55c9"
+        },
         "reading": {
           "at": "2026-12-07T15:13:52.400Z",
           "core": "0.301.0",
@@ -10795,14 +10803,6 @@
           "items": {
             "official": "93f23102b2046ace2e61d6c47918e1cf9e11c47d4c97f41846987d0b0e4eae69"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:25:59.760Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-deaths-head-tree-trait-overhanging-branches",
-          "client": "gm",
-          "rule": "98f290f211b9559d73ecb26468040ab8b7dbe4a819ac32da78ffb3bc9ccc55c9"
         }
       },
       "why": "Allies in the tree space gain half cover; the data effect is not applied to allies.",
@@ -11256,6 +11256,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T15:27:28.640Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-dullahan-action-headless-wail",
+          "client": "gm",
+          "rule": "466101e4429bdb4169cbbf898309e4b985926132f5e316fdcd34665b97de6e9a"
+        },
         "reading": {
           "at": "2026-12-07T15:13:52.403Z",
           "core": "0.301.0",
@@ -11287,14 +11295,6 @@
           "items": {
             "official": "da53f9225b594706d94908509626dbe5448ea428930c773efd1534d16ba7088d"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:27:28.640Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-dullahan-action-headless-wail",
-          "client": "gm",
-          "rule": "466101e4429bdb4169cbbf898309e4b985926132f5e316fdcd34665b97de6e9a"
         }
       },
       "why": "Engine reads the effect end at the caster's turn start; the restriction to non-Construct, non-Undead creatures is missing.",
@@ -12520,6 +12520,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T15:29:16.369Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-ez-davenir-bonus-bolster-allies",
+          "client": "gm",
+          "rule": "9c885845b83b67e2078190fff4b0228ddd512d37bb0a8bd08e8903343a4eb856"
+        },
         "reading": {
           "at": "2026-12-07T15:14:25.715Z",
           "core": "0.301.0",
@@ -12552,14 +12560,6 @@
           "items": {
             "official": "2a88d5da5d457422c8fb99d76aa72a400e71fbbf0f2065be1d687183619f7ccd"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:29:16.369Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-ez-davenir-bonus-bolster-allies",
-          "client": "gm",
-          "rule": "9c885845b83b67e2078190fff4b0228ddd512d37bb0a8bd08e8903343a4eb856"
         }
       },
       "why": "Choice of next-attack advantage or resistances until next turn end; the advantage effect carries no change in data.",
@@ -12676,6 +12676,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T15:31:06.559Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-ez-davenir-bonus-curse-of-the-all-seeing-eye",
+          "client": "gm",
+          "rule": "3ecc43fa9aff8c52a3bec6ec4b24eb4b4fe1e7134287674eb8064130c013a0fb"
+        },
         "reading": {
           "at": "2026-12-07T15:14:25.718Z",
           "core": "0.301.0",
@@ -12707,14 +12715,6 @@
           "items": {
             "official": "26707d61146d04585c6a3ddbed05e9fad15496895779ec94b6bdcdf5dff36f0c"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:31:06.559Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-ez-davenir-bonus-curse-of-the-all-seeing-eye",
-          "client": "gm",
-          "rule": "3ecc43fa9aff8c52a3bec6ec4b24eb4b4fe1e7134287674eb8064130c013a0fb"
         }
       },
       "why": "Chosen vulnerability curse that ends if reused and lets a new target be cursed after 0 HP; one-at-a-time limit missing.",
@@ -16134,6 +16134,14 @@
             "triggers"
           ]
         },
+        "played": {
+          "at": "2026-12-07T15:32:32.347Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-inquisitor-of-the-sword-trait-metabolic-control",
+          "client": "gm",
+          "rule": "93268892f2fb8c26d2bed2fdb9327d963749d2d4287d682fa7e7d3acc5e36e36"
+        },
         "reading": {
           "at": "2026-12-07T15:14:25.737Z",
           "core": "0.301.0",
@@ -16166,14 +16174,6 @@
           "items": {
             "official": "fff85a2949acdc0b3e3ae62aa73275602c57ba7d179080c452f0007652126358"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:32:32.347Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-inquisitor-of-the-sword-trait-metabolic-control",
-          "client": "gm",
-          "rule": "93268892f2fb8c26d2bed2fdb9327d963749d2d4287d682fa7e7d3acc5e36e36"
         }
       },
       "why": "Start-of-turn healing plus ending a condition on itself; heal activity has no amount and nothing ends a condition",
@@ -16726,6 +16726,14 @@
             "confidence": 0.6
           }
         },
+        "played": {
+          "at": "2026-12-07T15:35:38.252Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-ivan-dilisnya-legendary-trapped-ground",
+          "client": "gm",
+          "rule": "ea543bc7c7a60cf01fb1e00e6b7258b9e043ac850e35c24517f1f0d151f36136"
+        },
         "reading": {
           "at": "2026-12-07T15:14:25.743Z",
           "core": "0.301.0",
@@ -16758,14 +16766,6 @@
           "items": {
             "official": "40f84bc0daa2a4d935eed731c39ef8f58c2e110dc2eb27790a57b214dfdd64a4"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:35:38.252Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-ivan-dilisnya-legendary-trapped-ground",
-          "client": "gm",
-          "rule": "ea543bc7c7a60cf01fb1e00e6b7258b9e043ac850e35c24517f1f0d151f36136"
         }
       },
       "why": "Caltrops area: save once per turn on entering or ending turn there, area expires next turn; speed reduction has no stated end in the data.",
@@ -23442,6 +23442,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T15:36:52.769Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-ramya-vasavadan-bonus-illusory-disguise",
+          "client": "gm",
+          "rule": "6fc1d89c2d1cef18501642cc9b9e15fc0fd542265e248e6463d4474974255204"
+        },
         "reading": {
           "at": "2026-12-07T15:14:49.629Z",
           "core": "0.301.0",
@@ -23473,14 +23481,6 @@
           "items": {
             "official": "b6c6909f9ff16b43754e394eb3a90f6b41f250c887f8eaa10f2352b89789f910"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:36:52.769Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-ramya-vasavadan-bonus-illusory-disguise",
-          "client": "gm",
-          "rule": "6fc1d89c2d1cef18501642cc9b9e15fc0fd542265e248e6463d4474974255204"
         }
       },
       "why": "Disguise with a duration ending on an HP threshold or another action, check disadvantage, and a fear burst whose effect lacks the save disadvantage.",
@@ -25390,6 +25390,14 @@
           "at": "2026-12-01T10:51:49.684Z",
           "confidence": 0.85
         },
+        "played": {
+          "at": "2026-12-07T15:38:28.788Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-rudolph-van-richten-action-silver-sword-cane",
+          "client": "gm",
+          "rule": "ce54def8317c21ac1cb56db6bd17a69dc47f7e3fb1485959adbd4346a15d1336"
+        },
         "reading": {
           "at": "2026-12-07T15:14:49.633Z",
           "core": "0.301.0",
@@ -25422,14 +25430,6 @@
           "items": {
             "official": "82e79a468211d89a2a8b5d3bfdddb9ea48e7d545f848d52fe089489e0efdb7fe"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:38:28.788Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-rudolph-van-richten-action-silver-sword-cane",
-          "client": "gm",
-          "rule": "ce54def8317c21ac1cb56db6bd17a69dc47f7e3fb1485959adbd4346a15d1336"
         }
       },
       "why": "Critical hit poison until long rest with an hourly repeated save to end it; the data lacks the repetition.",
@@ -26269,6 +26269,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T15:40:00.215Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-shoggoth-action-suction-burst",
+          "client": "gm",
+          "rule": "f0f6570618c6fddaac57b985fcca8afaea5a8d9461e45ce3d94ecf1517ddbf26"
+        },
         "reading": {
           "at": "2026-12-07T15:14:49.636Z",
           "core": "0.301.0",
@@ -26300,14 +26308,6 @@
           "items": {
             "official": "86e769bc9ad0374b0e867816f408299cb98c1ce5da8e5a1b2cbef610293f2efc"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:40:00.215Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-shoggoth-action-suction-burst",
-          "client": "gm",
-          "rule": "f0f6570618c6fddaac57b985fcca8afaea5a8d9461e45ce3d94ecf1517ddbf26"
         }
       },
       "why": "Save damage and stun status present and push read, but removal of grappled condition is missing.",
@@ -29631,7 +29631,7 @@
       "edition": "2024",
       "owner": "Viktra Mordenheim",
       "section": "action",
-      "identifier": "syringe",
+      "identifier": "rhw-viktra-mordenheim-syringe",
       "page": 132,
       "srd": false,
       "text": {
@@ -29694,11 +29694,72 @@
               "ongoing-effect"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T18:35:10.507Z",
+          "core": "0.301.0",
+          "rule": "1abfdacbc503ec3f7130581b3d7038d9e7ad1b5130a2ce47ed90cbd25836ba07",
+          "item": "66cf64bbad3a1cd614c5a5589cbf4abc06cfbe10da0e3d772b3ea1f6a79dd6ee",
+          "delta": [
+            "blocksHealing"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "syringe",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T18:35:10.507Z",
+          "core": "0.301.0",
+          "rule": "1abfdacbc503ec3f7130581b3d7038d9e7ad1b5130a2ce47ed90cbd25836ba07",
+          "emits": "9267f522148eb05c9be1f2c05c0d9ce485e38fbfa2f33c687beb729449dc309d",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "66cf64bbad3a1cd614c5a5589cbf4abc06cfbe10da0e3d772b3ea1f6a79dd6ee"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T19:37:15.158Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-viktra-mordenheim-action-syringe",
+          "client": "gm",
+          "rule": "1abfdacbc503ec3f7130581b3d7038d9e7ad1b5130a2ce47ed90cbd25836ba07"
         }
       },
       "why": "Repeat save at end of each turn plus start-of-turn damage chosen per serum and extra effects (no healing, speed loss, concentration disadvantage).",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "c90Cl09SbCpES3bd": "rhw-viktra-mordenheim-syringe"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The necrotic serum's effect, empty in the item data, now stops its bearer from regaining hit points.",
+        "entry": {
+          "blocksHealing": [
+            "Ozopxf6OO4DyLdBk"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r6-02",
+          "at": "2026-12-07T18:34:58.575Z",
+          "leavesNote": "Choosing the serum and replaying its damage activity at each start of the poisoned creature's turn stay manual, as does removing the serum effect once the poisoning ends."
+        },
+        "origin": "Viktra Mordenheim"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:viktra-mordenheim/bonus/activate-constructs",

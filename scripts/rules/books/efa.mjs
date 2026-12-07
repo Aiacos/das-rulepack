@@ -901,6 +901,26 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "efa-vulkoori-venom-priest-intensify-poison",
+    "name": "Intensify Poison",
+    "page": 98,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Vulkoori Venom Priest",
+    "adds": "Inside the priest's area only creatures currently Poisoned take the poison damage; every other creature caught in it is left unaffected.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "not": {
+            "target.hasStatus": "poisoned"
+          }
+        }
+      }
+    }
+  },
+
+  {
     "identifier": "construct-resilience",
     "name": "Construct Resilience",
     "page": 38,

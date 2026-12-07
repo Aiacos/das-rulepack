@@ -427,5 +427,21 @@ export const RULES = book(BOOK, [
         "wpXDGfPuQMjlX3nY": "bearerTurnEnd"
       }
     }
+  },
+
+  {
+    "identifier": "rhw-viktra-mordenheim-syringe",
+    "name": "Syringe",
+    "page": 132,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Viktra Mordenheim",
+    "adds": "The necrotic serum's effect, empty in the item data, now stops its bearer from regaining hit points.",
+    "entry": {
+      "blocksHealing": [
+        "Ozopxf6OO4DyLdBk"
+      ]
+    }
   }
 ]);

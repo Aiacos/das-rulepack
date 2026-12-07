@@ -110,9 +110,11 @@ function helpers(ctx, env) {
     cast: (roles, options) => ctx.cast(roles, options),
     target: (actor, near = ARENA.near) => castTarget(ctx, actor, near),
     give: (caster, uuid, options) => lendItem(ctx, caster, uuid, options),
-    async use({ caster, itemId, activityId, targets = [], consume, area } = {}) {
+    // `rollDamage`: the damage or healing roll is asked for. The engine chains it after an attack or a save; an activity with
+    // neither (a heal, a plain damage) waits for it, and the resolution never settles without.
+    async use({ caster, itemId, activityId, targets = [], consume, area, rollDamage } = {}) {
       const used = await ctx.use({ tokenId: caster.id, itemId, activityId, targetTokenIds: targets.map((t) => t.id),
-        ...(consume === undefined ? {} : { consume }), ...(area ? { area } : {}) });
+        ...(consume === undefined ? {} : { consume }), ...(area ? { area } : {}), ...(rollDamage ? { rollDamage: true } : {}) });
       if (used?.used === false || !used?.usageMessageId) {
         throw new Error(`the use of activity ${activityId} was refused (${used?.reason ?? used?.error ?? "no usage message"})`);
       }

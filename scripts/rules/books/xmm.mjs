@@ -472,6 +472,26 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-blob-of-annihilation-decay",
+    "name": "Decay",
+    "page": 47,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Blob of Annihilation",
+    "adds": "Only creatures carrying the swallow effect of this blob's own Engulf are hurt; any other creature aimed at is left untouched.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "not": {
+            "target.hasEffectFrom": "engulf"
+          }
+        }
+      }
+    }
+  },
+
+  {
     "identifier": "xmm-bugbear-stalker-abduct",
     "name": "Abduct",
     "page": 62,
@@ -869,6 +889,42 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-elemental-cultist-elemental-claw",
+    "name": "Elemental Claw",
+    "page": 87,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Elemental Cultist",
+    "adds": "When the claw hits a Medium or smaller creature, the cultist may shove it as far as 10 feet directly away, the distance picked in the engine's window.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "hit",
+          "if": {
+            "target.sizeAtMost": "med"
+          },
+          "do": [
+            {
+              "type": "move",
+              "mode": "push",
+              "distance": 10,
+              "units": "ft",
+              "upTo": true
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-elephant-trample",
     "name": "Trample",
     "page": 353,
@@ -1149,6 +1205,40 @@ export const RULES = book(BOOK, [
     ],
     "partial": {
       "target-state": 1
+    }
+  },
+
+  {
+    "identifier": "xmm-giant-hyena-rampage",
+    "name": "Rampage",
+    "page": 357,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Giant Hyena",
+    "adds": "After the hyena damages a foe that carries Bloodied, it is offered the feature for its Bonus Action; using it spends the daily use and grants half its Speed of extra movement.",
+    "entry": {
+      "movesAfter": {
+        "item": "xmm-giant-hyena-rampage",
+        "disengage": false
+      },
+      "triggers": [
+        {
+          "on": "dealsDamage",
+          "free": true,
+          "if": {
+            "source.hasStatus": "bloodied"
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "BnHr5C9OxhQv8tBC",
+              "target": "self",
+              "cost": "bonus"
+            }
+          ]
+        }
+      ]
     }
   },
 
@@ -1891,6 +1981,28 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-piercer-drop",
+    "name": "Drop",
+    "page": 240,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Piercer",
+    "adds": "A creature that passes the Dexterity save against the falling piercer takes no damage at all.",
+    "entry": {
+      "saveDamage": {
+        "yaKOcl4gDETLWHTE": "none"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-pixie-wonderbringer-faerie-dust",
     "name": "Faerie Dust",
     "page": 244,
@@ -2149,6 +2261,22 @@ export const RULES = book(BOOK, [
         "because": "DDB Importer monster features: world ids and generic identifiers"
       }
     ]
+  },
+
+  {
+    "identifier": "xmm-shadow-dragon-veil-of-shadow",
+    "name": "Veil of Shadow",
+    "page": 275,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Shadow Dragon",
+    "adds": "Using the feature also takes the Hide action for the dragon, as its Shadow Stealth would.",
+    "entry": {
+      "basicActions": {
+        "ODogaJU4TRqxPSNo": "hide"
+      }
+    }
   },
 
   {

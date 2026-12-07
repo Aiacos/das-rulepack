@@ -11739,6 +11739,14 @@
             }
           }
         },
+        "played": {
+          "at": "2026-12-07T13:18:43.902Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-ancient-brass-dragon-action-sleep-breath",
+          "client": "gm",
+          "rule": "d49d10a141f32d3f976431eccfffb0408f3ad0100c9d74763a844fc9bad6e67f"
+        },
         "reading": {
           "at": "2026-12-07T13:14:05.180Z",
           "core": "0.301.0",
@@ -11772,14 +11780,6 @@
           "items": {
             "official": "ba7f302a3581d91b0a131f80120caa4eddd4538674e725d1bca649b6740f1262"
           }
-        },
-        "played": {
-          "at": "2026-12-07T13:18:43.902Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-ancient-brass-dragon-action-sleep-breath",
-          "client": "gm",
-          "rule": "d49d10a141f32d3f976431eccfffb0408f3ad0100c9d74763a844fc9bad6e67f"
         }
       },
       "sources": {
@@ -30683,7 +30683,7 @@
       "edition": "2024",
       "owner": "Blob of Annihilation",
       "section": "legendary",
-      "identifier": "decay",
+      "identifier": "xmm-blob-of-annihilation-decay",
       "page": 47,
       "srd": false,
       "text": {
@@ -30749,11 +30749,76 @@
               "use-limit"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T18:28:03.062Z",
+          "core": "0.301.0",
+          "rule": "350ed095c7fc6b80975c3ea7c06d8ccf0db139671ee49c771fcf75a0d215dd98",
+          "item": "69351c1de9837792eab06f84925b8e08008afb22474bf46286fc32bedacf3fb7",
+          "delta": [
+            "targets"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "decay",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T18:28:03.062Z",
+          "core": "0.301.0",
+          "rule": "350ed095c7fc6b80975c3ea7c06d8ccf0db139671ee49c771fcf75a0d215dd98",
+          "emits": "a596a150629fd5e8fb0f2fd315192c0aa17c4b9ed2424c23eb8e616479844992",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "69351c1de9837792eab06f84925b8e08008afb22474bf46286fc32bedacf3fb7"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T19:35:38.111Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-blob-of-annihilation-legendary-decay",
+          "client": "gm",
+          "rule": "350ed095c7fc6b80975c3ea7c06d8ccf0db139671ee49c771fcf75a0d215dd98"
         }
       },
       "why": "Damage to engulfed creatures only, with a not-again-until-next-turn limit; data has plain damage.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmDecay000000000": "xmm-blob-of-annihilation-decay"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Only creatures carrying the swallow effect of this blob's own Engulf are hurt; any other creature aimed at is left untouched.",
+        "entry": {
+          "targets": {
+            "unaffectedIf": {
+              "not": {
+                "target.hasEffectFrom": "engulf"
+              }
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r2-07",
+          "at": "2026-12-07T18:27:44.522Z",
+          "leavesNote": "The GM still aims the use at the engulfed creatures (the engine does not gather them by itself). The once-per-round lock is the engine's legendary gate."
+        },
+        "origin": "Blob of Annihilation"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:blob-of-annihilation/legendary/grasping-glob",
@@ -57361,7 +57426,7 @@
       "edition": "2024",
       "owner": "Elemental Cultist",
       "section": "action",
-      "identifier": "elemental-claw",
+      "identifier": "xmm-elemental-cultist-elemental-claw",
       "page": 87,
       "srd": false,
       "text": {
@@ -57394,7 +57459,8 @@
           "effects": [],
           "data": {
             "sha256": "7f1ca1b873e1aa8fcca62595024de9ac8088ac5453c64c51804ce1a819cd3acc"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -57422,11 +57488,92 @@
               "use-time-choice"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T18:28:56.503Z",
+          "core": "0.301.0",
+          "rule": "56535bd0bb8c1de6dd6a213d22647e4f7158658b84748e30d133fb442aed4bb8",
+          "item": "26e65c3ae96440aa046bbada03597da0f5eec3c9767a4aea11dae8a59ae51a25",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "elemental-claw",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T18:28:56.503Z",
+          "core": "0.301.0",
+          "rule": "56535bd0bb8c1de6dd6a213d22647e4f7158658b84748e30d133fb442aed4bb8",
+          "emits": "52fc6a23ceb305aa3ae268a071019c94bf2e4021b52e3ca817786826ed9ed77b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "26e65c3ae96440aa046bbada03597da0f5eec3c9767a4aea11dae8a59ae51a25"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T19:25:34.189Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-elemental-cultist-action-elemental-claw",
+          "client": "gm",
+          "rule": "56535bd0bb8c1de6dd6a213d22647e4f7158658b84748e30d133fb442aed4bb8"
         }
       },
       "why": "Damage type chosen at use time plus forced movement for limited sizes; data lacks both.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmElementalClaw0": "xmm-elemental-cultist-elemental-claw"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "When the claw hits a Medium or smaller creature, the cultist may shove it as far as 10 feet directly away, the distance picked in the engine's window.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "hit",
+              "if": {
+                "target.sizeAtMost": "med"
+              },
+              "do": [
+                {
+                  "type": "move",
+                  "mode": "push",
+                  "distance": 10,
+                  "units": "ft",
+                  "upTo": true
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r4-02",
+          "at": "2026-12-07T18:28:35.572Z",
+          "leavesNote": "Pulling the creature toward the cultist instead of shoving it away is left to the GM; the damage type is already asked by the engine from the item's five types."
+        },
+        "origin": "Elemental Cultist"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:elemental-cultist/action/elemental-flail",
@@ -70099,7 +70246,7 @@
       "edition": "2024",
       "owner": "Giant Hyena",
       "section": "bonus",
-      "identifier": "rampage",
+      "identifier": "xmm-giant-hyena-rampage",
       "page": 357,
       "srd": true,
       "text": {
@@ -70119,7 +70266,8 @@
           "effects": [],
           "data": {
             "sha256": "c624d6975435ac0669670521038dedee50f8800ac40cc939dfc18a862be6bc58"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -70164,11 +70312,91 @@
               "follow-up-action"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T18:28:56.550Z",
+          "core": "0.301.0",
+          "rule": "6ae0b85f74c28158fb7864e378ac518d62867f14d6abfc789679fe64312235e0",
+          "item": "c624d6975435ac0669670521038dedee50f8800ac40cc939dfc18a862be6bc58",
+          "delta": [
+            "movesAfter",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "rampage",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T18:28:56.550Z",
+          "core": "0.301.0",
+          "rule": "6ae0b85f74c28158fb7864e378ac518d62867f14d6abfc789679fe64312235e0",
+          "emits": "cef69d65fdaa45143a04e45b61e4a1c20816933e0247962af6f2a2456c62d98e",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c624d6975435ac0669670521038dedee50f8800ac40cc939dfc18a862be6bc58"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T19:25:34.907Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-giant-hyena-bonus-rampage",
+          "client": "gm",
+          "rule": "6ae0b85f74c28158fb7864e378ac518d62867f14d6abfc789679fe64312235e0"
         }
       },
       "why": "Bonus-action trigger after damaging a Bloodied target, move and bite; once per day; data lacks the trigger.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmGiantHyena0000.mmRampage0000000": "xmm-giant-hyena-rampage"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "After the hyena damages a foe that carries Bloodied, it is offered the feature for its Bonus Action; using it spends the daily use and grants half its Speed of extra movement.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "dealsDamage",
+              "free": true,
+              "if": {
+                "source.hasStatus": "bloodied"
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "BnHr5C9OxhQv8tBC",
+                  "target": "self",
+                  "cost": "bonus"
+                }
+              ]
+            }
+          ],
+          "movesAfter": {
+            "item": "xmm-giant-hyena-rampage",
+            "disengage": false
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r4-05",
+          "at": "2026-12-07T18:28:41.292Z",
+          "leavesNote": "The Bite after the move is made by hand. The offer also comes when that same damage first made the foe Bloodied (the engine reads the state after damage): the GM declines it then."
+        },
+        "origin": "Giant Hyena"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:giant-lizard/action/bite",
@@ -115738,7 +115966,7 @@
       "edition": "2024",
       "owner": "Piercer",
       "section": "action",
-      "identifier": "drop",
+      "identifier": "xmm-piercer-drop",
       "page": 240,
       "srd": false,
       "text": {
@@ -115771,7 +115999,8 @@
           "effects": [],
           "data": {
             "sha256": "7d99486e9b6d5fc246b0abb0c324d4f97820a02edff44df74a3d380a5e63123d"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -115799,11 +116028,78 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T18:30:10.469Z",
+          "core": "0.301.0",
+          "rule": "a6ce6927a2bca59e8c620ff1eee298bbe14804adf9a5d455bcb7497e4648e3f6",
+          "item": "a8fae9d52ab106cf62de79c737c6541d58a27341cf10b2e9d52a7b295650c2c5",
+          "delta": [
+            "saveDamage"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "drop",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T18:30:10.469Z",
+          "core": "0.301.0",
+          "rule": "a6ce6927a2bca59e8c620ff1eee298bbe14804adf9a5d455bcb7497e4648e3f6",
+          "emits": "6cb254522ffb7d17cd52327c12bc3215bdd999b254edc01979c06603edb37c16",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "a8fae9d52ab106cf62de79c737c6541d58a27341cf10b2e9d52a7b295650c2c5"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T19:25:35.632Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-piercer-action-drop",
+          "client": "gm",
+          "rule": "a6ce6927a2bca59e8c620ff1eee298bbe14804adf9a5d455bcb7497e4648e3f6"
         }
       },
       "why": "Fall rider: it takes reduced fall damage and only a creature directly beneath is hit; data has just a save with damage.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmDrop0000000000": "xmm-piercer-drop"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature that passes the Dexterity save against the falling piercer takes no damage at all.",
+        "entry": {
+          "saveDamage": {
+            "yaKOcl4gDETLWHTE": "none"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r6-04",
+          "at": "2026-12-07T18:29:47.949Z",
+          "leavesNote": "The piercer's own fall, its elevation and the 20-point cut to its falling damage, and picking the creature right below it, stay with the GM."
+        },
+        "origin": "Piercer"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:piercer/trait/spider-climb",
@@ -132186,7 +132482,7 @@
       "edition": "2024",
       "owner": "Shadow Dragon",
       "section": "legendary",
-      "identifier": "veil-of-shadow",
+      "identifier": "xmm-shadow-dragon-veil-of-shadow",
       "page": 275,
       "srd": false,
       "text": {
@@ -132235,11 +132531,72 @@
               "use-limit"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T18:30:10.525Z",
+          "core": "0.301.0",
+          "rule": "6ac1467838acc8e81b99d5f50680b0e9290463d3f15b075c43ad6c2a96060f5f",
+          "item": "16e63d21ad0570eb958806bebf704d49034b805e642a252b89b302b319afbe77",
+          "delta": [
+            "basicActions"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "veil-of-shadow",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T18:30:10.525Z",
+          "core": "0.301.0",
+          "rule": "6ac1467838acc8e81b99d5f50680b0e9290463d3f15b075c43ad6c2a96060f5f",
+          "emits": "19a972c6aa8481da7ca3bca6c9359b0c0d3955463929a40ad89691a22559b454",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "16e63d21ad0570eb958806bebf704d49034b805e642a252b89b302b319afbe77"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T19:35:38.877Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-shadow-dragon-legendary-veil-of-shadow",
+          "client": "gm",
+          "rule": "6ac1467838acc8e81b99d5f50680b0e9290463d3f15b075c43ad6c2a96060f5f"
         }
       },
       "why": "Uses another action plus damage to one chosen creature, with a once-until-next-turn lockout the data cannot express.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmVeilOfShadow00": "xmm-shadow-dragon-veil-of-shadow"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Using the feature also takes the Hide action for the dragon, as its Shadow Stealth would.",
+        "entry": {
+          "basicActions": {
+            "ODogaJU4TRqxPSNo": "hide"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r6-07",
+          "at": "2026-12-07T18:29:59.911Z",
+          "leavesNote": "Shadow Stealth only working in Dim Light or Darkness is not checked: the GM refuses the Hide part in bright light."
+        },
+        "origin": "Shadow Dragon"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:shadow-dragon/trait/legendary-resistance",
@@ -157088,6 +157445,14 @@
             "restated": true
           }
         },
+        "played": {
+          "at": "2026-12-07T13:20:22.100Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-water-elemental-action-whelm",
+          "client": "gm",
+          "rule": "6f6beeeb051a84b6d15c3d16ef43dd3fd6d64029dbd935d94e4f52272439bd8c"
+        },
         "reading": {
           "at": "2026-12-07T13:14:05.679Z",
           "core": "0.301.0",
@@ -157120,14 +157485,6 @@
           "items": {
             "official": "3fc3b041134f31385cab2fd1dcd9df287e251841df6becf85872b2a0a299de86"
           }
-        },
-        "played": {
-          "at": "2026-12-07T13:20:22.100Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-water-elemental-action-whelm",
-          "client": "gm",
-          "rule": "6f6beeeb051a84b6d15c3d16ef43dd3fd6d64029dbd935d94e4f52272439bd8c"
         }
       },
       "why": "Recharge save with grapple, restrained, suffocation, start-of-turn damage, capacity limit and pull-out check; needs a rule.",

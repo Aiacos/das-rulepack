@@ -806,6 +806,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T15:52:27.319Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feat-aberrant-dragonmark",
+          "client": "gm",
+          "rule": "064c7d77bb41bc0037bc77005d1fab3bd4be1fc30f0ee8a00e50093f28c9d245"
+        },
         "gates": {
           "at": "2026-12-07T15:45:49.297Z",
           "core": "0.301.0",
@@ -822,14 +830,6 @@
           "items": {
             "official": "bb888ddbb30a8f51416c0a4e00fc45c1aabfaea14d620433540d075fae24fa08"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:52:27.319Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-feat-aberrant-dragonmark",
-          "client": "gm",
-          "rule": "064c7d77bb41bc0037bc77005d1fab3bd4be1fc30f0ee8a00e50093f28c9d245"
         }
       },
       "why": "Reaction d4 on a failed Con save has no effect in data; Surge parity rule and hit die roll outcomes need handling at cast time.",
@@ -1879,6 +1879,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T15:54:11.679Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feat-greater-mark-of-warding",
+          "client": "gm",
+          "rule": "68240e92359fc22415ecb3f337f8111db57d8da478dd5a1c7357a48fa54ec83f"
+        },
         "gates": {
           "at": "2026-12-07T15:45:49.303Z",
           "core": "0.301.0",
@@ -1895,14 +1903,6 @@
           "items": {
             "official": "7e8f65f60a518b0e6f6401dc5b41d421a7da83c37a762130c60f5ee8968465fc"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:54:11.679Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-feat-greater-mark-of-warding",
-          "client": "gm",
-          "rule": "68240e92359fc22415ecb3f337f8111db57d8da478dd5a1c7357a48fa54ec83f"
         }
       },
       "why": "Reaction to impose disadvantage on an attack roll against self or ally within range, limited uses; the activity has no effect, data lacks it.",
@@ -2903,6 +2903,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T15:55:22.060Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-11-spell-storing-item",
+          "client": "gm",
+          "rule": "9069c6650113d0896fe24b5e9a88e70695e226b2281f33a1e2cbbf8ee2cf05b2"
+        },
         "gates": {
           "at": "2026-12-07T15:45:49.308Z",
           "core": "0.301.0",
@@ -2919,14 +2927,6 @@
           "items": {
             "official": "5945a2a8630cfd1e42e0c4b7f1784324396eda68ed2d77986cec98ae3553021a"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:55:22.060Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-feature-artificer-11-spell-storing-item",
-          "client": "gm",
-          "rule": "9069c6650113d0896fe24b5e9a88e70695e226b2281f33a1e2cbbf8ee2cf05b2"
         }
       },
       "why": "Stored spell in an item: others cast it, once per creature turn, limited charges, concentration. Data has only a cast stub.",
@@ -3297,6 +3297,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T15:56:43.361Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-20-soul-of-artifice",
+          "client": "gm",
+          "rule": "6a494f6b42053e91e5172ecbdb521f3552df765b0ac10a655560399ad7121c8d"
+        },
         "gates": {
           "at": "2026-12-07T15:45:49.312Z",
           "core": "0.301.0",
@@ -3313,14 +3321,6 @@
           "items": {
             "official": "8124378fa28f7144d590f4d94698b766d903caf83f45b602bcff805a4840efd9"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:56:43.361Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-feature-artificer-20-soul-of-artifice",
-          "client": "gm",
-          "rule": "6a494f6b42053e91e5172ecbdb521f3552df765b0ac10a655560399ad7121c8d"
         }
       },
       "why": "Trigger when dropped to 0 HP: sacrifice created items to set HP to a computed value. Data lacks that trigger and formula.",
@@ -3589,6 +3589,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T15:58:06.681Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-7-flash-of-genius",
+          "client": "gm",
+          "rule": "cea2ff69fa105b83bc0c78a0141351cb8dc7917f9469f454d0bac5489181669b"
+        },
         "gates": {
           "at": "2026-12-07T15:45:49.313Z",
           "core": "0.301.0",
@@ -3605,14 +3613,6 @@
           "items": {
             "official": "49df351afd49c678e7ff6577fde915a117bb5081e45b26083d3f6160f9097e0f"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:58:06.681Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-feature-artificer-7-flash-of-genius",
-          "client": "gm",
-          "rule": "cea2ff69fa105b83bc0c78a0141351cb8dc7917f9469f454d0bac5489181669b"
         }
       },
       "why": "Reaction to add a bonus to another creature failed check or save within range; trigger and use-time choice. Data has only a stub activity.",
@@ -3774,6 +3774,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T15:59:59.424Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-alchemist-15-chemical-mastery",
+          "client": "gm",
+          "rule": "e84cfa33acc10241b622c06c01e7dee170aafaa4ddfee101f89705911dfcca3d"
+        },
         "gates": {
           "at": "2026-12-07T15:45:49.315Z",
           "core": "0.301.0",
@@ -3790,14 +3798,6 @@
           "items": {
             "official": "0ec95698faef216a592036421da6d349e847e91dd307e0b25a0191b5f9482d57"
           }
-        },
-        "played": {
-          "at": "2026-12-07T15:59:59.424Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-feature-artificer-alchemist-15-chemical-mastery",
-          "client": "gm",
-          "rule": "e84cfa33acc10241b622c06c01e7dee170aafaa4ddfee101f89705911dfcca3d"
         }
       },
       "why": "Once per turn extra force damage on certain spell damage types, resistances and poison immunity, free cast. Data lacks resistances and the limit.",
@@ -4120,6 +4120,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T16:01:28.985Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-alchemist-5-alchemical-savant",
+          "client": "gm",
+          "rule": "e79ae6a45fdfb29819f44e91a16b52edd8109df92729ed176eade9a7d0fe6239"
+        },
         "gates": {
           "at": "2026-12-07T15:45:49.317Z",
           "core": "0.301.0",
@@ -4136,14 +4144,6 @@
           "items": {
             "official": "66bd1d579808d6250f3ab31811951f10a09ecd95dad6f65f42a5c9749d2ed848"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:01:28.985Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-feature-artificer-alchemist-5-alchemical-savant",
-          "client": "gm",
-          "rule": "e79ae6a45fdfb29819f44e91a16b52edd8109df92729ed176eade9a7d0fe6239"
         }
       },
       "why": "Bonus to one roll of a spell cast with a focus, only for healing or certain damage types. Existing effect is unconditional.",
@@ -5268,6 +5268,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T16:03:07.928Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-artillerist-5-arcane-firearm",
+          "client": "gm",
+          "rule": "b2545c2d60b33e581178d4a7cc433f33eb7fe43501167985607c3563aa0bc665"
+        },
         "gates": {
           "at": "2026-12-07T15:45:49.320Z",
           "core": "0.301.0",
@@ -5284,14 +5292,6 @@
           "items": {
             "official": "b05ae4b828e0f0b477890cc2d2d2b3c137f85f445ea90d5a27ec4a3a840aa722"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:03:07.928Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-feature-artificer-artillerist-5-arcane-firearm",
-          "client": "gm",
-          "rule": "b2545c2d60b33e581178d4a7cc433f33eb7fe43501167985607c3563aa0bc665"
         }
       },
       "why": "Spells cast through the marked focus add a rolled bonus to one damage roll; data lacks any damage bonus effect.",
@@ -6072,6 +6072,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T16:23:16.758Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-cartographer-3-adventurers-atlas",
+          "client": "gm",
+          "rule": "e997c6711fb63995542a8e098f4b920ded886a03b99fdae23ef9c6e8210a42d2"
+        },
         "gates": {
           "at": "2026-12-07T15:46:43.470Z",
           "core": "0.301.0",
@@ -6088,14 +6096,6 @@
           "items": {
             "official": "4773d6e478295116748a38dffffc2f83a593a24deb1cc4e50618f615f6e9191e"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:23:16.758Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-feature-artificer-cartographer-3-adventurers-atlas",
-          "client": "gm",
-          "rule": "e997c6711fb63995542a8e098f4b920ded886a03b99fdae23ef9c6e8210a42d2"
         }
       },
       "why": "Map holders get initiative bonus (data) but also ignore sight and cover when targeting each other; map creation limits. Data lacks targeting.",
@@ -7004,6 +7004,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T16:24:43.446Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-item-repulsion-shield",
+          "client": "gm",
+          "rule": "d815465c5d3092cb3bab3c004fd0c4971ba205bdf07a193144e98d76cc6061d3"
+        },
         "gates": {
           "at": "2026-12-07T15:46:43.473Z",
           "core": "0.301.0",
@@ -7020,14 +7028,6 @@
           "items": {
             "official": "9f246dc04bc0c0af746dc9da39711ee87d3f364e6429e6737b69f5ac74474b7b"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:24:43.446Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-item-repulsion-shield",
-          "client": "gm",
-          "rule": "d815465c5d3092cb3bab3c004fd0c4971ba205bdf07a193144e98d76cc6061d3"
         }
       },
       "why": "Data lacks the +1 AC bonus (no effect) and the reaction to push a Large or smaller melee attacker 15 feet needs a trigger and size limit.",
@@ -7892,6 +7892,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T16:05:03.246Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-cannith-artificer-action-battering-mace",
+          "client": "gm",
+          "rule": "23b419403602ee736b8dc731ea87c0a3c9d45cf8b8912dc28e5de7a0f3055789"
+        },
         "reading": {
           "at": "2026-12-07T15:46:26.898Z",
           "core": "0.301.0",
@@ -7923,14 +7931,6 @@
           "items": {
             "official": "7c289841a02a9f98a495615b6eceff5e03ef487332c0be01f2ab8e1f0d6b671f"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:05:03.246Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-cannith-artificer-action-battering-mace",
-          "client": "gm",
-          "rule": "23b419403602ee736b8dc731ea87c0a3c9d45cf8b8912dc28e5de7a0f3055789"
         }
       },
       "why": "Prone only against Large or smaller targets: size-limited rider; the effect is applied without a size check.",
@@ -10655,6 +10655,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T16:08:03.237Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-kundarak-warden-action-arcane-whip",
+          "client": "gm",
+          "rule": "1f486fd1c58625d43769dc9d6209deaa02c2c303e45c33de6ca74791a710dd4a"
+        },
         "reading": {
           "at": "2026-12-07T15:46:26.932Z",
           "core": "0.301.0",
@@ -10686,14 +10694,6 @@
           "items": {
             "official": "67ae778e8d1cf31b886f6389509b6f584c5efd37a6c06893b103bc7452e1e2d8"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:08:03.237Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-kundarak-warden-action-arcane-whip",
-          "client": "gm",
-          "rule": "1f486fd1c58625d43769dc9d6209deaa02c2c303e45c33de6ca74791a710dd4a"
         }
       },
       "why": "Prone only to Medium or smaller, extra force damage only if already Prone; conditional riders not checked by data.",
@@ -11175,6 +11175,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T16:09:55.420Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-lyrandar-scion-action-thunderbolt",
+          "client": "gm",
+          "rule": "66d6c383efe79c6fa045f50803b24708f7dce8b367f731e5b4e92e7179094d50"
+        },
         "reading": {
           "at": "2026-12-07T15:46:26.935Z",
           "core": "0.301.0",
@@ -11206,14 +11214,6 @@
           "items": {
             "official": "f9fa27ac40388843a1dfbe5d1f3b579744b951716cdb22660b0e60d45558a06b"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:09:55.420Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-lyrandar-scion-action-thunderbolt",
-          "client": "gm",
-          "rule": "66d6c383efe79c6fa045f50803b24708f7dce8b367f731e5b4e92e7179094d50"
         }
       },
       "why": "Deafened applies only on a critical hit; the effect is attached without a crit condition.",
@@ -11452,6 +11452,14 @@
             }
           }
         },
+        "played": {
+          "at": "2026-12-07T16:11:06.252Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-medani-inquisitive-action-crooked-staff",
+          "client": "gm",
+          "rule": "c943e7dd96c1fdad85062f4695027f294d4dfad9ba6a65244af6c9eb1389454d"
+        },
         "reading": {
           "at": "2026-12-07T15:46:26.937Z",
           "core": "0.301.0",
@@ -11483,14 +11491,6 @@
           "items": {
             "official": "5c40b9c6072574d452671a76ce401cba8cb89bd5041e27daa6db46723f871ef9"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:11:06.252Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-medani-inquisitive-action-crooked-staff",
-          "client": "gm",
-          "rule": "c943e7dd96c1fdad85062f4695027f294d4dfad9ba6a65244af6c9eb1389454d"
         }
       },
       "sources": {
@@ -11597,6 +11597,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T16:12:44.447Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-medani-inquisitive-action-inquisitive-eye",
+          "client": "gm",
+          "rule": "2418dde8783660ee6a89305ea41dd441f37575a193b01870b30bcd3dc87fca8d"
+        },
         "reading": {
           "at": "2026-12-07T15:46:26.942Z",
           "core": "0.301.0",
@@ -11630,14 +11638,6 @@
           "items": {
             "official": "0852ed5549df05c7ffc8db65716218b992c7336415ee26a6841c2a3926e28def"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:12:44.447Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-medani-inquisitive-action-inquisitive-eye",
-          "client": "gm",
-          "rule": "2418dde8783660ee6a89305ea41dd441f37575a193b01870b30bcd3dc87fca8d"
         }
       },
       "why": "Mark grants advantage vs marked target, blocks hiding and Invisible benefit, ends after a minute or on reuse; data has a status only.",
@@ -11793,6 +11793,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T16:14:22.101Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-medani-inquisitive-reaction-spontaneous-barrier",
+          "client": "gm",
+          "rule": "4cc8b6b1a645fd8892ad21d824897e7db3a30971e0f8fc16ab64188fcb429bfe"
+        },
         "reading": {
           "at": "2026-12-07T15:46:26.945Z",
           "core": "0.301.0",
@@ -11824,14 +11832,6 @@
           "items": {
             "official": "38b3924893fcc1c6d55a502d4af536177bc78853bc6a9b5de1982c405298fc5d"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:14:22.101Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-medani-inquisitive-reaction-spontaneous-barrier",
-          "client": "gm",
-          "rule": "4cc8b6b1a645fd8892ad21d824897e7db3a30971e0f8fc16ab64188fcb429bfe"
         }
       },
       "why": "Reaction adding 2 AC to self or ally against a triggering hit; data lacks the AC bonus effect.",
@@ -12051,6 +12051,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T16:15:54.554Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-orien-enforcer-action-lightning-cage",
+          "client": "gm",
+          "rule": "46a4e8a9c013c6eca8809068c30deaa2bb3df33a77e50c33f2395cce69be9d19"
+        },
         "reading": {
           "at": "2026-12-07T15:46:26.948Z",
           "core": "0.301.0",
@@ -12085,14 +12093,6 @@
           "items": {
             "official": "66e86e3428d0c7737d0db76b5acd758141aeeb7e6f525e390d92e5c09beca362"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:15:54.554Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-orien-enforcer-action-lightning-cage",
-          "client": "gm",
-          "rule": "46a4e8a9c013c6eca8809068c30deaa2bb3df33a77e50c33f2395cce69be9d19"
         }
       },
       "why": "Save for half damage plus no Reactions until the end of its next turn; data carries damage but no effect.",
@@ -12376,6 +12376,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T16:17:58.532Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-sentinel-marshal-action-longsword",
+          "client": "gm",
+          "rule": "53289c22e57c738b4689e023eee7a6567ba1063e5efdb5d94f9e1567e4502ec3"
+        },
         "reading": {
           "at": "2026-12-07T15:46:26.951Z",
           "core": "0.301.0",
@@ -12408,14 +12416,6 @@
           "items": {
             "official": "1df8bb7cd2687626895291143adcf3fa3cd444c525fadb2148d6c6ff7e79d86d"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:17:58.532Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-sentinel-marshal-action-longsword",
-          "client": "gm",
-          "rule": "53289c22e57c738b4689e023eee7a6567ba1063e5efdb5d94f9e1567e4502ec3"
         }
       },
       "why": "Disadvantage on the next attack roll before a set time; effect has no keys, so the data lacks the actual modifier.",
@@ -13333,6 +13333,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T16:20:49.293Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-steel-defender-reaction-deflect-attack",
+          "client": "gm",
+          "rule": "5bc7ae8a5ed5cfcc2af53bd812706f4861524baa7b709a2dd1c50ee4e42f9b07"
+        },
         "reading": {
           "at": "2026-12-07T15:46:26.958Z",
           "core": "0.301.0",
@@ -13364,14 +13372,6 @@
           "items": {
             "official": "fa5b7e1ba0b811f43fa870bab6094b27b9ef2c0a31cd875ec9f4e4f05e9ff44d"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:20:49.293Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-steel-defender-reaction-deflect-attack",
-          "client": "gm",
-          "rule": "5bc7ae8a5ed5cfcc2af53bd812706f4861524baa7b709a2dd1c50ee4e42f9b07"
         }
       },
       "why": "Reaction imposing disadvantage on a nearby attacker vs another target; data has an empty reaction utility, no effect.",
@@ -14184,6 +14184,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T16:22:03.823Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-tharashk-hunter-bonus-mark-of-tharashk",
+          "client": "gm",
+          "rule": "e708c7fce697fd47fd0293b2f6576ea31d0f9f9b5eefbb4d65bba29f9c46a523"
+        },
         "reading": {
           "at": "2026-12-07T15:46:26.963Z",
           "core": "0.301.0",
@@ -14217,14 +14225,6 @@
           "items": {
             "official": "7b76495af4eafb9ce2cf81ce2a14be3f155e0bd8cf103464c3c9d7e2b2d3c792"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:22:03.823Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-tharashk-hunter-bonus-mark-of-tharashk",
-          "client": "gm",
-          "rule": "e708c7fce697fd47fd0293b2f6576ea31d0f9f9b5eefbb4d65bba29f9c46a523"
         }
       },
       "why": "Mark gives attacker advantage and negates target invisibility against it, ends on events; data has only a marked status.",
@@ -14770,6 +14770,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T16:26:23.047Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-vadalis-heir-action-lunar-wisp",
+          "client": "gm",
+          "rule": "4738614ecf1e0a52d715f5b99fbfb15544dd0fae2b05596b72e8cd3ac677dbd0"
+        },
         "reading": {
           "at": "2026-12-07T15:47:01.915Z",
           "core": "0.301.0",
@@ -14804,14 +14812,6 @@
           "items": {
             "official": "99124292f2260b07bac6753e35c91bc45c864b7d4f49a9022b70b01c9c710c27"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:26:23.047Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-vadalis-heir-action-lunar-wisp",
-          "client": "gm",
-          "rule": "4738614ecf1e0a52d715f5b99fbfb15544dd0fae2b05596b72e8cd3ac677dbd0"
         }
       },
       "why": "data lacks the rider: no light emission and no ban on benefiting from invisibility, no end at next turn; entry: missing end of effect",
@@ -15020,6 +15020,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T16:27:46.604Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-vadalis-heir-bonus-spur-beast",
+          "client": "gm",
+          "rule": "4ce07bae2f3cd274a40f3b4c1c0a598a9bea0d35de082d68f7eff8ab73dbbd28"
+        },
         "reading": {
           "at": "2026-12-07T15:47:01.919Z",
           "core": "0.301.0",
@@ -15052,14 +15060,6 @@
           "items": {
             "official": "940c603db3548a65580432be80e51e6c99b43ee478baab98f327a5a711db06ae"
           }
-        },
-        "played": {
-          "at": "2026-12-07T16:27:46.604Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-vadalis-heir-bonus-spur-beast",
-          "client": "gm",
-          "rule": "4ce07bae2f3cd274a40f3b4c1c0a598a9bea0d35de082d68f7eff8ab73dbbd28"
         }
       },
       "why": "Lets a Beast ally spend its reaction to move and attack; data lacks it (empty utility, no effect).",
@@ -15419,7 +15419,7 @@
       "edition": "2024",
       "owner": "Vulkoori Venom Priest",
       "section": "bonus",
-      "identifier": "",
+      "identifier": "efa-vulkoori-venom-priest-intensify-poison",
       "page": 98,
       "srd": false,
       "text": {
@@ -15477,11 +15477,75 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T18:35:59.039Z",
+          "core": "0.301.0",
+          "rule": "0986a630a8f9d1f2bedd3de2ab75992f4473507d816e95b33b3cdf9d103dc727",
+          "item": "1881f1fc9cfdac939ffe5602b9308fc37a46ade00693a1a9851bd873580e0722",
+          "delta": [
+            "targets"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "intensify-poison",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T18:35:59.039Z",
+          "core": "0.301.0",
+          "rule": "0986a630a8f9d1f2bedd3de2ab75992f4473507d816e95b33b3cdf9d103dc727",
+          "emits": "54e4b6118f6ffb6c1746909d12eea6f091860314d6e2f591813bc90f6f0d4c1d",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "1881f1fc9cfdac939ffe5602b9308fc37a46ade00693a1a9851bd873580e0722"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T19:35:39.643Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-vulkoori-venom-priest-bonus-intensify-poison",
+          "client": "gm",
+          "rule": "0986a630a8f9d1f2bedd3de2ab75992f4473507d816e95b33b3cdf9d103dc727"
         }
       },
       "why": "Damages only creatures already poisoned inside the aura; data has an area damage activity with no poisoned filter.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "5huhvUyRZjuxb0LC": "efa-vulkoori-venom-priest-intensify-poison"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Inside the priest's area only creatures currently Poisoned take the poison damage; every other creature caught in it is left unaffected.",
+        "entry": {
+          "targets": {
+            "unaffectedIf": {
+              "not": {
+                "target.hasStatus": "poisoned"
+              }
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r4-01",
+          "at": "2026-12-07T18:35:49.602Z"
+        },
+        "origin": "Vulkoori Venom Priest"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:vulkoori-venom-priest/trait/fey-ancestry",

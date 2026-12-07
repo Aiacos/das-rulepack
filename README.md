@@ -42,7 +42,7 @@ Install and enable DAS · Core (`dnd5e-combat`) first: the pack only adds rules 
 ## ✨ What it covers
 
 <!-- auto:summary -->
-**330 rules** from **14 rulebooks**: 267 played in a running world, 63 validated by the engine's
+**338 rules** from **14 rulebooks**: 275 played in a running world, 63 validated by the engine's
 validator but not played.
 The full list, book by book — what each rule adds, where it is handled, how far it was checked: **[docs/RULES.md](https://github.com/Aiacos/das-rulepack/blob/master/docs/RULES.md)**.
 <!-- /auto:summary -->
@@ -70,9 +70,9 @@ The counts and their methods are in `docs/books.json`; the "This pack" column is
 
 | | Books | Entries | DAS · Core | This pack | Core + pack | Monsters resolved |
 |---|---:|---:|---:|---:|---|---:|
-| **All rulebooks** | **43** | **8022** | **2465** | **324 (+4)** | `███████░░░░░░░░░░░░░` 35% | **1232 / 2620** |
-| A. Official Foundry module | 10 | 3754 | 1266 | 233 (+3) | `████████░░░░░░░░░░░░` 40% | 546 / 841 |
-| B. Not on Foundry | 33 | 4268 | 1199 | 91 (+1) | `██████░░░░░░░░░░░░░░` 30% | 686 / 1779 |
+| **All rulebooks** | **43** | **8022** | **2465** | **332 (+4)** | `███████░░░░░░░░░░░░░` 35% | **1232 / 2620** |
+| A. Official Foundry module | 10 | 3754 | 1266 | 240 (+3) | `████████░░░░░░░░░░░░` 40% | 546 / 841 |
+| B. Not on Foundry | 33 | 4268 | 1199 | 92 (+1) | `██████░░░░░░░░░░░░░░` 30% | 686 / 1779 |
 
 Entries are spells, class and subclass features, feats, species traits, options, items and monsters. A monster is one entry, counted under DAS · Core when it is fully resolved (no feature of its stat block left open); the last column repeats that share, which is already in the totals and the bars.
 
@@ -85,14 +85,14 @@ DAS · Core itself automates the official modules it was written against (see th
 | TCE | Tasha's Cauldron of Everything | 2020 | supplement | `dnd-tashas-cauldron` | 463 | 59 | 7 | `█░░░░░░░░░` 14% | 5 / 20 |
 | XDMG | Dungeon Master's Guide (2024) | 2024 | core | `dnd-dungeon-masters-guide` | 586 | 117 | 2 | `██░░░░░░░░` 20% | 1 / 2 |
 | XPHB | Player's Handbook (2024) | 2024 | core | `dnd-players-handbook` | 1119 | 519 | 29 (+3) | `█████░░░░░` 49% | 7 / 15 |
-| EFA | Eberron: Forge of the Artificer | 2025 | setting | `dnd-forge-artificer` | 114 | 15 | 33 | `████░░░░░░` 42% | 15 / 27 |
+| EFA | Eberron: Forge of the Artificer | 2025 | setting | `dnd-forge-artificer` | 114 | 15 | 34 | `████░░░░░░` 43% | 15 / 27 |
 | FRAIF | Forgotten Realms: Adventures in Faerûn | 2025 | setting | `dnd-adventures-faerun` | 60 | 23 | 10 | `██████░░░░` 55% | 23 / 42 |
 | FRHOF | Forgotten Realms: Heroes of Faerûn | 2025 | setting | `dnd-heroes-faerun` | 133 | 0 | 30 | `██░░░░░░░░` 23% | — |
-| XMM | Monster Manual (2025) | 2025 | core | `dnd-monster-manual` | 504 | 369 | 93 | `█████████░` 92% | 369 / 503 |
+| XMM | Monster Manual (2025) | 2025 | core | `dnd-monster-manual` | 504 | 369 | 98 | `█████████░` 93% | 369 / 503 |
 | AU | Arcana Unleashed | 2026 | — | `dnd-arcana-unleashed` | 238 | 20 | 0 | `█░░░░░░░░░` 8% | 20 / 38 |
-| RHW | Ravenloft: The Horrors Within | 2026 | — | `dnd-ravenloft-horrors-within` | 132 | 71 | 18 | `███████░░░` 67% | 37 / 69 |
+| RHW | Ravenloft: The Horrors Within | 2026 | — | `dnd-ravenloft-horrors-within` | 132 | 71 | 19 | `███████░░░` 68% | 37 / 69 |
 | WOW | Dungeons & Dragons: World of Warcraft | 2026 | — | `dnd-world-warcraft` | 405 | 73 | 11 | `██░░░░░░░░` 21% | 69 / 125 |
-| **Total** | 10 books |  |  |  | **3754** | **1266** | **233 (+3)** | `████░░░░░░` 40% | **546 / 841** |
+| **Total** | 10 books |  |  |  | **3754** | **1266** | **240 (+3)** | `████░░░░░░` 40% | **546 / 841** |
 
 Not in the rulebook catalogue, measured from the module itself and counted like any other book: Ravenloft: The Horrors Within (RHW; version 2.0.0, the module's own compendia, read from the test world, 2026-11-20); Arcana Unleashed (AU; version 1.0.2, the module's own compendia, read from the files of the installed package, 2026-11-20); Dungeons & Dragons: World of Warcraft (WOW; version 1.1.0, the module's own compendia, read from the files of the installed package, 2026-11-20).
 
@@ -110,7 +110,7 @@ The content of these books reaches the table through importers, with no rules at
 | SCAG | Sword Coast Adventurer's Guide | 2015 | setting | 39 | 2 | 0 | `█░░░░░░░░░` 5% | — |
 | VGM | Volo's Guide to Monsters | 2016 | supplement | 150 | 57 | 0 | `████░░░░░░` 38% | 57 / 143 |
 | OGA | One Grung Above | 2017 | supplement-alt | 1 | 0 | 0 | `░░░░░░░░░░` 0% | — |
-| XGE | Xanathar's Guide to Everything | 2017 | supplement | 379 | 26 | 89 | `███░░░░░░░` 30% | 1 / 2 |
+| XGE | Xanathar's Guide to Everything | 2017 | supplement | 379 | 26 | 90 | `███░░░░░░░` 31% | 1 / 2 |
 | GGR | Guildmasters' Guide to Ravnica | 2018 | setting | 121 | 25 | 0 | `██░░░░░░░░` 21% | 25 / 79 |
 | MTF | Mordenkainen's Tome of Foes | 2018 | supplement | 145 | 40 | 0 | `███░░░░░░░` 28% | 40 / 140 |
 | AI | Acquisitions Incorporated | 2019 | supplement | 52 | 14 | 1 | `███░░░░░░░` 29% | 13 / 22 |
@@ -137,7 +137,7 @@ The content of these books reaches the table through importers, with no rules at
 | ABH | Astarion's Book of Hungers | 2025 | supplement-alt | 21 | 2 | 0 | `█░░░░░░░░░` 10% | 2 / 5 |
 | LFL | Lorwyn: First Light | 2025 | setting-alt | 12 | 5 | 0 | `████░░░░░░` 42% | 5 / 8 |
 | NF | Netheril's Fall | 2025 | setting-alt | 14 | 6 | 0 | `████░░░░░░` 43% | 6 / 6 |
-| **Total** | 33 books |  |  | **4268** | **1199** | **91 (+1)** | `███░░░░░░░` 30% | **686 / 1779** |
+| **Total** | 33 books |  |  | **4268** | **1199** | **92 (+1)** | `███░░░░░░░` 30% | **686 / 1779** |
 
 ### Each rulebook, part by part
 
@@ -187,7 +187,7 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 </details>
 
 <details>
-<summary><b>EFA</b> · Eberron: Forge of the Artificer — <code>████░░░░░░</code> 42%</summary>
+<summary><b>EFA</b> · Eberron: Forge of the Artificer — <code>████░░░░░░</code> 43%</summary>
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
@@ -196,7 +196,7 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 | Feats | 28 | 0 | 4 | `█░░░░░░░░░` 14% |
 | Options (invocations, metamagic, manoeuvres…) | 4 | 0 | 0 | `░░░░░░░░░░` 0% |
 | Items | 6 | 0 | 2 | `███░░░░░░░` 33% |
-| Monsters (fully resolved) | 27 | 15 | 14 | `██████████` 100% |
+| Monsters (fully resolved) | 27 | 15 | 15 | `██████████` 100% |
 | ↳ their features | 118 | 103 | — | `█████████░` 87% |
 
 </details>
@@ -225,12 +225,12 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 </details>
 
 <details>
-<summary><b>XMM</b> · Monster Manual (2025) — <code>█████████░</code> 92%</summary>
+<summary><b>XMM</b> · Monster Manual (2025) — <code>█████████░</code> 93%</summary>
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
 | Items | 1 | 0 | 0 | `░░░░░░░░░░` 0% |
-| Monsters (fully resolved) | 503 | 369 | 93 | `█████████░` 92% |
+| Monsters (fully resolved) | 503 | 369 | 98 | `█████████░` 93% |
 | ↳ their features | 2146 | 1923 | — | `█████████░` 90% |
 
 </details>
@@ -250,7 +250,7 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 </details>
 
 <details>
-<summary><b>RHW</b> · Ravenloft: The Horrors Within — <code>███████░░░</code> 67%</summary>
+<summary><b>RHW</b> · Ravenloft: The Horrors Within — <code>███████░░░</code> 68%</summary>
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
@@ -259,7 +259,7 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 | Feats | 16 | 12 | 0 | `████████░░` 75% |
 | Species traits | 6 | 3 | 0 | `█████░░░░░` 50% |
 | Items | 3 | 2 | 0 | `███████░░░` 67% |
-| Monsters (fully resolved) | 69 | 37 | 18 | `████████░░` 80% |
+| Monsters (fully resolved) | 69 | 37 | 19 | `████████░░` 81% |
 | ↳ their features | 467 | 403 | — | `█████████░` 86% |
 
 </details>
@@ -349,12 +349,12 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 </details>
 
 <details>
-<summary><b>XGE</b> · Xanathar's Guide to Everything — <code>███░░░░░░░</code> 30%</summary>
+<summary><b>XGE</b> · Xanathar's Guide to Everything — <code>███░░░░░░░</code> 31%</summary>
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
 | Spells | 95 | 11 | 53 | `███████░░░` 67% |
-| Class and subclass features | 202 | 13 | 31 | `██░░░░░░░░` 22% |
+| Class and subclass features | 202 | 13 | 32 | `██░░░░░░░░` 22% |
 | Feats | 15 | 0 | 3 | `██░░░░░░░░` 20% |
 | Options (invocations, metamagic, manoeuvres…) | 22 | 1 | 2 | `█░░░░░░░░░` 14% |
 | Items | 43 | 0 | 0 | `░░░░░░░░░░` 0% |
