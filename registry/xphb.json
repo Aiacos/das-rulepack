@@ -5850,8 +5850,8 @@
           "rule": "8165dd68f16eabb3a34d2fd083650145147bcd01daf9eb91ee354f6a7943224b"
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.373Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.012Z",
+          "core": "0.301.0",
           "rule": "8165dd68f16eabb3a34d2fd083650145147bcd01daf9eb91ee354f6a7943224b",
           "emits": "1b7c94b1dc2727b10f07db48685ea54eef9ecebb715055f3afb05505ca6aa02b",
           "passed": [
@@ -7905,8 +7905,8 @@
           "rule": "20fc07e345350aa6264c00b7809d612b8a7f16dccb2e2271b03bd69bb50043d8"
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.375Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.013Z",
+          "core": "0.301.0",
           "rule": "20fc07e345350aa6264c00b7809d612b8a7f16dccb2e2271b03bd69bb50043d8",
           "emits": "9a42c5a7297a83e4c100f2b85ff906f98e396c90541b6a0776881f36c708b450",
           "passed": [
@@ -8015,11 +8015,57 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T08:12:31.013Z",
+          "core": "0.301.0",
+          "rule": "0890ac90d120e8aff07557bbf30a1341e68ba7116739135455410a9886feacea",
+          "emits": "b3f306634bc0cd555060a0b865945ba8a4301633f44b68bd0016e1e4787bae92",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "856a90e4596cf18a536b1f045efada9ef4842cdb775678f089434284bcd16747"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T08:25:00.210Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-bard-dance-6-tandem-footwork",
+          "client": "gm",
+          "rule": "0890ac90d120e8aff07557bbf30a1341e68ba7116739135455410a9886feacea"
         }
       },
       "why": "Triggered on rolling initiative, spends a use, die roll becomes an initiative bonus for allies in range; data lacks the trigger and bonus.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "When the bard first gets an Initiative value, the engine offers the item's activity: it spends a Bardic Inspiration use, rolls the die and adds it to the bard's Initiative.",
+        "entry": {
+          "rollBonus": {
+            "activity": "dnd5eactivity000",
+            "on": [
+              "initiative"
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xphb-r1-01",
+          "at": "2026-12-06T21:19:59.154Z",
+          "leavesNote": "Adding the same rolled number to allies within 30 ft who can see or hear the bard, and refusing the offer while the bard is Incapacitated, stay with the table."
+        },
+        "origin": "Dance 6"
+      },
+      "state": "played"
     },
     {
       "key": "xphb:feature:bard/glamour/14/unbreakable-majesty",
@@ -8081,11 +8127,75 @@
               "use-limit"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-06T21:25:56.788Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-bard-glamour-14-unbreakable-majesty",
+          "client": "gm",
+          "rule": "21991d7840f788cc2418986bc8941ea86abaf5b0921cc3738bd20a9902ca6b79"
+        },
+        "gates": {
+          "at": "2026-12-07T08:12:31.014Z",
+          "core": "0.301.0",
+          "rule": "21991d7840f788cc2418986bc8941ea86abaf5b0921cc3738bd20a9902ca6b79",
+          "emits": "0ce55b32c7a896563c54c23999efc5f29313d1cc337a01a76020ac5f775cec65",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c5b7cd26896dc3d586bc2983a5f137ff5ed61294e3d64ab0161e71e386c85b1d"
+          }
         }
       },
       "why": "First hit on a turn forces a Charisma save or the attack misses, while the presence lasts; data lacks the miss-on-failed-save rider.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "While the presence is on the bard, a hit on the bard offers the Recoil Save to the attacker at no Reaction cost; a failed save turns the hit into a miss; Incapacitated ends the presence.",
+        "entry": {
+          "endsWhen": {
+            "incapacitated": "bearer"
+          },
+          "triggers": [
+            {
+              "on": "isHit",
+              "free": true,
+              "if": {
+                "target.hasEffect": "unbreakable-majesty"
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "dnd5eactivity000",
+                  "target": "source",
+                  "free": true
+                },
+                {
+                  "type": "miss",
+                  "ifSourceFails": true
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xphb-r1b-04",
+          "at": "2026-12-06T21:19:25.853Z",
+          "leavesNote": "The window opens on every hit while the presence lasts: only the first hit on the bard in a given turn should get it, so later hits that turn are declined at the table."
+        },
+        "origin": "Glamour 14"
+      },
+      "state": "played"
     },
     {
       "key": "xphb:feature:bard/glamour/3/beguiling-magic",
@@ -8586,11 +8696,61 @@
               "follow-up-action"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T08:12:31.015Z",
+          "core": "0.301.0",
+          "rule": "3a7d4f31193a410376be4cfa499714593571827196cf302e7c9b34506d6e8ff8",
+          "emits": "c49cf55a6dc778f087648ea21ac9d4615ccf7e8449178c1e4ebafde1da973255",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "f3c88e166f0f7189c9d91784d7d38faf75eedba812598eed558a0fe2d9e0bf2b"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T08:20:12.670Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-bard-valor-14-battle-magic",
+          "client": "gm",
+          "rule": "3a7d4f31193a410376be4cfa499714593571827196cf302e7c9b34506d6e8ff8"
         }
       },
       "why": "Bonus Action weapon attack after casting an action-time spell; trigger rule, data has no activity or effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Right after the bard casts a one-action spell on its turn, the feature's Bonus Action is offered; taken, it opens one free weapon attack.",
+        "entry": {
+          "flurry": {
+            "activity": "CDIUzE7hwD60Lwrl",
+            "strikes": 1,
+            "weapons": true
+          },
+          "afterCast": {
+            "activity": "CDIUzE7hwD60Lwrl",
+            "castTime": "action",
+            "ownTurn": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xphb-r1b-05",
+          "at": "2026-12-06T21:19:15.297Z",
+          "leavesNote": "The item's Bonus Action can still be used by hand on a turn with no one-action spell cast; the table refuses it then."
+        },
+        "origin": "Valor 14"
+      },
+      "state": "played"
     },
     {
       "key": "xphb:feature:bard/valor/3/college-of-valor",
@@ -10441,8 +10601,8 @@
           "rule": "4a231dd05661ae91575321de47a8795588d7d2f633db09ab386e0efca8801d79"
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.377Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.016Z",
+          "core": "0.301.0",
           "rule": "4a231dd05661ae91575321de47a8795588d7d2f633db09ab386e0efca8801d79",
           "emits": "4151471b73dbd43b6fa135437f09aca69c04b2a9574c310439ce78ad8947cd6b",
           "passed": [
@@ -10666,11 +10826,68 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T08:12:31.016Z",
+          "core": "0.301.0",
+          "rule": "67bf3048c945a4498de18340fd3e3087f2be6bfb6cec9b747ac72aa9995700e8",
+          "emits": "65229f7e7275f45c8d97b496688a10032e7b1c8ee7a3d64586d66db285c14ed2",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ecbf96d40c2ee8047638d0a346a93f66e0a0542feca66b55b0e1049b807af527"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T08:26:11.926Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-cleric-trickery-17-improved-duplicity",
+          "client": "gm",
+          "rule": "67bf3048c945a4498de18340fd3e3087f2be6bfb6cec9b747ac72aa9995700e8"
         }
       },
       "why": "Advantage on attacks vs a creature near the illusion, plus healing when it ends; data only has a bare heal.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The cleric's attacks get Advantage against a foe standing next to the Invoke Duplicity illusion, wherever the cleric is.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "if": {
+                "source.summonNearTarget": {
+                  "item": "invoke-duplicity",
+                  "distance": 5,
+                  "units": "ft"
+                }
+              },
+              "do": [
+                {
+                  "type": "advantage"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xphb-r1b-01",
+          "at": "2026-12-06T21:19:19.129Z",
+          "leavesNote": "Advantage for allies' attacks near the illusion, and the heal when the illusion ends (the item's heal activity, used by hand)."
+        },
+        "origin": "Trickery 17"
+      },
+      "state": "played"
     },
     {
       "key": "xphb:feature:cleric/trickery/3/blessing-of-the-trickster",
@@ -11214,8 +11431,8 @@
       "legacyStatus": "played",
       "evidence": {
         "gates": {
-          "at": "2026-12-05T22:37:38.378Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.017Z",
+          "core": "0.301.0",
           "rule": "4142f17a5c95e1c97eec0e02d16abf2fe837200d629f0f4aec723189f8ab7d0a",
           "emits": "c1e21fd47e8ca2fa0ca36341c731e35196f9ddeab5865ec071d4fcb28687342f",
           "passed": [
@@ -16256,8 +16473,8 @@
           "rule": "e48531eb3dcdb01f975f6a653664be366f3b01c9ab8fc2eb94ed1dcaace44eeb"
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.381Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.019Z",
+          "core": "0.301.0",
           "rule": "e48531eb3dcdb01f975f6a653664be366f3b01c9ab8fc2eb94ed1dcaace44eeb",
           "emits": "763a5f8b372da7206c30381fc631faace82cb05b8ce8a5eeac29c00ad35d9a1b",
           "passed": [
@@ -16729,8 +16946,8 @@
           "rule": "808bdbe6bcb3a4a3c821e5a060a7f136c782582cae5e83565cd16776c8a2fedd"
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.382Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.019Z",
+          "core": "0.301.0",
           "rule": "808bdbe6bcb3a4a3c821e5a060a7f136c782582cae5e83565cd16776c8a2fedd",
           "emits": "92c7a9bdd5f255daa23a938b302af5a01674aad8ebac8140bc91842814d17fe7",
           "passed": [
@@ -17186,8 +17403,8 @@
           "confidence": 0.8
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.383Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.020Z",
+          "core": "0.301.0",
           "rule": "97243cdffd9138db1e7cd88f5539cc329a81ad04187c1b74b09d6c29f77aaff8",
           "emits": "52c855f7b94b1ee556945a762e98e9424f11fec2af86aeb464d231f5df12ca84",
           "passed": [
@@ -17343,8 +17560,8 @@
       "legacyStatus": "played",
       "evidence": {
         "gates": {
-          "at": "2026-12-05T22:37:38.383Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.020Z",
+          "core": "0.301.0",
           "rule": "8a3bf78339be8932ba81e056ccce8f14095d90317234350227fa1e3347ea4d6e",
           "emits": "4fca2c63206941c3d3e00b360634605f9e2e9a83c6ef7f787366045ff2a6ee19",
           "passed": [
@@ -19619,8 +19836,8 @@
           "rule": "be9c89a08969acd5e8ff11200374cc24c562f357111983caee38988385d9fb36"
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.385Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.021Z",
+          "core": "0.301.0",
           "rule": "be9c89a08969acd5e8ff11200374cc24c562f357111983caee38988385d9fb36",
           "emits": "b142912e07a249ebaa93542dfb4aa4f712cb75bcecd92fab1511d23c91d4315d",
           "passed": [
@@ -20195,8 +20412,8 @@
           "rule": "76bf2144d4df32884055f9224fbe6d7d3b3e3cfa5238cc069290b7a5a2861483"
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.385Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.022Z",
+          "core": "0.301.0",
           "rule": "76bf2144d4df32884055f9224fbe6d7d3b3e3cfa5238cc069290b7a5a2861483",
           "emits": "484afa680d2e2e6811501899de835d5534fe09b77cb0fa3ba7ad9f0934d9fb9e",
           "passed": [
@@ -20499,8 +20716,8 @@
           "rule": "67f4a6fd5a2ca202681cd0c5bd0245ce4a1b87195832dfcbb7058ed5267a8418"
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.386Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.022Z",
+          "core": "0.301.0",
           "rule": "67f4a6fd5a2ca202681cd0c5bd0245ce4a1b87195832dfcbb7058ed5267a8418",
           "emits": "170eeede6027335abd874ceee1366047104d40531596dbc92c079d4dc9a0deff",
           "passed": [
@@ -21843,8 +22060,8 @@
           "rule": "298735adb169ebea0359fe7e951ae41491c914fe62a40b4433c7e9a8505b4f48"
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.387Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.023Z",
+          "core": "0.301.0",
           "rule": "298735adb169ebea0359fe7e951ae41491c914fe62a40b4433c7e9a8505b4f48",
           "emits": "a958dbdcd46eb5ba091a5bc64df340ccfc49229ff7a9ac9f52f137ad7bc69d90",
           "passed": [
@@ -22449,8 +22666,8 @@
           "rule": "cee8d5cadf2e8701bd6014a4b730d5c50ab43adcef3e0f38dc7ce9225eb7f1ba"
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.388Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.024Z",
+          "core": "0.301.0",
           "rule": "cee8d5cadf2e8701bd6014a4b730d5c50ab43adcef3e0f38dc7ce9225eb7f1ba",
           "emits": "11d3809fa902c7aaf72099f42ef09f0661e95b09e31c786e1bd4263c95bd7b34",
           "passed": [
@@ -23143,8 +23360,8 @@
           "rule": "aaee56738e7a4bdd25193b3aea0360dd787bb35e840153c105c217b56d018eb5"
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.388Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.024Z",
+          "core": "0.301.0",
           "rule": "aaee56738e7a4bdd25193b3aea0360dd787bb35e840153c105c217b56d018eb5",
           "emits": "56640782fc1d136d99a42a6b72b406cf831f5cb5f4f699346efd5cc5adc72be2",
           "passed": [
@@ -23213,8 +23430,8 @@
       "legacyStatus": "played",
       "evidence": {
         "gates": {
-          "at": "2026-12-05T22:37:38.388Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.024Z",
+          "core": "0.301.0",
           "rule": "5caf36635b62a991a132ff667e1f356d2de837e26b6f198a518cef34d009d1a0",
           "emits": "8cc0755986d4053d6c802aec7e070e307a7d1b3caac3c00b61df3ee3465794bc",
           "passed": [
@@ -27790,8 +28007,8 @@
           "because": "ignoresResistance"
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.390Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.026Z",
+          "core": "0.301.0",
           "rule": "a522c13b74e0a5f3274b43a52c0e1fa74c8ea131a9c236545776618b0378e263",
           "emits": "1443987c58587698512d7848fdbbaa25cbf7e6ac192f149914549c63e826b076",
           "passed": [
@@ -33088,8 +33305,8 @@
           "rule": "6627a0e6ff52436f83d62d8b48e5d30d362bb258dbca1dc52867b27bd35318da"
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.393Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.028Z",
+          "core": "0.301.0",
           "rule": "6627a0e6ff52436f83d62d8b48e5d30d362bb258dbca1dc52867b27bd35318da",
           "emits": "68d71feaa21119dc3a18c8f89e0461e6044c00a8612e482cad8e7ef1a1ff16b6",
           "passed": [
@@ -47713,8 +47930,8 @@
           "because": "emanation"
         },
         "reading": {
-          "at": "2026-12-05T22:37:38.399Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.033Z",
+          "core": "0.301.0",
           "rule": "890ef1be75d6aa8845f3e281e0f5e0949622de727ee8069354dd78d24536c72c",
           "item": "cd1da3b237087cd396ab44d936626904e3fb9be121abfa34dc7984880765b865",
           "delta": [
@@ -47728,8 +47945,8 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.399Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.033Z",
+          "core": "0.301.0",
           "rule": "890ef1be75d6aa8845f3e281e0f5e0949622de727ee8069354dd78d24536c72c",
           "emits": "e62da9174e275c604c75442b4c82390685418273119a365ecca437a5b7c8ea87",
           "passed": [
@@ -49325,8 +49542,8 @@
           "confidence": 0.75
         },
         "reading": {
-          "at": "2026-12-05T22:37:38.402Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.035Z",
+          "core": "0.301.0",
           "rule": "9b5e2e86a9326f9729592c951ceec3304e37da334a76abeb521afb6536443ef7",
           "item": "b71d280edfd03e417fda051d4d592658a76d9257ba8bec628669950546f28a64",
           "delta": [
@@ -49340,8 +49557,8 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.402Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.035Z",
+          "core": "0.301.0",
           "rule": "9b5e2e86a9326f9729592c951ceec3304e37da334a76abeb521afb6536443ef7",
           "emits": "6b20ea442cb8e768511af0cb273f75068fd6bd9c9cc4a8d9ab3f90b9046e9273",
           "passed": [
@@ -49507,8 +49724,8 @@
           "because": "emanation"
         },
         "reading": {
-          "at": "2026-12-05T22:37:38.404Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.036Z",
+          "core": "0.301.0",
           "rule": "09d553d140a6d394550f690b18cfc83425dbffe329c03320ae17c65675b4437c",
           "item": "2bdb607dab249df03c8f93fe8efc348e70578c7f34d4fc383368b6b7601309a6",
           "delta": [
@@ -49522,8 +49739,8 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.404Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.036Z",
+          "core": "0.301.0",
           "rule": "09d553d140a6d394550f690b18cfc83425dbffe329c03320ae17c65675b4437c",
           "emits": "559f5d81fb3f6fb68e60e8fdc0a8ba6cf3906d6d6fc3a4e2cdc4672ee7d2ffea",
           "passed": [
@@ -51922,8 +52139,8 @@
           "because": "emanation"
         },
         "reading": {
-          "at": "2026-12-05T22:37:38.408Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.039Z",
+          "core": "0.301.0",
           "rule": "345576138ae3c1c66b3f697190e9dfa30fa496ef4c92e9dd327a2f05f3c40c13",
           "item": "7ff9a799899df7b616b77658e22724c00396c1245af044d89299cfbbdb7b4e49",
           "delta": [
@@ -51937,8 +52154,8 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-05T22:37:38.408Z",
-          "core": "0.300.1",
+          "at": "2026-12-07T08:12:31.039Z",
+          "core": "0.301.0",
           "rule": "345576138ae3c1c66b3f697190e9dfa30fa496ef4c92e9dd327a2f05f3c40c13",
           "emits": "33c4e43c6e311c39aa10945ec47da42f247fedc0c5fe5c785c306c332a3a94d5",
           "passed": [
@@ -70292,11 +70509,73 @@
               "death-trigger"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T08:12:31.045Z",
+          "core": "0.301.0",
+          "rule": "6358bbfc04c84662a0ec293553480be6bebe81a472b91b6a9ce8364c16a3f2d1",
+          "emits": "5c26a9265906fb9bf6fd4756aaa4d76fa350e396c39bea8dc98d1195334371cb",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b7efb4dea974fab64848d278dd93d7cb23d4375eaed8de3226f41cea90c8779e"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T08:28:43.612Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-spell-magic-jar",
+          "client": "gm",
+          "rule": "6358bbfc04c84662a0ec293553480be6bebe81a472b91b6a9ce8364c16a3f2d1"
         }
       },
       "why": "entry: possession save, soul trapping, incapacitated host, ending on death and return rules need timing beyond the activities",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The casting activity puts the Catatonic effect on the caster with no target picked; while it lasts the caster has Speed 0 and cannot react.",
+        "entry": {
+          "ranges": {
+            "rWrSlmlxvdtAcieq": {
+              "units": "self"
+            }
+          },
+          "noReactions": [
+            "JUeiirjbzslhBtNL"
+          ],
+          "effectChanges": {
+            "JUeiirjbzslhBtNL": [
+              {
+                "key": "system.attributes.movement.multiplier",
+                "type": "override",
+                "value": "0"
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xphb-r1b-03",
+          "at": "2026-12-06T21:19:20.906Z",
+          "leavesNote": "Possession and control of the host, swapped hit points and physical scores, the 24-hour immunity, range checks, the return, host death and the container's fate stay with the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xphb:spell:magic-missile",

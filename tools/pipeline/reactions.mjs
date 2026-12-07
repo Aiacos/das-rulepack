@@ -111,6 +111,7 @@ export const EXCLUDED_REACTION = Object.freeze({
   "light.color": "a colour code: no word, and nothing a rule asserts",
   "light.animation": "an animation type, a free string of Foundry's",
   "light.activity": "the activity of a caster light: only with on caster",
+  "light.sunlight": "the light counts as sunlight: no word says what sunlight does to a creature",
   "triggers.reaction.via": "a declaration carried by the item's effects on another creature: who reacts changes, no word",
   "triggers.reaction.fromEffect": "only one effect of the item carries it: needs via, which is refused",
   "triggers.reaction.by": "only damage from some creatures: for an effect's isDamaged, not a reaction",

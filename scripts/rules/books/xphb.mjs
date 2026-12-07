@@ -124,6 +124,85 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "tandem-footwork",
+    "name": "Tandem Footwork",
+    "page": 64,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Dance 6",
+    "adds": "When the bard first gets an Initiative value, the engine offers the item's activity: it spends a Bardic Inspiration use, rolls the die and adds it to the bard's Initiative.",
+    "entry": {
+      "rollBonus": {
+        "activity": "dnd5eactivity000",
+        "on": [
+          "initiative"
+        ]
+      }
+    }
+  },
+
+  {
+    "identifier": "unbreakable-majesty",
+    "name": "Unbreakable Majesty",
+    "page": 66,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Glamour 14",
+    "adds": "While the presence is on the bard, a hit on the bard offers the Recoil Save to the attacker at no Reaction cost; a failed save turns the hit into a miss; Incapacitated ends the presence.",
+    "entry": {
+      "endsWhen": {
+        "incapacitated": "bearer"
+      },
+      "triggers": [
+        {
+          "on": "isHit",
+          "free": true,
+          "if": {
+            "target.hasEffect": "unbreakable-majesty"
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "dnd5eactivity000",
+              "target": "source",
+              "free": true
+            },
+            {
+              "type": "miss",
+              "ifSourceFails": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "battle-magic",
+    "name": "Battle Magic",
+    "page": 67,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Valor 14",
+    "adds": "Right after the bard casts a one-action spell on its turn, the feature's Bonus Action is offered; taken, it opens one free weapon attack.",
+    "entry": {
+      "flurry": {
+        "activity": "CDIUzE7hwD60Lwrl",
+        "strikes": 1,
+        "weapons": true
+      },
+      "afterCast": {
+        "activity": "CDIUzE7hwD60Lwrl",
+        "castTime": "action",
+        "ownTurn": true
+      }
+    }
+  },
+
+  {
     "identifier": "radiance-of-the-dawn",
     "name": "Radiance of the Dawn",
     "page": 74,
@@ -139,6 +218,36 @@ export const RULES = book(BOOK, [
         "units": "ft",
         "dispels": 9
       }
+    }
+  },
+
+  {
+    "identifier": "improved-duplicity",
+    "name": "Improved Duplicity",
+    "page": 76,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Trickery 17",
+    "adds": "The cleric's attacks get Advantage against a foe standing next to the Invoke Duplicity illusion, wherever the cleric is.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "if": {
+            "source.summonNearTarget": {
+              "item": "invoke-duplicity",
+              "distance": 5,
+              "units": "ft"
+            }
+          },
+          "do": [
+            {
+              "type": "advantage"
+            }
+          ]
+        }
+      ]
     }
   },
 
@@ -451,5 +560,40 @@ export const RULES = book(BOOK, [
     "partial": {
       "target-state": 1
     }
+  },
+
+  {
+    "identifier": "magic-jar",
+    "name": "Magic Jar",
+    "page": 294,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The casting activity puts the Catatonic effect on the caster with no target picked; while it lasts the caster has Speed 0 and cannot react.",
+    "entry": {
+      "ranges": {
+        "rWrSlmlxvdtAcieq": {
+          "units": "self"
+        }
+      },
+      "noReactions": [
+        "JUeiirjbzslhBtNL"
+      ],
+      "effectChanges": {
+        "JUeiirjbzslhBtNL": [
+          {
+            "key": "system.attributes.movement.multiplier",
+            "type": "override",
+            "value": "0"
+          }
+        ]
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
   }
 ]);
