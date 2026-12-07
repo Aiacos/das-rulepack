@@ -1953,6 +1953,47 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-red-slaad-injecting-claw",
+    "name": "Injecting Claw",
+    "page": 285,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Red Slaad",
+    "adds": "The curse from the chained save lands only on a Humanoid that does not already carry a curse from this claw.",
+    "entry": {
+      "effectsIf": {
+        "target.creatureType": "humanoid",
+        "not": {
+          "target.hasEffect": "injecting-claw"
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "xmm-revenant-vow-of-revenge",
+    "name": "Vow of Revenge",
+    "page": 259,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Revenant",
+    "adds": "A new use of the curse activity removes the Cursed effect the revenant placed earlier, so only the newest target stays cursed.",
+    "entry": {
+      "endsWhen": {
+        "reused": true
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-roper-tentacle",
     "name": "Tentacle",
     "page": 262,
@@ -1978,6 +2019,27 @@ export const RULES = book(BOOK, [
       "no-key": 2,
       "use-limit": 1
     }
+  },
+
+  {
+    "identifier": "xmm-sahuagin-baron-fiendish-blood",
+    "name": "Fiendish Blood",
+    "page": 265,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Sahuagin Baron",
+    "adds": "The curse placed on a failed save ends at its bearer's rest, and while it lasts the bearer gets nothing from being Invisible.",
+    "entry": {
+      "effectsExpire": "shortRest",
+      "revealsInvisible": true
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
   },
 
   {

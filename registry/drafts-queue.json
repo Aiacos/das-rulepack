@@ -8891,27 +8891,11 @@
     "confidence": 0.8
   },
   {
-    "key": "xmm:monster:red-slaad/action/injecting-claw",
-    "reason": "person",
-    "by": "drafter-v010",
-    "why": "the item's save already applies the curse; the rest is a slow gestation over days with a type and prior-curse gate, no drafter key",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xmm:monster:reef-shark/trait/pack-tactics",
     "reason": "person",
     "by": "drafter-w13-44",
     "why": "advantage when an ally stands next to the target: that fact is not offered and no drafter step grants advantage",
     "confidence": 0.85
-  },
-  {
-    "key": "xmm:monster:revenant/bonus/vow-of-revenge",
-    "reason": "code",
-    "by": "drafter-v010",
-    "why": "the item applies the curse; ending it when the bonus action is reused on someone else needs state across uses",
-    "confidence": 0.85,
-    "reoffered": true
   },
   {
     "key": "xmm:monster:roper/action/reel",
@@ -8926,22 +8910,6 @@
     "by": "drafter-v010",
     "why": "targets a worn object; a stacking gear penalty with destruction thresholds has no drafter key, and the effect is not linked to the save",
     "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:sahuagin-baron/reaction/fiendish-blood",
-    "reason": "person",
-    "by": "drafter-v010",
-    "why": "the item's save already deals the acid and applies the slowing curse; the invisibility denial and the fiend sensing have no key",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:salamander-inferno-master/action/inferno-blast",
-    "reason": "person",
-    "by": "drafter-v010",
-    "why": "burning on the bearer's turn start with exhaustion per tick needs a step bound to the bearer that drafter keys lack; the rest is data",
-    "confidence": 0.8,
     "reoffered": true
   },
   {

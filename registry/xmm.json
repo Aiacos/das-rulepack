@@ -83588,6 +83588,14 @@
             }
           }
         },
+        "played": {
+          "at": "2026-12-07T12:32:54.407Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-gulthias-blight-action-life-draining-root",
+          "client": "gm",
+          "rule": "6f0c7e54111756e1b052703d542d271e246d5fdb5b27ed9b1ec846bfe5ada1c3"
+        },
         "reading": {
           "at": "2026-12-07T12:25:16.040Z",
           "core": "0.301.0",
@@ -83619,14 +83627,6 @@
           "items": {
             "official": "629dc46c8499ac1723d3b07fd76ccd34554944bfa35b56db882d0ed346caa80a"
           }
-        },
-        "played": {
-          "at": "2026-12-07T12:32:54.407Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-gulthias-blight-action-life-draining-root",
-          "client": "gm",
-          "rule": "6f0c7e54111756e1b052703d542d271e246d5fdb5b27ed9b1ec846bfe5ada1c3"
         }
       },
       "sources": {
@@ -84639,6 +84639,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T12:34:21.174Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-haunting-revenant-action-invitation",
+          "client": "gm",
+          "rule": "02d83c8ba467897d6ee8c7f67afa1e58cc094ec701aeef6c67db2217aab9d674"
+        },
         "reading": {
           "at": "2026-12-07T12:25:16.045Z",
           "core": "0.301.0",
@@ -84670,14 +84678,6 @@
           "items": {
             "official": "bd5b1437dcd6619a70fa113ef2446169caaab75ffe626abd144159a8a0e343f2"
           }
-        },
-        "played": {
-          "at": "2026-12-07T12:34:21.174Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-haunting-revenant-action-invitation",
-          "client": "gm",
-          "rule": "02d83c8ba467897d6ee8c7f67afa1e58cc094ec701aeef6c67db2217aab9d674"
         }
       },
       "why": "Swallowing: teleport into the revenant's space and cover; data lacks the swallowed state beyond a cover status.",
@@ -87870,6 +87870,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T12:35:40.392Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-hook-horror-action-hook",
+          "client": "gm",
+          "rule": "67487432d8a05a4c6108fbfa983670ed5a1a75fd9c6e842fc28bf6ebc075eed0"
+        },
         "reading": {
           "at": "2026-12-07T12:25:16.049Z",
           "core": "0.301.0",
@@ -87901,14 +87909,6 @@
           "items": {
             "official": "de7bf6d575e1ac61a4800c0493b9503ba5b1f9553b9a6a586e77b5e453de966f"
           }
-        },
-        "played": {
-          "at": "2026-12-07T12:35:40.392Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-hook-horror-action-hook",
-          "client": "gm",
-          "rule": "67487432d8a05a4c6108fbfa983670ed5a1a75fd9c6e842fc28bf6ebc075eed0"
         }
       },
       "why": "Pushes only Large or smaller targets; forced movement with a size limit.",
@@ -92618,6 +92618,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T12:41:02.590Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-juvenile-shadow-dragon-trait-living-shadow",
+          "client": "gm",
+          "rule": "15cde69b372cd09712931a797bffb5d91860b29eb76fdaf6ed920cae1a21350a"
+        },
         "reading": {
           "at": "2026-12-07T12:25:16.064Z",
           "core": "0.301.0",
@@ -92654,14 +92662,6 @@
           "items": {
             "official": "67bdf7c6fcb026967cf5e67055391f651fc842d338c4c1906fa8d39369dd6652"
           }
-        },
-        "played": {
-          "at": "2026-12-07T12:41:02.590Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-juvenile-shadow-dragon-trait-living-shadow",
-          "client": "gm",
-          "rule": "15cde69b372cd09712931a797bffb5d91860b29eb76fdaf6ed920cae1a21350a"
         }
       },
       "why": "Resistance only while in dim light or darkness; the effect is unconditional, so a lighting condition is needed.",
@@ -93753,6 +93753,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T12:42:21.272Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-kraken-action-fling",
+          "client": "gm",
+          "rule": "a3b9aa2c3882c2c38b9fb687018998870f36e6b35b2a6d628a4d069f749b17dc"
+        },
         "reading": {
           "at": "2026-12-07T12:25:16.067Z",
           "core": "0.301.0",
@@ -93784,14 +93792,6 @@
           "items": {
             "official": "216dc235f131044b2db3bc24bbab0daa6d670840d6409d88a15b310b0b981362"
           }
-        },
-        "played": {
-          "at": "2026-12-07T12:42:21.272Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-kraken-action-fling",
-          "client": "gm",
-          "rule": "a3b9aa2c3882c2c38b9fb687018998870f36e6b35b2a6d628a4d069f749b17dc"
         }
       },
       "why": "Requires a grappled creature, relocates it, applies half damage and prone regardless of the save; needs custom handling.",
@@ -124152,7 +124152,7 @@
       "edition": "2024",
       "owner": "Red Slaad",
       "section": "action",
-      "identifier": "injecting-claw",
+      "identifier": "xmm-red-slaad-injecting-claw",
       "page": 285,
       "srd": false,
       "text": {
@@ -124205,11 +124205,75 @@
               "target-state"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T12:45:17.763Z",
+          "core": "0.301.0",
+          "rule": "00cd9beba1eda0c9f5962f945b9bea83119b03706ec85317ad7f54da76669546",
+          "item": "b4c93838954a5b23c296cff089b63fe9502113f0a2042040d09cae7ee4bc8e46",
+          "delta": [
+            "effectsIf"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "injecting-claw",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T12:45:17.764Z",
+          "core": "0.301.0",
+          "rule": "00cd9beba1eda0c9f5962f945b9bea83119b03706ec85317ad7f54da76669546",
+          "emits": "46216cd9e0a7f86e70fa682529de9b4fd30ddabdfb5bd5c68b9d0614fc344450",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b4c93838954a5b23c296cff089b63fe9502113f0a2042040d09cae7ee4bc8e46"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T12:52:15.283Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-red-slaad-action-injecting-claw",
+          "client": "gm",
+          "rule": "00cd9beba1eda0c9f5962f945b9bea83119b03706ec85317ad7f54da76669546"
         }
       },
       "why": "Conditional on target type and not already cursed; delayed long-term curse with tadpole; data gives only a save and generic effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmInjectingClaw0": "xmm-red-slaad-injecting-claw"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The curse from the chained save lands only on a Humanoid that does not already carry a curse from this claw.",
+        "entry": {
+          "effectsIf": {
+            "target.creatureType": "humanoid",
+            "not": {
+              "target.hasEffect": "injecting-claw"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r6-06",
+          "at": "2026-12-07T12:44:56.089Z",
+          "leavesNote": "The save is still rolled by non-Humanoids; the egg's gestation, its last-day weakness, the hatching and host death, and curses from other slaad features stay with the GM."
+        },
+        "origin": "Red Slaad"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:red-slaad/action/multiattack",
@@ -125270,7 +125334,7 @@
       "edition": "2024",
       "owner": "Revenant",
       "section": "bonus",
-      "identifier": "vow-of-revenge",
+      "identifier": "xmm-revenant-vow-of-revenge",
       "page": 259,
       "srd": false,
       "text": {
@@ -125308,7 +125372,8 @@
           },
           "differences": [
             "statuses"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -125336,11 +125401,78 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T12:45:17.769Z",
+          "core": "0.301.0",
+          "rule": "34b66b3535439257c3e838def81724e56126b37ac70ed4882ccec39192959e94",
+          "item": "96ab18c41e9ab2fb785b042b205e1bdbe2e5ac7bb7871cdd57b2255cb3ba6035",
+          "delta": [
+            "endsWhen"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "vow-of-revenge",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T12:45:17.769Z",
+          "core": "0.301.0",
+          "rule": "34b66b3535439257c3e838def81724e56126b37ac70ed4882ccec39192959e94",
+          "emits": "109b21e8b8257e4da545866c13c36e66d22c1352c2322045b84f0eee86c88897",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "96ab18c41e9ab2fb785b042b205e1bdbe2e5ac7bb7871cdd57b2255cb3ba6035"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T12:53:32.011Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-revenant-bonus-vow-of-revenge",
+          "client": "gm",
+          "rule": "34b66b3535439257c3e838def81724e56126b37ac70ed4882ccec39192959e94"
         }
       },
       "why": "Curse ends when the use is spent on a different creature; end-on-event and tracking of the target needed.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "LuIttybjU4f7tGCs": "xmm-revenant-vow-of-revenge"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A new use of the curse activity removes the Cursed effect the revenant placed earlier, so only the newest target stays cursed.",
+        "entry": {
+          "endsWhen": {
+            "reused": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r6-06",
+          "at": "2026-12-07T12:44:58.884Z",
+          "leavesNote": "Sensing the cursed creature's distance and direction, across planes too, and the sight requirement on the chosen target stay with the GM."
+        },
+        "origin": "Revenant"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:revenant/trait/regeneration",
@@ -127300,7 +127432,7 @@
       "edition": "2024",
       "owner": "Sahuagin Baron",
       "section": "reaction",
-      "identifier": "fiendish-blood",
+      "identifier": "xmm-sahuagin-baron-fiendish-blood",
       "page": 265,
       "srd": false,
       "text": {
@@ -127337,7 +127469,8 @@
           ],
           "data": {
             "sha256": "2b49dd5bbc060f31d73ae19756d43f6862887683939395d820a789af3a41a795"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -127366,11 +127499,78 @@
               "use-time-choice"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T12:45:17.777Z",
+          "core": "0.301.0",
+          "rule": "82edf2339e0ecc8806d00f9543bb96c76bd8b0c146ff603f91a3e2ad2741f350",
+          "item": "940b6ed815b56956c02590f969c79d2afaf938d6ee9237a4f00f7281779a1dc6",
+          "delta": [
+            "effectsExpire",
+            "revealsInvisible"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "fiendish-blood",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T12:45:17.777Z",
+          "core": "0.301.0",
+          "rule": "82edf2339e0ecc8806d00f9543bb96c76bd8b0c146ff603f91a3e2ad2741f350",
+          "emits": "9bba19034bf195d488d32f8f7549cbaadb5c69632b79b4c019458c0a4c1ccece",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "940b6ed815b56956c02590f969c79d2afaf938d6ee9237a4f00f7281779a1dc6"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T12:54:52.656Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-sahuagin-baron-reaction-fiendish-blood",
+          "client": "gm",
+          "rule": "82edf2339e0ecc8806d00f9543bb96c76bd8b0c146ff603f91a3e2ad2741f350"
         }
       },
       "why": "Reaction on taking piercing or slashing damage, emanation save, acid damage and a lasting curse with several riders",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmFiendishBlood0": "xmm-sahuagin-baron-fiendish-blood"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The curse placed on a failed save ends at its bearer's rest, and while it lasts the bearer gets nothing from being Invisible.",
+        "entry": {
+          "revealsInvisible": true,
+          "effectsExpire": "shortRest"
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r6-07",
+          "at": "2026-12-07T12:45:01.660Z",
+          "leavesNote": "Who the reaction catches: the engine lays no 5-foot emanation for a reaction, so picking the creatures in it, and Fiends sensing the cursed one, stay with the GM."
+        },
+        "origin": "Sahuagin Baron"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:sahuagin-baron/trait/blood-frenzy",
@@ -128509,7 +128709,7 @@
       "edition": "2024",
       "owner": "Salamander Inferno Master",
       "section": "action",
-      "identifier": "inferno-blast",
+      "identifier": "xmm-salamander-inferno-master-inferno-blast",
       "page": 267,
       "srd": false,
       "text": {
@@ -128570,11 +128770,83 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T12:45:17.783Z",
+          "core": "0.301.0",
+          "rule": "1903b3d7ef6bf270d3321efaa5770ae3a63d9f7e7ed7063eedd6a4d2d7353e72",
+          "item": "b4d44e37e15daa97b465dad07f9182d87e6144708f7e989cfe7c47401fe2fe6c",
+          "delta": [],
+          "same": [],
+          "changes": [
+            "triggers"
+          ],
+          "triggers": "drops",
+          "original": "inferno-blast",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T12:45:17.783Z",
+          "core": "0.301.0",
+          "rule": "1903b3d7ef6bf270d3321efaa5770ae3a63d9f7e7ed7063eedd6a4d2d7353e72",
+          "emits": "12c18b733bde3d84b49cf149a4885422ccf2bc37ab6a414b5ecea6474206aa4c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b4d44e37e15daa97b465dad07f9182d87e6144708f7e989cfe7c47401fe2fe6c"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T12:56:34.635Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-salamander-inferno-master-action-inferno-blast",
+          "client": "gm",
+          "rule": "1903b3d7ef6bf270d3321efaa5770ae3a63d9f7e7ed7063eedd6a4d2d7353e72"
         }
       },
       "why": "Recharge area save with ongoing burn at turn start replacing normal burning and exhaustion per tick; data lacks the ongoing part",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmInfernoBlast00": "xmm-salamander-inferno-master-inferno-blast"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature that failed the save takes the item's own 1d10 fire activity whenever its turn begins, while the item's effect stays on it.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "startOfTurn",
+              "via": "effect",
+              "fromEffect": "1iIWiccK8q8PaDMM",
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "bearer",
+                  "activity": "cuIDOQ2o3dMRhqzd"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r6-07",
+          "at": "2026-12-07T12:45:04.526Z",
+          "leavesNote": "The extra Exhaustion level at each burn, and putting the flames out (an action, water, or the GM removing the effect), stay with the GM; the item's own effect is left as its data has it."
+        },
+        "origin": "Salamander Inferno Master"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:salamander-inferno-master/action/multiattack",
