@@ -1270,11 +1270,53 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T09:32:10.242Z",
+          "core": "0.301.0",
+          "rule": "e6b5110eb78865a838acb6b257038851488038a9dfba839af1521d56d3d1bc35",
+          "emits": "6c093c1cda91bd56cf66a63d4605fac115e8b9f699e6a67807f6da2600be121c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c9bad7c2c5764decf3861ed4dd416e81a7fa47ab11573e19886d3ba9676facb8"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T10:00:26.141Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-boon-of-poison-mastery",
+          "client": "gm",
+          "rule": "e6b5110eb78865a838acb6b257038851488038a9dfba839af1521d56d3d1bc35"
         }
       },
       "why": "Poison and Poisoned immunities are missing from data; once-per-turn maximized poison dice needs a rule.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The bearer of the boon is immune to the Poisoned condition, held by the engine as an effect on the actor while the feat is there.",
+        "entry": {
+          "grantsConditionImmunities": [
+            "poisoned"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r1-03",
+          "at": "2026-12-07T09:31:34.974Z",
+          "leavesNote": "Immunity to Poison damage (no engine key grants a damage immunity without an effect in the data) and the once-per-turn maximized Poison dice stay manual."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:boon-of-revelry",
@@ -1328,11 +1370,54 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T09:32:10.242Z",
+          "core": "0.301.0",
+          "rule": "6b8c7e53a40ee18aebc6fb7639655034ce75faa583c71a8d64b042a222a5bb30",
+          "emits": "724432bb508b181f6b1bedc7ee55ebf0ada68db4ead7d59db475ba6e8a118603",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "05f69f6e6b8c54483cb366183450e4b506fbda0f834505b733ca5ddac309c437"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T09:41:57.778Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-boon-of-revelry",
+          "client": "gm",
+          "rule": "6b8c7e53a40ee18aebc6fb7639655034ce75faa583c71a8d64b042a222a5bb30"
         }
       },
       "why": "Data lacks the prepared spell, free cast, no components and concentration protection, and the singing restriction.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Damage asks the bearer for no Constitution save while all it concentrates on is Otto's dance spell (official and DDB identifiers).",
+        "entry": {
+          "keepsConcentration": [
+            "ottos-irresistible-dance",
+            "irresistible-dance"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r1-03",
+          "at": "2026-12-07T09:31:37.113Z",
+          "leavesNote": "Granting and preparing the spell, its free cast per Long Rest, casting it without components, and the no-verbal-spells and singing riders on the charmed dancer stay manual."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:boon-of-terror",
@@ -1389,11 +1474,53 @@
               "trigger-filter"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T09:32:10.243Z",
+          "core": "0.301.0",
+          "rule": "04ecee13c3fc681c714dd9cb686c7d837aaa0e7d40c95c20113b9a72ef918371",
+          "emits": "c435b01f198030bb486657f8eb204d823ae8b3d7da5139336116ae89714ed8bb",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "a016a597bd0acae3de718453323b0a9236c5051bb0e7000b3e0862408875d82f"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T10:01:32.347Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-boon-of-terror",
+          "client": "gm",
+          "rule": "04ecee13c3fc681c714dd9cb686c7d837aaa0e7d40c95c20113b9a72ef918371"
         }
       },
       "why": "Frightened immunity missing in data; reaction on a creature's turn start with a forced-movement save needs a trigger.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The bearer of the boon is immune to the Frightened condition, held by the engine as an effect on the actor while the feat is there.",
+        "entry": {
+          "grantsConditionImmunities": [
+            "frightened"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r1-03",
+          "at": "2026-12-07T09:31:39.238Z",
+          "leavesNote": "The reaction when a frightened foe starts its turn nearby (no such moment in the engine; the save activity is used by hand) and the Intimidation proficiency and expertise stay manual."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:boon-of-the-bright-sun",
@@ -1553,11 +1680,54 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T09:32:10.244Z",
+          "core": "0.301.0",
+          "rule": "7753e5cc25db638a4c18eea28d1d6e830257bad43da968392b1e067463d9847f",
+          "emits": "72bf0ecb23f71a59a18f0ffda8dc82de7cd4d0f5adba831a2a96b1c6affede80",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "90552755c9aeba26fbd8c41ab0f02719704279f8b174709ab9ea5bd474ed82d5"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T09:44:23.549Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-boon-of-the-furious-storm",
+          "client": "gm",
+          "rule": "7753e5cc25db638a4c18eea28d1d6e830257bad43da968392b1e067463d9847f"
         }
       },
       "why": "Resistance and Bloodied-only immunity are absent from data; disadvantage on saves against own lightning/thunder spells.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The bearer always resists lightning and thunder damage, held by an engine effect the official item lacks.",
+        "entry": {
+          "grantsResistances": [
+            "lightning",
+            "thunder"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r1-04",
+          "at": "2026-12-07T09:31:41.321Z",
+          "leavesNote": "The bloodied-only immunity stays a manual toggle of the item's disabled effect; disadvantage on saves against the bearer's own storm spells is judged at the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:boon-of-the-soul-drinker",
@@ -2188,11 +2358,54 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T09:32:10.247Z",
+          "core": "0.301.0",
+          "rule": "4cda744bad9fb4f4097e29bca22575da9c055b1805c64c54df236111a2fc7214",
+          "emits": "90bd8916110ed790cf70a0515b9cdb4d4c70eff85edda9ba7512951def10c427",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "3b551382be2bcf17e184489477b4d5668db9818d0246c8746f1ef7d4e311151f"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T09:48:07.335Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-genie-magic",
+          "client": "gm",
+          "rule": "4cda744bad9fb4f4097e29bca22575da9c055b1805c64c54df236111a2fc7214"
         }
       },
       "why": "Cast a chosen spell as a Magic action with slot level scaling by character level; a choice at use time.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Using Wish Magic holds a free cast: the next level 1 spell goes off with no slot and no further action cost.",
+        "entry": {
+          "freeCast": {
+            "activity": "ZR8HE1j8bA1IO8JV",
+            "maxLevel": 1
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r1-05",
+          "at": "2026-12-07T09:31:45.761Z",
+          "leavesNote": "Table checks the spell is on the Sorcerer list and takes an action (bonus-action ones are admitted), and casts it at level 2 from character level 11, level 3 from 17."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:harper-agent",
@@ -2294,11 +2507,56 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T09:32:10.249Z",
+          "core": "0.301.0",
+          "rule": "f850a72c317e02e1e40e61c04b344cf0ef53eb8855827971a09924ddca1431c6",
+          "emits": "387b305b984377c71ecc9f4547ce838974f56c90427c90c7a207a2b61690d137",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "15e280993396e3dc40bd973c6734aaeec01c5459d1ca1ba2697b0235628a2218"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T09:49:35.149Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-harper-teamwork",
+          "client": "gm",
+          "rule": "f850a72c317e02e1e40e61c04b344cf0ef53eb8855827971a09924ddca1431c6"
         }
       },
       "why": "Help-linked disadvantage on the first save and ending Frightened or Paralyzed on an ally after a save; data has a bare effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The Withering Wordplay mark is spent by the marked creature's first saving throw, and ends at the start of the bearer's next turn at the latest.",
+        "entry": {
+          "breaksOn": [
+            "save"
+          ],
+          "effectEnds": {
+            "BaE0kAZ4BsdIqdx6": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r1-06",
+          "at": "2026-12-07T09:31:47.945Z",
+          "leavesNote": "Using the activity when the bearer Helps an ally's attack is manual; Inspiring Willpower (ending Frightened or Paralyzed on an ally after the bearer's own successful save) is left to the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:lordly-resolve",
@@ -2387,11 +2645,54 @@
               }
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T09:32:10.250Z",
+          "core": "0.301.0",
+          "rule": "b1a995ee19a50be92c6d3f2160be50eed095a7d43dfd261f47d2a3846e9bf63d",
+          "emits": "129616e1a88e8081403b81cbc336d757fc3eccf997bab9b25385ff7190cefc19",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "8003ee5594bce4e9b8baaf56e2b863162067b981d95e3e67a39f12b7dacb26df"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T09:50:49.423Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-lordly-resolve",
+          "client": "gm",
+          "rule": "b1a995ee19a50be92c6d3f2160be50eed095a7d43dfd261f47d2a3846e9bf63d"
         }
       },
       "why": "Group buff lasting a minute: stand-up reaction, charm and fear immunity or advantage on new saves; ends on incapacitation.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Each Prone target of Standard Bearer is asked whether to spend its Reaction to get up, and the bolster ends on every target once the bearer is Incapacitated.",
+        "entry": {
+          "standsWithReaction": true,
+          "endsWhen": {
+            "incapacitated": "caster"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r1-06",
+          "at": "2026-12-07T09:31:50.085Z",
+          "leavesNote": "Not checked: a target with Speed 0 or that cannot see the bearer. Possession, and Advantage on new saves for a target already Charmed or Frightened, stay with the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:lords-alliance-agent",
@@ -2709,11 +3010,53 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T09:32:10.252Z",
+          "core": "0.301.0",
+          "rule": "0a951e267930d196e6ae7bbeb83acae9bbe2b5e801a5bdd762fb1152d7d6b046",
+          "emits": "fb066ef8abd65a259a89555ac850bc7f32d024ce159dbcc06043cdd026d531e1",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "f5fef60d31f0d294f585a37af89818c1ca1119da1702b0a0c3ee9ba90ab02531"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T10:04:20.681Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-purple-dragon-rook",
+          "client": "gm",
+          "rule": "0a951e267930d196e6ae7bbeb83acae9bbe2b5e801a5bdd762fb1152d7d6b046"
         }
       },
       "why": "Inspiration to allies when rolling initiative, with use limit; data lacks the initiative trigger. Skill choice is non-combat.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Using the Rallying Cry activity gives Heroic Inspiration to each player character it targets.",
+        "entry": {
+          "givesInspiration": {
+            "activity": "x7pM3AZJgz3lZZBx"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r1-07",
+          "at": "2026-12-07T09:31:54.281Z",
+          "leavesNote": "Using it when Initiative is rolled, the Incapacitated check, sight, range and target count stay with the player; the skill proficiency is picked by hand."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:spellfire-adept",
@@ -2889,11 +3232,70 @@
               "use-limit"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T09:32:10.254Z",
+          "core": "0.301.0",
+          "rule": "c45dc692111aa297001bf4d3cff2fd0a780ca52a26a3f9a834dc2758b2ec9863",
+          "emits": "196416719efbfbee0f257b3dfe81fda63edf32f77052e3a69da21a80acf975f3",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "02fd9b15f02c647ad8e0c24bf092c232b3951df7fedd0adfeeb6d0e859d31e26"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T10:03:11.246Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-spellfire-spark",
+          "client": "gm",
+          "rule": "c45dc692111aa297001bf4d3cff2fd0a780ca52a26a3f9a834dc2758b2ec9863"
         }
       },
       "why": "Once-per-turn damage reduction from spells and a bonus-action cantrip; data has misconfigured heal and no trigger.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Before spell damage the engine applies lands on the bearer, it may roll the feat's d4 activity and take that much off, at no Reaction cost; not offered while Incapacitated.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "takesDamage",
+              "free": true,
+              "if": {
+                "activity.isSpell": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "DInyOSZxvesVfd08",
+                  "target": "self",
+                  "free": true
+                },
+                {
+                  "type": "reduce"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r1-08",
+          "at": "2026-12-07T09:31:56.437Z",
+          "leavesNote": "The once-per-turn limit is the player's to keep (offered on every spell hit). Magical effects that are not spells, damage the engine does not apply, and the Sacred Flame choices stay manual."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:street-justice",
@@ -3038,11 +3440,69 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T09:32:10.255Z",
+          "core": "0.301.0",
+          "rule": "9a4bf5dba61381db095e5daebb4c94501064148c958ada58708433d360c69023",
+          "emits": "f57165492e35eafd59d26969ac6467ddb43077ae0ebf7abf095e584005e7263f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "d9b472d603c8374912f28801ab722600e945d0cd63e16401db944b774edc306f"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T09:56:50.064Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-tyro-of-the-gauntlet",
+          "client": "gm",
+          "rule": "9a4bf5dba61381db095e5daebb4c94501064148c958ada58708433d360c69023"
         }
       },
       "why": "Reaction to block a push or pull on an ally and a Ready-action disadvantage rider; data lacks the effect and trigger.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "While the Vigilant effect the feat places is on its bearer, the first attack roll against that bearer has Disadvantage, and the effect is then spent.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "via": "effect",
+              "fromEffect": "zpSGM6XvTaDTCMFw",
+              "if": {
+                "target.hasEffect": "tyro-of-the-gauntlet"
+              },
+              "do": [
+                {
+                  "type": "disadvantage"
+                },
+                {
+                  "type": "consume",
+                  "side": "target"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r1-08",
+          "at": "2026-12-07T09:31:58.489Z",
+          "leavesNote": "Using the Vigilant activity when taking the Ready action is up to the player. Stand as One (stopping a push or pull on a nearby ally with a Reaction) is not automated."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:zhentarim-ruffian",

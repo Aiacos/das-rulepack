@@ -5,6 +5,68 @@ export const BOOK = "FRHOF";
 
 export const RULES = book(BOOK, [
   {
+    "identifier": "boon-of-poison-mastery",
+    "name": "Boon of Poison Mastery",
+    "page": 43,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The bearer of the boon is immune to the Poisoned condition, held by the engine as an effect on the actor while the feat is there.",
+    "entry": {
+      "grantsConditionImmunities": [
+        "poisoned"
+      ]
+    }
+  },
+
+  {
+    "identifier": "boon-of-revelry",
+    "name": "Boon of Revelry",
+    "page": 43,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Damage asks the bearer for no Constitution save while all it concentrates on is Otto's dance spell (official and DDB identifiers).",
+    "entry": {
+      "keepsConcentration": [
+        "ottos-irresistible-dance",
+        "irresistible-dance"
+      ]
+    }
+  },
+
+  {
+    "identifier": "boon-of-terror",
+    "name": "Boon of Terror",
+    "page": 43,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The bearer of the boon is immune to the Frightened condition, held by the engine as an effect on the actor while the feat is there.",
+    "entry": {
+      "grantsConditionImmunities": [
+        "frightened"
+      ]
+    }
+  },
+
+  {
+    "identifier": "boon-of-the-furious-storm",
+    "name": "Boon of the Furious Storm",
+    "page": 43,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The bearer always resists lightning and thunder damage, held by an engine effect the official item lacks.",
+    "entry": {
+      "grantsResistances": [
+        "lightning",
+        "thunder"
+      ]
+    }
+  },
+
+  {
     "identifier": "cult-of-the-dragon-initiate",
     "name": "Cult of the Dragon Initiate",
     "page": 37,
@@ -39,6 +101,134 @@ export const RULES = book(BOOK, [
     "partial": {
       "no-key": 1,
       "table-ruling": 1
+    }
+  },
+
+  {
+    "identifier": "genie-magic",
+    "name": "Genie Magic",
+    "page": 39,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Using Wish Magic holds a free cast: the next level 1 spell goes off with no slot and no further action cost.",
+    "entry": {
+      "freeCast": {
+        "activity": "ZR8HE1j8bA1IO8JV",
+        "maxLevel": 1
+      }
+    }
+  },
+
+  {
+    "identifier": "harper-teamwork",
+    "name": "Harper Teamwork",
+    "page": 39,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The Withering Wordplay mark is spent by the marked creature's first saving throw, and ends at the start of the bearer's next turn at the latest.",
+    "entry": {
+      "breaksOn": [
+        "save"
+      ],
+      "effectEnds": {
+        "BaE0kAZ4BsdIqdx6": "casterTurnStart"
+      }
+    }
+  },
+
+  {
+    "identifier": "lordly-resolve",
+    "name": "Lordly Resolve",
+    "page": 40,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Each Prone target of Standard Bearer is asked whether to spend its Reaction to get up, and the bolster ends on every target once the bearer is Incapacitated.",
+    "entry": {
+      "standsWithReaction": true,
+      "endsWhen": {
+        "incapacitated": "caster"
+      }
+    }
+  },
+
+  {
+    "identifier": "purple-dragon-rook",
+    "name": "Purple Dragon Rook",
+    "page": 38,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Using the Rallying Cry activity gives Heroic Inspiration to each player character it targets.",
+    "entry": {
+      "givesInspiration": {
+        "activity": "x7pM3AZJgz3lZZBx"
+      }
+    }
+  },
+
+  {
+    "identifier": "spellfire-spark",
+    "name": "Spellfire Spark",
+    "page": 38,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Before spell damage the engine applies lands on the bearer, it may roll the feat's d4 activity and take that much off, at no Reaction cost; not offered while Incapacitated.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "takesDamage",
+          "free": true,
+          "if": {
+            "activity.isSpell": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "DInyOSZxvesVfd08",
+              "target": "self",
+              "free": true
+            },
+            {
+              "type": "reduce"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "tyro-of-the-gauntlet",
+    "name": "Tyro of the Gauntlet",
+    "page": 38,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "While the Vigilant effect the feat places is on its bearer, the first attack roll against that bearer has Disadvantage, and the effect is then spent.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "fromEffect": "zpSGM6XvTaDTCMFw",
+          "if": {
+            "target.hasEffect": "tyro-of-the-gauntlet"
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            },
+            {
+              "type": "consume",
+              "side": "target"
+            }
+          ]
+        }
+      ]
     }
   },
 

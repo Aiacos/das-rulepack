@@ -11,6 +11,9 @@
 - 2024 Player's Handbook, four more engineered rules, each played on the test world: Spell Thief, Tides of Chaos
   (Advantage taken before the bearer's own attack; the use back after a spell cast with a slot), Bend Luck and Expert
   Divination.
+- Heroes of Faerûn, ten engineered rules for its feats, each played on the test world: Boon of Poison Mastery, Boon of
+  Revelry, Boon of Terror, Boon of the Furious Storm, Genie Magic, Harper Teamwork, Lordly Resolve, Purple Dragon Rook,
+  Spellfire Spark and Tyro of the Gauntlet.
 - Aligned with DAS · Core 0.301.0: the new `sunlight` field of a light is named as not admitted.
 - Aligned with DAS · Core 0.300.1 (Arcana Unleashed automated in the engine). By Ruling R50 seven rules are withdrawn
   whole, the engine now shipping an entry under their identifier that covers what the pack's did: Catnap, Inflict Doubt,

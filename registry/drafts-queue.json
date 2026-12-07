@@ -1323,13 +1323,6 @@
     "confidence": 0.8
   },
   {
-    "key": "frhof:feat:boon-of-bloodshed",
-    "reason": "engine",
-    "by": "drafter-w13-15",
-    "why": "no moment for a seen enemy dropping to 0 and no fact for the user itself being bloodied",
-    "confidence": 0.85
-  },
-  {
     "key": "frhof:feat:boon-of-bountiful-health",
     "reason": "engine",
     "by": "drafter-w13-15",
@@ -1356,34 +1349,6 @@
     "by": "drafter-w13-15",
     "why": "a change of form with temporary hit points from the form: changesForm is not a drafter key",
     "confidence": 0.85
-  },
-  {
-    "key": "frhof:feat:boon-of-fortunes-favor",
-    "reason": "engine",
-    "by": "drafter-w13-15",
-    "why": "no drafter key rerolls a failed saving throw",
-    "confidence": 0.85
-  },
-  {
-    "key": "frhof:feat:boon-of-poison-mastery",
-    "reason": "engine",
-    "by": "drafter-w13-15",
-    "why": "immunities are already granted by the data; maximised poison dice once a turn has no key",
-    "confidence": 0.85
-  },
-  {
-    "key": "frhof:feat:boon-of-revelry",
-    "reason": "person",
-    "by": "drafter-w13-15",
-    "why": "grants and alters another spell; this item has no activity or effect to bind",
-    "confidence": 0.85
-  },
-  {
-    "key": "frhof:feat:boon-of-terror",
-    "reason": "engine",
-    "by": "drafter-w13-15",
-    "why": "a reaction at a frightened creature's turn start forcing it to flee has no shape; immunity is in the data",
-    "confidence": 0.8
   },
   {
     "key": "frhof:feat:boon-of-the-bright-sun",
@@ -1447,20 +1412,6 @@
         }
       ]
     }
-  },
-  {
-    "key": "frhof:feat:boon-of-the-furious-storm",
-    "reason": "engine",
-    "by": "drafter-w13-15",
-    "why": "no key imposes save disadvantage against the user's other spells by damage type, nor immunity while bloodied",
-    "confidence": 0.8
-  },
-  {
-    "key": "frhof:feat:boon-of-the-soul-drinker",
-    "reason": "engine",
-    "by": "drafter-w13-15",
-    "why": "the reaction fires when an enemy drops to 0 hit points: no moment names it",
-    "confidence": 0.85
   },
   {
     "key": "frhof:feat:cold-caster",
@@ -1533,27 +1484,6 @@
     "confidence": 0.85
   },
   {
-    "key": "frhof:feat:genie-magic",
-    "reason": "person",
-    "by": "drafter-w13-15",
-    "why": "casts a spell picked at use from a class list: another document chosen at the table",
-    "confidence": 0.85
-  },
-  {
-    "key": "frhof:feat:harper-teamwork",
-    "reason": "code",
-    "by": "drafter-w13-15",
-    "why": "an effect spent by the first save only, and an end shared with an ally after the user's own save",
-    "confidence": 0.8
-  },
-  {
-    "key": "frhof:feat:lordly-resolve",
-    "reason": "person",
-    "by": "drafter-w13-16",
-    "why": "main benefit is a free reaction to stand up plus a bolster ending when the user is incapacitated: no drafter key for either",
-    "confidence": 0.75
-  },
-  {
     "key": "frhof:feat:lords-alliance-agent",
     "reason": "code",
     "by": "drafter-w13-16",
@@ -1616,38 +1546,10 @@
     }
   },
   {
-    "key": "frhof:feat:purple-dragon-commandant",
-    "reason": "person",
-    "by": "drafter-w13-16",
-    "why": "temp HP is the item's data; advantage on own attacks while bloodied needs an advantage step no drafter may write",
-    "confidence": 0.8
-  },
-  {
-    "key": "frhof:feat:purple-dragon-rook",
-    "reason": "person",
-    "by": "drafter-w13-16",
-    "why": "granting Heroic Inspiration when initiative is rolled has no moment or key in the vocabulary",
-    "confidence": 0.8
-  },
-  {
-    "key": "frhof:feat:spellfire-spark",
-    "reason": "person",
-    "by": "drafter-w13-16",
-    "why": "reducing damage from spells by a die once per turn has no drafter key; the bonus-action cantrip is already item data",
-    "confidence": 0.8
-  },
-  {
     "key": "frhof:feat:street-justice",
     "reason": "person",
     "by": "drafter-w13-16",
     "why": "allies' advantage against a creature the user grapples needs an advantage step and a grappled-by-user fact, neither admitted",
-    "confidence": 0.8
-  },
-  {
-    "key": "frhof:feat:tyro-of-the-gauntlet",
-    "reason": "person",
-    "by": "drafter-w13-16",
-    "why": "blocking a forced move on an ally and a Ready-action attack penalty have no drafter key or moment",
     "confidence": 0.8
   },
   {
