@@ -632,6 +632,53 @@ export function rebindingClashes(records, coreIdentifiers = new Set()) {
   return out;
 }
 
+// The condition facts that name an item by its identifier: the effect on a creature that comes from that item.
+const NAMES_AN_ITEM = /^(?:target|source|self)\.hasEffect(?:From)?$/;
+/** The item identifiers the conditions of an entry name (`"target.hasEffect": "x"`, or `{ item: "x" }`), at any depth. */
+export function namedItems(node, out = new Set()) {
+  if (Array.isArray(node)) for (const child of node) namedItems(child, out);
+  else if (isObject(node)) {
+    for (const [key, arg] of Object.entries(node)) {
+      if (NAMES_AN_ITEM.test(key)) {
+        for (const one of [arg].flat()) {
+          const id = typeof one === "string" ? one : (isObject(one) && typeof one.item === "string" ? one.item : null);
+          if (id) out.add(id);
+        }
+      } else namedItems(arg, out);
+    }
+  }
+  return out;
+}
+
+/**
+ * A ruled record that binds an item through `sources` gives it another identifier than the one in its data (a monster
+ * feature: `<book>-<creature>-<feature>`, Ruling R3): the item then answers to that one only. A rule of the SAME owner (the
+ * record itself included) whose conditions still name the item by the identifier of its data would never match, silently
+ * (Witch Strike and the arch-hag's curses, Deadly Aim and its own trace, 2026-12-07). `[record, message]` pairs; naming both
+ * identifiers is accepted (the binding holds only while the other record's rule is emitted).
+ */
+export function renamedItemClashes(records) {
+  const out = [];
+  const scope = (r) => `${r.book ?? ""}|${r.owner ?? ""}`;
+  const ruled = records.filter((r) => hasRule(r));
+  const byScope = new Map();
+  for (const r of ruled) if (isObject(r.sources)) byScope.set(scope(r), [...(byScope.get(scope(r)) ?? []), r]);
+  for (const record of ruled) {
+    const names = namedItems(record.rule.entry);
+    if (!names.size) continue;
+    for (const binder of byScope.get(scope(record)) ?? []) {
+      for (const [docId, bound] of Object.entries(binder.sources)) {
+        const own = (binder.items ?? []).find((i) => i?.match === "matched" && typeof i.docId === "string"
+          && (i.docId === docId || i.docId.endsWith(`.${docId}`)))?.identifier;
+        if (typeof own !== "string" || own === bound || !names.has(own) || names.has(bound)) continue;
+        out.push([record, `unique: the rule names the item ${own}, which ${binder.key} binds to ${bound}: the item no longer`
+          + ` answers to ${own}, name ${bound}`]);
+      }
+    }
+  }
+  return out;
+}
+
 /**
  * Ruling R35: the documents ruled records bind through `sources` to different identifiers (`[key, [records]]`): the engine
  * would know one item by two identifiers. `<actor A>.<item>` and `<actor B>.<item>` are two documents (two creatures'
@@ -654,7 +701,8 @@ export const gateUnique = (records, { core } = {}) => [
   ...identifierTwins(records).later.map(([id, record, first]) => editionMessage(id, record, first)),
   ...coreCollisions(records, ruleIdentifiers(core), hasRule, core?.identifiers).map(([, m]) => m),
   ...fixKeyClashes(records, core).map(([, m]) => m),
-  ...rebindingClashes(records, engineIdentifiers(core) ?? new Set()).map(([, m]) => m)
+  ...rebindingClashes(records, engineIdentifiers(core) ?? new Set()).map(([, m]) => m),
+  ...renamedItemClashes(records).map(([, m]) => m)
 ];
 
 const uniqueFailuresByKey = (records, core) => {
@@ -666,6 +714,7 @@ const uniqueFailuresByKey = (records, core) => {
   for (const [record, m] of coreCollisions(records, ruleIdentifiers(core), hasRule, core?.identifiers)) add(record.key, m);
   for (const [record, m] of fixKeyClashes(records, core)) add(record.key, m);
   for (const [record, m] of rebindingClashes(records, engineIdentifiers(core) ?? new Set())) add(record.key, m);
+  for (const [record, m] of renamedItemClashes(records)) add(record.key, m);
   for (const [key, group] of sourceClashes(records)) for (const r of group) add(r.key, sourceMessage(key, group));
   return byKey;
 };

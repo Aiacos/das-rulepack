@@ -11,6 +11,10 @@
 - 2024 Player's Handbook, four more engineered rules, each played on the test world: Spell Thief, Tides of Chaos
   (Advantage taken before the bearer's own attack; the use back after a spell cast with a slot), Bend Luck and Expert
   Divination.
+- Gate `unique`: a rule whose conditions name an item by the identifier of its data, when a rule of the same creature binds
+  that item to another identifier, is refused (the condition would never match). It found Injecting Claw (red slaad), whose
+  "not already cursed by this claw" clause was dead: the rule now names the bound identifier and was played again; its third
+  check now reads whether the curse was written a second time.
 - Monster Manual, Witch Strike (arch-hag) played: its rule named the hag's curses by their plain identifiers, and a feature
   that has a rule in this pack answers to its book-scoped one (`xmm-arch-hag-tongue-twister`); the rule now accepts both.
 - Eight more engineered rules that had been set aside, each now played on the test world after their scenarios were repaired

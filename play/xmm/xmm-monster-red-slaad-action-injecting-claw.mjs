@@ -70,9 +70,16 @@ export default handWritten(json, async (h) => {
   h.expect(first.failed && first.curses === 1, "check 2: a Humanoid that fails the save after a hit is cursed");
 
   // The same Humanoid, already cursed by the claw, fails again: no second curse, and the first one stays.
+  // dnd5e writes an effect that is already there again (same id, so nothing "new"): what tells a curse left alone from one
+  // laid a second time is when it was last written.
+  const written = () => h.script(`return ${h.actorOf(humanoid)}.effects.filter((e) => e.statuses.has("cursed"))
+    .map((e) => e._stats?.modifiedTime ?? null);`);
+  const before = await written();
   const again = await struck(humanoid);
+  const after = await written();
   const still = cursed(await h.effects(humanoid)).length;
-  h.log(`humanoid, again: ${JSON.stringify(again)}, curses on it ${still}`);
-  h.expect(again.failed && again.curses === 0 && still === 1,
+  const untouched = before.length === 1 && JSON.stringify(before) === JSON.stringify(after);
+  h.log(`humanoid, again: ${JSON.stringify(again)}, curses on it ${still}, the curse written again: ${!untouched}`);
+  h.expect(again.failed && again.curses === 0 && still === 1 && untouched,
     "check 3: a Humanoid already cursed by the claw gets no second curse on another failed save");
 });

@@ -124521,18 +124521,10 @@
             ]
           }
         },
-        "played": {
-          "at": "2026-12-07T12:52:15.283Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-red-slaad-action-injecting-claw",
-          "client": "gm",
-          "rule": "00cd9beba1eda0c9f5962f945b9bea83119b03706ec85317ad7f54da76669546"
-        },
         "reading": {
-          "at": "2026-12-07T12:45:17.763Z",
+          "at": "2026-12-07T21:01:12.686Z",
           "core": "0.301.0",
-          "rule": "00cd9beba1eda0c9f5962f945b9bea83119b03706ec85317ad7f54da76669546",
+          "rule": "54ea0ef5d12df1bc418a58b938902b95f9c6b3aa76e9b110cb4f85c4b4752d5d",
           "item": "b4c93838954a5b23c296cff089b63fe9502113f0a2042040d09cae7ee4bc8e46",
           "delta": [
             "effectsIf"
@@ -124545,9 +124537,9 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-07T12:45:17.764Z",
+          "at": "2026-12-07T21:01:12.686Z",
           "core": "0.301.0",
-          "rule": "00cd9beba1eda0c9f5962f945b9bea83119b03706ec85317ad7f54da76669546",
+          "rule": "54ea0ef5d12df1bc418a58b938902b95f9c6b3aa76e9b110cb4f85c4b4752d5d",
           "emits": "46216cd9e0a7f86e70fa682529de9b4fd30ddabdfb5bd5c68b9d0614fc344450",
           "passed": [
             "schema",
@@ -124560,6 +124552,14 @@
           "items": {
             "official": "b4c93838954a5b23c296cff089b63fe9502113f0a2042040d09cae7ee4bc8e46"
           }
+        },
+        "played": {
+          "at": "2026-12-07T21:06:11.635Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-red-slaad-action-injecting-claw",
+          "client": "gm",
+          "rule": "54ea0ef5d12df1bc418a58b938902b95f9c6b3aa76e9b110cb4f85c4b4752d5d"
         }
       },
       "why": "Conditional on target type and not already cursed; delayed long-term curse with tadpole; data gives only a save and generic effect.",
@@ -124574,7 +124574,7 @@
           "effectsIf": {
             "target.creatureType": "humanoid",
             "not": {
-              "target.hasEffect": "injecting-claw"
+              "target.hasEffect": "xmm-red-slaad-injecting-claw"
             }
           }
         },
@@ -124583,7 +124583,7 @@
         ],
         "engineered": {
           "by": "engineer-opus-xmm-r6-06",
-          "at": "2026-12-07T12:44:56.089Z",
+          "at": "2026-12-07T21:01:02.417Z",
           "leavesNote": "The save is still rolled by non-Humanoids; the egg's gestation, its last-day weakness, the hatching and host death, and curses from other slaad features stay with the GM."
         },
         "origin": "Red Slaad"

@@ -13,7 +13,7 @@ import { loadCore } from "../../tools/pipeline/core.mjs";
 import { ruleFingerprint, saveBook, validateRecord } from "../../tools/pipeline/registry.mjs";
 import { dataFingerprint } from "../../tools/pipeline/dumps.mjs";
 import { readingOfRecord } from "../../tools/pipeline/cli.mjs";
-import { gateUnique, rebindingClashes, runGates } from "../../tools/pipeline/gates.mjs";
+import { gateUnique, namedItems, rebindingClashes, renamedItemClashes, runGates } from "../../tools/pipeline/gates.mjs";
 import { HINTS, engineReadingPrepass } from "../../tools/pipeline/triage.mjs";
 
 const SAVE = "Sv00Sv11Sv22Sv33";
@@ -509,5 +509,38 @@ describe.skipIf(!CORE_DIR)("the engine's own merge of a pack entry under an iden
     const [id, shipped] = Object.entries(real.shipped).find(([, e]) => Object.keys(e).length >= 1);
     const merged = real.mergeEntries([shipped, { halfOnMiss: true }]);
     for (const key of Object.keys(shipped)) if (key !== "halfOnMiss") expect(merged[key], id).toEqual(shipped[key]);
+  });
+});
+
+describe("a rule that names an item another rule of the same owner has renamed", () => {
+  const feature = (name, over = {}) => ({
+    key: `tst:monster:x/action/${name}`, kind: "monster", book: "TST", owner: "X", name, identifier: `tst-x-${name}`,
+    sources: { [`Ac00Ac11Ac22Ac33.${name}`]: `tst-x-${name}` },
+    items: [{ origin: "official", match: "matched", identifier: name, docId: `Ac00Ac11Ac22Ac33.${name}` }],
+    rule: { handledIn: "table", adds: "x", entry: {}, origins: ["official"], assert: [] }, ...over
+  });
+  const naming = (entry, over = {}) => feature("strike", { rule: { handledIn: "table", adds: "x", entry, origins: ["official"], assert: [] }, ...over });
+
+  it("reads the named items at any depth, as a string or as { item }", () => {
+    expect([...namedItems({ targets: { unaffectedIf: { not: { any: [{ "target.hasEffectFrom": "a" }, { "source.hasEffect": { item: "b" } }] } } },
+      triggers: [{ if: { "self.hasEffect": ["c", "d"] } }], "target.hasStatus": "prone" })].sort()).toEqual(["a", "b", "c", "d"]);
+  });
+
+  it("refuses the plain identifier of a sibling's item, and of the rule's own item", () => {
+    const sibling = naming({ effectsIf: { not: { "target.hasEffectFrom": "curse" } } });
+    const [[record, message]] = renamedItemClashes([feature("curse"), sibling]);
+    expect(record.key).toBe(sibling.key);
+    expect(message).toMatch(/names the item curse, which tst:monster:x\/action\/curse binds to tst-x-curse/);
+    const own = naming({ triggers: [{ on: "preAttackRoll", if: { "source.hasEffect": "strike" } }] });
+    expect(renamedItemClashes([own]).map(([r]) => r.key)).toEqual([own.key]);
+    expect(gateUnique([own], {}).join(" ")).toMatch(/no longer answers to strike/);
+  });
+
+  it("accepts the bound identifier, both together, an unruled sibling and another creature's item of the same name", () => {
+    expect(renamedItemClashes([feature("curse"), naming({ effectsIf: { "target.hasEffectFrom": "tst-x-curse" } })])).toEqual([]);
+    expect(renamedItemClashes([feature("curse"), naming({ effectsIf: { any: [{ "target.hasEffectFrom": "curse" },
+      { "target.hasEffectFrom": "tst-x-curse" }] } })])).toEqual([]);
+    expect(renamedItemClashes([feature("curse", { rule: undefined }), naming({ effectsIf: { "target.hasEffectFrom": "curse" } })])).toEqual([]);
+    expect(renamedItemClashes([feature("curse", { owner: "Y" }), naming({ effectsIf: { "target.hasEffectFrom": "curse" } })])).toEqual([]);
   });
 });

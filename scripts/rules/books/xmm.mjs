@@ -2157,7 +2157,7 @@ export const RULES = book(BOOK, [
       "effectsIf": {
         "target.creatureType": "humanoid",
         "not": {
-          "target.hasEffect": "injecting-claw"
+          "target.hasEffect": "xmm-red-slaad-injecting-claw"
         }
       }
     }
