@@ -20233,7 +20233,7 @@
       "edition": "2024",
       "owner": "Arch-hag",
       "section": "bonus",
-      "identifier": "witch-strike",
+      "identifier": "xmm-arch-hag-witch-strike",
       "page": 21,
       "srd": false,
       "text": {
@@ -20266,7 +20266,8 @@
           "effects": [],
           "data": {
             "sha256": "063e8bd2fc9dbddeb720ae0b03ce29a6f2888ee1f2473b883917f8b37a562e8a"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -20294,11 +20295,101 @@
               "target-state"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-07T20:35:15.979Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-arch-hag-bonus-witch-strike",
+          "client": "gm",
+          "rule": "e4bf38feccd9ffa8bac0bcb270dbffedeabc00f5ab1ddbbebfed7389ccd297c3"
+        },
+        "reading": {
+          "at": "2026-12-07T20:29:05.142Z",
+          "core": "0.301.0",
+          "rule": "e4bf38feccd9ffa8bac0bcb270dbffedeabc00f5ab1ddbbebfed7389ccd297c3",
+          "item": "0033c59a0e13e0d5fb265d99ceb109c293bbfc9949fae49f410a64e3201da62f",
+          "delta": [
+            "targets"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "witch-strike",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T20:29:05.142Z",
+          "core": "0.301.0",
+          "rule": "e4bf38feccd9ffa8bac0bcb270dbffedeabc00f5ab1ddbbebfed7389ccd297c3",
+          "emits": "c7723ba210be2d00808a9ecb0c900d4180001cdc9d9956fe83e9601bbe351c30",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "0033c59a0e13e0d5fb265d99ceb109c293bbfc9949fae49f410a64e3201da62f"
+          }
         }
       },
       "why": "Damage to each creature currently cursed by the hag within range; needs curse tracking and a range filter.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmWitchStrike000": "xmm-arch-hag-witch-strike"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Witch Strike now spares any designated creature that carries none of this hag's three curses (Crackling Wave, Tongue Twister, Spiteful Escape).",
+        "entry": {
+          "targets": {
+            "unaffectedIf": {
+              "not": {
+                "any": [
+                  {
+                    "target.hasEffectFrom": "crackling-wave"
+                  },
+                  {
+                    "target.hasEffectFrom": "xmm-arch-hag-crackling-wave"
+                  },
+                  {
+                    "target.hasEffectFrom": "tongue-twister"
+                  },
+                  {
+                    "target.hasEffectFrom": "xmm-arch-hag-tongue-twister"
+                  },
+                  {
+                    "target.hasEffectFrom": "spiteful-escape"
+                  },
+                  {
+                    "target.hasEffectFrom": "xmm-arch-hag-spiteful-escape"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r2-03",
+          "at": "2026-12-07T20:28:55.247Z",
+          "leavesNote": "The hag still designates the cursed creatures in range herself; no list gathers them for her."
+        },
+        "origin": "Arch-hag"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:arch-hag/legendary/hags-swipe",
@@ -30750,6 +30841,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T19:35:38.111Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-blob-of-annihilation-legendary-decay",
+          "client": "gm",
+          "rule": "350ed095c7fc6b80975c3ea7c06d8ccf0db139671ee49c771fcf75a0d215dd98"
+        },
         "reading": {
           "at": "2026-12-07T18:28:03.062Z",
           "core": "0.301.0",
@@ -30781,14 +30880,6 @@
           "items": {
             "official": "69351c1de9837792eab06f84925b8e08008afb22474bf46286fc32bedacf3fb7"
           }
-        },
-        "played": {
-          "at": "2026-12-07T19:35:38.111Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-blob-of-annihilation-legendary-decay",
-          "client": "gm",
-          "rule": "350ed095c7fc6b80975c3ea7c06d8ccf0db139671ee49c771fcf75a0d215dd98"
         }
       },
       "why": "Damage to engulfed creatures only, with a not-again-until-next-turn limit; data has plain damage.",
@@ -57489,6 +57580,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T19:25:34.189Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-elemental-cultist-action-elemental-claw",
+          "client": "gm",
+          "rule": "56535bd0bb8c1de6dd6a213d22647e4f7158658b84748e30d133fb442aed4bb8"
+        },
         "reading": {
           "at": "2026-12-07T18:28:56.503Z",
           "core": "0.301.0",
@@ -57520,14 +57619,6 @@
           "items": {
             "official": "26e65c3ae96440aa046bbada03597da0f5eec3c9767a4aea11dae8a59ae51a25"
           }
-        },
-        "played": {
-          "at": "2026-12-07T19:25:34.189Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-elemental-cultist-action-elemental-claw",
-          "client": "gm",
-          "rule": "56535bd0bb8c1de6dd6a213d22647e4f7158658b84748e30d133fb442aed4bb8"
         }
       },
       "why": "Damage type chosen at use time plus forced movement for limited sizes; data lacks both.",
@@ -70313,6 +70404,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T19:25:34.907Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-giant-hyena-bonus-rampage",
+          "client": "gm",
+          "rule": "6ae0b85f74c28158fb7864e378ac518d62867f14d6abfc789679fe64312235e0"
+        },
         "reading": {
           "at": "2026-12-07T18:28:56.550Z",
           "core": "0.301.0",
@@ -70345,14 +70444,6 @@
           "items": {
             "official": "c624d6975435ac0669670521038dedee50f8800ac40cc939dfc18a862be6bc58"
           }
-        },
-        "played": {
-          "at": "2026-12-07T19:25:34.907Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-giant-hyena-bonus-rampage",
-          "client": "gm",
-          "rule": "6ae0b85f74c28158fb7864e378ac518d62867f14d6abfc789679fe64312235e0"
         }
       },
       "why": "Bonus-action trigger after damaging a Bloodied target, move and bite; once per day; data lacks the trigger.",
@@ -116029,6 +116120,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T19:25:35.632Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-piercer-action-drop",
+          "client": "gm",
+          "rule": "a6ce6927a2bca59e8c620ff1eee298bbe14804adf9a5d455bcb7497e4648e3f6"
+        },
         "reading": {
           "at": "2026-12-07T18:30:10.469Z",
           "core": "0.301.0",
@@ -116060,14 +116159,6 @@
           "items": {
             "official": "a8fae9d52ab106cf62de79c737c6541d58a27341cf10b2e9d52a7b295650c2c5"
           }
-        },
-        "played": {
-          "at": "2026-12-07T19:25:35.632Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-piercer-action-drop",
-          "client": "gm",
-          "rule": "a6ce6927a2bca59e8c620ff1eee298bbe14804adf9a5d455bcb7497e4648e3f6"
         }
       },
       "why": "Fall rider: it takes reduced fall damage and only a creature directly beneath is hit; data has just a save with damage.",
@@ -132532,6 +132623,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T19:35:38.877Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-shadow-dragon-legendary-veil-of-shadow",
+          "client": "gm",
+          "rule": "6ac1467838acc8e81b99d5f50680b0e9290463d3f15b075c43ad6c2a96060f5f"
+        },
         "reading": {
           "at": "2026-12-07T18:30:10.525Z",
           "core": "0.301.0",
@@ -132563,14 +132662,6 @@
           "items": {
             "official": "16e63d21ad0570eb958806bebf704d49034b805e642a252b89b302b319afbe77"
           }
-        },
-        "played": {
-          "at": "2026-12-07T19:35:38.877Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-shadow-dragon-legendary-veil-of-shadow",
-          "client": "gm",
-          "rule": "6ac1467838acc8e81b99d5f50680b0e9290463d3f15b075c43ad6c2a96060f5f"
         }
       },
       "why": "Uses another action plus damage to one chosen creature, with a once-until-next-turn lockout the data cannot express.",

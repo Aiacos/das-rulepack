@@ -388,6 +388,51 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-arch-hag-witch-strike",
+    "name": "Witch Strike",
+    "page": 21,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Arch-hag",
+    "adds": "Witch Strike now spares any designated creature that carries none of this hag's three curses (Crackling Wave, Tongue Twister, Spiteful Escape).",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "not": {
+            "any": [
+              {
+                "target.hasEffectFrom": "crackling-wave"
+              },
+              {
+                "target.hasEffectFrom": "xmm-arch-hag-crackling-wave"
+              },
+              {
+                "target.hasEffectFrom": "tongue-twister"
+              },
+              {
+                "target.hasEffectFrom": "xmm-arch-hag-tongue-twister"
+              },
+              {
+                "target.hasEffectFrom": "spiteful-escape"
+              },
+              {
+                "target.hasEffectFrom": "xmm-arch-hag-spiteful-escape"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-arch-hag-tongue-twister",
     "name": "Tongue Twister",
     "page": 21,

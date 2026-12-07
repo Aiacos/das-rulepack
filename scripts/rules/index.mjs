@@ -177,6 +177,7 @@ export const SOURCES = Object.freeze({
   "mmWebStrand00000": "xmm-ettercap-web-strand",
   "mmWhelm000000000": "xmm-water-elemental-whelm",
   "mmWhirlwind00000": "xmm-air-elemental-whirlwind",
+  "mmWitchStrike000": "xmm-arch-hag-witch-strike",
   "mmWorg0000000000.mmBite0000000000": "xmm-worg-bite",
   "mmYeti0000000000.mmFearOfFire0000": "xmm-yeti-fear-of-fire",
   "mmYoungBrassDrag.mmSleepBreath000": "xmm-young-brass-dragon-sleep-breath",

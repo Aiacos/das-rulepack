@@ -11,6 +11,8 @@
 - 2024 Player's Handbook, four more engineered rules, each played on the test world: Spell Thief, Tides of Chaos
   (Advantage taken before the bearer's own attack; the use back after a spell cast with a slot), Bend Luck and Expert
   Divination.
+- Monster Manual, Witch Strike (arch-hag) played: its rule named the hag's curses by their plain identifiers, and a feature
+  that has a rule in this pack answers to its book-scoped one (`xmm-arch-hag-tongue-twister`); the rule now accepts both.
 - Eight more engineered rules that had been set aside, each now played on the test world after their scenarios were repaired
   the same way: Monster Manual: Decay, Elemental Claw, Rampage, Drop (piercer), Veil of Shadow; Xanathar: Hexblade's Curse;
   Ravenloft: Syringe; Forge of the Artificer: Intensify Poison. Scenario library: `use` takes `rollDamage`.
