@@ -2226,14 +2226,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:ankhtepot/legendary/hand-of-fate",
-    "reason": "person",
-    "by": "drafter-w14-05",
-    "why": "the move is a push or a pull at the user's pick, and a direction choice has no key",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:ankhtepot/trait/legendary-resistance",
     "reason": "low-confidence",
     "by": "drafter-w14-05",
@@ -2390,14 +2382,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:deaths-head-tree/trait/overhanging-branches",
-    "reason": "person",
-    "by": "drafter-w14-05",
-    "why": "half cover for allies sharing the tree's own space: no area word for that space",
-    "confidence": 0.75,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:dullahan/trait/mounted-adept",
     "reason": "code",
     "by": "drafter-w14-06",
@@ -2538,14 +2522,6 @@
     "reason": "person",
     "by": "drafter-w14-06",
     "why": "advantage against magical effects: no drafter key says it (saveAdvantage takes conditions only)",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:inquisitor-of-the-sword/trait/metabolic-control",
-    "reason": "person",
-    "by": "drafter-w14-07",
-    "why": "self-healing with no amount in the data, plus ending a chosen condition on itself: no drafter key or assertion says either",
     "confidence": 0.8,
     "reoffered": true
   },
@@ -2820,14 +2796,6 @@
     "by": "drafter-w14-08",
     "why": "resistances held only while he is bloodied: no key ties them to his own hit points",
     "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:rudolph-van-richten/action/silver-sword-cane",
-    "reason": "person",
-    "by": "drafter-w14-08",
-    "why": "poison on a critical hit only, with hourly saves until a long rest: no crit condition, out of combat",
-    "confidence": 0.8,
     "reoffered": true
   },
   {

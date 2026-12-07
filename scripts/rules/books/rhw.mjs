@@ -5,6 +5,32 @@ export const BOOK = "RHW";
 
 export const RULES = book(BOOK, [
   {
+    "identifier": "rhw-ankhtepot-hand-of-fate",
+    "name": "Hand of Fate",
+    "page": 88,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Ankhtepot",
+    "adds": "A creature bigger than Large is out of reach of the legendary grip: no save, no force damage.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "not": {
+            "target.sizeAtMost": "lg"
+          }
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "rhw-azalin-rex-paralyzing-touch",
     "name": "Paralyzing Touch",
     "page": 62,
@@ -27,6 +53,44 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-boneless-smother",
+    "name": "Smother",
+    "page": 238,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Boneless",
+    "adds": "The boneless holds a single victim: wrapping a new creature lets the earlier one go, its blinding, restraint and suffocation ending with the hold.",
+    "entry": {
+      "grapples": {
+        "one": true
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "rhw-cthulhu-warp",
+    "name": "Warp",
+    "page": 106,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Cthulhu",
+    "adds": "A failed save knocks a creature Prone only when it is Large or smaller; Huge and Gargantuan ones just take the damage.",
+    "entry": {
+      "effectsIf": {
+        "target.sizeAtMost": "lg"
+      }
+    }
+  },
+
+  {
     "identifier": "rhw-cthulhu-impossible-geometry",
     "name": "Impossible Geometry",
     "page": 106,
@@ -42,6 +106,112 @@ export const RULES = book(BOOK, [
     },
     "partial": {
       "no-key": 1
+    }
+  },
+
+  {
+    "identifier": "rhw-deaths-head-tree-overhanging-branches",
+    "name": "Overhanging Branches",
+    "page": 243,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "A creature standing inside the tree's own squares carries the item's Half Cover effect, removed as soon as it steps out.",
+    "entry": {
+      "aura": {
+        "radius": 1,
+        "units": "ft",
+        "affects": "any",
+        "includeSelf": false,
+        "effect": "HgyNwLjHtjsyLMl2"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "rhw-dullahan-headless-wail",
+    "name": "Headless Wail",
+    "page": 244,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Dullahan",
+    "adds": "Construct and Undead creatures are left out of the wail: no save, no psychic damage, no fright.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "any": [
+            {
+              "target.creatureType": "construct"
+            },
+            {
+              "target.creatureType": "undead"
+            }
+          ]
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "rhw-ez-davenir-bolster-allies",
+    "name": "Bolster Allies",
+    "page": 246,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The empty advantage effect now grants Advantage on the bearer's first attack roll and is spent by it; both options end when the bearer's following turn ends.",
+    "entry": {
+      "effectEnds": {
+        "SQnh04Wj6bMowLmU": "bearerTurnEnd",
+        "aBPveEpwmonjJeco": "bearerTurnEnd"
+      },
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "fromEffect": "SQnh04Wj6bMowLmU",
+          "if": {
+            "source.hasEffect": "rhw-ez-davenir-bolster-allies"
+          },
+          "do": [
+            {
+              "type": "advantage"
+            },
+            {
+              "type": "consume",
+              "side": "source"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "rhw-ez-davenir-curse-of-the-all-seeing-eye",
+    "name": "Curse of the All-Seeing Eye",
+    "page": 246,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Using the curse activity again removes every curse it placed before, so only the newest target keeps its vulnerability.",
+    "entry": {
+      "endsWhen": {
+        "reused": true
+      }
     }
   },
 
@@ -62,6 +232,69 @@ export const RULES = book(BOOK, [
       "no-key": 1,
       "target-state": 1,
       "use-limit": 1
+    }
+  },
+
+  {
+    "identifier": "rhw-inquisitor-of-the-sword-metabolic-control",
+    "name": "Metabolic Control",
+    "page": 273,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Inquisitor of the Sword",
+    "adds": "When its turn begins with 1 HP or more, the inquisitor plays the item's own 10-point heal and drops one condition it carries.",
+    "entry": {
+      "endsOwnConditions": {
+        "statuses": [
+          "petrified",
+          "stunned",
+          "paralyzed",
+          "unconscious",
+          "restrained",
+          "incapacitated",
+          "blinded",
+          "frightened",
+          "charmed",
+          "grappled",
+          "poisoned",
+          "deafened",
+          "prone"
+        ],
+        "at": "turnStart"
+      },
+      "turnStartHeal": {
+        "activity": "UmkjEVB0DzLjPOGJ"
+      }
+    }
+  },
+
+  {
+    "identifier": "rhw-ivan-dilisnya-trapped-ground",
+    "name": "Trapped Ground",
+    "page": 54,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Ivan Dilisnya",
+    "adds": "The caltrops square stays on the map for one round and replays the item's Dexterity save on a creature walking in or ending its turn there, once per turn.",
+    "entry": {
+      "triggers": [
+        {
+          "on": [
+            "enter",
+            "turnEnd"
+          ],
+          "do": [
+            {
+              "type": "replay"
+            }
+          ]
+        }
+      ],
+      "zoneLasts": {
+        "seconds": 6
+      }
     }
   },
 
@@ -98,6 +331,53 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-ramya-vasavadan-illusory-disguise",
+    "name": "Illusory Disguise",
+    "page": 116,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Ramya Vasavadan",
+    "adds": "A creature frightened by the burst also rolls every saving throw with Disadvantage for as long as that fear lasts.",
+    "entry": {
+      "effectChanges": {
+        "q7Dlvc0CvkhxS34Z": [
+          {
+            "key": "system.abilities.str.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.dex.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.con.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.int.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.wis.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.cha.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      }
+    }
+  },
+
+  {
     "identifier": "rhw-ramya-vasavadan-words-of-silence",
     "name": "Words of Silence",
     "page": 116,
@@ -113,6 +393,39 @@ export const RULES = book(BOOK, [
     },
     "partial": {
       "no-key": 1
+    }
+  },
+
+  {
+    "identifier": "rhw-rudolph-van-richten-silver-sword-cane",
+    "name": "Silver Sword Cane",
+    "page": 264,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Rudolph van Richten",
+    "adds": "The cane's Poisoned effect lands only on a critical hit, and the bearer loses it when it completes a long rest.",
+    "entry": {
+      "effectsExpire": "longRest",
+      "effectsIf": {
+        "hit.critical": true
+      }
+    }
+  },
+
+  {
+    "identifier": "rhw-shoggoth-suction-burst",
+    "name": "Suction Burst",
+    "page": 266,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Shoggoth",
+    "adds": "Holds the stun and deafness effect on the target through its own next turn, ending it when that turn is over.",
+    "entry": {
+      "effectEnds": {
+        "wpXDGfPuQMjlX3nY": "bearerTurnEnd"
+      }
     }
   }
 ]);

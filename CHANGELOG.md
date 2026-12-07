@@ -28,6 +28,9 @@
   Invitation (haunting revenant), Hook (hook horror), Living Shadow (juvenile shadow dragon) and Fling (kraken).
 - 2025 Monster Manual, five more engineered rules for monster features, each played: Injecting Claw (red slaad), Vow of
   Revenge (revenant), Fiendish Blood (sahuagin baron), Bite (vampire) and Absorb Body (violet fungus necrohulk).
+- Ravenloft: The Horrors Within, twelve engineered rules for monster features against the official items, each played on
+  the test world: Hand of Fate, Smother, Warp, Overhanging Branches, Headless Wail, Bolster Allies, Curse of the All-Seeing
+  Eye, Metabolic Control, Trapped Ground, Illusory Disguise, Silver Sword Cane and Suction Burst.
 - Xanathar's Guide to Everything, twenty-four more engineered rules against the DDB Importer items, each played on the
   test world: Arcane Shot, Ever-Ready Shot, Magic Arrow, Hold the Line, Ferocious Charger, Unwavering Mark, Saint of Forge
   and Fire, Soul of the Forge, Aura of the Guardian, Distant Strike, Magic-User's Nemesis, One with the Blade, Planar
