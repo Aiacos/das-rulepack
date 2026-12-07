@@ -853,11 +853,105 @@
               "trigger-filter"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T16:52:15.204Z",
+          "core": "0.301.0",
+          "rule": "e8292199c14001edc5debdbc97f057449b2ddbd09892a433d1cd8f65ce09a96b",
+          "emits": "8ad9ed5601ec9c68552c12015c5eb9c5235aa4cc36e43767930efd18d620db3f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "7a6637fd7f6074bda6a504527cc8e3b32858e365523df72e5b807ef44f8c4e83"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T17:16:40.445Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-boon-of-bloodshed",
+          "client": "gm",
+          "rule": "e8292199c14001edc5debdbc97f057449b2ddbd09892a433d1cd8f65ce09a96b"
         }
       },
       "why": "Advantage after an enemy drops to 0 plus once-per-turn proficiency-bonus extra damage while Bloodied; data has no usable condition or trigger.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A foe seen falling to 0 HP offers the item's mark, spent for Advantage on the next attack; while Bloodied, one hit per turn adds the proficiency bonus in the attack's type.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "seesDrop",
+              "free": true,
+              "if": {
+                "target.allied": false
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "3gyjbKRgDdAwgylP",
+                  "target": "self",
+                  "free": true
+                }
+              ]
+            },
+            {
+              "on": "preAttackRoll",
+              "via": "effect",
+              "fromEffect": "ocEMVTgsH9KIajRG",
+              "if": {
+                "source.hasEffect": {
+                  "item": "boon-of-bloodshed",
+                  "effect": "ocEMVTgsH9KIajRG"
+                }
+              },
+              "do": [
+                {
+                  "type": "advantage"
+                },
+                {
+                  "type": "consume",
+                  "side": "source"
+                }
+              ]
+            },
+            {
+              "on": "preDamageRoll",
+              "oncePerTurn": true,
+              "if": {
+                "activity.isAttack": true,
+                "source.hasStatus": "bloodied"
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "@prof",
+                  "damageType": "weapon"
+                }
+              ]
+            }
+          ],
+          "effectEnds": {
+            "ocEMVTgsH9KIajRG": "bearerTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r1-01",
+          "at": "2026-12-07T16:51:49.311Z",
+          "leavesNote": "The item's own Power from Pain activity must not be used as well, or the bonus doubles. Out of combat the once-per-turn limit is not tracked. Needs dnd5e's Bloodied status."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:boon-of-bountiful-health",
@@ -1210,11 +1304,57 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T16:52:15.205Z",
+          "core": "0.301.0",
+          "rule": "b01620790ed67a7d2b220cfbf5039fdd05c8e904b665e10808e5415ec6ff2e40",
+          "emits": "923b1888b15460e8c536be75abf0f28b83b3503380cb11672de2ac63d1eccdc1",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c017d15262baadfd275453f528f68b48a5d245b29d06f4b1472857ebd5fa1c29"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T17:25:33.693Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-boon-of-fortunes-favor",
+          "client": "gm",
+          "rule": "b01620790ed67a7d2b220cfbf5039fdd05c8e904b665e10808e5415ec6ff2e40"
         }
       },
       "why": "Reroll a failed save, once until next turn start; a reaction to a roll result the data cannot apply.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "After a failed saving throw the engine offers a d20 reroll paid by the boon's use; the new roll is kept.",
+        "entry": {
+          "rollBonus": {
+            "activity": "cxUusaGrqSj5pmFo",
+            "on": [
+              "save"
+            ],
+            "reroll": {}
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r1-02",
+          "at": "2026-12-07T16:51:51.167Z",
+          "leavesNote": "Saves the engine does not request (free rolls outside a resolution) get no offer; the use comes back only at turn start in combat, as the item's data says."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:boon-of-poison-mastery",
@@ -1784,11 +1924,73 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T16:52:15.207Z",
+          "core": "0.301.0",
+          "rule": "d05496851c8d90b64e897c57d0053f9f638bbd296fc56bf647cca58c4f0c0e2a",
+          "emits": "7b36d3145a5a48ebbb2a11ed278992ec8678387847d97fdc37ae5b8aa75f2011",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c6201793c6d199dbdd025ad5b308841a6d5e17fc67c4693d13681ba3599d74de"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T17:16:39.691Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-boon-of-the-soul-drinker",
+          "client": "gm",
+          "rule": "d05496851c8d90b64e897c57d0053f9f638bbd296fc56bf647cca58c4f0c0e2a"
         }
       },
       "why": "Cold and Necrotic resistance missing from data; reaction heal triggered by an enemy dropping nearby needs a trigger.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Standing cold and necrotic resistance, and a reaction offer of the item's 50-point self-heal when a hostile creature within 120 feet drops to 0.",
+        "entry": {
+          "grantsResistances": [
+            "cold",
+            "necrotic"
+          ],
+          "triggers": [
+            {
+              "on": "seesDrop",
+              "if": {
+                "target.allied": false,
+                "target.within": {
+                  "distance": 120,
+                  "units": "ft"
+                }
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "ZbAvOPqYaoo6k7QZ",
+                  "target": "self"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r1-04",
+          "at": "2026-12-07T16:51:57.298Z",
+          "leavesNote": "The engine opens the drop window only for a creature the bearer can see; an unseen enemy dropping within range is left to the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:cold-caster",
@@ -3006,11 +3208,63 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T16:52:15.213Z",
+          "core": "0.301.0",
+          "rule": "923ddcf355528511da657f382a91f12a12252b2398c0119f06979aa6b7707d72",
+          "emits": "7ed1774277a38baf219d9d2b79ed702baf02db4e5eea01c47fe8c96d1543e753",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "0c83bd79c6a58fa4a9fc1742604b41a3823983c2fbe1a2e1ce548304069abc89"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T17:03:11.588Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-purple-dragon-commandant",
+          "client": "gm",
+          "rule": "923ddcf355528511da657f382a91f12a12252b2398c0119f06979aa6b7707d72"
         }
       },
       "why": "Temp HP heal is carried by data, but advantage on attacks while Bloodied is missing from the data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The bearer's attack rolls get Advantage whenever it carries the Bloodied status.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "if": {
+                "source.hasStatus": "bloodied"
+              },
+              "do": [
+                {
+                  "type": "advantage"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r1-07",
+          "at": "2026-12-07T16:52:02.325Z",
+          "leavesNote": "Choosing a visible ally as the target of the temporary hit points is the player's call; the item's own heal activities roll them."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:purple-dragon-rook",
@@ -5077,11 +5331,65 @@
               "use-time-choice"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T16:52:39.814Z",
+          "core": "0.301.0",
+          "rule": "76711df911537985317155168c99aa1a45bd6311b17b6c66ce18cb04f637c196",
+          "emits": "b822932d328a0ad0ef56c0e091df617f77622a81f7f7c1ee66583163a50bdb51",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "bb95f805702ba2e86ffc47896ea2e99c6b6cb5ff4d6fd932567198756bd28dd6"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T17:22:31.172Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feature-paladin-noble-genies-15-elemental-rebuke",
+          "client": "gm",
+          "rule": "76711df911537985317155168c99aa1a45bd6311b17b6c66ce18cb04f637c196"
         }
       },
       "why": "Reaction on being hit that halves the attack damage; data has the save and damage but not the halving.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Offers the feature as a Reaction when an attack roll hits the paladin: the hit's damage is halved and the attacker makes the item's Dexterity save.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "ohQMuz3UieZNqcFZ",
+                  "target": "source"
+                },
+                {
+                  "type": "halve"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r2-04",
+          "at": "2026-12-07T16:52:21.636Z"
+        },
+        "origin": "Noble Genies 15"
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feature:paladin/noble-genies/20/noble-scion",
@@ -5838,6 +6146,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T10:51:07.115Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feature-ranger-winter-walker-3-frigid-explorer",
+          "client": "gm",
+          "rule": "664125e4a299dfc2fa42092b0f8a64c90d20548bccc209b74ad69b5fb78eb12b"
+        },
         "gates": {
           "at": "2026-12-07T10:43:05.664Z",
           "core": "0.301.0",
@@ -5854,14 +6170,6 @@
           "items": {
             "official": "a4abb6f07883b009d2935e31a87d87a5ce0aaf4b85eef27403a5194d4be7314e"
           }
-        },
-        "played": {
-          "at": "2026-12-07T10:51:07.115Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "frhof/frhof-feature-ranger-winter-walker-3-frigid-explorer",
-          "client": "gm",
-          "rule": "664125e4a299dfc2fa42092b0f8a64c90d20548bccc209b74ad69b5fb78eb12b"
         }
       },
       "why": "Ignoring cold resistance and a once per turn extra cold weapon damage rider that scales; data lacks the limit.",
@@ -6149,11 +6457,60 @@
               "trigger-filter"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T16:52:39.817Z",
+          "core": "0.301.0",
+          "rule": "97aa3e0cf74798d85259652939a289a50e0d1f7295ee0e53b0759cec4a8115ac",
+          "emits": "872c784cd51954e9cc2c541606d96dd6cd3bc7fe28782d0aaa12cd138da29f33",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "3de966fbb65fc79abba1f3ea2075cad15ba904b2d13b42236c92bb643e692479"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T17:20:29.562Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feature-ranger-winter-walker-7-fortifying-soul",
+          "client": "gm",
+          "rule": "97aa3e0cf74798d85259652939a289a50e0d1f7295ee0e53b0759cec4a8115ac"
         }
       },
       "why": "Heal is present but data lacks the advantage on saves against the frightened condition for an hour.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Each creature that receives the feature's hour-long effect saves with Advantage against engine-resolved activities that impose Frightened.",
+        "entry": {
+          "effectChanges": {
+            "yOsSorHfe1rU5lnT": [
+              {
+                "key": "flags.dnd5e-combat.saveAdvantage.frightened",
+                "type": "override",
+                "value": true
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r2-06",
+          "at": "2026-12-07T16:52:23.374Z",
+          "leavesNote": "Saves against Frightened that the engine does not request, or from an activity whose effect lacks the Frightened status, are left to the table."
+        },
+        "origin": "Winter Walker 7"
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feature:rogue/scion-of-the-three/13/aura-of-malevolence",
@@ -10835,11 +11192,56 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T16:52:58.079Z",
+          "core": "0.301.0",
+          "rule": "9ffbccf558884580c4ae483a7312c982223e3ed0cda17c7b4548ca2954ad8a95",
+          "emits": "81c74ae17e3b465a278dbb2b3077c484b2f66bbff4b2d243472dea5a2a34d3c9",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ba07468a404ac7ecda22abedbe87c3f4cd3a8cfd838a87fd07ca94d351dbaee4"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T17:42:18.700Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "frhof/frhof-spell-spellfire-flare",
+          "client": "gm",
+          "rule": "9ffbccf558884580c4ae483a7312c982223e3ed0cda17c7b4548ca2954ad8a95"
         }
       },
       "why": "Ranged spell attack that ignores cover on the roll; data has the attack and damage but not the cover bypass.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The flare's spell attack is judged with the target's half and three-quarters cover set aside; total cover still applies.",
+        "entry": {
+          "attackIgnoresCover": true
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r3-04",
+          "at": "2026-12-07T16:52:48.370Z"
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:spell:spellfire-storm",

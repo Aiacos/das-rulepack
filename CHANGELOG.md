@@ -11,6 +11,13 @@
 - 2024 Player's Handbook, four more engineered rules, each played on the test world: Spell Thief, Tides of Chaos
   (Advantage taken before the bearer's own attack; the use back after a spell cast with a slot), Bend Luck and Expert
   Divination.
+- Heroes of Faerûn, seven more engineered rules, each played on the test world: Boon of Bloodshed, Boon of Fortune's Favor,
+  Boon of the Soul Drinker, Purple Dragon Commandant, Elemental Rebuke, Fortifying Soul and Spellfire Flare. They had been
+  written earlier and set aside because their scenarios did not hold; the rules were right, the scenarios were not (hit points
+  changed through a token's delta start no Bloodied or drop-to-0 moment; a healing roll never asked for; hit points set above
+  the maximum; a once-per-turn use is spent only in combat; a cover module of the world removing a hand-set cover condition).
+- Scenario library: `hpThroughActor` changes hit points through the actor's own update. Validator: a condition may read
+  Bloodied with `source.hasStatus` / `target.hasStatus`, as the engine's own text reader writes it.
 - Heroes of Faerûn, ten engineered rules for its feats, each played on the test world: Boon of Poison Mastery, Boon of
   Revelry, Boon of Terror, Boon of the Furious Storm, Genie Magic, Harper Teamwork, Lordly Resolve, Purple Dragon Rook,
   Spellfire Spark and Tyro of the Gauntlet.

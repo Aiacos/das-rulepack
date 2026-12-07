@@ -49,6 +49,7 @@ function jsonProblem(json) {
  *   and the stamp withheld, when it never does); `casterTurn(caster)` turns on until the caster's comes back;
  * - `effects(token)` the token's effects (each with its `origin`), `effectsFrom(token, itemId)` those whose origin is the
  *   item, `hasStatus(token, status)`; `hp(token)` and `setHp(token, n)` (the first change of a token's hit points is put back);
+ *   `hpThroughActor(token, n)` the same through the actor's own update, for what answers a change of hit points (Bloodied, a drop to 0);
  * - `script(code)` a function body run on the game master's page, its return value handed back; `actorOf(token)` the page
  *   expression of a token's actor, for such a script;
  * - `answer(option = 0)` an open question of the engine answered with that option (true when one was open); `playerUse({
@@ -149,6 +150,16 @@ function helpers(ctx, env) {
         ctx.restore(() => ctx.setHp(token, was));
       }
       await ctx.setHp(token, n);
+    },
+    // Hit points changed through the actor itself, as damage at the table is: dnd5e then records the hit points held before, which
+    // the engine's Bloodied and drop-to-0 moments read. `setHp` writes an unlinked token's delta, and those moments never start.
+    async hpThroughActor(token, n) {
+      if (!kept.has(token.id)) {
+        kept.add(token.id);
+        const was = await ctx.hp(token);
+        ctx.restore(() => ctx.setHp(token, was));
+      }
+      await script(`await ${h.actorOf(token)}.update({ "system.attributes.hp.value": ${Number(n)} }); return true;`);
     },
     pause,
     documentOf: (token) => documentOf(ctx, token),

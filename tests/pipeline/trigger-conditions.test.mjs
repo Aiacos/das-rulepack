@@ -8,7 +8,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { ingestRereads, readingFingerprint } from "../../tools/pipeline/reread.mjs";
 import {
-  DRAFT_FACTS, EXCLUDED_FACTS, MAX_CONDITION_FACTS, SIZES, conditionProblems, givensOfCondition
+  DRAFT_FACTS, EXCLUDED_FACTS, MAX_CONDITION_FACTS, READ_ONLY_STATUSES, SIZES, conditionProblems, givensOfCondition
 } from "../../tools/pipeline/conditions.mjs";
 import { DRAFT_SHAPES, checkDraftKeys, conditionProblemsOf } from "../../tools/pipeline/draft-keys.mjs";
 import {
@@ -97,6 +97,18 @@ describe("checkDraftKeys: a trigger's condition", () => {
     // The recipe's clause list is not what a trigger declaration reads: the engine would ignore it silently.
     const clauses = { triggers: [{ ...push(), condition: [{ fact: "target.sizeAtMost", arg: "lg" }] }] };
     expect(checkDraftKeys(clauses, spell).join("; ")).toMatch(/condition: .*if/);
+  });
+
+  it("lets a condition read Bloodied, a status no effect imposes, and nothing else outside the engine's conditions", () => {
+    const vocabulary = { statuses: ["prone", "frightened"] };
+    for (const f of ["source.hasStatus", "target.hasStatus"]) {
+      expect(conditionProblems({ [f]: "bloodied" }, { vocabulary }), f).toEqual([]);
+      expect(conditionProblems({ [f]: "prone" }, { vocabulary }), f).toEqual([]);
+      expect(conditionProblems({ [f]: "dazzled" }, { vocabulary }).join("; "), f).toMatch(/a status of the engine/);
+    }
+    expect(READ_ONLY_STATUSES).toEqual(["bloodied"]);
+    // The assertion words stay the engine's conditions: a drafted rule cannot say it, a played one does not need to.
+    expect(DRAFT_FACTS["source.hasStatus"].arg.list).toBe("statuses");
   });
 
   it("refuses two facts said by the same given field, and every argument of the wrong type", () => {

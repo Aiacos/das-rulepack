@@ -5,6 +5,92 @@ export const BOOK = "FRHOF";
 
 export const RULES = book(BOOK, [
   {
+    "identifier": "boon-of-bloodshed",
+    "name": "Boon of Bloodshed",
+    "page": 42,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "A foe seen falling to 0 HP offers the item's mark, spent for Advantage on the next attack; while Bloodied, one hit per turn adds the proficiency bonus in the attack's type.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "seesDrop",
+          "free": true,
+          "if": {
+            "target.allied": false
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "3gyjbKRgDdAwgylP",
+              "target": "self",
+              "free": true
+            }
+          ]
+        },
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "fromEffect": "ocEMVTgsH9KIajRG",
+          "if": {
+            "source.hasEffect": {
+              "item": "boon-of-bloodshed",
+              "effect": "ocEMVTgsH9KIajRG"
+            }
+          },
+          "do": [
+            {
+              "type": "advantage"
+            },
+            {
+              "type": "consume",
+              "side": "source"
+            }
+          ]
+        },
+        {
+          "on": "preDamageRoll",
+          "oncePerTurn": true,
+          "if": {
+            "activity.isAttack": true,
+            "source.hasStatus": "bloodied"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "@prof",
+              "damageType": "weapon"
+            }
+          ]
+        }
+      ],
+      "effectEnds": {
+        "ocEMVTgsH9KIajRG": "bearerTurnEnd"
+      }
+    }
+  },
+
+  {
+    "identifier": "boon-of-fortunes-favor",
+    "name": "Boon of Fortune's Favor",
+    "page": 43,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "After a failed saving throw the engine offers a d20 reroll paid by the boon's use; the new roll is kept.",
+    "entry": {
+      "rollBonus": {
+        "activity": "cxUusaGrqSj5pmFo",
+        "on": [
+          "save"
+        ],
+        "reroll": {}
+      }
+    }
+  },
+
+  {
     "identifier": "boon-of-poison-mastery",
     "name": "Boon of Poison Mastery",
     "page": 43,
@@ -62,6 +148,41 @@ export const RULES = book(BOOK, [
       "grantsResistances": [
         "lightning",
         "thunder"
+      ]
+    }
+  },
+
+  {
+    "identifier": "boon-of-the-soul-drinker",
+    "name": "Boon of the Soul Drinker",
+    "page": 43,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Standing cold and necrotic resistance, and a reaction offer of the item's 50-point self-heal when a hostile creature within 120 feet drops to 0.",
+    "entry": {
+      "grantsResistances": [
+        "cold",
+        "necrotic"
+      ],
+      "triggers": [
+        {
+          "on": "seesDrop",
+          "if": {
+            "target.allied": false,
+            "target.within": {
+              "distance": 120,
+              "units": "ft"
+            }
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "ZbAvOPqYaoo6k7QZ",
+              "target": "self"
+            }
+          ]
+        }
       ]
     }
   },
@@ -180,6 +301,31 @@ export const RULES = book(BOOK, [
         "value": 5,
         "units": "ft"
       }
+    }
+  },
+
+  {
+    "identifier": "purple-dragon-commandant",
+    "name": "Purple Dragon Commandant",
+    "page": 40,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The bearer's attack rolls get Advantage whenever it carries the Bloodied status.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "if": {
+            "source.hasStatus": "bloodied"
+          },
+          "do": [
+            {
+              "type": "advantage"
+            }
+          ]
+        }
+      ]
     }
   },
 
@@ -355,6 +501,34 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "elemental-rebuke",
+    "name": "Elemental Rebuke",
+    "page": 21,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Noble Genies 15",
+    "adds": "Offers the feature as a Reaction when an attack roll hits the paladin: the hit's damage is halved and the attacker makes the item's Dexterity save.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "do": [
+            {
+              "type": "use",
+              "activity": "ohQMuz3UieZNqcFZ",
+              "target": "source"
+            },
+            {
+              "type": "halve"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "frigid-explorer",
     "name": "Frigid Explorer",
     "page": 21,
@@ -403,6 +577,28 @@ export const RULES = book(BOOK, [
           ]
         }
       ]
+    }
+  },
+
+  {
+    "identifier": "fortifying-soul",
+    "name": "Fortifying Soul",
+    "page": 22,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Winter Walker 7",
+    "adds": "Each creature that receives the feature's hour-long effect saves with Advantage against engine-resolved activities that impose Frightened.",
+    "entry": {
+      "effectChanges": {
+        "yOsSorHfe1rU5lnT": [
+          {
+            "key": "flags.dnd5e-combat.saveAdvantage.frightened",
+            "type": "override",
+            "value": true
+          }
+        ]
+      }
     }
   },
 
@@ -560,5 +756,24 @@ export const RULES = book(BOOK, [
       "no-key": 1,
       "use-time-choice": 2
     }
+  },
+
+  {
+    "identifier": "spellfire-flare",
+    "name": "Spellfire Flare",
+    "page": 146,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The flare's spell attack is judged with the target's half and three-quarters cover set aside; total cover still applies.",
+    "entry": {
+      "attackIgnoresCover": true
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
   }
 ]);

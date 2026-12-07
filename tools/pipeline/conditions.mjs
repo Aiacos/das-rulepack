@@ -21,6 +21,8 @@ export const WITHIN_FT = Object.freeze({ min: 5, max: 300 });
 export const HP_AT_MOST = Object.freeze({ min: 1, max: 999 });
 export const DAMAGE_TYPES_MAX = 5;
 
+/** Statuses a condition may read that the engine's list of imposable conditions does not hold. */
+export const READ_ONLY_STATUSES = Object.freeze(["bloodied"]);
 const enumOf = (list, extra = {}) => Object.freeze({ kind: "enum", list, ...extra });
 const TRUE_ARG = Object.freeze({ kind: "true" });
 const fact = (subject, engineArg, arg, given, value) =>
@@ -37,8 +39,11 @@ export const DRAFT_FACTS = Object.freeze({
   // size): a relative size has no given word, so it is refused (leaves reason target-size).
   "target.sizeAtMost": fact("target", "size", enumOf("sizes", { refused: ["source"] }), "targetSizeAtMost"),
   "target.creatureType": fact("target", "creatureType", enumOf("creatureTypes"), "targetType"),
-  "target.hasStatus": fact("target", "status", enumOf("statuses"), "targetStatus"),
-  "source.hasStatus": fact("source", "status", enumOf("statuses"), "selfStatus"),
+  // `also`: Bloodied is a status a condition may READ and no effect imposes, so it is not in the engine's list of conditions
+  // (core/monster-text.mjs CONDITIONS) the vocabulary is read from; the engine's own text reader writes
+  // `source.hasStatus: "bloodied"` (same file, "While Bloodied"). Allowed here only: no key that imposes a status takes it.
+  "target.hasStatus": fact("target", "status", enumOf("statuses", { also: READ_ONLY_STATUSES }), "targetStatus"),
+  "source.hasStatus": fact("source", "status", enumOf("statuses", { also: READ_ONLY_STATUSES }), "selfStatus"),
   "target.within": fact("target", "range", Object.freeze({ kind: "distance", ...WITHIN_FT, units: Object.freeze(["ft"]) }),
     "targetWithin"),
   "target.bloodied": fact("target", "true", TRUE_ARG, "targetHp", "bloodied"),
@@ -106,7 +111,7 @@ function argProblems(f, arg, at, vocabulary) {
     const known = list(vocabulary[a.list]);
     if (!isWordShape(v)) out.push(`${where}: must be a word (${WHAT[a.list] ?? a.list})`);
     else if (Array.isArray(a.refused) && a.refused.includes(v)) out.push(`${where}: "${v}" has no given word (a person's)`);
-    else if (known && !known.includes(v)) {
+    else if (known && !known.includes(v) && !(a.also ?? []).includes(v)) {
       out.push(a.list === "sizes" ? `${where}: must be one of ${known.join(", ")}` : `${where}: must be ${WHAT[a.list]}`);
     }
   };

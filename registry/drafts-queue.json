@@ -1176,13 +1176,6 @@
     "confidence": 0.8
   },
   {
-    "key": "frhof:feat:boon-of-bloodshed",
-    "reason": "engine",
-    "by": "drafter-w13-15",
-    "why": "no moment for a seen enemy dropping to 0 and no fact for the user itself being bloodied",
-    "confidence": 0.85
-  },
-  {
     "key": "frhof:feat:boon-of-bountiful-health",
     "reason": "engine",
     "by": "drafter-w13-15",
@@ -1208,13 +1201,6 @@
     "reason": "person",
     "by": "drafter-w13-15",
     "why": "a change of form with temporary hit points from the form: changesForm is not a drafter key",
-    "confidence": 0.85
-  },
-  {
-    "key": "frhof:feat:boon-of-fortunes-favor",
-    "reason": "engine",
-    "by": "drafter-w13-15",
-    "why": "no drafter key rerolls a failed saving throw",
     "confidence": 0.85
   },
   {
@@ -1279,13 +1265,6 @@
         }
       ]
     }
-  },
-  {
-    "key": "frhof:feat:boon-of-the-soul-drinker",
-    "reason": "engine",
-    "by": "drafter-w13-15",
-    "why": "the reaction fires when an enemy drops to 0 hit points: no moment names it",
-    "confidence": 0.85
   },
   {
     "key": "frhof:feat:cold-caster",
@@ -1372,13 +1351,6 @@
     "confidence": 0.8
   },
   {
-    "key": "frhof:feat:purple-dragon-commandant",
-    "reason": "person",
-    "by": "drafter-w13-16",
-    "why": "temp HP is the item's data; advantage on own attacks while bloodied needs an advantage step no drafter may write",
-    "confidence": 0.8
-  },
-  {
     "key": "frhof:feat:street-justice",
     "reason": "person",
     "by": "drafter-w13-16",
@@ -1404,13 +1376,6 @@
     "reason": "person",
     "by": "drafter-w13-18",
     "why": "allies spend reactions to attack or move on another feature's use: no key",
-    "confidence": 0.85
-  },
-  {
-    "key": "frhof:feature:paladin/noble-genies/15/elemental-rebuke",
-    "reason": "person",
-    "by": "drafter-w13-18",
-    "why": "the main effect halves the incoming hit by reaction: a halving has no key",
     "confidence": 0.85
   },
   {
@@ -1440,13 +1405,6 @@
     "by": "drafter-w13-18",
     "why": "temporary hit points on casting another spell, and a marked creature barred from Disengage: no moment or key",
     "confidence": 0.85
-  },
-  {
-    "key": "frhof:feature:ranger/winter-walker/7/fortifying-soul",
-    "reason": "person",
-    "by": "drafter-w13-18",
-    "why": "advantage against one condition carried by the targets' effect: no key whose reach to effect bearers is defined",
-    "confidence": 0.7
   },
   {
     "key": "frhof:feature:rogue/scion-of-the-three/13/aura-of-malevolence",
@@ -1552,13 +1510,6 @@
     "by": "drafter-w13-14",
     "why": "needs a trigger on the bearer's own slot-spell casting and a step that spends hit dice to heal",
     "confidence": 0.8
-  },
-  {
-    "key": "frhof:spell:spellfire-flare",
-    "reason": "person",
-    "by": "drafter-w13-14",
-    "why": "the only addition is ignoring cover on the attack roll: no drafter key says it",
-    "confidence": 0.85
   },
   {
     "key": "rhw:feat:sharp-eye",
@@ -7327,6 +7278,13 @@
     "confidence": 0.9
   },
   {
+    "key": "xmm:monster:ancient-silver-dragon/legendary/cold-gale",
+    "reason": "person",
+    "by": "drafter-w13-40",
+    "why": "the engine already reads it; only the once-until-its-next-turn lockout remains, which no key says",
+    "confidence": 0.8
+  },
+  {
     "key": "xmm:monster:ancient-silver-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-40",
@@ -7855,6 +7813,13 @@
     "by": "drafter-w13-42",
     "why": "a bonus move and bite after hurting a bloodied foe: a follow-up action no drafter key offers",
     "confidence": 0.85
+  },
+  {
+    "key": "xmm:monster:giant-octopus/reaction/ink-cloud",
+    "reason": "person",
+    "by": "drafter-w13-42",
+    "why": "an obscuring cube kept a minute, a self move and an underwater limit: no drafter key or fact",
+    "confidence": 0.8
   },
   {
     "key": "xmm:monster:giant-rat/trait/pack-tactics",
@@ -9413,19 +9378,5 @@
     "by": "drafter-w13-30",
     "why": "a change of form of a creature or object, made permanent by full concentration; no drafter key says either",
     "confidence": 0.85
-  },
-  {
-    "key": "xmm:monster:ancient-silver-dragon/legendary/cold-gale",
-    "reason": "person",
-    "by": "drafter-w13-40",
-    "why": "the engine already reads it; only the once-until-its-next-turn lockout remains, which no key says",
-    "confidence": 0.8
-  },
-  {
-    "key": "xmm:monster:giant-octopus/reaction/ink-cloud",
-    "reason": "person",
-    "by": "drafter-w13-42",
-    "why": "an obscuring cube kept a minute, a self move and an underwater limit: no drafter key or fact",
-    "confidence": 0.8
   }
 ]
