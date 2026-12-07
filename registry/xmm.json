@@ -11739,6 +11739,14 @@
             }
           }
         },
+        "played": {
+          "at": "2026-12-07T22:52:15.205Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-ancient-brass-dragon-action-sleep-breath",
+          "client": "gm",
+          "rule": "d94980f57cdc4dd8f6f625860c6fa77d536a40ef524edfd4d3a3da1a2e7cc1d5"
+        },
         "reading": {
           "at": "2026-12-07T22:46:47.046Z",
           "core": "0.301.0",
@@ -11771,14 +11779,6 @@
           "items": {
             "official": "ba7f302a3581d91b0a131f80120caa4eddd4538674e725d1bca649b6740f1262"
           }
-        },
-        "played": {
-          "at": "2026-12-07T22:52:15.205Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-ancient-brass-dragon-action-sleep-breath",
-          "client": "gm",
-          "rule": "d94980f57cdc4dd8f6f625860c6fa77d536a40ef524edfd4d3a3da1a2e7cc1d5"
         }
       },
       "sources": {
@@ -91293,7 +91293,7 @@
       "edition": "2024",
       "owner": "Intellect Devourer",
       "section": "action",
-      "identifier": "steal-body",
+      "identifier": "xmm-intellect-devourer-steal-body",
       "page": 179,
       "srd": false,
       "text": {
@@ -91331,7 +91331,8 @@
           ],
           "data": {
             "sha256": "9ec162ba062189f2285ed4ffbf986e0e951e4ed84834dfab536e870e27247993"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -91370,11 +91371,109 @@
               "target-state"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T23:00:26.364Z",
+          "core": "0.301.0",
+          "rule": "5dc42f08ee609672a0b4f0a54fdf3ed3ab058ab5e8452391e16637fe46768498",
+          "item": "38c27486c3c2951d574c5f782baa33719b2ad288364dd58e918b55f01d7e940a",
+          "delta": [
+            "targets"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "steal-body",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T23:00:26.364Z",
+          "core": "0.301.0",
+          "rule": "5dc42f08ee609672a0b4f0a54fdf3ed3ab058ab5e8452391e16637fe46768498",
+          "emits": "05e4393eaa87f092ee5ad2d34c9728abd7d4906469c40f1eb21fd56420c6f1db",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "38c27486c3c2951d574c5f782baa33719b2ad288364dd58e918b55f01d7e940a"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T23:04:53.695Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-intellect-devourer-action-steal-body",
+          "client": "gm",
+          "rule": "5dc42f08ee609672a0b4f0a54fdf3ed3ab058ab5e8452391e16637fe46768498"
         }
       },
       "why": "Save-gated possession with cover, host death, forced exit and body dying; data lacks the end events and stat adoption; entry.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmStealBody00000": "xmm-intellect-devourer-steal-body"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Only an incapacitated Small or Medium humanoid or beast at 10 hit points or less is affected; any other creature gets no save and no effect.",
+        "entry": {
+          "targets": {
+            "types": [
+              "humanoid",
+              "beast"
+            ],
+            "unaffectedIf": {
+              "any": [
+                {
+                  "not": {
+                    "target.hasStatus": [
+                      "incapacitated",
+                      "paralyzed",
+                      "petrified",
+                      "stunned",
+                      "unconscious"
+                    ]
+                  }
+                },
+                {
+                  "not": {
+                    "target.hpAtMost": 10
+                  }
+                },
+                {
+                  "not": {
+                    "target.sizeAtMost": "med"
+                  }
+                },
+                {
+                  "target.sizeAtMost": "tiny"
+                }
+              ]
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r5-05",
+          "at": "2026-12-07T23:00:16.175Z",
+          "leavesNote": "The possession itself stays manual: taking the host's statistics, moving the cover to the devourer (the data puts it on the host), forced or chosen exit, and the host's death afterward."
+        },
+        "origin": "Intellect Devourer"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:intellect-devourer/trait/detect-intelligence",
@@ -165216,6 +165315,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T22:50:42.390Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-young-brass-dragon-action-sleep-breath",
+          "client": "gm",
+          "rule": "1b1a23a4c4ad64e6208c3c7c66e8f538e0a50a70802568727aff962eff7a3530"
+        },
         "reading": {
           "at": "2026-12-07T22:46:47.626Z",
           "core": "0.301.0",
@@ -165247,14 +165354,6 @@
           "items": {
             "official": "72df38f50eb075cf73a209d405738901730e5737d13824c339a394b1099255ba"
           }
-        },
-        "played": {
-          "at": "2026-12-07T22:50:42.390Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-young-brass-dragon-action-sleep-breath",
-          "client": "gm",
-          "rule": "1b1a23a4c4ad64e6208c3c7c66e8f538e0a50a70802568727aff962eff7a3530"
         }
       },
       "why": "Repeated save at end of next turn, escalation to unconscious, ends on damage or being woken: needs a rule.",

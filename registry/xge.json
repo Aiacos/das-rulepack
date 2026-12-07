@@ -444,10 +444,63 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-07T23:06:03.681Z",
+          "core": "0.301.0",
+          "rule": "7a6bd92c90cdeee0a7f360586783f73dbfd6c0e01deb5c296097e0ceb46ba701",
+          "emits": "d3c374ba51bf66665cbc603efdefd75071f6f86823d7ffbf361ce2992940e437",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "afe7d876464cd5a49f9551cd723b731008b9a0532b2f81a60c1e44d15a15f980"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T23:10:28.850Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-feat-dwarven-fortitude",
+          "client": "gm",
+          "rule": "7a6bd92c90cdeee0a7f360586783f73dbfd6c0e01deb5c296097e0ceb46ba701"
         }
       },
       "why": "no item data; on Dodge action spend a Hit Die to heal, a choice made at use time on a trigger",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "In combat, the feat's Hit Die healing activity costs the turn's action and takes the Dodge action, so the heal and the Dodging state come together.",
+        "entry": {
+          "basicActions": {
+            "utilityDwaFofNe0": "dodge"
+          },
+          "usageLimits": {
+            "utilityDwaFofNe0": {
+              "cost": "action"
+            }
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xge-r1-02",
+          "at": "2026-12-07T23:05:53.936Z",
+          "leavesNote": "A Dodge taken another way (tracker button, a bonus-action Dodge from another feature) offers no heal; outside combat the use is not tied to Dodge."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:feat:elven-accuracy",
@@ -730,6 +783,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-07T22:18:53.765Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-feat-flames-of-phlegethos",
+          "client": "gm",
+          "rule": "71d0c482e745218604982fa308aa22260e0150b58fe5ad45db1e895d79850632"
+        },
         "gates": {
           "at": "2026-12-07T22:09:02.510Z",
           "core": "0.301.0",
@@ -746,14 +807,6 @@
           "items": {
             "ddb-importer": "2b9069526ec897ceb4b297300d2916627f053ff10eb77c6e543bff1dbbf9c7a3"
           }
-        },
-        "played": {
-          "at": "2026-12-07T22:18:53.765Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xge/xge-feat-flames-of-phlegethos",
-          "client": "gm",
-          "rule": "71d0c482e745218604982fa308aa22260e0150b58fe5ad45db1e895d79850632"
         }
       },
       "why": "no item data; reroll 1s on fire spell damage dice, plus a flame aura after fire spells that damages melee attackers",

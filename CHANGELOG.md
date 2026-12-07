@@ -11,6 +11,9 @@
 - 2024 Player's Handbook, four more engineered rules, each played on the test world: Spell Thief, Tides of Chaos
   (Advantage taken before the bearer's own attack; the use back after a spell cast with a slot), Bend Luck and Expert
   Divination.
+- Monster Manual, Steal Body (intellect devourer) played, three checks: only an incapacitated Small or Medium humanoid or
+  beast at 10 hit points or fewer makes the save. Xanathar's Guide, Dwarven Fortitude played, three checks, with a player
+  character as caster (an NPC spends no Hit Die): the heal takes the Dodge action and the turn's action.
 - **Corrected**, Monster Manual: Sleep Breath of the young and the ancient brass dragon. Their rules kept awake a creature
   that failed the second save by exactly 1: the rulebook has no such margin (its two failures are two successive saves). The
   margin is gone, both were played again; the ancient dragon's ten minutes and the wake by a neighbour are unchanged.

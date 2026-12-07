@@ -387,6 +387,32 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "dwarven-fortitude",
+    "name": "Dwarven Fortitude",
+    "page": 74,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "In combat, the feat's Hit Die healing activity costs the turn's action and takes the Dodge action, so the heal and the Dodging state come together.",
+    "entry": {
+      "basicActions": {
+        "utilityDwaFofNe0": "dodge"
+      },
+      "usageLimits": {
+        "utilityDwaFofNe0": {
+          "cost": "action"
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "flames-of-phlegethos",
     "name": "Flames of Phlegethos",
     "page": 74,

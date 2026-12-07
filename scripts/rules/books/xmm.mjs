@@ -1776,6 +1776,59 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-intellect-devourer-steal-body",
+    "name": "Steal Body",
+    "page": 179,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Intellect Devourer",
+    "adds": "Only an incapacitated Small or Medium humanoid or beast at 10 hit points or less is affected; any other creature gets no save and no effect.",
+    "entry": {
+      "targets": {
+        "types": [
+          "humanoid",
+          "beast"
+        ],
+        "unaffectedIf": {
+          "any": [
+            {
+              "not": {
+                "target.hasStatus": [
+                  "incapacitated",
+                  "paralyzed",
+                  "petrified",
+                  "stunned",
+                  "unconscious"
+                ]
+              }
+            },
+            {
+              "not": {
+                "target.hpAtMost": 10
+              }
+            },
+            {
+              "not": {
+                "target.sizeAtMost": "med"
+              }
+            },
+            {
+              "target.sizeAtMost": "tiny"
+            }
+          ]
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-invisible-stalker-vortex",
     "name": "Vortex",
     "page": 180,

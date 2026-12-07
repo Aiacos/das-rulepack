@@ -167,6 +167,7 @@ export const SOURCES = Object.freeze({
   "mmSleepGaze00000": "xmm-jackalwere-sleep-gaze",
   "mmSmother0000000": "xmm-animated-rug-of-smothering-smother",
   "mmSporeBomb00000": "xmm-violet-fungus-necrohulk-spore-bomb",
+  "mmStealBody00000": "xmm-intellect-devourer-steal-body",
   "mmSwarmOfProbosc": "xmm-swarm-of-stirges-swarm-of-proboscises",
   "mmTelekineticThr": "xmm-poltergeist-telekinetic-thrust",
   "mmTongueTwister0": "xmm-arch-hag-tongue-twister",
