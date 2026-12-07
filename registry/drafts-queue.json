@@ -6503,30 +6503,6 @@
     "confidence": 0.85
   },
   {
-    "key": "xge:feat:bountiful-luck",
-    "reason": "person",
-    "by": "drafter-p1-03",
-    "why": "letting an ally reroll a natural 1 by reaction, plus a lockout of another trait: no drafter key for a reroll",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feat:dragon-fear",
-    "reason": "person",
-    "by": "drafter-p1-03",
-    "why": "the Plutonium save activity has no ability or effect to bind, auto-success for creatures unable to see or hear has no fact, and the repeat save on damage needs an effect id",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feat:dragon-hide",
-    "reason": "person",
-    "by": "drafter-p1-03",
-    "why": "an unarmoured AC formula and claw unarmed strikes are sheet data, no drafter key covers them",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xge:feat:dwarven-fortitude",
     "reason": "person",
     "by": "drafter-p1-03",
@@ -6591,14 +6567,6 @@
     "reoffered": true
   },
   {
-    "key": "xge:feature:barbarian/ancestral-guardian/3/ancestral-protectors",
-    "reason": "code",
-    "by": "drafter-p1-06",
-    "why": "marks the first creature hit each turn while raging, hinders attacks on others and grants resistance: state across turns tied to rage",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xge:feature:barbarian/ancestral-guardian/6/spirit-shield",
     "reason": "person",
     "by": "drafter-p1-06",
@@ -6651,22 +6619,6 @@
     "reason": "person",
     "by": "drafter-p1-06",
     "why": "repeated free castings of another spell, and an automatic failure for charmed targets: no type-based key fits",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:bard/swords/14/masters-flourish",
-    "reason": "code",
-    "by": "drafter-p1-06",
-    "why": "swaps a spent inspiration die for a d6 roll: a resource choice at use time",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xge:feature:bard/swords/3/blade-flourish",
-    "reason": "person",
-    "by": "drafter-p1-06",
-    "why": "speed bonus on the Attack action and a once-per-turn option gate: no key, and the item has no activity data for it",
     "confidence": 0.85,
     "reoffered": true
   },

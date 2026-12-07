@@ -28,6 +28,9 @@
   Invitation (haunting revenant), Hook (hook horror), Living Shadow (juvenile shadow dragon) and Fling (kraken).
 - 2025 Monster Manual, five more engineered rules for monster features, each played: Injecting Claw (red slaad), Vow of
   Revenge (revenant), Fiendish Blood (sahuagin baron), Bite (vampire) and Absorb Body (violet fungus necrohulk).
+- Xanathar's Guide to Everything, six engineered rules for feats and subclass features, written against the DDB Importer
+  item and each played: Bountiful Luck, Dragon Fear, Dragon Hide, Ancestral Protectors (Path of the Ancestral Guardian),
+  Blade Flourish and Master's Flourish (College of Swords).
 - 2024 Player's Handbook, one engineered rule for a summoned creature, played: Beast's Strike (Beast of the Land), whose
   charge knocks Prone only a target of Large size or smaller.
 - 2025 Monster Manual, two more engineered rules for monster features, each played: Whelm (water elemental) and Sleep

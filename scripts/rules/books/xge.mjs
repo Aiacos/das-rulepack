@@ -296,6 +296,248 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "bountiful-luck",
+    "name": "Bountiful Luck",
+    "page": 73,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "When a seen ally within 30 ft gets a natural 1 on a save or a check of known DC, the bearer is offered its reaction to reroll that d20; the new die stands.",
+    "entry": {
+      "rollBonus": {
+        "activity": "utilityBouLufNe0",
+        "on": [
+          "save",
+          "check"
+        ],
+        "reroll": {
+          "natural": 1
+        },
+        "others": {
+          "range": 30,
+          "units": "ft",
+          "allies": true
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "dragon-fear",
+    "name": "Dragon Fear",
+    "page": 74,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "A creature carrying the roar's Frightened effect repeats the Wisdom save each time it takes damage; a success removes the effect.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isDamaged",
+          "via": "effect",
+          "do": [
+            {
+              "type": "resave"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "dragon-hide",
+    "name": "Dragon Hide",
+    "page": 74,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The feat's AC-formula effect is kept active only while the bearer wears no light, medium or heavy armor; a shield does not switch it off.",
+    "entry": {
+      "effectWhile": {
+        "BCcuDY3Q6lTBVs0H": {
+          "if": {
+            "notArmor": [
+              "light",
+              "medium",
+              "heavy"
+            ]
+          }
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "ancestral-protectors",
+    "name": "Ancestral Protectors",
+    "page": 9,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Ancestral Guardian 3",
+    "adds": "While raging, a hit offers to mark the creature once per turn; until the barbarian's next turn it attacks others than the barbarian at Disadvantage.",
+    "entry": {
+      "hitRider": {
+        "effect": "TWiCCMvM4ubegaI1",
+        "oncePerTurn": true,
+        "whileActive": true
+      },
+      "duringRage": {
+        "enable": [
+          "TWiCCMvM4ubegaI1"
+        ]
+      },
+      "effectEnds": {
+        "TWiCCMvM4ubegaI1": "casterTurnStart"
+      },
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "fromEffect": "TWiCCMvM4ubegaI1",
+          "if": {
+            "source.hasEffect": "ancestral-protectors",
+            "not": {
+              "any": [
+                {
+                  "source.hasEffectFromTarget": "ancestral-protectors"
+                },
+                {
+                  "source.hasFeature": "ancestral-protectors"
+                }
+              ]
+            }
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "masters-flourish",
+    "name": "Master's Flourish",
+    "page": 15,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Swords 14",
+    "adds": "After a weapon hit the engine offers a free d6 flourish die in the weapon's damage type, sharing the once-per-turn mark of the Blade Flourish options.",
+    "entry": {
+      "hitRider": {
+        "formula": "1d6",
+        "weaponDamage": true,
+        "oncePerTurn": "blade-flourish",
+        "weapons": [
+          "simpleM",
+          "simpleR",
+          "martialM",
+          "martialR",
+          "improv"
+        ]
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "blade-flourish",
+    "name": "Blade Flourish",
+    "page": 15,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Swords 3",
+    "adds": "After a weapon hit the engine offers the three flourish options; the one taken spends a Bardic Inspiration use and adds its die in the weapon's damage type, one per turn.",
+    "entry": {
+      "hitRider": [
+        {
+          "name": "damageDefFlclNe0",
+          "damage": "damageDefFlclNe0",
+          "pays": "bardic-inspiration",
+          "weaponDamage": true,
+          "oncePerTurn": "blade-flourish",
+          "weapons": [
+            "simpleM",
+            "simpleR",
+            "martialM",
+            "martialR",
+            "improv"
+          ]
+        },
+        {
+          "name": "damageSlaFlclNe1",
+          "damage": "damageSlaFlclNe1",
+          "pays": "bardic-inspiration",
+          "weaponDamage": true,
+          "oncePerTurn": "blade-flourish",
+          "weapons": [
+            "simpleM",
+            "simpleR",
+            "martialM",
+            "martialR",
+            "improv"
+          ]
+        },
+        {
+          "name": "damageMobFlclNe2",
+          "damage": "damageMobFlclNe2",
+          "pays": "bardic-inspiration",
+          "weaponDamage": true,
+          "oncePerTurn": "blade-flourish",
+          "weapons": [
+            "simpleM",
+            "simpleR",
+            "martialM",
+            "martialR",
+            "improv"
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "shadow-lore",
     "name": "Shadow Lore",
     "page": 16,

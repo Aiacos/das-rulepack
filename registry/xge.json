@@ -52,10 +52,70 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-07T13:49:11.447Z",
+          "core": "0.301.0",
+          "rule": "4844571c842b08857b9494370c538af44051b7e0a237bf2147172d4fc90bcf4f",
+          "emits": "f9b3a7141ba6597b56ec01f852c6e832c9f53b93641fbd20c2fdc741629c5239",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "48c0be1d6554a4fef82be6e930e8669f17f6a949e5ddc78d8677fd00cfe2d7d9"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T13:53:47.833Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-feat-bountiful-luck",
+          "client": "gm",
+          "rule": "4844571c842b08857b9494370c538af44051b7e0a237bf2147172d4fc90bcf4f"
         }
       },
       "why": "no item data; reaction lets a nearby ally reroll a natural 1, with a link to the Lucky trait lockout",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "When a seen ally within 30 ft gets a natural 1 on a save or a check of known DC, the bearer is offered its reaction to reroll that d20; the new die stands.",
+        "entry": {
+          "rollBonus": {
+            "activity": "utilityBouLufNe0",
+            "on": [
+              "save",
+              "check"
+            ],
+            "reroll": {
+              "natural": 1
+            },
+            "others": {
+              "range": 30,
+              "units": "ft",
+              "allies": true
+            }
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xge-r1-01",
+          "at": "2026-12-07T13:48:50.692Z",
+          "leavesNote": "Attack rolls that come up 1 (the engine settles a natural 1 as a fumble first), checks with no DC known to the engine, and the Lucky trait lockout until the end of the next turn."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:feat:dragon-fear",
@@ -109,10 +169,66 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-07T13:49:11.447Z",
+          "core": "0.301.0",
+          "rule": "82310245d5a729f607fec5bc67a4b672263e1e2f54072e473aaec14ff538ba0f",
+          "emits": "9794706fc8de3771a26055ec12b81f1896ce275aed26551589f960a8fb6b4711",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "7e37442cf07a53e5df937035ff81e9ce22004682795df44d72ab7ebebc580fd0"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T13:55:30.223Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-feat-dragon-fear",
+          "client": "gm",
+          "rule": "82310245d5a729f607fec5bc67a4b672263e1e2f54072e473aaec14ff538ba0f"
         }
       },
       "why": "no item data; breath-weapon use swapped for a frighten save, auto-success if unseen/unheard, repeat save when the target takes damage",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature carrying the roar's Frightened effect repeats the Wisdom save each time it takes damage; a success removes the effect.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isDamaged",
+              "via": "effect",
+              "do": [
+                {
+                  "type": "resave"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xge-r1-01",
+          "at": "2026-12-07T13:48:52.527Z",
+          "leavesNote": "Auto-success for a target that cannot perceive the roarer by sight or by sound is the GM's call; the Breath Weapon use and the save DC come from the item's own data."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:feat:dragon-hide",
@@ -166,10 +282,66 @@
           "confidence": 0.7,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-07T13:49:11.448Z",
+          "core": "0.301.0",
+          "rule": "1ea1a4632e589466848dadf7c408c0cd3872b35dc74cc163fa5702947cedec31",
+          "emits": "d77cef273c9e500c011644a8e6164c90e2db04f56c06311875e1e08fb4beb38e",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "b80ab6176d26960c6c828066b1674885784f0ac25c913e53de0bee4bc038f809"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T13:56:48.125Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-feat-dragon-hide",
+          "client": "gm",
+          "rule": "1ea1a4632e589466848dadf7c408c0cd3872b35dc74cc163fa5702947cedec31"
         }
       },
       "why": "no item data; unarmored AC formula (shield allowed) and natural claw unarmed strike with slashing damage need a rule",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The feat's AC-formula effect is kept active only while the bearer wears no light, medium or heavy armor; a shield does not switch it off.",
+        "entry": {
+          "effectWhile": {
+            "BCcuDY3Q6lTBVs0H": {
+              "if": {
+                "notArmor": [
+                  "light",
+                  "medium",
+                  "heavy"
+                ]
+              }
+            }
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xge-r1-01",
+          "at": "2026-12-07T13:48:54.266Z",
+          "leavesNote": "How dnd5e weighs the added AC formula against others is the item data's; the claws are the item's own attack, and counting them as unarmed strikes for other features is manual."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:feat:drow-high-magic",
@@ -1106,10 +1278,94 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-07T13:49:11.452Z",
+          "core": "0.301.0",
+          "rule": "58ecf0c323ecd241e5ac66c73c15ed83076ac76282ad9526de96ef409f8047e2",
+          "emits": "c5db0f345c4cc628506ed7a9b8f971b8c74098e4ca00f38888fb3282865ee3ed",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "65dbd42ba64aa8f032892063257d2b2b7c8e8d53fe0ae1c74ee6a3d93f0fe85f"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T14:03:39.783Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-feature-barbarian-ancestral-guardian-3-ancestral-protectors",
+          "client": "gm",
+          "rule": "58ecf0c323ecd241e5ac66c73c15ed83076ac76282ad9526de96ef409f8047e2"
         }
       },
       "why": "no item data; first hit each turn while raging marks target: disadvantage vs others, resistance for its victims, ends with rage",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "While raging, a hit offers to mark the creature once per turn; until the barbarian's next turn it attacks others than the barbarian at Disadvantage.",
+        "entry": {
+          "hitRider": {
+            "effect": "TWiCCMvM4ubegaI1",
+            "oncePerTurn": true,
+            "whileActive": true
+          },
+          "duringRage": {
+            "enable": [
+              "TWiCCMvM4ubegaI1"
+            ]
+          },
+          "effectEnds": {
+            "TWiCCMvM4ubegaI1": "casterTurnStart"
+          },
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "via": "effect",
+              "fromEffect": "TWiCCMvM4ubegaI1",
+              "if": {
+                "source.hasEffect": "ancestral-protectors",
+                "not": {
+                  "any": [
+                    {
+                      "source.hasEffectFromTarget": "ancestral-protectors"
+                    },
+                    {
+                      "source.hasFeature": "ancestral-protectors"
+                    }
+                  ]
+                }
+              },
+              "do": [
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xge-r1-04",
+          "at": "2026-12-07T13:48:47.221Z",
+          "leavesNote": "Resistance for a creature other than the barbarian that the marked one hits; the mark ending early when Rage ends; offering the mark only on the barbarian's own turn and first hit."
+        },
+        "origin": "Ancestral Guardian 3"
+      },
+      "state": "played"
     },
     {
       "key": "xge:feature:barbarian/ancestral-guardian/3/path-of-the-ancestral-guardian",
@@ -2534,10 +2790,68 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-07T13:49:11.453Z",
+          "core": "0.301.0",
+          "rule": "6572b072b9c6132f7a41641e6c59d16db6230a626d561a517e2790aea74deea9",
+          "emits": "cad32d004216bd3ba1163f155b6111460b9677cbbd9141a38aa9ebf0c19ae4b7",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "6dffa25b5874a97ba7dee87e40b6ba31459839c16ce8b4b5c8e6be55a03d8236"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T14:05:23.223Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-feature-bard-swords-14-masters-flourish",
+          "client": "gm",
+          "rule": "6572b072b9c6132f7a41641e6c59d16db6230a626d561a517e2790aea74deea9"
         }
       },
       "why": "no item data; lets a d6 replace expending a Bardic Inspiration die for flourishes",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "After a weapon hit the engine offers a free d6 flourish die in the weapon's damage type, sharing the once-per-turn mark of the Blade Flourish options.",
+        "entry": {
+          "hitRider": {
+            "formula": "1d6",
+            "weaponDamage": true,
+            "oncePerTurn": "blade-flourish",
+            "weapons": [
+              "simpleM",
+              "simpleR",
+              "martialM",
+              "martialR",
+              "improv"
+            ]
+          }
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xge-r1-08",
+          "at": "2026-12-07T13:48:59.678Z",
+          "leavesNote": "Which option the free die serves and its other parts (AC bonus, second target, push and move) stay by hand; the offer does not check the hit was part of the Attack action."
+        },
+        "origin": "Swords 14"
+      },
+      "state": "played"
     },
     {
       "key": "xge:feature:bard/swords/3/blade-flourish",
@@ -2606,10 +2920,100 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-07T13:49:11.454Z",
+          "core": "0.301.0",
+          "rule": "a9cfec59a85ebaf6ee687774f6e187197188677c2f2db49e791e30d178bfe20a",
+          "emits": "35b1edc53c2c682c516ac24084684bbc8ca7c51c4caadb09ebd8db6a81c909d7",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "478e1e6ef8ffb4d6d7e9d35a7e24fd2fd3e7840d3d5becdb4620c1e64bc18249"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T14:07:37.793Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xge/xge-feature-bard-swords-3-blade-flourish",
+          "client": "gm",
+          "rule": "a9cfec59a85ebaf6ee687774f6e187197188677c2f2db49e791e30d178bfe20a"
         }
       },
       "why": "no item data; speed bonus on Attack action and one flourish option per turn on hit",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "After a weapon hit the engine offers the three flourish options; the one taken spends a Bardic Inspiration use and adds its die in the weapon's damage type, one per turn.",
+        "entry": {
+          "hitRider": [
+            {
+              "name": "damageDefFlclNe0",
+              "damage": "damageDefFlclNe0",
+              "pays": "bardic-inspiration",
+              "weaponDamage": true,
+              "oncePerTurn": "blade-flourish",
+              "weapons": [
+                "simpleM",
+                "simpleR",
+                "martialM",
+                "martialR",
+                "improv"
+              ]
+            },
+            {
+              "name": "damageSlaFlclNe1",
+              "damage": "damageSlaFlclNe1",
+              "pays": "bardic-inspiration",
+              "weaponDamage": true,
+              "oncePerTurn": "blade-flourish",
+              "weapons": [
+                "simpleM",
+                "simpleR",
+                "martialM",
+                "martialR",
+                "improv"
+              ]
+            },
+            {
+              "name": "damageMobFlclNe2",
+              "damage": "damageMobFlclNe2",
+              "pays": "bardic-inspiration",
+              "weaponDamage": true,
+              "oncePerTurn": "blade-flourish",
+              "weapons": [
+                "simpleM",
+                "simpleR",
+                "martialM",
+                "martialR",
+                "improv"
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xge-r1-08",
+          "at": "2026-12-07T13:48:48.944Z",
+          "leavesNote": "The +10 ft walking speed on the Attack action; the Defensive AC bonus, the Slashing second target and the Mobile push and move; the offer does not check the hit was part of the Attack action."
+        },
+        "origin": "Swords 3"
+      },
+      "state": "played"
     },
     {
       "key": "xge:feature:bard/swords/3/bonus-proficiencies",
