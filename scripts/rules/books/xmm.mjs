@@ -2354,6 +2354,37 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-vampire-bite-bat-or-vampire-form-only",
+    "name": "Bite (Bat or Vampire Form Only)",
+    "page": 317,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Vampire",
+    "adds": "The bite's save activity leaves a creature that is not Grappled, Incapacitated or Restrained unaffected: no save, no damage, no drain.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "activity.id": "ngPzlEI5pVSdBv86",
+          "not": {
+            "target.hasStatus": [
+              "grappled",
+              "incapacitated",
+              "restrained"
+            ]
+          }
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-violet-fungus-necrohulk-spore-bomb",
     "name": "Spore Bomb",
     "page": 126,
@@ -2376,6 +2407,49 @@ export const RULES = book(BOOK, [
     "partial": {
       "healing-block": 1
     }
+  },
+
+  {
+    "identifier": "xmm-violet-fungus-necrohulk-absorb-body",
+    "name": "Absorb Body",
+    "page": 126,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Violet Fungus Necrohulk",
+    "adds": "The grafting save spares a creature bigger than Medium or smaller than Small, and the graft effect gives Disadvantage on Constitution saves.",
+    "entry": {
+      "effectChanges": {
+        "Z9dVR5kgA8vzELCo": [
+          {
+            "key": "system.abilities.con.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      },
+      "targets": {
+        "unaffectedIf": {
+          "activity.id": "YqWqaRXxaKFCH6P8",
+          "any": [
+            {
+              "not": {
+                "target.sizeAtMost": "med"
+              }
+            },
+            {
+              "target.sizeAtMost": "tiny"
+            }
+          ]
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
   },
 
   {

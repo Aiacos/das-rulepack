@@ -8913,6 +8913,14 @@
     "reoffered": true
   },
   {
+    "key": "xmm:monster:salamander-inferno-master/action/inferno-blast",
+    "reason": "person",
+    "by": "drafter-v010",
+    "why": "burning on the bearer's turn start with exhaustion per tick needs a step bound to the bearer that drafter keys lack; the rest is data",
+    "confidence": 0.8,
+    "reoffered": true
+  },
+  {
     "key": "xmm:monster:shadow-demon/trait/incorporeal-movement",
     "reason": "code",
     "by": "drafter-w13-45",
@@ -9911,5 +9919,19 @@
     "by": "drafter-w13-30",
     "why": "a change of form of a creature or object, made permanent by full concentration; no drafter key says either",
     "confidence": 0.85
+  },
+  {
+    "key": "xmm:monster:ancient-silver-dragon/legendary/cold-gale",
+    "reason": "person",
+    "by": "drafter-w13-40",
+    "why": "the engine already reads it; only the once-until-its-next-turn lockout remains, which no key says",
+    "confidence": 0.8
+  },
+  {
+    "key": "xmm:monster:giant-octopus/reaction/ink-cloud",
+    "reason": "person",
+    "by": "drafter-w13-42",
+    "why": "an obscuring cube kept a minute, a self move and an underwater limit: no drafter key or fact",
+    "confidence": 0.8
   }
 ]

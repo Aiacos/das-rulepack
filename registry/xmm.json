@@ -16110,7 +16110,7 @@
       "edition": "2024",
       "owner": "Ancient Silver Dragon",
       "section": "legendary",
-      "identifier": "xmm-ancient-silver-dragon-cold-gale",
+      "identifier": "cold-gale",
       "page": 280,
       "srd": true,
       "text": {
@@ -16130,8 +16130,7 @@
           "effects": [],
           "data": {
             "sha256": "ae9b97280874eb837c7b279581ad82232c78d8a46fb8b291f4bcd96dbdaff137"
-          },
-          "embeddedShared": true
+          }
         },
         {
           "origin": "ddb-importer",
@@ -16144,8 +16143,7 @@
           "effects": [],
           "data": {
             "sha256": "e9d41a931007cb543af6b64dc10f656d06e9c469b22faf467b1f4ca5c869b8c6"
-          },
-          "identifierDiffers": true
+          }
         },
         {
           "origin": "plutonium",
@@ -16182,86 +16180,9 @@
               "outcome": "second-unsure"
             }
           }
-        },
-        "played": {
-          "at": "2026-12-07T12:00:04.927Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-ancient-silver-dragon-legendary-cold-gale",
-          "client": "gm",
-          "rule": "ca74bb318100722558c2cdcb783e326c6f3669e531ad8cd1ca5f1783a06a1bff"
-        },
-        "reading": {
-          "at": "2026-12-07T11:53:27.503Z",
-          "core": "0.301.0",
-          "rule": "ca74bb318100722558c2cdcb783e326c6f3669e531ad8cd1ca5f1783a06a1bff",
-          "item": "ae9b97280874eb837c7b279581ad82232c78d8a46fb8b291f4bcd96dbdaff137",
-          "delta": [],
-          "same": [
-            "triggers"
-          ],
-          "changes": [],
-          "triggers": "same",
-          "original": "cold-gale",
-          "carried": [],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-07T11:53:27.503Z",
-          "core": "0.301.0",
-          "rule": "ca74bb318100722558c2cdcb783e326c6f3669e531ad8cd1ca5f1783a06a1bff",
-          "emits": "72d5ded9a2c82c6e7210745f11ec5fff9a480273489b096ee15b4549cafdec47",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "ae9b97280874eb837c7b279581ad82232c78d8a46fb8b291f4bcd96dbdaff137"
-          }
         }
       },
-      "sources": {
-        "mmAncientSilverD.mmColdGale000000": "xmm-ancient-silver-dragon-cold-gale"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "A failed save shoves the creature 30 ft away from the dragon.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "failedSave",
-              "do": [
-                {
-                  "type": "move",
-                  "mode": "push",
-                  "distance": 30,
-                  "units": "ft"
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "uncovered": [
-          {
-            "origin": "ddb-importer",
-            "because": "DDB Importer monster features: world ids and generic identifiers"
-          }
-        ],
-        "engineered": {
-          "by": "engineer-opus-xmm-r3-04",
-          "at": "2026-12-07T11:53:11.623Z",
-          "leavesNote": "No shorter shove is offered (always the full 30 ft); the once-per-round lock is left to the engine's own reading of the item description (runtime/turn.mjs)."
-        },
-        "origin": "Ancient Silver Dragon"
-      },
-      "state": "played"
+      "state": "triaged"
     },
     {
       "key": "xmm:monster:ancient-silver-dragon/legendary/pounce",
@@ -70453,7 +70374,7 @@
       "edition": "2024",
       "owner": "Giant Octopus",
       "section": "reaction",
-      "identifier": "xmm-giant-octopus-ink-cloud",
+      "identifier": "ink-cloud",
       "page": 358,
       "srd": true,
       "text": {
@@ -70473,8 +70394,7 @@
           "effects": [],
           "data": {
             "sha256": "e5c052aa6a338f87b99a5793a887bf4e9a484f1b3d118118a3f89ef8084a88f8"
-          },
-          "embeddedShared": true
+          }
         },
         {
           "origin": "ddb-importer",
@@ -70487,8 +70407,7 @@
           "effects": [],
           "data": {
             "sha256": "d705230aaee4cbaf6bf01f6eb2461bb61b98147effcf820833c96e5c961c8bac"
-          },
-          "identifierDiffers": true
+          }
         },
         {
           "origin": "plutonium",
@@ -70518,86 +70437,11 @@
             ],
             "restated": true
           }
-        },
-        "played": {
-          "at": "2026-12-07T12:09:31.380Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-giant-octopus-reaction-ink-cloud",
-          "client": "gm",
-          "rule": "0d6033bed16ff8c170821ca151e1127aab65a1086c0b52042bb5a5ec9ea8cb9a"
-        },
-        "reading": {
-          "at": "2026-12-07T11:53:57.891Z",
-          "core": "0.301.0",
-          "rule": "0d6033bed16ff8c170821ca151e1127aab65a1086c0b52042bb5a5ec9ea8cb9a",
-          "item": "e5c052aa6a338f87b99a5793a887bf4e9a484f1b3d118118a3f89ef8084a88f8",
-          "delta": [],
-          "same": [
-            "triggers"
-          ],
-          "changes": [],
-          "triggers": "same",
-          "original": "ink-cloud",
-          "carried": [],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-07T11:53:57.891Z",
-          "core": "0.301.0",
-          "rule": "0d6033bed16ff8c170821ca151e1127aab65a1086c0b52042bb5a5ec9ea8cb9a",
-          "emits": "f565f30fcdbc8f9b9424f9c70012ab435ad91b578ab3f3d6020f7a99f714fd9c",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "e5c052aa6a338f87b99a5793a887bf4e9a484f1b3d118118a3f89ef8084a88f8"
-          }
         }
       },
       "why": "Reaction triggered by damage underwater with area obscurement and movement; data lacks the trigger.",
       "hint": "beyond-engine",
-      "sources": {
-        "mmGiantOctopus00.mmInkCloud000000": "xmm-giant-octopus-ink-cloud"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "The giant octopus is offered its Ink Cloud reaction each time it loses Hit Points.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "isDamaged",
-              "do": [
-                {
-                  "type": "use",
-                  "activity": "1MiIPcVuCpfgBIkS"
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "uncovered": [
-          {
-            "origin": "ddb-importer",
-            "because": "DDB Importer monster features: world ids and generic identifiers"
-          }
-        ],
-        "engineered": {
-          "by": "engineer-opus-xmm-r4-06",
-          "at": "2026-12-07T11:53:44.717Z",
-          "leavesNote": "Whether it is underwater, the swim after the ink, and the ink cube staying dark for a minute (or until a current clears it) are left to the GM."
-        },
-        "origin": "Giant Octopus"
-      },
-      "state": "played"
+      "state": "triaged"
     },
     {
       "key": "xmm:monster:giant-octopus/trait/water-breathing",
@@ -128709,7 +128553,7 @@
       "edition": "2024",
       "owner": "Salamander Inferno Master",
       "section": "action",
-      "identifier": "xmm-salamander-inferno-master-inferno-blast",
+      "identifier": "inferno-blast",
       "page": 267,
       "srd": false,
       "text": {
@@ -128770,83 +128614,11 @@
               }
             ]
           }
-        },
-        "played": {
-          "at": "2026-12-07T12:56:34.635Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-salamander-inferno-master-action-inferno-blast",
-          "client": "gm",
-          "rule": "1903b3d7ef6bf270d3321efaa5770ae3a63d9f7e7ed7063eedd6a4d2d7353e72"
-        },
-        "reading": {
-          "at": "2026-12-07T12:45:17.783Z",
-          "core": "0.301.0",
-          "rule": "1903b3d7ef6bf270d3321efaa5770ae3a63d9f7e7ed7063eedd6a4d2d7353e72",
-          "item": "b4d44e37e15daa97b465dad07f9182d87e6144708f7e989cfe7c47401fe2fe6c",
-          "delta": [],
-          "same": [],
-          "changes": [
-            "triggers"
-          ],
-          "triggers": "drops",
-          "original": "inferno-blast",
-          "carried": [],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-07T12:45:17.783Z",
-          "core": "0.301.0",
-          "rule": "1903b3d7ef6bf270d3321efaa5770ae3a63d9f7e7ed7063eedd6a4d2d7353e72",
-          "emits": "12c18b733bde3d84b49cf149a4885422ccf2bc37ab6a414b5ecea6474206aa4c",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "b4d44e37e15daa97b465dad07f9182d87e6144708f7e989cfe7c47401fe2fe6c"
-          }
         }
       },
       "why": "Recharge area save with ongoing burn at turn start replacing normal burning and exhaustion per tick; data lacks the ongoing part",
       "hint": "beyond-engine",
-      "sources": {
-        "mmInfernoBlast00": "xmm-salamander-inferno-master-inferno-blast"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "A creature that failed the save takes the item's own 1d10 fire activity whenever its turn begins, while the item's effect stays on it.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "startOfTurn",
-              "via": "effect",
-              "fromEffect": "1iIWiccK8q8PaDMM",
-              "do": [
-                {
-                  "type": "damage",
-                  "to": "bearer",
-                  "activity": "cuIDOQ2o3dMRhqzd"
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-xmm-r6-07",
-          "at": "2026-12-07T12:45:04.526Z",
-          "leavesNote": "The extra Exhaustion level at each burn, and putting the flames out (an action, water, or the GM removing the effect), stay with the GM; the item's own effect is left as its data has it."
-        },
-        "origin": "Salamander Inferno Master"
-      },
-      "state": "played"
+      "state": "triaged"
     },
     {
       "key": "xmm:monster:salamander-inferno-master/action/multiattack",
