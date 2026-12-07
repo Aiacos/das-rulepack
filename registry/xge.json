@@ -729,10 +729,76 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-07T22:09:02.510Z",
+          "core": "0.301.0",
+          "rule": "71d0c482e745218604982fa308aa22260e0150b58fe5ad45db1e895d79850632",
+          "emits": "5fa1984152b6026ab1a8a1f5de7d394d717c6ae5abac040743daf22bd116c394",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "ddb-importer": "2b9069526ec897ceb4b297300d2916627f053ff10eb77c6e543bff1dbbf9c7a3"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T22:18:53.765Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-feat-flames-of-phlegethos",
+          "client": "gm",
+          "rule": "71d0c482e745218604982fa308aa22260e0150b58fe5ad45db1e895d79850632"
         }
       },
       "why": "no item data; reroll 1s on fire spell damage dice, plus a flame aura after fire spells that damages melee attackers",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "While the wreathing effect is on its bearer, a creature that lands a melee hit from the next square takes the feat's 1d4 fire damage activity.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "via": "effect",
+              "fromEffect": "XWAkLSQzaW0GeraT",
+              "if": {
+                "activity.isMelee": true,
+                "target.within": {
+                  "distance": 5,
+                  "units": "ft"
+                }
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "source",
+                  "activity": "addFlamesDamage1"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "ddb-importer"
+        ],
+        "uncovered": [
+          {
+            "origin": "plutonium",
+            "because": "engineered against the DDB Importer item only (Ruling R52)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xge-r1-02",
+          "at": "2026-12-07T22:08:52.410Z",
+          "leavesNote": "Rerolling 1s on the fire dice of your spells, and wreathing only right after a spell that deals fire damage, stay with the player."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xge:feat:infernal-constitution",
@@ -14115,6 +14181,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-07T19:35:40.198Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-feature-warlock-hexblade-1-hexblades-curse",
+          "client": "gm",
+          "rule": "238c5658209e0db4c43faac1d2603e47fe6c119103b3489bec6dbecad8290365"
+        },
         "gates": {
           "at": "2026-12-07T18:32:56.375Z",
           "core": "0.301.0",
@@ -14131,14 +14205,6 @@
           "items": {
             "ddb-importer": "7bb387efb668022e53e6d588311851f5db503ff33e216785c3a015119c47645c"
           }
-        },
-        "played": {
-          "at": "2026-12-07T19:35:40.198Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xge/xge-feature-warlock-hexblade-1-hexblades-curse",
-          "client": "gm",
-          "rule": "238c5658209e0db4c43faac1d2603e47fe6c119103b3489bec6dbecad8290365"
         }
       },
       "why": "no item data; Bonus action curse with damage bonus, wider crit range, heal on death, ends on events, once per rest.",

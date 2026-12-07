@@ -2323,14 +2323,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:ivan-dilisnya/action/deadly-contraption",
-    "reason": "code",
-    "by": "drafter-w14-07",
-    "why": "damage when the target moves 5 feet of its own will before the user's next turn: movement tracking across turns, no moment for it",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:jiangshi/action/consume-energy",
     "reason": "person",
     "by": "drafter-w14-07",
@@ -6284,14 +6276,6 @@
     "reoffered": true
   },
   {
-    "key": "xge:feat:flames-of-phlegethos",
-    "reason": "person",
-    "by": "drafter-p1-03",
-    "why": "rerolling ones has no key, and the light and the damage to melee attackers hang on flames the structure carries no effect for",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "xge:feat:orcish-fury",
     "reason": "person",
     "by": "drafter-p1-03",
@@ -7541,14 +7525,6 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:elemental-cataclysm/action/cataclysmic-event",
-    "reason": "person",
-    "by": "drafter-v003",
-    "why": "one of four effects picked by a die, with burning, zero speed, a cloud and burial: no key",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xmm:monster:elemental-cultist/reaction/elemental-absorption",
     "reason": "person",
     "by": "drafter-v004",
@@ -8037,14 +8013,6 @@
     "by": "drafter-v007",
     "why": "possession and adopting the host's statistics need code",
     "confidence": 0.95,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:invisible-stalker/action/vortex",
-    "reason": "person",
-    "by": "drafter-v007",
-    "why": "save and grapple are in the data; the damage each stalker turn and the spell ban need grapple state",
-    "confidence": 0.75,
     "reoffered": true
   },
   {

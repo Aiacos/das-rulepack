@@ -16493,7 +16493,7 @@
       "edition": "2024",
       "owner": "Ivan Dilisnya",
       "section": "action",
-      "identifier": "deadly-contraption",
+      "identifier": "rhw-ivan-dilisnya-deadly-contraption",
       "page": 54,
       "srd": false,
       "text": {
@@ -16527,10 +16527,115 @@
           "by": "triage-w14-10",
           "at": "2026-12-01T10:51:47.414Z",
           "confidence": 0.8
+        },
+        "reading": {
+          "at": "2026-12-07T22:09:02.333Z",
+          "core": "0.301.0",
+          "rule": "ecbbdaac119cfedc10a91958bf8e3348593f84344d40a912d96cd6730c8b0d62",
+          "item": "8a7a5b89abeb6f25dd50cb2cb5d15bb49cc25ea06d2120ec5095b415a177d5d5",
+          "delta": [
+            "effectEnds",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "deadly-contraption",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T22:09:02.333Z",
+          "core": "0.301.0",
+          "rule": "ecbbdaac119cfedc10a91958bf8e3348593f84344d40a912d96cd6730c8b0d62",
+          "emits": "8d2116ee6473132c6db70d8575c3e146c244e332456eef9fc8c4ae878ac27770",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "8a7a5b89abeb6f25dd50cb2cb5d15bb49cc25ea06d2120ec5095b415a177d5d5"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T22:16:55.030Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-ivan-dilisnya-action-deadly-contraption",
+          "client": "gm",
+          "rule": "ecbbdaac119cfedc10a91958bf8e3348593f84344d40a912d96cd6730c8b0d62"
         }
       },
       "why": "Damage if the target willingly moves 5 ft or more before the next turn start, and the device then ends; data lacks the trigger",
-      "state": "triaged"
+      "sources": {
+        "oC7Q0PtHVXIN50wI": "rhw-ivan-dilisnya-deadly-contraption"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Whatever the save, the target carries a device mark; a willing 5-foot move deals the item's 1d8 slashing and ends it, else it ends when Ivan's turn starts.",
+        "entry": {
+          "effectEnds": {
+            "mark:deadly-contraption": "casterTurnStart"
+          },
+          "triggers": [
+            {
+              "on": "failedSave",
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "deadly-contraption",
+                  "label": "Marque.DegatsAuDeplacement",
+                  "seconds": 6
+                }
+              ]
+            },
+            {
+              "on": "savedSave",
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "deadly-contraption",
+                  "label": "Marque.DegatsAuDeplacement",
+                  "seconds": 6
+                }
+              ]
+            },
+            {
+              "on": "movesWillingly",
+              "via": "effect",
+              "fromMark": "deadly-contraption",
+              "distance": {
+                "value": 5,
+                "units": "ft"
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "bearer",
+                  "activity": "0C0jsxkYopdxtG9M"
+                },
+                {
+                  "type": "remove"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r4-04",
+          "at": "2026-12-07T22:08:50.588Z",
+          "leavesNote": "Whether Ivan can see the target is not checked by the rule; a teleport the target makes itself never counts as a move."
+        },
+        "origin": "Ivan Dilisnya"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:ivan-dilisnya/action/foreleg",
@@ -29695,6 +29800,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T19:37:15.158Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-viktra-mordenheim-action-syringe",
+          "client": "gm",
+          "rule": "1abfdacbc503ec3f7130581b3d7038d9e7ad1b5130a2ce47ed90cbd25836ba07"
+        },
         "reading": {
           "at": "2026-12-07T18:35:10.507Z",
           "core": "0.301.0",
@@ -29726,14 +29839,6 @@
           "items": {
             "official": "66cf64bbad3a1cd614c5a5589cbf4abc06cfbe10da0e3d772b3ea1f6a79dd6ee"
           }
-        },
-        "played": {
-          "at": "2026-12-07T19:37:15.158Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-viktra-mordenheim-action-syringe",
-          "client": "gm",
-          "rule": "1abfdacbc503ec3f7130581b3d7038d9e7ad1b5130a2ce47ed90cbd25836ba07"
         }
       },
       "why": "Repeat save at end of each turn plus start-of-turn damage chosen per serum and extra effects (no healing, speed loss, concentration disadvantage).",

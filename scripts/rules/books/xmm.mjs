@@ -934,6 +934,28 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-elemental-cataclysm-cataclysmic-event",
+    "name": "Cataclysmic Event",
+    "page": 111,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Elemental Cataclysm",
+    "adds": "The Freezing Waves speed loss ends when the victim's own next turn ends, instead of lingering after it.",
+    "entry": {
+      "effectEnds": {
+        "YxxqpVEPwR9cjFhe": "bearerTurnEnd"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-elemental-cultist-elemental-claw",
     "name": "Elemental Claw",
     "page": 87,
@@ -1647,6 +1669,34 @@ export const RULES = book(BOOK, [
           "effects": []
         }
       ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "xmm-invisible-stalker-vortex",
+    "name": "Vortex",
+    "page": 180,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Invisible Stalker",
+    "adds": "At the start of each stalker turn every creature it holds takes 2d6 thunder; the held creature also carries Silenced, so the engine refuses its verbal spells until the grapple ends.",
+    "entry": {
+      "effectStatuses": {
+        "fWPQye4Mr7VNbX9J": [
+          "silenced"
+        ]
+      },
+      "grappleDamage": {
+        "formula": "2d6",
+        "damageType": "thunder"
+      }
     },
     "uncovered": [
       {

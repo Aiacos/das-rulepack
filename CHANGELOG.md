@@ -11,6 +11,10 @@
 - 2024 Player's Handbook, four more engineered rules, each played on the test world: Spell Thief, Tides of Chaos
   (Advantage taken before the bearer's own attack; the use back after a spell cast with a slot), Bend Luck and Expert
   Divination.
+- Four more engineered rules played after their scenarios were repaired (hit points written above a creature's maximum were
+  cut at the next damage, and the cut read as damage): Monster Manual: Vortex (invisible stalker), Cataclysmic Event (elemental
+  cataclysm); Ravenloft: Deadly Contraption; Xanathar: Flames of Phlegethos. Cataclysmic Event's rule now only ends the Freezing
+  Waves speed loss with the victim's turn: the escape check it also declared is read by the engine from the item itself.
 - Gate `unique`: a rule whose conditions name an item by the identifier of its data, when a rule of the same creature binds
   that item to another identifier, is refused (the condition would never match). It found Injecting Claw (red slaad), whose
   "not already cursed by this claw" clause was dead: the rule now names the bound identifier and was played again; its third

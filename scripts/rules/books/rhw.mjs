@@ -270,6 +270,65 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-ivan-dilisnya-deadly-contraption",
+    "name": "Deadly Contraption",
+    "page": 54,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Ivan Dilisnya",
+    "adds": "Whatever the save, the target carries a device mark; a willing 5-foot move deals the item's 1d8 slashing and ends it, else it ends when Ivan's turn starts.",
+    "entry": {
+      "effectEnds": {
+        "mark:deadly-contraption": "casterTurnStart"
+      },
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "mark",
+              "mark": "deadly-contraption",
+              "label": "Marque.DegatsAuDeplacement",
+              "seconds": 6
+            }
+          ]
+        },
+        {
+          "on": "savedSave",
+          "do": [
+            {
+              "type": "mark",
+              "mark": "deadly-contraption",
+              "label": "Marque.DegatsAuDeplacement",
+              "seconds": 6
+            }
+          ]
+        },
+        {
+          "on": "movesWillingly",
+          "via": "effect",
+          "fromMark": "deadly-contraption",
+          "distance": {
+            "value": 5,
+            "units": "ft"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "to": "bearer",
+              "activity": "0C0jsxkYopdxtG9M"
+            },
+            {
+              "type": "remove"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "rhw-ivan-dilisnya-trapped-ground",
     "name": "Trapped Ground",
     "page": 54,

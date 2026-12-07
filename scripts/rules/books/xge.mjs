@@ -387,6 +387,45 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "flames-of-phlegethos",
+    "name": "Flames of Phlegethos",
+    "page": 74,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "While the wreathing effect is on its bearer, a creature that lands a melee hit from the next square takes the feat's 1d4 fire damage activity.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "via": "effect",
+          "fromEffect": "XWAkLSQzaW0GeraT",
+          "if": {
+            "activity.isMelee": true,
+            "target.within": {
+              "distance": 5,
+              "units": "ft"
+            }
+          },
+          "do": [
+            {
+              "type": "damage",
+              "to": "source",
+              "activity": "addFlamesDamage1"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "plutonium",
+        "because": "engineered against the DDB Importer item only (Ruling R52)"
+      }
+    ]
+  },
+
+  {
     "identifier": "ancestral-protectors",
     "name": "Ancestral Protectors",
     "page": 9,

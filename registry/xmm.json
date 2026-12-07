@@ -56699,7 +56699,7 @@
       "edition": "2024",
       "owner": "Elemental Cataclysm",
       "section": "action",
-      "identifier": "cataclysmic-event",
+      "identifier": "xmm-elemental-cataclysm-cataclysmic-event",
       "page": 111,
       "srd": false,
       "text": {
@@ -56753,7 +56753,8 @@
           ],
           "data": {
             "sha256": "30fd8404b8d3af328ac5a5b7d142fd0ccef71213dc5a436f3a868fba189e7edf"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -56809,11 +56810,78 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T21:17:26.751Z",
+          "core": "0.301.0",
+          "rule": "0a41d1b3a1982e170ad94bd9a4b6a7a4f70e3e0d9b8cabfe58686ae89eef8c1c",
+          "item": "88b12f4ea2a91911f9fcc72279a4bbff907b8cdb5c88fa413430137a7335e733",
+          "delta": [
+            "effectEnds"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "cataclysmic-event",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T21:17:26.751Z",
+          "core": "0.301.0",
+          "rule": "0a41d1b3a1982e170ad94bd9a4b6a7a4f70e3e0d9b8cabfe58686ae89eef8c1c",
+          "emits": "c6f680d7d604a1228b4d055133118513ec210554c3ec861fe0a3769eb6ee789a",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "88b12f4ea2a91911f9fcc72279a4bbff907b8cdb5c88fa413430137a7335e733"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T22:20:28.493Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-elemental-cataclysm-action-cataclysmic-event",
+          "client": "gm",
+          "rule": "0a41d1b3a1982e170ad94bd9a4b6a7a4f70e3e0d9b8cabfe58686ae89eef8c1c"
         }
       },
       "why": "Random one of four area effects with burning, speed loss, lingering cloud and burying; data lacks the riders.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmCataclysmicEve": "xmm-elemental-cataclysm-cataclysmic-event"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The Freezing Waves speed loss ends when the victim's own next turn ends, instead of lingering after it.",
+        "entry": {
+          "effectEnds": {
+            "YxxqpVEPwR9cjFhe": "bearerTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r4-02",
+          "at": "2026-12-07T21:17:20.225Z",
+          "leavesNote": "GM: the d4 pick among the four events, the storm cloud with its later saves and spell ban, riders on a passed save, digging a buried creature out from outside."
+        },
+        "origin": "Elemental Cataclysm"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:elemental-cataclysm/action/elemental-burst",
@@ -91290,7 +91358,7 @@
       "edition": "2024",
       "owner": "Invisible Stalker",
       "section": "action",
-      "identifier": "vortex",
+      "identifier": "xmm-invisible-stalker-vortex",
       "page": 180,
       "srd": true,
       "text": {
@@ -91331,7 +91399,8 @@
           ],
           "data": {
             "sha256": "3d999a1f3dea19a2b14940d461eac9feea546d834880b95b875aae76fcd8bc7c"
-          }
+          },
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -91373,11 +91442,85 @@
             ],
             "restated": true
           }
+        },
+        "reading": {
+          "at": "2026-12-07T22:09:02.915Z",
+          "core": "0.301.0",
+          "rule": "cfaa9cb912a0537bc62be379b7bb642265e54eeb81d8fe7cfa6fbe578c54d0b3",
+          "item": "92befc5956c7c3e9a9cb0bf1350bfdcf8931a89c60a9c71a9240eae94a82cb1b",
+          "delta": [
+            "effectStatuses",
+            "grappleDamage"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "vortex",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T22:09:02.915Z",
+          "core": "0.301.0",
+          "rule": "cfaa9cb912a0537bc62be379b7bb642265e54eeb81d8fe7cfa6fbe578c54d0b3",
+          "emits": "3822a96d19c677fa854d6b59e00b30ce67360ed1a1d2f0e4f29ccf54c0473069",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "92befc5956c7c3e9a9cb0bf1350bfdcf8931a89c60a9c71a9240eae94a82cb1b"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T22:15:12.084Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-invisible-stalker-action-vortex",
+          "client": "gm",
+          "rule": "cfaa9cb912a0537bc62be379b7bb642265e54eeb81d8fe7cfa6fbe578c54d0b3"
         }
       },
       "why": "Grapple with escape DC, start-of-turn damage while grappled and a casting limit; needs timing and condition riders.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmVortex00000000": "xmm-invisible-stalker-vortex"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "At the start of each stalker turn every creature it holds takes 2d6 thunder; the held creature also carries Silenced, so the engine refuses its verbal spells until the grapple ends.",
+        "entry": {
+          "grappleDamage": {
+            "formula": "2d6",
+            "damageType": "thunder"
+          },
+          "effectStatuses": {
+            "fWPQye4Mr7VNbX9J": [
+              "silenced"
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r5-05",
+          "at": "2026-12-07T22:08:48.184Z",
+          "leavesNote": "The size limit and the in-its-space requirement on the target stay with the GM, and so does any grapple the stalker makes by other means, which would also take the turn-start thunder."
+        },
+        "origin": "Invisible Stalker"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:invisible-stalker/action/wind-swipe",
@@ -124521,6 +124664,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T21:06:11.635Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-red-slaad-action-injecting-claw",
+          "client": "gm",
+          "rule": "54ea0ef5d12df1bc418a58b938902b95f9c6b3aa76e9b110cb4f85c4b4752d5d"
+        },
         "reading": {
           "at": "2026-12-07T21:01:12.686Z",
           "core": "0.301.0",
@@ -124552,14 +124703,6 @@
           "items": {
             "official": "b4c93838954a5b23c296cff089b63fe9502113f0a2042040d09cae7ee4bc8e46"
           }
-        },
-        "played": {
-          "at": "2026-12-07T21:06:11.635Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-red-slaad-action-injecting-claw",
-          "client": "gm",
-          "rule": "54ea0ef5d12df1bc418a58b938902b95f9c6b3aa76e9b110cb4f85c4b4752d5d"
         }
       },
       "why": "Conditional on target type and not already cursed; delayed long-term curse with tadpole; data gives only a save and generic effect.",
