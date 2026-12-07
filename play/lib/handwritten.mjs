@@ -17,7 +17,7 @@
 import { ARENA } from "../../tools/pipeline/scenarios.mjs";
 import {
   HP, TRIES, advance, castTarget, casterTurn, clearNew, combatReady, documentOf, hasStatus, isTarget, lendItem, outcomeOf,
-  pause, stampLine
+  pause, stampLine, engineVersion
 } from "./steps.mjs";
 
 const HEX64 = /^[0-9a-f]{64}$/;
@@ -73,7 +73,7 @@ export function handWritten(json, play, { scene = ARENA.scene } = {}) {
       const start = ctx.checks;
       await play(helpers(own, env));
       const ran = ctx.checks - start;
-      const { version } = await ctx.engine("status");
+      const version = await engineVersion(ctx);
       const why = jsonProblem(json) ?? (failed ? `${failed} expectation(s) failed`
         : ran !== json.checks ? `${ran} check(s) ran, the scenario declares ${json.checks}` : env.withheld);
       ctx.log(why ? `stamp withheld: ${why}` : stampLine(json.scenario, version, json.rule, ran));

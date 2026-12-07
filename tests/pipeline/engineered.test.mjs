@@ -362,7 +362,9 @@ describe("hand-written scenarios (Ruling R43)", () => {
         .toEqual({ tokenId: token.id, statusId: "incapacitated", active: true });
       const dark = calls.filter(([, a]) => a.code?.includes("environment.darknessLevel\": 1")).length;
       expect(dark).toBe(1);
-      expect(calls.at(-1)[1].code).toContain('.system.activities.get("Ac11Ac22Ac33Ac44").use({}, { configure: false })');
+      // The run's last call reads the engine version for the stamp (the served manifest): the use is the one before it.
+      expect(calls.at(-1)[1].code).toContain("/modules/dnd5e-combat/module.json");
+      expect(calls.at(-2)[1].code).toContain('.system.activities.get("Ac11Ac22Ac33Ac44").use({}, { configure: false })');
       // What was changed is put back: the status off, the light as it was read.
       expect(restores).toHaveLength(2);
       calls.length = 0;

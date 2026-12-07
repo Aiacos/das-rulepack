@@ -6,7 +6,7 @@ import { join } from "node:path";
 import {
   familyOf, planOf, scenarioFiles, scenarioIdOf, scenarioOf, TARGETS, DEFAULT_TARGET
 } from "../../tools/pipeline/scenarios.mjs";
-import { scenario } from "../../play/lib/steps.mjs";
+import { engineVersion, scenario } from "../../play/lib/steps.mjs";
 import { cacheText } from "../../tools/pipeline/text.mjs";
 import { impliedAsserts, normaliseAssert } from "../../tools/pipeline/assert.mjs";
 import { emittedFingerprint, gatedItems, ruleFingerprint, saveBook, stateOf } from "../../tools/pipeline/registry.mjs";
@@ -367,5 +367,23 @@ describe("npm run scenarios", () => {
     const out = cli(["TST", "--check", "--plan"]);
     expect(out.status).toBe(2);
     expect(out.stderr).toMatch(/together/);
+  });
+});
+
+describe("play/lib/steps.mjs engineVersion(ctx): the version a stamp states", () => {
+  // The page keeps the version of the manifest read when the server started; the manifest served now says what code runs.
+  const ctx = (served, status = "0.1.0") => ({
+    call: async (tool) => (tool === "run-script" ? (served instanceof Error ? Promise.reject(served) : { result: served }) : null),
+    engine: async (what) => (what === "status" ? { version: status } : null)
+  });
+
+  it("is the version of the manifest the server serves, not the one the page was started with", async () => {
+    expect(await engineVersion(ctx("0.2.0", "0.1.0"))).toBe("0.2.0");
+  });
+
+  it("falls back on the engine's status when the manifest cannot be read or says no version", async () => {
+    expect(await engineVersion(ctx(null))).toBe("0.1.0");
+    expect(await engineVersion(ctx("not a version"))).toBe("0.1.0");
+    expect(await engineVersion(ctx(new Error("no page")))).toBe("0.1.0");
   });
 });

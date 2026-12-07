@@ -16,6 +16,10 @@
   written earlier and set aside because their scenarios did not hold; the rules were right, the scenarios were not (hit points
   changed through a token's delta start no Bloodied or drop-to-0 moment; a healing roll never asked for; hit points set above
   the maximum; a once-per-turn use is spent only in combat; a cover module of the world removing a hand-set cover condition).
+- Play evidence: a stamp now states the engine version of the manifest the server serves, not the one the page was started
+  with (after the engine's files are replaced without a server restart, the page keeps naming the version before). The 130
+  plays recorded on 2026-12-07 ran on 0.301.0 (every engine script on the test world compared with the release) and said
+  0.297.1: their `evidence.played.core` is corrected. Earlier plays are left as recorded.
 - Scenario library: `hpThroughActor` changes hit points through the actor's own update. Validator: a condition may read
   Bloodied with `source.hasStatus` / `target.hasStatus`, as the engine's own text reader writes it.
 - Heroes of Faerûn, ten engineered rules for its feats, each played on the test world: Boon of Poison Mastery, Boon of

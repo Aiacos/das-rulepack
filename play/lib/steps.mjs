@@ -51,6 +51,19 @@ const idOf = (e) => e?._id ?? e?.id;
 export const isTarget = (x, token) => typeof x?.token === "string" && x.token.endsWith(`.Token.${token.id}`);
 
 /** The stamp line of Ruling R10, which `npm run played` reads: the one form every scenario of the pack prints. */
+/**
+ * The engine version a stamp states: the one in the manifest the server serves NOW, read from disk. Foundry reads a module's
+ * manifest when the server starts and keeps it: after the engine's files are replaced without a restart the page still names
+ * the version before (`game.modules.get(id).version`, what the engine's own status reports) while the code that runs is the
+ * new one. Without a readable manifest, the engine's status.
+ */
+export async function engineVersion(ctx) {
+  const served = await Promise.resolve().then(() => ctx.call("run-script", { waitMs: 8000, code: `try { const r = await fetch("/modules/dnd5e-combat/module.json", { cache: "no-store" });
+    return r.ok ? (await r.json()).version ?? null : null; } catch { return null; }` })).then((r) => r?.result ?? null).catch(() => null);
+  if (typeof served === "string" && /^\d+\.\d+\.\d+/.test(served)) return served;
+  return (await ctx.engine("status")).version;
+}
+
 export const stampLine = (scenario, version, rule, checks) =>
   `das-rulepack: ${scenario} core=${version} rule=${rule} checks=${checks}`;
 
@@ -67,7 +80,7 @@ export function scenario(json) {
       const roles = await castOf(ctx, json);
       // Every check observes something that happened; no creature means nothing could: the scenario fails.
       if (roles) await play(env, roles);
-      const { version } = await ctx.engine("status");
+      const version = await engineVersion(ctx);
       if (env.withheld) ctx.log(`stamp withheld: ${env.withheld}`);
       else ctx.log(stampLine(json.scenario, version, json.rule, ctx.checks));
     }
