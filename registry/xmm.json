@@ -17073,7 +17073,7 @@
       "edition": "2024",
       "owner": "Animal Lord",
       "section": "action",
-      "identifier": "animal-spirit",
+      "identifier": "xmm-animal-lord-animal-spirit",
       "page": 15,
       "srd": false,
       "text": {
@@ -17177,11 +17177,161 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T22:22:17.098Z",
+          "core": "0.301.0",
+          "rule": "d5125b5d03cafd9a42fa010b4f306809286d5d6d3942dc86ee9e50cd8f61fb60",
+          "item": "6442600682b109ae0408628e0b9931cd49e4678e5cbdf0c2554256ae30def4b5",
+          "delta": [
+            "choice",
+            "effectChanges",
+            "effectEnds",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "animal-spirit",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T22:22:17.098Z",
+          "core": "0.301.0",
+          "rule": "d5125b5d03cafd9a42fa010b4f306809286d5d6d3942dc86ee9e50cd8f61fb60",
+          "emits": "89d22c9251d985095b89f2625b1929b93dedf54f837f114126a907ec3e271b75",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "6442600682b109ae0408628e0b9931cd49e4678e5cbdf0c2554256ae30def4b5"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T22:27:18.976Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-animal-lord-action-animal-spirit",
+          "client": "gm",
+          "rule": "d5125b5d03cafd9a42fa010b4f306809286d5d6d3942dc86ee9e50cd8f61fb60"
         }
       },
       "why": "Variant-dependent rider chosen per lord type: temporary hit points, advantage against target, disadvantage on attacks and checks; data only has partial effects",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmAnimalSpirit00": "xmm-animal-lord-animal-spirit"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Asks which single rider goes on, gives the lord Advantage against its marked prey, gives the swarm rider Disadvantage on attacks and checks, and times each rider end.",
+        "entry": {
+          "choice": {
+            "effects": "one"
+          },
+          "effectChanges": {
+            "EaYfvxJPLJ2Ko434": [
+              {
+                "key": "system.abilities.str.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.str.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.dex.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.dex.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.con.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.con.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.int.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.int.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.wis.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.wis.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.cha.attack.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.cha.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              }
+            ]
+          },
+          "effectEnds": {
+            "ERS5n6nHszCnoySl": "casterTurnStart",
+            "EaYfvxJPLJ2Ko434": "bearerTurnEnd"
+          },
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "via": "effect",
+              "fromEffect": "ERS5n6nHszCnoySl",
+              "if": {
+                "target.hasEffectFrom": {
+                  "item": "xmm-animal-lord-animal-spirit",
+                  "effect": "ERS5n6nHszCnoySl"
+                }
+              },
+              "do": [
+                {
+                  "type": "advantage"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r2-02",
+          "at": "2026-12-07T22:22:07.215Z",
+          "leavesNote": "The lord kind is the GM call: a Forager drops the asked rider and uses the Fortify heal by hand. A rider on a passed save follows the item data."
+        },
+        "origin": "Animal Lord"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:animal-lord/action/multiattack",
@@ -56811,6 +56961,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T22:20:28.493Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-elemental-cataclysm-action-cataclysmic-event",
+          "client": "gm",
+          "rule": "0a41d1b3a1982e170ad94bd9a4b6a7a4f70e3e0d9b8cabfe58686ae89eef8c1c"
+        },
         "reading": {
           "at": "2026-12-07T21:17:26.751Z",
           "core": "0.301.0",
@@ -56842,14 +57000,6 @@
           "items": {
             "official": "88b12f4ea2a91911f9fcc72279a4bbff907b8cdb5c88fa413430137a7335e733"
           }
-        },
-        "played": {
-          "at": "2026-12-07T22:20:28.493Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-elemental-cataclysm-action-cataclysmic-event",
-          "client": "gm",
-          "rule": "0a41d1b3a1982e170ad94bd9a4b6a7a4f70e3e0d9b8cabfe58686ae89eef8c1c"
         }
       },
       "why": "Random one of four area effects with burning, speed loss, lingering cloud and burying; data lacks the riders.",
@@ -91443,6 +91593,14 @@
             "restated": true
           }
         },
+        "played": {
+          "at": "2026-12-07T22:15:12.084Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-invisible-stalker-action-vortex",
+          "client": "gm",
+          "rule": "cfaa9cb912a0537bc62be379b7bb642265e54eeb81d8fe7cfa6fbe578c54d0b3"
+        },
         "reading": {
           "at": "2026-12-07T22:09:02.915Z",
           "core": "0.301.0",
@@ -91475,14 +91633,6 @@
           "items": {
             "official": "92befc5956c7c3e9a9cb0bf1350bfdcf8931a89c60a9c71a9240eae94a82cb1b"
           }
-        },
-        "played": {
-          "at": "2026-12-07T22:15:12.084Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-invisible-stalker-action-vortex",
-          "client": "gm",
-          "rule": "cfaa9cb912a0537bc62be379b7bb642265e54eeb81d8fe7cfa6fbe578c54d0b3"
         }
       },
       "why": "Grapple with escape DC, start-of-turn damage while grappled and a casting limit; needs timing and condition riders.",

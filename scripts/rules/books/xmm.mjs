@@ -366,6 +366,108 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-animal-lord-animal-spirit",
+    "name": "Animal Spirit",
+    "page": 15,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Animal Lord",
+    "adds": "Asks which single rider goes on, gives the lord Advantage against its marked prey, gives the swarm rider Disadvantage on attacks and checks, and times each rider end.",
+    "entry": {
+      "choice": {
+        "effects": "one"
+      },
+      "effectChanges": {
+        "EaYfvxJPLJ2Ko434": [
+          {
+            "key": "system.abilities.str.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.str.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.dex.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.dex.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.con.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.con.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.int.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.int.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.wis.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.wis.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.cha.attack.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.cha.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      },
+      "effectEnds": {
+        "ERS5n6nHszCnoySl": "casterTurnStart",
+        "EaYfvxJPLJ2Ko434": "bearerTurnEnd"
+      },
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "fromEffect": "ERS5n6nHszCnoySl",
+          "if": {
+            "target.hasEffectFrom": {
+              "item": "xmm-animal-lord-animal-spirit",
+              "effect": "ERS5n6nHszCnoySl"
+            }
+          },
+          "do": [
+            {
+              "type": "advantage"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "xmm-animated-rug-of-smothering-smother",
     "name": "Smother",
     "page": 17,

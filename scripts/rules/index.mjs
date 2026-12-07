@@ -103,6 +103,7 @@ export const SOURCES = Object.freeze({
   "mmAncientBrassDr.mmSleepBreath000": "xmm-ancient-brass-dragon-sleep-breath",
   "mmAncientCopperD.mmGigglingMagic0": "xmm-ancient-copper-dragon-giggling-magic",
   "mmAncientGoldDra.mmBanish00000000": "xmm-ancient-gold-dragon-banish",
+  "mmAnimalSpirit00": "xmm-animal-lord-animal-spirit",
   "mmAttach00000000": "xmm-cloaker-attach",
   "mmBugbearStalker.mmAbduct00000000": "xmm-bugbear-stalker-abduct",
   "mmBugbearWarrior.mmAbduct00000000": "xmm-bugbear-warrior-abduct",

@@ -11,6 +11,8 @@
 - 2024 Player's Handbook, four more engineered rules, each played on the test world: Spell Thief, Tides of Chaos
   (Advantage taken before the bearer's own attack; the use back after a spell cast with a slot), Bend Luck and Expert
   Divination.
+- Monster Manual, Animal Spirit (animal lord) played, seven checks: its Advantage against the marked prey named the item by
+  the identifier of its data (the case the new `unique` check refuses); it names the bound one now.
 - Four more engineered rules played after their scenarios were repaired (hit points written above a creature's maximum were
   cut at the next damage, and the cut read as damage): Monster Manual: Vortex (invisible stalker), Cataclysmic Event (elemental
   cataclysm); Ravenloft: Deadly Contraption; Xanathar: Flames of Phlegethos. Cataclysmic Event's rule now only ends the Freezing
