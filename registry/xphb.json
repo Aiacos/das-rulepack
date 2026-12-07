@@ -27777,6 +27777,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T09:22:04.626Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-rogue-arcane-trickster-17-spell-thief",
+          "client": "gm",
+          "rule": "998104bfd45d73c4c3ff0a291b83e9b114fcbb1dfb34492f0b1b1845c3dcc5ee"
+        },
         "gates": {
           "at": "2026-12-07T09:16:37.227Z",
           "core": "0.301.0",
@@ -27793,14 +27801,6 @@
           "items": {
             "official": "045f4cfb6f0d59aab15b853cd4a9d09d6979c30af373fa69e4b580cbb0ad4809"
           }
-        },
-        "played": {
-          "at": "2026-12-07T09:22:04.626Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-rogue-arcane-trickster-17-spell-thief",
-          "client": "gm",
-          "rule": "998104bfd45d73c4c3ff0a291b83e9b114fcbb1dfb34492f0b1b1845c3dcc5ee"
         }
       },
       "why": "Reaction after a spell hits you: Int save, negate and steal spell for 8 hours; data has a save activity and use but no negation or steal effect",
@@ -31463,6 +31463,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T09:28:38.487Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-sorcerer-wild-magic-3-tides-of-chaos",
+          "client": "gm",
+          "rule": "af8f1b3a30b7d691a3b056ebff20b7d6d9cc3ca13004ff9f02a17153350844e8"
+        },
         "gates": {
           "at": "2026-12-07T09:16:37.232Z",
           "core": "0.301.0",
@@ -31479,14 +31487,6 @@
           "items": {
             "official": "72f4a0b66e045493f0102f1cfb60966ddf0d15533a8a5a1954b9df81031a1298"
           }
-        },
-        "played": {
-          "at": "2026-12-07T09:28:38.487Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-sorcerer-wild-magic-3-tides-of-chaos",
-          "client": "gm",
-          "rule": "af8f1b3a30b7d691a3b056ebff20b7d6d9cc3ca13004ff9f02a17153350844e8"
         }
       },
       "why": "Advantage on a d20 test chosen before rolling, recharged by a slot cast with a surge; data only tracks uses",
@@ -31683,6 +31683,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T09:25:23.929Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-sorcerer-wild-magic-6-bend-luck",
+          "client": "gm",
+          "rule": "29506c104d7b25a1a6a8e3a611e5bbba6b4318e3053bedff13d3bbcce88600dc"
+        },
         "gates": {
           "at": "2026-12-07T09:16:37.233Z",
           "core": "0.301.0",
@@ -31699,14 +31707,6 @@
           "items": {
             "official": "358e60edb23c5b27903b972cd3c595647c06aca9b83a3fe5ad5aa3350a5dadf6"
           }
-        },
-        "played": {
-          "at": "2026-12-07T09:25:23.929Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-sorcerer-wild-magic-6-bend-luck",
-          "client": "gm",
-          "rule": "29506c104d7b25a1a6a8e3a611e5bbba6b4318e3053bedff13d3bbcce88600dc"
         }
       },
       "why": "Reaction on another creature d20 roll adding or subtracting 1d4 for a point cost; data lacks the roll modification",
@@ -35318,6 +35318,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T09:26:39.367Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-feature-wizard-diviner-6-expert-divination",
+          "client": "gm",
+          "rule": "36634a8e6f379dc4b75bfe5ccbb260df14b0b9eb80d3b6d95ada97e3ab3d4dd2"
+        },
         "gates": {
           "at": "2026-12-07T09:16:37.235Z",
           "core": "0.301.0",
@@ -35334,14 +35342,6 @@
           "items": {
             "official": "d79036b6acc221b4863d9921210e598c991a5b8e2767408b50f672b9e52bb592"
           }
-        },
-        "played": {
-          "at": "2026-12-07T09:26:39.367Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-wizard-diviner-6-expert-divination",
-          "client": "gm",
-          "rule": "36634a8e6f379dc4b75bfe5ccbb260df14b0b9eb80d3b6d95ada97e3ab3d4dd2"
         }
       },
       "why": "slot regain only when casting a divination spell at level 2+, limited to lower slot; data has just a manual refund",
@@ -48450,7 +48450,7 @@
       "edition": "2024",
       "owner": "Beast of the Land",
       "section": "action",
-      "identifier": "beasts-strike",
+      "identifier": "xphb-beast-of-the-land-beasts-strike",
       "page": 123,
       "srd": false,
       "text": {
@@ -48511,11 +48511,81 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T13:24:55.309Z",
+          "core": "0.301.0",
+          "rule": "b2f12591bb7fcbbf423d25c31d4617ebc119e82c814c685e0186c2a603f89e6b",
+          "item": "a474c6d90614586143b8b27f87950c937250903232c4582e97eedb57c471675b",
+          "delta": [
+            "effectsIf"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "beasts-strike",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T13:24:55.309Z",
+          "core": "0.301.0",
+          "rule": "b2f12591bb7fcbbf423d25c31d4617ebc119e82c814c685e0186c2a603f89e6b",
+          "emits": "159331d0d19af54ef941d48846ea596702e3203f545637487a1eb72235a70b30",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "a474c6d90614586143b8b27f87950c937250903232c4582e97eedb57c471675b"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T13:30:12.775Z",
+          "core": "0.297.1",
+          "world": "das-test",
+          "scenario": "xphb/xphb-monster-beast-of-the-land-action-beasts-strike",
+          "client": "gm",
+          "rule": "b2f12591bb7fcbbf423d25c31d4617ebc119e82c814c685e0186c2a603f89e6b"
         }
       },
       "why": "Extra damage and prone only after a straight 20 ft move, size-limited; data carries the rider as unconditional effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "VSfvWi5FOm2U6pfm": "xphb-beast-of-the-land-beasts-strike"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The Charge attack knocks a target Prone only when it is Large or smaller; Huge and Gargantuan targets keep standing.",
+        "entry": {
+          "effectsIf": {
+            "any": [
+              {
+                "target.sizeAtMost": "lg"
+              },
+              {
+                "not": {
+                  "activity.id": "YDTFH2Wfs5q1HOSu"
+                }
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xphb-r4-01",
+          "at": "2026-12-07T13:24:40.807Z",
+          "leavesNote": "Whether the beast really closed 20 ft in a straight line before picking the Charge attack (extra die and Prone) is the player's call; damage type picked at summon."
+        },
+        "origin": "Beast of the Land"
+      },
+      "state": "played"
     },
     {
       "key": "xphb:monster:beast-of-the-land/trait/primal-bond",

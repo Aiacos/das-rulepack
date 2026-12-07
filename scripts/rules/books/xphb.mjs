@@ -733,6 +733,31 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xphb-beast-of-the-land-beasts-strike",
+    "name": "Beast's Strike",
+    "page": 123,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Beast of the Land",
+    "adds": "The Charge attack knocks a target Prone only when it is Large or smaller; Huge and Gargantuan targets keep standing.",
+    "entry": {
+      "effectsIf": {
+        "any": [
+          {
+            "target.sizeAtMost": "lg"
+          },
+          {
+            "not": {
+              "activity.id": "YDTFH2Wfs5q1HOSu"
+            }
+          }
+        ]
+      }
+    }
+  },
+
+  {
     "identifier": "xphb-construct-spirit-heated-body-metal-only",
     "name": "Heated Body (Metal Only)",
     "page": 324,

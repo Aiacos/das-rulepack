@@ -59,6 +59,7 @@ export const SOURCES = Object.freeze({
   "LuIttybjU4f7tGCs": "xmm-revenant-vow-of-revenge",
   "M3leroGml4qttnv0": "fraif-adult-spirit-dragon-unearth-ruins",
   "Ml3peAqEgqgm95nj": "xmm-dracolich-terrifying-presence",
+  "VSfvWi5FOm2U6pfm": "xphb-beast-of-the-land-beasts-strike",
   "WcutGghv3XelsrRx": "fraif-karas-chembryl-withdraw",
   "cWEx0aUNtgAiphWk": "xmm-warrior-commander-greatsword",
   "fcPBMuApJiupWczg": "rhw-ramya-vasavadan-words-of-silence",
