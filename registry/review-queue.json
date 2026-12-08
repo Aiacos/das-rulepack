@@ -76,6 +76,73 @@
     }
   },
   {
+    "key": "efa:feat:mark-of-sentinel",
+    "reason": "disagreement",
+    "by": "reviewer-efa5-01",
+    "why": "Reaction set off when an adjacent seen creature is hit; its use trades spaces with that creature and spends a use. d4 check bonus, Shield grant, taking the hit: no word.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-w13-24",
+      "rule": "c72115704da6a4d50e985666f33ca0d442a4d0f803753c49d0c13ac50515d0d0",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "teleports": "swapsWithTarget"
+          }
+        }
+      ],
+      "implied": [
+        "expect.teleports=swapsWithTarget"
+      ],
+      "leaves": [
+        {
+          "given": {
+            "moment": "allyIsHit"
+          },
+          "expect": {
+            "affects": "self"
+          },
+          "because": "no-key"
+        }
+      ]
+    },
+    "review": {
+      "rule": "c72115704da6a4d50e985666f33ca0d442a4d0f803753c49d0c13ac50515d0d0",
+      "assert": [
+        {
+          "given": {
+            "targetWithin": 5
+          },
+          "expect": {
+            "teleports": "swapsWithTarget"
+          }
+        },
+        {
+          "given": {
+            "moment": "allyIsHit",
+            "targetWithin": 5
+          },
+          "expect": {
+            "uses": {
+              "spent": 1
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.teleports=swapsWithTarget"
+      ],
+      "onlyReview": [
+        "expect.teleports=swapsWithTarget;given.targetWithin=5",
+        "expect.uses.spent=1;given.moment=allyIsHit;given.targetWithin=5"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
     "key": "efa:feature:artificer/cartographer/9/ingenious-movement",
     "reason": "teleport",
     "by": "reviewer-w13-02",

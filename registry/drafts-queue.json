@@ -777,6 +777,13 @@
     "confidence": 0.85
   },
   {
+    "key": "efa:monster:orien-enforcer/reaction/temporal-disruption",
+    "reason": "person",
+    "by": "drafter-efa5-01",
+    "why": "main effect (slowed movement on a failed save) has no key; the burst at the vacated square is an excluded teleport area, and the engine trigger lacks the melee limit",
+    "confidence": 0.75
+  },
+  {
     "key": "efa:monster:sivis-scribe/trait/words-of-reason",
     "reason": "person",
     "by": "drafter-w13-29",
@@ -1159,6 +1166,13 @@
     "reason": "person",
     "by": "drafter-w13-16",
     "why": "choosing between two damage rolls and spending inspiration for group initiative advantage have no key",
+    "confidence": 0.8
+  },
+  {
+    "key": "frhof:feature:bard/moon/14/eventides-splendor",
+    "reason": "person",
+    "by": "drafter-frhof5-01",
+    "why": "this item holds no activity or effect to bind; its upgrades live on the level 3 feature, and an ally's reaction teleport has no key",
     "confidence": 0.8
   },
   {
