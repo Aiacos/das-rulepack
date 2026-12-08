@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Arcana Unleashed, first two rules played: Mage's Manacle (the bind only reaches a Large or smaller creature that is
+  Grappled or Incapacitated) and Tramontane Armor (a failed tendril save pulls the creature toward the wearer; a rule
+  for the enchanted armor, R54). The book's inventory was run again: 65 records whose official item stores no
+  identifier are now named by their own name.
 - Tasha's Cauldron of Everything, five more rules played: Moon Sickle +1 and +2 (the rule the +3 already had), Cloud
   Rune (a rule for the item the rune is inscribed on, R54), Heart-Weaver's Primer and Rebuke of the Talisman (their
   rules were right; their scenarios misread the engine's line and the foe's hit points).

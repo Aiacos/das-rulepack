@@ -1,0 +1,67 @@
+// Generated from registry/au.json by npm run build:rules — do not edit.
+import { book } from "../book.mjs";
+
+export const BOOK = "AU";
+
+export const RULES = book(BOOK, [
+  {
+    "identifier": "mages-manacle",
+    "name": "Mage's Manacle",
+    "page": 120,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The binding save only reaches a creature of size Large or below that is Grappled or Incapacitated; any other is left unaffected.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "any": [
+            {
+              "not": {
+                "target.sizeAtMost": "lg"
+              }
+            },
+            {
+              "not": {
+                "target.hasStatus": [
+                  "grappled",
+                  "incapacitated",
+                  "paralyzed",
+                  "petrified",
+                  "stunned",
+                  "unconscious"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "tramontane-armor-enchanted",
+    "name": "Tramontane Armor",
+    "page": 124,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "A creature failing the armor's tendril save is dragged in a line toward the wearer, as far as 20 ft, the wearer picking the distance.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "move",
+              "mode": "pull",
+              "distance": 20,
+              "units": "ft",
+              "upTo": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+]);
