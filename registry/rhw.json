@@ -7213,10 +7213,25 @@
             "by": "triage-w14s-03",
             "confidence": 0.62
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-rhw4-01",
+            "at": "2026-12-08T04:55:17.767Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.301.0",
+              "sha": "5cc2f487c882cd1fd133c2ec3d1cfbc3fd4df0d1363ded5a2db244c58c1835c3"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action",
+              "use-time-choice"
+            ]
+          }
         }
       },
       "why": "Engine reads the teleport only; the legendary action ties the move to one follow-up attack (choice of two attacks), which engineReads lacks.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -7824,10 +7839,24 @@
             "by": "triage-w14s-03",
             "confidence": 0.6
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-rhw4-01",
+            "at": "2026-12-08T04:55:17.767Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.301.0",
+              "sha": "fac20bc03805ff1a17f48ef5dc61b1ec15a85d0c96473423ce938901b9e9eeab"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Engine reads the on-hit reaction trigger only; halving the hit damage and dealing the other half to the podling is not in engineReads or data.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -12035,10 +12064,24 @@
             "by": "triage-w14s-03",
             "confidence": 0.62
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-rhw4-01",
+            "at": "2026-12-08T04:55:17.767Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.301.0",
+              "sha": "dc8f5f178a60c7bd18d523c5171d61e8327751128a33e4582423b84de52709ae"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Save, blind and end-of-turn resave are read; missing the auto success after 1 minute and the once-until-its-next-turn limit on the action.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -13328,10 +13371,17 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "reader-rhw4-01",
+          "at": "2026-12-08T04:53:38.009Z",
+          "confidence": 0.85
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Movement only: lets the creature share and end its move in another creature's space; no roll, effect or condition to resolve.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:gennifer-weathermay-foxgrove/action/blessed-dagger",
@@ -14422,10 +14472,20 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "reader-rhw4-01",
+          "at": "2026-12-08T04:53:38.009Z",
+          "confidence": 0.75,
+          "keys": [
+            "dataFixes"
+          ]
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Space sharing and squeezing are movement only, but the trait also blocks all healing and temporary HP gain; no activity or effect carries that block and engineReads is null.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:gug/action/chew",
@@ -18546,11 +18606,24 @@
             "by": "triage-w14s-04",
             "confidence": 0.8
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-rhw4-01",
+            "at": "2026-12-08T04:55:17.767Z",
+            "confidence": 0.85,
+            "reading": {
+              "core": "0.301.0",
+              "sha": "8c6c094191b2396163e08001a0c4548bc67699990193aee4fe287dbf1d9b0092"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-limit"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Save, force damage and stun ending are read; the limit of once until the emissary's next turn (on success too) is missing from data and engineReads",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -25668,10 +25741,25 @@
             "by": "triage-w14s-04",
             "confidence": 0.75
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-rhw4-01",
+            "at": "2026-12-08T04:55:17.767Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.301.0",
+              "sha": "a4b376212dcba98c05e7acf6048ac3ef3f741157f215c8ce9276f828c04b59b8"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action",
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Engine reads the 30 ft teleport only; data lacks the knife attack before it and the reuse limit until its next turn",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -30072,10 +30160,24 @@
             "by": "triage-w14s-04",
             "confidence": 0.7
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-rhw4-01",
+            "at": "2026-12-08T04:55:17.767Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.301.0",
+              "sha": "a5dc535fcbbd286c4467a8d648b9897e2360bdb8c6fd20bdcdc09e7646fbda6f"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Engine reads no opportunity attacks on the move; data lacks the Claw attack against the triggering creature (utility only)",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -30706,10 +30808,35 @@
             "by": "triage-w14s-04",
             "confidence": 0.75
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-rhw4-01",
+            "at": "2026-12-08T04:55:17.767Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.301.0",
+              "sha": "8ec703d781b9cd9aa6cae953bb4742e4ac19188a01011a4848e3ad0602526768"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "targetSizeAtMost": "med",
+                  "targetWithin": 5
+                },
+                "expect": {
+                  "teleports": "swapsWithTarget"
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Engine reads the isAttacked trigger only; choosing a Small/Medium ally in 5 ft, swapping places and retargeting the attack are missing",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -31258,10 +31385,35 @@
             "by": "triage-w14s-04",
             "confidence": 0.75
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-rhw4-01",
+            "at": "2026-12-08T04:55:17.767Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.301.0",
+              "sha": "5e45e588dccdf7f5022905f580b686d2f9b1a1f4dc39d78401e8ba80374bee29"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "targetSizeAtMost": "med",
+                  "targetWithin": 5
+                },
+                "expect": {
+                  "teleports": "swapsWithTarget"
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Engine reads the isAttacked trigger only; choosing a Small/Medium ally in 5 ft, swapping places and retargeting the attack are missing",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -32480,10 +32632,36 @@
             "by": "triage-w14s-04",
             "confidence": 0.75
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-rhw4-01",
+            "at": "2026-12-08T04:55:17.767Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.301.0",
+              "sha": "fa0d0733eddae3a0681518802b4068df948451f44ab00cff9bf7c1a6e4eb9a55"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "targetSizeAtMost": "med",
+                  "targetWithin": 5,
+                  "targetStatus": "charmed"
+                },
+                "expect": {
+                  "teleports": "swapsWithTarget"
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Engine reads the isAttacked trigger only; picking a nearby Small/Medium charmed creature, swapping places and retargeting are missing",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -32873,10 +33051,40 @@
             "by": "triage-w14s-04",
             "confidence": 0.7
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-rhw4-01",
+            "at": "2026-12-08T04:55:17.767Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.301.0",
+              "sha": "649e473c4f85c714842ebbd920e6402b7faca2551304deeed0aa3cd83a520b35"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "failedSave",
+                  "targetType": "humanoid"
+                },
+                "expect": {
+                  "condition": {
+                    "applied": "incapacitated"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "form-change",
+              "death-trigger",
+              "immunity-after-save",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Engine reads the immunity mark; data applies stun at once instead of after possession ends, and lacks possession end on 0 HP or bonus action and untargetability",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {

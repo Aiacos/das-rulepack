@@ -2206,6 +2206,48 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:gremishka/trait/swarm-swarm-form-only",
+    "reason": "low-confidence",
+    "by": "drafter-rhw4-01",
+    "why": "healing and temp HP blocked on the carrier; the trait holds only in swarm form, which no key limits, so a person checks it",
+    "confidence": 0.65,
+    "draft": {
+      "handledIn": "table",
+      "adds": "The swarm regains no hit points and gains no temporary hit points.",
+      "entry": {
+        "blocksHealing": true,
+        "blocksTempHp": true
+      },
+      "origins": [
+        "official"
+      ],
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "healing"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "denies": "tempHp"
+          }
+        }
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        },
+        {
+          "unexpressed": "form-change",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
     "key": "rhw:monster:gug/action/chew",
     "reason": "person",
     "by": "drafter-rhw3-01",
@@ -2783,6 +2825,13 @@
     "by": "drafter-rhw3-02",
     "why": "a save an hour later with a die among blindness, lower HP maximum or exhaustion: out of combat, no key",
     "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:unspeakable-horror/trait/regeneration",
+    "reason": "person",
+    "by": "drafter-rhw4-01",
+    "why": "turn-start self healing has no assertion word, the alive-only limit no fact, and the amount is neither in the text nor the data summary",
+    "confidence": 0.8
   },
   {
     "key": "rhw:monster:vampire-mind-flayer/action/multiattack",
