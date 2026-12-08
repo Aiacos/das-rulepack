@@ -854,6 +854,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T17:16:40.445Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-boon-of-bloodshed",
+          "client": "gm",
+          "rule": "e8292199c14001edc5debdbc97f057449b2ddbd09892a433d1cd8f65ce09a96b"
+        },
         "gates": {
           "at": "2026-12-07T16:52:15.204Z",
           "core": "0.301.0",
@@ -870,14 +878,6 @@
           "items": {
             "official": "7a6637fd7f6074bda6a504527cc8e3b32858e365523df72e5b807ef44f8c4e83"
           }
-        },
-        "played": {
-          "at": "2026-12-07T17:16:40.445Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-feat-boon-of-bloodshed",
-          "client": "gm",
-          "rule": "e8292199c14001edc5debdbc97f057449b2ddbd09892a433d1cd8f65ce09a96b"
         }
       },
       "why": "Advantage after an enemy drops to 0 plus once-per-turn proficiency-bonus extra damage while Bloodied; data has no usable condition or trigger.",
@@ -1305,6 +1305,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T17:25:33.693Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-boon-of-fortunes-favor",
+          "client": "gm",
+          "rule": "b01620790ed67a7d2b220cfbf5039fdd05c8e904b665e10808e5415ec6ff2e40"
+        },
         "gates": {
           "at": "2026-12-07T16:52:15.205Z",
           "core": "0.301.0",
@@ -1321,14 +1329,6 @@
           "items": {
             "official": "c017d15262baadfd275453f528f68b48a5d245b29d06f4b1472857ebd5fa1c29"
           }
-        },
-        "played": {
-          "at": "2026-12-07T17:25:33.693Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-feat-boon-of-fortunes-favor",
-          "client": "gm",
-          "rule": "b01620790ed67a7d2b220cfbf5039fdd05c8e904b665e10808e5415ec6ff2e40"
         }
       },
       "why": "Reroll a failed save, once until next turn start; a reaction to a roll result the data cannot apply.",
@@ -1730,11 +1730,53 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T00:59:52.192Z",
+          "core": "0.301.0",
+          "rule": "8ef05d5e77885bbce29e5f7e2192b5681b81576bb15bdc2339c4abe1129bab39",
+          "emits": "7b5589f767d7580d7b923d71bbc1efd329e4a2e17baebfec8ad3d4a6cf43eaa0",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "752516f9a203c149f235a0ed8b7ead3ea8a08e0614afe665cbef904d0ffeb9bd"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T01:04:16.745Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-boon-of-the-bright-sun",
+          "client": "gm",
+          "rule": "8ef05d5e77885bbce29e5f7e2192b5681b81576bb15bdc2339c4abe1129bab39"
         }
       },
       "why": "Toggled aura with turn-start temp HP for allies in range and end on incapacitation; data is only a toggle and heal.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The toggled presence (the item's enchantment of itself) is switched off when its bearer gains an incapacitating condition or dies.",
+        "entry": {
+          "endsWhen": {
+            "incapacitated": "bearer"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r9-02",
+          "at": "2026-12-08T00:59:38.824Z",
+          "leavesNote": "The 30 ft sunlight, dispelling overlapping magical darkness, and the start-of-turn 10 temp HP for the bearer and seen allies (heal activity used by hand while on)."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:boon-of-the-furious-storm",
@@ -1925,6 +1967,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T17:16:39.691Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-boon-of-the-soul-drinker",
+          "client": "gm",
+          "rule": "d05496851c8d90b64e897c57d0053f9f638bbd296fc56bf647cca58c4f0c0e2a"
+        },
         "gates": {
           "at": "2026-12-07T16:52:15.207Z",
           "core": "0.301.0",
@@ -1941,14 +1991,6 @@
           "items": {
             "official": "c6201793c6d199dbdd025ad5b308841a6d5e17fc67c4693d13681ba3599d74de"
           }
-        },
-        "played": {
-          "at": "2026-12-07T17:16:39.691Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-feat-boon-of-the-soul-drinker",
-          "client": "gm",
-          "rule": "d05496851c8d90b64e897c57d0053f9f638bbd296fc56bf647cca58c4f0c0e2a"
         }
       },
       "why": "Cold and Necrotic resistance missing from data; reaction heal triggered by an enemy dropping nearby needs a trigger.",
@@ -2246,11 +2288,77 @@
               "immunity-after-save"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T00:59:52.195Z",
+          "core": "0.301.0",
+          "rule": "36558907f63483c4f835d417d281bccfc05d73646b0c0ccd7810a4c65f882c77",
+          "emits": "3eaf5f4fe0517d1c4b3de3b478cc4d940e669eab85d544acb3c84ce12d0ccf66",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ab2bc8da7786e0ba94ad4a0bdbff1b846c58f97d5d89175ad3dfa26a38d6ea8a"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T01:18:44.074Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-dragonscarred",
+          "client": "gm",
+          "rule": "36558907f63483c4f835d417d281bccfc05d73646b0c0ccd7810a4c65f882c77"
         }
       },
       "why": "Chosen damage resistance missing from data; bonus-action use of another feat's save is conditional on a hit during Attack or Magic.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "After the bearer damages a creature with an attack or a spell, its frightening save is offered for a Bonus Action; the fright lasts to the end of the bearer's next turn.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "dealsDamage",
+              "free": true,
+              "if": {
+                "any": [
+                  {
+                    "activity.isAttack": true
+                  },
+                  {
+                    "activity.isSpell": true
+                  }
+                ]
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "6C9A5iicR111v7El",
+                  "target": "source",
+                  "cost": "bonus"
+                }
+              ]
+            }
+          ],
+          "effectEnds": {
+            "1nBVBMyc9aJceZPe": "casterTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r9-03",
+          "at": "2026-12-08T00:59:40.605Z",
+          "leavesNote": "The chosen damage Resistance, the own-turn and Attack-or-Magic-action limits of the offer, and the 24-hour immunity of the creature afterwards stay with the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feat:emerald-enclave-fledgling",
@@ -3209,6 +3317,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T17:03:11.588Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-purple-dragon-commandant",
+          "client": "gm",
+          "rule": "923ddcf355528511da657f382a91f12a12252b2398c0119f06979aa6b7707d72"
+        },
         "gates": {
           "at": "2026-12-07T16:52:15.213Z",
           "core": "0.301.0",
@@ -3225,14 +3341,6 @@
           "items": {
             "official": "0c83bd79c6a58fa4a9fc1742604b41a3823983c2fbe1a2e1ce548304069abc89"
           }
-        },
-        "played": {
-          "at": "2026-12-07T17:03:11.588Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-feat-purple-dragon-commandant",
-          "client": "gm",
-          "rule": "923ddcf355528511da657f382a91f12a12252b2398c0119f06979aa6b7707d72"
         }
       },
       "why": "Temp HP heal is carried by data, but advantage on attacks while Bloodied is missing from the data.",
@@ -4846,11 +4954,54 @@
               "use-time-choice"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T00:59:52.204Z",
+          "core": "0.301.0",
+          "rule": "8ea7a20cc8552dec5db7e17c6c9f24f8597776686ba21fbf47cb133060bfcda1",
+          "emits": "cc4ff49932de154bbc293475543200d3b17c026346418c5920837833cbbfb5c0",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "02598cbbd68138d5af1377599094434ebb3ffb58bb9eb9be8d2e7fb68ace777d"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T01:08:01.598Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feature-fighter-banneret-10-rallying-surge",
+          "client": "gm",
+          "rule": "8ea7a20cc8552dec5db7e17c6c9f24f8597776686ba21fbf47cb133060bfcda1"
         }
       },
       "why": "On Action Surge, allies in an emanation each take a reaction to attack or move; a choice per ally with a trigger.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Using the feature on an ally lets that ally's next weapon or unarmed attack this turn be paid with its Reaction instead of its action.",
+        "entry": {
+          "commandStrike": {
+            "activity": "f2S9cHcG1bVxZVeE"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r9-05",
+          "at": "2026-12-08T00:59:42.497Z",
+          "leavesNote": "Only the first targeted ally gets the order; more allies (up to the Charisma modifier), the half-Speed move option, the 30-foot reach and the link to Action Surge stay with the table."
+        },
+        "origin": "Banneret 10"
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feature:fighter/banneret/15/shared-resilience",
@@ -5332,6 +5483,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T17:22:31.172Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feature-paladin-noble-genies-15-elemental-rebuke",
+          "client": "gm",
+          "rule": "76711df911537985317155168c99aa1a45bd6311b17b6c66ce18cb04f637c196"
+        },
         "gates": {
           "at": "2026-12-07T16:52:39.814Z",
           "core": "0.301.0",
@@ -5348,14 +5507,6 @@
           "items": {
             "official": "bb95f805702ba2e86ffc47896ea2e99c6b6cb5ff4d6fd932567198756bd28dd6"
           }
-        },
-        "played": {
-          "at": "2026-12-07T17:22:31.172Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-feature-paladin-noble-genies-15-elemental-rebuke",
-          "client": "gm",
-          "rule": "76711df911537985317155168c99aa1a45bd6311b17b6c66ce18cb04f637c196"
         }
       },
       "why": "Reaction on being hit that halves the attack damage; data has the save and damage but not the halving.",
@@ -6458,6 +6609,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T17:20:29.562Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feature-ranger-winter-walker-7-fortifying-soul",
+          "client": "gm",
+          "rule": "97aa3e0cf74798d85259652939a289a50e0d1f7295ee0e53b0759cec4a8115ac"
+        },
         "gates": {
           "at": "2026-12-07T16:52:39.817Z",
           "core": "0.301.0",
@@ -6474,14 +6633,6 @@
           "items": {
             "official": "3de966fbb65fc79abba1f3ea2075cad15ba904b2d13b42236c92bb643e692479"
           }
-        },
-        "played": {
-          "at": "2026-12-07T17:20:29.562Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-feature-ranger-winter-walker-7-fortifying-soul",
-          "client": "gm",
-          "rule": "97aa3e0cf74798d85259652939a289a50e0d1f7295ee0e53b0759cec4a8115ac"
         }
       },
       "why": "Heal is present but data lacks the advantage on saves against the frightened condition for an hour.",
@@ -6690,11 +6841,60 @@
               "trigger-filter"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T00:59:52.210Z",
+          "core": "0.301.0",
+          "rule": "50c998ece1b3129c33ab5ff9b0099ec18152d31aa347eb59ecd1b440aaa6d67e",
+          "emits": "41b538c3f2b23086b0b2af5f09848047f0a0e40077b38db88ed94b477db22c9c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c4c67dd5fb3fe9b063fc1f5c2d2c5b98e5b761d78d94308a9780f5b0ac68cab7"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T01:10:27.025Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feature-rogue-scion-of-the-three-3-bloodthirst",
+          "client": "gm",
+          "rule": "50c998ece1b3129c33ab5ff9b0099ec18152d31aa347eb59ecd1b440aaa6d67e"
         }
       },
       "why": "Reaction when a seen enemy becomes bloodied, teleport adjacent and one melee attack; trigger conditions in data lacking.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Using the feature's reaction opens a self-teleport whose landing square must lie within 5 feet of a seen creature, the targeted foe first.",
+        "entry": {
+          "teleport": {
+            "activity": "YUD3OCJ4g10rkgsy",
+            "destination": {
+              "near": "creature",
+              "within": 5,
+              "units": "ft",
+              "trigger": true
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r9-07",
+          "at": "2026-12-08T00:59:37.034Z",
+          "leavesNote": "Spotting the trigger (a seen foe within 30 ft left Bloodied but alive by any damage), offering the reaction, and the one melee attack after landing stay with the player."
+        },
+        "origin": "Scion of the Three 3"
+      },
+      "state": "played"
     },
     {
       "key": "frhof:feature:rogue/scion-of-the-three/3/dread-allegiance",
@@ -11193,6 +11393,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T17:42:18.700Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-spell-spellfire-flare",
+          "client": "gm",
+          "rule": "9ffbccf558884580c4ae483a7312c982223e3ed0cda17c7b4548ca2954ad8a95"
+        },
         "gates": {
           "at": "2026-12-07T16:52:58.079Z",
           "core": "0.301.0",
@@ -11209,14 +11417,6 @@
           "items": {
             "official": "ba07468a404ac7ecda22abedbe87c3f4cd3a8cfd838a87fd07ca94d351dbaee4"
           }
-        },
-        "played": {
-          "at": "2026-12-07T17:42:18.700Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-spell-spellfire-flare",
-          "client": "gm",
-          "rule": "9ffbccf558884580c4ae483a7312c982223e3ed0cda17c7b4548ca2954ad8a95"
         }
       },
       "why": "Ranged spell attack that ignores cover on the roll; data has the attack and damage but not the cover bypass.",

@@ -137,6 +137,21 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "boon-of-the-bright-sun",
+    "name": "Boon of the Bright Sun",
+    "page": 43,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The toggled presence (the item's enchantment of itself) is switched off when its bearer gains an incapacitating condition or dies.",
+    "entry": {
+      "endsWhen": {
+        "incapacitated": "bearer"
+      }
+    }
+  },
+
+  {
     "identifier": "boon-of-the-furious-storm",
     "name": "Boon of the Furious Storm",
     "page": 43,
@@ -203,6 +218,45 @@ export const RULES = book(BOOK, [
     "partial": {
       "immunity-after-save": 1,
       "no-key": 1
+    }
+  },
+
+  {
+    "identifier": "dragonscarred",
+    "name": "Dragonscarred",
+    "page": 39,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "After the bearer damages a creature with an attack or a spell, its frightening save is offered for a Bonus Action; the fright lasts to the end of the bearer's next turn.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "dealsDamage",
+          "free": true,
+          "if": {
+            "any": [
+              {
+                "activity.isAttack": true
+              },
+              {
+                "activity.isSpell": true
+              }
+            ]
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "6C9A5iicR111v7El",
+              "target": "source",
+              "cost": "bonus"
+            }
+          ]
+        }
+      ],
+      "effectEnds": {
+        "1nBVBMyc9aJceZPe": "casterTurnEnd"
+      }
     }
   },
 
@@ -457,6 +511,22 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rallying-surge",
+    "name": "Rallying Surge",
+    "page": 19,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Banneret 10",
+    "adds": "Using the feature on an ally lets that ally's next weapon or unarmed attack this turn be paid with its Reaction instead of its action.",
+    "entry": {
+      "commandStrike": {
+        "activity": "f2S9cHcG1bVxZVeE"
+      }
+    }
+  },
+
+  {
     "identifier": "shared-resilience",
     "name": "Shared Resilience",
     "page": 20,
@@ -598,6 +668,28 @@ export const RULES = book(BOOK, [
             "value": true
           }
         ]
+      }
+    }
+  },
+
+  {
+    "identifier": "bloodthirst",
+    "name": "Bloodthirst",
+    "page": 23,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Scion of the Three 3",
+    "adds": "Using the feature's reaction opens a self-teleport whose landing square must lie within 5 feet of a seen creature, the targeted foe first.",
+    "entry": {
+      "teleport": {
+        "activity": "YUD3OCJ4g10rkgsy",
+        "destination": {
+          "near": "creature",
+          "within": 5,
+          "units": "ft",
+          "trigger": true
+        }
       }
     }
   },

@@ -1113,123 +1113,11 @@
     "confidence": 0.85
   },
   {
-    "key": "frhof:feat:boon-of-the-bright-sun",
-    "reason": "low-confidence",
-    "by": "drafter-w13-15",
-    "why": "an aura of the bearer replays the temp-HP activity at its turn start while the toggle effect is on; it also gives off light",
-    "confidence": 0.6,
-    "draft": {
-      "handledIn": "table",
-      "adds": "While toggled on, the user glows and grants temporary hit points to nearby creatures at the start of each of its turns.",
-      "entry": {
-        "emanation": {
-          "on": "ownTurnStart",
-          "radius": 30,
-          "units": "ft",
-          "activity": "BxKLbnrPdoCrndPB",
-          "whileActive": true
-        },
-        "light": {
-          "on": "effect",
-          "bright": 30,
-          "units": "ft"
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "moment": "ownTurnStart"
-          },
-          "expect": {
-            "subjected": "activity"
-          }
-        },
-        {
-          "given": {},
-          "expect": {
-            "sheds": "light"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "given": {
-            "moment": "ownTurnStart"
-          },
-          "expect": {
-            "affects": "self"
-          },
-          "because": "no-key"
-        },
-        {
-          "unexpressed": "trigger-filter",
-          "count": 1
-        },
-        {
-          "unexpressed": "no-key",
-          "count": 2
-        }
-      ]
-    }
-  },
-  {
     "key": "frhof:feat:cold-caster",
     "reason": "engine",
     "by": "drafter-w13-15",
     "why": "a die taken off the target's next save after a cold hit has no key",
     "confidence": 0.85
-  },
-  {
-    "key": "frhof:feat:dragonscarred",
-    "reason": "low-confidence",
-    "by": "drafter-w13-15",
-    "why": "the bonus-action fright reuses the other feat's duration; the gate on damage dealt this turn stays manual",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "The bonus-action fright ends at the close of the user's following turn.",
-      "entry": {
-        "effectEnds": {
-          "1nBVBMyc9aJceZPe": "casterTurnEnd"
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "condition": {
-              "applied": "frightened"
-            }
-          }
-        },
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "ends": "casterTurnEnd"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "trigger-filter",
-          "count": 1
-        },
-        {
-          "unexpressed": "immunity-after-save",
-          "count": 1
-        }
-      ]
-    }
   },
   {
     "key": "frhof:feat:emerald-enclave-fledgling",
@@ -1281,13 +1169,6 @@
     "confidence": 0.8
   },
   {
-    "key": "frhof:feature:fighter/banneret/10/rallying-surge",
-    "reason": "person",
-    "by": "drafter-w13-18",
-    "why": "allies spend reactions to attack or move on another feature's use: no key",
-    "confidence": 0.85
-  },
-  {
     "key": "frhof:feature:paladin/noble-genies/20/noble-scion",
     "reason": "person",
     "by": "drafter-w13-18",
@@ -1320,13 +1201,6 @@
     "reason": "person",
     "by": "drafter-w13-18",
     "why": "damage around the spaces of another feature's teleport: no moment",
-    "confidence": 0.85
-  },
-  {
-    "key": "frhof:feature:rogue/scion-of-the-three/3/bloodthirst",
-    "reason": "person",
-    "by": "drafter-w13-18",
-    "why": "reaction when a foe becomes bloodied, a teleport next to it and a chained attack: no moment or key",
     "confidence": 0.85
   },
   {

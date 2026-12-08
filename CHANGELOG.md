@@ -14,6 +14,9 @@
 - Adventures in Faerûn, nine monster rules played: Tail (Biha Babir), Determined Survivor (cultist of Bane), Culling Aura
   (Dead Three scion), Drow Hand Crossbow (drow of Lolth), Tyrant's Blade (Karas Chembryl), Inspiring Presence (Queen
   Forfallen), Time-Warping Breath (spirit dragon wyrmling), Disrupt Life (Valindra Shadowmantle), Stinger (werewyvern).
+- Heroes of Faerûn, four more played: Boon of the Bright Sun (the presence ends when its bearer is Incapacitated),
+  Dragonscarred (the frightening save offered for a Bonus Action after the bearer deals damage), Rallying Surge (the
+  ally's attack paid with its Reaction) and Bloodthirst (the jump must land within 5 feet of a creature).
 - Adventures in Faerûn, three more played: Stoke Paranoia (Zlan, the charm ends when Zlan drops to 0), Cursed Blade
   (cultist of Bhaal, Advantage against a wounded foe) and Hooves (nimblewright steed, the extra die and Prone after a
   20-foot run). The Hooves rule no longer claims to bar the item's separate damage activity: that refusal was not seen.
