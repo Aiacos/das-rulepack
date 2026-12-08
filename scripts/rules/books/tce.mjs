@@ -371,6 +371,94 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "animating-performance",
+    "name": "Animating Performance",
+    "page": 27,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Creation 6",
+    "adds": "The animated object joins a running combat right after the bard, a new animation dismisses the earlier one, and it is gone after one hour, at 0 hit points or when the bard dies.",
+    "entry": {
+      "summon": {
+        "initiative": "after",
+        "replaces": true,
+        "vanishesAtZero": true,
+        "vanishesWithCaster": true,
+        "lasts": {
+          "value": 1,
+          "units": "hour"
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "silver-tongue",
+    "name": "Silver Tongue",
+    "page": 29,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Eloquence 3",
+    "adds": "The feature's passive effect now sets a d20 floor of 10 on the bearer's Persuasion and Deception checks, which dnd5e applies when the check is rolled.",
+    "entry": {
+      "dataFixes": [
+        {
+          "effect": "o6Ysa3KmoPAUqtl9",
+          "path": "system.changes",
+          "from": [],
+          "value": [
+            {
+              "key": "system.skills.per.roll.min",
+              "value": 10,
+              "type": "upgrade"
+            },
+            {
+              "key": "system.skills.dec.roll.min",
+              "value": 10,
+              "type": "upgrade"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "embodiment-of-the-law",
+    "name": "Embodiment of the Law",
+    "page": 31,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Order 6",
+    "adds": "Using the feature holds a quickening for the cleric's next spell: a one-action spell then costs the Bonus Action.",
+    "entry": {
+      "metamagic": {
+        "activity": "2gWFIUSEq9NVIxGc",
+        "kind": "quickened"
+      }
+    }
+  },
+
+  {
+    "identifier": "emboldening-bond",
+    "name": "Emboldening Bond",
+    "page": 32,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Peace 1",
+    "adds": "A new use of the bond ends the bond effects the former use placed, on every creature of the scene.",
+    "entry": {
+      "endsWhen": {
+        "reused": true
+      }
+    }
+  },
+
+  {
     "identifier": "channel-divinity-balm-of-peace",
     "name": "Channel Divinity: Balm of Peace",
     "page": 32,
@@ -384,6 +472,27 @@ export const RULES = book(BOOK, [
     },
     "partial": {
       "table-ruling": 1
+    }
+  },
+
+  {
+    "identifier": "steps-of-night",
+    "name": "Steps of Night",
+    "page": 34,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Twilight 6",
+    "adds": "Its bonus-action use is refused (forceable) unless the cleric stands in dim light or darkness.",
+    "entry": {
+      "usageLimits": {
+        "DCllxOV2vMMuQXGD": {
+          "light": [
+            "dim",
+            "dark"
+          ]
+        }
+      }
     }
   },
 

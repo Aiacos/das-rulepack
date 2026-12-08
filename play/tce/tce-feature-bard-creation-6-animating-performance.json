@@ -1,0 +1,8 @@
+{
+  "scenario": "tce/tce-feature-bard-creation-6-animating-performance",
+  "key": "tce:feature:bard/creation/6/animating-performance",
+  "rule": "2c63e7fe723bd4f2af0d29bb7e686deb03c83a094a1f2eb5aa39cf0f22a2f53c",
+  "handWritten": true,
+  "checks": 5,
+  "covers": "Animated during a combat, the object acts right after the bard with a one-hour end time; a second animation removes the first, and the object vanishes at 0 hit points."
+}

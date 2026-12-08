@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Tasha's Cauldron of Everything, five more engineered rules, each played on the test world: Animating Performance,
+  Silver Tongue (a data fix giving the passive effect its floor of 10), Embodiment of the Law, Emboldening Bond,
+  Steps of Night.
 - A feature printed in two editions under one identifier: the rule written for the second printing is now registered
   under `<book>-<identifier>` and bound to that printing's official item, which then meets its own rule and no longer the
   other printing's (items brought in by an importer keep the shared identifier; README, Known limitations).
