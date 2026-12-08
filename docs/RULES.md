@@ -571,12 +571,12 @@ Published as an official Foundry VTT module (`dnd-world-warcraft`).
 | Rule | Kind | Page | What the module adds | Handled in | Status |
 |---|---|---|---|---|---|
 | Alacrity of Xoroth (Alzzin the Wildshaper) | Monster feature | p.190 | His mythic dash draws no opportunity attacks. Partial: 2 expectations left to the table (no-key 1, table-ruling 1). | table, partial | Validated |
-| Nature’s Fury (Ancient of War) | Monster feature | p.218 | Blindness and deafness from the storm end when the ancient's next turn starts. | table | Validated |
+| Nature’s Fury (Ancient of War) | Monster feature | p.218 | Blindness and deafness from the storm end when the ancient's next turn starts. | table | Played |
 | Swarm Aura | Monster feature | p.171 | At the end of each of his turns every creature in the insect aura takes the damage. Partial: 1 expectation left to the table (no-key 1). | table, partial | Validated |
 | Spirit Gale (Bloodmage Thalnos) | Monster feature | p.202 | A failed save leaves the target restrained. Partial: 1 expectation left to the table (no-key 1). | table, partial | Played |
-| Whirlwind Maul | Monster feature | p.181 | Those who fail are shoved 10 feet away and fall prone. | table | Validated |
+| Whirlwind Maul | Monster feature | p.181 | Those who fail are shoved 10 feet away and fall prone. | table | Played |
 | Intercept (Gelihast) | Monster feature | p.176 | The move made with this legendary action draws no opportunity attacks. Partial: 2 expectations left to the table (follow-up-action 1, use-limit 1). | table, partial | Played |
-| Nature’s Fury (Old Ironbark) | Monster feature | p.189 | The blinding and deafening from a failed save end as the user's next turn begins. | table | Validated |
+| Nature’s Fury (Old Ironbark) | Monster feature | p.189 | The blinding and deafening from a failed save end as the user's next turn begins. | table | Played |
 | Bite (Pandarian Dragon Turtle) | Monster feature | p.104 | A hit leaves a Large or smaller target grappled. Carries over 1 engine key (drain). | table | Validated |
 | Fel Rush (Prince Tortheldrin) | Monster feature | p.193 | His movement from this action provokes no opportunity attacks. Partial: 1 expectation left to the table (no-key 1). | table, partial | Played |
 | Pestilent Pustules (Pustulant Monstrosity) | Monster feature | p.213 | A creature landing a melee hit on it takes the poison damage of this feature. | table | Validated |
@@ -774,7 +774,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-378 rules: 313 played, 65 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 63 of them partial (part of the entry left to the table). 277 of them engineered (Ruling R43): proven by a recorded play, not by a review. 225 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 90, its identifier would drop engine behaviour 5, not reviewed yet 3, review disagrees 78, reviewer unsure 5, reviewer could not express it 24, engineered (Ruling R43): no recorded play yet 1, the source gives no page: a person supplies it 3).
+378 rules: 316 played, 62 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 63 of them partial (part of the entry left to the table). 277 of them engineered (Ruling R43): proven by a recorded play, not by a review. 225 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 90, its identifier would drop engine behaviour 5, not reviewed yet 3, review disagrees 78, reviewer unsure 5, reviewer could not express it 24, engineered (Ruling R43): no recorded play yet 1, the source gives no page: a person supplies it 3).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

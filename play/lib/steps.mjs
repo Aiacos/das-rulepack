@@ -172,6 +172,16 @@ async function play(env, roles) {
   const { ctx } = env;
   const hp0 = await ctx.hp(roles.target);
   ctx.restore(() => ctx.setHp(roles.target, hp0));
+  // A target whose maximum is below HP has its maximum raised to HP for the run: hit points set above a creature's maximum
+  // are cut back by the next damage, and a big blow then kills a target the next check still needs.
+  const actor = `canvas.scene.tokens.get(${JSON.stringify(roles.target.id)})?.actor`;
+  const max0 = (await ctx.call("run-script", { code: `return ${actor}?._source?.system?.attributes?.hp?.max ?? null;`,
+    waitMs: 8000 }).catch(() => null))?.result ?? null;
+  if (Number.isFinite(max0) && max0 < HP) {
+    await ctx.call("run-script", { code: `await ${actor}.update({ "system.attributes.hp.max": ${HP} }); return true;`, waitMs: 8000 });
+    ctx.restore(() => ctx.call("run-script", { code: `await ${actor}?.update({ "system.attributes.hp.max": ${Number(max0)} });`
+      + " return true;", waitMs: 8000 }).catch(() => null));
+  }
   // The steps come in groups: use, force? or observe?, check. Each check is its own use of the activity.
   let group = {};
   let n = 0;
@@ -539,7 +549,10 @@ async function checkEnds(ctx, { n, ends, roles, before }) {
   // Not the item's by its id: then whatever the use placed, which has an origin. A status the system adds by itself when the
   // hit lands (Bloodied under half the hit points) has none, and is not the use's effect: it would never end at a turn.
   const sourced = fresh.filter((x) => typeof x.origin === "string" && x.origin);
-  const placed = new Set((own.length ? own : sourced.length ? sourced : fresh).map(idOf));
+  // No origin anywhere (an engine mark): the fresh effects, less the system's own bookkeeping when anything else is there.
+  const SYSTEM = ["bloodied", "dead"];
+  const rest = fresh.filter((x) => !(x.statuses ?? []).some((st) => SYSTEM.includes(st)));
+  const placed = new Set((own.length ? own : sourced.length ? sourced : rest.length ? rest : fresh).map(idOf));
   if (!placed.size) return ctx.expect(false, `check ${n}: no effect of the use on the target, nothing to end at ${ends}`);
   const present = async () => (await ctx.effects(target)).some((x) => placed.has(idOf(x)) && !x.disabled);
   for (let k = 0; k < TURNS_BEFORE[ends]; k++) await advance(ctx);

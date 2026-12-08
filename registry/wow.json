@@ -10662,6 +10662,14 @@
           "agrees": true,
           "rule": "47cbd9f6a28b944758984d46b2a82d92a13347dded50fd5c06aebf8286d91aa1",
           "confidence": 0.85
+        },
+        "played": {
+          "at": "2026-12-08T11:18:11.952Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-ancient-of-war-action-natures-fury",
+          "client": "gm",
+          "rule": "47cbd9f6a28b944758984d46b2a82d92a13347dded50fd5c06aebf8286d91aa1"
         }
       },
       "why": "Save with area and two conditions lasting until the start of the caster's next turn; the end event is not carried by the data.",
@@ -10721,7 +10729,7 @@
         ],
         "origin": "Ancient of War"
       },
-      "state": "reviewed"
+      "state": "played"
     },
     {
       "key": "wow:monster:ancient-of-war/action/slam",
@@ -19730,6 +19738,14 @@
           "agrees": true,
           "rule": "f91478f17ce4bf389f1413031494b6333f87996304d087af0e9d918500458d28",
           "confidence": 0.85
+        },
+        "played": {
+          "at": "2026-12-08T11:10:15.422Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-foreman-rhahkzor-action-whirlwind-maul",
+          "client": "gm",
+          "rule": "f91478f17ce4bf389f1413031494b6333f87996304d087af0e9d918500458d28"
         }
       },
       "why": "Forced push of 10 feet on a failed save is not in the data; prone and damage are.",
@@ -19785,7 +19801,7 @@
           }
         ]
       },
-      "state": "reviewed"
+      "state": "played"
     },
     {
       "key": "wow:monster:foreman-rhahkzor/reaction/no-sell",
@@ -34500,6 +34516,14 @@
           "items": {
             "official": "f48f4ac8cd98a48a0cae4163914a0a3c425e9c7d81859ff64cb6ea89135beca2"
           }
+        },
+        "played": {
+          "at": "2026-12-08T11:20:36.602Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-old-ironbark-action-natures-fury",
+          "client": "gm",
+          "rule": "07fed3281037c176a98d7336d9b7ac7c4f51f93129ee182458fe62b6726460a7"
         }
       },
       "why": "Blinded and deafened last until the ancient next turn start; data has no end for them and engine reads none.",
@@ -34559,7 +34583,7 @@
         ],
         "origin": "Old Ironbark"
       },
-      "state": "reviewed"
+      "state": "played"
     },
     {
       "key": "wow:monster:old-ironbark/action/slam",

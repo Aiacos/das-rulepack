@@ -9,8 +9,9 @@
   Zhentarim Tactics (a melee weapon thrown from 5 feet opens the window too), Aura of the Guardian (damage that no
   attack or save resolution deals is not offered), Magic-User's Nemesis (a foiled spell is not spent) and Immolation
   (the importer item rolls 8d6 and 4d6 at the cast).
-- World of Warcraft (official module 1.1.0): first live plays, three monster rules hold (Spirit Gale, Intercept, Fel
-  Rush). README: a "Ready in play" table for the official Foundry modules, counted on the registry's records.
+- World of Warcraft (official module 1.1.0): first live plays, six monster rules hold (Spirit Gale, Intercept, Fel
+  Rush, Whirlwind Maul, Nature's Fury on the ancient of war and on Old Ironbark). The generated scenarios now raise a
+  frail target's maximum for the run and no longer count the system's Bloodied status as the rule's effect. README: a "Ready in play" table for the official Foundry modules, counted on the registry's records.
 - 2024 Player's Handbook, five engineered rules against the official items, each played on the test world: Battle Magic
   (a Bonus Action weapon attack offered after an action spell), Tandem Footwork (the die offered and added at the bard's
   Initiative), Unbreakable Majesty (the attacker's save decides whether its hit misses), Improved Duplicity (Advantage
