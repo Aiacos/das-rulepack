@@ -117,6 +117,7 @@ export const SOURCES = Object.freeze({
   "efaSteelDefender.KBYgxiZh6rWCyrhh": "efa-steel-defender-deflect-attack",
   "fcPBMuApJiupWczg": "rhw-ramya-vasavadan-words-of-silence",
   "fhCQRM6BzKY0CRdG": "fraif-spirit-dragon-wyrmling-time-warping-breath",
+  "gWAPuZ57SvaiSNck": "wow-blue-dragonflight-whelp-spellfreeze-breath",
   "ga8EjLxOh3HQeKuj": "xmm-octopus-ink-cloud",
   "gfaFpB35VhOCHPHh": "wow-pandarian-dragon-turtle-bite",
   "h4PpieYYQErpsC9S": "efa-emerald-claw-commander-flail",

@@ -325,6 +325,20 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-blue-dragonflight-whelp-spellfreeze-breath",
+    "name": "Spellfreeze Breath",
+    "page": 222,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Blue Dragonflight Whelp",
+    "adds": "A creature carrying the whelp breath's Spellfrozen effect is warned off casting spells and off magic item actions while the effect lasts.",
+    "entry": {
+      "noSpells": true
+    }
+  },
+
+  {
     "identifier": "wow-commander-springvale-aura-of-desecration",
     "name": "Aura of Desecration",
     "page": 211,

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- World of Warcraft: Spellfreeze Breath of the blue dragonflight whelp, the drake's played rule on the whelp's own item,
+  played on the test world.
 - World of Warcraft, five more engineered monster rules, each played on the test world: Spellfreeze Breath (blue
   dragonflight drake), Dream Banishment (nightmare-corrupted green dragon), Master of Flames (Ragnaros), Screams of the
   Past (Springvale's specter) and Spirit Wolf Strike (Thrall).

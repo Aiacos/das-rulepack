@@ -15595,7 +15595,7 @@
       "edition": "2024",
       "owner": "Blue Dragonflight Whelp",
       "section": "action",
-      "identifier": "spellfreeze-breath",
+      "identifier": "wow-blue-dragonflight-whelp-spellfreeze-breath",
       "page": 222,
       "srd": false,
       "text": {
@@ -15646,11 +15646,70 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T14:04:41.989Z",
+          "core": "0.301.0",
+          "rule": "8794f3b4ad0d4f9748bdb289789737389d2684d95c52f696a3046305809f6591",
+          "item": "ec882f557b1421ca9d03c643d344d51ceb8e874f3508bf11b99fcd8bc98bc025",
+          "delta": [
+            "noSpells"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "spellfreeze-breath",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T14:04:41.989Z",
+          "core": "0.301.0",
+          "rule": "8794f3b4ad0d4f9748bdb289789737389d2684d95c52f696a3046305809f6591",
+          "emits": "e1c46e307bfabba94d06604837140458e7e9fc7caaae263c4825f367a2705042",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ec882f557b1421ca9d03c643d344d51ceb8e874f3508bf11b99fcd8bc98bc025"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T14:09:23.860Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-blue-dragonflight-whelp-action-spellfreeze-breath",
+          "client": "gm",
+          "rule": "8794f3b4ad0d4f9748bdb289789737389d2684d95c52f696a3046305809f6591"
         }
       },
       "why": "Breath data has save, half and a timed end, but the cast and Magic-action restriction is carried by no change.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "gWAPuZ57SvaiSNck": "wow-blue-dragonflight-whelp-spellfreeze-breath"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature carrying the whelp breath's Spellfrozen effect is warned off casting spells and off magic item actions while the effect lasts.",
+        "entry": {
+          "noSpells": true
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-fable-wow-r5-01",
+          "at": "2026-12-08T14:04:32.242Z",
+          "leavesNote": "A Magic action that is neither a spell nor a magic item's action (a monster feature tagged Magic) is not checked; the warning can be forced past."
+        },
+        "origin": "Blue Dragonflight Whelp"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:blue-dragonflight-whelp/trait/ice-walk",
@@ -44234,6 +44293,14 @@
             "triggers"
           ]
         },
+        "played": {
+          "at": "2026-12-08T14:02:30.849Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-thrall-legendary-spirit-wolf-strike",
+          "client": "gm",
+          "rule": "ad5469d20bdeccd307d67858f862d586e6b23b6134f191dd64d525efb745957c"
+        },
         "reading": {
           "at": "2026-12-08T13:58:15.930Z",
           "core": "0.301.0",
@@ -44266,14 +44333,6 @@
           "items": {
             "official": "bf7d22518aeea6d9cd97d1bc80e89c3dd9be0ca0bcfaf65b2258af64eaebfe60"
           }
-        },
-        "played": {
-          "at": "2026-12-08T14:02:30.849Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-thrall-legendary-spirit-wolf-strike",
-          "client": "gm",
-          "rule": "ad5469d20bdeccd307d67858f862d586e6b23b6134f191dd64d525efb745957c"
         }
       },
       "why": "Advantage on attacks against the target until next turn is missing (effect empty); also once-per-turn-cycle limit.",
