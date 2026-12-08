@@ -10417,11 +10417,57 @@
               "use-time-choice"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T21:04:33.471Z",
+          "core": "0.301.0",
+          "rule": "0d9c5b6ac691e2f763e1f81d55367e2fac9a4dd4900ed8bfaf5b209a672e01f1",
+          "emits": "1612ba1598f1c705dea5ebc51a4fd9f73e0fe07df3b263d8edc455b3235c0ec0",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "8c8dbb043b9d68a085879d5030999b5d76626b6a3c92ad9424a1701e1c12a61a"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T21:09:05.442Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-druid-stars-2-chalice",
+          "client": "gm",
+          "rule": "0d9c5b6ac691e2f763e1f81d55367e2fac9a4dd4900ed8bfaf5b209a672e01f1"
         }
       },
       "why": "Trigger on casting a healing slot spell grants extra healing to a chosen creature; data lacks the trigger.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Right after the druid casts a healing spell from a slot, the engine asks which seen creature within 30 feet, the druid included, receives the item's 1d8 plus Wisdom heal.",
+        "entry": {
+          "afterCast": {
+            "activity": "FIYleIizuNqhO5T3",
+            "target": "creature",
+            "slot": true,
+            "does": "heal"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r7-02",
+          "at": "2026-12-08T21:04:14.104Z",
+          "leavesNote": "The offer comes whether or not Starry Form is active in its Chalice shape (the data tracks no shape): decline it otherwise. The 2d8 die from 10th level is not applied."
+        },
+        "origin": "Stars 2"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:druid/stars/2/circle-of-stars",
@@ -29279,11 +29325,61 @@
               "trigger-filter"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-08T21:03:56.794Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-protective-verses",
+          "client": "gm",
+          "rule": "9cd57be617302a675854eef1e89a90ff6a884217e552ca619b5333b1d1d16e7a"
+        },
+        "gates": {
+          "at": "2026-12-08T20:46:20.673Z",
+          "core": "0.301.0",
+          "rule": "9cd57be617302a675854eef1e89a90ff6a884217e552ca619b5333b1d1d16e7a",
+          "emits": "592d20e646704067ecd954424bba9c85d1673f7c1afae8ecdf049c60a0bd8cdd",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "e0117299efceb71af7dfa54ef342eb6bc33dd6076c00a20f543e750029416659"
+          }
         }
       },
       "why": "Casting abjuration spell lets you give temporary hit points to a creature; trigger and choice at use",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Right after its bearer casts an Abjuration spell, the engine offers the book's temporary hit point activity on a seen creature in its range, paid with one charge.",
+        "entry": {
+          "afterCast": {
+            "activity": "dnd5eactivity000",
+            "school": "abj",
+            "target": "creature"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r11-04",
+          "at": "2026-12-08T20:46:12.403Z",
+          "leavesNote": "Holding the book is not checked by the engine; the spell-swap study, the lock and the focus use stay with the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:item:psychic-absorbing-tattoo",
@@ -36609,6 +36705,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T20:38:24.715Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-pact-of-the-talisman",
+          "client": "gm",
+          "rule": "b3ab9fac524aba4c8f76ff245e1e4c434157ab8fa5c1089fa2033d83ddfd9d65"
+        },
         "gates": {
           "at": "2026-12-08T20:32:03.610Z",
           "core": "0.301.0",
@@ -36625,14 +36729,6 @@
           "items": {
             "official": "3483f2bca33161bee51434cd143cd016d4772cae3b11707e01854f71f167470f"
           }
-        },
-        "played": {
-          "at": "2026-12-08T20:38:24.715Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-option-pact-of-the-talisman",
-          "client": "gm",
-          "rule": "b3ab9fac524aba4c8f76ff245e1e4c434157ab8fa5c1089fa2033d83ddfd9d65"
         }
       },
       "why": "Wearer may add a d4 after failing an ability check, limited uses; data has only a bare use.",
@@ -36720,6 +36816,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T20:39:51.430Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-protection-of-the-talisman",
+          "client": "gm",
+          "rule": "ad8916c61dfb151671ff839ec8e70125a7e95ee9ee86c3ac5f94f87f193e7e0e"
+        },
         "gates": {
           "at": "2026-12-08T20:32:03.610Z",
           "core": "0.301.0",
@@ -36736,14 +36840,6 @@
           "items": {
             "official": "893d8c5760fc44b9fc3fd3ae3ad2af321b4e39f2060716dd333375c240180b6a"
           }
-        },
-        "played": {
-          "at": "2026-12-08T20:39:51.430Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-option-protection-of-the-talisman",
-          "client": "gm",
-          "rule": "ad8916c61dfb151671ff839ec8e70125a7e95ee9ee86c3ac5f94f87f193e7e0e"
         }
       },
       "why": "Wearer may add a d4 after failing a saving throw, limited uses; data has only a bare use.",

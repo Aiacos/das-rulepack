@@ -3404,13 +3404,6 @@
     "confidence": 0.85
   },
   {
-    "key": "tce:feature:druid/stars/2/chalice",
-    "reason": "person",
-    "by": "drafter-w13-09",
-    "why": "triggered by the user casting a healing spell with a slot: no moment for the user's own casting",
-    "confidence": 0.85
-  },
-  {
     "key": "tce:feature:druid/stars/2/star-map",
     "reason": "person",
     "by": "drafter-w13-09",
@@ -3919,13 +3912,6 @@
     "by": "drafter-w13-06",
     "why": "removing one picked condition from a creature has no drafter key; the Metamagic cue has no moment either",
     "confidence": 0.85
-  },
-  {
-    "key": "tce:item:protective-verses",
-    "reason": "person",
-    "by": "drafter-w13-05",
-    "why": "the item's heal activity already gives the temporary hit points; the trigger on an abjuration casting has no key",
-    "confidence": 0.8
   },
   {
     "key": "tce:item:revelers-concertina",

@@ -52,6 +52,7 @@ function jsonProblem(json) {
  *   `hpThroughActor(token, n)` the same through the actor's own update, for what answers a change of hit points (Bloodied, a drop to 0);
  * - `script(code)` a function body run on the game master's page, its return value handed back; `actorOf(token)` the page
  *   expression of a token's actor, for such a script;
+ * - `answerLabel(label)` the same by the option's label, whether the engine shows buttons or, with many options, a list;
  * - `answer(option = 0)` an open question of the engine answered with that option (true when one was open); `playerUse({
  *   caster, itemId, activityId })` the activity used as a player would, WITHOUT the confirmation `use` always passes (not
  *   awaited: the engine may stop it with a window); `warned(issue)` the engine's "use anyway?" window for that issue word
@@ -85,6 +86,17 @@ export function handWritten(json, play, { scene = ARENA.scene } = {}) {
 // integer and an engine word: both are checked before they reach a script.
 const ANSWER = (option) => `const b = document.querySelector('[data-action="pick${Number.parseInt(option, 10) || 0}"]');
   if (!b) return false; b.click(); return true;`;
+// The engine asks with one button per option, or with a list and a submit button when the options are many (nine creatures
+// in range): the option is found by its label in either.
+const ANSWER_LABEL = (label) => `const want = ${JSON.stringify(String(label))};
+  const b = [...document.querySelectorAll('[data-action^="pick"]')].find((x) => x.innerText.trim() === want);
+  if (b) { b.click(); return true; }
+  const list = document.querySelector('select.dnd5e-combat-choice-list');
+  const o = list ? [...list.options].find((x) => x.textContent.trim() === want) : null;
+  if (!o) return false;
+  list.value = o.value; list.dispatchEvent(new Event("change", { bubbles: true }));
+  const submit = list.closest("form")?.querySelector('button[type="submit"]');
+  if (!submit) return false; submit.click(); return true;`;
 const WARNING = (issue) => {
   if (!/^[A-Za-z]{1,40}$/.test(String(issue))) throw new Error(`not an engine issue word: ${issue}`);
   // The engine's line may hold placeholders ({item}, {effect}): a window shows it when it shows each of its fixed stretches.
@@ -171,6 +183,13 @@ function helpers(ctx, env) {
       for (let k = 0; k < tries; k++) {
         await pause(500);
         if ((await script(ANSWER(option))) === true) return true;
+      }
+      return false;
+    },
+    async answerLabel(label, tries = 30) {
+      for (let k = 0; k < tries; k++) {
+        await pause(500);
+        if ((await script(ANSWER_LABEL(label))) === true) return true;
       }
       return false;
     },

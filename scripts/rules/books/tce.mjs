@@ -570,6 +570,25 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "chalice",
+    "name": "Chalice",
+    "page": 38,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Stars 2",
+    "adds": "Right after the druid casts a healing spell from a slot, the engine asks which seen creature within 30 feet, the druid included, receives the item's 1d8 plus Wisdom heal.",
+    "entry": {
+      "afterCast": {
+        "activity": "FIYleIizuNqhO5T3",
+        "target": "creature",
+        "slot": true,
+        "does": "heal"
+      }
+    }
+  },
+
+  {
     "identifier": "dragon",
     "name": "Dragon",
     "page": 38,
@@ -1814,6 +1833,29 @@ export const RULES = book(BOOK, [
             "value": "1"
           }
         ]
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "protective-verses",
+    "name": "Protective Verses",
+    "page": 134,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Right after its bearer casts an Abjuration spell, the engine offers the book's temporary hit point activity on a seen creature in its range, paid with one charge.",
+    "entry": {
+      "afterCast": {
+        "activity": "dnd5eactivity000",
+        "school": "abj",
+        "target": "creature"
       }
     },
     "uncovered": [
