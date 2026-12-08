@@ -1077,12 +1077,30 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t1",
+          "at": "2026-12-08T02:55:08.561Z",
+          "confidence": 0.72,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-03",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-01",
+            "confidence": 0.6
+          },
+          "via": "third-reading"
+        }
+      },
       "sources": {
         "rhwCSMysticalCK7": "mystical-connection"
       },
-      "state": "inventoried"
+      "why": "Data lacks any activity: the table roll of the parent feature gains a roll-twice-and-pick choice (any result on doubles), a choice at use time.",
+      "state": "triaged"
     },
     {
       "key": "rhw:feature:bard/college-of-spirits/3/channeler",
@@ -2134,12 +2152,30 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t1",
+          "at": "2026-12-08T02:55:08.561Z",
+          "confidence": 0.78,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-03",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-01",
+            "confidence": 0.75
+          },
+          "via": "third-reading"
+        }
+      },
       "sources": {
         "rhwSSUmbralForQw": "umbral-form"
       },
-      "state": "inventoried"
+      "why": "Resistances and uses are in data; missing the force damage when ending a turn inside a creature or object, and the form ending with Innate Sorcery.",
+      "state": "triaged"
     },
     {
       "key": "rhw:feature:sorcerer/shadow-sorcery/3/power-of-shadow",
@@ -2325,12 +2361,30 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t1",
+          "at": "2026-12-08T02:55:08.561Z",
+          "confidence": 0.8,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-03",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-01",
+            "confidence": 0.75
+          },
+          "via": "third-reading"
+        }
+      },
       "sources": {
         "rhwUPNecroticHYI": "necrotic-husk"
       },
-      "state": "inventoried"
+      "why": "Save activity exists but needs the trigger on dropping to 0 HP without dying, HP set to twice warlock level, plus Cha mod on damage; immunity is left to Form of Dread.",
+      "state": "triaged"
     },
     {
       "key": "rhw:feature:warlock/undead-patron/14/superior-dread",
@@ -5366,12 +5420,30 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t1",
+          "at": "2026-12-08T02:55:08.561Z",
+          "confidence": 0.7,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-05",
+            "confidence": 0.62
+          },
+          "second": {
+            "by": "triage-w14s-02",
+            "confidence": 0.8
+          },
+          "via": "third-reading"
+        }
+      },
       "sources": {
         "rhwCSTricksterO6": "trickster-spirit"
       },
-      "state": "inventoried"
+      "why": "Save, half damage and charmed effect exist; data shows no duration ending the charm at the start of the caster's next turn and no visible damage dice.",
+      "state": "triaged"
     },
     {
       "key": "rhw:item:unbreakable-heart",
@@ -7125,9 +7197,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t1",
+          "at": "2026-12-08T02:55:08.561Z",
+          "confidence": 0.8,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-06",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.62
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Engine reads the teleport only; the legendary action ties the move to one follow-up attack (choice of two attacks), which engineReads lacks.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:azalin-rex/legendary/forbidden-knowledge",
@@ -7718,9 +7808,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t1",
+          "at": "2026-12-08T02:55:08.561Z",
+          "confidence": 0.8,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-06",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.6
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Engine reads the on-hit reaction trigger only; halving the hit damage and dealing the other half to the podling is not in engineReads or data.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:bodytaker-plant/trait/podling-link",
@@ -9751,9 +9859,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t1",
+          "at": "2026-12-08T02:55:08.561Z",
+          "confidence": 0.85,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-07",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.85
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Data only spends a legendary resistance use; turning a failed save into a success needs a prompt on the failed save, engineReads null.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:cthulhu/action/eldritch-claw",
@@ -10109,9 +10235,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t1",
+          "at": "2026-12-08T02:55:08.561Z",
+          "confidence": 0.75,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-07",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.65
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Legendary action that just makes one named attack, resolved by that attack's own item; a fixed reminder like a Multiattack.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:cthulhu/legendary/fold-space",
@@ -10405,9 +10549,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t1",
+          "at": "2026-12-08T02:55:08.561Z",
+          "confidence": 0.85,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-07",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.85
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Data only spends a legendary resistance use; turning a failed save into a success needs a prompt on the failed save, engineReads null.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:cthulhu/trait/magic-resistance",
@@ -11787,9 +11949,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t1",
+          "at": "2026-12-08T02:55:08.561Z",
+          "confidence": 0.75,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-08",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.62
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Save, blind and end-of-turn resave are read; missing the auto success after 1 minute and the once-until-its-next-turn limit on the action.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:ebonbane/reaction/parry",
@@ -14602,9 +14782,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t1",
+          "at": "2026-12-08T02:55:08.561Z",
+          "confidence": 0.8,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-09",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.6
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Attack applies prone on any hit; the text limits prone to Medium or smaller targets, a size condition the data cannot express.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:harkon-lukas/bonus/shape-shift",
@@ -14886,9 +15084,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t1",
+          "at": "2026-12-08T02:55:08.561Z",
+          "confidence": 0.72,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-09",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-03",
+            "confidence": 0.58
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Utility with nothing, engineReads null; shape change then one Bite, and a once-until-next-turn limit on the legendary action.",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:harkon-lukas/trait/blood-frenzy",
@@ -17131,9 +17347,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t2",
+          "at": "2026-12-08T02:54:57.418Z",
+          "confidence": 0.8,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-10",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.7
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Poison attack is a plain attack activity; the vine blight rising a day later is outside combat (summon activity exists for it)",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:ivana-boritsi/bonus/charm",
@@ -18226,10 +18460,28 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t2",
+          "at": "2026-12-08T02:54:57.418Z",
+          "confidence": 0.7,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-11",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.8
+          },
+          "via": "third-reading"
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Save, force damage and stun ending are read; the limit of once until the emissary's next turn (on success too) is missing from data and engineReads",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:lesser-star-spawn-emissary/trait/cosmic-transformation",
@@ -19505,9 +19757,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t2",
+          "at": "2026-12-08T02:54:57.418Z",
+          "confidence": 0.85,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-11",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.7
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Both origins have only a utility activity: data lacks the shape change followed by a Bite attack, and the reuse limit until its next turn",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:loup-garou/trait/legendary-resistance",
@@ -21431,9 +21701,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t2",
+          "at": "2026-12-08T02:54:57.418Z",
+          "confidence": 0.8,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-12",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.7
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Leap is tied to a save: targets are those in the landing space (no template), and every target is shoved to the nearest free space, which data lacks",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:mordenheims-monster/trait/greater-lightning-absorption",
@@ -25163,9 +25451,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t2",
+          "at": "2026-12-08T02:54:57.418Z",
+          "confidence": 0.75,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-14",
+            "confidence": 0.62
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.75
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Engine reads the 30 ft teleport only; data lacks the knife attack before it and the reuse limit until its next turn",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:relentless-slasher/trait/legendary-resistance",
@@ -26296,9 +26602,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t2",
+          "at": "2026-12-08T02:54:57.418Z",
+          "confidence": 0.7,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-14",
+            "confidence": 0.62
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.75
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Attack, damage, grapple and escape check are in data; the cap of four grappled creatures (one per pseudopod) is not",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:shoggoth/action/suction-burst",
@@ -29426,9 +29750,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t2",
+          "at": "2026-12-08T02:54:57.418Z",
+          "confidence": 0.75,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-16",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.7
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Engine reads no opportunity attacks on the move; data lacks the Claw attack against the triggering creature (utility only)",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:vampire-nosferatu/trait/blood-frenzy",
@@ -30042,9 +30384,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t2",
+          "at": "2026-12-08T02:54:57.418Z",
+          "confidence": 0.7,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-16",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.75
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Engine reads the isAttacked trigger only; choosing a Small/Medium ally in 5 ft, swapping places and retargeting the attack are missing",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:viktra-mordenheim/trait/bolster-inventions",
@@ -30576,9 +30936,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t2",
+          "at": "2026-12-08T02:54:57.418Z",
+          "confidence": 0.7,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-16",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.75
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Engine reads the isAttacked trigger only; choosing a Small/Medium ally in 5 ft, swapping places and retargeting the attack are missing",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:vladeska-drakov/trait/darklord-restoration",
@@ -31050,9 +31428,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t2",
+          "at": "2026-12-08T02:54:57.418Z",
+          "confidence": 0.8,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-16",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.62
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Curse save only for Humanoids, 24h immunity on success, and turning at 0 HP are not carried; ddb save uses half on success instead of none",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:wereraven/action/mimicry",
@@ -31762,9 +32158,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t2",
+          "at": "2026-12-08T02:54:57.418Z",
+          "confidence": 0.75,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-17",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.75
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Engine reads the isAttacked trigger only; picking a nearby Small/Medium charmed creature, swapping places and retargeting are missing",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:wilfred-godefroy/trait/darklord-restoration",
@@ -32137,9 +32551,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-rhw-t2",
+          "at": "2026-12-08T02:54:57.418Z",
+          "confidence": 0.7,
+          "keys": [],
+          "similar": [],
+          "first": {
+            "by": "triage-w14-17",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-04",
+            "confidence": 0.7
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Engine reads the immunity mark; data applies stun at once instead of after possession ends, and lacks possession end on 0 HP or bonus action and untargetability",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:yithian/trait/magic-resistance",

@@ -1020,76 +1020,6 @@
     }
   },
   {
-    "key": "rhw:feature:bard/college-of-spirits/14/mystical-connection",
-    "verdict": "none",
-    "why": "Roll twice and choose on a table the bard rolls by hand; no activity to resolve here.",
-    "confidence": 0.6,
-    "by": "triage-w14-03",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "entry",
-      "why": "Lets the bard roll the spirit table twice and pick, or pick any on a double; a choice at the moment of use that the data lacks.",
-      "confidence": 0.6,
-      "by": "triage-w14s-01"
-    }
-  },
-  {
-    "key": "rhw:feature:sorcerer/shadow-sorcery/18/umbral-form",
-    "verdict": "data",
-    "why": "Resistances and the restore activity are present; the force damage on ending a turn inside a creature is a hand-run corner case.",
-    "confidence": 0.6,
-    "by": "triage-w14-03",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "entry",
-      "why": "Resistance effect and cost activities exist, but force damage when ending a turn inside a creature or object is missing.",
-      "confidence": 0.75,
-      "by": "triage-w14s-01"
-    }
-  },
-  {
-    "key": "rhw:feature:warlock/undead-patron/10/necrotic-husk",
-    "verdict": "entry",
-    "why": "Triggered at 0 Hit Points: area save with necrotic damage, then sets HP and adds exhaustion; trigger and HP change are missing from data.",
-    "confidence": 0.65,
-    "by": "triage-w14-03",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "data",
-      "why": "Save activity has half on save, 30-foot area, 2d10 necrotic, hp and exhaustion consumption, uses; resistance is a trait grant.",
-      "confidence": 0.75,
-      "by": "triage-w14s-01"
-    }
-  },
-  {
-    "key": "rhw:item:trickster-spirit",
-    "verdict": "entry",
-    "why": "Save and half damage exist, but the charm should end at the start of the caster next turn and the data shows no duration or end.",
-    "confidence": 0.62,
-    "by": "triage-w14-05",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "data",
-      "why": "Wisdom save activity with half psychic on success and a charmed effect on failure already matches; duration is a plain duration.",
-      "confidence": 0.8,
-      "by": "triage-w14s-02"
-    }
-  },
-  {
-    "key": "rhw:monster:azalin-rex/legendary/eldritch-teleport",
-    "verdict": "data",
-    "why": "Teleport already read by engine; the following attack is made by hand.",
-    "confidence": 0.65,
-    "by": "triage-w14-06",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "entry",
-      "why": "Teleport is engine-read but the follow-up attack is not chained; move tied to an attack on a legendary action.",
-      "confidence": 0.62,
-      "by": "triage-w14s-03"
-    }
-  },
-  {
     "key": "rhw:monster:azalin-rex/reaction/siphon-spell",
     "verdict": "code",
     "why": "Counterspell reaction then steals the spell for an hour; needs scripting.",
@@ -1101,20 +1031,12 @@
       "why": "Cast activity covers the Counterspell; stealing the spell on a failed save and recasting it once for an hour needs dynamic spell granting.",
       "confidence": 0.6,
       "by": "triage-w14s-03"
-    }
-  },
-  {
-    "key": "rhw:monster:bodytaker-plant/reaction/transfer-harm",
-    "verdict": "entry",
-    "why": "Reaction halving damage and passing the other half to another creature; data only has trigger.",
-    "confidence": 0.65,
-    "by": "triage-w14-06",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "engine",
-      "why": "Trigger is engine-read, but halving the damage and redirecting the other half to another creature is not expressed anywhere.",
+    },
+    "third": {
+      "verdict": "code",
+      "why": "Counterspell cast is in data; stealing the countered spell on a failed save and granting one cast of it for an hour or until next use needs a script.",
       "confidence": 0.6,
-      "by": "triage-w14s-03"
+      "by": "third-rhw-t1"
     }
   },
   {
@@ -1157,48 +1079,12 @@
       "why": "Movement without opportunity attacks then Hide: movement only, no roll or effect to resolve.",
       "confidence": 0.7,
       "by": "triage-w14s-03"
-    }
-  },
-  {
-    "key": "rhw:monster:chakuna/trait/legendary-resistance",
-    "verdict": "entry",
-    "why": "A choice made at the moment of a failed save to succeed instead; data is a bare utility activity.",
-    "confidence": 0.65,
-    "by": "triage-w14-07",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "data",
-      "why": "The official item carries the expend-use activity consuming the resource; nothing more is stated.",
-      "confidence": 0.85,
-      "by": "triage-w14s-03"
-    }
-  },
-  {
-    "key": "rhw:monster:cthulhu/legendary/clamp",
-    "verdict": "none",
-    "why": "Legendary action that only makes one Claw attack; a reminder.",
-    "confidence": 0.65,
-    "by": "triage-w14-07",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "data",
-      "why": "Legendary use of an existing attack; the expend-use activity is there and the attack is picked by hand.",
+    },
+    "third": {
+      "verdict": "entry",
+      "why": "Utility with nothing else, engineReads null; move without provoking opportunity attacks then a Hide action affect the engine's OA and hiding handling.",
       "confidence": 0.65,
-      "by": "triage-w14s-03"
-    }
-  },
-  {
-    "key": "rhw:monster:cthulhu/trait/legendary-resistance",
-    "verdict": "entry",
-    "why": "A choice made at the moment of a failed save to succeed instead; data is a bare utility activity.",
-    "confidence": 0.65,
-    "by": "triage-w14-07",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "data",
-      "why": "The official item carries the expend-use activity consuming the resource; nothing more is stated.",
-      "confidence": 0.85,
-      "by": "triage-w14s-03"
+      "by": "third-rhw-t1"
     }
   },
   {
@@ -1213,20 +1099,12 @@
       "why": "Ally Undead reaction granting temporary hit points; data heal activity has no amount, so a data fix plus the Undead restriction are needed.",
       "confidence": 0.58,
       "by": "triage-w14s-03"
-    }
-  },
-  {
-    "key": "rhw:monster:ebonbane/legendary/runic-flare",
-    "verdict": "entry",
-    "why": "Blinded with repeated save and 1 minute cap, plus action lockout until next turn; duration and restriction missing in data.",
-    "confidence": 0.65,
-    "by": "triage-w14-08",
-    "reason": "disagreement",
-    "second": {
+    },
+    "third": {
       "verdict": "data",
-      "why": "Engine reads the resave each turn; save, blinded condition and area are on the item; cooldown is bookkeeping and the minute limit is not visible in structure.",
-      "confidence": 0.62,
-      "by": "triage-w14s-03"
+      "why": "Official has a temp HP heal on allies; choosing undead allies in the tree's space is by hand. Text is truncated and ddb has only a utility, so unsure.",
+      "confidence": 0.55,
+      "by": "third-rhw-t1"
     }
   },
   {
@@ -1255,34 +1133,12 @@
       "why": "Damage fires when a lair creature shape-shifts to true form; no such trigger event exists in the engine.",
       "confidence": 0.6,
       "by": "triage-w14s-03"
-    }
-  },
-  {
-    "key": "rhw:monster:harkon-lukas/action/swipe-dire-wolf-or-hybrid-form-only",
-    "verdict": "data",
-    "why": "Attack with slashing damage and prone effect present; the size restriction is a manual check.",
-    "confidence": 0.65,
-    "by": "triage-w14-09",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "entry",
-      "why": "Prone only for Medium or smaller targets; effect is unconditional in data, so the size restriction is missing.",
+    },
+    "third": {
+      "verdict": "data",
+      "why": "Damage activity with a 10 ft emanation exists; it is used by hand when a creature reverts to true form, a narrative event with nothing else to resolve.",
       "confidence": 0.6,
-      "by": "triage-w14s-03"
-    }
-  },
-  {
-    "key": "rhw:monster:harkon-lukas/legendary/surprise-bite",
-    "verdict": "none",
-    "why": "Shape change without statistic change followed by one bite attack; a reminder of a fixed sequence.",
-    "confidence": 0.6,
-    "by": "triage-w14-09",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "entry",
-      "why": "Uses Shape Shift then a Bite on a legendary action with a cooldown; form change alters statistics and the attack is tied to it.",
-      "confidence": 0.58,
-      "by": "triage-w14s-03"
+      "by": "third-rhw-t1"
     }
   },
   {
@@ -1311,34 +1167,12 @@
       "why": "Save, charmed and end at caster's turn start are in data and engine-read; the controlled actions are resolved by hand.",
       "confidence": 0.6,
       "by": "triage-w14s-03"
-    }
-  },
-  {
-    "key": "rhw:monster:ivana-boritsi/action/toxic-touch",
-    "verdict": "data",
-    "why": "Attack carried plus a summon activity for the risen undead; the 24-hour delay is outside combat",
-    "confidence": 0.6,
-    "by": "triage-w14-10",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "none",
-      "why": "Raising a slain humanoid a day later as a minion is an out-of-combat effect; the attack and summon activities cover the combat part.",
-      "confidence": 0.7,
-      "by": "triage-w14s-04"
-    }
-  },
-  {
-    "key": "rhw:monster:lesser-star-spawn-emissary/legendary/warp-body",
-    "verdict": "entry",
-    "why": "engine reads stun end, but the once-per-turn repeat restriction is not in the data",
-    "confidence": 0.65,
-    "by": "triage-w14-11",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "data",
-      "why": "Save, force damage, stunned until next turn start (engine reads the end) and the repeat restriction already in data.",
-      "confidence": 0.8,
-      "by": "triage-w14s-04"
+    },
+    "third": {
+      "verdict": "entry",
+      "why": "Save, charm and its end are in data/engineReads; the inquisitor steering the charmed target's move and forced Attack/Dash on its turn is not carried",
+      "confidence": 0.6,
+      "by": "third-rhw-t2"
     }
   },
   {
@@ -1353,34 +1187,12 @@
       "why": "Cast activity exists; casting at third-level strength is the player's choice at use.",
       "confidence": 0.8,
       "by": "triage-w14s-04"
-    }
-  },
-  {
-    "key": "rhw:monster:loup-garou/legendary/surprise-bite",
-    "verdict": "entry",
-    "why": "uses another form change then bites, with a no-repeat restriction",
-    "confidence": 0.6,
-    "by": "triage-w14-11",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "none",
-      "why": "Uses another shape-change action then makes a bite attack: no new roll or effect to resolve.",
-      "confidence": 0.7,
-      "by": "triage-w14s-04"
-    }
-  },
-  {
-    "key": "rhw:monster:mordenheims-monster/bonus/violent-leap",
-    "verdict": "entry",
-    "why": "Jump tied to a save plus forced relocation of the target; relocation not carried by the data.",
-    "confidence": 0.65,
-    "by": "triage-w14-12",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "data",
-      "why": "Save, bludgeoning damage and prone are in the data; the jump and the target's relocation are hand-placed movement.",
-      "confidence": 0.7,
-      "by": "triage-w14s-04"
+    },
+    "third": {
+      "verdict": "entry",
+      "why": "Cast activity exists in both origins, but the reuse limit until his next turn is not carried and the level-3 casting is not shown in data",
+      "confidence": 0.65,
+      "by": "third-rhw-t2"
     }
   },
   {
@@ -1395,6 +1207,12 @@
       "why": "Cast activity exists (spell name missing in text); same spellcasting ability and once-per-turn limit are by hand.",
       "confidence": 0.7,
       "by": "triage-w14s-04"
+    },
+    "third": {
+      "verdict": "entry",
+      "why": "Cast activity exists but the spell name is blank in the text cache; reuse limit until her next turn is not carried",
+      "confidence": 0.6,
+      "by": "third-rhw-t2"
     }
   },
   {
@@ -1409,118 +1227,12 @@
       "why": "Engine reads the teleport near a creature; the spear attack afterwards is a reminder.",
       "confidence": 0.75,
       "by": "triage-w14s-04"
-    }
-  },
-  {
-    "key": "rhw:monster:relentless-slasher/legendary/vanishing-strike",
-    "verdict": "entry",
-    "why": "Attack then teleport is read by the engine, but the once-until-next-turn restriction and tied attack are not carried.",
-    "confidence": 0.62,
-    "by": "triage-w14-14",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "data",
-      "why": "Engine reads the 30 ft teleport; the knife attack before it is a reminder.",
-      "confidence": 0.75,
-      "by": "triage-w14s-04"
-    }
-  },
-  {
-    "key": "rhw:monster:shoggoth/action/pseudopod",
-    "verdict": "entry",
-    "why": "Grapple rider is present but limit of four simultaneous grapples is a restriction the data lacks.",
-    "confidence": 0.62,
-    "by": "triage-w14-14",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "data",
-      "why": "Attack with extra thunder damage, grappled effect and an escape check activity are all in data.",
-      "confidence": 0.75,
-      "by": "triage-w14s-04"
-    }
-  },
-  {
-    "key": "rhw:monster:vampire-nosferatu/reaction/bloodthirsty-slash",
-    "verdict": "entry",
-    "why": "Move without opportunity attacks then claw attack on the triggering creature; engine reads only the no-OA part, the attack chain is missing",
-    "confidence": 0.65,
-    "by": "triage-w14-16",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "data",
-      "why": "Reaction activity exists and the engine reads the move without opportunity attacks; the claw attack is a reminder.",
-      "confidence": 0.7,
-      "by": "triage-w14s-04"
-    }
-  },
-  {
-    "key": "rhw:monster:viktra-mordenheim/reaction/redirect-attack",
-    "verdict": "data",
-    "why": "Engine already reads an attacked trigger using the reaction activity; swap of places is manual",
-    "confidence": 0.65,
-    "by": "triage-w14-16",
-    "reason": "disagreement",
-    "second": {
+    },
+    "third": {
       "verdict": "entry",
-      "why": "Reaction on being attacked swaps places and retargets the attack to an ally; the engine only uses the activity.",
+      "why": "Engine reads the teleport next to a creature; the follow-up spear attack is not chained, utility activity has no attack",
       "confidence": 0.75,
-      "by": "triage-w14s-04"
-    }
-  },
-  {
-    "key": "rhw:monster:vladeska-drakov/reaction/redirect-attack",
-    "verdict": "data",
-    "why": "Engine already reads an attacked trigger using the reaction activity; swap of places is manual",
-    "confidence": 0.65,
-    "by": "triage-w14-16",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "entry",
-      "why": "Reaction on being attacked swaps places and retargets the attack to an ally; the engine only uses the activity.",
-      "confidence": 0.75,
-      "by": "triage-w14s-04"
-    }
-  },
-  {
-    "key": "rhw:monster:wereraven/action/beak-raven-or-hybrid-form-only",
-    "verdict": "entry",
-    "why": "Curse on a failed save that converts the target on dropping to zero hit points is not carried by the effect",
-    "confidence": 0.65,
-    "by": "triage-w14-16",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "none",
-      "why": "Curse that turns a humanoid into a wereraven under DM control is a long-term effect outside combat; save and attack exist in data.",
-      "confidence": 0.62,
-      "by": "triage-w14s-04"
-    }
-  },
-  {
-    "key": "rhw:monster:wilfred-godefroy/reaction/redirect-attack",
-    "verdict": "engine",
-    "why": "Swapping places and redirecting an attack to another target is not something the engine can do; the trigger is read.",
-    "confidence": 0.6,
-    "by": "triage-w14-17",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "entry",
-      "why": "Reaction swaps places with a charmed creature of limited size and retargets the attack; engine only uses the activity.",
-      "confidence": 0.75,
-      "by": "triage-w14s-04"
-    }
-  },
-  {
-    "key": "rhw:monster:yithian/bonus/mind-swap",
-    "verdict": "engine",
-    "why": "Possession and control of the target's body, with swapped statistics, is not modelled; immunity marks are read.",
-    "confidence": 0.65,
-    "by": "triage-w14-17",
-    "reason": "disagreement",
-    "second": {
-      "verdict": "entry",
-      "why": "Possession with incapacitation and later stun after it ends, immunity marks read by engine; data applies both conditions at once.",
-      "confidence": 0.7,
-      "by": "triage-w14s-04"
+      "by": "third-rhw-t2"
     }
   },
   {
