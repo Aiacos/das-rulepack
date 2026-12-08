@@ -136,6 +136,130 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "tce-chemical-mastery",
+    "name": "Chemical Mastery",
+    "page": 14,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Alchemist 15",
+    "adds": "While the feature is on the sheet the actor resists Acid and Poison damage and cannot be Poisoned; the item itself carries no effect for these.",
+    "entry": {
+      "grantsResistances": [
+        "acid",
+        "poison"
+      ],
+      "grantsConditionImmunities": [
+        "poisoned"
+      ]
+    }
+  },
+
+  {
+    "identifier": "tce-alchemical-savant",
+    "name": "Alchemical Savant",
+    "page": 14,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Alchemist 5",
+    "adds": "Once per cast, an Artificer spell dealing acid, fire, necrotic or poison damage gets an extra part of the Intelligence modifier (at least 1) on its damage roll.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "oncePerCast": true,
+          "if": {
+            "activity.classSpell": "artificer",
+            "activity.dealsType": [
+              "acid",
+              "fire",
+              "necrotic",
+              "poison"
+            ]
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "max(1, @abilities.int.mod)",
+              "damageType": "weapon"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "tce-eldritch-cannon",
+    "name": "Eldritch Cannon",
+    "page": 17,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Artillerist 3",
+    "adds": "The created cannon takes no place in the turn order, is removed when its hit points reach 0, and is gone once an hour of world time has passed.",
+    "entry": {
+      "summon": {
+        "initiative": "none",
+        "vanishesAtZero": true,
+        "lasts": {
+          "value": 1,
+          "units": "hour"
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "tce-arcane-firearm",
+    "name": "Arcane Firearm",
+    "page": 17,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Artillerist 5",
+    "adds": "Each Artificer spell its holder casts gets one extra d8, of the spell's own damage type, on a single damage roll of that cast.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "oncePerCast": true,
+          "if": {
+            "activity.isSpell": true,
+            "activity.classSpell": "artificer"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "1d8",
+              "damageType": "weapon"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "tce-steel-defender",
+    "name": "Steel Defender",
+    "page": 18,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Battle Smith 3",
+    "adds": "The summoned defender acts right after its maker in a running combat, a fresh summon removes the earlier one, and it is gone when the maker dies.",
+    "entry": {
+      "summon": {
+        "initiative": "after",
+        "replaces": true,
+        "vanishesWithCaster": true
+      }
+    }
+  },
+
+  {
     "identifier": "call-the-hunt",
     "name": "Call the Hunt",
     "page": 24,
@@ -285,6 +409,89 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "tce-bulwark-of-force",
+    "name": "Bulwark of Force",
+    "page": 42,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Psi Warrior 15",
+    "adds": "The half cover this feature put on its chosen creatures is removed at once when the psi warrior who granted it becomes Incapacitated.",
+    "entry": {
+      "endsWhen": {
+        "incapacitated": "caster"
+      }
+    }
+  },
+
+  {
+    "identifier": "tce-glorious-defense",
+    "name": "Glorious Defense",
+    "page": 53,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Glory 15",
+    "adds": "When an attack hits the paladin or a seen creature within 10 feet, the reaction is offered; taken, the Charisma modifier (minimum 1) joins that AC and the roll is judged again.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "do": [
+            {
+              "type": "use",
+              "activity": "3WTJIePN0OEsedx0"
+            },
+            {
+              "type": "penalty",
+              "formula": "max(1, @abilities.cha.mod)"
+            }
+          ]
+        },
+        {
+          "on": "allyIsHit",
+          "if": {
+            "target.nearSelf": {
+              "distance": 10,
+              "units": "ft"
+            },
+            "target.isSelf": false,
+            "self.seesTarget": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "3WTJIePN0OEsedx0",
+              "target": "target"
+            },
+            {
+              "type": "penalty",
+              "formula": "max(1, @abilities.cha.mod)"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "tce-bladesong",
+    "name": "Bladesong",
+    "page": 76,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Bladesinging 2",
+    "adds": "The engine removes the active Bladesong effect when its wizard equips heavy armor or gains a condition that incapacitates.",
+    "entry": {
+      "endsWhen": {
+        "armor": "heavy",
+        "incapacitated": "bearer"
+      }
+    }
+  },
+
+  {
     "identifier": "tce-beast-of-the-land-charge",
     "name": "Charge",
     "page": 61,
@@ -387,6 +594,23 @@ export const RULES = book(BOOK, [
       "teleport": {
         "activity": "dnd5eactivity000",
         "area": "left"
+      }
+    }
+  },
+
+  {
+    "identifier": "tce-homunculus-servant",
+    "name": "Homunculus Servant",
+    "page": 21,
+    "kind": "option",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The summoned homunculus joins a running combat right after its artificer, and its token is removed when it drops to 0 HP or the artificer dies.",
+    "entry": {
+      "summon": {
+        "initiative": "after",
+        "vanishesAtZero": true,
+        "vanishesWithCaster": true
       }
     }
   },

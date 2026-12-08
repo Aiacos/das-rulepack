@@ -2087,6 +2087,14 @@
           "items": {
             "official": "ac8bf4a477916f3fa6720acb85897dc32147d52b5131d6da4f47f674544b1e7e"
           }
+        },
+        "played": {
+          "at": "2026-12-08T17:06:34.271Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-artificer-alchemist-15-chemical-mastery",
+          "client": "gm",
+          "rule": "4c3c14f3fa3c54a1a7ba509f074e2a4657288b46d62c985741b471011ce039a3"
         }
       },
       "why": "Data lacks the resistances and poison immunity; also two free casts once per rest each.",
@@ -2116,7 +2124,7 @@
         },
         "origin": "Alchemist 15"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "tce:feature:artificer/alchemist/3/alchemist",
@@ -2424,6 +2432,14 @@
           "items": {
             "official": "46fc394da04c35f233a23385dc8cc8f79d6392ccd2abafad634f9bfa02540e5a"
           }
+        },
+        "played": {
+          "at": "2026-12-08T17:08:37.135Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-artificer-alchemist-5-alchemical-savant",
+          "client": "gm",
+          "rule": "43bf77a659a805c43a250c7dcb8c044cdc477964a625592bd2d57896f41e76db"
         }
       },
       "why": "Intelligence bonus to one damage or healing roll of spells cast with a focus; data lacks any effect.",
@@ -2468,7 +2484,7 @@
         },
         "origin": "Alchemist 5"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "tce:feature:artificer/alchemist/9/restorative-reagents",
@@ -3512,6 +3528,14 @@
           "items": {
             "official": "43e56a9a6b0dedb8b81dca0e7dfe5e5ce0b30b6b3a66624a31832facf14b2e35"
           }
+        },
+        "played": {
+          "at": "2026-12-08T17:10:11.186Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-artificer-artillerist-3-eldritch-cannon",
+          "client": "gm",
+          "rule": "aafc0743d69923562c774b2ee88648ee602af26d5d3d7f7073dd931d8d579d9f"
         }
       },
       "why": "Summon has duration and uses, but lacks the one-cannon limit, ending at 0 HP, and bonus-action command economy. Entry: summon with limits.",
@@ -3542,7 +3566,7 @@
         },
         "origin": "Artillerist 3"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "tce:feature:artificer/artillerist/3/tool-proficiency",
@@ -3671,6 +3695,14 @@
           "items": {
             "official": "05d950aecd1e7f481f63ccf3bbfdd33596b6ac156068ad3086d3c30826e64bff"
           }
+        },
+        "played": {
+          "at": "2026-12-08T17:11:47.184Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-artificer-artillerist-5-arcane-firearm",
+          "client": "gm",
+          "rule": "5c0547457f56677fbdcb10c6d31403cdafebea44c1efdc72a388db9b3e4f6fa0"
         }
       },
       "why": "Bonus d8 to one damage roll of spells cast through the focus; data only enchants the item.",
@@ -3710,7 +3742,7 @@
         },
         "origin": "Artillerist 5"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "tce:feature:artificer/artillerist/9/explosive-cannon",
@@ -4054,6 +4086,14 @@
           "items": {
             "official": "b13cacd84056d3b6dca8e3a773d4cedd720eaf2c996db705e4e989ad8f24ad1f"
           }
+        },
+        "played": {
+          "at": "2026-12-08T17:13:18.457Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-artificer-battle-smith-3-steel-defender",
+          "client": "gm",
+          "rule": "eb62c27c4bfa19aeb84d09ad4804bfa23088991887938e1f3e86b4d835e232ee"
         }
       },
       "why": "Summon lacks the Dodge-by-default command economy, revival rule, and replacing the previous defender. Entry: summon with command economy.",
@@ -4081,7 +4121,7 @@
         },
         "origin": "Battle Smith 3"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "tce:feature:artificer/battle-smith/3/tool-proficiency",
@@ -12101,6 +12141,14 @@
           "items": {
             "official": "e11238b28e6fc1c9e7b07b41597cd081c3d0af6661c6d0af509d7f009d3a60bd"
           }
+        },
+        "played": {
+          "at": "2026-12-08T17:16:04.087Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-fighter-psi-warrior-15-bulwark-of-force",
+          "client": "gm",
+          "rule": "7e6fb89d175d9ae185c0458998eae07d906432a6cee2912f7a0f3199bca7632f"
         }
       },
       "why": "Cover for chosen creatures ends on incapacitation or after a minute; bonus action reuse by die; data only sets half cover.",
@@ -12126,7 +12174,7 @@
         },
         "origin": "Psi Warrior 15"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "tce:feature:fighter/psi-warrior/18/telekinetic-master",
@@ -14473,6 +14521,14 @@
           "items": {
             "official": "b1470502baeb8123c6b17a6afb2dfaeb603ec8f417bbddab89925f30a7c7d49b"
           }
+        },
+        "played": {
+          "at": "2026-12-08T17:20:01.600Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-paladin-glory-15-glorious-defense",
+          "client": "gm",
+          "rule": "5efbe4872b6f59f3a643b47b85e9573d78580cbc0cf0b42024c9f914a437a193"
         }
       },
       "why": "Reaction to give an AC bonus to a hit target and make a weapon attack if it misses; data has bare reaction.",
@@ -14532,7 +14588,7 @@
         },
         "origin": "Glory 15"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "tce:feature:paladin/glory/20/living-legend",
@@ -21651,6 +21707,14 @@
           "items": {
             "official": "3f59e8f3321e368163533c06615ca3143736a5b31bc39df521d30c1542392eef"
           }
+        },
+        "played": {
+          "at": "2026-12-08T17:23:26.140Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-wizard-bladesinging-2-bladesong",
+          "client": "gm",
+          "rule": "4d7313eee085d92b864bd07e3ad65bb975833b951359465f80b51c07f3bd0ec8"
         }
       },
       "why": "Data has the activity, effect and uses, but text ends it on incapacitation, armor, shield or two-handed attack, plus a skill advantage.",
@@ -21677,7 +21741,7 @@
         },
         "origin": "Bladesinging 2"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "tce:feature:wizard/bladesinging/2/training-in-war-and-song-bladesinging",
@@ -33791,6 +33855,14 @@
           "items": {
             "official": "dbf3e0678bc6fe5ce9f8d8b1782278b0920fc99ecb24d2de1c3a87d85267803d"
           }
+        },
+        "played": {
+          "at": "2026-12-08T17:24:56.965Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-homunculus-servant",
+          "client": "gm",
+          "rule": "9b5ecb52fba577b61b10d779b39389e9ab47ad8a5a36e312b7e7b5ec171f9df4"
         }
       },
       "why": "Summon with command economy (Dodge only unless bonus action), vanishes on death, mending heals it; data lacks these (entry: summon command economy)",
@@ -33817,7 +33889,7 @@
           "leavesNote": "Dodge-only turns unless commanded by a bonus action (the item has no command activity), free actions while the artificer is incapacitated, mending healing it 2d6, the heart left behind."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "tce:option:interception",

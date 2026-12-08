@@ -5,7 +5,9 @@
 - A feature printed in two editions under one identifier: the rule written for the second printing is now registered
   under `<book>-<identifier>` and bound to that printing's official item, which then meets its own rule and no longer the
   other printing's (items brought in by an importer keep the shared identifier; README, Known limitations).
-- Tasha's Cauldron of Everything: fourteen such rules written, not yet played. The five plays recorded for them on
+- Tasha's Cauldron of Everything, nine such rules played on the test world with the corrected lending: Chemical Mastery,
+  Alchemical Savant, Eldritch Cannon, Arcane Firearm, Steel Defender, Bulwark of Force, Glorious Defense, Bladesong,
+  Homunculus Servant. Five more are written and not yet played. Earlier: The five plays recorded for them on
   2026-12-08 were withdrawn the same day: the scenario runner lent the item without its compendium source, so the engine
   met the other printing's rule and the plays proved nothing about these. The runner now lends an item with its source.
 - Tasha's Cauldron of Everything, four engineered rules outside the bestiary, each played on the test world: Gunner
