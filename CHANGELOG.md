@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Tasha's Cauldron of Everything, three more infusions as rules for the infused item (R54), each played on an item
+  infused through dnd5e's own method: Radiant Weapon, Repulsion Shield, Armor of Magical Strength.
 - Pipeline: a rule can be written for the items its item enchants (`rule.enchanted: true`, Ruling R54): it is registered
   under `<identifier>-enchanted`, where the engine reads what an enchantment brings. Tasha's Mind Sharpener is the first:
   played on an armor infused through dnd5e's own method (7 checks). Three stale scenario files of held rules removed.

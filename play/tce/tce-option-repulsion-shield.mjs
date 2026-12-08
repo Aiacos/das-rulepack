@@ -3,8 +3,18 @@ import { handWritten } from "../lib/handwritten.mjs";
 
 const json = (await import("./tce-option-repulsion-shield.json", { with: { type: "json" } })).default;
 const ITEM = "Compendium.dnd-tashas-cauldron.tcoe-character-options.Item.tcoeRepulsionShi";
-const REPULSE = "n3sMOUPW5gw6plT0";
-const BEARER = "mmBerserker00000";
+// The infusion laid on a carried item through dnd5e's own method, the item worn and attuned; returns the id of the copy of
+// the infusion's rider activity on that item (dnd5e marks it `dependentOn`), null when there is none.
+const INFUSED = (actor, featId, itemId) => `const a = ${actor}; const feat = a.items.get(${JSON.stringify(featId)});
+  const item = a.items.get(${JSON.stringify(itemId)});
+  const act = feat?.system.activities.find((x) => x.type === "enchant");
+  const profile = act?.toObject().effects?.[0]?._id;
+  if (!act || !item || !profile) return null;
+  await act.applyEnchantment(profile, item, {});
+  await new Promise((r) => setTimeout(r, 2000));
+  await item.update({ "system.equipped": true, "system.attuned": true });
+  return item.system.activities.find((x) => x.flags?.dnd5e?.dependentOn)?.id ?? null;`;
+const SHIELD = "Shield";
 const FOE = "mmBanditCaptain0";
 const SCIMITAR = { itemId: "w3cX0piuU875Hc2M", activityId: "YOx3cikY6oPu6Ojh" };
 // A free square beside a token, with no wall in between.
@@ -23,15 +33,24 @@ const BESIDE = (id, me) => `const g = canvas.scene.grid.size; const t = canvas.s
   }
   return null;`;
 
-// covers: a foe hits the bearer of the infusion with a melee weapon; the Repulse reaction is offered, taken, and spends one use.
+// covers: the infusion laid on a shield the caster wields; a foe hits the caster with a melee weapon, the Repulse reaction
+// is offered, taken, and spends one of the shield's charges.
 export default handWritten(json, async (h) => {
   const { ctx } = h;
-  const cast = await h.cast({ bearer: BEARER }, { near: "Cible lointaine", disposition: 1 });
-  const bearer = cast?.bearer;
+  const bearer = await h.caster();
   const others = bearer ? await h.cast({ foe: FOE }, { near: "Lanceur", disposition: -1 }) : null;
   const foe = others?.foe;
   if (!bearer || !foe) { h.expect(false, "the creatures could not be placed"); return; }
+  const actor = h.actorOf(bearer);
   const itemId = await h.give(bearer, ITEM);
+  const shieldUuid = await h.script(`const p = game.packs.get("dnd5e.items");
+    return (await p.getIndex()).find((e) => e.name === ${JSON.stringify(SHIELD)})?.uuid ?? null;`);
+  const shieldId = shieldUuid ? await h.give(bearer, shieldUuid) : null;
+  if (!shieldId) { h.expect(false, "the shield to infuse could not be lent"); return; }
+  const repulse = await h.script(INFUSED(actor, itemId, shieldId));
+  h.log(`the Repulse copy on the infused shield: ${repulse}`);
+  h.expect(!!repulse, "check 0: the infusion puts its Repulse reaction on the shield");
+  if (!repulse) return;
   await h.pause(800);
   const foeAt = await h.script(BESIDE(bearer.id, foe.id));
   if (!foeAt) { h.expect(false, "no free square beside the bearer"); return; }
@@ -41,14 +60,15 @@ export default handWritten(json, async (h) => {
   const asked = await ctx.engine("setting", { key: "reactionPrompts", value: "ask" });
   ctx.restore(() => ctx.engine("setting", { key: "reactionPrompts", value: asked?.before ?? "level" }).catch(() => {}));
   // The uses of the Repulse activity itself (the official item counts them on the activity, not on the item).
-  const spent = () => h.script(`const i = ${h.actorOf(bearer)}.items.get(${JSON.stringify(itemId)});
-    return i?.system.activities?.get(${JSON.stringify(REPULSE)})?.uses?.spent ?? null;`);
+  const copy = `${actor}.items.get(${JSON.stringify(shieldId)})?.system.activities.get(${JSON.stringify(repulse)})`;
+  const spent = () => h.script(`return ${copy}?.uses?.spent ?? null;`);
+  ctx.restore(() => h.script(`await ${copy}?.update({ "uses.spent": 0 }); return true;`).catch(() => {}));
   const before = await spent();
 
   // The foe strikes until the bearer is offered the Repulse reaction: the offer is taken.
   let seen = null;
   for (let n = 0; n < 25 && !seen; n++) {
-    await h.setHp(bearer, 80);
+    await h.setHp(bearer, 60);
     const mark = (await ctx.engineLog()).length;
     // The scenario tool silences every reaction by default: this use lets them open.
     const running = ctx.use({ tokenId: foe.id, ...SCIMITAR, targetTokenIds: [bearer.id], consume: false,

@@ -35001,11 +35001,68 @@
               "use-limit"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T21:33:40.210Z",
+          "core": "0.301.0",
+          "rule": "bf86077d70462b27295928309c42db7b0155735cec657a5609ad0c95b5915358",
+          "emits": "ab5c92b7ab8d10d0b97f958cf558ff26a0612e0e0aa773b3f1726081fd9a276a",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c7f13d8c87d091802332dd9e49b105b7f2f30e3fb8a6b8ba0f3e9bde01469052"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T21:37:37.161Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-armor-of-magical-strength",
+          "client": "gm",
+          "rule": "bf86077d70462b27295928309c42db7b0155735cec657a5609ad0c95b5915358"
         }
       },
       "why": "Charge spent at roll time to add Int mod to Str checks/saves, and a reaction to avoid prone; data only has a generic charge activity.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "When the wearer of the infused armor becomes Prone, it is offered its Reaction: one of the armor's six charges is spent and the Prone condition is removed.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "gainsCondition",
+              "if": {
+                "condition.gained": "prone"
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "@utility:expend-magical-strength-charge"
+                },
+                {
+                  "type": "endCondition"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "enchanted": true,
+        "engineered": {
+          "by": "engineer-fable-tce-r14-03",
+          "at": "2026-12-08T21:33:27.042Z",
+          "leavesNote": "The Intelligence bonus to Strength checks and saves, paid with a charge, is applied at the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:option:bait-and-switch",
@@ -36632,6 +36689,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T21:29:53.435Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-mind-sharpener",
+          "client": "gm",
+          "rule": "793628fb86bbeef25a17f81892616a25667601a5ddae4065d97ec75b02e8fc89"
+        },
         "gates": {
           "at": "2026-12-08T21:15:43.095Z",
           "core": "0.301.0",
@@ -36648,14 +36713,6 @@
           "items": {
             "official": "82341f0bfc4f4969b430fb5fb5f8900553636ae7369896b947e1794636b02834"
           }
-        },
-        "played": {
-          "at": "2026-12-08T21:29:53.435Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-option-mind-sharpener",
-          "client": "gm",
-          "rule": "793628fb86bbeef25a17f81892616a25667601a5ddae4065d97ec75b02e8fc89"
         }
       },
       "why": "Reaction that turns a failed concentration save into a success by spending a charge; data has a generic reaction utility only.",
@@ -37038,11 +37095,66 @@
               }
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T21:33:40.216Z",
+          "core": "0.301.0",
+          "rule": "8ee2dfb716be8ac467f93cf631dd54148bdf52caf1920be7ac9aa8240ce2851e",
+          "emits": "758ff6d3d58e6eaf8218ad0d281bb6bdf0954a49dfe42e22be46cd53645f8843",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "421d0d7976682bd55c9b21c79acd185c69599cbe703d9103b0a0fb0de7e4e5e1"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T21:39:33.188Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-radiant-weapon",
+          "client": "gm",
+          "rule": "8ee2dfb716be8ac467f93cf631dd54148bdf52caf1920be7ac9aa8240ce2851e"
         }
       },
       "why": "Reaction after being hit: charge spent, Con save against spell DC, blinded until end of attacker next turn; trigger and end event not in data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Hit by an attack, the holder of the infused weapon is offered its reaction (one charge, Constitution save) against the attacker; the blindness ends at the attacker's next turn end.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "@save:con",
+                  "target": "source"
+                }
+              ]
+            }
+          ],
+          "effectEnds": {
+            "@save:con/effect": "bearerTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "enchanted": true,
+        "engineered": {
+          "by": "engineer-fable-tce-r14-01",
+          "at": "2026-12-08T21:33:28.802Z",
+          "leavesNote": "The bonus-action light and whether the weapon is in hand rather than only carried and attuned are left to the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:option:rebuke-of-the-talisman",
@@ -37303,11 +37415,66 @@
               }
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T21:33:40.217Z",
+          "core": "0.301.0",
+          "rule": "fb356d0727deabd9182b845857419f820e0cb4516fdab9501e64f1f84b45a593",
+          "emits": "db554e4b095b69b4844f304c7d3788be385a094b80d796cde4bdc654d557013c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "8ba80bc41cc24ccf78ed3b9472f7d83ceb5119e2b3e9980f8f366c37ff3ddb50"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T21:42:47.514Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-repulsion-shield",
+          "client": "gm",
+          "rule": "fb356d0727deabd9182b845857419f820e0cb4516fdab9501e64f1f84b45a593"
         }
       },
       "why": "Reaction after a melee hit to spend a charge and push the attacker 15 ft; data has AC bonus and a bare reaction activity.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "When a melee attack lands on the wielder of the infused shield, its Repulse reaction is offered against the attacker and spends one of the shield's four charges.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "if": {
+                "activity.isMelee": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "@utility:repulse",
+                  "target": "source"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "enchanted": true,
+        "engineered": {
+          "by": "engineer-fable-tce-r14-02",
+          "at": "2026-12-08T21:33:30.474Z",
+          "leavesNote": "The 15 ft shove of the attacker is moved by hand; a thrown weapon used at range still opens the offer."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:option:resistant-armor",

@@ -2077,6 +2077,35 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "armor-of-magical-strength-enchanted",
+    "name": "Armor of Magical Strength",
+    "page": 20,
+    "kind": "option",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "When the wearer of the infused armor becomes Prone, it is offered its Reaction: one of the armor's six charges is spent and the Prone condition is removed.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "gainsCondition",
+          "if": {
+            "condition.gained": "prone"
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "@utility:expend-magical-strength-charge"
+            },
+            {
+              "type": "endCondition"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "tce-homunculus-servant",
     "name": "Homunculus Servant",
     "page": 21,
@@ -2152,6 +2181,60 @@ export const RULES = book(BOOK, [
           "concentration"
         ]
       }
+    }
+  },
+
+  {
+    "identifier": "radiant-weapon-enchanted",
+    "name": "Radiant Weapon",
+    "page": 22,
+    "kind": "option",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Hit by an attack, the holder of the infused weapon is offered its reaction (one charge, Constitution save) against the attacker; the blindness ends at the attacker's next turn end.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "do": [
+            {
+              "type": "use",
+              "activity": "@save:con",
+              "target": "source"
+            }
+          ]
+        }
+      ],
+      "effectEnds": {
+        "@save:con/effect": "bearerTurnEnd"
+      }
+    }
+  },
+
+  {
+    "identifier": "repulsion-shield-enchanted",
+    "name": "Repulsion Shield",
+    "page": 23,
+    "kind": "option",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "When a melee attack lands on the wielder of the infused shield, its Repulse reaction is offered against the attacker and spends one of the shield's four charges.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "if": {
+            "activity.isMelee": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "@utility:repulse",
+              "target": "source"
+            }
+          ]
+        }
+      ]
     }
   },
 
