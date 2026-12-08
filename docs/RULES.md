@@ -608,6 +608,7 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Ice Prison (Jaina Proudmoore) | Monster feature | p.234 | Held: review disagrees |
 | Barbarous Blade (King Gordok) | Monster feature | p.195 | Held: reviewer could not express it |
 | Cursed Bullet (Lord Godfrey) | Monster feature | p.213 | Held: its identifier would drop engine behaviour |
+| Alchemical Vials (Lord Walden) | Monster feature | p.null | Held: review disagrees |
 | Fire Aura (Ragnaros) | Monster feature | p.249 | Held: changes the engine's reading: a person decides |
 | Reactive (Shivarra) | Monster feature | p.253 | Held: the engine already does it |
 | Windrunner’s Bow (Sylvanas Windrunner) | Monster feature | p.254 | Held: reviewer could not express it |
@@ -774,7 +775,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-378 rules: 316 played, 62 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 63 of them partial (part of the entry left to the table). 277 of them engineered (Ruling R43): proven by a recorded play, not by a review. 225 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 90, its identifier would drop engine behaviour 5, not reviewed yet 3, review disagrees 78, reviewer unsure 5, reviewer could not express it 24, engineered (Ruling R43): no recorded play yet 1, the source gives no page: a person supplies it 3).
+378 rules: 316 played, 62 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 63 of them partial (part of the entry left to the table). 277 of them engineered (Ruling R43): proven by a recorded play, not by a review. 226 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 90, its identifier would drop engine behaviour 5, not reviewed yet 3, review disagrees 79, reviewer unsure 5, reviewer could not express it 24, engineered (Ruling R43): no recorded play yet 1, the source gives no page: a person supplies it 3).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

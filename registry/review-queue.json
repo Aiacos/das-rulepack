@@ -5653,6 +5653,130 @@
     }
   },
   {
+    "key": "wow:monster:lord-walden/action/alchemical-vials",
+    "reason": "disagreement",
+    "by": "reviewer-w27a",
+    "why": "Random mixture; two leave poisoned on a failed save, one ticks poison each turn start, two zones hit on entry and turn start; speed cuts unsayable",
+    "confidence": 0.6,
+    "draft": {
+      "by": "drafter-w27b",
+      "rule": "22b2f7ead2346a2faf25050fc5e8e88c3026cc85f233fe01f74dfb4e4fdcf015",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.ends=bearerTurnEnd;given.roll=failedSave"
+      ],
+      "leaves": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          },
+          "because": "no-key"
+        },
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          },
+          "because": "no-key"
+        },
+        {
+          "unexpressed": "ongoing-effect",
+          "count": 2
+        },
+        {
+          "unexpressed": "no-key",
+          "count": 3
+        }
+      ]
+    },
+    "review": {
+      "rule": "22b2f7ead2346a2faf25050fc5e8e88c3026cc85f233fe01f74dfb4e4fdcf015",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "startOfTurn",
+            "targetStatus": "poisoned"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "poison"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=bearerTurnEnd;given.roll=failedSave"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=1;expect.damage.type=poison;given.moment=startOfTurn;given.targetStatus=poisoned"
+      ],
+      "baseline": [],
+      "detail": [],
+      "left": [
+        {
+          "leaves": "expect.subjected=activity;given.moment=enter",
+          "review": "expect.subjected=activity;given.moment=enter"
+        },
+        {
+          "leaves": "expect.subjected=activity;given.moment=turnStart",
+          "review": "expect.subjected=activity;given.moment=turnStart"
+        }
+      ]
+    }
+  },
+  {
     "key": "wow:monster:sylvanas-windrunner/action/windrunners-bow",
     "reason": "effectDurations",
     "by": "reviewer-wow5-03",

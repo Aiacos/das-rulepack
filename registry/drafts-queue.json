@@ -5886,6 +5886,13 @@
     "confidence": 0.8
   },
   {
+    "key": "wow:monster:lich-king-arthas/action/frostmourne",
+    "reason": "person",
+    "by": "drafter-w27b",
+    "why": "engine reads the kill at zero; the rest is attunement lore or paladin-only aura perks tied to Aura of Protection and a pick of undead, no key",
+    "confidence": 0.75
+  },
+  {
     "key": "wow:monster:lich-king-arthas/action/multiattack",
     "reason": "person",
     "by": "drafter-w14-31",
@@ -6653,6 +6660,13 @@
     "confidence": 0.85
   },
   {
+    "key": "wow:spell:regrowth",
+    "reason": "code",
+    "by": "drafter-w27a",
+    "why": "early end after a running total of healing needs a tally across turns; the per-turn heal itself has no assertion word",
+    "confidence": 0.75
+  },
+  {
     "key": "wow:spell:remorseless-winter",
     "reason": "low-confidence",
     "by": "drafter-wow5-01",
@@ -6798,6 +6812,13 @@
         }
       ]
     }
+  },
+  {
+    "key": "wow:spell:sigil-of-flame",
+    "reason": "person",
+    "by": "drafter-w27a",
+    "why": "the delayed burst around the marked creature at its next turn start needs an effect-borne area use no drafter shape allows",
+    "confidence": 0.8
   },
   {
     "key": "wow:spell:soul-reap",

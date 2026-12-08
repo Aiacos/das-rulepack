@@ -10171,6 +10171,13 @@
           "core": "0.301.0",
           "rule": "ce85ad3b72f0c535099ed878b7cdebd96350ee7a8abb072b860c9b32bc3856a8"
         },
+        "reviewed": {
+          "by": "reviewer-wow5-03",
+          "at": "2026-12-08T07:30:32.149Z",
+          "agrees": true,
+          "rule": "ce85ad3b72f0c535099ed878b7cdebd96350ee7a8abb072b860c9b32bc3856a8",
+          "confidence": 0.7
+        },
         "reading": {
           "at": "2026-12-08T07:29:01.172Z",
           "core": "0.301.0",
@@ -10202,13 +10209,6 @@
           "items": {
             "official": "3ff76a4743abf9ca04dab4f4e299559b8ad3fdaf91d9e97570801e5dff1127cb"
           }
-        },
-        "reviewed": {
-          "by": "reviewer-wow5-03",
-          "at": "2026-12-08T07:30:32.149Z",
-          "agrees": true,
-          "rule": "ce85ad3b72f0c535099ed878b7cdebd96350ee7a8abb072b860c9b32bc3856a8",
-          "confidence": 0.7
         }
       },
       "why": "Free movement with a save on first entering each space; movement tied to a saving throw and no opportunity attacks.",
@@ -10624,6 +10624,21 @@
           "core": "0.301.0",
           "rule": "47cbd9f6a28b944758984d46b2a82d92a13347dded50fd5c06aebf8286d91aa1"
         },
+        "reviewed": {
+          "by": "reviewer-wow5-03",
+          "at": "2026-12-08T07:30:32.149Z",
+          "agrees": true,
+          "rule": "47cbd9f6a28b944758984d46b2a82d92a13347dded50fd5c06aebf8286d91aa1",
+          "confidence": 0.85
+        },
+        "played": {
+          "at": "2026-12-08T11:18:11.952Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-ancient-of-war-action-natures-fury",
+          "client": "gm",
+          "rule": "47cbd9f6a28b944758984d46b2a82d92a13347dded50fd5c06aebf8286d91aa1"
+        },
         "reading": {
           "at": "2026-12-08T07:29:01.176Z",
           "core": "0.301.0",
@@ -10655,21 +10670,6 @@
           "items": {
             "official": "e612c9c3c3ea00f13f025ad95b675005fb0abca6ec98e8af75feabf28fcd49db"
           }
-        },
-        "reviewed": {
-          "by": "reviewer-wow5-03",
-          "at": "2026-12-08T07:30:32.149Z",
-          "agrees": true,
-          "rule": "47cbd9f6a28b944758984d46b2a82d92a13347dded50fd5c06aebf8286d91aa1",
-          "confidence": 0.85
-        },
-        "played": {
-          "at": "2026-12-08T11:18:11.952Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-ancient-of-war-action-natures-fury",
-          "client": "gm",
-          "rule": "47cbd9f6a28b944758984d46b2a82d92a13347dded50fd5c06aebf8286d91aa1"
         }
       },
       "why": "Save with area and two conditions lasting until the start of the caster's next turn; the end event is not carried by the data.",
@@ -13918,6 +13918,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T07:38:35.235Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-bloodmage-thalnos-action-spirit-gale",
+          "client": "gm",
+          "rule": "0cac2344c796f7d8b54a4ed6ee9e7fe27a7bf8d86facb15e708c0ce786b9fe79"
+        },
         "reading": {
           "at": "2026-12-07T08:12:30.587Z",
           "core": "0.301.0",
@@ -13949,14 +13957,6 @@
           "items": {
             "official": "b12ad9e358a0350f8ef84c993c275cad2fa0ca8466e4e7e4285af9746201d94c"
           }
-        },
-        "played": {
-          "at": "2026-12-08T07:38:35.235Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-bloodmage-thalnos-action-spirit-gale",
-          "client": "gm",
-          "rule": "0cac2344c796f7d8b54a4ed6ee9e7fe27a7bf8d86facb15e708c0ce786b9fe79"
         }
       },
       "why": "Restrained until the start of his next turn is not carried: the save points to an effect the item lacks; add a data fix",
@@ -19700,6 +19700,21 @@
           "core": "0.301.0",
           "rule": "f91478f17ce4bf389f1413031494b6333f87996304d087af0e9d918500458d28"
         },
+        "reviewed": {
+          "by": "reviewer-wow5-03",
+          "at": "2026-12-08T07:30:32.149Z",
+          "agrees": true,
+          "rule": "f91478f17ce4bf389f1413031494b6333f87996304d087af0e9d918500458d28",
+          "confidence": 0.85
+        },
+        "played": {
+          "at": "2026-12-08T11:10:15.422Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-foreman-rhahkzor-action-whirlwind-maul",
+          "client": "gm",
+          "rule": "f91478f17ce4bf389f1413031494b6333f87996304d087af0e9d918500458d28"
+        },
         "reading": {
           "at": "2026-12-08T07:29:01.199Z",
           "core": "0.301.0",
@@ -19731,21 +19746,6 @@
           "items": {
             "official": "da92733202ded6ea64eeb79f85e88982134affbbc72335729c267744692ae2d6"
           }
-        },
-        "reviewed": {
-          "by": "reviewer-wow5-03",
-          "at": "2026-12-08T07:30:32.149Z",
-          "agrees": true,
-          "rule": "f91478f17ce4bf389f1413031494b6333f87996304d087af0e9d918500458d28",
-          "confidence": 0.85
-        },
-        "played": {
-          "at": "2026-12-08T11:10:15.422Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-foreman-rhahkzor-action-whirlwind-maul",
-          "client": "gm",
-          "rule": "f91478f17ce4bf389f1413031494b6333f87996304d087af0e9d918500458d28"
         }
       },
       "why": "Forced push of 10 feet on a failed save is not in the data; prone and damage are.",
@@ -20559,6 +20559,14 @@
           "rule": "79e688b92bcdad59b843761ac3ef50d64ff624465bccfcb6cdc700e120210b7b",
           "confidence": 0.75
         },
+        "played": {
+          "at": "2026-12-08T07:46:24.754Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-gelihast-legendary-intercept",
+          "client": "gm",
+          "rule": "79e688b92bcdad59b843761ac3ef50d64ff624465bccfcb6cdc700e120210b7b"
+        },
         "reading": {
           "at": "2026-12-07T08:12:30.594Z",
           "core": "0.301.0",
@@ -20590,14 +20598,6 @@
           "items": {
             "official": "e991d6f374755dc1ee9efbae6a71024efcff59c99ff8d73d89a5b4847e4a6751"
           }
-        },
-        "played": {
-          "at": "2026-12-08T07:46:24.754Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-gelihast-legendary-intercept",
-          "client": "gm",
-          "rule": "79e688b92bcdad59b843761ac3ef50d64ff624465bccfcb6cdc700e120210b7b"
         }
       },
       "why": "Movement without opportunity attacks tied to an attack; only an expend-use stub exists.",
@@ -29825,7 +29825,7 @@
       "edition": "2024",
       "owner": "Lord Walden",
       "section": "action",
-      "identifier": "alchemical-vials",
+      "identifier": "wow-lord-walden-alchemical-vials",
       "page": null,
       "srd": false,
       "text": {
@@ -29914,11 +29914,113 @@
               "death-trigger"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-w27b",
+          "at": "2026-12-08T11:35:25.002Z",
+          "core": "0.301.0",
+          "rule": "22b2f7ead2346a2faf25050fc5e8e88c3026cc85f233fe01f74dfb4e4fdcf015"
+        },
+        "reading": {
+          "at": "2026-12-08T11:35:34.820Z",
+          "core": "0.301.0",
+          "rule": "22b2f7ead2346a2faf25050fc5e8e88c3026cc85f233fe01f74dfb4e4fdcf015",
+          "item": "78cba3ffb166c941b91c70a934f15b660420a014aa67e11906ca51b7b11f191a",
+          "delta": [
+            "effectEnds"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "alchemical-vials",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T11:35:34.820Z",
+          "core": "0.301.0",
+          "rule": "22b2f7ead2346a2faf25050fc5e8e88c3026cc85f233fe01f74dfb4e4fdcf015",
+          "emits": "1a3b83f02d84fd6c1ea4a9c0bf959e70fa485e7da084bdcc39516044660711c0",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "78cba3ffb166c941b91c70a934f15b660420a014aa67e11906ca51b7b11f191a"
+          }
         }
       },
       "why": "Random table of area effects, repeated saves, ongoing damage, difficult terrain zones; far beyond the plain activities.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "1HpweGHk8AJKPceL": "wow-lord-walden-alchemical-vials"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The frost mixture's slow wears off at the end of the target's next turn.",
+        "entry": {
+          "effectEnds": {
+            "IJs7niWbLTF7DYdn": "bearerTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "bearerTurnEnd"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "poisoned"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "given": {
+              "moment": "enter"
+            },
+            "expect": {
+              "subjected": "activity"
+            },
+            "because": "no-key"
+          },
+          {
+            "given": {
+              "moment": "turnStart"
+            },
+            "expect": {
+              "subjected": "activity"
+            },
+            "because": "no-key"
+          },
+          {
+            "unexpressed": "ongoing-effect",
+            "count": 2
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 3
+          }
+        ],
+        "origin": "Lord Walden"
+      },
+      "state": "gated"
     },
     {
       "key": "wow:monster:lord-walden/action/ice-shard",
@@ -34485,6 +34587,14 @@
             "detail": []
           }
         },
+        "played": {
+          "at": "2026-12-08T11:20:36.602Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-old-ironbark-action-natures-fury",
+          "client": "gm",
+          "rule": "07fed3281037c176a98d7336d9b7ac7c4f51f93129ee182458fe62b6726460a7"
+        },
         "reading": {
           "at": "2026-12-07T08:12:30.606Z",
           "core": "0.301.0",
@@ -34516,14 +34626,6 @@
           "items": {
             "official": "f48f4ac8cd98a48a0cae4163914a0a3c425e9c7d81859ff64cb6ea89135beca2"
           }
-        },
-        "played": {
-          "at": "2026-12-08T11:20:36.602Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-old-ironbark-action-natures-fury",
-          "client": "gm",
-          "rule": "07fed3281037c176a98d7336d9b7ac7c4f51f93129ee182458fe62b6726460a7"
         }
       },
       "why": "Blinded and deafened last until the ancient next turn start; data has no end for them and engine reads none.",
@@ -35614,6 +35716,14 @@
             "detail": []
           }
         },
+        "played": {
+          "at": "2026-12-08T07:52:09.997Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-prince-tortheldrin-mythic-fel-rush",
+          "client": "gm",
+          "rule": "c4121d5f5f6a99ef8a834e3d7ccf87a3a2fa1828e3d56f9358320cccaa00c454"
+        },
         "reading": {
           "at": "2026-12-07T08:12:30.609Z",
           "core": "0.301.0",
@@ -35645,14 +35755,6 @@
           "items": {
             "official": "3fc20212735832a88537a48b1de41c2df5085fdb6513f1924e1f45e7b2e5cc70"
           }
-        },
-        "played": {
-          "at": "2026-12-08T07:52:09.997Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-prince-tortheldrin-mythic-fel-rush",
-          "client": "gm",
-          "rule": "c4121d5f5f6a99ef8a834e3d7ccf87a3a2fa1828e3d56f9358320cccaa00c454"
         }
       },
       "why": "Movement without opportunity attacks tied to a save against creatures passed; data has only the save.",
@@ -41397,6 +41499,13 @@
           "core": "0.301.0",
           "rule": "bc48991a523cbc87246010afdb22e000c3a47cfe1bf5fde75797d650f2629d78"
         },
+        "reviewed": {
+          "by": "reviewer-wow5-03",
+          "at": "2026-12-08T07:30:32.149Z",
+          "agrees": true,
+          "rule": "bc48991a523cbc87246010afdb22e000c3a47cfe1bf5fde75797d650f2629d78",
+          "confidence": 0.75
+        },
         "reading": {
           "at": "2026-12-08T07:29:01.255Z",
           "core": "0.301.0",
@@ -41428,13 +41537,6 @@
           "items": {
             "official": "adb4a9253e3fbde2c97d6ce8a94a87e68a1c2ac2b6b83d3035488d6f45ba1e56"
           }
-        },
-        "reviewed": {
-          "by": "reviewer-wow5-03",
-          "at": "2026-12-08T07:30:32.149Z",
-          "agrees": true,
-          "rule": "bc48991a523cbc87246010afdb22e000c3a47cfe1bf5fde75797d650f2629d78",
-          "confidence": 0.75
         }
       },
       "why": "Area persists and damages creatures starting turn or entering first time; once-until-next-turn limit; data lacks it.",
