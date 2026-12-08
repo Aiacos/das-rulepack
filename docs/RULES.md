@@ -268,8 +268,6 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Held rule | Kind | Page | Status |
 |---|---|---|---|
 | Spellfire Adept | Feat | p.41 | Held: reviewer could not express it |
-| Eventide's Splendor (Moon 14) | Feature | p.17 | Held: review disagrees |
-| Moon's Inspiration (Moon 3) | Feature | p.17 | Held: review disagrees |
 | Frozen Haunt (Winter Walker 15) | Feature | p.22 | Held: review disagrees |
 | Strike Fear (Scion of the Three 9) | Feature | p.23 | Held: review disagrees |
 | Cacophonic Shield | Spell | p.143 | Held: review disagrees |
@@ -756,7 +754,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-373 rules: 310 played, 63 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 61 of them partial (part of the entry left to the table). 277 of them engineered (Ruling R43): proven by a recorded play, not by a review. 212 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 84, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 74, reviewer unsure 5, reviewer could not express it 21, engineered (Ruling R43): no recorded play yet 1, the source gives no page: a person supplies it 3).
+373 rules: 310 played, 63 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 61 of them partial (part of the entry left to the table). 277 of them engineered (Ruling R43): proven by a recorded play, not by a review. 210 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 84, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 72, reviewer unsure 5, reviewer could not express it 21, engineered (Ruling R43): no recorded play yet 1, the source gives no page: a person supplies it 3).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

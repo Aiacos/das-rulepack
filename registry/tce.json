@@ -118,7 +118,7 @@
             "icBbWBokn8midQfZ"
           ],
           "data": {
-            "sha256": "c9684f1e2324e89d64cf53b04663f1f439e8d2d9876e014c79a4defd6925dfa2"
+            "sha256": "68f443b2eff1971c815438157a388382a9706df4de7bf26e6384730dbbcf3d54"
           }
         },
         {
@@ -241,7 +241,7 @@
             "yveCq8td6fyTaz2q"
           ],
           "data": {
-            "sha256": "c65916ca0c40ec4119f472e00b3c1eb6c65b6dd87b7e02f32ae4cc0345ed64bc"
+            "sha256": "cdc0385a712a1cac757b9bf9bfde48745abaf48fb466d58cc7bc689df4048041"
           }
         },
         {
@@ -615,7 +615,7 @@
             "0EdF0T2Gb5oYA5qn"
           ],
           "data": {
-            "sha256": "bb00e67ca72add443dd9bef79fc1769a4499152a7716a8c991513654ebded378"
+            "sha256": "f8429acccd0349e9ce5472b4723d0dbe4d8361b6459e3bdca1457609913eefaf"
           }
         },
         {
@@ -708,7 +708,7 @@
             "a61zLBFmFr4h8D6O"
           ],
           "data": {
-            "sha256": "6c5febad74392c26a98f22d94f11d8a6dd541cd951bcf4bd9a6266165804231a"
+            "sha256": "f4b8c1ed11b6a362b21630d489c60df5a3883a6bd098a192a2af772976573205"
           }
         },
         {
@@ -912,7 +912,7 @@
             "yEBBnLjogtXdmFkB"
           ],
           "data": {
-            "sha256": "7b745894ab373132ba13dbd47ecb1b2523420c16f0c3fc44b8e36e2ffa3396da"
+            "sha256": "e9f69e8d7f5bebefbf2f061c4fb403a6a4040e155ea43333ad5d466c9512577b"
           }
         },
         {
@@ -1000,6 +1000,51 @@
           ]
         },
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "spellcasting",
+              "docId": "28yiRwGJdOLpTCUw"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "5btoBMF0af0AT1BO"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "OWj5hktblyt8TGu2"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "XHvciPRdRIUi8SqL"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "argGipQgnW7hnNbq"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "c7lWRShoyHW1HGhM"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "dVnwO6xAQvIGel7q"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "pyK5xck1qCTrFFht"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "uah2GvuuTQZc9HB6"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -1044,7 +1089,7 @@
             "qMa9ELeOl71fH8kx"
           ],
           "data": {
-            "sha256": "8f23c2fde3a3c574690d8400afd2e75d90e2f503de40346fc42fa027c7ca420d"
+            "sha256": "77f92cdae7d674acd8c94fb613815ff12ceae2599b275f35356c66554eacb66b"
           }
         },
         {
@@ -1095,7 +1140,7 @@
             "4XJF6oY2QCVHXAL6"
           ],
           "data": {
-            "sha256": "c5554641710b031f5f6b6cd580a3ac94c3440fd454e2ad62f487c3c137905cd0"
+            "sha256": "7c75fdbf4487e5ec29f1e85bc921d08e981bbf414f455034a3e98a139bcd5a83"
           },
           "differences": [
             "edition-unknown"
@@ -1195,7 +1240,7 @@
             "VMhNfbdpxVqEdcZq"
           ],
           "data": {
-            "sha256": "ae62b8272d249fd2afcb5b958c540d384176ddcdecaf8222ed2512c8e37f2734"
+            "sha256": "ccf83b8efe27e0d0a26ca10586811345b387db15a42c05c6420a830a42c58121"
           }
         },
         {
@@ -1313,7 +1358,7 @@
             "UPMDhi7w7KH9y81V"
           ],
           "data": {
-            "sha256": "20379b7e2b0e4fe327cd9f1fcb48ade0b28725e5c80bdaa663a6f62690b1c1e5"
+            "sha256": "91c65045b6e52f43de610508c73826cde09dc265d37e19c27e6d10048f887b9e"
           }
         },
         {
@@ -1377,7 +1422,7 @@
       "edition": "2014",
       "owner": "Artificer",
       "level": 2,
-      "identifier": "",
+      "identifier": "infuse-item",
       "page": 9,
       "srd": false,
       "text": {
@@ -1398,7 +1443,7 @@
             "Js08VoOT5gwYeeQz"
           ],
           "data": {
-            "sha256": "d33b5ec4e605f4d310bf555f03161460fcc3f592a4fde410d1eb794b9e38b792"
+            "sha256": "8e8756ef9ebb5228ab267795a37e7348e9801f3bf544c4b883a8c8f6bd368a48"
           }
         },
         {
@@ -1417,6 +1462,9 @@
         }
       },
       "why": "Out-of-combat item infusion at long rest; uses and activity exist, nothing resolved in combat.",
+      "sources": {
+        "tcoeartInfuseIte": "infuse-item"
+      },
       "state": "triaged"
     },
     {
@@ -1481,7 +1529,7 @@
             "sIuoONOuOKbpDuIe"
           ],
           "data": {
-            "sha256": "7663599acc42f5759b4153b4580c91e9ad0331750533c4d54039f04af0f5d498"
+            "sha256": "00c54230d1fd261d431d382c285bbe3e29937b9d6bf701a02e7a63193fc8f552"
           },
           "differences": [
             "edition-unknown"
@@ -2079,7 +2127,7 @@
             "wWRy5mLE7VhbJhc6"
           ],
           "data": {
-            "sha256": "b66e0f15de0ea1c43f830fa07b11b2b519813744776ff604be6a0aed1509d04e"
+            "sha256": "84fed5fb40d9823113bb954d54bda5ab9bef40de3454404ab1f2a75f211f42b6"
           }
         },
         {
@@ -2522,7 +2570,7 @@
             "xCTN7OUgrP3WM3Ui"
           ],
           "data": {
-            "sha256": "2c816c211131f35b179385bbb90faf1717266916896ea3da4e2b9c441c8c523e"
+            "sha256": "c9bb82a432f4f2853b113159a8d580280af09111c0cd3fb5335c75705b390d56"
           },
           "differences": [
             "edition-unknown"
@@ -2915,6 +2963,43 @@
           ]
         },
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "extra-attack",
+              "docId": "AEKb1FQbVwwzE81Z"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "DATXrEOUfzuXFG4x"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "ZieFZD4Duk5RPpJW"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "jsLlBUStRUUUrIMT"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "lzDYWFgJNxJVyLo0"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "qqoumKm8cbogJPLG"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "uA7flAumpJT1CvSa"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -2973,7 +3058,7 @@
             "DaKKC2vU9Bkx3xsM"
           ],
           "data": {
-            "sha256": "56a5c6d80b215c3aa2213e5a145cac788b322e93921127b390bd414fd54eb420"
+            "sha256": "d5c8dd95c07abf40985fe276b9d4a19dbae1e38b1e4300db5437e03fce2fd514"
           },
           "differences": [
             "edition-unknown"
@@ -3163,7 +3248,7 @@
       "edition": "2014",
       "owner": "Artificer/Artillerist",
       "level": 3,
-      "identifier": "",
+      "identifier": "eldritch-cannon",
       "page": 17,
       "srd": false,
       "text": {
@@ -3226,6 +3311,9 @@
       },
       "why": "Summon has duration and uses, but lacks the one-cannon limit, ending at 0 HP, and bonus-action command economy. Entry: summon with limits.",
       "hint": "beyond-engine",
+      "sources": {
+        "tcoeartEldritchC": "eldritch-cannon"
+      },
       "state": "triaged"
     },
     {
@@ -3306,7 +3394,7 @@
             "AJNmSwUa8PiFK5Vz"
           ],
           "data": {
-            "sha256": "3996c8116bef21cf68164b62f487c190188e97d34660406dea3a68fc27e03389"
+            "sha256": "05d950aecd1e7f481f63ccf3bbfdd33596b6ac156068ad3086d3c30826e64bff"
           },
           "differences": [
             "edition-unknown"
@@ -3481,7 +3569,7 @@
             "39mhHiky19tlOWc9"
           ],
           "data": {
-            "sha256": "9ad5dbc1af6b1bd42b5b90aee4de4dd83f695a8d2f9f1c9a91e92ea382e7439e"
+            "sha256": "1cec40a53ff3c2be1a462ff8707ae7fe6eb0c78e997598c57f524f1336547bd0"
           },
           "differences": [
             "edition-unknown"
@@ -3753,6 +3841,43 @@
           },
           "differences": [
             "edition-unknown"
+          ]
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "extra-attack",
+              "docId": "AEKb1FQbVwwzE81Z"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "DATXrEOUfzuXFG4x"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "ZieFZD4Duk5RPpJW"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "jsLlBUStRUUUrIMT"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "lzDYWFgJNxJVyLo0"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "qqoumKm8cbogJPLG"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "uA7flAumpJT1CvSa"
+            }
+          ],
+          "differences": [
+            "owner"
           ]
         },
         {
@@ -4146,7 +4271,7 @@
             "2H2oZFQ1fjbnuQ4U"
           ],
           "data": {
-            "sha256": "5c121ed75a1c13b9efb866c0de3e1e2feda3de1ba987d8d2909237b2de7ceefe"
+            "sha256": "fcd88ab0859aa197caf805a4a5144eccf3bc7a8239b93b4ee67dc1beef0dcf0a"
           },
           "differences": [
             "edition-unknown"
@@ -4316,7 +4441,7 @@
             "YQFHCSrTE8Ljoj7n"
           ],
           "data": {
-            "sha256": "05efaf30f8eb74ae7a9d6377780056605e56ade67569d52581f024b354eb890d"
+            "sha256": "7e3f2f95fff6fb8293ff27134e4ec8d465080bf7b883b38eaf67a847dff8c048"
           }
         },
         {
@@ -4653,7 +4778,7 @@
             "jiwbL2H8GBqFazHv"
           ],
           "data": {
-            "sha256": "fa81219ac694019bc37e61fb7a5f03f84f16ccb927201e6bdbff56730e7cbede"
+            "sha256": "8add3bf40d6f33b84d045a98c81e97de6280eef90ce912c41810134b810d05d7"
           },
           "differences": [
             "edition-unknown"
@@ -4961,7 +5086,7 @@
       "edition": "2014",
       "owner": "Bard/Creation",
       "level": 3,
-      "identifier": "",
+      "identifier": "performance-of-creation",
       "page": 27,
       "srd": false,
       "text": {
@@ -5000,6 +5125,9 @@
         }
       },
       "why": "Creates a nonmagical item out of combat; uses and slot option already in the data.",
+      "sources": {
+        "tcoecrePerforman": "performance-of-creation"
+      },
       "state": "triaged"
     },
     {
@@ -5010,7 +5138,7 @@
       "edition": "2014",
       "owner": "Bard/Creation",
       "level": 6,
-      "identifier": "",
+      "identifier": "animating-performance",
       "page": 27,
       "srd": false,
       "text": {
@@ -5073,6 +5201,9 @@
       },
       "why": "Summon has duration and uses, but lacks the one-at-a-time rule and command economy tied to Bardic Inspiration. Entry: summon with limits.",
       "hint": "beyond-engine",
+      "sources": {
+        "tcoecreAnimating": "animating-performance"
+      },
       "state": "triaged"
     },
     {
@@ -5200,7 +5331,7 @@
             "o6Ysa3KmoPAUqtl9"
           ],
           "data": {
-            "sha256": "c926ec0a225c4a66dc143f3daac7fdf8df3ecdfd1871b6f15b9a4ece979d13ef"
+            "sha256": "1d525fdfe10056556495d44afbdb86addc3fc41b6dd51ea9a9cfa1b7ac077ffa"
           },
           "differences": [
             "edition-unknown"
@@ -5372,7 +5503,7 @@
       "edition": "2014",
       "owner": "Bard/Eloquence",
       "level": 6,
-      "identifier": "",
+      "identifier": "universal-speech",
       "page": 29,
       "srd": false,
       "text": {
@@ -5394,7 +5525,7 @@
             "tEzmJFUUdP76wX6z"
           ],
           "data": {
-            "sha256": "4e28b6955320bed6413a55fbbafbe9c7d4f9fdf674e0bbb7dcf0b15c0a91c99f"
+            "sha256": "e0ba1492cce59ac6ffa2a8279b17dc01137f4061eb52acc143e53dc8ece58122"
           }
         },
         {
@@ -5413,6 +5544,9 @@
         }
       },
       "why": "Out-of-combat comprehension of speech; uses and activity already exist, nothing combat-relevant.",
+      "sources": {
+        "tcoeeloUniversal": "universal-speech"
+      },
       "state": "triaged"
     },
     {
@@ -6198,6 +6332,47 @@
           "differences": []
         },
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "3KycaBF8tUZYjYYx"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "7hxYDu2C2zVEXRmk"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "MMyaG90MVwSi6OfS"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "S8SnScrxJCTylD1W"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "WFtSKWltQAqXjP8q"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "oZmlXsnVahLP5Qgp"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "zT9PxgTyZt2QCiI7"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "zazETCOiSLCdCeQV"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -6343,7 +6518,7 @@
             "ZHXQFuT9Tb2k8xdf"
           ],
           "data": {
-            "sha256": "9c2f459e2466c00890bad38097a52cfcf409a3a22b16593fa364a99e4ea45f71"
+            "sha256": "62417c5022c57587d92a49527eba18296f397fc56524e5e4cb4fb97b36e69ca3"
           }
         },
         {
@@ -6408,7 +6583,7 @@
             "uOSclAWyt5ObgNJc"
           ],
           "data": {
-            "sha256": "df022afc0bd1755360213b1792073d1386bcc828052ee47ad750bfb7ab2cdb49"
+            "sha256": "b41c81a31d36303839330fcbb1036decb4e32aa206825abb432bd08aadc90e2f"
           }
         },
         {
@@ -6455,7 +6630,7 @@
           "rule": "7c333d142ffd39944e4e271887740ed35d99485c1279c4cc7346587c7795b0a9"
         },
         "gates": {
-          "at": "2026-12-07T08:12:30.545Z",
+          "at": "2026-12-08T01:24:05.315Z",
           "core": "0.301.0",
           "rule": "7c333d142ffd39944e4e271887740ed35d99485c1279c4cc7346587c7795b0a9",
           "emits": "cb27888bef93e1e56597c8d8e01fcb0187e0e2b3fe44807787fbcddf124e2e7b",
@@ -6468,7 +6643,7 @@
             "unique"
           ],
           "items": {
-            "official": "df022afc0bd1755360213b1792073d1386bcc828052ee47ad750bfb7ab2cdb49"
+            "official": "b41c81a31d36303839330fcbb1036decb4e32aa206825abb432bd08aadc90e2f"
           }
         }
       },
@@ -6550,7 +6725,7 @@
             "uOSclAWyt5ObgNJc"
           ],
           "data": {
-            "sha256": "df022afc0bd1755360213b1792073d1386bcc828052ee47ad750bfb7ab2cdb49"
+            "sha256": "b41c81a31d36303839330fcbb1036decb4e32aa206825abb432bd08aadc90e2f"
           }
         },
         {
@@ -6767,6 +6942,39 @@
           "differences": []
         },
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "divine-strike",
+              "docId": "AZK7yzNLGMeNDOeJ"
+            },
+            {
+              "identifier": "divine-strike",
+              "docId": "TW0EZ0U7Aihg3AfG"
+            },
+            {
+              "identifier": "divine-strike",
+              "docId": "Vo4asclpPiwyWjJn"
+            },
+            {
+              "identifier": "divine-strike",
+              "docId": "WKEfc1kG3jHpRBnA"
+            },
+            {
+              "identifier": "divine-strike",
+              "docId": "YN6pLDAvsQgDOyJe"
+            },
+            {
+              "identifier": "divine-strike",
+              "docId": "ulwyNts6f0sJ7WE9"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -6813,7 +7021,7 @@
             "xZy08QEiAwwP0q6s"
           ],
           "data": {
-            "sha256": "6e58e5e6826a92f1bde22465a6e059759508bd6bc7ca200e82e6ffd4b39d7e9c"
+            "sha256": "8fbd42f0f1c0d72525b66f9fb77ae6a097cb2134d8d4d7bf925a275bf1161be8"
           },
           "differences": [
             "edition-unknown"
@@ -7371,6 +7579,27 @@
           }
         },
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "potent-spellcasting",
+              "docId": "ZtiQKpJBEdEtQwS8"
+            },
+            {
+              "identifier": "potent-spellcasting",
+              "docId": "arydQZjiYr0wwymy"
+            },
+            {
+              "identifier": "potent-spellcasting",
+              "docId": "qOkGoBqQrDIYWInk"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -7684,6 +7913,47 @@
           "differences": []
         },
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "3KycaBF8tUZYjYYx"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "7hxYDu2C2zVEXRmk"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "MMyaG90MVwSi6OfS"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "S8SnScrxJCTylD1W"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "WFtSKWltQAqXjP8q"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "oZmlXsnVahLP5Qgp"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "zT9PxgTyZt2QCiI7"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "zazETCOiSLCdCeQV"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -7709,7 +7979,7 @@
       "edition": "2014",
       "owner": "Cleric/Twilight",
       "level": 1,
-      "identifier": "",
+      "identifier": "eyes-of-night",
       "page": 34,
       "srd": false,
       "text": {
@@ -7731,7 +8001,7 @@
             "jgWE7IX7zoPDqj98"
           ],
           "data": {
-            "sha256": "9a8678d8606e81e7717cc487d870a18c7f87bedadeaca3040b5fe4150acee901"
+            "sha256": "23bffb9f9712e37d6a237b722f45b2593d5216a7713d0bf7749775598e9c886c"
           }
         },
         {
@@ -7750,6 +8020,9 @@
         }
       },
       "why": "Darkvision effect plus shareable activity with uses and recovery already in data; ranges per text.",
+      "sources": {
+        "tcoetwiEyesOfNig": "eyes-of-night"
+      },
       "state": "triaged"
     },
     {
@@ -7816,7 +8089,7 @@
             "BMCUJCKpZpHFm2oO"
           ],
           "data": {
-            "sha256": "e807219a87ead96992bdea477a242abd59cffc0b8c35e99d460e2f4653089136"
+            "sha256": "e1de213d74a194aae4ff195ecc47b90e7a47ae1eed00841838324860a904d808"
           }
         },
         {
@@ -7866,7 +8139,7 @@
             "t6peZ7bXbKPYnrP8"
           ],
           "data": {
-            "sha256": "1bd5d0ca70647bd916aedd41473140c643640970150b2b5832d3fbe1eccd2e38"
+            "sha256": "9fbab61ae44f2b6efd8b6c423ecfdddf006414e2d78e8da20cb035e80f284cd2"
           }
         },
         {
@@ -8221,6 +8494,39 @@
             }
           ],
           "differences": []
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "divine-strike",
+              "docId": "AZK7yzNLGMeNDOeJ"
+            },
+            {
+              "identifier": "divine-strike",
+              "docId": "TW0EZ0U7Aihg3AfG"
+            },
+            {
+              "identifier": "divine-strike",
+              "docId": "Vo4asclpPiwyWjJn"
+            },
+            {
+              "identifier": "divine-strike",
+              "docId": "WKEfc1kG3jHpRBnA"
+            },
+            {
+              "identifier": "divine-strike",
+              "docId": "YN6pLDAvsQgDOyJe"
+            },
+            {
+              "identifier": "divine-strike",
+              "docId": "ulwyNts6f0sJ7WE9"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
         },
         {
           "origin": "plutonium",
@@ -8699,6 +9005,19 @@
           "differences": []
         },
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "circle-spells",
+              "docId": "0HSjgXx8MWLcaP1W"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -8823,7 +9142,7 @@
             "y1J6C3h8wmZ7YG67"
           ],
           "data": {
-            "sha256": "7af7f311011f01688700047a54d9617c05dd607d6c8ac4ed708c358273e2c25b"
+            "sha256": "b52cbe5835b6c65b64fcdfb32b6a00bf696f75067f48de0030c6ecf83dbdd293"
           }
         },
         {
@@ -9236,7 +9555,7 @@
             "UgnBfC6Iibi7Nvdj"
           ],
           "data": {
-            "sha256": "7deb10f020eed911fd4f79042b27a367df8b1d0e3c7a7ef1611e40714b799ee3"
+            "sha256": "cadff0be1d7165cbf49f713aab267ce6247d3bc8867e1391de35036db437ab97"
           }
         },
         {
@@ -9363,7 +9682,7 @@
             "bDmSOOlyTsRJK4NV"
           ],
           "data": {
-            "sha256": "59d7a7b7dafb8b635fa587d33622e409e698776a6153d47f1ff8f2c22aa9b3bf"
+            "sha256": "810623596db6cecc61ed25ce994cced9a507025ecd53fb1d3c9500cb169c8104"
           }
         },
         {
@@ -9537,7 +9856,7 @@
             "7xd72Gly5erFqATj"
           ],
           "data": {
-            "sha256": "8ff92f27a741c5103c93d4a14a9a9e85f00ff1ca7bf1d7a613f0ef868e31efbd"
+            "sha256": "c35444cb906e8a7cc1452e9d90c479806b0a781d63a7031c1ccdd787c590e1a7"
           },
           "differences": [
             "edition-unknown"
@@ -9584,7 +9903,7 @@
       "edition": "2014",
       "owner": "Druid/Wildfire",
       "level": 14,
-      "identifier": "",
+      "identifier": "blazing-revival",
       "page": 39,
       "srd": false,
       "text": {
@@ -9636,6 +9955,9 @@
       },
       "why": "Triggered on dropping to 0 hit points when the spirit is near; data heal activity lacks trigger and spirit cost.",
       "hint": "beyond-engine",
+      "sources": {
+        "tcoewilBlazingRe": "blazing-revival"
+      },
       "state": "triaged"
     },
     {
@@ -9704,6 +10026,19 @@
             }
           ],
           "differences": []
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "circle-spells",
+              "docId": "0HSjgXx8MWLcaP1W"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
         },
         {
           "origin": "plutonium",
@@ -10045,6 +10380,47 @@
           ]
         },
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "3KycaBF8tUZYjYYx"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "7hxYDu2C2zVEXRmk"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "MMyaG90MVwSi6OfS"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "S8SnScrxJCTylD1W"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "WFtSKWltQAqXjP8q"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "oZmlXsnVahLP5Qgp"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "zT9PxgTyZt2QCiI7"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "zazETCOiSLCdCeQV"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -10294,6 +10670,19 @@
           ]
         },
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "reliable-talent",
+              "docId": "f1GoBGYzJQ6XQpqP"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -10335,6 +10724,23 @@
             {
               "identifier": "expertise",
               "docId": "tcoeExpertExpert"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "expertise",
+              "docId": "hY5rwQLrmNqQoNWK"
+            },
+            {
+              "identifier": "expertise",
+              "docId": "qtqCqdO8EmOBoAre"
             }
           ],
           "differences": [
@@ -10508,6 +10914,19 @@
           ]
         },
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "cunning-action",
+              "docId": "7DWNCRc59bVeoPng"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -10576,6 +10995,23 @@
             {
               "identifier": "expertise",
               "docId": "tcoeExpertExpert"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "expertise",
+              "docId": "hY5rwQLrmNqQoNWK"
+            },
+            {
+              "identifier": "expertise",
+              "docId": "qtqCqdO8EmOBoAre"
             }
           ],
           "differences": [
@@ -10707,6 +11143,23 @@
             {
               "identifier": "evasion",
               "docId": "tcoeExpertEvasio"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "evasion",
+              "docId": "jRX4navqkEwFnzUj"
+            },
+            {
+              "identifier": "evasion",
+              "docId": "or40F8SQjbt2935D"
             }
           ],
           "differences": [
@@ -11046,7 +11499,7 @@
       "edition": "2014",
       "owner": "Fighter/Psi Warrior",
       "level": 15,
-      "identifier": "",
+      "identifier": "bulwark-of-force",
       "page": 42,
       "srd": false,
       "text": {
@@ -11068,7 +11521,7 @@
             "q9Ob23VjocEZVzpo"
           ],
           "data": {
-            "sha256": "9674af63f081199d043db3e683dffdc065350df5a9b57063fe1b27d281a324f1"
+            "sha256": "e11238b28e6fc1c9e7b07b41597cd081c3d0af6661c6d0af509d7f009d3a60bd"
           }
         },
         {
@@ -11101,6 +11554,9 @@
       },
       "why": "Cover for chosen creatures ends on incapacitation or after a minute; bonus action reuse by die; data only sets half cover.",
       "hint": "beyond-engine",
+      "sources": {
+        "tcoepsiBulwarkOf": "bulwark-of-force"
+      },
       "state": "triaged"
     },
     {
@@ -11111,7 +11567,7 @@
       "edition": "2014",
       "owner": "Fighter/Psi Warrior",
       "level": 18,
-      "identifier": "",
+      "identifier": "telekinetic-master",
       "page": 42,
       "srd": false,
       "text": {
@@ -11164,6 +11620,9 @@
       },
       "why": "Cast activity exists but data lacks the bonus-action weapon attack each turn while concentrating and the Int casting ability.",
       "hint": "beyond-engine",
+      "sources": {
+        "tcoepsiMasterTel": "telekinetic-master"
+      },
       "state": "triaged"
     },
     {
@@ -11282,7 +11741,7 @@
       "edition": "2014",
       "owner": "Fighter/Psi Warrior",
       "level": 3,
-      "identifier": "",
+      "identifier": "psionic-power",
       "page": 42,
       "srd": false,
       "text": {
@@ -11321,6 +11780,9 @@
         }
       },
       "why": "Uses (twice proficiency, long rest) and the consume and restore activities match the resource; die size scaling is level based.",
+      "sources": {
+        "tcoepsiPsionicPo": "psionic-power"
+      },
       "state": "triaged"
     },
     {
@@ -11573,7 +12035,7 @@
             "6YFfs4FvaQUbYZ7F"
           ],
           "data": {
-            "sha256": "81dd999297bf0d91c8a78d6ab8a3d080e230f886a299a4b250e0d62c406ce37d"
+            "sha256": "5d8c8aa2ba1e9364489a1f6e2ffba9cb9abb3356fd92623105fec3d2a3e1f8e8"
           }
         },
         {
@@ -11907,6 +12369,47 @@
           ]
         },
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "3KycaBF8tUZYjYYx"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "7hxYDu2C2zVEXRmk"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "MMyaG90MVwSi6OfS"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "S8SnScrxJCTylD1W"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "WFtSKWltQAqXjP8q"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "oZmlXsnVahLP5Qgp"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "zT9PxgTyZt2QCiI7"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "zazETCOiSLCdCeQV"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -11951,10 +12454,11 @@
             "6WAZ3tQmTRZTVWe8"
           ],
           "effects": [
-            "y8qsRV9N1oa9jYBf"
+            "y8qsRV9N1oa9jYBf",
+            "zuxp2lkT1ToXuCGr"
           ],
           "data": {
-            "sha256": "33b673c9f932d3cd1f31cc70caf6d06d0d9bd830be5d43a2c40149dbc10b208d"
+            "sha256": "654af804e585f897fb9ca79be5b4c1bcd3b43778a0a113b3e17501d9a154edd3"
           },
           "differences": [
             "edition-unknown"
@@ -12019,7 +12523,7 @@
           "activities": [],
           "effects": [],
           "data": {
-            "sha256": "f56628a6a536403efc8ec212b53c6040fec28bdfc86af90f9e73e29d1ad6108b"
+            "sha256": "323a661966be30ca6f182e5b2237a392294fc393da1cd8859d11f63330756b31"
           },
           "differences": [
             "edition-unknown"
@@ -12498,7 +13002,7 @@
             "frxGbMFtJYaW2E5s"
           ],
           "data": {
-            "sha256": "c93c44b6475e2b502169c504a06fa1691f72e446fecd133123972bd8710053be"
+            "sha256": "d5323623dc9bc8e427f1fae04a33bb218e71a345301d7544e9c261cc4c6b2e8c"
           }
         },
         {
@@ -12564,7 +13068,7 @@
             "5lYSPt9XvWmuC9ub"
           ],
           "data": {
-            "sha256": "38e5304d1f0ebfc371f25ae3fa7242816e4179c433e514949d94ab93742e170e"
+            "sha256": "c03fee5d833339824fe5ffdc0cb7736f52b541a0992811c0c003b70745561d3f"
           }
         },
         {
@@ -12628,7 +13132,7 @@
             "6rd5ePv6ACvUG4vT"
           ],
           "data": {
-            "sha256": "6db5cc852d90ed4f4a2ee27da931979e919ad97ff7dfbc07cf730488df965367"
+            "sha256": "01cafd059c245c0d737fb29efe55021cf408bc67df0ba2d474e61c8719963c01"
           }
         },
         {
@@ -12763,7 +13267,7 @@
             "R6JJ8IScwXNbppLJ"
           ],
           "data": {
-            "sha256": "c536f44915df39e5b06e90a7be1aa7edd8ad3c40faac266ae83cc9bbc4e765b4"
+            "sha256": "c085fbd72af5d461889a09196472c9b4a7816379f33856715e10d901af79f367"
           }
         },
         {
@@ -12867,7 +13371,7 @@
       "edition": "2014",
       "owner": "Monk/Mercy",
       "level": 17,
-      "identifier": "",
+      "identifier": "hand-of-ultimate-mercy",
       "page": 49,
       "srd": false,
       "text": {
@@ -12919,6 +13423,9 @@
       },
       "why": "Data has a 4d10 heal but not the Wis bonus, the corpse restriction, 24 hour limit or condition removal.",
       "hint": "beyond-engine",
+      "sources": {
+        "tcoemerUltimateM": "hand-of-ultimate-mercy"
+      },
       "state": "triaged"
     },
     {
@@ -13159,7 +13666,7 @@
             "kxAAgx3bNpb9ecqg"
           ],
           "data": {
-            "sha256": "d32a7b00dd10d839fd68d11aa67eed6bdcc0e10e7e3c262d13bb74ea70b3cec7"
+            "sha256": "218cd427914417316ac73bb2a19cf04771c391e633fe34d8df99d9ea880e9345"
           }
         },
         {
@@ -13353,7 +13860,7 @@
       "edition": "2014",
       "owner": "Paladin/Glory",
       "level": 20,
-      "identifier": "",
+      "identifier": "living-legend",
       "page": 53,
       "srd": false,
       "text": {
@@ -13375,7 +13882,7 @@
             "U3fCZBYRT5ED425i"
           ],
           "data": {
-            "sha256": "138043991c9aebf1e4d1b3ef47e0c15d8d16fab819b10caedb1c436bd20eee24"
+            "sha256": "542d44621216a198ed39e3bdc091a0827df043901d466fb68cf4ff2700ffce40"
           }
         },
         {
@@ -13409,6 +13916,9 @@
       },
       "why": "Bonus action buff: advantage on Cha checks, once-per-turn miss to hit, reaction save reroll; data effect is empty.",
       "hint": "beyond-engine",
+      "sources": {
+        "tcoegloLivingLeg": "living-legend"
+      },
       "state": "triaged"
     },
     {
@@ -13419,7 +13929,7 @@
       "edition": "2014",
       "owner": "Paladin/Glory",
       "level": 3,
-      "identifier": "",
+      "identifier": "channel-divinity",
       "page": 53,
       "srd": false,
       "text": {
@@ -13440,6 +13950,39 @@
           }
         },
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "channel-divinity-paladin",
+              "docId": "XpoVPwhOpntqZBSz"
+            },
+            {
+              "identifier": "channel-divinity-cleric",
+              "docId": "bEVB8h6NPjjq6Isp"
+            },
+            {
+              "identifier": "channel-divinity-paladin",
+              "docId": "dssGLpehQ5mvFZfQ"
+            },
+            {
+              "identifier": "channel-divinity-paladin",
+              "docId": "krfJJsaPyltMypsk"
+            },
+            {
+              "identifier": "channel-divinity-paladin",
+              "docId": "nOhFQ60BKaWR9I9T"
+            },
+            {
+              "identifier": "channel-divinity-paladin",
+              "docId": "niB2HEr8OawvXkIe"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -13455,6 +13998,9 @@
         }
       },
       "why": "Header that points to the options; the uses are carried by data.",
+      "sources": {
+        "tcoegloChannelDi": "channel-divinity"
+      },
       "state": "triaged"
     },
     {
@@ -13559,6 +14105,35 @@
             }
           ],
           "differences": []
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "oath-spells",
+              "docId": "BrFbyn5u1eyxvq7w"
+            },
+            {
+              "identifier": "oath-spells",
+              "docId": "CFrEwLykBpEvw6wP"
+            },
+            {
+              "identifier": "oath-spells",
+              "docId": "G25UK5eTMteS7AZf"
+            },
+            {
+              "identifier": "oath-spells",
+              "docId": "QfHKBu5GqPhRWtjJ"
+            },
+            {
+              "identifier": "oath-spells",
+              "docId": "plY7Y9CvtAzxMcpB"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
         },
         {
           "origin": "plutonium",
@@ -13668,7 +14243,7 @@
             "scTm8oO5vrXYyLX5"
           ],
           "data": {
-            "sha256": "8c11cfebb9760d0ddc3ba27bb1a42b5b844ecda6a02e383b8c5564b3ccf4ecaa"
+            "sha256": "73e548166d524d75943c99225493e7121b6ffd0773b8b6b55003789bf6db3293"
           },
           "differences": [
             "edition-unknown"
@@ -13788,7 +14363,7 @@
       "edition": "2014",
       "owner": "Paladin/Watchers",
       "level": 20,
-      "identifier": "",
+      "identifier": "mortal-bulwark",
       "page": 54,
       "srd": false,
       "text": {
@@ -13810,7 +14385,7 @@
             "ukirw2Eet7ITAC8m"
           ],
           "data": {
-            "sha256": "2b8ce5fc8f4073d50bc992c20bee0a9d93f7cf1d4961e1b18f4fd71a98504f67"
+            "sha256": "66bd85ac1d0edd537cf4347a4677fa3f24501fdd096498e5e29905ff4a056fc7"
           }
         },
         {
@@ -13906,6 +14481,9 @@
       },
       "why": "Truesight data present; lacks advantage against listed creature types, banishing save on hit and the 24 hour immunity.",
       "hint": "beyond-engine",
+      "sources": {
+        "tcoewatMortalBul": "mortal-bulwark"
+      },
       "state": "triaged"
     },
     {
@@ -13951,7 +14529,7 @@
       "edition": "2014",
       "owner": "Paladin/Watchers",
       "level": 3,
-      "identifier": "",
+      "identifier": "channel-divinity",
       "page": 54,
       "srd": false,
       "text": {
@@ -13972,6 +14550,39 @@
           }
         },
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "channel-divinity-paladin",
+              "docId": "XpoVPwhOpntqZBSz"
+            },
+            {
+              "identifier": "channel-divinity-cleric",
+              "docId": "bEVB8h6NPjjq6Isp"
+            },
+            {
+              "identifier": "channel-divinity-paladin",
+              "docId": "dssGLpehQ5mvFZfQ"
+            },
+            {
+              "identifier": "channel-divinity-paladin",
+              "docId": "krfJJsaPyltMypsk"
+            },
+            {
+              "identifier": "channel-divinity-paladin",
+              "docId": "nOhFQ60BKaWR9I9T"
+            },
+            {
+              "identifier": "channel-divinity-paladin",
+              "docId": "niB2HEr8OawvXkIe"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -13987,6 +14598,9 @@
         }
       },
       "why": "Header that points to the options; the uses are carried by data.",
+      "sources": {
+        "tcoegloChannelDi": "channel-divinity"
+      },
       "state": "triaged"
     },
     {
@@ -14055,6 +14669,35 @@
             }
           ],
           "differences": []
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "oath-spells",
+              "docId": "BrFbyn5u1eyxvq7w"
+            },
+            {
+              "identifier": "oath-spells",
+              "docId": "CFrEwLykBpEvw6wP"
+            },
+            {
+              "identifier": "oath-spells",
+              "docId": "G25UK5eTMteS7AZf"
+            },
+            {
+              "identifier": "oath-spells",
+              "docId": "QfHKBu5GqPhRWtjJ"
+            },
+            {
+              "identifier": "oath-spells",
+              "docId": "plY7Y9CvtAzxMcpB"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
         },
         {
           "origin": "plutonium",
@@ -14173,7 +14816,7 @@
             "dxvZIzmOG5wZLOZH"
           ],
           "data": {
-            "sha256": "9e82d3168c88e5fbba77f2e3390783649054b929bf2c831285a3dc9357a71909"
+            "sha256": "9fc27d0d02d4153a9d3fc0dcd0ecbf0673a34f168213a11568861b902e40f423"
           }
         },
         {
@@ -14286,7 +14929,7 @@
             "bJA8uVRwWHpeGVMo"
           ],
           "data": {
-            "sha256": "681903f79e9743435b38c87b73c661a947b5f08c555f1d1351968d786575cafc"
+            "sha256": "6440688c445ec0515b1b103c8a1168098dcffcb57e4b21ec5ab518f03a4f2a47"
           },
           "differences": [
             "edition-unknown"
@@ -14389,7 +15032,7 @@
             "Vj8Gay17nvrQmE7I"
           ],
           "data": {
-            "sha256": "00fb55a6f4f5d4eb7dd53de048b4f5adfd86e118ee16b3c6de368da07b5b4bd2"
+            "sha256": "55b236cd401cbd66ce05de15940b8886a78e26478e2cc9243d01cfe8c6be244c"
           }
         },
         {
@@ -14803,7 +15446,7 @@
             "PfXO45qajMO1iOIu"
           ],
           "data": {
-            "sha256": "fc4905228e9043bc353a19fe68e6e90b8e011cc6a1161e0069800f322e3443b9"
+            "sha256": "999f5c75db17b182e43dcc45b06fbb7fec06ffa16579f2425269bb078ed3ec41"
           }
         },
         {
@@ -14977,7 +15620,7 @@
             "93YWLbyutVautORS"
           ],
           "data": {
-            "sha256": "0a491a054c5598f8214ebd67129ba01bc12db2530b4d220921ba4bb479400aa5"
+            "sha256": "b419289c94c727f11df83af5ed9718c6a4006029e7b865075ac8faa3ca826938"
           },
           "differences": [
             "edition-unknown"
@@ -15031,7 +15674,7 @@
             "rnujCx8ZU8v7mC3r"
           ],
           "data": {
-            "sha256": "05e23ad205bdc45f8db0432f839c2b564fbd19951094f6f091ffc4fcb3d6232b"
+            "sha256": "59440a0f243c44037e8b3c10d40e5db8c89de9156ab6d2d77a5f4d47d4659f87"
           }
         },
         {
@@ -15107,7 +15750,7 @@
             "vdYb6sS1H1kmNmzj"
           ],
           "data": {
-            "sha256": "bd64872eeda98bb995c88128517b5ea38dc6b79b53635ad0c2754f21399767a0"
+            "sha256": "fb7b31ea01996ef80cdcfcd74814d352511c0ab7835b6f2a3d83b5620097602e"
           }
         },
         {
@@ -15469,7 +16112,7 @@
             "nuKY2GI4TvwN7lFO"
           ],
           "data": {
-            "sha256": "d064b804987c06e5909b54d4c5e59438d571a0f03aee1086f215667280f48ee6"
+            "sha256": "7b62270674e6d34aa08035b17ac1a199a36c138deeae58d86cb62e1fb6691d94"
           }
         },
         {
@@ -15533,7 +16176,7 @@
             "r4qQ68IAt8QpDSDQ"
           ],
           "data": {
-            "sha256": "6f8383bca0533b3e241892b2c8f25316f73388a6a4dc0501834dfd210610be3b"
+            "sha256": "7db01a4159bdd7903101d14b2a2656ca94992c578a4cc08b97d61cc56263055d"
           }
         },
         {
@@ -15593,7 +16236,7 @@
       "edition": "2014",
       "owner": "Rogue/Phantom",
       "level": 13,
-      "identifier": "",
+      "identifier": "ghost-walk",
       "page": 62,
       "srd": false,
       "text": {
@@ -15614,7 +16257,7 @@
             "VmHAjxQmuRAgOTuM"
           ],
           "data": {
-            "sha256": "c2328028c25a58626a5acc9a3589fd922151869741b1bb1525f1f257f0785d90"
+            "sha256": "aef3e8fe38a1999e46a83b657a11ab0f54b533becadfdf38d35200c9c0712e7a"
           }
         },
         {
@@ -15648,6 +16291,9 @@
       },
       "why": "Form grants fly and attacker disadvantage, creature pass-through and end-of-turn force damage; data only carries speed keys.",
       "hint": "beyond-engine",
+      "sources": {
+        "tcoephaGhostWalk": "ghost-walk"
+      },
       "state": "triaged"
     },
     {
@@ -15827,7 +16473,7 @@
             "c87P1zw1cgCrfHq0"
           ],
           "data": {
-            "sha256": "eabc14ea7bd3acc3640f3f682af2668322c10396d32f3d8622a9dd951c23f862"
+            "sha256": "abbbdb6d6a84e8ceefb53ae093c6f3bda94f6f42fdb3d71cc4dc5b20caca3b6f"
           }
         },
         {
@@ -15920,7 +16566,7 @@
       "edition": "2014",
       "owner": "Rogue/Soulknife",
       "level": 13,
-      "identifier": "",
+      "identifier": "psychic-veil",
       "page": 63,
       "srd": false,
       "text": {
@@ -15942,7 +16588,7 @@
             "OT84A8rNiA8oZR1i"
           ],
           "data": {
-            "sha256": "1315ecbfa72e4d63a452723b0dffcbf2d05d833a4cb8b58c72cc1d32d064d649"
+            "sha256": "f31224510390e8fb2099c1f5212f94d7731b0f338a6db6db9cc8cf4926064b1b"
           }
         },
         {
@@ -15986,6 +16632,9 @@
           }
         }
       },
+      "sources": {
+        "tcoesouPsychicVe": "psychic-veil"
+      },
       "state": "triaged"
     },
     {
@@ -15996,7 +16645,7 @@
       "edition": "2014",
       "owner": "Rogue/Soulknife",
       "level": 17,
-      "identifier": "",
+      "identifier": "rend-mind",
       "page": 63,
       "srd": false,
       "text": {
@@ -16018,7 +16667,7 @@
             "Grz7iAqGM4v5arfK"
           ],
           "data": {
-            "sha256": "52e56b1a18317cba032298819e98440cbfe43058176c811853f92bad5edf7274"
+            "sha256": "ed641fa17c50dc2abfa22e61ce504d36663f6197b04532601d35a51d204916a3"
           }
         },
         {
@@ -16062,6 +16711,9 @@
             }
           }
         }
+      },
+      "sources": {
+        "tcoesouRendMind0": "rend-mind"
       },
       "state": "triaged"
     },
@@ -16231,6 +16883,19 @@
           ]
         },
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "psychic-blades",
+              "docId": "WX8c9SBFFFNAWWzj"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -16305,7 +16970,7 @@
             "gLJyroCOHzu7upuB"
           ],
           "data": {
-            "sha256": "5bd87cdfbf3a0d909db1ad26031d32c960800a62a19b8fbeefaa3295846e5a84"
+            "sha256": "581dd8e90a6d543214fdba7d4ddd8464da5b68eac9eee18328bbf801fcb4e92c"
           }
         },
         {
@@ -16889,7 +17554,7 @@
             "xAr5cnv3R8if4waM"
           ],
           "data": {
-            "sha256": "c99928af7ea8588ee1caad565ac7a3c8311deaaf2dec830f4f7545fea8edcaba"
+            "sha256": "a39b15626e98d985f2a5b2a7d9ddcdbace46b8970b84e47b488bc25138112a83"
           }
         },
         {
@@ -16933,7 +17598,7 @@
       "edition": "2014",
       "owner": "Sorcerer/Aberrant Mind",
       "level": 18,
-      "identifier": "",
+      "identifier": "warping-implosion",
       "page": 66,
       "srd": false,
       "text": {
@@ -17001,6 +17666,9 @@
       },
       "why": "Teleport away, then a save-for-damage burst at the vacated space with a pull on failure; origin point and pull need a rule.",
       "hint": "beyond-engine",
+      "sources": {
+        "tcoeabeWarpingIm": "warping-implosion"
+      },
       "state": "triaged"
     },
     {
@@ -17343,7 +18011,7 @@
       "edition": "2014",
       "owner": "Sorcerer/Clockwork Soul",
       "level": 14,
-      "identifier": "",
+      "identifier": "trance-of-order",
       "page": 68,
       "srd": false,
       "text": {
@@ -17365,7 +18033,7 @@
             "4O7MOToTVjcE8gu9"
           ],
           "data": {
-            "sha256": "e32eb358a7e7a986b9461c969a9a2e0e65da9e342a871f59631cc8eeed9d9ace"
+            "sha256": "e3e5829c24703f457243cfe1c6be5c2f5b1a951da88978b281927a296e00477b"
           }
         },
         {
@@ -17398,6 +18066,9 @@
       },
       "why": "Attackers cannot gain advantage, and own d20 rolls of 9 or lower count as 10; data minimums cover checks and saves but not attacks.",
       "hint": "beyond-engine",
+      "sources": {
+        "tcoecloTranceOfO": "trance-of-order"
+      },
       "state": "triaged"
     },
     {
@@ -17408,7 +18079,7 @@
       "edition": "2014",
       "owner": "Sorcerer/Clockwork Soul",
       "level": 18,
-      "identifier": "",
+      "identifier": "clockwork-cavalcade",
       "page": 68,
       "srd": false,
       "text": {
@@ -17461,6 +18132,9 @@
       },
       "why": "Cube burst with divided healing up to a total, object repair, and ending spells of chosen creatures; distribution choice at use time.",
       "hint": "beyond-engine",
+      "sources": {
+        "tcoecloClockwork": "clockwork-cavalcade"
+      },
       "state": "triaged"
     },
     {
@@ -17532,7 +18206,7 @@
             "beZmlNEdpklwDZs7"
           ],
           "data": {
-            "sha256": "390b3880ffdcea58aba3eec67f16851ca50d64a31c40f7b098fef1a67a90f5b1"
+            "sha256": "ecf201390efc4fdc5c8fdb56d830285264776a0b622b009b9b2b5ab6439af6c8"
           }
         },
         {
@@ -17612,6 +18286,47 @@
             {
               "identifier": "bonus-proficiencies",
               "docId": "tcoetwiBonusProf"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "3KycaBF8tUZYjYYx"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "7hxYDu2C2zVEXRmk"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "MMyaG90MVwSi6OfS"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "S8SnScrxJCTylD1W"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "WFtSKWltQAqXjP8q"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "oZmlXsnVahLP5Qgp"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "zT9PxgTyZt2QCiI7"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "zazETCOiSLCdCeQV"
             }
           ],
           "differences": [
@@ -17699,6 +18414,51 @@
             {
               "identifier": "spellcasting",
               "docId": "tcoeartSpellcast"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "spellcasting",
+              "docId": "28yiRwGJdOLpTCUw"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "5btoBMF0af0AT1BO"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "OWj5hktblyt8TGu2"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "XHvciPRdRIUi8SqL"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "argGipQgnW7hnNbq"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "c7lWRShoyHW1HGhM"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "dVnwO6xAQvIGel7q"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "pyK5xck1qCTrFFht"
+            },
+            {
+              "identifier": "spellcasting",
+              "docId": "uah2GvuuTQZc9HB6"
             }
           ],
           "differences": [
@@ -18118,7 +18878,7 @@
             "xhSgdiQlgJ9L82XE"
           ],
           "data": {
-            "sha256": "676ffe985dbd6f5e5f6a5111535b2224425a25cbb2674b41743a3b38279c761a"
+            "sha256": "6ba2d13327c2c7e72a98e5b353422b9a91a818d544a9a597699717b6bbca1c81"
           },
           "differences": [
             "edition-unknown"
@@ -18172,7 +18932,7 @@
             "exyeWOvVhTafsDDJ"
           ],
           "data": {
-            "sha256": "780b0ec0d0c69462907c6777899b71b628fe1a3a9fa38316443df098b54a66ff"
+            "sha256": "969ad6b3490d2dd6079c4eda402881d121cc17be3b409772147be3e4a23298f6"
           }
         },
         {
@@ -18261,7 +19021,7 @@
       "edition": "2014",
       "owner": "Warlock/Fathomless",
       "level": 10,
-      "identifier": "",
+      "identifier": "grasping-tentacles",
       "page": 72,
       "srd": false,
       "text": {
@@ -18313,6 +19073,9 @@
       },
       "why": "Free once-per-rest cast of a spell, temp hit points on each cast, and concentration safe from damage; data only has uses and a heal stub.",
       "hint": "beyond-engine",
+      "sources": {
+        "tcoefatGraspingT": "grasping-tentacles"
+      },
       "state": "triaged"
     },
     {
@@ -18323,7 +19086,7 @@
       "edition": "2014",
       "owner": "Warlock/Fathomless",
       "level": 14,
-      "identifier": "",
+      "identifier": "fathomless-plunge",
       "page": 72,
       "srd": false,
       "text": {
@@ -18361,6 +19124,9 @@
         }
       },
       "why": "Group teleport utility with short rest use already carried by the item; no combat resolution beyond that.",
+      "sources": {
+        "tcoefatFathomles": "fathomless-plunge"
+      },
       "state": "triaged"
     },
     {
@@ -18492,7 +19258,7 @@
             "suslbMvnHFuNUpA3"
           ],
           "data": {
-            "sha256": "f548aa07c9cbb982c0c130a2ec5bb43ff7064074fbe3ec8f11bbf9a86b3ecb33"
+            "sha256": "6b538d74ddf7b870a9d4ca306c0162fb6db67a66119319dd3228c376b3f8b0b1"
           },
           "differences": [
             "edition-unknown"
@@ -18911,7 +19677,7 @@
             "1n5h7rmZUzjU2X4W"
           ],
           "data": {
-            "sha256": "15cc9c1a6ea51907f9b994e55d01a1b4e46648efbdb6c45b9fffe4ae8e81d7ec"
+            "sha256": "dadefd873c5cbf61f33535b7710f1537dc7501399dab8b09e75db874728db753"
           }
         },
         {
@@ -18990,6 +19756,47 @@
             {
               "identifier": "bonus-proficiencies",
               "docId": "tcoetwiBonusProf"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "3KycaBF8tUZYjYYx"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "7hxYDu2C2zVEXRmk"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "MMyaG90MVwSi6OfS"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "S8SnScrxJCTylD1W"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "WFtSKWltQAqXjP8q"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "oZmlXsnVahLP5Qgp"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "zT9PxgTyZt2QCiI7"
+            },
+            {
+              "identifier": "bonus-proficiencies",
+              "docId": "zazETCOiSLCdCeQV"
             }
           ],
           "differences": [
@@ -19169,6 +19976,19 @@
             {
               "identifier": "indomitable",
               "docId": "tcoeWarriorIndom"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "indomitable",
+              "docId": "6eIG73mlCOGC7R1G"
             }
           ],
           "differences": [
@@ -19435,6 +20255,19 @@
           ]
         },
         {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "second-wind",
+              "docId": "kgK7GCEBy5c5vfLw"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -19493,6 +20326,19 @@
             {
               "identifier": "improved-critical",
               "docId": "tcoeWarriorImpro"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "improved-critical",
+              "docId": "S2fmG3iI42foRcFD"
             }
           ],
           "differences": [
@@ -19588,6 +20434,43 @@
             {
               "identifier": "extra-attack",
               "docId": "tcoeblaExtraAtta"
+            }
+          ],
+          "differences": [
+            "owner"
+          ]
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "extra-attack",
+              "docId": "AEKb1FQbVwwzE81Z"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "DATXrEOUfzuXFG4x"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "ZieFZD4Duk5RPpJW"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "jsLlBUStRUUUrIMT"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "lzDYWFgJNxJVyLo0"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "qqoumKm8cbogJPLG"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "uA7flAumpJT1CvSa"
             }
           ],
           "differences": [
@@ -19825,7 +20708,7 @@
             "Q8w16Xu4rE7HwpKT"
           ],
           "data": {
-            "sha256": "7bb47b753ec1dee8aa3090e6cd54ee1a8bc06adef00ee2e0b240e2ca6ef73fc8"
+            "sha256": "ff39eec5ba5397d271d1da6869ff1865a0166c6e01f24f6d25834d9e5e85f974"
           },
           "differences": [
             "edition-unknown"
@@ -19923,7 +20806,7 @@
           "activities": [],
           "effects": [],
           "data": {
-            "sha256": "ffc628cf80dc47a4be0eb866de0707f2a503b69a533e4357e4c19b7af1aabca0"
+            "sha256": "1326667785fc4dc774bf9c17fb66e5d62fb56f23202b30ebef14e5fc3255709d"
           }
         },
         {
@@ -19973,7 +20856,7 @@
             "Fw1uZD1bAT2jtg0r"
           ],
           "data": {
-            "sha256": "d8742befc462d4e5565b3b40e654cb5239035d36891ce8f07810315697278f91"
+            "sha256": "3f59e8f3321e368163533c06615ca3143736a5b31bc39df521d30c1542392eef"
           }
         },
         {
@@ -20090,7 +20973,7 @@
           "activities": [],
           "effects": [],
           "data": {
-            "sha256": "ffc628cf80dc47a4be0eb866de0707f2a503b69a533e4357e4c19b7af1aabca0"
+            "sha256": "1326667785fc4dc774bf9c17fb66e5d62fb56f23202b30ebef14e5fc3255709d"
           }
         },
         {
@@ -20137,6 +21020,43 @@
           },
           "differences": [
             "edition-unknown"
+          ]
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "ambiguous",
+          "candidates": [
+            {
+              "identifier": "extra-attack",
+              "docId": "AEKb1FQbVwwzE81Z"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "DATXrEOUfzuXFG4x"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "ZieFZD4Duk5RPpJW"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "jsLlBUStRUUUrIMT"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "lzDYWFgJNxJVyLo0"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "qqoumKm8cbogJPLG"
+            },
+            {
+              "identifier": "extra-attack",
+              "docId": "uA7flAumpJT1CvSa"
+            }
+          ],
+          "differences": [
+            "owner"
           ]
         },
         {
@@ -20305,7 +21225,7 @@
       "edition": "2014",
       "owner": "Wizard/Scribes",
       "level": 2,
-      "identifier": "",
+      "identifier": "awakened-spellbook",
       "page": 77,
       "srd": false,
       "text": {
@@ -20358,6 +21278,9 @@
       },
       "why": "Data has a ritual-cast shell; text also lets the caster swap damage type at cast time, a choice at use time, once per rest.",
       "hint": "beyond-engine",
+      "sources": {
+        "tcoescrAwakenedS": "awakened-spellbook"
+      },
       "state": "triaged"
     },
     {
@@ -20501,7 +21424,7 @@
           ],
           "effects": [],
           "data": {
-            "sha256": "6a122defe8c85437e67812cabaa2d27104a769f0eda0947167d4e2032c460f34"
+            "sha256": "8478c93b0f8edccfa6037a09039d73d858556bb49d46baa145975fe34345d0fa"
           }
         },
         {
@@ -20565,7 +21488,7 @@
             "Hkjw8PpnFzePR2Q4"
           ],
           "data": {
-            "sha256": "104180a99b10f695f772ed27c9bdaa1dc2e76b0d6ea0bda6b76ec99da9d5ed71"
+            "sha256": "bdff449ae64f1392a4f687e695b21dd0be10c28c239c4bfa3652dd6bbe6b9b37"
           }
         },
         {
@@ -20648,7 +21571,7 @@
             "JEpWSxTqNHIApHeA"
           ],
           "data": {
-            "sha256": "a16aa9f8e821e67616db67400ad0df908e5e669a6bd25560e8cd8cf9a9fb6408"
+            "sha256": "6548cf480f3635657dd6c4b482bdcbc2b8cca5d2ddc70ed46c28da1ad58abea5"
           }
         },
         {
@@ -20727,7 +21650,7 @@
             "pda2DHibg5JDZKE3"
           ],
           "data": {
-            "sha256": "7bb80d730ee86d98982a00410b5227532cb72e9d95ebe64f58870ded761c9840"
+            "sha256": "15e881bf65d595819b5f9e168bed690ed83b3adc1b606502c8f8587ffa1542f6"
           }
         },
         {
@@ -20808,7 +21731,7 @@
             "bpwp4VgjhsJ5sWS0"
           ],
           "data": {
-            "sha256": "7b83eb15bb117750a39b2aa0b40fbdad10d8aea65fdd536898a8b1684f8fcbf9"
+            "sha256": "f0edaa02bd137f10b31f2399a948e3af39c6179653be3572f3614d7feb18e0ce"
           }
         },
         {
@@ -20887,7 +21810,7 @@
             "4kfC8C1S0kmV8Xi6"
           ],
           "data": {
-            "sha256": "0e4b98dbdbf7f09dcab286c99680df0aef8fd41d00867630052905a44c06bd26"
+            "sha256": "5265d7fd823c0a53ed6b2a2cb2508296657d9b74fd316a4f2b0981f166d3238c"
           }
         },
         {
@@ -20966,7 +21889,7 @@
             "y7TgdqtXJ5zppR54"
           ],
           "data": {
-            "sha256": "4fdb7c0646975590fe5b0f0dc88097d012956eaf708034f616570c5c9c17e4a4"
+            "sha256": "3c9c46da6f6d28c13e8e6bd21a5e189b1962aa7d242712a63477abba011c8e23"
           }
         },
         {
@@ -21043,7 +21966,7 @@
             "Hkjw8PpnFzePR2Q4"
           ],
           "data": {
-            "sha256": "9bbbea94a1736aba84c0f08a75a106630998d02e7d3788cbe21f60903645433f"
+            "sha256": "4d8a8ff4f1bb4c13cd76283bc1089614ba5005098bac21db7b5b8dd29f48f166"
           }
         },
         {
@@ -21126,7 +22049,7 @@
             "JEpWSxTqNHIApHeA"
           ],
           "data": {
-            "sha256": "1ed40e9b9eb341a676e716a44245d738d0549c6ae0cbaf6165d94e949b62c1bd"
+            "sha256": "a4eff43c1c2d93bb64166e9900fb179a0cf7a3c3fb96eb5fd28443b8b6ffe4e5"
           }
         },
         {
@@ -21202,7 +22125,7 @@
             "pda2DHibg5JDZKE3"
           ],
           "data": {
-            "sha256": "2ab75be02dfd6d63b31b4ceab07140898e95652f5e6d6bb38a0f187a4e1f0a53"
+            "sha256": "db6ce12f81e12b6252d89ef89241430628bea5202185a70dfcd8bcd6dd40d5de"
           }
         },
         {
@@ -21283,7 +22206,7 @@
             "bpwp4VgjhsJ5sWS0"
           ],
           "data": {
-            "sha256": "434fa7f9d19a8e2e1e2d2c777fb2fd9d9bfe4aca3cfdc482effbf3c71f422e53"
+            "sha256": "b554577545a0f72600663941a18306a3c958244e87913f17d13f8eceb9d702ee"
           }
         },
         {
@@ -21362,7 +22285,7 @@
             "4kfC8C1S0kmV8Xi6"
           ],
           "data": {
-            "sha256": "2e4f46491ff1575fab36f07ccd6974f1c4295c2b549f6f716e986eb0b7315bc0"
+            "sha256": "ead0d1999259b350dfc986c97386da0e879d86516f716dceaf1d3cb22e7fcebd"
           }
         },
         {
@@ -21441,7 +22364,7 @@
             "y7TgdqtXJ5zppR54"
           ],
           "data": {
-            "sha256": "002b691098c071cb1d89addb8dbf982f78609998c08d55ace954cdf7111e712c"
+            "sha256": "da69429beb02c4a44c6520bbc3c59a2a6dd3b7459455d61ab9def43df12b041c"
           }
         },
         {
@@ -21518,7 +22441,7 @@
             "Hkjw8PpnFzePR2Q4"
           ],
           "data": {
-            "sha256": "07823014f309487d33e1d517dc97f0563feb2e8a2bab9325d6775259345b43ab"
+            "sha256": "954dc453b0270a66ba75d390b712968e9c68499cd3cd4d0b4b84c87ca48c57b8"
           }
         },
         {
@@ -21601,7 +22524,7 @@
             "JEpWSxTqNHIApHeA"
           ],
           "data": {
-            "sha256": "f112512a81a8cdf21ee436d8ac561b8b3debc480741ed63d2f4758ceb9827b1e"
+            "sha256": "4a33700c3c792680e29fa60c1b8257609a138726386bccc18f626631dd41b606"
           }
         },
         {
@@ -21677,7 +22600,7 @@
             "pda2DHibg5JDZKE3"
           ],
           "data": {
-            "sha256": "d1e7fc5bc3a47516d6fd7a4e7ea48d1233a675250e06816165cda66b1778e801"
+            "sha256": "882f3f7abb7ab44199f758d88bd7b07f84315e0dfeb810c99bfe4daee00e2ad3"
           }
         },
         {
@@ -21758,7 +22681,7 @@
             "bpwp4VgjhsJ5sWS0"
           ],
           "data": {
-            "sha256": "7bfb066f3dc6301820c8d103e53c1887705f9c9d104486c32a1439b9182fe636"
+            "sha256": "3fac8d4e7877460c9d2078f476d9b863ad7bee97665eb740949f81dc53192cf9"
           }
         },
         {
@@ -21837,7 +22760,7 @@
             "4kfC8C1S0kmV8Xi6"
           ],
           "data": {
-            "sha256": "468de51d6e6a254d63be3b0c750b4ade68d7a5cbcf5cef8ab8ecff337cd69f12"
+            "sha256": "1c707b42c0e36aba2ed27f07b43a52b3206612fa9b6274f15629ee4021950d31"
           }
         },
         {
@@ -21916,7 +22839,7 @@
             "y7TgdqtXJ5zppR54"
           ],
           "data": {
-            "sha256": "8aa442d9c49a0b0f3233671473752a5538b0815cc9c38b0787a1ef94a0ae388b"
+            "sha256": "913f4a357b77c601fc728460a163e90754a35c46bd1c075c6f835d593c68f252"
           }
         },
         {
@@ -23567,7 +24490,7 @@
             "z1aeAhfJCyJS1cMW"
           ],
           "data": {
-            "sha256": "c29fe837fd78945cd9408d74d953fdf13b0c23362c928026084e035e3219cbce"
+            "sha256": "9cc061c5438cc133a324e8aa36447c79d9d2c38f99ee4853572c965cb776e85d"
           }
         },
         {
@@ -23765,7 +24688,7 @@
             "nULjJksFQFjWokEc"
           ],
           "data": {
-            "sha256": "f23a3d27311b7ee0c59a2b20f7ced37b1713d6ce01af26503e306e0dc53048a9"
+            "sha256": "225988ff5f320054abb25fbd12b1f0c7763fd213c3797bde7ad9ec15739f061f"
           }
         },
         {
@@ -24090,7 +25013,7 @@
             "zVQIhTejRawlDX8i"
           ],
           "data": {
-            "sha256": "e8388cec7c8fe42a265291709e168fa3aed791ac3414ada47bf19bd0817eca3f"
+            "sha256": "e61ca22f989e9061d196444b4f4930109f01b76fe1b338b783cb929e15a6c74e"
           }
         },
         {
@@ -24145,7 +25068,7 @@
           "because": "breaksOn"
         },
         "gates": {
-          "at": "2026-12-07T08:12:30.561Z",
+          "at": "2026-12-08T01:24:05.332Z",
           "core": "0.301.0",
           "rule": "0f2627611476218c99c13a2f2421f41ce4177e2d976f1f84a1ff87b653a632d0",
           "emits": "3b9c5b9fce22d06b92bfb378c61fd84c4eafa7a9824f2b15ca5c6a461aebe96b",
@@ -24158,7 +25081,7 @@
             "unique"
           ],
           "items": {
-            "official": "e8388cec7c8fe42a265291709e168fa3aed791ac3414ada47bf19bd0817eca3f"
+            "official": "e61ca22f989e9061d196444b4f4930109f01b76fe1b338b783cb929e15a6c74e"
           }
         }
       },
@@ -24306,7 +25229,7 @@
             "ZYmx2MWwnXOr4RE9"
           ],
           "data": {
-            "sha256": "5d6c56c92c0845302b7f2c4892d627a6b0830532a4c740c885f23992f9e5cb87"
+            "sha256": "069c0ecaae03cfb21cdf9c37d56b5fffddae8a55fd6579075836f8c36e296ff2"
           }
         },
         {
@@ -24952,7 +25875,7 @@
             "uO4mXpzWnTwghox8"
           ],
           "data": {
-            "sha256": "1947f3f32b8b2c7aedc20e7e352f1f5e9dac2c125ab48d6317ea3317d5b3224d"
+            "sha256": "1b8a67debac30f6fd2086f7c2f00aa4559b1a62713f7a6b67a54ebb99c5e084b"
           }
         },
         {
@@ -25255,7 +26178,7 @@
             "v84GkUJ6wEMR3OwZ"
           ],
           "data": {
-            "sha256": "8d3e0a9a1d23cf600e503bcef887d43a57ff3d04334237b21fd097218a6c0c8c"
+            "sha256": "42593a6ec7f33ebf97d7a7ed6243cdd13cbc8e05a46dece93cb3456f8086e702"
           }
         },
         {
@@ -25379,7 +26302,7 @@
             "xtSGArF3DQkwe4Ep"
           ],
           "data": {
-            "sha256": "f18dd8f82dbfaf88db1146e69c62b302bc8f3a1cc2bb5fa08b4f136bf2077f79"
+            "sha256": "6bf2b343af6f95598321b2088025ba6a758a75fa0bee95336838119be6c7883a"
           }
         },
         {
@@ -27560,7 +28483,7 @@
             "kdWT8KcZrI02G8JP"
           ],
           "data": {
-            "sha256": "6a758332d8556da2f52f940dbde5df724e7750f21cb0b50fb2493cf196dd99e6"
+            "sha256": "c3a74271f95b4b874fb5373455f804e51445bb6dc8f35bcdb103edc9eeebe988"
           },
           "differences": [
             "edition-unknown"
@@ -28712,7 +29635,7 @@
             "agSzB1zHAzipD8oJ"
           ],
           "data": {
-            "sha256": "47657e6ebbbac6e90279c92537463a1b6f8d018aaa3737ad9acd85765827f3ba"
+            "sha256": "19a1639fce970051d90004af6b9cf83bbbfd8263429565384640614eeae19d5c"
           },
           "differences": [
             "edition-unknown"
@@ -30191,7 +31114,7 @@
             "Lc2PxXVicnNZBamk"
           ],
           "data": {
-            "sha256": "c870b02c40a1df8d4bd415b62e990ee2b1e6caedb880f7b6fed2971c6cf573c4"
+            "sha256": "d70f4cc17e3d6f967ef73510f0a2046a0428d12e12a5663fc2c4360fb7c4dc12"
           }
         },
         {
@@ -30271,7 +31194,7 @@
             "fJ5MVRNYd5msjxBq"
           ],
           "data": {
-            "sha256": "2c16382b56fb4dfcc90a7a7728761807c2154456bd8c1c3a0d22fd77ba491b41"
+            "sha256": "b400d0f4aa1ebb815f2416b62d64299d4dcfc0dc259352ac2e88fecf678728c6"
           }
         },
         {
@@ -30321,7 +31244,7 @@
             "P6SAZ7qWLItX3ksT"
           ],
           "data": {
-            "sha256": "e2cb2eb3565da49a668f4592feb491d6bc4aabe885a188cb5922ccff1909dcf0"
+            "sha256": "c7f13d8c87d091802332dd9e49b105b7f2f30e3fb8a6b8ba0f3e9bde01469052"
           }
         },
         {
@@ -30395,7 +31318,7 @@
             "g4YIxQ8h7TXl8j15"
           ],
           "data": {
-            "sha256": "ee22d6370e0c529c18ab4f116bfcef910fb62c156d6ce9533f3263055388a7be"
+            "sha256": "1e05d41397c408670628c837dcb06dfde958ac6db82cb9a7ccfda8af0ec9f17d"
           }
         },
         {
@@ -30474,6 +31397,17 @@
           }
         },
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "blessed-warrior",
+          "docId": "NukFN9SJvIYDEWZx",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "2cbdcb830d7c48a45c09703be5a70d4b22b407a768dd7f78678cb67c50e7d2c0"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -30516,7 +31450,7 @@
             "nII19zYzBAoTDIz9"
           ],
           "data": {
-            "sha256": "909626590a4b443ee9fc54729bd852cef96fa7272bb6e6322fe1d8797478c365"
+            "sha256": "491fe2210e7ab355d2af4f1bdfb82a9600dcc2a92bfdbce3e575d26284dc29ce"
           }
         },
         {
@@ -30611,7 +31545,7 @@
             "X1UczZMas3yg3EtO"
           ],
           "data": {
-            "sha256": "4cea29a1f8b60fdf6c764d91a94d31d0ae05e25fc038a26651507ec62581a5c1"
+            "sha256": "5c8cc564fa4e78b313896cd6065866ecc4473e7ec936e2c56bcd52be888957dd"
           }
         },
         {
@@ -30723,7 +31657,7 @@
             "RQixhZ5umRenwVfX"
           ],
           "data": {
-            "sha256": "d14deb82b27049da0f4aff726ebd3e6b4fc1635f054a4a69e6e00be767b524f0"
+            "sha256": "73995f7510436d6666f62332e06e7db85b83b4e28d4e243259c968bd0534f978"
           }
         },
         {
@@ -30863,6 +31797,17 @@
           }
         },
         {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "druidic-warrior",
+          "docId": "CxsN0WZX2GGsrVZM",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "c1bd566b30d1d8cd1cbc1e2eb60775695bf08e39b34550eac46ef153792a187b"
+          }
+        },
+        {
           "origin": "plutonium",
           "match": "unchecked"
         }
@@ -30905,7 +31850,7 @@
             "hIPzdaSX2I9RnsMR"
           ],
           "data": {
-            "sha256": "ccaebfb53ad346a8a6821b429d85a48f9a75e5922a1fc094275cd5dc03266857"
+            "sha256": "9293e3b74adbb632afe7b23ab48d193870de5b6e4621761b8134f1daf243583d"
           }
         },
         {
@@ -30957,7 +31902,7 @@
             "syx3ZXUoQwVJUZxP"
           ],
           "data": {
-            "sha256": "a9755b97500cec0e19a56fd2951276d3299dbb2adc2e98907cb132f27670b7b8"
+            "sha256": "c727155fbcdd112db4cc8bbab6b6501a954e6d9205942962d35cdb3b8018a5b6"
           }
         },
         {
@@ -31025,7 +31970,7 @@
             "nhz8Kq8VdyMM2wjR"
           ],
           "data": {
-            "sha256": "da7749066ca154fbfef2baa4f35e68c5f33540faff124e7d74b6d656ed686d68"
+            "sha256": "3a4995d53ecc3cb46d90e415ccb27f5d86248929923fb0c1f05aa8284209af7c"
           }
         },
         {
@@ -31075,7 +32020,7 @@
             "bb8FXreiW2n0yx54"
           ],
           "data": {
-            "sha256": "6514b77bd90c305c310146dc4940c9725506e0507acbed20cbae4a1edfd2835c"
+            "sha256": "41a990fb53735c9129536a4d0afe350f398bb41a6ce3c162f546a977a3f2fa96"
           }
         },
         {
@@ -31173,7 +32118,7 @@
             "xiASD4aN39rEnD50"
           ],
           "data": {
-            "sha256": "afabda156e38c553ad908ee4448edb1183bba62ea785944cb99bfb440bba7449"
+            "sha256": "f255735ca54decd601bfe29945cf30eda995ec2131de6d91faf2f25b878f12b4"
           }
         },
         {
@@ -31225,7 +32170,7 @@
           "rule": "912da035c88d3a4753f25c123c423222999cbdf7f3627ef18f2b8b0e90d4791a"
         },
         "gates": {
-          "at": "2026-12-07T08:12:30.565Z",
+          "at": "2026-12-08T01:24:05.338Z",
           "core": "0.301.0",
           "rule": "912da035c88d3a4753f25c123c423222999cbdf7f3627ef18f2b8b0e90d4791a",
           "emits": "169eca139530dfb80edd98bd166a929550038f89ad6c319b3f4ba40e43c12151",
@@ -31238,7 +32183,7 @@
             "unique"
           ],
           "items": {
-            "official": "afabda156e38c553ad908ee4448edb1183bba62ea785944cb99bfb440bba7449"
+            "official": "f255735ca54decd601bfe29945cf30eda995ec2131de6d91faf2f25b878f12b4"
           }
         }
       },
@@ -31363,7 +32308,7 @@
             "qb0tQfrJQdWrgFVX"
           ],
           "data": {
-            "sha256": "be2eb7465e652f9da93bb662f1f5a19b11e0f5b9ddb91c5175a90e019d5c4316"
+            "sha256": "8f5464cb652291834ef60a93624bc7e45214448c61ff74dd3d82e5aa83783f0f"
           }
         },
         {
@@ -31534,7 +32479,7 @@
             "gnbuc5CsWlxeiXqj"
           ],
           "data": {
-            "sha256": "ec766009abd0cacb81d07deff0ad356853d09baa1d68e1baa4c0948c58f475b1"
+            "sha256": "193adbf1a7d3c4ab0bedbcaa27fecf0449bd6dd9b67d8605bbad7a6a5ec483f9"
           }
         },
         {
@@ -31586,7 +32531,7 @@
             "oOkSSZ0s5y75Fx2a"
           ],
           "data": {
-            "sha256": "27a60e255450c48bdc63f95c142dc96aa5081ea80ae3cced575e45eb5d406936"
+            "sha256": "2381b3afc52d63d79d405ffb73e41d37341db0b9330f658f6b2a618bd853b83b"
           }
         },
         {
@@ -31625,7 +32570,7 @@
           "because": "saveAdvantage"
         },
         "gates": {
-          "at": "2026-12-07T08:12:30.565Z",
+          "at": "2026-12-08T01:24:05.338Z",
           "core": "0.301.0",
           "rule": "fba864d6f600c1c12b24005a7833f4df318a351c20685cf78ede946b499ef307",
           "emits": "16fb50af7a5a32bc77334e20ba38f0515b0de427ec8017ccc11918becea38662",
@@ -31638,7 +32583,7 @@
             "unique"
           ],
           "items": {
-            "official": "27a60e255450c48bdc63f95c142dc96aa5081ea80ae3cced575e45eb5d406936"
+            "official": "2381b3afc52d63d79d405ffb73e41d37341db0b9330f658f6b2a618bd853b83b"
           }
         }
       },
@@ -31698,7 +32643,7 @@
             "cpXNyCop6ZfwdixZ"
           ],
           "data": {
-            "sha256": "17f7ca3da968b12b0e7a2c39c589775ae6eb31e6148d6ec533007f693e5e41f4"
+            "sha256": "dbf3e0678bc6fe5ce9f8d8b1782278b0920fc99ecb24d2de1c3a87d85267803d"
           }
         },
         {
@@ -31817,7 +32762,7 @@
             "DqFLXr93Zhnf1JH4"
           ],
           "data": {
-            "sha256": "a9970538da97d9c1bdcc065d377c81b9290d8af91d0ea04c83f2f27331a05464"
+            "sha256": "85770afd3c454672b65b5089401464c446e386bab7943ce4b2cee900114a4e71"
           }
         },
         {
@@ -31882,7 +32827,7 @@
             "zH5Gl333ih7R3ILU"
           ],
           "data": {
-            "sha256": "eed31864c7210ed10acdc1c00c19e5a81a0d575256e133518f6a748f7a2365a8"
+            "sha256": "82341f0bfc4f4969b430fb5fb5f8900553636ae7369896b947e1794636b02834"
           }
         },
         {
@@ -31944,6 +32889,19 @@
           "effects": [],
           "data": {
             "sha256": "3483f2bca33161bee51434cd143cd016d4772cae3b11707e01854f71f167470f"
+          }
+        },
+        {
+          "origin": "ddb-importer",
+          "match": "matched",
+          "identifier": "pact-of-the-talisman",
+          "docId": "wADkxdroUSGeLsoF",
+          "activities": [
+            "utilityPOTTclass"
+          ],
+          "effects": [],
+          "data": {
+            "sha256": "5c4eb7761df8907d440bdc2a357c98cadacf99781bb5107e36d7586eb01a4f39"
           }
         },
         {
@@ -32128,7 +33086,7 @@
             "8gdzacpIj3CzTOVF"
           ],
           "data": {
-            "sha256": "94126a9995595b232c40e5c50300c391871b2568e0e554d50112b35819d5a48e"
+            "sha256": "421d0d7976682bd55c9b21c79acd185c69599cbe703d9103b0a0fb0de7e4e5e1"
           }
         },
         {
@@ -32276,7 +33234,7 @@
             "7O1zLV6a7tfNLTeQ"
           ],
           "data": {
-            "sha256": "49759e3e60f9a2bfaf1493f0877f915d9185846fde98ef6e405110d78e263205"
+            "sha256": "80c2b4b1a8fd71e71c05351316424a41eb3660da2192850072114dc712ce3ad0"
           }
         },
         {
@@ -32338,7 +33296,7 @@
             "QrFlj5s6iNp6HgQQ"
           ],
           "data": {
-            "sha256": "cdb23c3aa45a2e01a677370d22e3445a49953982a43d2e2924e7b46df737f52b"
+            "sha256": "347062809d6a3f777ee21bb08fb3afa0bfb81c066fcbdaba0ab63c649f69ef43"
           }
         },
         {
@@ -32387,7 +33345,7 @@
             "lzXRPOnY4z3CM0x3"
           ],
           "data": {
-            "sha256": "bf8a7003e687694aa2b136ae3c47841ac27ae82eb4991759249b82f275300075"
+            "sha256": "8ba80bc41cc24ccf78ed3b9472f7d83ceb5119e2b3e9980f8f366c37ff3ddb50"
           }
         },
         {
@@ -32479,7 +33437,7 @@
             "urJlfLzdn7EMQVeI"
           ],
           "data": {
-            "sha256": "9d201f5b5754a8779aa3c915383cb43c3dfb902c0e8032ef477767927fbe3f94"
+            "sha256": "c19cad3347d051a0bbb88d21fcafef8016c38cd57e33f17f091b868a8ba7fd41"
           }
         },
         {
@@ -32527,7 +33485,7 @@
             "RY3Huv2Er3GOqNjH"
           ],
           "data": {
-            "sha256": "5593a2370305878bf948abb74d0b4a198356d8589c67b0e530332d2268c8f50a"
+            "sha256": "65f9ef50c359d641cfe8cfe59ea516dda4e33877ee280b61691fbcc0df00c340"
           }
         },
         {
@@ -32653,7 +33611,7 @@
             "QRrBpoeeci5WLodM"
           ],
           "data": {
-            "sha256": "b4397f69a1262d49d806dddf8211ed03c2d16a72c23c49633fa7286f2c03cfed"
+            "sha256": "6c2b6a276f7e5df4960effc36cc857cd19514db2fbc07ed86bf9db9d890c2997"
           }
         },
         {
@@ -32705,7 +33663,7 @@
             "tjEz8FC5kecJ8Rm6"
           ],
           "data": {
-            "sha256": "fe84964ad1715fdbeae3145526b5452852780c67e93c7e80084328dcc91ba30a"
+            "sha256": "30c6f037c76eb7b0808f13e63e677a6b561b22b2ba1e8caef7758f342dfec63b"
           }
         },
         {
@@ -32743,7 +33701,7 @@
           "rule": "81a020aa412b5c0f3c7792bad346f9be46b8fe2f4cac2e7d5e2c2a633bb0f923"
         },
         "gates": {
-          "at": "2026-12-07T08:12:30.566Z",
+          "at": "2026-12-08T01:24:05.340Z",
           "core": "0.301.0",
           "rule": "81a020aa412b5c0f3c7792bad346f9be46b8fe2f4cac2e7d5e2c2a633bb0f923",
           "emits": "41de3f05ae5827ca2bb4395aed5b5964632c0e02ff833acb2199ddb232556060",
@@ -32756,7 +33714,7 @@
             "unique"
           ],
           "items": {
-            "official": "fe84964ad1715fdbeae3145526b5452852780c67e93c7e80084328dcc91ba30a"
+            "official": "30c6f037c76eb7b0808f13e63e677a6b561b22b2ba1e8caef7758f342dfec63b"
           }
         }
       },
@@ -32851,7 +33809,7 @@
             "z3edoFmX1dWcZ8V8"
           ],
           "data": {
-            "sha256": "3d9280bbe6b25df3415bdcacf363197572795c2a8c2c15e88e2b3a6e46cde75a"
+            "sha256": "20e5ef4dcc094dbb24f81c1d98f2570ebb805bab408012c92f5d5a67d1d69151"
           }
         },
         {
@@ -33534,7 +34492,7 @@
             "OgjPuMVhMBzVcwR9"
           ],
           "data": {
-            "sha256": "e9acfec3d1ea16baf7076b835f8bd50ed32cd440bbc9b461a723c3798e1b54f6"
+            "sha256": "c823543f7e56cd1505979803b34969d3e956306d8f575c300895096170b56ab4"
           }
         },
         {
@@ -33596,7 +34554,7 @@
             "r9ZVc2GxW0gIuRaZ"
           ],
           "data": {
-            "sha256": "fdcafc5a3111cc74fcfafaa8bae79e935c248c7078e15caaeb5f94d620ab7359"
+            "sha256": "ac257c7f5f1d6d4dcbbd521b5eba5e045920a834bbabe95f44e81f5e83acf0ec"
           }
         },
         {
@@ -33764,7 +34722,7 @@
             "2qO9EuhTsHo6xXht"
           ],
           "data": {
-            "sha256": "2f44f92f468ddaac6831e079966ee00558df2cf4fb2f5ccbe664bc105a085db7"
+            "sha256": "aaf85954bbb781844b72cb197873ac9120f245af476a3eacdc1a11d3d63880dd"
           }
         },
         {
@@ -34017,7 +34975,7 @@
             "6dWKopyLdqgFRsjD"
           ],
           "data": {
-            "sha256": "e86a684f6bfaa28e2777018ebaa9d602223a863934b2b8e843d5081ed14f27cd"
+            "sha256": "13caa0cb9bff2c1f6af38c86cbaf82d04657d7a051c1e70d889382a70d5bde1d"
           }
         },
         {
@@ -34563,7 +35521,7 @@
           ],
           "effects": [],
           "data": {
-            "sha256": "47f3cbb237f27de01eb8774e24513a6b4a343b8ade7b9552ffbf4be5e736e0a1"
+            "sha256": "3abbfc5834cb0e0adafb81060a824e4a9ddd3ad346933c7bdde38b14922ce399"
           }
         },
         {
@@ -34683,7 +35641,7 @@
             "klTzmgvlafh2aBTG"
           ],
           "data": {
-            "sha256": "5809094b94af0ba4d1bff00db4998397a76c58cd7760bb3b3e8efbd76a0da0b9"
+            "sha256": "e706a12fac8256f3a10eab3fd6eb453578ab0690a3ebd2be1b1e4c867eea74c1"
           }
         },
         {
@@ -34742,7 +35700,7 @@
       "legacyStatus": "played",
       "evidence": {
         "gates": {
-          "at": "2026-12-07T08:12:30.568Z",
+          "at": "2026-12-08T01:24:05.343Z",
           "core": "0.301.0",
           "rule": "358d2b2719e4f4831e5ab55946d83aa3ccc8128d8b58fe3db1ed6d74f8769286",
           "emits": "bb0000326ce08d089184bee6e6011dc1a0f4539f4ab45b2078113c1666902738",
@@ -34790,7 +35748,7 @@
             "1nc3aSw24jSqAMYe"
           ],
           "data": {
-            "sha256": "1a85623d48ac1b4f3c87ad7ce581595ca10179e4a459f6315f4fe2337fb866fc"
+            "sha256": "3f2da113cc9238107f66bba15021cf3eda41abd222652836d4b4eb40286efc0b"
           }
         },
         {
@@ -34832,7 +35790,7 @@
       "legacyStatus": "played",
       "evidence": {
         "gates": {
-          "at": "2026-12-07T08:12:30.569Z",
+          "at": "2026-12-08T01:24:05.343Z",
           "core": "0.301.0",
           "rule": "1db194ff78879592403980f28fcb9268bc06f1fcd893360aaa6fef8d513aaf48",
           "emits": "9599096c8b8f2e65f0c00c13b2e28220c9e180313a434877f8d2ceb01b05c9f6",
@@ -34882,7 +35840,7 @@
             "gXpy3WSXTeBVsxg2"
           ],
           "data": {
-            "sha256": "3bb9a6e3b0bb4c149669db052a54d58dab06e9aa9a1bbf420956409c27151db0"
+            "sha256": "0d4158a57928627a0d2eb4fbac8e39018bfc45b156f93545d274f65a64da8c48"
           }
         },
         {
@@ -34953,7 +35911,7 @@
           "because": "dataFixes"
         },
         "gates": {
-          "at": "2026-12-07T08:12:30.570Z",
+          "at": "2026-12-08T01:24:05.344Z",
           "core": "0.301.0",
           "rule": "6438c8aa2ee0fbc973799746da2a7b351e24fafc5eb87bed2178e1a470104b2d",
           "emits": "83afac555e504b04d78951ab50f783bf5a6caa2281449894abe9e21ed64d87e2",
@@ -34966,7 +35924,7 @@
             "unique"
           ],
           "items": {
-            "official": "3bb9a6e3b0bb4c149669db052a54d58dab06e9aa9a1bbf420956409c27151db0"
+            "official": "0d4158a57928627a0d2eb4fbac8e39018bfc45b156f93545d274f65a64da8c48"
           }
         }
       },
