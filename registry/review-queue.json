@@ -3301,6 +3301,262 @@
     }
   },
   {
+    "key": "rhw:monster:deaths-head/trait/flyby",
+    "reason": "noOpportunity",
+    "by": "reviewer-rhw3-01",
+    "why": "Its movement provokes no opportunity attacks; the flying-only limit has no word, so the denial is stated alone.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-rhw3-01",
+      "rule": "53dbe7247e46619ee89699bf307713fccf26e943c0f57c9c2a9bca219b5067ca",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "53dbe7247e46619ee89699bf307713fccf26e943c0f57c9c2a9bca219b5067ca",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "rhw:monster:harkon-lukas/trait/regeneration",
+    "reason": "atTurnStart",
+    "by": "reviewer-rhw3-01",
+    "why": "Self-healing each turn start while above 0 HP: the vocabulary has no healing expectation for it.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-p2r-03",
+      "rule": "696bc242c9c86afd4a5853a61770f1d2e9faed6ca63ad92919ebc4dcf8c63493",
+      "assert": [
+        {
+          "given": {
+            "moment": "startOfTurn"
+          },
+          "expect": {
+            "affects": "self"
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "trigger-filter",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "696bc242c9c86afd4a5853a61770f1d2e9faed6ca63ad92919ebc4dcf8c63493",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.affects=self;given.moment=startOfTurn"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "rhw:monster:nightgaunt/trait/flyby",
+    "reason": "noOpportunity",
+    "by": "reviewer-rhw3-01",
+    "why": "Its movement provokes no opportunity attacks; the flying-only limit has no word, so the denial is stated alone.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-rhw3-02",
+      "rule": "df5238125dffc4e7dd198fc1f1a983d4b62d0a6caea00a0e60261be853c57f9b",
+      "assert": [
+        {
+          "given": {
+            "free": "only when the move away is made in flight"
+          },
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "df5238125dffc4e7dd198fc1f1a983d4b62d0a6caea00a0e60261be853c57f9b",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.denies=opportunityAttacks;given.free=*"
+      ],
+      "onlyReview": [
+        "expect.denies=opportunityAttacks"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "rhw:monster:petrifying-deaths-head/trait/flyby",
+    "reason": "noOpportunity",
+    "by": "reviewer-rhw3-01",
+    "why": "Its movement provokes no opportunity attacks; the flying-only limit has no word, so the denial is stated alone.",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-rhw3-02",
+      "rule": "bf46686914c3333b110e1e09f65151148620dc6cd1a60a9e3e1274659ae4f841",
+      "assert": [
+        {
+          "given": {
+            "free": "only when the move away is made in flight"
+          },
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "bf46686914c3333b110e1e09f65151148620dc6cd1a60a9e3e1274659ae4f841",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.denies=opportunityAttacks;given.free=*"
+      ],
+      "onlyReview": [
+        "expect.denies=opportunityAttacks"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "rhw:monster:strigoi/bonus/protective-swarm",
+    "reason": "disagreement",
+    "by": "reviewer-rhw3-01",
+    "why": "Emanation acts when it reaches a creature or one walks in, and when one ends its turn inside; failure deals damage and poisons. Species exemption and once-per-turn cap unsaid.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-rhw3-02",
+      "rule": "754b59a98210f23524986b340cb4e9601bed5c9df155ba16040fb85635a40b99",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.subjected=activity;given.moment=enter",
+        "expect.subjected=activity;given.moment=turnEnd"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "trigger-filter",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "754b59a98210f23524986b340cb4e9601bed5c9df155ba16040fb85635a40b99",
+      "assert": [
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=1;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
     "key": "rhw:monster:swarm-of-infesting-insects/trait/swarm",
     "reason": "blocksTempHp",
     "by": "reviewer-w14-06",
@@ -3409,6 +3665,158 @@
       ],
       "agrees": true,
       "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "rhw:monster:zombie-clot/trait/deathly-stench",
+    "reason": "disagreement",
+    "by": "reviewer-rhw3-01",
+    "why": "Aura checked as each creature starts its own turn inside; failure deals damage and poisons. Duration already read by the engine.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-rhw3-03",
+      "rule": "73a2d571fe47861f8d98aae2ff78de9615891d9b70f7f4e025d1461dba0abfb5",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.subjected=activity;given.moment=turnStart"
+      ]
+    },
+    "review": {
+      "rule": "73a2d571fe47861f8d98aae2ff78de9615891d9b70f7f4e025d1461dba0abfb5",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=1;given.roll=failedSave"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "rhw:monster:zombie-plague-spreader/trait/viral-aura",
+    "reason": "disagreement",
+    "by": "reviewer-rhw3-01",
+    "why": "Aura checked at each creature's own turn start; failure poisons. Healing block and duration already engine-read; day-long immunity on success has no word.",
+    "confidence": 0.85,
+    "draft": {
+      "by": "drafter-rhw3-03",
+      "rule": "4024344c12b74fd25237c386fdb8442bcff84f0418337c80cf7cf665ecc3250f",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "healing"
+          }
+        }
+      ],
+      "implied": [
+        "expect.subjected=activity;given.moment=turnStart"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "immunity-after-save",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "4024344c12b74fd25237c386fdb8442bcff84f0418337c80cf7cf665ecc3250f",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.denies=healing;given.roll=failedSave"
+      ],
       "onlyReview": [],
       "baseline": [],
       "detail": []

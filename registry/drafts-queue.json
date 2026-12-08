@@ -1913,6 +1913,83 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:carrion-stalker/action/stinger",
+    "reason": "low-confidence",
+    "by": "drafter-rhw3-01",
+    "why": "chains the hit into the item's Constitution save; attached advantage and the larva outcome stay manual",
+    "confidence": 0.6,
+    "draft": {
+      "handledIn": "table",
+      "adds": "A hit with the stinger forces the item's poison save on the target.",
+      "entry": {
+        "onHit": {
+          "save": "LTFpzmaPxikP5PWM"
+        }
+      },
+      "origins": [
+        "official"
+      ],
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "affects": "target"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "leaves": [
+        {
+          "given": {},
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "attack",
+              "for": "self"
+            }
+          },
+          "because": "target-state"
+        },
+        {
+          "unexpressed": "out-of-combat",
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "key": "rhw:monster:carrion-stalker/action/tentacle",
+    "reason": "code",
+    "by": "drafter-rhw3-01",
+    "why": "attachment is a state kept across turns that limits targets and ends by movement or an action",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:carrionette/action/silver-needle",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "the save only applies to humanoids not yet cursed; the item's save applies its effect to anyone and no key gates the save itself",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:monster:chakuna/action/barbed-spear",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "beyond the read turn-start loss: wound endings (one minute, spell healing, staunch check) and the single-wound limit have no assertable key",
+    "confidence": 0.7
+  },
+  {
     "key": "rhw:monster:chakuna/action/multiattack",
     "reason": "person",
     "by": "drafter-w14-05",
@@ -1945,6 +2022,20 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:chakuna/trait/legendary-resistance",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "turning a failed save into a success at will: no defined key or assertion word for it",
+    "confidence": 0.75
+  },
+  {
+    "key": "rhw:monster:cthulhu/action/eldritch-claw",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "the grapple is limited to Large or smaller, but the item applies it on every hit; no data fix on a monster feature",
+    "confidence": 0.8
+  },
+  {
     "key": "rhw:monster:cthulhu/action/multiattack",
     "reason": "person",
     "by": "drafter-w14-05",
@@ -1961,12 +2052,26 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:cthulhu/trait/legendary-resistance",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "turning a failed save into a success at will: no defined key or assertion word for it",
+    "confidence": 0.75
+  },
+  {
     "key": "rhw:monster:cthulhu/trait/magic-resistance",
     "reason": "person",
     "by": "drafter-w14-05",
     "why": "advantage on saves against spells and magic: saveAdvantage takes conditions only",
     "confidence": 0.8,
     "reoffered": true
+  },
+  {
+    "key": "rhw:monster:dullahan/action/beheading-blade",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "the kill is read; the severed head rising as a controlled creature, capped at seven, is a summon with no drafter key",
+    "confidence": 0.85
   },
   {
     "key": "rhw:monster:dullahan/trait/mounted-adept",
@@ -2041,12 +2146,26 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:gallows-speaker/action/howling-wind",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "resave and half damage are read; the ban on verbal spells while frightened has no key",
+    "confidence": 0.85
+  },
+  {
     "key": "rhw:monster:gallows-speaker/trait/aura-of-violence",
     "reason": "person",
     "by": "drafter-w14-06",
     "why": "a failure forces the target to spend its reaction on a melee attack, damage only with nobody in reach: no key",
     "confidence": 0.85,
     "reoffered": true
+  },
+  {
+    "key": "rhw:monster:gennifer-weathermay-foxgrove/action/esoteric-ward",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "stun for undead only, yet the item's save applies it to every failure; no data fix on a monster feature",
+    "confidence": 0.8
   },
   {
     "key": "rhw:monster:greater-star-spawn-emissary/action/multiattack",
@@ -2065,12 +2184,33 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:greater-star-spawn-emissary/legendary/teleporting-lash",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "teleport is read; the attack after it belongs to another item, which no key can chain",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:greater-star-spawn-emissary/trait/terrifying-topography",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "a lair region a mile wide giving chosen creatures disadvantage on fear saves: no key for it",
+    "confidence": 0.85
+  },
+  {
     "key": "rhw:monster:gremishka/trait/magic-resistance",
     "reason": "person",
     "by": "drafter-w14-06",
     "why": "advantage against magical effects: no drafter key says it (saveAdvantage takes conditions only)",
     "confidence": 0.8,
     "reoffered": true
+  },
+  {
+    "key": "rhw:monster:gug/action/chew",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "turn-start damage is read; the grapple ending on a chew, the targeting of grappled creatures, the four-creature cap and the release on death have no drafter step",
+    "confidence": 0.75
   },
   {
     "key": "rhw:monster:gug/trait/pack-tactics",
@@ -2097,6 +2237,13 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:harkon-lukas/action/swipe-dire-wolf-or-hybrid-form-only",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "prone only for Medium or smaller, but the item applies it on every hit; no data fix on a monster feature",
+    "confidence": 0.8
+  },
+  {
     "key": "rhw:monster:harkon-lukas/legendary/pounce",
     "reason": "person",
     "by": "drafter-w14-06",
@@ -2105,12 +2252,54 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:harkon-lukas/legendary/surprise-bite",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "a form change then an attack of another item, with a reuse limit: no key for either",
+    "confidence": 0.85
+  },
+  {
     "key": "rhw:monster:hazlik/trait/magic-resistance",
     "reason": "person",
     "by": "drafter-w14-06",
     "why": "advantage against magical effects: no drafter key says it (saveAdvantage takes conditions only)",
     "confidence": 0.8,
     "reoffered": true
+  },
+  {
+    "key": "rhw:monster:inquisitor-of-the-mind-fire/action/multiattack",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "a multiattack sequence with a spell swap: no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "rhw:monster:inquisitor-of-the-mind-fire/action/silvered-longsword",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "fear end is read; extra critical damage only against a shape-shifted creature: no fact says shape-shifted",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:inquisitor-of-the-sword/action/silvered-longsword",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "fear end and teleport are read; extra critical damage only against a shape-shifted creature: no fact says shape-shifted",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:inquisitor-of-the-tome/action/multiattack",
+    "reason": "person",
+    "by": "drafter-rhw3-01",
+    "why": "a multiattack sequence with a spell swap: no drafter key",
+    "confidence": 0.9
+  },
+  {
+    "key": "rhw:monster:ivan-dilisnya/action/multiattack",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "attack count and swapping one attack for another action: no drafter key says either",
+    "confidence": 0.85
   },
   {
     "key": "rhw:monster:jiangshi/action/consume-energy",
@@ -2127,6 +2316,13 @@
     "why": "a forced reaction move on seeing a reflection and a holy-symbol condition on frightened: no fact or key says either",
     "confidence": 0.85,
     "reoffered": true
+  },
+  {
+    "key": "rhw:monster:laurie-weathermay-foxgrove/reaction/deflect-blow",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "the reaction lowers the hit's damage by a roll: a damage reduction has no drafter shape",
+    "confidence": 0.9
   },
   {
     "key": "rhw:monster:lesser-star-spawn-emissary/trait/cosmic-transformation",
@@ -2193,6 +2389,13 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:loup-garou/legendary/surprise-bite",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "a form change then a chained bite, with a reuse limit: no drafter key for any of them",
+    "confidence": 0.85
+  },
+  {
     "key": "rhw:monster:madam-eva/trait/magic-resistance",
     "reason": "person",
     "by": "drafter-w14-07",
@@ -2249,12 +2452,40 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:mordenheims-monster/bonus/violent-leap",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "damage and prone on a failure are the item's data; the leap and the shove to a free space have no key",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:mordenheims-monster/trait/greater-lightning-absorption",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "engine already reads the absorption; a speed boost set off by lightning damage has no drafter key",
+    "confidence": 0.85
+  },
+  {
     "key": "rhw:monster:mordenheims-monster/trait/magic-resistance",
     "reason": "person",
     "by": "drafter-w14-08",
     "why": "advantage on saves against magic: saveAdvantage takes conditions only, no key for magic sources",
     "confidence": 0.75,
     "reoffered": true
+  },
+  {
+    "key": "rhw:monster:mother-lorinda/bonus/mothers-visage",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "the burst fires when she reverts at a hit-point threshold and the form change: no moment or key; the fright is data",
+    "confidence": 0.8
+  },
+  {
+    "key": "rhw:monster:necrichor/action/blood-puppeteering",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "possession (vanishing into the host, untargetable, body control, ends at 0 HP) has no drafter key; incapacitated is data",
+    "confidence": 0.8
   },
   {
     "key": "rhw:monster:nightgaunt/action/multiattack",
@@ -2336,6 +2567,13 @@
     "why": "advantage on saves against magic: saveAdvantage takes conditions only, no key for magic sources",
     "confidence": 0.75,
     "reoffered": true
+  },
+  {
+    "key": "rhw:monster:reanimated-companion/trait/death-burst",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "it fires on death, which no moment names; its empty save DC would need a fix a monster feature may not take",
+    "confidence": 0.9
   },
   {
     "key": "rhw:monster:relentless-juggernaut/legendary/implacable-advance",
@@ -2449,6 +2687,20 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:shoggoth/action/pseudopod",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "hit, damage and grapple are the item's data; the cap of four grappled creatures has no key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:shoggoth/reaction/cold-sprint",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "engine reads the trigger; the move and an attack with advantage afterwards have no drafter shape",
+    "confidence": 0.85
+  },
+  {
     "key": "rhw:monster:shoggoth/trait/susceptible-to-charm",
     "reason": "engine",
     "by": "drafter-w14-09",
@@ -2497,12 +2749,40 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:strahd-von-zarovich/bonus/charm",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "a cast spell with a longer duration and a bite that does not break it: no drafter key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:strahd-von-zarovich/bonus/shape-shift",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "a change among several forms with their own speeds and limits: change of form is not admitted to a drafter",
+    "confidence": 0.9
+  },
+  {
     "key": "rhw:monster:strahd-von-zarovich/legendary/striding-strike",
     "reason": "person",
     "by": "drafter-w14-09",
     "why": "a move of half its speed followed by an attack of another feature: no drafter key says it",
     "confidence": 0.85,
     "reoffered": true
+  },
+  {
+    "key": "rhw:monster:strahd-von-zarovich/trait/vampire-weakness",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "running water and sunlight are not offered condition facts, and stake and entry limits have no key",
+    "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:swarm-of-infesting-insects/action/infestation",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "a save an hour later with a die among blindness, lower HP maximum or exhaustion: out of combat, no key",
+    "confidence": 0.85
   },
   {
     "key": "rhw:monster:vampire-mind-flayer/action/multiattack",
@@ -2513,12 +2793,26 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:vampire-mind-flayer/trait/sunlight-hypersensitivity",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "engine reads the disadvantage; damage on starting a turn in sunlight needs a sunlight fact not offered",
+    "confidence": 0.85
+  },
+  {
     "key": "rhw:monster:vampire-nosferatu/trait/regeneration",
     "reason": "code",
     "by": "drafter-w14-09",
     "why": "the heal must be suppressed on the next turn after radiant damage: state carried across turns",
     "confidence": 0.8,
     "reoffered": true
+  },
+  {
+    "key": "rhw:monster:vampire-nosferatu/trait/sunlight-hypersensitivity",
+    "reason": "person",
+    "by": "drafter-rhw3-02",
+    "why": "engine reads the disadvantage; damage on starting a turn in sunlight needs a sunlight fact not offered",
+    "confidence": 0.85
   },
   {
     "key": "rhw:monster:viktra-mordenheim/action/multiattack",
@@ -2561,6 +2855,13 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:vladeska-drakov/legendary/dreadful-impaling",
+    "reason": "person",
+    "by": "drafter-rhw3-03",
+    "why": "the save on the target's allies follows a hit by another item's attack; no key chains that hit to this save, nor the once-per-turn lock",
+    "confidence": 0.85
+  },
+  {
     "key": "rhw:monster:waxwork/action/meltable",
     "reason": "person",
     "by": "drafter-w14-09",
@@ -2569,12 +2870,86 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:wereraven/action/beak-raven-or-hybrid-form-only",
+    "reason": "person",
+    "by": "drafter-rhw3-03",
+    "why": "onHit cannot limit the chained save to humanoids, and the curse's real weight (turning at 0 hit points, a day of immunity) has no key",
+    "confidence": 0.75
+  },
+  {
     "key": "rhw:monster:wereraven/action/multiattack",
     "reason": "engine",
     "by": "drafter-w14-09",
     "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
     "confidence": 0.85,
     "reoffered": true
+  },
+  {
+    "key": "rhw:monster:wilfred-godefroy/action/possessive-aura",
+    "reason": "low-confidence",
+    "by": "drafter-rhw3-03",
+    "why": "replay at turn end; unsure the radius zone lasts and follows him, and the action's own use already saves at once",
+    "confidence": 0.6,
+    "draft": {
+      "handledIn": "table",
+      "adds": "A creature ending its turn near him saves or is charmed and held in place; the charm lasts one minute at most.",
+      "entry": {
+        "triggers": [
+          {
+            "on": "endOfTurn",
+            "via": "effect",
+            "do": [
+              {
+                "type": "resave"
+              }
+            ]
+          },
+          {
+            "on": "turnEnd",
+            "do": [
+              {
+                "type": "replay"
+              }
+            ]
+          }
+        ],
+        "effectDurations": {
+          "wH3V3qmCV7E9xyrk": {
+            "seconds": 60
+          }
+        }
+      },
+      "origins": [
+        "official"
+      ],
+      "assert": [
+        {
+          "given": {
+            "moment": "turnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "charmed"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "key": "rhw:monster:wilfred-godefroy/trait/legendary-resistance",
+    "reason": "person",
+    "by": "drafter-rhw3-03",
+    "why": "the activity id in the batch and in the structure differ, and turning a failed save into a success has no defined key or assertion word",
+    "confidence": 0.6
   },
   {
     "key": "rhw:monster:yithian/action/multiattack",
@@ -2591,6 +2966,13 @@
     "why": "advantage on saves against spells and magic: saveAdvantage takes only condition words",
     "confidence": 0.75,
     "reoffered": true
+  },
+  {
+    "key": "rhw:monster:zombie-clot/action/flesh-entomb",
+    "reason": "person",
+    "by": "drafter-rhw3-03",
+    "why": "the item's save links the entombing effect for every size; the size limit would need that link made conditional, and freeing by destroying the flesh has no key",
+    "confidence": 0.75
   },
   {
     "key": "rhw:monster:zombie-clot/trait/undead-fortitude",
