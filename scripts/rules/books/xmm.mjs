@@ -1545,6 +1545,40 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-gnoll-pack-lord-rampage",
+    "name": "Rampage",
+    "page": 140,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Gnoll Pack Lord",
+    "adds": "When the pack lord hurts a foe carrying Bloodied, it is offered the feature on its Bonus Action; taking it spends one of the two daily uses and grants half its Speed as extra movement.",
+    "entry": {
+      "movesAfter": {
+        "item": "xmm-gnoll-pack-lord-rampage",
+        "disengage": false
+      },
+      "triggers": [
+        {
+          "on": "dealsDamage",
+          "free": true,
+          "if": {
+            "source.hasStatus": "bloodied"
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "BnHr5C9OxhQv8tBC",
+              "target": "self",
+              "cost": "bonus"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "xmm-graveyard-revenant-suffocate",
     "name": "Suffocate",
     "page": 260,

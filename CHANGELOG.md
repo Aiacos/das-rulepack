@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Monster Manual (2025), Gnoll Pack Lord's Rampage played (offered on a blow to a foe already Bloodied; Bonus Action,
+  one daily use, half its Speed of movement). Ravenloft: two more records counted as automated by DAS · Core.
 - Arcana Unleashed, Illusory Dragon played: the illusion is moved up to 60 ft on the caster's turn for a Bonus Action.
 - Arcana Unleashed, triage pre-pass run again now that its records have identifiers: 33 more records are counted as
   automated by DAS · Core 0.301.0.

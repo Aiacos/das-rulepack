@@ -77425,7 +77425,7 @@
       "edition": "2024",
       "owner": "Gnoll Pack Lord",
       "section": "bonus",
-      "identifier": "rampage",
+      "identifier": "xmm-gnoll-pack-lord-rampage",
       "page": 140,
       "srd": false,
       "text": {
@@ -77445,7 +77445,8 @@
           "effects": [],
           "data": {
             "sha256": "5df6af216d7805973cfcf1c138851a803ddf7c5a1cd0075f59f212270f64e6ef"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "ddb-importer",
@@ -77486,11 +77487,91 @@
               "follow-up-action"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T22:56:35.158Z",
+          "core": "0.301.0",
+          "rule": "4b5ece7ef5124a40e55a1e367b5f5959b020b8415ee06be5137342bf57bfa843",
+          "item": "5df6af216d7805973cfcf1c138851a803ddf7c5a1cd0075f59f212270f64e6ef",
+          "delta": [
+            "movesAfter",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "rampage",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T22:56:35.158Z",
+          "core": "0.301.0",
+          "rule": "4b5ece7ef5124a40e55a1e367b5f5959b020b8415ee06be5137342bf57bfa843",
+          "emits": "424fee6d38f104c4199c8a42330e9ea73340f9f5cca9558a5b2ec220a6e6c085",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "5df6af216d7805973cfcf1c138851a803ddf7c5a1cd0075f59f212270f64e6ef"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T23:01:13.625Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-gnoll-pack-lord-bonus-rampage",
+          "client": "gm",
+          "rule": "4b5ece7ef5124a40e55a1e367b5f5959b020b8415ee06be5137342bf57bfa843"
         }
       },
       "why": "Triggered after damaging a Bloodied creature: free move and attack, limited uses; data only spends a use.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "mmGnollPackLord0.mmRampage0000000": "xmm-gnoll-pack-lord-rampage"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "When the pack lord hurts a foe carrying Bloodied, it is offered the feature on its Bonus Action; taking it spends one of the two daily uses and grants half its Speed as extra movement.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "dealsDamage",
+              "free": true,
+              "if": {
+                "source.hasStatus": "bloodied"
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "BnHr5C9OxhQv8tBC",
+                  "target": "self",
+                  "cost": "bonus"
+                }
+              ]
+            }
+          ],
+          "movesAfter": {
+            "item": "xmm-gnoll-pack-lord-rampage",
+            "disengage": false
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-r20-01",
+          "at": "2026-12-08T22:56:24.582Z",
+          "leavesNote": "The Bone Whip attack after the move is rolled by hand. The offer also comes when that very damage first left the foe Bloodied (state read after damage): the GM declines it then."
+        },
+        "origin": "Gnoll Pack Lord"
+      },
+      "state": "played"
     },
     {
       "key": "xmm:monster:gnoll-warrior/action/bone-bow",
@@ -91372,6 +91453,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T23:04:53.695Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-intellect-devourer-action-steal-body",
+          "client": "gm",
+          "rule": "5dc42f08ee609672a0b4f0a54fdf3ed3ab058ab5e8452391e16637fe46768498"
+        },
         "reading": {
           "at": "2026-12-07T23:00:26.364Z",
           "core": "0.301.0",
@@ -91403,14 +91492,6 @@
           "items": {
             "official": "38c27486c3c2951d574c5f782baa33719b2ad288364dd58e918b55f01d7e940a"
           }
-        },
-        "played": {
-          "at": "2026-12-07T23:04:53.695Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-intellect-devourer-action-steal-body",
-          "client": "gm",
-          "rule": "5dc42f08ee609672a0b4f0a54fdf3ed3ab058ab5e8452391e16637fe46768498"
         }
       },
       "why": "Save-gated possession with cover, host death, forced exit and body dying; data lacks the end events and stat adoption; entry.",
