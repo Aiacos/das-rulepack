@@ -1,0 +1,51 @@
+{
+  "scenario": "wow/wow-item-crown-of-the-ogre-king",
+  "key": "wow:item:crown-of-the-ogre-king",
+  "rule": "64aefb499878049cc8886ad08d05536ddc94ff3fb7a1531044633bc4f2565b3b",
+  "origin": "official",
+  "client": "gm",
+  "manual": false,
+  "manualBecause": [],
+  "checks": 2,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowCrownOfTheOgr",
+      "uuid": "Compendium.dnd-world-warcraft.items.Item.wowCrownOfTheOgr",
+      "kind": "item"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "4EpzemboobKT5uUs": null
+    },
+    "area": [
+      "4EpzemboobKT5uUs"
+    ]
+  },
+  "steps": [
+    {
+      "use": "4EpzemboobKT5uUs"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=prone;given.roll=failedSave"
+    },
+    {
+      "use": "4EpzemboobKT5uUs"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.move.distance=20;expect.move.mode=push;given.roll=failedSave"
+    }
+  ]
+}

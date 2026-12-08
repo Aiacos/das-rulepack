@@ -1,0 +1,49 @@
+{
+  "scenario": "wow/wow-monster-anubarak-trait-swarm-aura",
+  "key": "wow:monster:anubarak/trait/swarm-aura",
+  "rule": "828bff2bec4fce2cbd676a2675f19bc1748dacfeb37f842ebe1fa24d81f275bd",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.subjected",
+    "given.moment.ownTurnEnd"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowAnubarakLx3lz.HfmMNxpUmLmKc9Tl",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "wowAnubarakLx3lz",
+      "id": "HfmMNxpUmLmKc9Tl",
+      "actorUuid": "Compendium.dnd-world-warcraft.actors.Actor.wowAnubarakLx3lz"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "1N79YzVaQ6pj3Nwi": null
+    },
+    "area": [
+      "1N79YzVaQ6pj3Nwi"
+    ]
+  },
+  "steps": [
+    {
+      "use": "1N79YzVaQ6pj3Nwi"
+    },
+    {
+      "advance": "ownTurnEnd"
+    },
+    {
+      "check": "expect.subjected=activity;given.moment=ownTurnEnd"
+    }
+  ]
+}

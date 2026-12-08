@@ -1,0 +1,40 @@
+{
+  "scenario": "wow/wow-feature-monk-warrior-of-mystic-brews-17-intoxicated-frenzy",
+  "key": "wow:feature:monk/warrior-of-mystic-brews/17/intoxicated-frenzy",
+  "rule": "930f63b5b65b82b8799d1035ad83d2b1767cd52c9648c10e50537bca4d8363e8",
+  "origin": "official",
+  "client": "gm",
+  "manual": false,
+  "manualBecause": [],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowmnkIntoxiFren",
+      "uuid": "Compendium.dnd-world-warcraft.classes.Item.wowmnkIntoxiFren",
+      "kind": "feature"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "2tAgrgZklxx0eZaa": 5
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "2tAgrgZklxx0eZaa"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=prone;given.roll=failedSave"
+    }
+  ]
+}

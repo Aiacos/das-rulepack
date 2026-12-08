@@ -1,0 +1,72 @@
+{
+  "scenario": "wow/wow-monster-old-ironbark-action-natures-fury",
+  "key": "wow:monster:old-ironbark/action/natures-fury",
+  "rule": "07fed3281037c176a98d7336d9b7ac7c4f51f93129ee182458fe62b6726460a7",
+  "origin": "official",
+  "client": "gm",
+  "manual": false,
+  "manualBecause": [],
+  "checks": 5,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowOldIronbarkFP.kwigRFC6PMQmwLTt",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "wowOldIronbarkFP",
+      "id": "kwigRFC6PMQmwLTt",
+      "actorUuid": "Compendium.dnd-world-warcraft.actors.Actor.wowOldIronbarkFP"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "8T893BMJYmBeydAF": 200
+    },
+    "area": [
+      "8T893BMJYmBeydAF"
+    ]
+  },
+  "steps": [
+    {
+      "use": "8T893BMJYmBeydAF"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=blinded;given.roll=failedSave"
+    },
+    {
+      "use": "8T893BMJYmBeydAF"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=deafened;given.roll=failedSave"
+    },
+    {
+      "use": "8T893BMJYmBeydAF"
+    },
+    {
+      "force": "savedSave"
+    },
+    {
+      "check": "expect.damage.fraction=0.5;given.roll=savedSave"
+    },
+    {
+      "use": "8T893BMJYmBeydAF"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.ends=casterTurnStart;given.roll=failedSave"
+    }
+  ]
+}

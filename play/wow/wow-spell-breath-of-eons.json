@@ -1,0 +1,30 @@
+{
+  "scenario": "wow/wow-spell-breath-of-eons",
+  "key": "wow:spell:breath-of-eons",
+  "rule": "04a3d385c7d522321b242adabebca6c43cb09e83479cabe87d71c13dfdd47794",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "use"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowsplBreathEons",
+      "uuid": "Compendium.dnd-world-warcraft.spells.Item.wowsplBreathEons",
+      "kind": "spell"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {},
+    "area": []
+  },
+  "steps": []
+}

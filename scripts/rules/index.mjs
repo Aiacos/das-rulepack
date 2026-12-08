@@ -45,6 +45,7 @@ export const TABLE = Object.freeze(Object.fromEntries(RULES.filter(rule => rule.
 /** Document id → identifier, for the items of the rules above whose own identifier is not theirs; passed as `sources`. */
 export const SOURCES = Object.freeze({
   "0lF8tksd8h6IQUZF": "rhw-azalin-rex-paralyzing-touch",
+  "0vCSZRMl5ChbM0mF": "wow-foreman-rhahkzor-whirlwind-maul",
   "1G7xSKb2xyQeKvAr": "rhw-cthulhu-impossible-geometry",
   "1UWcQihgGEWHVBuV": "efa-vadalis-heir-lunar-wisp",
   "3YYshLRIcL7GvBG2": "xmm-graveyard-revenant-suffocate",
@@ -61,6 +62,7 @@ export const SOURCES = Object.freeze({
   "91wal1aZ1z9VWcvX": "rhw-boneless-smother",
   "9hMLmUYDpCYTnDqh": "wow-prince-tortheldrin-fel-rush",
   "AlMz4GXpKYXJSgXC": "fraif-sammaster-lich-form-deathly-teleport",
+  "Cyw5APWOXrfavUT7": "wow-alzzin-the-wildshaper-alacrity-of-xoroth",
   "DXSZEBm7EZIT7A9Z": "xmm-darkmantle-darkness-aura",
   "E8PPeyu2tELy7gMR": "wow-gelihast-intercept",
   "EvhGH1ScD1fYVTrq": "efa-medani-inquisitive-crooked-staff",
@@ -68,6 +70,7 @@ export const SOURCES = Object.freeze({
   "GL2hgRPKSrSpjeIn": "rhw-madam-eva-apocalyptic-visions",
   "GSx10MvvKK9gPDxo": "rhw-cthulhu-warp",
   "HfmMNxpUmLmKc9Tl": "wow-anubarak-swarm-aura",
+  "IWMEJmRgdlK3Up1f": "wow-sylvanas-windrunner-veil-of-darkness",
   "JANYGGSqiAeg6Ef8": "rhw-ivan-dilisnya-trapped-ground",
   "Jgxb6hmQ9fLQGVkm": "fraif-queen-forfallen-inspiring-presence",
   "LuIttybjU4f7tGCs": "xmm-revenant-vow-of-revenge",
@@ -207,6 +210,7 @@ export const SOURCES = Object.freeze({
   "ukpJitjhpfxQc6Yb": "efa-emerald-claw-knight-flail",
   "wdhERFZD4X83blLM": "rhw-harkon-lukas-crushing-insult",
   "weesRRRRRIPhFffD": "fraif-adult-deep-dragon-spore-salvo",
+  "wowAncientofWa1o.kwigRFC6PMQmwLTt": "wow-ancient-of-war-natures-fury",
   "wowOldIronbarkFP.kwigRFC6PMQmwLTt": "wow-old-ironbark-natures-fury",
   "xR40nLg2AqiCMkI1": "wow-pustulant-monstrosity-pestilent-pustules",
   "yDu5v2Fj4bPhdXgS": "xmm-death-slaad-chaos-blade",

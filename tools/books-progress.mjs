@@ -98,6 +98,53 @@ export function differences() {
   return out;
 }
 
+/**
+ * What the readers and the plays settled, counted on the registry's own records (one per compendium document, each monster
+ * feature included), not on the catalogue's entries: the two bases differ, so these figures stand in a table of their own.
+ * A record falls in exactly one cell, tested in this order:
+ *  - played: the pack's rule for it was played in a running world;
+ *  - core: two readers found DAS · Core automates it (verdict `core`);
+ *  - noWork: two readers found the item's own data does it (`data`) or that nothing is to automate (`none`);
+ *  - open: everything else (a rule wanted and not played yet, a record not read, an unverifiable one).
+ * `ready` is played + core + noWork: a book is at 100% when no record of it is open. Readings are static; only `played` is play.
+ */
+export function readiness(record) {
+  if ( record.state === "played" ) return "played";
+  if ( record.verdict === "core" ) return "core";
+  if ( (record.verdict === "data") || (record.verdict === "none") ) return "noWork";
+  return "open";
+}
+
+/** The cells of `readiness` counted over a list of records, with their total and the `ready` sum. */
+export function readinessOf(records) {
+  const out = { total: records.length, played: 0, core: 0, noWork: 0, open: 0 };
+  for ( const record of records ) out[readiness(record)]++;
+  return { ...out, ready: out.played + out.core + out.noWork };
+}
+
+/** Per book of the catalogue that has a registry file: its code and the cells of `readinessOf`. */
+export function readinessByBook(dir = resolve(ROOT, "registry")) {
+  const out = [];
+  for ( const book of CATALOG.books ) {
+    let records;
+    try { records = JSON.parse(readFileSync(resolve(dir, `${book.code.toLowerCase()}.json`), "utf8")).records; }
+    catch { continue; }
+    if ( Array.isArray(records) && records.length ) out.push({ book, r: readinessOf(records) });
+  }
+  return out;
+}
+
+/** The "ready in play" table of one group of books, sorted by year, with its total row. */
+function readinessTable(rows) {
+  const cells = r => [r.total, r.core, r.played, r.noWork, r.open, bar(r.ready, r.total)];
+  const lines = ["| Code | Title | Records | DAS · Core | Pack rule played | No work needed | Open | Ready |", "|---|---|---:|---:|---:|---:|---:|---|"];
+  for ( const { book, r } of rows.slice().sort((a, b) => byYear(a.book, b.book)) ) lines.push(`| ${[book.code, book.name, ...cells(r)].join(" | ")} |`);
+  const total = rows.reduce((t, { r }) => ({ total: t.total + r.total, played: t.played + r.played, core: t.core + r.core, noWork: t.noWork + r.noWork,
+    open: t.open + r.open, ready: t.ready + r.ready }), { total: 0, played: 0, core: 0, noWork: 0, open: 0, ready: 0 });
+  lines.push(`| **Total** | ${rows.length} books | ${cells(total).slice(0, 5).map(n => `**${n}**`).join(" | ")} | ${bar(total.ready, total.total)} |`);
+  return lines;
+}
+
 const BAR = 10;
 
 /** A text progress bar for done / total; `html` for a place where Markdown is not read (a `<summary>`). */
@@ -192,6 +239,16 @@ export function renderBooks() {
   out.push("Entries are spells, class and subclass features, feats, species traits, options, items and monsters. A monster is one entry, counted "
     + "under DAS · Core when it is fully resolved (no feature of its stat block left open); the last column repeats that share, "
     + "which is already in the totals and the bars.", "");
+  const ready = readinessByBook();
+  // Only the books with an official module: the registry of the others does not carry the engine's coverage as a verdict.
+  const readyA = ready.filter(({ book }) => foundryPackage(book.code));
+  out.push("### Ready in play, official Foundry modules", "");
+  out.push("A book reaches 100% here when none of its records is open: each one is automated by DAS · Core, or carries a rule of this "
+    + "pack that was played in a running world, or was read twice and needs no work (the item's own data does it, or there is nothing "
+    + "to automate). Counted on the pack's registry, one record per compendium document (each monster feature is a record), so the "
+    + "figures differ from the catalogue's entries in the tables below. \"DAS · Core\" and \"No work needed\" are readings of the text and "
+    + "the data, not plays; \"Open\" is a rule still wanted, drafted or waiting for a person, or a record not read yet.", "");
+  out.push(...readinessTable(readyA), "");
   out.push("### A. Published as an official Foundry VTT module", "");
   out.push("DAS · Core itself automates the official modules it was written against (see the \"DAS · Core\" column), and it accepts "
     + "nothing outside the SRD in its public repositories, so the non-SRD rules of these books still belong in this pack.", "");

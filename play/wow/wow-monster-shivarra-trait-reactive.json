@@ -1,0 +1,33 @@
+{
+  "scenario": "wow/wow-monster-shivarra-trait-reactive",
+  "key": "wow:monster:shivarra/trait/reactive",
+  "rule": "1380beddffd7c77ebb31aec1b749730b8eedb16e0b9da8129fbb0a6b87febcb3",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "use"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowShivarraP00zc.PriFRVZkbxLqZpMA",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "wowShivarraP00zc",
+      "id": "PriFRVZkbxLqZpMA",
+      "actorUuid": "Compendium.dnd-world-warcraft.actors.Actor.wowShivarraP00zc"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {},
+    "area": []
+  },
+  "steps": []
+}

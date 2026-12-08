@@ -1,0 +1,30 @@
+{
+  "scenario": "wow/wow-spell-dream-flight",
+  "key": "wow:spell:dream-flight",
+  "rule": "978af557cea4ef672aea55601bc41694d0ef9fdb9625263f4f613e0ebd4f59af",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "use"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowsplDreamFligh",
+      "uuid": "Compendium.dnd-world-warcraft.spells.Item.wowsplDreamFligh",
+      "kind": "spell"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {},
+    "area": []
+  },
+  "steps": []
+}

@@ -1,0 +1,49 @@
+{
+  "scenario": "wow/wow-monster-ragnaros-trait-fire-aura",
+  "key": "wow:monster:ragnaros/trait/fire-aura",
+  "rule": "bacd32c832e6320393c45e83ecf460687e073252dd6459cd10064c37c183958c",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.subjected",
+    "given.moment.ownTurnEnd"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowRagnarosjY03L.allPUcZ8TOWuKDmU",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "wowRagnarosjY03L",
+      "id": "allPUcZ8TOWuKDmU",
+      "actorUuid": "Compendium.dnd-world-warcraft.actors.Actor.wowRagnarosjY03L"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "15VgJKVXwYBOFSqJ": null
+    },
+    "area": [
+      "15VgJKVXwYBOFSqJ"
+    ]
+  },
+  "steps": [
+    {
+      "use": "15VgJKVXwYBOFSqJ"
+    },
+    {
+      "advance": "ownTurnEnd"
+    },
+    {
+      "check": "expect.subjected=activity;given.moment=ownTurnEnd"
+    }
+  ]
+}

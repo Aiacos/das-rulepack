@@ -4609,6 +4609,84 @@
     }
   },
   {
+    "key": "wow:feature:cleric/shadow-domain/6/dispersion",
+    "reason": "disagreement",
+    "by": "reviewer-wow5-01",
+    "why": "reaction when hit: one use, no reactions until end of own next turn; resistance, flight, hit dice healing unsayable",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-wow5-02",
+      "rule": "4ebd59d8a821a8ff89ece69d86bbfca79aca4a5784c3dbc7474c7b3538ec88a1",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "denies": "reactions"
+          }
+        }
+      ],
+      "implied": [
+        "expect.denies=reactions",
+        "expect.ends=casterTurnEnd"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 3
+        }
+      ]
+    },
+    "review": {
+      "rule": "4ebd59d8a821a8ff89ece69d86bbfca79aca4a5784c3dbc7474c7b3538ec88a1",
+      "assert": [
+        {
+          "given": {
+            "moment": "isHit"
+          },
+          "expect": {
+            "uses": {
+              "spent": 1
+            }
+          }
+        },
+        {
+          "given": {
+            "moment": "isHit"
+          },
+          "expect": {
+            "denies": "reactions"
+          }
+        },
+        {
+          "given": {
+            "moment": "isHit"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.denies=reactions",
+        "expect.ends=casterTurnEnd"
+      ],
+      "onlyReview": [
+        "expect.denies=reactions;given.moment=isHit",
+        "expect.ends=casterTurnEnd;given.moment=isHit",
+        "expect.uses.spent=1;given.moment=isHit"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
     "key": "wow:item:ashbringer",
     "reason": "disagreement",
     "by": "reviewer-w14-11",
@@ -4882,6 +4960,129 @@
           "review": "expect.damage.fraction=1;given.roll=failedSave"
         }
       ]
+    }
+  },
+  {
+    "key": "wow:monster:alleria-windrunner/trait/whispers-of-the-void",
+    "reason": "disagreement",
+    "by": "reviewer-wow5-03",
+    "why": "Aura hits enemies starting their turn in it; failure frightens. End timing already read by engine.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-wow5-06",
+      "rule": "300daacf6ba5df733a8ef3948316b5f3552d029a907064d8bfd65bcfaf09be62",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "frightened"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnStart"
+          }
+        }
+      ],
+      "implied": [
+        "expect.affects=enemies;given.moment=turnStart",
+        "expect.subjected=activity;given.moment=turnStart"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "300daacf6ba5df733a8ef3948316b5f3552d029a907064d8bfd65bcfaf09be62",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "affects": "enemies"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "frightened"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=bearerTurnStart;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:monster:cliffside-wylderdrake/trait/flyby",
+    "reason": "noOpportunity",
+    "by": "reviewer-wow5-03",
+    "why": "Leaving reach by flight draws no opportunity attacks; the flying-only limit has no word.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-wow5-06",
+      "rule": "399c3be71654f0134559076e9f58b33b43ecf757e4d46f58863f08bcca1b751c",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "399c3be71654f0134559076e9f58b33b43ecf757e4d46f58863f08bcca1b751c",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
     }
   },
   {
@@ -5191,6 +5392,67 @@
     }
   },
   {
+    "key": "wow:monster:illidan-stormrage/trait/aura-of-dread",
+    "reason": "disagreement",
+    "by": "reviewer-wow5-03",
+    "why": "Aura acts on each creature starting its own turn inside; healing block and end already read.",
+    "confidence": 0.8,
+    "draft": {
+      "by": "drafter-wow5-07",
+      "rule": "b9bb927a1637ff5a767434fb251c593a268e54b4d9459d00908fe368284ddfca",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "denies": "healing"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnEnd"
+          }
+        }
+      ],
+      "implied": [
+        "expect.subjected=activity;given.moment=turnStart"
+      ]
+    },
+    "review": {
+      "rule": "b9bb927a1637ff5a767434fb251c593a268e54b4d9459d00908fe368284ddfca",
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.denies=healing;given.roll=failedSave",
+        "expect.ends=bearerTurnEnd;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
     "key": "wow:monster:jaina-proudmoore/action/ice-prison",
     "reason": "disagreement",
     "by": "reviewer-w14-13",
@@ -5279,6 +5541,156 @@
         "expect.condition.ended=petrified;given.damageType=fire;given.targetStatus=petrified",
         "expect.damage.fraction=0;given.damageType=fire;given.targetStatus=petrified"
       ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:monster:king-gordok/action/barbarous-blade",
+    "reason": "actionEnds",
+    "by": "reviewer-wow5-03",
+    "why": "Custom wound with healing or stanch closure; turn-start loss already read by engine, rest has no words.",
+    "confidence": 0.65,
+    "draft": {
+      "by": "drafter-wow5-07",
+      "rule": "645ae75dbe9f3c640d2488e2e993707608fbc4eed3d2289f31e38087df437c7e",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "affects": "target"
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "target-state",
+          "count": 1
+        },
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "645ae75dbe9f3c640d2488e2e993707608fbc4eed3d2289f31e38087df437c7e",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.affects=target;given.roll=hit"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:monster:lord-godfrey/action/cursed-bullet",
+    "reason": "triggers",
+    "by": "reviewer-wow5-03",
+    "why": "Hit poisons; repeat save and turn-start damage are beyond words or already read.",
+    "confidence": 0.7,
+    "draft": {
+      "by": "drafter-wow5-07",
+      "rule": "23f27fd1b484bc67077dcdd4ff4ec9d3276faea4aa820f792d51f3185d8bc895",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "ends": "savedSave"
+          }
+        }
+      ],
+      "implied": [
+        "expect.condition.applied=poisoned;given.roll=hit",
+        "expect.ends=savedSave"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "23f27fd1b484bc67077dcdd4ff4ec9d3276faea4aa820f792d51f3185d8bc895",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.ends=savedSave",
+        "expect.ends=savedSave;given.roll=hit"
+      ],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
+    "key": "wow:monster:sylvanas-windrunner/action/windrunners-bow",
+    "reason": "effectDurations",
+    "by": "reviewer-wow5-03",
+    "why": "Custom wound closed by spell healing; turn-start loss already read by engine, rest has no words.",
+    "confidence": 0.65,
+    "draft": {
+      "by": "drafter-wow5-08",
+      "rule": "d0a680332fd9fa1ca5027f52b5e1b9c92af77908c6b9f4b9e7924a7da5faffa8",
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "affects": "target"
+          }
+        }
+      ],
+      "implied": [],
+      "leaves": [
+        {
+          "unexpressed": "no-key",
+          "count": 1
+        },
+        {
+          "unexpressed": "target-state",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "d0a680332fd9fa1ca5027f52b5e1b9c92af77908c6b9f4b9e7924a7da5faffa8",
+      "assert": [],
+      "agrees": false,
+      "onlyDraft": [
+        "expect.affects=target;given.roll=hit"
+      ],
+      "onlyReview": [],
       "baseline": [],
       "detail": []
     }
@@ -5478,6 +5890,84 @@
     }
   },
   {
+    "key": "wow:spell:combustion",
+    "reason": "emanation",
+    "by": "reviewer-wow5-01",
+    "why": "self light, spell attack advantage, chosen foes near the caster burned at end of caster turn; fire immunity unsayable",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-wow5-01",
+      "rule": "372f57e46d967b15efa1e4380c9f903943c6028ff9e68ccf2c6e3da66f04da22",
+      "assert": [
+        {
+          "given": {
+            "moment": "ownTurnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "sheds": "light"
+          }
+        }
+      ],
+      "implied": [
+        "expect.affects=enemies;given.moment=ownTurnEnd",
+        "expect.sheds=light",
+        "expect.subjected=activity;given.moment=ownTurnEnd"
+      ]
+    },
+    "review": {
+      "rule": "372f57e46d967b15efa1e4380c9f903943c6028ff9e68ccf2c6e3da66f04da22",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "sheds": "light"
+          }
+        },
+        {
+          "given": {
+            "activity": "spell"
+          },
+          "expect": {
+            "roll": {
+              "mode": "advantage",
+              "on": "attack",
+              "for": "self"
+            }
+          }
+        },
+        {
+          "given": {
+            "moment": "ownTurnEnd"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "ownTurnEnd"
+          },
+          "expect": {
+            "affects": "enemies"
+          }
+        }
+      ],
+      "agrees": false,
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.roll.for=self;expect.roll.mode=advantage;expect.roll.on=attack;given.activity=spell"
+      ],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
     "key": "wow:spell:death-and-decay",
     "reason": "disagreement",
     "by": "reviewer-w14-07",
@@ -5591,6 +6081,69 @@
       ],
       "baseline": [],
       "detail": []
+    }
+  },
+  {
+    "key": "wow:spell:eruption",
+    "reason": "difficultTerrain",
+    "by": "reviewer-wow5-01",
+    "why": "dex save area: full fire on fail, half on success; difficult ground not sayable",
+    "confidence": 0.9,
+    "draft": {
+      "by": "drafter-wow5-01",
+      "rule": "c6caf3dde94a2733988d82647728d6843cf0f54d42e9ac27e0a0947770e7579f",
+      "assert": [
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        }
+      ],
+      "implied": []
+    },
+    "review": {
+      "rule": "c6caf3dde94a2733988d82647728d6843cf0f54d42e9ac27e0a0947770e7579f",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "fire"
+            }
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [
+        "expect.damage.fraction=1;expect.damage.type=fire;given.roll=failedSave"
+      ],
+      "detail": [
+        {
+          "draft": "expect.damage.fraction=0.5;given.roll=savedSave",
+          "review": "expect.damage.fraction=0.5;expect.damage.type=fire;given.roll=savedSave"
+        }
+      ]
     }
   },
   {

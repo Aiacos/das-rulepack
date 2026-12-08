@@ -570,15 +570,20 @@ Published as an official Foundry VTT module (`dnd-world-warcraft`).
 
 | Rule | Kind | Page | What the module adds | Handled in | Status |
 |---|---|---|---|---|---|
+| Alacrity of Xoroth (Alzzin the Wildshaper) | Monster feature | p.190 | His mythic dash draws no opportunity attacks. Partial: 2 expectations left to the table (no-key 1, table-ruling 1). | table, partial | Validated |
+| Nature’s Fury (Ancient of War) | Monster feature | p.218 | Blindness and deafness from the storm end when the ancient's next turn starts. | table | Validated |
 | Swarm Aura | Monster feature | p.171 | At the end of each of his turns every creature in the insect aura takes the damage. Partial: 1 expectation left to the table (no-key 1). | table, partial | Validated |
-| Spirit Gale (Bloodmage Thalnos) | Monster feature | p.202 | A failed save leaves the target restrained. Partial: 1 expectation left to the table (no-key 1). | table, partial | Validated |
-| Intercept (Gelihast) | Monster feature | p.176 | The move made with this legendary action draws no opportunity attacks. Partial: 2 expectations left to the table (follow-up-action 1, use-limit 1). | table, partial | Validated |
+| Spirit Gale (Bloodmage Thalnos) | Monster feature | p.202 | A failed save leaves the target restrained. Partial: 1 expectation left to the table (no-key 1). | table, partial | Played |
+| Whirlwind Maul | Monster feature | p.181 | Those who fail are shoved 10 feet away and fall prone. | table | Validated |
+| Intercept (Gelihast) | Monster feature | p.176 | The move made with this legendary action draws no opportunity attacks. Partial: 2 expectations left to the table (follow-up-action 1, use-limit 1). | table, partial | Played |
 | Nature’s Fury (Old Ironbark) | Monster feature | p.189 | The blinding and deafening from a failed save end as the user's next turn begins. | table | Validated |
 | Bite (Pandarian Dragon Turtle) | Monster feature | p.104 | A hit leaves a Large or smaller target grappled. Carries over 1 engine key (drain). | table | Validated |
-| Fel Rush (Prince Tortheldrin) | Monster feature | p.193 | His movement from this action provokes no opportunity attacks. Partial: 1 expectation left to the table (no-key 1). | table, partial | Validated |
+| Fel Rush (Prince Tortheldrin) | Monster feature | p.193 | His movement from this action provokes no opportunity attacks. Partial: 1 expectation left to the table (no-key 1). | table, partial | Played |
 | Pestilent Pustules (Pustulant Monstrosity) | Monster feature | p.213 | A creature landing a melee hit on it takes the poison damage of this feature. | table | Validated |
 | Consecrated Aura (Scarlet Commander Mograine) | Monster feature | p.205 | At the end of each of its turns, every creature close by takes the aura's radiant damage. Partial: 1 expectation left to the table (no-key 1). | table, partial | Validated |
+| Veil of Darkness (Sylvanas Windrunner) | Monster feature | p.254 | A creature entering the dark sphere or starting its turn inside it makes the save again. Partial: 4 expectations left to the table (no-key 3, use-limit 1). | table, partial | Validated |
 | Dream Flight | Spell | p.31 | While the spell's flight effect is on the caster, its movement draws no opportunity attacks. Partial: 2 expectations left to the table (table-ruling 1, use-limit 1). | table, partial | Validated |
+| Eruption | Spell | p.32 | Places the 20-foot sphere and leaves its ground hard to cross until the end of the caster's next turn. | table | Validated |
 | Hand of Gul'dan | Spell | p.65 | Entering the sphere or ending a turn there forces the spirit save, once a turn. | table | Validated |
 | Rain of Fire | Spell | p.65 | A creature entering the burning area or ending its turn in it saves again, once per turn. Partial: 2 expectations left to the table (no-key 2). | table, partial | Validated |
 
@@ -587,23 +592,31 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Held rule | Kind | Page | Status |
 |---|---|---|---|
 | Arathi Heritage | Feat | p.null | Held: reviewer could not express it |
+| Dispersion (Shadow Domain 6) | Feature | p.null | Held: review disagrees |
 | Intoxicated Frenzy (Warrior of Mystic Brews 17) | Feature | p.null | Held: the source gives no page: a person supplies it |
 | Ashbringer | Item | p.null | Held: review disagrees |
 | Crown of the Ogre King | Item | p.null | Held: the source gives no page: a person supplies it |
 | Twin Blades of Azzinoth | Item | p.113 | Held: review disagrees |
 | Reeking Corpse (Abomination) | Monster feature | p.216 | Held: review disagrees |
+| Whispers of the Void (Alleria Windrunner) | Monster feature | p.217 | Held: review disagrees |
+| Flyby (Cliffside Wylderdrake) | Monster feature | p.null | Held: the engine already does it |
 | Shadowstep (Edwin VanCleef) | Monster feature | p.183 | Held: review disagrees |
 | Fiendish Devotion (Felguard) | Monster feature | p.227 | Held: reviewer could not express it |
 | Shell Spin (Ghamoo-Ra) | Monster feature | p.175 | Held: review disagrees |
 | Spirit Guardians (High Inquisitor Sally Whitemane) | Monster feature | p.205 | Held: review disagrees |
+| Aura of Dread (Illidan Stormrage) | Monster feature | p.232 | Held: review disagrees |
 | Ice Prison (Jaina Proudmoore) | Monster feature | p.234 | Held: review disagrees |
+| Barbarous Blade (King Gordok) | Monster feature | p.195 | Held: reviewer could not express it |
+| Cursed Bullet (Lord Godfrey) | Monster feature | p.213 | Held: its identifier would drop engine behaviour |
 | Fire Aura (Ragnaros) | Monster feature | p.249 | Held: changes the engine's reading: a person decides |
 | Reactive (Shivarra) | Monster feature | p.253 | Held: the engine already does it |
+| Windrunner’s Bow (Sylvanas Windrunner) | Monster feature | p.254 | Held: reviewer could not express it |
 | Mortal Strike | Option | p.null | Held: review disagrees |
 | Earthen Resilience (Earthen) | Species trait | p.null | Held: review disagrees |
 | Will of the Forsaken (Forsaken) | Species trait | p.null | Held: reviewer could not express it |
 | Mechanical Nature (Mechagnome) | Species trait | p.null | Held: review disagrees |
 | Breath of Eons | Spell | p.null | Held: the source gives no page: a person supplies it |
+| Combustion | Spell | p.41 | Held: review disagrees |
 | Death and Decay | Spell | p.14 | Held: review disagrees |
 | Ebon Might | Spell | p.32 | Held: review disagrees |
 | Fel Rush | Spell | p.20 | Held: review disagrees |
@@ -761,7 +774,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-373 rules: 310 played, 63 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 61 of them partial (part of the entry left to the table). 277 of them engineered (Ruling R43): proven by a recorded play, not by a review. 217 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 89, its identifier would drop engine behaviour 4, not reviewed yet 3, review disagrees 74, reviewer unsure 5, reviewer could not express it 22, engineered (Ruling R43): no recorded play yet 1, the source gives no page: a person supplies it 3).
+378 rules: 313 played, 65 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 63 of them partial (part of the entry left to the table). 277 of them engineered (Ruling R43): proven by a recorded play, not by a review. 225 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 90, its identifier would drop engine behaviour 5, not reviewed yet 3, review disagrees 78, reviewer unsure 5, reviewer could not express it 24, engineered (Ruling R43): no recorded play yet 1, the source gives no page: a person supplies it 3).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

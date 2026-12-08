@@ -1,0 +1,40 @@
+{
+  "scenario": "wow/wow-monster-gelihast-legendary-intercept",
+  "key": "wow:monster:gelihast/legendary/intercept",
+  "rule": "79e688b92bcdad59b843761ac3ef50d64ff624465bccfcb6cdc700e120210b7b",
+  "origin": "official",
+  "client": "gm",
+  "manual": false,
+  "manualBecause": [],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowGelihastq9HfM.E8PPeyu2tELy7gMR",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "wowGelihastq9HfM",
+      "id": "E8PPeyu2tELy7gMR",
+      "actorUuid": "Compendium.dnd-world-warcraft.actors.Actor.wowGelihastq9HfM"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "IMhagrTiGdX0Lvmd": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "IMhagrTiGdX0Lvmd"
+    },
+    {
+      "check": "expect.denies=opportunityAttacks"
+    }
+  ]
+}

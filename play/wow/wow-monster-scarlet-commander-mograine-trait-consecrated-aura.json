@@ -1,0 +1,49 @@
+{
+  "scenario": "wow/wow-monster-scarlet-commander-mograine-trait-consecrated-aura",
+  "key": "wow:monster:scarlet-commander-mograine/trait/consecrated-aura",
+  "rule": "af3fe09c353d0d0e5ce10e8a1d5fe03cfba8c3ccccbf0cdabe132e13c5b19c8e",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.subjected",
+    "given.moment.ownTurnEnd"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowScarletCommJv.6Mn6lfwtfxCcBX4D",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "wowScarletCommJv",
+      "id": "6Mn6lfwtfxCcBX4D",
+      "actorUuid": "Compendium.dnd-world-warcraft.actors.Actor.wowScarletCommJv"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "WekLVYAhiX1OTXox": null
+    },
+    "area": [
+      "WekLVYAhiX1OTXox"
+    ]
+  },
+  "steps": [
+    {
+      "use": "WekLVYAhiX1OTXox"
+    },
+    {
+      "advance": "ownTurnEnd"
+    },
+    {
+      "check": "expect.subjected=activity;given.moment=ownTurnEnd"
+    }
+  ]
+}

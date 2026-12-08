@@ -1,0 +1,54 @@
+{
+  "scenario": "wow/wow-monster-foreman-rhahkzor-action-whirlwind-maul",
+  "key": "wow:monster:foreman-rhahkzor/action/whirlwind-maul",
+  "rule": "f91478f17ce4bf389f1413031494b6333f87996304d087af0e9d918500458d28",
+  "origin": "official",
+  "client": "gm",
+  "manual": false,
+  "manualBecause": [],
+  "checks": 2,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowForemanRhahxo.0vCSZRMl5ChbM0mF",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "wowForemanRhahxo",
+      "id": "0vCSZRMl5ChbM0mF",
+      "actorUuid": "Compendium.dnd-world-warcraft.actors.Actor.wowForemanRhahxo"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "Fi5g3bp6KqxYLxFl": null
+    },
+    "area": [
+      "Fi5g3bp6KqxYLxFl"
+    ]
+  },
+  "steps": [
+    {
+      "use": "Fi5g3bp6KqxYLxFl"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=prone;given.roll=failedSave"
+    },
+    {
+      "use": "Fi5g3bp6KqxYLxFl"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.move.distance=10;expect.move.mode=push;given.roll=failedSave"
+    }
+  ]
+}

@@ -1348,10 +1348,69 @@
             "by": "triage-w14-33",
             "confidence": 0.65
           }
+        },
+        "drafted": {
+          "by": "drafter-wow5-02",
+          "at": "2026-12-08T07:28:06.930Z",
+          "core": "0.301.0",
+          "rule": "4ebd59d8a821a8ff89ece69d86bbfca79aca4a5784c3dbc7474c7b3538ec88a1"
+        },
+        "gates": {
+          "at": "2026-12-08T07:29:01.157Z",
+          "core": "0.301.0",
+          "rule": "4ebd59d8a821a8ff89ece69d86bbfca79aca4a5784c3dbc7474c7b3538ec88a1",
+          "emits": "cbe7e1a7ccdd0cc42b31ca67fbc1707ac776a60bc70db41a241bedf6d1add726",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "98be28c4b5b4a2a0cc4e1c2a9a0309ee877d36e747021574fab9d8f546738cba"
+          }
         }
       },
       "why": "Reaction retroactive all-damage resistance plus fly, no actions until next turn end, and post-effect hit dice healing; duration and action lockout missing.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The shadow form lasts until the end of your next turn and you take no reactions meanwhile.",
+        "entry": {
+          "effectEnds": {
+            "VejATqlmrZrLyTX4": "casterTurnEnd"
+          },
+          "noReactions": [
+            "VejATqlmrZrLyTX4"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "ends": "casterTurnEnd"
+            }
+          },
+          {
+            "given": {},
+            "expect": {
+              "denies": "reactions"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 3
+          }
+        ],
+        "origin": "Shadow Domain 6"
+      },
+      "state": "gated"
     },
     {
       "key": "wow:feature:monk/warrior-of-mystic-brews/11/wizened-brewer",
@@ -9604,7 +9663,7 @@
       "edition": "2024",
       "owner": "Alleria Windrunner",
       "section": "trait",
-      "identifier": "whispers-of-the-void",
+      "identifier": "wow-alleria-windrunner-whispers-of-the-void",
       "page": 217,
       "srd": false,
       "text": {
@@ -9662,11 +9721,101 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-wow5-06",
+          "at": "2026-12-08T07:28:22.158Z",
+          "core": "0.301.0",
+          "rule": "300daacf6ba5df733a8ef3948316b5f3552d029a907064d8bfd65bcfaf09be62"
+        },
+        "reading": {
+          "at": "2026-12-08T07:29:01.170Z",
+          "core": "0.301.0",
+          "rule": "300daacf6ba5df733a8ef3948316b5f3552d029a907064d8bfd65bcfaf09be62",
+          "item": "412ccf1f807a1fd1dd415edd13541fdebd30a3b8f67b7786e7761ad65f12cac8",
+          "delta": [
+            "emanation"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "whispers-of-the-void",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T07:29:01.170Z",
+          "core": "0.301.0",
+          "rule": "300daacf6ba5df733a8ef3948316b5f3552d029a907064d8bfd65bcfaf09be62",
+          "emits": "f716016c776c47af569f69c8b2d365793209154a8af437bfda39f968bb90010c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "412ccf1f807a1fd1dd415edd13541fdebd30a3b8f67b7786e7761ad65f12cac8"
+          }
         }
       },
       "why": "Aura damaging enemies that start their turn in it, off while incapacitated; only a static template and effect exist.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "FTOy4gAIt64NbNQy": "wow-alleria-windrunner-whispers-of-the-void"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Enemies that begin their turn within her aura make the save; a failure frightens them.",
+        "entry": {
+          "emanation": {
+            "on": "turnStart",
+            "affects": "enemy",
+            "activity": "GZrSX1bCCuCTyeWS"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "turnStart"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "frightened"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "bearerTurnStart"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Alleria Windrunner"
+      },
+      "state": "gated"
     },
     {
       "key": "wow:monster:alzzin-the-wildshaper/action/enervation",
@@ -9954,7 +10103,7 @@
       "edition": "2024",
       "owner": "Alzzin the Wildshaper",
       "section": "mythic",
-      "identifier": "alacrity-of-xoroth",
+      "identifier": "wow-alzzin-the-wildshaper-alacrity-of-xoroth",
       "page": 190,
       "srd": false,
       "text": {
@@ -10015,11 +10164,88 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-wow5-06",
+          "at": "2026-12-08T07:28:22.158Z",
+          "core": "0.301.0",
+          "rule": "ce85ad3b72f0c535099ed878b7cdebd96350ee7a8abb072b860c9b32bc3856a8"
+        },
+        "reading": {
+          "at": "2026-12-08T07:29:01.172Z",
+          "core": "0.301.0",
+          "rule": "ce85ad3b72f0c535099ed878b7cdebd96350ee7a8abb072b860c9b32bc3856a8",
+          "item": "3ff76a4743abf9ca04dab4f4e299559b8ad3fdaf91d9e97570801e5dff1127cb",
+          "delta": [
+            "noOpportunity"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "alacrity-of-xoroth",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T07:29:01.172Z",
+          "core": "0.301.0",
+          "rule": "ce85ad3b72f0c535099ed878b7cdebd96350ee7a8abb072b860c9b32bc3856a8",
+          "emits": "dca2ce940a2470212805f8a3ab8d7f608d7b270686a7d3b429709ec46f35cd32",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "3ff76a4743abf9ca04dab4f4e299559b8ad3fdaf91d9e97570801e5dff1127cb"
+          }
+        },
+        "reviewed": {
+          "by": "reviewer-wow5-03",
+          "at": "2026-12-08T07:30:32.149Z",
+          "agrees": true,
+          "rule": "ce85ad3b72f0c535099ed878b7cdebd96350ee7a8abb072b860c9b32bc3856a8",
+          "confidence": 0.7
         }
       },
       "why": "Free movement with a save on first entering each space; movement tied to a saving throw and no opportunity attacks.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "Cyw5APWOXrfavUT7": "wow-alzzin-the-wildshaper-alacrity-of-xoroth"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "His mythic dash draws no opportunity attacks.",
+        "entry": {
+          "noOpportunity": "afterUse"
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "denies": "opportunityAttacks"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          },
+          {
+            "unexpressed": "table-ruling",
+            "count": 1
+          }
+        ],
+        "origin": "Alzzin the Wildshaper"
+      },
+      "state": "reviewed"
     },
     {
       "key": "wow:monster:alzzin-the-wildshaper/mythic/wrath-of-mardum",
@@ -10351,7 +10577,7 @@
       "edition": "2024",
       "owner": "Ancient of War",
       "section": "action",
-      "identifier": "natures-fury",
+      "identifier": "wow-ancient-of-war-natures-fury",
       "page": 218,
       "srd": false,
       "text": {
@@ -10373,7 +10599,8 @@
           ],
           "data": {
             "sha256": "e612c9c3c3ea00f13f025ad95b675005fb0abca6ec98e8af75feabf28fcd49db"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "plutonium",
@@ -10390,10 +10617,111 @@
             "by": "triage-w14-37",
             "confidence": 0.65
           }
+        },
+        "drafted": {
+          "by": "drafter-wow5-06",
+          "at": "2026-12-08T07:28:22.158Z",
+          "core": "0.301.0",
+          "rule": "47cbd9f6a28b944758984d46b2a82d92a13347dded50fd5c06aebf8286d91aa1"
+        },
+        "reading": {
+          "at": "2026-12-08T07:29:01.176Z",
+          "core": "0.301.0",
+          "rule": "47cbd9f6a28b944758984d46b2a82d92a13347dded50fd5c06aebf8286d91aa1",
+          "item": "e612c9c3c3ea00f13f025ad95b675005fb0abca6ec98e8af75feabf28fcd49db",
+          "delta": [
+            "effectEnds"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "natures-fury",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T07:29:01.176Z",
+          "core": "0.301.0",
+          "rule": "47cbd9f6a28b944758984d46b2a82d92a13347dded50fd5c06aebf8286d91aa1",
+          "emits": "03bb6c8066971fedd9235b661047b74a2ea082bb2c57b9bdc0502562c8b7403e",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "e612c9c3c3ea00f13f025ad95b675005fb0abca6ec98e8af75feabf28fcd49db"
+          }
+        },
+        "reviewed": {
+          "by": "reviewer-wow5-03",
+          "at": "2026-12-08T07:30:32.149Z",
+          "agrees": true,
+          "rule": "47cbd9f6a28b944758984d46b2a82d92a13347dded50fd5c06aebf8286d91aa1",
+          "confidence": 0.85
         }
       },
       "why": "Save with area and two conditions lasting until the start of the caster's next turn; the end event is not carried by the data.",
-      "state": "triaged"
+      "sources": {
+        "wowAncientofWa1o.kwigRFC6PMQmwLTt": "wow-ancient-of-war-natures-fury"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Blindness and deafness from the storm end when the ancient's next turn starts.",
+        "entry": {
+          "effectEnds": {
+            "aXBUs1m8sNdpZUhP": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "blinded"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "deafened"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "casterTurnStart"
+            }
+          },
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0.5
+              }
+            }
+          }
+        ],
+        "origin": "Ancient of War"
+      },
+      "state": "reviewed"
     },
     {
       "key": "wow:monster:ancient-of-war/action/slam",
@@ -13613,6 +13941,14 @@
           "items": {
             "official": "b12ad9e358a0350f8ef84c993c275cad2fa0ca8466e4e7e4285af9746201d94c"
           }
+        },
+        "played": {
+          "at": "2026-12-08T07:38:35.235Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-bloodmage-thalnos-action-spirit-gale",
+          "client": "gm",
+          "rule": "0cac2344c796f7d8b54a4ed6ee9e7fe27a7bf8d86facb15e708c0ce786b9fe79"
         }
       },
       "why": "Restrained until the start of his next turn is not carried: the save points to an effect the item lacks; add a data fix",
@@ -13673,7 +14009,7 @@
         ],
         "origin": "Bloodmage Thalnos"
       },
-      "state": "reviewed"
+      "state": "played"
     },
     {
       "key": "wow:monster:bloodmage-thalnos/trait/legendary-resistance",
@@ -16274,7 +16610,7 @@
       "edition": "2024",
       "owner": "Cliffside Wylderdrake",
       "section": "trait",
-      "identifier": "flyby",
+      "identifier": "wow-cliffside-wylderdrake-flyby",
       "page": null,
       "srd": false,
       "text": {
@@ -16309,11 +16645,75 @@
             "by": "triage-w14-40",
             "confidence": 0.65
           }
+        },
+        "drafted": {
+          "by": "drafter-wow5-06",
+          "at": "2026-12-08T07:28:22.158Z",
+          "core": "0.301.0",
+          "rule": "399c3be71654f0134559076e9f58b33b43ecf757e4d46f58863f08bcca1b751c",
+          "person": true,
+          "because": "noOpportunity"
+        },
+        "reading": {
+          "at": "2026-12-08T07:29:01.191Z",
+          "core": "0.301.0",
+          "rule": "399c3be71654f0134559076e9f58b33b43ecf757e4d46f58863f08bcca1b751c",
+          "item": "da5595a027de86c29d68e6a53c3c70efb113d7e4eb47b53448676ee66f93d293",
+          "delta": [],
+          "same": [
+            "noOpportunity"
+          ],
+          "changes": [],
+          "triggers": "none",
+          "original": "flyby",
+          "carried": [
+            "noOpportunity"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T07:29:01.191Z",
+          "core": "0.301.0",
+          "rule": "399c3be71654f0134559076e9f58b33b43ecf757e4d46f58863f08bcca1b751c",
+          "emits": "cb07686a9bd637976fa6b1f394dcd4906f5879aa6d773f4159f3d722cf77e331",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "da5595a027de86c29d68e6a53c3c70efb113d7e4eb47b53448676ee66f93d293"
+          }
         }
       },
       "hint": "core-generic",
       "why": "No opportunity attack when leaving reach: a rule on a stated circumstance, data has no activity.",
-      "state": "triaged"
+      "sources": {
+        "LKzGQJUZOLDGB0Iz": "wow-cliffside-wylderdrake-flyby"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Flying out of a foe's reach draws no opportunity attack.",
+        "entry": {
+          "noOpportunity": "flying"
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "denies": "opportunityAttacks"
+            }
+          }
+        ],
+        "origin": "Cliffside Wylderdrake"
+      },
+      "state": "gated"
     },
     {
       "key": "wow:monster:cliffside-wylderdrake/trait/life-bond",
@@ -19243,7 +19643,7 @@
       "edition": "2024",
       "owner": "Foreman Rhahk’Zor",
       "section": "action",
-      "identifier": "whirlwind-maul",
+      "identifier": "wow-foreman-rhahkzor-whirlwind-maul",
       "page": 181,
       "srd": false,
       "text": {
@@ -19285,10 +19685,107 @@
             "confidence": 0.6
           },
           "via": "bulk-unsure"
+        },
+        "drafted": {
+          "by": "drafter-wow5-06",
+          "at": "2026-12-08T07:28:22.158Z",
+          "core": "0.301.0",
+          "rule": "f91478f17ce4bf389f1413031494b6333f87996304d087af0e9d918500458d28"
+        },
+        "reading": {
+          "at": "2026-12-08T07:29:01.199Z",
+          "core": "0.301.0",
+          "rule": "f91478f17ce4bf389f1413031494b6333f87996304d087af0e9d918500458d28",
+          "item": "da92733202ded6ea64eeb79f85e88982134affbbc72335729c267744692ae2d6",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "whirlwind-maul",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T07:29:01.199Z",
+          "core": "0.301.0",
+          "rule": "f91478f17ce4bf389f1413031494b6333f87996304d087af0e9d918500458d28",
+          "emits": "89260b8717aec582a54cd10799b8e0c0a9972dd0346ec315c2b8c33690f26469",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "da92733202ded6ea64eeb79f85e88982134affbbc72335729c267744692ae2d6"
+          }
+        },
+        "reviewed": {
+          "by": "reviewer-wow5-03",
+          "at": "2026-12-08T07:30:32.149Z",
+          "agrees": true,
+          "rule": "f91478f17ce4bf389f1413031494b6333f87996304d087af0e9d918500458d28",
+          "confidence": 0.85
         }
       },
       "why": "Forced push of 10 feet on a failed save is not in the data; prone and damage are.",
-      "state": "triaged"
+      "sources": {
+        "0vCSZRMl5ChbM0mF": "wow-foreman-rhahkzor-whirlwind-maul"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Those who fail are shoved 10 feet away and fall prone.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "failedSave",
+              "do": [
+                {
+                  "type": "move",
+                  "mode": "push",
+                  "distance": 10,
+                  "units": "ft"
+                },
+                {
+                  "type": "status",
+                  "status": "prone"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "move": {
+                "mode": "push",
+                "distance": 10
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "prone"
+              }
+            }
+          }
+        ]
+      },
+      "state": "reviewed"
     },
     {
       "key": "wow:monster:foreman-rhahkzor/reaction/no-sell",
@@ -20077,6 +20574,14 @@
           "items": {
             "official": "e991d6f374755dc1ee9efbae6a71024efcff59c99ff8d73d89a5b4847e4a6751"
           }
+        },
+        "played": {
+          "at": "2026-12-08T07:46:24.754Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-gelihast-legendary-intercept",
+          "client": "gm",
+          "rule": "79e688b92bcdad59b843761ac3ef50d64ff624465bccfcb6cdc700e120210b7b"
         }
       },
       "why": "Movement without opportunity attacks tied to an attack; only an expend-use stub exists.",
@@ -20112,7 +20617,7 @@
         ],
         "origin": "Gelihast"
       },
-      "state": "reviewed"
+      "state": "played"
     },
     {
       "key": "wow:monster:gelihast/legendary/strike",
@@ -24358,7 +24863,7 @@
       "edition": "2024",
       "owner": "Illidan Stormrage",
       "section": "trait",
-      "identifier": "aura-of-dread",
+      "identifier": "wow-illidan-stormrage-aura-of-dread",
       "page": 232,
       "srd": false,
       "text": {
@@ -24413,11 +24918,91 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-wow5-07",
+          "at": "2026-12-08T07:28:37.007Z",
+          "core": "0.301.0",
+          "rule": "b9bb927a1637ff5a767434fb251c593a268e54b4d9459d00908fe368284ddfca"
+        },
+        "reading": {
+          "at": "2026-12-08T07:29:01.209Z",
+          "core": "0.301.0",
+          "rule": "b9bb927a1637ff5a767434fb251c593a268e54b4d9459d00908fe368284ddfca",
+          "item": "607efeff5c9a2b942441c7ccacb088d0e98add6ecf324b22a0481165500237d3",
+          "delta": [
+            "emanation"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "aura-of-dread",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T07:29:01.210Z",
+          "core": "0.301.0",
+          "rule": "b9bb927a1637ff5a767434fb251c593a268e54b4d9459d00908fe368284ddfca",
+          "emits": "e227ed3cb44c94fa5b73d5c4eb3a16d6998920f5a6428832af68b1661387c5d5",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "607efeff5c9a2b942441c7ccacb088d0e98add6ecf324b22a0481165500237d3"
+          }
         }
       },
       "why": "Start-of-turn save and damage in an emanation; the engine reads the healing block but not the aura trigger.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "MAu2HNcaRJpoQyZv": "wow-illidan-stormrage-aura-of-dread"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Each creature that begins its turn near Illidan must save against the dread aura.",
+        "entry": {
+          "emanation": {
+            "on": "turnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "turnStart"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "denies": "healing"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "ends": "bearerTurnEnd"
+            }
+          }
+        ],
+        "origin": "Illidan Stormrage"
+      },
+      "state": "gated"
     },
     {
       "key": "wow:monster:illidan-stormrage/trait/legendary-resistance",
@@ -26630,7 +27215,7 @@
       "edition": "2024",
       "owner": "King Gordok",
       "section": "action",
-      "identifier": "barbarous-blade",
+      "identifier": "wow-king-gordok-barbarous-blade",
       "page": 195,
       "srd": false,
       "text": {
@@ -26682,11 +27267,104 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-wow5-07",
+          "at": "2026-12-08T07:28:37.007Z",
+          "core": "0.301.0",
+          "rule": "645ae75dbe9f3c640d2488e2e993707608fbc4eed3d2289f31e38087df437c7e",
+          "person": true,
+          "because": "actionEnds"
+        },
+        "reading": {
+          "at": "2026-12-08T07:29:01.217Z",
+          "core": "0.301.0",
+          "rule": "645ae75dbe9f3c640d2488e2e993707608fbc4eed3d2289f31e38087df437c7e",
+          "item": "030da4317e3681a81e122f3b7f8b261f9b55ae33fc121a4d0168f6a1c6b64f93",
+          "delta": [
+            "actionEnds",
+            "effectDurations",
+            "endsWhen",
+            "onHit"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "barbarous-blade",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T07:29:01.217Z",
+          "core": "0.301.0",
+          "rule": "645ae75dbe9f3c640d2488e2e993707608fbc4eed3d2289f31e38087df437c7e",
+          "emits": "9eaa51eaebfdf31bb7efebbd9b598e3f44e9a20c7dcc4b2fb5ecd1ee32780cd8",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "030da4317e3681a81e122f3b7f8b261f9b55ae33fc121a4d0168f6a1c6b64f93"
+          }
         }
       },
       "why": "Rending wound save and start-of-turn loss are read by the engine, but the wound's ending events (a minute, healing, stanching) are not in the data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "Acae9iqfg2BM2SDn": "wow-king-gordok-barbarous-blade"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A hit forces the wound save; the wound closes after a minute, on magical healing, or when stanched.",
+        "entry": {
+          "onHit": {
+            "save": "WiLvMkPqd1NmlSlM"
+          },
+          "effectDurations": {
+            "rSlo6RCnBGLYjB39": {
+              "seconds": 60
+            }
+          },
+          "endsWhen": {
+            "healedByMagic": true
+          },
+          "actionEnds": {
+            "rSlo6RCnBGLYjB39": {
+              "by": "bearer",
+              "roll": "check"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "affects": "target"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "target-state",
+            "count": 1
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "King Gordok"
+      },
+      "state": "gated"
     },
     {
       "key": "wow:monster:king-gordok/action/boulder",
@@ -28097,10 +28775,25 @@
             "by": "triage-w14s-16",
             "confidence": 0.6
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reread-wow5-01",
+            "at": "2026-12-08T07:28:03.689Z",
+            "confidence": 0.7,
+            "reading": {
+              "core": "0.301.0",
+              "sha": "54792044a662ae166e83739f0757827f197981b94991d2a7d4f7fb776324e85f"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key",
+              "use-time-choice"
+            ]
+          }
         }
       },
       "why": "Many riders: kill at zero, aura benefits and attunement changes; data has attack and some effects only.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -28793,7 +29486,7 @@
       "edition": "2024",
       "owner": "Lord Godfrey",
       "section": "action",
-      "identifier": "cursed-bullet",
+      "identifier": "wow-lord-godfrey-cursed-bullet",
       "page": 213,
       "srd": false,
       "text": {
@@ -28858,11 +29551,123 @@
               }
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-wow5-07",
+          "at": "2026-12-08T07:28:37.007Z",
+          "core": "0.301.0",
+          "rule": "23f27fd1b484bc67077dcdd4ff4ec9d3276faea4aa820f792d51f3185d8bc895",
+          "person": true,
+          "because": "triggers"
+        },
+        "reading": {
+          "at": "2026-12-08T07:29:01.224Z",
+          "core": "0.301.0",
+          "rule": "23f27fd1b484bc67077dcdd4ff4ec9d3276faea4aa820f792d51f3185d8bc895",
+          "item": "200e81970b244e48bb6cce8b2115c21ca286931772fa19457bdd15df28ae71a1",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "cursed-bullet",
+          "carried": [],
+          "dropped": [
+            "triggers"
+          ]
+        },
+        "gates": {
+          "at": "2026-12-08T07:29:01.224Z",
+          "core": "0.301.0",
+          "rule": "23f27fd1b484bc67077dcdd4ff4ec9d3276faea4aa820f792d51f3185d8bc895",
+          "emits": "cd3469122007f1f82319d915a9ca5a053c10e4e9211836895d1622a58c0b9c6b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "200e81970b244e48bb6cce8b2115c21ca286931772fa19457bdd15df28ae71a1"
+          }
         }
       },
       "why": "Engine reads the start-of-turn damage, but the end-of-turn repeat save that ends the poison and the one-minute cap are not read.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "Z9Ko8aWM8rN8Icbk": "wow-lord-godfrey-cursed-bullet"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A hit poisons the target, who saves again at the end of each turn to shake it off.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "startOfTurn",
+              "via": "effect",
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "bearer",
+                  "activity": "1jZ4cXUPX4ECYjJP"
+                }
+              ]
+            },
+            {
+              "on": "hit",
+              "do": [
+                {
+                  "type": "status",
+                  "status": "poisoned"
+                }
+              ]
+            },
+            {
+              "on": "endOfTurn",
+              "via": "effect",
+              "do": [
+                {
+                  "type": "resave"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "condition": {
+                "applied": "poisoned"
+              }
+            }
+          },
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "ends": "savedSave"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          }
+        ],
+        "origin": "Lord Godfrey"
+      },
+      "state": "gated"
     },
     {
       "key": "wow:monster:lord-godfrey/action/multiattack",
@@ -29051,10 +29856,52 @@
         "triaged": {
           "by": "triage-w14-47",
           "at": "2026-12-01T10:52:01.072Z",
-          "confidence": 0.85
+          "confidence": 0.85,
+          "reread": {
+            "by": "reread-wow5-01",
+            "at": "2026-12-08T07:28:03.689Z",
+            "confidence": 0.75,
+            "reading": {
+              "core": "0.301.0",
+              "sha": "9014dbfceea4afd6ce1ed364c9a530443b4d33913416b42d59e92e4a7ec33726"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "failedSave"
+                },
+                "expect": {
+                  "ends": "bearerTurnEnd"
+                }
+              },
+              {
+                "given": {
+                  "moment": "enter"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              },
+              {
+                "given": {
+                  "moment": "turnStart"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key",
+              "ongoing-effect",
+              "death-trigger"
+            ]
+          }
         }
       },
       "why": "Random table of area effects, repeated saves, ongoing damage, difficult terrain zones; far beyond the plain activities.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -34774,6 +35621,14 @@
           "items": {
             "official": "3fc20212735832a88537a48b1de41c2df5085fdb6513f1924e1f45e7b2e5cc70"
           }
+        },
+        "played": {
+          "at": "2026-12-08T07:52:09.997Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-prince-tortheldrin-mythic-fel-rush",
+          "client": "gm",
+          "rule": "c4121d5f5f6a99ef8a834e3d7ccf87a3a2fa1828e3d56f9358320cccaa00c454"
         }
       },
       "why": "Movement without opportunity attacks tied to a save against creatures passed; data has only the save.",
@@ -34815,7 +35670,7 @@
         ],
         "origin": "Prince Tortheldrin"
       },
-      "state": "reviewed"
+      "state": "played"
     },
     {
       "key": "wow:monster:prince-tortheldrin/reaction/counterspell",
@@ -40199,7 +41054,7 @@
       "edition": "2024",
       "owner": "Sylvanas Windrunner",
       "section": "action",
-      "identifier": "windrunners-bow",
+      "identifier": "wow-sylvanas-windrunner-windrunners-bow",
       "page": 254,
       "srd": false,
       "text": {
@@ -40253,11 +41108,93 @@
               "no-key"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-wow5-08",
+          "at": "2026-12-08T07:28:08.547Z",
+          "core": "0.301.0",
+          "rule": "d0a680332fd9fa1ca5027f52b5e1b9c92af77908c6b9f4b9e7924a7da5faffa8",
+          "person": true,
+          "because": "effectDurations"
+        },
+        "reading": {
+          "at": "2026-12-08T07:29:01.250Z",
+          "core": "0.301.0",
+          "rule": "d0a680332fd9fa1ca5027f52b5e1b9c92af77908c6b9f4b9e7924a7da5faffa8",
+          "item": "e2d62aa261546189ba8d8b7ffc16093accf826bdbde5187cb245efac5a8b40e2",
+          "delta": [
+            "effectDurations",
+            "onHit"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "windrunners-bow",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T07:29:01.250Z",
+          "core": "0.301.0",
+          "rule": "d0a680332fd9fa1ca5027f52b5e1b9c92af77908c6b9f4b9e7924a7da5faffa8",
+          "emits": "03a60d2e9fe01a74155ee14fcd02bc9f1daa358de1788567226605b6bd8a5f55",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "e2d62aa261546189ba8d8b7ffc16093accf826bdbde5187cb245efac5a8b40e2"
+          }
         }
       },
       "why": "Start-of-turn loss is read by engine, but the end on 1 minute or on healing by a spell is missing from the effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "sxSpKGUdI7xVjXdE": "wow-sylvanas-windrunner-windrunners-bow"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A hit makes the target save against the wound, which lasts at most one minute.",
+        "entry": {
+          "onHit": {
+            "save": "VcNTeX0l4atiZsTU"
+          },
+          "effectDurations": {
+            "S3E8zfQHWnxe5VUX": {
+              "seconds": 60
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "hit"
+            },
+            "expect": {
+              "affects": "target"
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "no-key",
+            "count": 1
+          },
+          {
+            "unexpressed": "target-state",
+            "count": 1
+          }
+        ],
+        "origin": "Sylvanas Windrunner"
+      },
+      "state": "gated"
     },
     {
       "key": "wow:monster:sylvanas-windrunner/bonus/shadow-step",
@@ -40359,7 +41296,7 @@
       "edition": "2024",
       "owner": "Sylvanas Windrunner",
       "section": "legendary",
-      "identifier": "veil-of-darkness",
+      "identifier": "wow-sylvanas-windrunner-veil-of-darkness",
       "page": 254,
       "srd": false,
       "text": {
@@ -40429,11 +41366,121 @@
               "use-limit"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-wow5-08",
+          "at": "2026-12-08T07:28:08.547Z",
+          "core": "0.301.0",
+          "rule": "bc48991a523cbc87246010afdb22e000c3a47cfe1bf5fde75797d650f2629d78"
+        },
+        "reading": {
+          "at": "2026-12-08T07:29:01.255Z",
+          "core": "0.301.0",
+          "rule": "bc48991a523cbc87246010afdb22e000c3a47cfe1bf5fde75797d650f2629d78",
+          "item": "adb4a9253e3fbde2c97d6ce8a94a87e68a1c2ac2b6b83d3035488d6f45ba1e56",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "veil-of-darkness",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T07:29:01.255Z",
+          "core": "0.301.0",
+          "rule": "bc48991a523cbc87246010afdb22e000c3a47cfe1bf5fde75797d650f2629d78",
+          "emits": "f90a633ada04786c3d801b8c982244e0ccb076ee37c223ebace02c5fe831a538",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "adb4a9253e3fbde2c97d6ce8a94a87e68a1c2ac2b6b83d3035488d6f45ba1e56"
+          }
+        },
+        "reviewed": {
+          "by": "reviewer-wow5-03",
+          "at": "2026-12-08T07:30:32.149Z",
+          "agrees": true,
+          "rule": "bc48991a523cbc87246010afdb22e000c3a47cfe1bf5fde75797d650f2629d78",
+          "confidence": 0.75
         }
       },
       "why": "Area persists and damages creatures starting turn or entering first time; once-until-next-turn limit; data lacks it.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "IWMEJmRgdlK3Up1f": "wow-sylvanas-windrunner-veil-of-darkness"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature entering the dark sphere or starting its turn inside it makes the save again.",
+        "entry": {
+          "triggers": [
+            {
+              "on": [
+                "enter",
+                "turnStart"
+              ],
+              "do": [
+                {
+                  "type": "replay",
+                  "activity": "jEKn9hlP2ADZQwxe"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "enter"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "moment": "turnStart"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "blinded"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "use-limit",
+            "count": 1
+          },
+          {
+            "unexpressed": "no-key",
+            "count": 3
+          }
+        ],
+        "origin": "Sylvanas Windrunner"
+      },
+      "state": "reviewed"
     },
     {
       "key": "wow:monster:sylvanas-windrunner/trait/avoidance",
@@ -46903,10 +47950,72 @@
             "by": "triage-w14-58",
             "confidence": 0.65
           }
+        },
+        "drafted": {
+          "by": "drafter-wow5-01",
+          "at": "2026-12-08T07:28:20.383Z",
+          "core": "0.301.0",
+          "rule": "372f57e46d967b15efa1e4380c9f903943c6028ff9e68ccf2c6e3da66f04da22",
+          "person": true,
+          "because": "emanation"
+        },
+        "gates": {
+          "at": "2026-12-08T07:29:01.261Z",
+          "core": "0.301.0",
+          "rule": "372f57e46d967b15efa1e4380c9f903943c6028ff9e68ccf2c6e3da66f04da22",
+          "emits": "0cc559ef14d1eaaf38f3aa0811462b780746c6169ccb9a42957ad36af163e67b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "bdadef3fdf604606650901542876e77ba51c7b82e071f63514181f1f50b3b6a8"
+          }
         }
       },
       "why": "Damage at the end of each of the caster's turns needs a turn-end trigger; light, immunity and attack advantage are in the effect.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "At the end of each of the caster's turns its chosen foes in 5 feet are burned; the caster glows while it lasts.",
+        "entry": {
+          "emanation": {
+            "on": "ownTurnEnd",
+            "activity": "YVo2NJfvPxPrSCHm",
+            "affects": "enemy",
+            "whileActive": true
+          },
+          "light": {
+            "on": "effect",
+            "bright": 20,
+            "dim": 30,
+            "units": "ft"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "moment": "ownTurnEnd"
+            },
+            "expect": {
+              "subjected": "activity"
+            }
+          },
+          {
+            "given": {},
+            "expect": {
+              "sheds": "light"
+            }
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "wow:spell:consecration",
@@ -47700,10 +48809,66 @@
             "by": "triage-w14-58",
             "confidence": 0.6
           }
+        },
+        "drafted": {
+          "by": "drafter-wow5-01",
+          "at": "2026-12-08T07:28:20.383Z",
+          "core": "0.301.0",
+          "rule": "c6caf3dde94a2733988d82647728d6843cf0f54d42e9ac27e0a0947770e7579f",
+          "person": true,
+          "because": "difficultTerrain"
+        },
+        "gates": {
+          "at": "2026-12-08T07:29:01.263Z",
+          "core": "0.301.0",
+          "rule": "c6caf3dde94a2733988d82647728d6843cf0f54d42e9ac27e0a0947770e7579f",
+          "emits": "8d5c87a79907bcd352318b007c48b7564a200d1040f424592460dcd04e83dc85",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "36a2cdc244b2e51bf8d67fdd776f7dfd3782418776fb56f84afc055b3e1e187d"
+          }
         }
       },
       "why": "Save damage is in data, but no template and no difficult terrain region lasting until the end of the next turn.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Places the 20-foot sphere and leaves its ground hard to cross until the end of the caster's next turn.",
+        "entry": {
+          "selfZone": {
+            "XST23YKVvvXOrXoa": {
+              "type": "sphere",
+              "size": 20,
+              "units": "ft"
+            }
+          },
+          "difficultTerrain": {
+            "lingers": "casterNextTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {
+              "roll": "savedSave"
+            },
+            "expect": {
+              "damage": {
+                "fraction": 0.5
+              }
+            }
+          }
+        ]
+      },
+      "state": "gated"
     },
     {
       "key": "wow:spell:explosive-trap",
@@ -49500,9 +50665,19 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "reader-wow5-01",
+          "at": "2026-12-08T07:26:33.987Z",
+          "confidence": 0.8,
+          "keys": [
+            "triggers"
+          ]
+        }
+      },
+      "why": "Official has the initial heal and a turnStart heal activity, but the per-turn heal needs a trigger and the early end after 24 HP restored is in no data; plutonium unchecked.",
+      "state": "triaged"
     },
     {
       "key": "wow:spell:remorseless-winter",
@@ -50217,9 +51392,19 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "reader-wow5-01",
+          "at": "2026-12-08T07:26:33.987Z",
+          "confidence": 0.8,
+          "keys": [
+            "triggers"
+          ]
+        }
+      },
+      "why": "Official covers the initial save and a manual burst activity; the delayed start-of-next-turn save on the target and its 10 ft emanation, and the marker's end, need a trigger; plutonium unchecked.",
+      "state": "triaged"
     },
     {
       "key": "wow:spell:soul-reap",

@@ -1,0 +1,49 @@
+{
+  "scenario": "wow/wow-monster-prince-tortheldrin-mythic-fel-rush",
+  "key": "wow:monster:prince-tortheldrin/mythic/fel-rush",
+  "rule": "c4121d5f5f6a99ef8a834e3d7ccf87a3a2fa1828e3d56f9358320cccaa00c454",
+  "origin": "official",
+  "client": "gm",
+  "manual": false,
+  "manualBecause": [],
+  "checks": 2,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowPrinceTorthmG.9hMLmUYDpCYTnDqh",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "wowPrinceTorthmG",
+      "id": "9hMLmUYDpCYTnDqh",
+      "actorUuid": "Compendium.dnd-world-warcraft.actors.Actor.wowPrinceTorthmG"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "o0i9KXvNUf9fzATA": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "o0i9KXvNUf9fzATA"
+    },
+    {
+      "force": "savedSave"
+    },
+    {
+      "check": "expect.damage.fraction=0.5;given.roll=savedSave"
+    },
+    {
+      "use": "o0i9KXvNUf9fzATA"
+    },
+    {
+      "check": "expect.denies=opportunityAttacks"
+    }
+  ]
+}

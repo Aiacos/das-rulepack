@@ -1,0 +1,48 @@
+{
+  "scenario": "wow/wow-monster-pustulant-monstrosity-trait-pestilent-pustules",
+  "key": "wow:monster:pustulant-monstrosity/trait/pestilent-pustules",
+  "rule": "0b2c6f88065efa1e8fd86cdf8af1e8a7e0307240d66a2dd59b0270122d72ff72",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.attackerTakes",
+    "given.activity",
+    "given.moment.isHit"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowPustulantMo4p.xR40nLg2AqiCMkI1",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "wowPustulantMo4p",
+      "id": "xR40nLg2AqiCMkI1",
+      "actorUuid": "Compendium.dnd-world-warcraft.actors.Actor.wowPustulantMo4p"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "ygrSWyW74qN5CGhi": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "ygrSWyW74qN5CGhi"
+    },
+    {
+      "advance": "isHit"
+    },
+    {
+      "check": "expect.attackerTakes=activity;given.activity=melee;given.moment=isHit"
+    }
+  ]
+}

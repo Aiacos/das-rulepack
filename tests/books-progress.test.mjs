@@ -4,7 +4,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 const require = createRequire(import.meta.url);
-import { README, RULES_DOC, DOCS_URL, GENERATED, CATALOG, FOUNDRY, bar, differences, figures, foundryPackage, parts, PARTS, renderBooks,
+import { README, RULES_DOC, DOCS_URL, GENERATED, CATALOG, FOUNDRY, bar, readiness, readinessOf, readinessByBook, differences, figures, foundryPackage, parts, PARTS, renderBooks,
   renderRules, renderSummary, heldRules, kindLabel, catalogKind }
   from "../tools/books-progress.mjs";
 import { HELD_REASONS } from "../tools/pipeline/generate.mjs";
@@ -77,6 +77,30 @@ describe("progress by rulebook", () => {
     expect(figures(book("XPHB"))).toMatchObject({ refined: 3 });
     expect(figures(book("XPHB")).pack).toBeGreaterThanOrEqual(1);
     expect(figures(book("MPMM")).uncounted.map(rule => rule.identifier)).toEqual(["life-sense"]);
+  });
+
+  it("puts every registry record in exactly one readiness cell, and a book at 100% only when none is open", () => {
+    expect(readiness({ state: "played", verdict: "entry" })).toBe("played");
+    expect(readiness({ state: "played", verdict: "core" })).toBe("played");   // tested first: a play outranks a reading
+    expect(readiness({ state: "triaged", verdict: "core" })).toBe("core");
+    expect(readiness({ state: "triaged", verdict: "data" })).toBe("noWork");
+    expect(readiness({ state: "triaged", verdict: "none" })).toBe("noWork");
+    for ( const open of [{ state: "inventoried" }, { state: "triaged", verdict: "entry" }, { state: "reviewed", verdict: "entry" },
+      { state: "triaged", verdict: "unverifiable" }, { state: "triaged", verdict: "code" }] ) expect(readiness(open)).toBe("open");
+    const r = readinessOf([{ state: "played" }, { state: "triaged", verdict: "core" }, { state: "triaged", verdict: "none" }, { state: "gated", verdict: "entry" }]);
+    expect(r).toEqual({ total: 4, played: 1, core: 1, noWork: 1, open: 1, ready: 3 });
+    expect(readinessOf([{ state: "played" }, { state: "triaged", verdict: "data" }])).toMatchObject({ open: 0, ready: 2, total: 2 });
+    const block = renderBooks();
+    const from = block.indexOf("### Ready in play, official Foundry modules"), to = block.indexOf("### A. Published as an official Foundry VTT module");
+    expect(from).toBeGreaterThan(0);
+    expect(to).toBeGreaterThan(from);
+    const published = readinessByBook().filter(({ book: b }) => foundryPackage(b.code));
+    expect(published.length).toBeGreaterThan(0);
+    for ( const { book: b, r: cells } of published ) {
+      expect(cells.played + cells.core + cells.noWork + cells.open, b.code).toBe(cells.total);
+      expect(block.slice(from, to)).toContain(`| ${b.code} | ${b.name} | ${cells.total} | ${cells.core} | ${cells.played} | ${cells.noWork} | ${cells.open} | ${bar(cells.ready, cells.total)} |`);
+    }
+    expect(block.slice(from, to)).toContain(`| **Total** | ${published.length} books |`);
   });
 
   it("draws a bar of ten cells", () => {

@@ -1,0 +1,63 @@
+{
+  "scenario": "wow/wow-spell-hand-of-guldan",
+  "key": "wow:spell:hand-of-guldan",
+  "rule": "053af8bb9b915d46f0fab761768795cf2b8242bde0e983ac7737b13cc2b5fdf7",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.subjected",
+    "given.moment.enter",
+    "given.moment.turnEnd"
+  ],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowsplHandGuldan",
+      "uuid": "Compendium.dnd-world-warcraft.spells.Item.wowsplHandGuldan",
+      "kind": "spell"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "OViUGo29ghlddB21": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "OViUGo29ghlddB21"
+    },
+    {
+      "force": "savedSave"
+    },
+    {
+      "check": "expect.damage.fraction=0.5;given.roll=savedSave"
+    },
+    {
+      "use": "OViUGo29ghlddB21"
+    },
+    {
+      "advance": "enter"
+    },
+    {
+      "check": "expect.subjected=activity;given.moment=enter"
+    },
+    {
+      "use": "OViUGo29ghlddB21"
+    },
+    {
+      "advance": "turnEnd"
+    },
+    {
+      "check": "expect.subjected=activity;given.moment=turnEnd"
+    }
+  ]
+}

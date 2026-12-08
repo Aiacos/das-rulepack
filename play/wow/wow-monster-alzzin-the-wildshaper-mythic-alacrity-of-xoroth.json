@@ -1,0 +1,33 @@
+{
+  "scenario": "wow/wow-monster-alzzin-the-wildshaper-mythic-alacrity-of-xoroth",
+  "key": "wow:monster:alzzin-the-wildshaper/mythic/alacrity-of-xoroth",
+  "rule": "ce85ad3b72f0c535099ed878b7cdebd96350ee7a8abb072b860c9b32bc3856a8",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "use"
+  ],
+  "checks": 0,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowAlzzintheWiZ5.Cyw5APWOXrfavUT7",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "wowAlzzintheWiZ5",
+      "id": "Cyw5APWOXrfavUT7",
+      "actorUuid": "Compendium.dnd-world-warcraft.actors.Actor.wowAlzzintheWiZ5"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {},
+    "area": []
+  },
+  "steps": []
+}

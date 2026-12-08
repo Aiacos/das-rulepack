@@ -95,6 +95,12 @@ Where things are: `README.md` (project, the generated status block "📚 Progres
     numbers. Static readings and live play are never merged into one number: "covered" (a comparison by name),
     "validated" (the engine's validator) and "played" (a running world) stay separate. No separate `STATUS.md` is kept;
     `TODO.md` keeps the history, the README block only the present state.
+    **Every round of work ends with the block refreshed, without exception** (a pipeline round, a play, an upstream or
+    module release check), even when no rule is emitted and no figure moves: run `npm run books` and report whether the
+    figures changed.
+    **After every live play**: once a class, subclass, feature, feat, species trait, item, spell or monster feature has
+    been played in the game world and the run recorded (`npm run played`), run `npm run books` and commit the block with
+    the play data, before starting anything else, so the "played" figures never lag the plays.
 18. **The character's own features first.** Before judging whether a play was right, and before writing, reviewing or
     reporting a rule about something a character did, read the features of the class and subclass that character is
     playing, its feats, its species traits and the properties of what it holds, at its level and in the edition it uses:

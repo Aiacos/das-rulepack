@@ -1,0 +1,63 @@
+{
+  "scenario": "wow/wow-spell-rain-of-fire",
+  "key": "wow:spell:rain-of-fire",
+  "rule": "5702ec35a66cbf549cac773ca5059da9197bf8a1d7ce04acb1389d5b0995d88f",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.subjected",
+    "given.moment.enter",
+    "given.moment.turnEnd"
+  ],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": "Lanceur",
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowsplRainFire00",
+      "uuid": "Compendium.dnd-world-warcraft.spells.Item.wowsplRainFire00",
+      "kind": "spell"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "53hD1qnuFp9nctJP": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "53hD1qnuFp9nctJP"
+    },
+    {
+      "force": "savedSave"
+    },
+    {
+      "check": "expect.damage.fraction=0.5;given.roll=savedSave"
+    },
+    {
+      "use": "53hD1qnuFp9nctJP"
+    },
+    {
+      "advance": "enter"
+    },
+    {
+      "check": "expect.subjected=activity;given.moment=enter"
+    },
+    {
+      "use": "53hD1qnuFp9nctJP"
+    },
+    {
+      "advance": "turnEnd"
+    },
+    {
+      "check": "expect.subjected=activity;given.moment=turnEnd"
+    }
+  ]
+}

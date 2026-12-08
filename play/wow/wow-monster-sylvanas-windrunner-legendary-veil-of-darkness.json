@@ -1,0 +1,66 @@
+{
+  "scenario": "wow/wow-monster-sylvanas-windrunner-legendary-veil-of-darkness",
+  "key": "wow:monster:sylvanas-windrunner/legendary/veil-of-darkness",
+  "rule": "bc48991a523cbc87246010afdb22e000c3a47cfe1bf5fde75797d650f2629d78",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.subjected",
+    "given.moment.enter",
+    "given.moment.turnStart"
+  ],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowSylvanasWinqT.IWMEJmRgdlK3Up1f",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "wowSylvanasWinqT",
+      "id": "IWMEJmRgdlK3Up1f",
+      "actorUuid": "Compendium.dnd-world-warcraft.actors.Actor.wowSylvanasWinqT"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "jEKn9hlP2ADZQwxe": null
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "jEKn9hlP2ADZQwxe"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=blinded;given.roll=failedSave"
+    },
+    {
+      "use": "jEKn9hlP2ADZQwxe"
+    },
+    {
+      "advance": "enter"
+    },
+    {
+      "check": "expect.subjected=activity;given.moment=enter"
+    },
+    {
+      "use": "jEKn9hlP2ADZQwxe"
+    },
+    {
+      "advance": "turnStart"
+    },
+    {
+      "check": "expect.subjected=activity;given.moment=turnStart"
+    }
+  ]
+}

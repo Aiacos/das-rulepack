@@ -1,0 +1,45 @@
+{
+  "scenario": "wow/wow-monster-pandarian-dragon-turtle-action-bite",
+  "key": "wow:monster:pandarian-dragon-turtle/action/bite",
+  "rule": "6ef7ca11a7b25affb0b8a5ee740b181720b141560d827a3bd7225b6688de65a8",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "given.targetSizeAtMost.unmet"
+  ],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowPandarianDrtu.gfaFpB35VhOCHPHh",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "wowPandarianDrtu",
+      "id": "gfaFpB35VhOCHPHh",
+      "actorUuid": "Compendium.dnd-world-warcraft.actors.Actor.wowPandarianDrtu"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "0GR548UIpT3RIAKh": 5
+    },
+    "area": []
+  },
+  "steps": [
+    {
+      "use": "0GR548UIpT3RIAKh"
+    },
+    {
+      "force": "hit"
+    },
+    {
+      "check": "expect.condition.applied=grappled;given.roll=hit;given.targetSizeAtMost=lg"
+    }
+  ]
+}

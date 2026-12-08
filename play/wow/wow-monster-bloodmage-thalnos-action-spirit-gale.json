@@ -1,0 +1,54 @@
+{
+  "scenario": "wow/wow-monster-bloodmage-thalnos-action-spirit-gale",
+  "key": "wow:monster:bloodmage-thalnos/action/spirit-gale",
+  "rule": "0cac2344c796f7d8b54a4ed6ee9e7fe27a7bf8d86facb15e708c0ce786b9fe79",
+  "origin": "official",
+  "client": "gm",
+  "manual": false,
+  "manualBecause": [],
+  "checks": 2,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowBloodmageThtE.mWuoG9mckIW3cYUv",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "wowBloodmageThtE",
+      "id": "mWuoG9mckIW3cYUv",
+      "actorUuid": "Compendium.dnd-world-warcraft.actors.Actor.wowBloodmageThtE"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "R8yQnTOywHYgeotK": 60
+    },
+    "area": [
+      "R8yQnTOywHYgeotK"
+    ]
+  },
+  "steps": [
+    {
+      "use": "R8yQnTOywHYgeotK"
+    },
+    {
+      "force": "failedSave"
+    },
+    {
+      "check": "expect.condition.applied=restrained;given.roll=failedSave"
+    },
+    {
+      "use": "R8yQnTOywHYgeotK"
+    },
+    {
+      "force": "savedSave"
+    },
+    {
+      "check": "expect.damage.fraction=0.5;given.roll=savedSave"
+    }
+  ]
+}
