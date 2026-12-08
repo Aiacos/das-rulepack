@@ -7068,6 +7068,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-07T23:27:21.334Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-feature-fighter-cavalier-7-warding-maneuver",
+          "client": "gm",
+          "rule": "e95628edfe85742126c55a6621f4d76fa92269e90864592b535d0dda5b3188d8"
+        },
         "gates": {
           "at": "2026-12-07T23:19:24.541Z",
           "core": "0.301.0",
@@ -7084,14 +7092,6 @@
           "items": {
             "ddb-importer": "e278ef601c06d4703333e68b3d44013b735a29a83f43da0e855086a45142d2e8"
           }
-        },
-        "played": {
-          "at": "2026-12-07T23:27:21.334Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xge/xge-feature-fighter-cavalier-7-warding-maneuver",
-          "client": "gm",
-          "rule": "e95628edfe85742126c55a6621f4d76fa92269e90864592b535d0dda5b3188d8"
         }
       },
       "why": "no item data; reaction die added to AC of an ally hit, then resistance if still hit; limited uses by Con",
@@ -9835,18 +9835,10 @@
           "keys": [],
           "similar": []
         },
-        "played": {
-          "at": "2026-12-07T14:44:46.496Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xge/xge-feature-paladin-redemption-7-aura-of-the-guardian",
-          "client": "gm",
-          "rule": "eca3d1f623ca9239d606f19231d37ff1d79bf86de1ab12a0f174300092ddbeee"
-        },
         "gates": {
-          "at": "2026-12-07T14:11:54.828Z",
+          "at": "2026-12-08T02:11:16.244Z",
           "core": "0.301.0",
-          "rule": "eca3d1f623ca9239d606f19231d37ff1d79bf86de1ab12a0f174300092ddbeee",
+          "rule": "1634314ab987021181389c8edbbda92c0ea34d4ea64d1f07468e53569d381a47",
           "emits": "37625d4da27eea2cdae51ba307b256d8ef29f6859ce1a2006de0ca39ed8a695d",
           "passed": [
             "schema",
@@ -9859,6 +9851,14 @@
           "items": {
             "ddb-importer": "74c2f0a3661565739fee929749dd1060200abe8ae0b4d39e11c18e0e0205cf6b"
           }
+        },
+        "played": {
+          "at": "2026-12-08T02:15:28.432Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-feature-paladin-redemption-7-aura-of-the-guardian",
+          "client": "gm",
+          "rule": "1634314ab987021181389c8edbbda92c0ea34d4ea64d1f07468e53569d381a47"
         }
       },
       "why": "no item data; reaction to take damage meant for a creature in aura, unreducible, range scales with level",
@@ -9898,8 +9898,8 @@
         ],
         "engineered": {
           "by": "engineer-opus-xge-r3-05",
-          "at": "2026-12-07T14:11:27.571Z",
-          "leavesNote": "The 30 ft reach from level 18 (the engine has no level fact for the reactor); the paladin's own resistances still reduce the moved damage."
+          "at": "2026-12-08T02:11:04.293Z",
+          "leavesNote": "The 30 ft reach from level 18 (no level fact for the reactor); the paladin's own resistances still reduce the moved damage. Shielding a hostile creature is the table's."
         },
         "origin": "Redemption 7"
       },
@@ -10918,18 +10918,10 @@
           "keys": [],
           "similar": []
         },
-        "played": {
-          "at": "2026-12-07T14:50:45.979Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xge/xge-feature-ranger-monster-slayer-11-magic-users-nemesis",
-          "client": "gm",
-          "rule": "4fd17ab10e44cdc12b2eab29806f9f53b075d7fc817ef964d888aec1c93f4fab"
-        },
         "gates": {
-          "at": "2026-12-07T14:11:54.831Z",
+          "at": "2026-12-08T02:11:16.245Z",
           "core": "0.301.0",
-          "rule": "4fd17ab10e44cdc12b2eab29806f9f53b075d7fc817ef964d888aec1c93f4fab",
+          "rule": "3a671d0a465af6d7eeee0247b06cd80bd0cf0355c3ebeea995542ff9c5057c0b",
           "emits": "76ad92fdfa21f0ad19f5916b84dbb0ca143318c359efef5edac74dc31df2ff21",
           "passed": [
             "schema",
@@ -10942,6 +10934,14 @@
           "items": {
             "ddb-importer": "9cf662e2e9ce4b0ab414a4e86e2573e837bacfac9a4d21a92b717c81866446c4"
           }
+        },
+        "played": {
+          "at": "2026-12-08T02:17:06.923Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-feature-ranger-monster-slayer-11-magic-users-nemesis",
+          "client": "gm",
+          "rule": "3a671d0a465af6d7eeee0247b06cd80bd0cf0355c3ebeea995542ff9c5057c0b"
         }
       },
       "why": "no item data; reaction: target casting or teleporting makes a save vs your DC or the spell fails; once per rest",
@@ -10982,8 +10982,8 @@
         ],
         "engineered": {
           "by": "engineer-opus-xge-r3-08",
-          "at": "2026-12-07T14:11:32.840Z",
-          "leavesNote": "Foiling a teleport that is not a spell cast has no engine window and stays with the table; the save DC is whatever the importer item's save activity computes."
+          "at": "2026-12-08T02:11:06.174Z",
+          "leavesNote": "Foiling a teleport, or a spell cast by a non-hostile creature, has no engine window and stays with the table; the save DC is what the importer item's save activity computes."
         },
         "origin": "Monster Slayer 11"
       },

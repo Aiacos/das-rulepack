@@ -4120,18 +4120,10 @@
             ]
           }
         },
-        "played": {
-          "at": "2026-12-07T16:01:28.985Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-feature-artificer-alchemist-5-alchemical-savant",
-          "client": "gm",
-          "rule": "e79ae6a45fdfb29819f44e91a16b52edd8109df92729ed176eade9a7d0fe6239"
-        },
         "gates": {
-          "at": "2026-12-07T15:45:49.317Z",
+          "at": "2026-12-08T02:05:18.076Z",
           "core": "0.301.0",
-          "rule": "e79ae6a45fdfb29819f44e91a16b52edd8109df92729ed176eade9a7d0fe6239",
+          "rule": "f0271482f63638468de05b6c84ec36db9b9241e40be471c71d5cc98754ecd75b",
           "emits": "b583ef9447d85cc44defa814b093b462c2cac98e200807a9232bd1f0f35a12c5",
           "passed": [
             "schema",
@@ -4144,13 +4136,21 @@
           "items": {
             "official": "66bd1d579808d6250f3ab31811951f10a09ecd95dad6f65f42a5c9749d2ed848"
           }
+        },
+        "played": {
+          "at": "2026-12-08T02:10:33.589Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-alchemist-5-alchemical-savant",
+          "client": "gm",
+          "rule": "f0271482f63638468de05b6c84ec36db9b9241e40be471c71d5cc98754ecd75b"
         }
       },
       "why": "Bonus to one roll of a spell cast with a focus, only for healing or certain damage types. Existing effect is unconditional.",
       "hint": "beyond-engine",
       "rule": {
         "handledIn": "table",
-        "adds": "Adds the Intelligence modifier (at least 1) as an extra part to the first acid, fire or poison damage roll of each spell the artificer casts.",
+        "adds": "Adds the Intelligence modifier (at least 1) as one extra part, once per cast, to the first acid, fire or poison damage roll of a spell the artificer casts.",
         "entry": {
           "triggers": [
             {
@@ -4158,7 +4158,11 @@
               "oncePerCast": true,
               "if": {
                 "activity.isSpell": true,
-                "activity.dealsType": "acid",
+                "activity.dealsType": [
+                  "acid",
+                  "fire",
+                  "poison"
+                ],
                 "not": {
                   "activity.enchantedBy": "alchemical-savant"
                 }
@@ -4167,43 +4171,7 @@
                 {
                   "type": "damage",
                   "formula": "max(1, @abilities.int.mod)",
-                  "damageType": "acid"
-                }
-              ]
-            },
-            {
-              "on": "preDamageRoll",
-              "oncePerCast": true,
-              "if": {
-                "activity.isSpell": true,
-                "activity.dealsType": "fire",
-                "not": {
-                  "activity.enchantedBy": "alchemical-savant"
-                }
-              },
-              "do": [
-                {
-                  "type": "damage",
-                  "formula": "max(1, @abilities.int.mod)",
-                  "damageType": "fire"
-                }
-              ]
-            },
-            {
-              "on": "preDamageRoll",
-              "oncePerCast": true,
-              "if": {
-                "activity.isSpell": true,
-                "activity.dealsType": "poison",
-                "not": {
-                  "activity.enchantedBy": "alchemical-savant"
-                }
-              },
-              "do": [
-                {
-                  "type": "damage",
-                  "formula": "max(1, @abilities.int.mod)",
-                  "damageType": "poison"
+                  "damageType": "weapon"
                 }
               ]
             }
@@ -4214,8 +4182,8 @@
         ],
         "engineered": {
           "by": "engineer-opus-efa-r1-07",
-          "at": "2026-12-07T15:45:29.165Z",
-          "leavesNote": "The table checks the spell was cast through Alchemist's Supplies as focus; the healing half stays on the item's manual Bonus Healing activity."
+          "at": "2026-12-08T02:05:08.817Z",
+          "leavesNote": "The extra part takes the type of the spell's first damage part. The table checks the focus used; the healing half stays on the item's manual Bonus Healing activity."
         },
         "origin": "Alchemist 5"
       },
@@ -8733,6 +8701,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T23:40:42.803Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-dreaming-dark-infiltrator-bonus-mind-curse",
+          "client": "gm",
+          "rule": "1f72fd06c957649c9db32ba904e5f1c8d0e352fa8c44e22d92728678f6dc3e10"
+        },
         "reading": {
           "at": "2026-12-07T23:35:09.503Z",
           "core": "0.301.0",
@@ -8764,14 +8740,6 @@
           "items": {
             "official": "a68d0054fbece3c408c7dc8ec2f64ac792355ad07a38fbde62251546d439d027"
           }
-        },
-        "played": {
-          "at": "2026-12-07T23:40:42.803Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-dreaming-dark-infiltrator-bonus-mind-curse",
-          "client": "gm",
-          "rule": "1f72fd06c957649c9db32ba904e5f1c8d0e352fa8c44e22d92728678f6dc3e10"
         }
       },
       "why": "Bonus-action curse with disadvantage against the caster, repeat save on rest, only on a creature hit this turn; data holds a status only.",

@@ -263,7 +263,7 @@ export const RULES = book(BOOK, [
     "status": "played",
     "handledIn": "table",
     "origin": "Alchemist 5",
-    "adds": "Adds the Intelligence modifier (at least 1) as an extra part to the first acid, fire or poison damage roll of each spell the artificer casts.",
+    "adds": "Adds the Intelligence modifier (at least 1) as one extra part, once per cast, to the first acid, fire or poison damage roll of a spell the artificer casts.",
     "entry": {
       "triggers": [
         {
@@ -271,7 +271,11 @@ export const RULES = book(BOOK, [
           "oncePerCast": true,
           "if": {
             "activity.isSpell": true,
-            "activity.dealsType": "acid",
+            "activity.dealsType": [
+              "acid",
+              "fire",
+              "poison"
+            ],
             "not": {
               "activity.enchantedBy": "alchemical-savant"
             }
@@ -280,43 +284,7 @@ export const RULES = book(BOOK, [
             {
               "type": "damage",
               "formula": "max(1, @abilities.int.mod)",
-              "damageType": "acid"
-            }
-          ]
-        },
-        {
-          "on": "preDamageRoll",
-          "oncePerCast": true,
-          "if": {
-            "activity.isSpell": true,
-            "activity.dealsType": "fire",
-            "not": {
-              "activity.enchantedBy": "alchemical-savant"
-            }
-          },
-          "do": [
-            {
-              "type": "damage",
-              "formula": "max(1, @abilities.int.mod)",
-              "damageType": "fire"
-            }
-          ]
-        },
-        {
-          "on": "preDamageRoll",
-          "oncePerCast": true,
-          "if": {
-            "activity.isSpell": true,
-            "activity.dealsType": "poison",
-            "not": {
-              "activity.enchantedBy": "alchemical-savant"
-            }
-          },
-          "do": [
-            {
-              "type": "damage",
-              "formula": "max(1, @abilities.int.mod)",
-              "damageType": "poison"
+              "damageType": "weapon"
             }
           ]
         }

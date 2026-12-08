@@ -7,6 +7,8 @@ const FIRE_BOLT = "Compendium.dnd-players-handbook.spells.Item.phbsplFireBolt00"
 const BOLT_ATTACK = "23hcoYMwc0GUIB6V";
 const MIND_SLIVER = "Compendium.dnd-players-handbook.spells.Item.phbsplMindSliver";
 const SLIVER = "pIHrgeAoBDsA7vv8";
+const ORB = "Compendium.dnd-players-handbook.spells.Item.phbsplChromaticO";
+const ORB_ATTACK = "dnd5eactivity000";
 const FOE = "mmBanditCaptain0";
 const IDENTIFIER = "alchemical-savant";
 // Intelligence 18 for the run: a modifier of 4.
@@ -21,7 +23,8 @@ const ROLLS = (usageId) => `const all = game.messages.contents.filter((x) => x.t
   return (m?.rolls ?? []).map((r) => ({ total: r.total, type: r.options?.type ?? null,
     bonus: r.options?.["dnd5e-combat"]?.bonusPart ?? null }));`;
 
-// covers: a fire cantrip that hits gets one extra fire roll equal to the Intelligence modifier; a psychic cantrip gets none.
+// covers: a fire cantrip that hits gets one extra fire roll equal to the Intelligence modifier; a psychic cantrip gets none;
+// a spell listing several of the three types gets it once.
 export default handWritten(json, async (h) => {
   const caster = await h.caster();
   const foe = await h.target(FOE);
@@ -30,6 +33,7 @@ export default handWritten(json, async (h) => {
   await h.give(caster, ITEM);
   const boltId = await h.give(caster, FIRE_BOLT, { spell: true });
   const sliverId = await h.give(caster, MIND_SLIVER, { spell: true });
+  const orbId = await h.give(caster, ORB, { spell: true });
   await h.pause(1000);
 
   // The caster's Intelligence set for the run, put back at the end.
@@ -59,4 +63,13 @@ export default handWritten(json, async (h) => {
   h.log(`mind sliver rolls: ${JSON.stringify(sliverRolls)}`);
   h.expect(Array.isArray(sliverRolls) && sliverRolls.length > 0 && savant(sliverRolls).length === 0,
     "check 2: a psychic cantrip's damage gets no part from the feature");
+
+  // 3. Chromatic Orb, whose one damage part lists acid, fire and poison among its types: one roll of the spell gets the bonus, once.
+  const orb = await h.useUntil("hit", { caster, itemId: orbId, activityId: ORB_ATTACK, targets: [foe], consume: false }, foe);
+  if (!orb) return;
+  await h.pause(1500);
+  const orbRolls = await h.script(ROLLS(orb.used.usageMessageId));
+  h.log(`chromatic orb rolls: ${JSON.stringify(orbRolls)}`);
+  h.expect(savant(orbRolls).length === 1 && savant(orbRolls)[0].total === MOD,
+    "check 3: a spell that lists several of the three types gets the feature's part once, not once per type");
 });
