@@ -23281,6 +23281,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:49:56.233Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-wizard-bladesinging-14-song-of-victory",
+          "client": "gm",
+          "rule": "782d3d8d249b30e1d3b2ad11c30dfc7af4cfde1be12e7ce9b2fd351cf5cd1665"
+        },
         "gates": {
           "at": "2026-12-08T19:45:24.327Z",
           "core": "0.301.0",
@@ -23297,14 +23305,6 @@
           "items": {
             "official": "ff39eec5ba5397d271d1da6869ff1865a0166c6e01f24f6d25834d9e5e85f974"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:49:56.233Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-wizard-bladesinging-14-song-of-victory",
-          "client": "gm",
-          "rule": "782d3d8d249b30e1d3b2ad11c30dfc7af4cfde1be12e7ce9b2fd351cf5cd1665"
         }
       },
       "why": "Effect adds a melee damage bonus, but text ties it to Bladesong being active and a minimum of +1; data cannot express that link.",
@@ -23926,6 +23926,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:51:42.531Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-wizard-scribes-2-awakened-spellbook",
+          "client": "gm",
+          "rule": "aae763640e8cb1f1141e5b2078caac63e34bf14a71ebcec034d93549ecc61d98"
+        },
         "gates": {
           "at": "2026-12-08T19:45:24.329Z",
           "core": "0.301.0",
@@ -23942,14 +23950,6 @@
           "items": {
             "official": "616f9f45ac472d28b402e3dd4f1389137abea93f6591c63bc304324badc857f9"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:51:42.531Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-wizard-scribes-2-awakened-spellbook",
-          "client": "gm",
-          "rule": "aae763640e8cb1f1141e5b2078caac63e34bf14a71ebcec034d93549ecc61d98"
         }
       },
       "why": "Data has a ritual-cast shell; text also lets the caster swap damage type at cast time, a choice at use time, once per rest.",
@@ -24164,6 +24164,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:52:56.234Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-wizard-scribes-6-manifest-mind",
+          "client": "gm",
+          "rule": "26a283b0f010778af23b25b66ba2f8b85f47bb0b19a560d514dec342f05c37a4"
+        },
         "gates": {
           "at": "2026-12-08T19:45:24.330Z",
           "core": "0.301.0",
@@ -24180,14 +24188,6 @@
           "items": {
             "official": "8478c93b0f8edccfa6037a09039d73d858556bb49d46baa145975fe34345d0fa"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:52:56.234Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-wizard-scribes-6-manifest-mind",
-          "client": "gm",
-          "rule": "26a283b0f010778af23b25b66ba2f8b85f47bb0b19a560d514dec342f05c37a4"
         }
       },
       "why": "Data has summon activities and uses; text adds casting from the spirit's position, movement, range break conditions and a slot-based reuse.",
@@ -25570,6 +25570,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:54:12.647Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-3-moon-sickle",
+          "client": "gm",
+          "rule": "71ed3585b0aa5b336af5402576ca7c2fde691599e28da6727599e5246fe06d24"
+        },
         "gates": {
           "at": "2026-12-08T19:45:24.332Z",
           "core": "0.301.0",
@@ -25586,14 +25594,6 @@
           "items": {
             "official": "1c707b42c0e36aba2ed27f07b43a52b3206612fa9b6274f15629ee4021950d31"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:54:12.647Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-item-3-moon-sickle",
-          "client": "gm",
-          "rule": "71ed3585b0aa5b336af5402576ca7c2fde691599e28da6727599e5246fe06d24"
         }
       },
       "why": "Class-limited bonus plus extra d4 healing when casting a healing spell; data lacks the limit and trigger",
@@ -25708,6 +25708,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:55:22.509Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-3-rhythm-makers-drum",
+          "client": "gm",
+          "rule": "cab5d86484a06829a08b2181b4ba1742fa09ea77ed9673fe16adc5579593e45c"
+        },
         "gates": {
           "at": "2026-12-08T19:45:24.333Z",
           "core": "0.301.0",
@@ -25724,14 +25732,6 @@
           "items": {
             "official": "913f4a357b77c601fc728460a163e90754a35c46bd1c075c6f835d593c68f252"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:55:22.509Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-item-3-rhythm-makers-drum",
-          "client": "gm",
-          "rule": "cab5d86484a06829a08b2181b4ba1742fa09ea77ed9673fe16adc5579593e45c"
         }
       },
       "why": "Bonus limited to bard spells; regaining Bardic Inspiration use is a resource effect data lacks",
@@ -26046,6 +26046,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:57:04.191Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-astromancy-archive",
+          "client": "gm",
+          "rule": "63752bd7b2c2c1d96c3b03521f25876bcbb0cd4fb1f995051916df6d7faf4ddc"
+        },
         "gates": {
           "at": "2026-12-08T19:45:24.334Z",
           "core": "0.301.0",
@@ -26062,14 +26070,6 @@
           "items": {
             "official": "d563a5d4b305ba27b0a60a268d9a8feb7569a196afafb052caf1352ad6f38c5d"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:57:04.191Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-item-astromancy-archive",
-          "client": "gm",
-          "rule": "63752bd7b2c2c1d96c3b03521f25876bcbb0cd4fb1f995051916df6d7faf4ddc"
         }
       },
       "why": "Reaction to impose a d4 bonus or penalty on another creature's roll, sign chosen at use; data lacks it",
@@ -27854,11 +27854,70 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:59:05.553Z",
+          "core": "0.301.0",
+          "rule": "7e7ec49134c2f12bbc2e42e87f19ba629a1411dca95cce4c183d0170fa6774ba",
+          "emits": "3511ab1ed89a286bd4f197c61d1227b3a3f52bb24c9e8583d47f4a187625c249",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "88ca3019103e5ca11a09c9ac1077e2c6245803c75b5ff720c12ee886b81f32f4"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T20:07:06.199Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-guardian-emblem",
+          "client": "gm",
+          "rule": "7e7ec49134c2f12bbc2e42e87f19ba629a1411dca95cce4c183d0170fa6774ba"
         }
       },
       "why": "Reaction turning a critical hit against self or ally into a normal hit; data has only a placeholder",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "When the wearer is hit, the emblem's reaction is offered; taken, a critical hit against the wearer is judged as an ordinary hit and one charge goes.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "dnd5eactivity000"
+                },
+                {
+                  "type": "uncrit"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r11-02",
+          "at": "2026-12-08T19:58:45.535Z",
+          "leavesNote": "Allies in 30 ft are not covered (an uncrit-only reaction for another creature is dropped by the engine). Offered on any hit: take it only on a crit. Armor or shield bearer unchecked."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:item:heart-weavers-primer",
@@ -28534,11 +28593,61 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:59:05.559Z",
+          "core": "0.301.0",
+          "rule": "ddd070926737e94f2e2d5b6550045cbe658ee0d570c632a6959c9d4378daad4c",
+          "emits": "c8e23bfec0b1e56c056a9f899fd0daf7bccdeb5fb34d26fcb7d70f8727a0eb3b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "dc14074f4b4b4cdeeba08e6d8a5b26a5094f87419aa80a069e74a552e501352f"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T20:11:00.667Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-natures-mantle",
+          "client": "gm",
+          "rule": "ddd070926737e94f2e2d5b6550045cbe658ee0d570c632a6959c9d4378daad4c"
         }
       },
       "why": "Hide as a bonus action only in lightly obscured area; condition limited, data lacks the restriction",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The cloak bonus-action activity takes the Hide action, and outside dim light or darkness the engine warns before it is used.",
+        "entry": {
+          "basicActions": {
+            "dnd5eactivity000": "hide"
+          },
+          "usageLimits": {
+            "dnd5eactivity000": {
+              "light": [
+                "dim",
+                "dark"
+              ]
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r11-03",
+          "at": "2026-12-08T19:58:50.654Z",
+          "leavesNote": "Obscurement from fog or foliage is not read, and the engine still warns when enemies see you; the GM confirms those uses. Spellcasting focus use is untouched."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:item:necrotic-absorbing-tattoo",
@@ -28929,11 +29038,90 @@
               "trigger-filter"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:59:05.560Z",
+          "core": "0.301.0",
+          "rule": "30a7e4711b520f6a4397d4a521fee7fc0f58363cc87af098b5c91c8615173a7c",
+          "emits": "65b5a3d6fa3b9dc94e3afafcfc7482f9ede5eaac505bd8e453f6bb2ece49cd6d",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "1b8a67debac30f6fd2086f7c2f00aa4559b1a62713f7a6b67a54ebb99c5e084b"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T20:12:17.980Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-planecallers-codex",
+          "client": "gm",
+          "rule": "30a7e4711b520f6a4397d4a521fee7fc0f58363cc87af098b5c91c8615173a7c"
         }
       },
       "why": "Charge grants advantage on attacks for a minute to a summoned creature when casting conjuration",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The Planecalled effect the charge activity places now gives its bearer Advantage on attack rolls.",
+        "entry": {
+          "effectChanges": {
+            "uO4mXpzWnTwghox8": [
+              {
+                "key": "system.abilities.str.attack.roll.mode",
+                "type": "add",
+                "value": "1"
+              },
+              {
+                "key": "system.abilities.dex.attack.roll.mode",
+                "type": "add",
+                "value": "1"
+              },
+              {
+                "key": "system.abilities.con.attack.roll.mode",
+                "type": "add",
+                "value": "1"
+              },
+              {
+                "key": "system.abilities.int.attack.roll.mode",
+                "type": "add",
+                "value": "1"
+              },
+              {
+                "key": "system.abilities.wis.attack.roll.mode",
+                "type": "add",
+                "value": "1"
+              },
+              {
+                "key": "system.abilities.cha.attack.roll.mode",
+                "type": "add",
+                "value": "1"
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r11-03",
+          "at": "2026-12-08T19:58:52.347Z",
+          "leavesNote": "Using the charge on the creature a Conjuration spell summons or creates is done by hand; checking that the spell made a single creature and the study swap stay with the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:item:poison-absorbing-tattoo",
@@ -29369,11 +29557,141 @@
               "trigger-filter"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:59:05.562Z",
+          "core": "0.301.0",
+          "rule": "f7d44bd99e795c11f61ed740e0849b0a23729c143b6f9c6ead73678bd0574391",
+          "emits": "de72b34c3db335a175b43daad8557d3af48c54d341f63f860a09fd1ab8130e85",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "6bf2b343af6f95598321b2088025ba6a758a75fa0bee95336838119be6c7883a"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T20:15:12.400Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-shadowfell-shard",
+          "client": "gm",
+          "rule": "f7d44bd99e795c11f61ed740e0849b0a23729c143b6f9c6ead73678bd0574391"
         }
       },
       "why": "Curse of a chosen ability score on a target after Metamagic use; choice at use, effects carry no changes",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The curse activity places only the one ability curse chosen, that curse gives Disadvantage on the ability's checks and saves, and it lasts until the bearer's next turn ends.",
+        "entry": {
+          "choice": {
+            "effects": "one"
+          },
+          "effectChanges": {
+            "nhjneZTfpgRwmace": [
+              {
+                "key": "system.abilities.str.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.str.save.roll.mode",
+                "type": "add",
+                "value": "-1"
+              }
+            ],
+            "iAc2Fe16jXphdJwI": [
+              {
+                "key": "system.abilities.dex.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.dex.save.roll.mode",
+                "type": "add",
+                "value": "-1"
+              }
+            ],
+            "6DW6R5Rnhy798YDp": [
+              {
+                "key": "system.abilities.con.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.con.save.roll.mode",
+                "type": "add",
+                "value": "-1"
+              }
+            ],
+            "xtSGArF3DQkwe4Ep": [
+              {
+                "key": "system.abilities.int.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.int.save.roll.mode",
+                "type": "add",
+                "value": "-1"
+              }
+            ],
+            "f18efpVeupGEwedx": [
+              {
+                "key": "system.abilities.wis.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.wis.save.roll.mode",
+                "type": "add",
+                "value": "-1"
+              }
+            ],
+            "dyn6QTgQxmn1U5lf": [
+              {
+                "key": "system.abilities.cha.check.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.cha.save.roll.mode",
+                "type": "add",
+                "value": "-1"
+              }
+            ]
+          },
+          "effectEnds": {
+            "nhjneZTfpgRwmace": "casterTurnEnd",
+            "iAc2Fe16jXphdJwI": "casterTurnEnd",
+            "6DW6R5Rnhy798YDp": "casterTurnEnd",
+            "xtSGArF3DQkwe4Ep": "casterTurnEnd",
+            "f18efpVeupGEwedx": "casterTurnEnd",
+            "dyn6QTgQxmn1U5lf": "casterTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r11-04",
+          "at": "2026-12-08T19:58:55.720Z",
+          "leavesNote": "Using the curse only right after a Metamagic spell, on a creature that spell targeted, while holding or wearing the shard, is left to the table; so are the attach action and the focus use."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:item:spellwrought-tattoo-1st-level",

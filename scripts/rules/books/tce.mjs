@@ -1718,6 +1718,216 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "guardian-emblem",
+    "name": "Guardian Emblem",
+    "page": 128,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "When the wearer is hit, the emblem's reaction is offered; taken, a critical hit against the wearer is judged as an ordinary hit and one charge goes.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "do": [
+            {
+              "type": "use",
+              "activity": "dnd5eactivity000"
+            },
+            {
+              "type": "uncrit"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "natures-mantle",
+    "name": "Nature's Mantle",
+    "page": 133,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The cloak bonus-action activity takes the Hide action, and outside dim light or darkness the engine warns before it is used.",
+    "entry": {
+      "basicActions": {
+        "dnd5eactivity000": "hide"
+      },
+      "usageLimits": {
+        "dnd5eactivity000": {
+          "light": [
+            "dim",
+            "dark"
+          ]
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "planecallers-codex",
+    "name": "Planecaller's Codex",
+    "page": 134,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The Planecalled effect the charge activity places now gives its bearer Advantage on attack rolls.",
+    "entry": {
+      "effectChanges": {
+        "uO4mXpzWnTwghox8": [
+          {
+            "key": "system.abilities.str.attack.roll.mode",
+            "type": "add",
+            "value": "1"
+          },
+          {
+            "key": "system.abilities.dex.attack.roll.mode",
+            "type": "add",
+            "value": "1"
+          },
+          {
+            "key": "system.abilities.con.attack.roll.mode",
+            "type": "add",
+            "value": "1"
+          },
+          {
+            "key": "system.abilities.int.attack.roll.mode",
+            "type": "add",
+            "value": "1"
+          },
+          {
+            "key": "system.abilities.wis.attack.roll.mode",
+            "type": "add",
+            "value": "1"
+          },
+          {
+            "key": "system.abilities.cha.attack.roll.mode",
+            "type": "add",
+            "value": "1"
+          }
+        ]
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "shadowfell-shard",
+    "name": "Shadowfell Shard",
+    "page": 135,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The curse activity places only the one ability curse chosen, that curse gives Disadvantage on the ability's checks and saves, and it lasts until the bearer's next turn ends.",
+    "entry": {
+      "choice": {
+        "effects": "one"
+      },
+      "effectChanges": {
+        "nhjneZTfpgRwmace": [
+          {
+            "key": "system.abilities.str.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.str.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          }
+        ],
+        "iAc2Fe16jXphdJwI": [
+          {
+            "key": "system.abilities.dex.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.dex.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          }
+        ],
+        "6DW6R5Rnhy798YDp": [
+          {
+            "key": "system.abilities.con.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.con.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          }
+        ],
+        "xtSGArF3DQkwe4Ep": [
+          {
+            "key": "system.abilities.int.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.int.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          }
+        ],
+        "f18efpVeupGEwedx": [
+          {
+            "key": "system.abilities.wis.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.wis.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          }
+        ],
+        "dyn6QTgQxmn1U5lf": [
+          {
+            "key": "system.abilities.cha.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.cha.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      },
+      "effectEnds": {
+        "nhjneZTfpgRwmace": "casterTurnEnd",
+        "iAc2Fe16jXphdJwI": "casterTurnEnd",
+        "6DW6R5Rnhy798YDp": "casterTurnEnd",
+        "xtSGArF3DQkwe4Ep": "casterTurnEnd",
+        "f18efpVeupGEwedx": "casterTurnEnd",
+        "dyn6QTgQxmn1U5lf": "casterTurnEnd"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
     "identifier": "tce-beast-of-the-land-charge",
     "name": "Charge",
     "page": 61,

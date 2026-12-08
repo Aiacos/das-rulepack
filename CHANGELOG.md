@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Tasha's Cauldron of Everything, four more engineered rules, each played on the test world: Guardian Emblem,
+  Nature's Mantle, Planecaller's Codex, Shadowfell Shard.
 - Tasha's Cauldron of Everything, six more engineered rules, each played on the test world: Song of Victory,
   Awakened Spellbook, Manifest Mind, Moon Sickle +3 (its d4 on healing spells), Rhythm-Maker's Drum +3 (a data fix:
   the official effect carried +1), Astromancy Archive.
