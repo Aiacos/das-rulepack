@@ -562,6 +562,107 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-illidan-stormrage-agile-movement",
+    "name": "Agile Movement",
+    "page": 232,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Illidan Stormrage",
+    "adds": "Opportunity Attacks offered against the holder are rolled with Disadvantage, as the engine does for Speedy.",
+    "entry": {
+      "opportunityDisadvantage": true
+    }
+  },
+
+  {
+    "identifier": "wow-jaina-proudmoore-master-of-frost",
+    "name": "Master of Frost",
+    "page": 234,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Jaina Proudmoore",
+    "adds": "Cold damage from her staff, Ice Shard, Shattering Lance and Frost Nova is applied in full to a creature that resists cold.",
+    "entry": {
+      "ignoresResistance": {
+        "types": [
+          "cold"
+        ],
+        "if": {
+          "activity.identifier": [
+            "staff-of-antonidas",
+            "ice-shard",
+            "shattering-lance",
+            "frost-nova",
+            "wow-jaina-proudmoore-staff-of-antonidas",
+            "wow-jaina-proudmoore-ice-shard",
+            "wow-jaina-proudmoore-shattering-lance",
+            "wow-jaina-proudmoore-frost-nova"
+          ]
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "wow-krikthir-the-gatewatcher-curse-of-fatigue",
+    "name": "Curse of Fatigue",
+    "page": 169,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The curse this legendary action places ends on every bearer as soon as Krik'thir drops to 0 HP, instead of lasting with no end.",
+    "entry": {
+      "endsWhen": {
+        "zeroHp": "caster"
+      }
+    }
+  },
+
+  {
+    "identifier": "wow-lich-king-arthas-defile",
+    "name": "Defile",
+    "page": 235,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Lich King Arthas",
+    "adds": "The curse is removed at the close of the bearer's following turn, and its removal fires the burst activity at every creature within 10 feet of the bearer.",
+    "entry": {
+      "effectEnds": {
+        "4Me0ktecGhhqzE0c": "bearerTurnEnd"
+      },
+      "endActivity": {
+        "4Me0ktecGhhqzE0c": {
+          "activity": "EqONPihMH9zboMam",
+          "radius": 10,
+          "units": "ft"
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "wow-nraqi-faceless-general-draining-whispers",
+    "name": "Draining Whispers",
+    "page": 245,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Only creatures that are currently Stunned are touched by the area; any other creature in it makes no save and gains nothing.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "not": {
+            "target.hasStatus": "stunned"
+          }
+        }
+      }
+    }
+  },
+
+  {
     "identifier": "wow-old-ironbark-natures-fury",
     "name": "Nature’s Fury",
     "page": 189,
@@ -648,6 +749,30 @@ export const RULES = book(BOOK, [
               "type": "damage",
               "to": "source",
               "activity": "ygrSWyW74qN5CGhi"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "wow-ragnaros-magma-blast",
+    "name": "Magma Blast",
+    "page": 249,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Ragnaros",
+    "adds": "A creature that succeeds on the save against the blast is set burning as well, not only one that fails.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "savedSave",
+          "do": [
+            {
+              "type": "status",
+              "status": "burning"
             }
           ]
         }

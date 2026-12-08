@@ -17703,6 +17703,14 @@
           "at": "2026-12-01T10:51:57.590Z",
           "confidence": 0.9
         },
+        "played": {
+          "at": "2026-12-08T13:03:30.128Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-commander-springvale-trait-aura-of-desecration",
+          "client": "gm",
+          "rule": "e73ef263b97f28097c3c101365695ed0059812c4c3f5826253c8d93397c14a7c"
+        },
         "reading": {
           "at": "2026-12-08T12:59:28.265Z",
           "core": "0.301.0",
@@ -17735,14 +17743,6 @@
           "items": {
             "official": "1e2f513a8494ad10ae4c81907779295cac620396544449c32b13acb5fc93e221"
           }
-        },
-        "played": {
-          "at": "2026-12-08T13:03:30.128Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-commander-springvale-trait-aura-of-desecration",
-          "client": "gm",
-          "rule": "e73ef263b97f28097c3c101365695ed0059812c4c3f5826253c8d93397c14a7c"
         }
       },
       "why": "aura with end-of-turn damage and terrain limited to non-undead; needs a rule",
@@ -18935,6 +18935,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T13:15:03.963Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-edwin-vancleef-action-scimitar",
+          "client": "gm",
+          "rule": "79ca867f1d96fa4d006b10452d4b4f751bad0cea7aab7aec50174a098b5273ac"
+        },
         "reading": {
           "at": "2026-12-08T12:59:28.270Z",
           "core": "0.301.0",
@@ -18969,14 +18977,6 @@
           "items": {
             "official": "d1f590239322a788d3e3ed288d372f602de0c32bca103d93f348ec43c1760cf9"
           }
-        },
-        "played": {
-          "at": "2026-12-08T13:15:03.963Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-edwin-vancleef-action-scimitar",
-          "client": "gm",
-          "rule": "79ca867f1d96fa4d006b10452d4b4f751bad0cea7aab7aec50174a098b5273ac"
         }
       },
       "why": "repeating start-of-turn loss, early end by spell healing or stanching, only if no wound yet; data partial",
@@ -19943,6 +19943,14 @@
           "at": "2026-12-01T10:51:58.194Z",
           "confidence": 0.75
         },
+        "played": {
+          "at": "2026-12-08T13:07:35.851Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-felhound-bonus-drink-magic",
+          "client": "gm",
+          "rule": "6988ddd7867b23e5c2f1c984c7eac741ce8d127d84256474a44b680638d5a00d"
+        },
         "reading": {
           "at": "2026-12-08T12:59:28.274Z",
           "core": "0.301.0",
@@ -19976,14 +19984,6 @@
           "items": {
             "official": "9d0df16148bf6698df304e4e51cd26c21c367ab67613c88037858a3f6c592161"
           }
-        },
-        "played": {
-          "at": "2026-12-08T13:07:35.851Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-felhound-bonus-drink-magic",
-          "client": "gm",
-          "rule": "6988ddd7867b23e5c2f1c984c7eac741ce8d127d84256474a44b680638d5a00d"
         }
       },
       "why": "Save and damage exist, but the lost Magic action until next turn and grappled-only target are not carried.",
@@ -20153,6 +20153,14 @@
           "at": "2026-12-01T10:51:58.194Z",
           "confidence": 0.8
         },
+        "played": {
+          "at": "2026-12-08T13:08:46.794Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-felhound-trait-smell-magic",
+          "client": "gm",
+          "rule": "b2701de03594a34e794d9689b2e5f3c571ed30622be80e59acfe34c6d67ef28e"
+        },
         "reading": {
           "at": "2026-12-08T12:59:28.275Z",
           "core": "0.301.0",
@@ -20184,14 +20192,6 @@
           "items": {
             "official": "5b443d19b40840505405c71da297d5f2a9542d4c6fb419b2c0a84537ada98ae7"
           }
-        },
-        "played": {
-          "at": "2026-12-08T13:08:46.794Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-felhound-trait-smell-magic",
-          "client": "gm",
-          "rule": "b2701de03594a34e794d9689b2e5f3c571ed30622be80e59acfe34c6d67ef28e"
         }
       },
       "why": "Advantage on attacks against recent casters is missing; the magic sense is out of combat.",
@@ -21532,6 +21532,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T13:10:09.456Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-gelihast-action-sticky-net",
+          "client": "gm",
+          "rule": "d75f0b138bb1797117f0fd0af5d4d10c5a15a00f1ebf99421286a809a07df333"
+        },
         "reading": {
           "at": "2026-12-08T12:59:28.281Z",
           "core": "0.301.0",
@@ -21563,14 +21571,6 @@
           "items": {
             "official": "41075d8937aa9d8eff85f27a3ac5bf59b917b5e17d2c1da622c2496557145c5e"
           }
-        },
-        "played": {
-          "at": "2026-12-08T13:10:09.456Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-gelihast-action-sticky-net",
-          "client": "gm",
-          "rule": "d75f0b138bb1797117f0fd0af5d4d10c5a15a00f1ebf99421286a809a07df333"
         }
       },
       "why": "Restrained save exists, but the end by net destruction or escape is missing.",
@@ -22868,6 +22868,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T13:11:32.617Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-green-dragonflight-dragon-legendary-dream-banishment",
+          "client": "gm",
+          "rule": "07a49e36d3c449a50ac16984a6243c85190c6997bef0043101c07cb9f81d92f7"
+        },
         "reading": {
           "at": "2026-12-08T12:59:28.289Z",
           "core": "0.301.0",
@@ -22899,14 +22907,6 @@
           "items": {
             "official": "8e7a728029c8946a6aa29da510578ec37efb656b1be4fdb1d3de2580ebb98799"
           }
-        },
-        "played": {
-          "at": "2026-12-08T13:11:32.617Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-green-dragonflight-dragon-legendary-dream-banishment",
-          "client": "gm",
-          "rule": "07a49e36d3c449a50ac16984a6243c85190c6997bef0043101c07cb9f81d92f7"
         }
       },
       "why": "Engine reads the incapacitated end; missing are the removal to a demiplane and reappearance, and the repeat limit.",
@@ -25630,6 +25630,14 @@
           "at": "2026-12-01T10:51:59.335Z",
           "confidence": 0.85
         },
+        "played": {
+          "at": "2026-12-08T13:12:58.898Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-houndmaster-loksey-trait-aura-of-loyalty",
+          "client": "gm",
+          "rule": "103fbb4ecf13100bd120c37349cd6ee7c27667cc9e8be8006fd19a068784dc6c"
+        },
         "reading": {
           "at": "2026-12-08T12:59:28.299Z",
           "core": "0.301.0",
@@ -25662,14 +25670,6 @@
           "items": {
             "official": "f2d0bd88e98bd4366e91fe5fe65fbaae1165178a429d3e89f278d0d3484781c8"
           }
-        },
-        "played": {
-          "at": "2026-12-08T13:12:58.898Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-houndmaster-loksey-trait-aura-of-loyalty",
-          "client": "gm",
-          "rule": "103fbb4ecf13100bd120c37349cd6ee7c27667cc9e8be8006fd19a068784dc6c"
         }
       },
       "why": "Aura granting beasts advantage on saves, temp hit points at turn start and extra damage on hit; data lacks the aura application.",
@@ -26167,7 +26167,7 @@
       "edition": "2024",
       "owner": "Illidan Stormrage",
       "section": "trait",
-      "identifier": "agile-movement",
+      "identifier": "wow-illidan-stormrage-agile-movement",
       "page": 232,
       "srd": false,
       "text": {
@@ -26198,10 +26198,68 @@
           "by": "triage-w14-45",
           "at": "2026-12-01T10:51:59.908Z",
           "confidence": 0.8
+        },
+        "reading": {
+          "at": "2026-12-08T13:22:25.857Z",
+          "core": "0.301.0",
+          "rule": "2b796cffd1064e365eefb2a02c2058de723427643d35391c1b4c4380060ebedc",
+          "item": "5955b40cf12dbb4e9d6d6e9c5062d8f8bbeee181e9f0a6990e1396760932c6f5",
+          "delta": [
+            "opportunityDisadvantage"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "agile-movement",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T13:22:25.857Z",
+          "core": "0.301.0",
+          "rule": "2b796cffd1064e365eefb2a02c2058de723427643d35391c1b4c4380060ebedc",
+          "emits": "cd99468e5e997fb33a2fdd7cbc266f0a744faad855bf1009190c75d352278c34",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "5955b40cf12dbb4e9d6d6e9c5062d8f8bbeee181e9f0a6990e1396760932c6f5"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T13:26:06.914Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-illidan-stormrage-trait-agile-movement",
+          "client": "gm",
+          "rule": "2b796cffd1064e365eefb2a02c2058de723427643d35391c1b4c4380060ebedc"
         }
       },
       "why": "Disadvantage on opportunity attacks against the creature: a circumstance-bound disadvantage; no data carries it.",
-      "state": "triaged"
+      "sources": {
+        "aiK182J4iu142UTp": "wow-illidan-stormrage-agile-movement"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Opportunity Attacks offered against the holder are rolled with Disadvantage, as the engine does for Speedy.",
+        "entry": {
+          "opportunityDisadvantage": true
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r3-02",
+          "at": "2026-12-08T13:22:05.496Z"
+        },
+        "origin": "Illidan Stormrage"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:illidan-stormrage/trait/aura-of-dread",
@@ -28515,7 +28573,7 @@
       "edition": "2024",
       "owner": "Jaina Proudmoore",
       "section": "trait",
-      "identifier": "master-of-frost",
+      "identifier": "wow-jaina-proudmoore-master-of-frost",
       "page": 234,
       "srd": false,
       "text": {
@@ -28550,10 +28608,84 @@
             "by": "triage-w14-46",
             "confidence": 0.6
           }
+        },
+        "reading": {
+          "at": "2026-12-08T13:22:25.860Z",
+          "core": "0.301.0",
+          "rule": "3f2181d1b8f13eb30cfe8df47f38fb5c68b8e9654699fb2199f4b270b363cb0c",
+          "item": "f0da116a72e042b44be39a6bf9894125d7f0290810c499402e31d5d576013933",
+          "delta": [
+            "ignoresResistance"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "master-of-frost",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T13:22:25.860Z",
+          "core": "0.301.0",
+          "rule": "3f2181d1b8f13eb30cfe8df47f38fb5c68b8e9654699fb2199f4b270b363cb0c",
+          "emits": "a2cd3dbd7dfcf98e55383b9e0daf083a22bfaa51b102f8aa3cda83ff47cdd435",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "f0da116a72e042b44be39a6bf9894125d7f0290810c499402e31d5d576013933"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T13:35:19.660Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-jaina-proudmoore-trait-master-of-frost",
+          "client": "gm",
+          "rule": "3f2181d1b8f13eb30cfe8df47f38fb5c68b8e9654699fb2199f4b270b363cb0c"
         }
       },
       "why": "Ignores cold resistance for named attacks: a rule on damage, nothing in data.",
-      "state": "triaged"
+      "sources": {
+        "zHTQR15cpzEbf7Ep": "wow-jaina-proudmoore-master-of-frost"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Cold damage from her staff, Ice Shard, Shattering Lance and Frost Nova is applied in full to a creature that resists cold.",
+        "entry": {
+          "ignoresResistance": {
+            "types": [
+              "cold"
+            ],
+            "if": {
+              "activity.identifier": [
+                "staff-of-antonidas",
+                "ice-shard",
+                "shattering-lance",
+                "frost-nova",
+                "wow-jaina-proudmoore-staff-of-antonidas",
+                "wow-jaina-proudmoore-ice-shard",
+                "wow-jaina-proudmoore-shattering-lance",
+                "wow-jaina-proudmoore-frost-nova"
+              ]
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r3-03",
+          "at": "2026-12-08T13:22:07.690Z"
+        },
+        "origin": "Jaina Proudmoore"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:king-gordok/action/barbarous-blade",
@@ -29429,7 +29561,7 @@
       "edition": "2024",
       "owner": "Krik’thir the Gatewatcher",
       "section": "legendary",
-      "identifier": "curse-of-fatigue",
+      "identifier": "wow-krikthir-the-gatewatcher-curse-of-fatigue",
       "page": 169,
       "srd": false,
       "text": {
@@ -29477,11 +29609,70 @@
               "death-trigger"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T13:22:25.868Z",
+          "core": "0.301.0",
+          "rule": "180b65c983fb2f2334dd39bdc61c64bc386cdd3566aa6196028952d763d2cbbe",
+          "item": "fcf7ddfbb3cbaa31f705ba34f0ad0cc10c9748f42d869dc0fd4db3c2a7020745",
+          "delta": [
+            "endsWhen"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "curse-of-fatigue",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T13:22:25.868Z",
+          "core": "0.301.0",
+          "rule": "180b65c983fb2f2334dd39bdc61c64bc386cdd3566aa6196028952d763d2cbbe",
+          "emits": "8290079f2019d4b5a18189fa3be2a7dd6299c9397fb0d99fdd62d994b7fbcc21",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "fcf7ddfbb3cbaa31f705ba34f0ad0cc10c9748f42d869dc0fd4db3c2a7020745"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T13:29:21.735Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-krikthir-the-gatewatcher-legendary-curse-of-fatigue",
+          "client": "gm",
+          "rule": "180b65c983fb2f2334dd39bdc61c64bc386cdd3566aa6196028952d763d2cbbe"
         }
       },
       "why": "Cursed state lasts until the caster dies and limits action economy and reactions; the engine reads the limits but the end event is not in the data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "HbNOlvNHPRV1jJBq": "wow-krikthir-the-gatewatcher-curse-of-fatigue"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The curse this legendary action places ends on every bearer as soon as Krik'thir drops to 0 HP, instead of lasting with no end.",
+        "entry": {
+          "endsWhen": {
+            "zeroHp": "caster"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r3-04",
+          "at": "2026-12-08T13:22:09.812Z"
+        }
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:krikthir-the-gatewatcher/legendary/lunge",
@@ -30476,7 +30667,7 @@
       "edition": "2024",
       "owner": "Lich King Arthas",
       "section": "reaction",
-      "identifier": "defile",
+      "identifier": "wow-lich-king-arthas-defile",
       "page": 235,
       "srd": false,
       "text": {
@@ -30513,10 +30704,79 @@
           "by": "triage-w14-47",
           "at": "2026-12-01T10:52:01.072Z",
           "confidence": 0.8
+        },
+        "reading": {
+          "at": "2026-12-08T13:22:25.872Z",
+          "core": "0.301.0",
+          "rule": "d8b215eb2950f2610fb180112e89f9db804e284ac98dc9c01380e522d41c83fa",
+          "item": "f743fd21d6905844487a792b809a499b2f557bae90f71e294941c9f39630f872",
+          "delta": [
+            "effectEnds",
+            "endActivity"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "defile",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T13:22:25.872Z",
+          "core": "0.301.0",
+          "rule": "d8b215eb2950f2610fb180112e89f9db804e284ac98dc9c01380e522d41c83fa",
+          "emits": "f1eb829e0c6c05240dba08476871b1abf8fcb0ed50743b1c51648fdb614b6a40",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "f743fd21d6905844487a792b809a499b2f557bae90f71e294941c9f39630f872"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T13:30:57.226Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-lich-king-arthas-reaction-defile",
+          "client": "gm",
+          "rule": "d8b215eb2950f2610fb180112e89f9db804e284ac98dc9c01380e522d41c83fa"
         }
       },
       "why": "Cast of a counter spell, then a curse that ends on an event and triggers a burst; the end-triggered damage is not in data.",
-      "state": "triaged"
+      "sources": {
+        "tFsOeDUaEfn2Inzv": "wow-lich-king-arthas-defile"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The curse is removed at the close of the bearer's following turn, and its removal fires the burst activity at every creature within 10 feet of the bearer.",
+        "entry": {
+          "effectEnds": {
+            "4Me0ktecGhhqzE0c": "bearerTurnEnd"
+          },
+          "endActivity": {
+            "4Me0ktecGhhqzE0c": {
+              "activity": "EqONPihMH9zboMam",
+              "radius": 10,
+              "units": "ft"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r3-05",
+          "at": "2026-12-08T13:22:11.932Z",
+          "leavesNote": "Placing the curse after a failed save against the counterspell is by hand, and the cursed creature itself takes the burst by hand: the engine's end activity skips the bearer."
+        },
+        "origin": "Lich King Arthas"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:lich-king-arthas/trait/legendary-resistance",
@@ -35337,7 +35597,7 @@
       "edition": "2024",
       "owner": "N’raqi Faceless General",
       "section": "legendary",
-      "identifier": "draining-whispers",
+      "identifier": "wow-nraqi-faceless-general-draining-whispers",
       "page": 245,
       "srd": false,
       "text": {
@@ -35372,10 +35632,74 @@
           "by": "triage-w14-49",
           "at": "2026-12-01T10:52:02.231Z",
           "confidence": 0.75
+        },
+        "reading": {
+          "at": "2026-12-08T13:22:25.889Z",
+          "core": "0.301.0",
+          "rule": "06630adbd0b57b039b2eff7470b0d1ed7fbc71add7081368733f1abb085a277d",
+          "item": "c9eec2b7888d73ed77f319050a840e9e39d21fee81793657f0a22d2139271018",
+          "delta": [
+            "targets"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "draining-whispers",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T13:22:25.889Z",
+          "core": "0.301.0",
+          "rule": "06630adbd0b57b039b2eff7470b0d1ed7fbc71add7081368733f1abb085a277d",
+          "emits": "db60670b49553640180dbcfe02367e8ee3d5324cbff2a28b5a64f699dc9a5c14",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c9eec2b7888d73ed77f319050a840e9e39d21fee81793657f0a22d2139271018"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T13:32:18.908Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-nraqi-faceless-general-legendary-draining-whispers",
+          "client": "gm",
+          "rule": "06630adbd0b57b039b2eff7470b0d1ed7fbc71add7081368733f1abb085a277d"
         }
       },
       "why": "Targets only creatures that are stunned and adds an exhaustion level; data affects any creature, no repeat lockout.",
-      "state": "triaged"
+      "sources": {
+        "yhXgNlztQVHgH9eR": "wow-nraqi-faceless-general-draining-whispers"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Only creatures that are currently Stunned are touched by the area; any other creature in it makes no save and gains nothing.",
+        "entry": {
+          "targets": {
+            "unaffectedIf": {
+              "not": {
+                "target.hasStatus": "stunned"
+              }
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r3-06",
+          "at": "2026-12-08T13:22:14.046Z",
+          "leavesNote": "The once-per-round limit on reusing this legendary option is tracked by the GM."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:nraqi-faceless-general/legendary/strike",
@@ -38278,7 +38602,7 @@
       "edition": "2024",
       "owner": "Ragnaros",
       "section": "action",
-      "identifier": "magma-blast",
+      "identifier": "wow-ragnaros-magma-blast",
       "page": 249,
       "srd": false,
       "text": {
@@ -38322,10 +38646,78 @@
             "confidence": 0.65
           },
           "via": "bulk-unsure"
+        },
+        "reading": {
+          "at": "2026-12-08T13:22:25.898Z",
+          "core": "0.301.0",
+          "rule": "ce5f9895369b2656952bd9e3bacb776cd8b05e47d9d60414629389dda4d9c094",
+          "item": "8431be3768a96b624d29de1ce9bc9b717377189df235e87bca25779f904f9804",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "magma-blast",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T13:22:25.898Z",
+          "core": "0.301.0",
+          "rule": "ce5f9895369b2656952bd9e3bacb776cd8b05e47d9d60414629389dda4d9c094",
+          "emits": "cbdde48392cc3a4880e58c17cb1d20f0c082e553a6f507135604d90b28b84ebe",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "8431be3768a96b624d29de1ce9bc9b717377189df235e87bca25779f904f9804"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T13:33:35.872Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-ragnaros-action-magma-blast",
+          "client": "gm",
+          "rule": "ce5f9895369b2656952bd9e3bacb776cd8b05e47d9d60414629389dda4d9c094"
         }
       },
       "why": "Half-on-save sphere with burning, but burning must apply on a success too; the effect is tied to failure by default.",
-      "state": "triaged"
+      "sources": {
+        "9ImNQ98XD80yhgZt": "wow-ragnaros-magma-blast"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature that succeeds on the save against the blast is set burning as well, not only one that fails.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "savedSave",
+              "do": [
+                {
+                  "type": "status",
+                  "status": "burning"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r3-07",
+          "at": "2026-12-08T13:22:16.062Z"
+        },
+        "origin": "Ragnaros"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:ragnaros/action/multiattack",

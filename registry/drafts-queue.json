@@ -5448,13 +5448,6 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:monster:illidan-stormrage/trait/agile-movement",
-    "reason": "engine",
-    "by": "drafter-w14-30",
-    "why": "disadvantage on opportunity attacks aimed at the bearer: no key imposes it",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:monster:illidan-stormrage/trait/magic-resistance",
     "reason": "person",
     "by": "drafter-w14-30",
@@ -5511,13 +5504,6 @@
     "confidence": 0.7
   },
   {
-    "key": "wow:monster:jaina-proudmoore/trait/master-of-frost",
-    "reason": "person",
-    "by": "drafter-wow5-07",
-    "why": "limited to four named attacks of other items whose ids are not in this structure",
-    "confidence": 0.75
-  },
-  {
     "key": "wow:monster:king-gordok/legendary/berserk-charge",
     "reason": "person",
     "by": "drafter-w14-30",
@@ -5543,13 +5529,6 @@
     "reason": "person",
     "by": "drafter-w14-30",
     "why": "killing an ally, then a heal and resistance gated on that ally's challenge rating: no fact or key says it",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:monster:krikthir-the-gatewatcher/legendary/curse-of-fatigue",
-    "reason": "person",
-    "by": "drafter-wow5-07",
-    "why": "the engine reads the action and reaction limits; only the end at the user's death remains, which no key says",
     "confidence": 0.8
   },
   {
@@ -5600,13 +5579,6 @@
     "by": "drafter-w14-31",
     "why": "a move up to its speed then one attack: no drafter key for a move before an attack",
     "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:lich-king-arthas/reaction/defile",
-    "reason": "person",
-    "by": "drafter-w14-31",
-    "why": "the burst when the curse ends is the main effect: an end-of-effect trigger has no drafter key; the curse hangs on another spell's save",
-    "confidence": 0.8
   },
   {
     "key": "wow:monster:lich-king-arthas/trait/magic-resistance",
@@ -5721,13 +5693,6 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:monster:nraqi-faceless-general/legendary/draining-whispers",
-    "reason": "person",
-    "by": "drafter-w14-31",
-    "why": "only stunned creatures in the area are targets: no key filters an area's targets by condition; exhaustion is no status word",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:monster:nraqi-faceless-general/legendary/strike",
     "reason": "person",
     "by": "drafter-w14-31",
@@ -5803,13 +5768,6 @@
     "by": "drafter-w14-32",
     "why": "a save when dropped to 0 with a DC from the damage taken: a death trigger no drafter key says",
     "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:ragnaros/action/magma-blast",
-    "reason": "person",
-    "by": "drafter-wow5-08",
-    "why": "burning must land on a success as well; burning is no condition word and data fixes are refused on monster features",
-    "confidence": 0.75
   },
   {
     "key": "wow:monster:ragnaros/legendary/wrath-of-ragnaros",

@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- World of Warcraft, six more engineered monster rules, each played on the test world: Agile Movement (Illidan
+  Stormrage), Master of Frost (Jaina Proudmoore), Curse of Fatigue (Krik'thir the Gatewatcher), Defile (Lich King
+  Arthas), Draining Whispers (n'raqi faceless general) and Magma Blast (Ragnaros).
 - World of Warcraft, seven more engineered monster rules, each played on the test world: Aura of Desecration (Commander
   Springvale), Scimitar (Edwin VanCleef), Drink Magic and Smell Magic (felhound), Sticky Net (Gelihast), Dream
   Banishment (green dragonflight dragon) and Aura of Loyalty (Houndmaster Loksey). Leech Poison (Hadronox) is written
