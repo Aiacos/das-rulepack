@@ -201,8 +201,10 @@ describe("progress by rulebook", () => {
     // Forge of the Artificer): each is a rule of its own, under its own book, so a label has as many rows as rules that show it.
     const sharing = new Map();
     for ( const rule of RULES ) sharing.set(shown(rule), (sharing.get(shown(rule)) ?? 0) + 1);
-    for ( const rule of RULES ) expect(block.split(`| ${shown(rule)} |`).length - 1, rule.identifier).toBe(sharing.get(shown(rule)));
+    // A held rule of another printing shows the same label in the same block (Flash of Genius, Tasha's held, the 2024 one shipped).
     const held = heldRules();
+    for ( const row of held ) sharing.set(shown(row), (sharing.get(shown(row)) ?? 0) + 1);
+    for ( const rule of RULES ) expect(block.split(`| ${shown(rule)} |`).length - 1, rule.identifier).toBe(sharing.get(shown(rule)));
     for ( const row of held ) {
       expect(block.split(`| ${shown(row)} | ${kindLabel(row.kind)} | p.${row.page} | Held: ${HELD_REASONS[row.because]} |`)
         .length - 1, row.name).toBe(1);

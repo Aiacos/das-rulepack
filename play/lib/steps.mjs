@@ -119,6 +119,13 @@ export async function lendItem(ctx, caster, uuid, { spell = false } = {}) {
   const { doc, items } = await keepCaster(ctx, caster);
   const itemId = await ctx.ensureItem(caster, uuid, spell ? { system: { method: "atwill" } } : {});
   const held = items.get(itemId);
+  // A lent copy is told where it came from, as an item dragged from the compendium is (`_stats.compendiumSource`): the engine
+  // knows an official document by that source before the item's own identifier (a rule bound through `sources`, Ruling R22),
+  // and the runner's copy carries none.
+  if (!held && typeof uuid === "string" && uuid.startsWith("Compendium.")) {
+    await ctx.call("upsert-actor-item", { actorId: doc.actorId, itemData: { "_stats.compendiumSource": uuid },
+      match: { path: "_id", value: itemId } });
+  }
   if (held) {
     // The caster already held it: ensureItem lent nothing, so its spent uses are put back as they were.
     const itemData = { "system.uses.spent": held.system?.uses?.spent ?? 0 };

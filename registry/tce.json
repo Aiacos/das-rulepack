@@ -1837,7 +1837,7 @@
       "edition": "2014",
       "owner": "Artificer",
       "level": 7,
-      "identifier": "flash-of-genius",
+      "identifier": "tce-flash-of-genius",
       "page": 9,
       "srd": false,
       "text": {
@@ -1888,11 +1888,57 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T16:38:53.211Z",
+          "core": "0.301.0",
+          "rule": "76afc3677f744693c9b396d9e01a34ba87b038a426c0a917b170590646c8ee62",
+          "emits": "18f3e7c095abaa847712456f96e218984a721dcc714f977a804f68b0794d6681",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "1cc316330c0422e1476411d7b7973874374710581a4e2deefcef11b7ca8d4a8e"
+          }
         }
       },
       "why": "Reaction to add Intelligence to another creature's check or save, limited uses; data has only a reaction utility.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "tcoeartFlashOfGe": "tce-flash-of-genius"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "After a failed save or check by the artificer or a seen creature within 30 ft, offers the feature's Reaction, adding its roll to that total and spending one use.",
+        "entry": {
+          "rollBonus": {
+            "activity": "5TBqv5mdncsfC0PO",
+            "on": [
+              "save",
+              "check"
+            ],
+            "others": {
+              "range": 30,
+              "units": "ft"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r5-01",
+          "at": "2026-12-08T16:38:33.834Z",
+          "leavesNote": "A check with no known DC is offered only for the artificer's own roll; helping another creature's check needs the DC on the roll."
+        },
+        "origin": "Artificer 7"
+      },
+      "state": "gated"
     },
     {
       "key": "tce:feature:artificer/8/ability-score-improvement",
@@ -2026,9 +2072,9 @@
           }
         },
         "gates": {
-          "at": "2026-12-08T15:57:09.325Z",
+          "at": "2026-12-08T16:58:41.971Z",
           "core": "0.301.0",
-          "rule": "11fa5789af5f094ab522c445bd7a7f970395387f81104764c41c6894fc514e49",
+          "rule": "4c3c14f3fa3c54a1a7ba509f074e2a4657288b46d62c985741b471011ce039a3",
           "emits": "b970fcf19e2d5141b4212edf7e1b78e8629931b50584e7805c243df62e37adef",
           "passed": [
             "schema",
@@ -2041,14 +2087,6 @@
           "items": {
             "official": "ac8bf4a477916f3fa6720acb85897dc32147d52b5131d6da4f47f674544b1e7e"
           }
-        },
-        "played": {
-          "at": "2026-12-08T16:03:44.644Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-artificer-alchemist-15-chemical-mastery",
-          "client": "gm",
-          "rule": "11fa5789af5f094ab522c445bd7a7f970395387f81104764c41c6894fc514e49"
         }
       },
       "why": "Data lacks the resistances and poison immunity; also two free casts once per rest each.",
@@ -2073,12 +2111,12 @@
         ],
         "engineered": {
           "by": "engineer-opus-tce-r5-02",
-          "at": "2026-12-08T15:56:46.277Z",
+          "at": "2026-12-08T16:58:22.725Z",
           "leavesNote": "The two free casts run from the item's own cast activities; holding alchemist's supplies as the focus for them is the player's to track."
         },
         "origin": "Alchemist 15"
       },
-      "state": "played"
+      "state": "gated"
     },
     {
       "key": "tce:feature:artificer/alchemist/3/alchemist",
@@ -2320,7 +2358,7 @@
       "edition": "2014",
       "owner": "Artificer/Alchemist",
       "level": 5,
-      "identifier": "alchemical-savant",
+      "identifier": "tce-alchemical-savant",
       "page": 14,
       "srd": false,
       "text": {
@@ -2369,11 +2407,68 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T16:38:53.212Z",
+          "core": "0.301.0",
+          "rule": "43bf77a659a805c43a250c7dcb8c044cdc477964a625592bd2d57896f41e76db",
+          "emits": "ad50d2725a00a083e3b0dd61961980c0750eec8d747a2d9b2f75627ac65d2e67",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "46fc394da04c35f233a23385dc8cc8f79d6392ccd2abafad634f9bfa02540e5a"
+          }
         }
       },
       "why": "Intelligence bonus to one damage or healing roll of spells cast with a focus; data lacks any effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "tcoealcAlchemica": "tce-alchemical-savant"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Once per cast, an Artificer spell dealing acid, fire, necrotic or poison damage gets an extra part of the Intelligence modifier (at least 1) on its damage roll.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preDamageRoll",
+              "oncePerCast": true,
+              "if": {
+                "activity.classSpell": "artificer",
+                "activity.dealsType": [
+                  "acid",
+                  "fire",
+                  "necrotic",
+                  "poison"
+                ]
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "max(1, @abilities.int.mod)",
+                  "damageType": "weapon"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r5-02",
+          "at": "2026-12-08T16:38:24.477Z",
+          "leavesNote": "Whether alchemist's supplies were the focus is not checked, and the bonus to a healing roll is not added: the player adds it when a spell heals instead."
+        },
+        "origin": "Alchemist 5"
+      },
+      "state": "gated"
     },
     {
       "key": "tce:feature:artificer/alchemist/9/restorative-reagents",
@@ -3402,9 +3497,9 @@
           }
         },
         "gates": {
-          "at": "2026-12-08T15:57:09.328Z",
+          "at": "2026-12-08T16:58:41.973Z",
           "core": "0.301.0",
-          "rule": "78c18a81395b89dd949908ed19e42dcd4cacf9f7d1823739443983bd0a667b8a",
+          "rule": "aafc0743d69923562c774b2ee88648ee602af26d5d3d7f7073dd931d8d579d9f",
           "emits": "a6a7d7246577d4e256cf7ed11642b9b451db822f7134d0f069738494ef2c40f3",
           "passed": [
             "schema",
@@ -3417,14 +3512,6 @@
           "items": {
             "official": "43e56a9a6b0dedb8b81dca0e7dfe5e5ce0b30b6b3a66624a31832facf14b2e35"
           }
-        },
-        "played": {
-          "at": "2026-12-08T16:06:58.219Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-artificer-artillerist-3-eldritch-cannon",
-          "client": "gm",
-          "rule": "78c18a81395b89dd949908ed19e42dcd4cacf9f7d1823739443983bd0a667b8a"
         }
       },
       "why": "Summon has duration and uses, but lacks the one-cannon limit, ending at 0 HP, and bonus-action command economy. Entry: summon with limits.",
@@ -3450,12 +3537,12 @@
         ],
         "engineered": {
           "by": "engineer-opus-tce-r5-02",
-          "at": "2026-12-08T15:56:47.998Z",
+          "at": "2026-12-08T16:58:24.421Z",
           "leavesNote": "One cannon at a time, early dismissal, the bonus action to fire it within 60 ft and its 15 ft walk, and mending repairs stay with the table."
         },
         "origin": "Artillerist 3"
       },
-      "state": "played"
+      "state": "gated"
     },
     {
       "key": "tce:feature:artificer/artillerist/3/tool-proficiency",
@@ -3569,9 +3656,9 @@
           }
         },
         "gates": {
-          "at": "2026-12-08T15:57:09.329Z",
+          "at": "2026-12-08T16:58:41.974Z",
           "core": "0.301.0",
-          "rule": "53ba6cac68dc086b35b595ff8ecd8ab96e7fb86972adbc7092ed5a8b25d1c701",
+          "rule": "5c0547457f56677fbdcb10c6d31403cdafebea44c1efdc72a388db9b3e4f6fa0",
           "emits": "41305426babca69b072db33e973d975826fb46e65da9db93d088e977652a3434",
           "passed": [
             "schema",
@@ -3584,14 +3671,6 @@
           "items": {
             "official": "05d950aecd1e7f481f63ccf3bbfdd33596b6ac156068ad3086d3c30826e64bff"
           }
-        },
-        "played": {
-          "at": "2026-12-08T16:08:31.121Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-artificer-artillerist-5-arcane-firearm",
-          "client": "gm",
-          "rule": "53ba6cac68dc086b35b595ff8ecd8ab96e7fb86972adbc7092ed5a8b25d1c701"
         }
       },
       "why": "Bonus d8 to one damage roll of spells cast through the focus; data only enchants the item.",
@@ -3626,12 +3705,12 @@
         ],
         "engineered": {
           "by": "engineer-opus-tce-r5-03",
-          "at": "2026-12-08T15:56:39.364Z",
+          "at": "2026-12-08T16:58:17.239Z",
           "leavesNote": "Whether the spell really went through the carved wand, staff or rod is not checked: the d8 joins any Artificer spell of the bearer."
         },
         "origin": "Artillerist 5"
       },
-      "state": "played"
+      "state": "gated"
     },
     {
       "key": "tce:feature:artificer/artillerist/9/explosive-cannon",
@@ -3960,9 +4039,9 @@
           }
         },
         "gates": {
-          "at": "2026-12-08T15:57:09.330Z",
+          "at": "2026-12-08T16:58:41.975Z",
           "core": "0.301.0",
-          "rule": "77cc0f80cd9a88ef99e035b94184698d480d913de4da1e35934d716aa12c7de0",
+          "rule": "eb62c27c4bfa19aeb84d09ad4804bfa23088991887938e1f3e86b4d835e232ee",
           "emits": "52bbd3a22405fcaaf7b12a4ef46cc71c2058872690aa74512723d509b61f6fe9",
           "passed": [
             "schema",
@@ -3975,14 +4054,6 @@
           "items": {
             "official": "b13cacd84056d3b6dca8e3a773d4cedd720eaf2c996db705e4e989ad8f24ad1f"
           }
-        },
-        "played": {
-          "at": "2026-12-08T16:09:47.799Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-artificer-battle-smith-3-steel-defender",
-          "client": "gm",
-          "rule": "77cc0f80cd9a88ef99e035b94184698d480d913de4da1e35934d716aa12c7de0"
         }
       },
       "why": "Summon lacks the Dodge-by-default command economy, revival rule, and replacing the previous defender. Entry: summon with command economy.",
@@ -4005,12 +4076,12 @@
         ],
         "engineered": {
           "by": "engineer-opus-tce-r5-03",
-          "at": "2026-12-08T15:56:58.118Z",
+          "at": "2026-12-08T16:58:31.328Z",
           "leavesNote": "Dodge-only turns unless commanded by a bonus action, free actions while the maker is incapacitated, Mending's 2d6 and the revival stay manual."
         },
         "origin": "Battle Smith 3"
       },
-      "state": "played"
+      "state": "gated"
     },
     {
       "key": "tce:feature:artificer/battle-smith/3/tool-proficiency",
@@ -4169,7 +4240,7 @@
       "edition": "2014",
       "owner": "Artificer/Battle Smith",
       "level": 9,
-      "identifier": "arcane-jolt",
+      "identifier": "tce-arcane-jolt",
       "page": 18,
       "srd": false,
       "text": {
@@ -4221,11 +4292,50 @@
               "use-limit"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T16:38:53.216Z",
+          "core": "0.301.0",
+          "rule": "b7bfb81e70eca348bb3c5077ad5ca076a4ac3a6440f7942cd323d7a9487b1cb4",
+          "emits": "d6bf85899d6a444dd61e72a86df1c4fae467b94dbf86e03d14540c5c7583ffea",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "293c881f167c35e886713176b3a9940f618329fc306a99d5d4d4b386be679fef"
+          }
         }
       },
       "why": "Once-per-turn rider on a hit by self or companion, choice of damage or healing; data has separate unconditioned activities.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "tcoebatArcaneJol": "tce-arcane-jolt"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "When the artificer lands an attack, the engine offers the item's force dice for one of its uses, at most once in a turn.",
+        "entry": {
+          "hitRider": {
+            "damage": "zQ5cebwS7cvqyhBW",
+            "oncePerTurn": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r5-03",
+          "at": "2026-12-08T16:38:27.280Z",
+          "leavesNote": "Offered on any hit: the player checks it is a magic weapon. The healing choice, and hits by the steel defender, are used by hand."
+        },
+        "origin": "Battle Smith 9"
+      },
+      "state": "gated"
     },
     {
       "key": "tce:feature:barbarian/3/primal-knowledge",
@@ -11976,9 +12086,9 @@
           }
         },
         "gates": {
-          "at": "2026-12-08T15:57:09.342Z",
+          "at": "2026-12-08T16:58:41.988Z",
           "core": "0.301.0",
-          "rule": "ef6ce2f0e1e0aa9c298ac3fec9bed30406c52a2e4cdcf9e26e1e1a428ec2dabc",
+          "rule": "7e6fb89d175d9ae185c0458998eae07d906432a6cee2912f7a0f3199bca7632f",
           "emits": "287756df5ebc0ec8924ae0a7c0fef343d950c468f617b2c7223679581c54682b",
           "passed": [
             "schema",
@@ -11991,14 +12101,6 @@
           "items": {
             "official": "e11238b28e6fc1c9e7b07b41597cd081c3d0af6661c6d0af509d7f009d3a60bd"
           }
-        },
-        "played": {
-          "at": "2026-12-08T16:12:25.670Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-fighter-psi-warrior-15-bulwark-of-force",
-          "client": "gm",
-          "rule": "ef6ce2f0e1e0aa9c298ac3fec9bed30406c52a2e4cdcf9e26e1e1a428ec2dabc"
         }
       },
       "why": "Cover for chosen creatures ends on incapacitation or after a minute; bonus action reuse by die; data only sets half cover.",
@@ -12019,12 +12121,12 @@
         ],
         "engineered": {
           "by": "engineer-opus-tce-r5-04",
-          "at": "2026-12-08T15:56:44.636Z",
+          "at": "2026-12-08T16:58:21.033Z",
           "leavesNote": "Picking who is shielded (count up to the Intelligence modifier, all seen within range) stays with the user; the reuse by a Psionic Energy die is the item's second activity."
         },
         "origin": "Psi Warrior 15"
       },
-      "state": "played"
+      "state": "gated"
     },
     {
       "key": "tce:feature:fighter/psi-warrior/18/telekinetic-master",
@@ -13903,7 +14005,7 @@
       "edition": "2014",
       "owner": "Monk/Mercy",
       "level": 3,
-      "identifier": "hand-of-harm",
+      "identifier": "tce-hand-of-harm",
       "page": 49,
       "srd": false,
       "text": {
@@ -13952,11 +14054,52 @@
               "trigger-filter"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T16:38:53.230Z",
+          "core": "0.301.0",
+          "rule": "07240d1a17361431a4cfcc40aada943e6e958d486fd819c493ea89a5ee6e49be",
+          "emits": "cdb074f52f267682b10eb8f9e8ba83756f518b1ef202b3d051e12a9f9ee98aef",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b509c2c181f3cf09a4ce72cde82e78c9370dcbc761109a7fb3a28eb10db0303f"
+          }
         }
       },
       "why": "Once per turn on an unarmed hit, spend ki for extra necrotic damage; the damage activity lacks the formula and trigger.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "tcoemerHarmHand0": "tce-hand-of-harm"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "An unarmed strike that hits offers the feature once per turn: one Ki use is spent and the item's own Necrotic damage roll joins the hit's damage.",
+        "entry": {
+          "hitRider": {
+            "pays": "ki",
+            "damage": "8kT7HYNwBUKvLnjZ",
+            "unarmed": true,
+            "oncePerTurn": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r5-04",
+          "at": "2026-12-08T16:38:37.141Z",
+          "leavesNote": "The monk still chooses whether to pay the Ki; the dice added are exactly what the item's damage activity rolls."
+        },
+        "origin": "Mercy 3"
+      },
+      "state": "gated"
     },
     {
       "key": "tce:feature:monk/mercy/3/hand-of-healing",
@@ -14261,7 +14404,7 @@
       "edition": "2014",
       "owner": "Paladin/Glory",
       "level": 15,
-      "identifier": "glorious-defense",
+      "identifier": "tce-glorious-defense",
       "page": 53,
       "srd": false,
       "text": {
@@ -14313,11 +14456,83 @@
               "follow-up-action"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T16:38:53.231Z",
+          "core": "0.301.0",
+          "rule": "5efbe4872b6f59f3a643b47b85e9573d78580cbc0cf0b42024c9f914a437a193",
+          "emits": "c7b4c0e80351ffffc9529718d6fc51a2036b75ca8b35b411df23d16567b69181",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b1470502baeb8123c6b17a6afb2dfaeb603ec8f417bbddab89925f30a7c7d49b"
+          }
         }
       },
       "why": "Reaction to give an AC bonus to a hit target and make a weapon attack if it misses; data has bare reaction.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "tcoegloGloriousD": "tce-glorious-defense"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "When an attack hits the paladin or a seen creature within 10 feet, the reaction is offered; taken, the Charisma modifier (minimum 1) joins that AC and the roll is judged again.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "3WTJIePN0OEsedx0"
+                },
+                {
+                  "type": "penalty",
+                  "formula": "max(1, @abilities.cha.mod)"
+                }
+              ]
+            },
+            {
+              "on": "allyIsHit",
+              "if": {
+                "target.nearSelf": {
+                  "distance": 10,
+                  "units": "ft"
+                },
+                "target.isSelf": false,
+                "self.seesTarget": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "3WTJIePN0OEsedx0",
+                  "target": "target"
+                },
+                {
+                  "type": "penalty",
+                  "formula": "max(1, @abilities.cha.mod)"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r5-04",
+          "at": "2026-12-08T16:38:35.517Z",
+          "leavesNote": "The single weapon attack against the attacker after a miss is made by hand: no engine moment ties a miss to this reaction, and isMissed reaches only the creature missed."
+        },
+        "origin": "Glory 15"
+      },
+      "state": "gated"
     },
     {
       "key": "tce:feature:paladin/glory/20/living-legend",
@@ -18065,7 +18280,7 @@
       "edition": "2014",
       "owner": "Sorcerer/Aberrant Mind",
       "level": 18,
-      "identifier": "warping-implosion",
+      "identifier": "tce-warping-implosion",
       "page": 66,
       "srd": false,
       "text": {
@@ -18129,14 +18344,69 @@
               }
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T16:38:53.236Z",
+          "core": "0.301.0",
+          "rule": "bfb989ca4836f57c44eab6105eb86162a6daf64e63a6976b92f7470b3225f31a",
+          "emits": "2cce96123e3a6e4c6f6a0cd660f41e1af5f2d1195830c495d73f61d6f4f295bc",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "4a39d75b26fc4e006460b23e6ca2431e7f1f3d8268b93648ff3b3e5b38ed1dae"
+          }
         }
       },
       "why": "Teleport away, then a save-for-damage burst at the vacated space with a pull on failure; origin point and pull need a rule.",
       "hint": "beyond-engine",
       "sources": {
-        "tcoeabeWarpingIm": "warping-implosion"
+        "tcoeabeWarpingIm": "tce-warping-implosion"
       },
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The save activity teleports the sorcerer up to 120 ft, its 30 ft burst stays on the vacated space, and each creature failing the save is drawn toward that space.",
+        "entry": {
+          "teleport": {
+            "activity": "4IrRqlJGqTBU21hY",
+            "distance": 120,
+            "units": "ft",
+            "area": "left"
+          },
+          "triggers": [
+            {
+              "on": "failedSave",
+              "if": {
+                "activity.id": "4IrRqlJGqTBU21hY"
+              },
+              "do": [
+                {
+                  "type": "move",
+                  "mode": "pull",
+                  "distance": 30,
+                  "units": "ft",
+                  "toward": "area"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r5-05",
+          "at": "2026-12-08T16:38:43.504Z",
+          "leavesNote": "Whether the sorcerer sees the landing square is judged by the table; the sorcery point reuse is the item's own forward activity."
+        },
+        "origin": "Aberrant Mind 18"
+      },
+      "state": "gated"
     },
     {
       "key": "tce:feature:sorcerer/aberrant-mind/3/aberrant-mind",
@@ -21302,7 +21572,7 @@
       "edition": "2014",
       "owner": "Wizard/Bladesinging",
       "level": 2,
-      "identifier": "bladesong",
+      "identifier": "tce-bladesong",
       "page": 76,
       "srd": false,
       "text": {
@@ -21364,11 +21634,50 @@
               "ongoing-effect"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T16:38:53.238Z",
+          "core": "0.301.0",
+          "rule": "4d7313eee085d92b864bd07e3ad65bb975833b951359465f80b51c07f3bd0ec8",
+          "emits": "61f45dd5be71389f37da4bd31e27327ec400fc69b199ea5663b65c90dbc26b77",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "3f59e8f3321e368163533c06615ca3143736a5b31bc39df521d30c1542392eef"
+          }
         }
       },
       "why": "Data has the activity, effect and uses, but text ends it on incapacitation, armor, shield or two-handed attack, plus a skill advantage.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "tcoeblaBladesong": "tce-bladesong"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The engine removes the active Bladesong effect when its wizard equips heavy armor or gains a condition that incapacitates.",
+        "entry": {
+          "endsWhen": {
+            "armor": "heavy",
+            "incapacitated": "bearer"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r5-05",
+          "at": "2026-12-08T16:38:28.937Z",
+          "leavesNote": "Medium armor, a shield, a two-handed weapon attack ending it, and refusing to start it while so equipped, stay manual: the engine's armor ending knows only any or heavy."
+        },
+        "origin": "Bladesinging 2"
+      },
+      "state": "gated"
     },
     {
       "key": "tce:feature:wizard/bladesinging/2/training-in-war-and-song-bladesinging",
@@ -33404,7 +33713,7 @@
       "kind": "option",
       "book": "TCE",
       "edition": "2014",
-      "identifier": "homunculus-servant",
+      "identifier": "tce-homunculus-servant",
       "page": 21,
       "srd": false,
       "text": {
@@ -33465,11 +33774,50 @@
               "death-trigger"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T16:38:53.256Z",
+          "core": "0.301.0",
+          "rule": "9b5ecb52fba577b61b10d779b39389e9ab47ad8a5a36e312b7e7b5ec171f9df4",
+          "emits": "f04a0e661def92253011fd30b5c22d1b93bfdb84f54c69d96eccb265139f1403",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "dbf3e0678bc6fe5ce9f8d8b1782278b0920fc99ecb24d2de1c3a87d85267803d"
+          }
         }
       },
       "why": "Summon with command economy (Dodge only unless bonus action), vanishes on death, mending heals it; data lacks these (entry: summon command economy)",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "tcoeHomunculusSe": "tce-homunculus-servant"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The summoned homunculus joins a running combat right after its artificer, and its token is removed when it drops to 0 HP or the artificer dies.",
+        "entry": {
+          "summon": {
+            "initiative": "after",
+            "vanishesAtZero": true,
+            "vanishesWithCaster": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r5-05",
+          "at": "2026-12-08T16:38:38.871Z",
+          "leavesNote": "Dodge-only turns unless commanded by a bonus action (the item has no command activity), free actions while the artificer is incapacitated, mending healing it 2d6, the heart left behind."
+        }
+      },
+      "state": "gated"
     },
     {
       "key": "tce:option:interception",
@@ -34106,7 +34454,7 @@
       "kind": "option",
       "book": "TCE",
       "edition": "2014",
-      "identifier": "repulsion-shield",
+      "identifier": "tce-repulsion-shield",
       "page": 23,
       "srd": false,
       "text": {
@@ -34168,11 +34516,60 @@
               }
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T16:38:53.257Z",
+          "core": "0.301.0",
+          "rule": "72b4cf2149d5b29794d801d8399be15c80c6719f7f339b27136e55579ec9c7f8",
+          "emits": "ca7568081adbcac889b3595427a723d51b63aa4aeb61826b1e85a38f1e861da5",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "8ba80bc41cc24ccf78ed3b9472f7d83ceb5119e2b3e9980f8f366c37ff3ddb50"
+          }
         }
       },
       "why": "Reaction after a melee hit to spend a charge and push the attacker 15 ft; data has AC bonus and a bare reaction activity.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "tcoeRepulsionShi": "tce-repulsion-shield"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "When a melee attack lands on the bearer of the infusion, the Repulse reaction is offered against the attacker and spends one of its uses.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "if": {
+                "activity.isMelee": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "n3sMOUPW5gw6plT0",
+                  "target": "source"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r5-06",
+          "at": "2026-12-08T16:38:40.655Z",
+          "leavesNote": "The 15 ft shove of the attacker is moved by hand; that the infused shield is actually held is not checked; a thrown weapon used at range still opens the offer."
+        }
+      },
+      "state": "gated"
     },
     {
       "key": "tce:option:resistant-armor",
