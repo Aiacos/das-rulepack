@@ -5734,6 +5734,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T17:51:28.024Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-bard-creation-6-animating-performance",
+          "client": "gm",
+          "rule": "2c63e7fe723bd4f2af0d29bb7e686deb03c83a094a1f2eb5aa39cf0f22a2f53c"
+        },
         "gates": {
           "at": "2026-12-08T17:47:35.649Z",
           "core": "0.301.0",
@@ -5750,14 +5758,6 @@
           "items": {
             "official": "878a64d57390eddb2bdf5e39b50f01d837df5abcc0ee180f7d4463b5f3ed5fb2"
           }
-        },
-        "played": {
-          "at": "2026-12-08T17:51:28.024Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-bard-creation-6-animating-performance",
-          "client": "gm",
-          "rule": "2c63e7fe723bd4f2af0d29bb7e686deb03c83a094a1f2eb5aa39cf0f22a2f53c"
         }
       },
       "why": "Summon has duration and uses, but lacks the one-at-a-time rule and command economy tied to Bardic Inspiration. Entry: summon with limits.",
@@ -5950,6 +5950,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T17:52:49.291Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-bard-eloquence-3-silver-tongue",
+          "client": "gm",
+          "rule": "6854727510841081fc36b3513bd59e2785e9f9d34daa5aecaef3ec05dbcbfc3a"
+        },
         "gates": {
           "at": "2026-12-08T17:47:35.650Z",
           "core": "0.301.0",
@@ -5966,14 +5974,6 @@
           "items": {
             "official": "1d525fdfe10056556495d44afbdb86addc3fc41b6dd51ea9a9cfa1b7ac077ffa"
           }
-        },
-        "played": {
-          "at": "2026-12-08T17:52:49.291Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-bard-eloquence-3-silver-tongue",
-          "client": "gm",
-          "rule": "6854727510841081fc36b3513bd59e2785e9f9d34daa5aecaef3ec05dbcbfc3a"
         }
       },
       "why": "Treating low d20 results as 10 on two skill checks; the data effect changes nothing, so data lacks it.",
@@ -7473,6 +7473,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T17:54:25.784Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-cleric-order-6-embodiment-of-the-law",
+          "client": "gm",
+          "rule": "42d292dbb3f00e5f31538a66217d7eacec8f891b4396860de16ee119582b5371"
+        },
         "gates": {
           "at": "2026-12-08T17:47:35.652Z",
           "core": "0.301.0",
@@ -7489,14 +7497,6 @@
           "items": {
             "official": "d25d4529efcbb2ec7817502a7eb947ed1309d89b50b9d439a71159d23c2e78a0"
           }
-        },
-        "played": {
-          "at": "2026-12-08T17:54:25.784Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-cleric-order-6-embodiment-of-the-law",
-          "client": "gm",
-          "rule": "42d292dbb3f00e5f31538a66217d7eacec8f891b4396860de16ee119582b5371"
         }
       },
       "why": "Choice at cast time to shorten an enchantment spell's casting time; limited uses already in data but not the rule.",
@@ -7743,6 +7743,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T17:55:40.433Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-cleric-peace-1-emboldening-bond",
+          "client": "gm",
+          "rule": "dfc199ecc63f0d4036a4f84efc2f3ff2ab346fa915e0235fc027d1cfd910b1cb"
+        },
         "gates": {
           "at": "2026-12-08T17:47:35.653Z",
           "core": "0.301.0",
@@ -7759,14 +7767,6 @@
           "items": {
             "official": "8fbd42f0f1c0d72525b66f9fb77ae6a097cb2134d8d4d7bf925a275bf1161be8"
           }
-        },
-        "played": {
-          "at": "2026-12-08T17:55:40.433Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-cleric-peace-1-emboldening-bond",
-          "client": "gm",
-          "rule": "dfc199ecc63f0d4036a4f84efc2f3ff2ab346fa915e0235fc027d1cfd910b1cb"
         }
       },
       "why": "d4 bonus usable once per turn by bonded creatures while within range of each other; conditional, ends on reuse.",
@@ -9127,6 +9127,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T17:57:04.714Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-cleric-twilight-6-steps-of-night",
+          "client": "gm",
+          "rule": "8ecc356e29badf0530a232b805acb0a651592a31f10b201431e0629d53943126"
+        },
         "gates": {
           "at": "2026-12-08T17:47:35.656Z",
           "core": "0.301.0",
@@ -9143,14 +9151,6 @@
           "items": {
             "official": "de54bdd2645ce1b71faa878aed78698ce01185374481df626ea45c0a8176f1c9"
           }
-        },
-        "played": {
-          "at": "2026-12-08T17:57:04.714Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-cleric-twilight-6-steps-of-night",
-          "client": "gm",
-          "rule": "8ecc356e29badf0530a232b805acb0a651592a31f10b201431e0629d53943126"
         }
       },
       "why": "Flying speed granted only while in dim light or darkness; data has activity and uses but no movement effect.",
@@ -9710,11 +9710,57 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T18:10:57.587Z",
+          "core": "0.301.0",
+          "rule": "af9ff2fdba8af858215bbdf43ead2d46f901251b39133eb0db93c79deda3b2f3",
+          "emits": "3eb015175f6812bdac5981775c55dc1c36166518bea25f20972774d8ac5cb1b6",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "05674e8152df403a60420a7c0dedd5ab8c3c31d2c42ac57cfb2c26673bd3829e"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T18:14:40.735Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-druid-spores-14-fungal-body",
+          "client": "gm",
+          "rule": "af9ff2fdba8af858215bbdf43ead2d46f901251b39133eb0db93c79deda3b2f3"
         }
       },
       "why": "Condition immunities and crit negation unless incapacitated; data has no effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The holder is immune to the Blinded, Deafened, Frightened and Poisoned conditions, which the official item carries no effect for.",
+        "entry": {
+          "grantsConditionImmunities": [
+            "blinded",
+            "deafened",
+            "frightened",
+            "poisoned"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r7-01",
+          "at": "2026-12-08T18:10:35.948Z",
+          "leavesNote": "Turning a critical hit against the druid into a normal hit while not Incapacitated: the engine only knows that for adamantine armor."
+        },
+        "origin": "Spores 14"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:druid/spores/2/circle-of-spores",
@@ -9950,11 +9996,54 @@
               "ongoing-effect"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T18:10:57.588Z",
+          "core": "0.301.0",
+          "rule": "f5247663f04bd5563095bb56b30968da6b8a15d3b39d873679402bae944adae9",
+          "emits": "23fd2f1490a6b712d2668c101b307a70e2f163dfef2d41f780babcc3872f36b4",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b52cbe5835b6c65b64fcdfb32b6a00bf696f75067f48de0030c6ecf83dbdd293"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T18:16:09.640Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-druid-spores-2-symbiotic-entity",
+          "client": "gm",
+          "rule": "f5247663f04bd5563095bb56b30968da6b8a15d3b39d873679402bae944adae9"
         }
       },
       "why": "Temp HP, doubled halo die and extra weapon damage while active, ends on losing temp HP; data effect incomplete.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The awakened-spores effect the feature places on the druid ends as soon as the druid's temporary hit points reach zero.",
+        "entry": {
+          "endsWhen": {
+            "tempHpGone": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r7-01",
+          "at": "2026-12-08T18:10:47.975Z",
+          "leavesNote": "Ending the benefits when the druid uses Wild Shape again is left to the table; the item's own data gives the temporary hit points, the halo die and the melee necrotic die."
+        },
+        "origin": "Spores 2"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:druid/spores/3/circle-of-spores",
@@ -10041,11 +10130,76 @@
               "death-trigger"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T18:10:57.589Z",
+          "core": "0.301.0",
+          "rule": "d5e381704d297a4785f1b416d73bcb0e779c2db7aee45dc69cefe707fdbf33d4",
+          "emits": "c364e88dd4fecf0a00ff93ccc641d0dea4f69350eef5d273ed6c5f76cc4b26f0",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "4fec21c24532bafcd76714c5fecd01cc04108e19c22d648292c9cd87ed6aadd8"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T18:18:09.340Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-druid-spores-6-fungal-infestation",
+          "client": "gm",
+          "rule": "d5e381704d297a4785f1b416d73bcb0e779c2db7aee45dc69cefe707fdbf33d4"
         }
       },
       "why": "Reaction on a nearby small or medium death animates a zombie with restricted actions; trigger and limits needed.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A beast or humanoid seen falling to 0 HP within 10 feet opens a reaction window offering the item's zombie summon; in a running combat the zombie acts right after the druid.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "seesDrop",
+              "if": {
+                "source.creatureType": [
+                  "beast",
+                  "humanoid"
+                ],
+                "source.nearSelf": {
+                  "distance": 10,
+                  "units": "ft"
+                }
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "sf4hqYiQAVeIFtdr",
+                  "target": "self"
+                }
+              ]
+            }
+          ],
+          "summon": {
+            "initiative": "after"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r7-02",
+          "at": "2026-12-08T18:10:37.655Z",
+          "leavesNote": "Size limit (Small or Medium), the window opening for a fallen PC that is not dead, the zombie standing on the corpse at 1 HP, and its Attack-only turn stay with the table."
+        },
+        "origin": "Spores 6"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:druid/stars/10/twinkling-constellations",
@@ -10363,11 +10517,75 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T18:10:57.590Z",
+          "core": "0.301.0",
+          "rule": "9fbed60b638653124e09bb290f64d2473ec07883901d6899b1c18bbf396d2ec1",
+          "emits": "3c3a95fc30516c4def96531564bd22cb16e5d24d530ce1df2db12eaad3dcf7d1",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "cadff0be1d7165cbf49f713aab267ce6247d3bc8867e1391de35036db437ab97"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T18:21:01.629Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-druid-stars-2-dragon",
+          "client": "gm",
+          "rule": "9fbed60b638653124e09bb290f64d2473ec07883901d6899b1c18bbf396d2ec1"
         }
       },
       "why": "Treat low d20 as 10 on Int or Wis checks and concentration saves; data effect only changes movement.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The constellation effect the Dragon activity places now gives a d20 floor of 10 to Intelligence and Wisdom checks and to concentration saves, applied by dnd5e at the roll.",
+        "entry": {
+          "dataFixes": [
+            {
+              "effect": "UgnBfC6Iibi7Nvdj",
+              "path": "system.changes",
+              "from": [],
+              "value": [
+                {
+                  "key": "system.abilities.int.check.roll.min",
+                  "value": 10,
+                  "type": "upgrade"
+                },
+                {
+                  "key": "system.abilities.wis.check.roll.min",
+                  "value": 10,
+                  "type": "upgrade"
+                },
+                {
+                  "key": "system.attributes.concentration.roll.min",
+                  "value": 10,
+                  "type": "upgrade"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r7-03",
+          "at": "2026-12-08T18:10:34.205Z",
+          "leavesNote": "Choosing the Dragon constellation over the others, and ending it with the starry form, stay with the player."
+        },
+        "origin": "Stars 2"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:druid/stars/2/star-map",
@@ -10730,6 +10948,31 @@
               "death-trigger"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T18:10:57.591Z",
+          "core": "0.301.0",
+          "rule": "f9170ca4943f934ea36919591968656047d195c4fe9ad951e8047027592f37d1",
+          "emits": "22d0978a9456c122beb1a199b40ff9a752ad615b7ef24cc2f132a52bb8473211",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "53224a51a89465adb15fef5f9d45112c9a90f2e332549b8115fa9f09d162577b"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T18:22:19.159Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-druid-wildfire-14-blazing-revival",
+          "client": "gm",
+          "rule": "f9170ca4943f934ea36919591968656047d195c4fe9ad951e8047027592f37d1"
         }
       },
       "why": "Triggered on dropping to 0 hit points when the spirit is near; data heal activity lacks trigger and spirit cost.",
@@ -10737,7 +10980,25 @@
       "sources": {
         "tcoewilBlazingRe": "blazing-revival"
       },
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Dropping to 0 Hit Points without dying, the druid is asked whether to revive; yes spends the long-rest use and plays the item's heal for half the maximum, standing.",
+        "entry": {
+          "atZero": {
+            "activity": "9k3qpQgr3cZ2DPnY"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r7-04",
+          "at": "2026-12-08T18:10:30.788Z",
+          "leavesNote": "The spirit being within 120 feet is the player's call when asked; setting the wildfire spirit to 0 Hit Points afterwards is done by hand."
+        },
+        "origin": "Wildfire 14"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:druid/wildfire/2/circle-of-wildfire",
@@ -12664,11 +12925,63 @@
               "trigger-filter"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T18:10:57.595Z",
+          "core": "0.301.0",
+          "rule": "d2ea00eb0718944d7342dc465fd672a9131116f1e81de8da2177f073eb1e7856",
+          "emits": "a46e8cc1f088051c3086f9c292af64cd80d7b42139a8571cdd145813a39d21f0",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "f504d270db67f1e0006a46cc9b79d3ad7b174976397dfa278a95b80e261ad34e"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T18:26:15.350Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-fighter-psi-warrior-3-psionic-strike",
+          "client": "gm",
+          "rule": "d2ea00eb0718944d7342dc465fd672a9131116f1e81de8da2177f073eb1e7856"
         }
       },
       "why": "Once per turn after a weapon hit within range, spend die for force damage plus Int; the damage activity has no formula or trigger.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A weapon hit opens the engine's on-hit offer once per turn; taken, one use of the Psionic Power pool is spent and the item's own Force damage roll joins the hit's damage.",
+        "entry": {
+          "hitRider": {
+            "pays": "psionic-power",
+            "damage": "dnd5eactivity000",
+            "oncePerTurn": true,
+            "weapons": [
+              "simpleM",
+              "simpleR",
+              "martialM",
+              "martialR",
+              "improv"
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r7-05",
+          "at": "2026-12-08T18:10:42.905Z",
+          "leavesNote": "The 30-foot limit on the target is not checked, and the once-per-turn mark also counts other creatures' turns (an opportunity attack): both stay with the table."
+        },
+        "origin": "Psi Warrior 3"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:fighter/psi-warrior/3/telekinetic-movement",
@@ -12776,11 +13089,56 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T18:10:57.596Z",
+          "core": "0.301.0",
+          "rule": "8d35ca92705b1a985fc1d9c57efcf6538923f8f52f7eb9f137a1378f428b4d78",
+          "emits": "ec9470006f7954baa4f52f31ccef191cf18d7070403ea40ab05965f09a2ceb15",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "83031b5cc5bdf06e6ae1baf122a436528a55f59e999cc99dd93f700824a034cd"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T18:27:29.056Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-fighter-psi-warrior-7-psi-powered-leap",
+          "client": "gm",
+          "rule": "8d35ca92705b1a985fc1d9c57efcf6538923f8f52f7eb9f137a1378f428b4d78"
         }
       },
       "why": "Data lacks the flying speed (twice walk) until end of turn; activity has no effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The paid leap activity is stopped by the engine's forceable warning while the feature's own free rest use is still unspent.",
+        "entry": {
+          "usageLimits": {
+            "2H3JFDOVAoderq89": {
+              "whenEmpty": "psi-powered-leap"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r7-06",
+          "at": "2026-12-08T18:10:44.591Z",
+          "leavesNote": "The flying speed of double the walking speed for the rest of the turn is not applied: the item has no effect to carry it, so the table grants it by hand."
+        },
+        "origin": "Psi Warrior 7"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:fighter/psi-warrior/7/telekinetic-adept",

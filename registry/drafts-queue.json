@@ -3390,32 +3390,11 @@
     }
   },
   {
-    "key": "tce:feature:druid/spores/14/fungal-body",
-    "reason": "person",
-    "by": "drafter-w13-09",
-    "why": "condition immunities have no assertion word and the crit-to-normal downgrade unless incapacitated has no key",
-    "confidence": 0.75
-  },
-  {
     "key": "tce:feature:druid/spores/2/halo-of-spores",
     "reason": "person",
     "by": "drafter-w13-09",
     "why": "a reaction-paid strike on one creature entering or starting its turn nearby: an emanation spends no reaction and has no entering moment",
     "confidence": 0.75
-  },
-  {
-    "key": "tce:feature:druid/spores/2/symbiotic-entity",
-    "reason": "person",
-    "by": "drafter-w13-09",
-    "why": "the item's effect carries the bonuses; ending once the temporary hit points are gone or on Wild Shape reuse has no key",
-    "confidence": 0.75
-  },
-  {
-    "key": "tce:feature:druid/spores/6/fungal-infestation",
-    "reason": "person",
-    "by": "drafter-w13-09",
-    "why": "fires on a nearby creature's death, which no moment names; the summon itself is the item's data",
-    "confidence": 0.85
   },
   {
     "key": "tce:feature:druid/stars/10/twinkling-constellations",
@@ -3430,13 +3409,6 @@
     "by": "drafter-w13-09",
     "why": "triggered by the user casting a healing spell with a slot: no moment for the user's own casting",
     "confidence": 0.85
-  },
-  {
-    "key": "tce:feature:druid/stars/2/dragon",
-    "reason": "person",
-    "by": "drafter-w13-09",
-    "why": "a floor of 10 on the d20 for some checks and concentration saves has no key or assertion word",
-    "confidence": 0.8
   },
   {
     "key": "tce:feature:druid/stars/2/star-map",
@@ -3502,13 +3474,6 @@
     "confidence": 0.85
   },
   {
-    "key": "tce:feature:druid/wildfire/14/blazing-revival",
-    "reason": "person",
-    "by": "drafter-w13-09",
-    "why": "fires when the user drops to 0 hit points, which no moment names",
-    "confidence": 0.85
-  },
-  {
     "key": "tce:feature:druid/wildfire/6/enhanced-bond",
     "reason": "person",
     "by": "drafter-w13-09",
@@ -3528,20 +3493,6 @@
     "by": "drafter-w13-09",
     "why": "a reaction that lowers damage taken by a die roll: a reduction has no shape",
     "confidence": 0.9
-  },
-  {
-    "key": "tce:feature:fighter/psi-warrior/3/psionic-strike",
-    "reason": "person",
-    "by": "drafter-w13-09",
-    "why": "once-a-turn rider on another weapon's hit with a die formula: this feature has no attack to hang it on",
-    "confidence": 0.85
-  },
-  {
-    "key": "tce:feature:fighter/psi-warrior/7/psi-powered-leap",
-    "reason": "person",
-    "by": "drafter-w13-09",
-    "why": "a flying speed for the turn needs a new effect; no key grants a speed",
-    "confidence": 0.85
   },
   {
     "key": "tce:feature:fighter/rune-knight/10/great-stature",

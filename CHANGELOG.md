@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Tasha's Cauldron of Everything, seven more engineered rules, each played on the test world: Fungal Body,
+  Symbiotic Entity, Fungal Infestation, Dragon (Starry Form), Blazing Revival, Psionic Strike, Psi-Powered Leap.
 - Tasha's Cauldron of Everything, five more engineered rules, each played on the test world: Animating Performance,
   Silver Tongue (a data fix giving the passive effect its floor of 10), Embodiment of the Law, Emboldening Bond,
   Steps of Night.

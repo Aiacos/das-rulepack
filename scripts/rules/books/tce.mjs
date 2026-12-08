@@ -497,6 +497,132 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "fungal-body",
+    "name": "Fungal Body",
+    "page": 36,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Spores 14",
+    "adds": "The holder is immune to the Blinded, Deafened, Frightened and Poisoned conditions, which the official item carries no effect for.",
+    "entry": {
+      "grantsConditionImmunities": [
+        "blinded",
+        "deafened",
+        "frightened",
+        "poisoned"
+      ]
+    }
+  },
+
+  {
+    "identifier": "symbiotic-entity",
+    "name": "Symbiotic Entity",
+    "page": 36,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Spores 2",
+    "adds": "The awakened-spores effect the feature places on the druid ends as soon as the druid's temporary hit points reach zero.",
+    "entry": {
+      "endsWhen": {
+        "tempHpGone": true
+      }
+    }
+  },
+
+  {
+    "identifier": "fungal-infestation",
+    "name": "Fungal Infestation",
+    "page": 36,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Spores 6",
+    "adds": "A beast or humanoid seen falling to 0 HP within 10 feet opens a reaction window offering the item's zombie summon; in a running combat the zombie acts right after the druid.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "seesDrop",
+          "if": {
+            "source.creatureType": [
+              "beast",
+              "humanoid"
+            ],
+            "source.nearSelf": {
+              "distance": 10,
+              "units": "ft"
+            }
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "sf4hqYiQAVeIFtdr",
+              "target": "self"
+            }
+          ]
+        }
+      ],
+      "summon": {
+        "initiative": "after"
+      }
+    }
+  },
+
+  {
+    "identifier": "dragon",
+    "name": "Dragon",
+    "page": 38,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Stars 2",
+    "adds": "The constellation effect the Dragon activity places now gives a d20 floor of 10 to Intelligence and Wisdom checks and to concentration saves, applied by dnd5e at the roll.",
+    "entry": {
+      "dataFixes": [
+        {
+          "effect": "UgnBfC6Iibi7Nvdj",
+          "path": "system.changes",
+          "from": [],
+          "value": [
+            {
+              "key": "system.abilities.int.check.roll.min",
+              "value": 10,
+              "type": "upgrade"
+            },
+            {
+              "key": "system.abilities.wis.check.roll.min",
+              "value": 10,
+              "type": "upgrade"
+            },
+            {
+              "key": "system.attributes.concentration.roll.min",
+              "value": 10,
+              "type": "upgrade"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "blazing-revival",
+    "name": "Blazing Revival",
+    "page": 39,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Wildfire 14",
+    "adds": "Dropping to 0 Hit Points without dying, the druid is asked whether to revive; yes spends the long-rest use and plays the item's heal for half the maximum, standing.",
+    "entry": {
+      "atZero": {
+        "activity": "9k3qpQgr3cZ2DPnY"
+      }
+    }
+  },
+
+  {
     "identifier": "summon-wildfire-spirit",
     "name": "Summon Wildfire Spirit",
     "page": 39,
@@ -546,6 +672,49 @@ export const RULES = book(BOOK, [
     "entry": {
       "endsWhen": {
         "incapacitated": "caster"
+      }
+    }
+  },
+
+  {
+    "identifier": "psionic-strike",
+    "name": "Psionic Strike",
+    "page": 42,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Psi Warrior 3",
+    "adds": "A weapon hit opens the engine's on-hit offer once per turn; taken, one use of the Psionic Power pool is spent and the item's own Force damage roll joins the hit's damage.",
+    "entry": {
+      "hitRider": {
+        "pays": "psionic-power",
+        "damage": "dnd5eactivity000",
+        "oncePerTurn": true,
+        "weapons": [
+          "simpleM",
+          "simpleR",
+          "martialM",
+          "martialR",
+          "improv"
+        ]
+      }
+    }
+  },
+
+  {
+    "identifier": "psi-powered-leap",
+    "name": "Psi-Powered Leap",
+    "page": 42,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Psi Warrior 7",
+    "adds": "The paid leap activity is stopped by the engine's forceable warning while the feature's own free rest use is still unspent.",
+    "entry": {
+      "usageLimits": {
+        "2H3JFDOVAoderq89": {
+          "whenEmpty": "psi-powered-leap"
+        }
       }
     }
   },
