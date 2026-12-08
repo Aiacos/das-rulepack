@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Tasha's Cauldron of Everything, four engineered rules outside the bestiary, each played on the test world: Gunner
+  (feat), and Form of the Beast, Bestial Soul and Call the Hunt (Path of the Beast).
 - Tasha's Cauldron of Everything, the first four engineered monster rules, each played on the test world: Charge (Beast
   of the Land), Irrepressible Dance (dancing item), Deflect Attack (steel defender) and Fiery Teleportation (wildfire
   spirit). They act on the activity dnd5e builds for the module's pre-activities items (`dnd5eactivity000`).

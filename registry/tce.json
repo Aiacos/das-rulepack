@@ -358,11 +358,54 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T15:27:22.667Z",
+          "core": "0.301.0",
+          "rule": "42ec39e9816f5ebf257dcb5f3dfded298bda200695f0ded192b88c5b99936bcf",
+          "emits": "123148b4aa5df0f07b7624ac11f0d2f48efe5282981543849b09f1764b8de985",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "1c43745e8e8649ccfc4df47864da4f18680c85cb888be6f578799cf76000e5bf"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T15:31:04.188Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feat-gunner",
+          "client": "gm",
+          "rule": "42ec39e9816f5ebf257dcb5f3dfded298bda200695f0ded192b88c5b99936bcf"
         }
       },
       "why": "Ignores the loading property and removes disadvantage on ranged attacks from adjacent hostiles; data has no activity or effect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The feat's holder shoots with ranged weapons at no penalty when a foe stands next to them.",
+        "entry": {
+          "rangedFeat": {
+            "kind": "weapon",
+            "closeCombat": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r4-01",
+          "at": "2026-12-08T15:27:12.721Z",
+          "leavesNote": "Firearm proficiency, ignoring Loading on firearms only, and the same relief for ranged spell attacks stay manual: the engine has no firearm kind."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:feat:metamagic-adept",
@@ -4303,11 +4346,75 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T15:27:22.672Z",
+          "core": "0.301.0",
+          "rule": "800323fe6f1fdd8ee3100847582d3dbd22211948383405886325e5257dc3d1fc",
+          "emits": "b97449f400c94c4b68ff64c9802c712e4b052bf066647279452fd863ebb736e5",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "fcd88ab0859aa197caf805a4a5144eccf3bc7a8239b93b4ee67dc1beef0dcf0a"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T15:43:11.183Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-barbarian-beast-14-call-the-hunt",
+          "client": "gm",
+          "rule": "800323fe6f1fdd8ee3100847582d3dbd22211948383405886325e5257dc3d1fc"
         }
       },
       "why": "Rage-entry buff for allies with a once-per-turn damage die; data effect is empty.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature marked by the Hunting Party effect adds 1d6 of the weapon's type to its first attack damage roll on each of its own turns; the marking use is refused outside Rage.",
+        "entry": {
+          "usageLimits": {
+            "Dz19KRzWnKWKW9xn": {
+              "whileEffect": "rage"
+            }
+          },
+          "triggers": [
+            {
+              "on": "preDamageRoll",
+              "via": "effect",
+              "fromEffect": "2H2oZFQ1fjbnuQ4U",
+              "oncePerTurn": true,
+              "if": {
+                "activity.isAttack": true,
+                "source.onOwnTurn": true
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "1d6",
+                  "damageType": "weapon"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r4-07",
+          "at": "2026-12-08T15:27:07.137Z",
+          "leavesNote": "The 5 temporary HP per accepting creature are scaled by hand on the heal activity; the mark lasts its own minute and is not removed early when the Rage ends; the d6 is added, never offered."
+        },
+        "origin": "Beast 14"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:barbarian/beast/3/form-of-the-beast",
@@ -4369,11 +4476,62 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T15:27:22.673Z",
+          "core": "0.301.0",
+          "rule": "cb8a981073fdbc280dac162caa4ada2abc2508276a53727224e64eda23eaa4f8",
+          "emits": "e20cc42e1885a86f35d3244916156abc1b45ff0686c18b5a2f214e03df087afa",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "d2b8138c5160193c2ca590007d22492e95e68acacaa61ac44e8695dfd3791b71"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T15:44:33.840Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-barbarian-beast-3-form-of-the-beast",
+          "client": "gm",
+          "rule": "cb8a981073fdbc280dac162caa4ada2abc2508276a53727224e64eda23eaa4f8"
         }
       },
       "why": "Natural weapons with per-turn riders (heal, extra claw attack, tail AC reaction); data has only plain attacks.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The bite, claw and tail attacks are refused (forceable) unless the barbarian carries the Rage effect.",
+        "entry": {
+          "usageLimits": {
+            "NNlzWCLqW12iWUrf": {
+              "whileEffect": "rage"
+            },
+            "va1EB0JJHZiNb26z": {
+              "whileEffect": "rage"
+            },
+            "TIPLrpLB6igzjr9o": {
+              "whileEffect": "rage"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r4-07",
+          "at": "2026-12-08T15:27:09.117Z",
+          "leavesNote": "One form per Rage is not enforced; the bite's heal below half HP, the extra claw attack and the tail's d8 AC reaction are applied by hand."
+        },
+        "origin": "Beast 3"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:barbarian/beast/3/path-of-the-beast",
@@ -4471,11 +4629,71 @@
               "use-time-choice"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T15:27:22.673Z",
+          "core": "0.301.0",
+          "rule": "d4a8b77ae6f72e25bcd3b0ff58fa4d312c3958a1ae2635384473bf4a26a6e711",
+          "emits": "19c464623abcca11d861c217041fcbcadbf7fcdd1da53b1e46cf901185598117",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "7e3f2f95fff6fb8293ff27134e4ec8d465080bf7b883b38eaf67a847dff8c048"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T15:38:13.498Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-barbarian-beast-6-bestial-soul",
+          "client": "gm",
+          "rule": "d4a8b77ae6f72e25bcd3b0ff58fa4d312c3958a1ae2635384473bf4a26a6e711"
         }
       },
       "why": "Magical natural weapons plus a choice at rest granting speeds or jump; data effects are empty.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The rest activity places only the one adaptation chosen; the aquatic one gives a swim speed and the arboreal one a climb speed equal to walking speed; it ends at the next rest.",
+        "entry": {
+          "choice": {
+            "effects": "one"
+          },
+          "effectChanges": {
+            "CgjFC0BXGqeW5dUL": [
+              {
+                "key": "system.attributes.movement.swim",
+                "type": "upgrade",
+                "value": "@walk"
+              }
+            ],
+            "YQFHCSrTE8Ljoj7n": [
+              {
+                "key": "system.attributes.movement.climb",
+                "type": "upgrade",
+                "value": "@walk"
+              }
+            ]
+          },
+          "effectsExpire": "shortRest"
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r4-07",
+          "at": "2026-12-08T15:27:05.467Z",
+          "leavesNote": "Water breathing, climbing on ceilings without checks, the jump extension by an Athletics check, and the natural weapons counting as magical are handled by hand."
+        },
+        "origin": "Beast 6"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:barbarian/wild-magic/10/unstable-backlash",
@@ -27141,6 +27359,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T15:07:58.243Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-monster-beast-of-the-land-trait-charge",
+          "client": "gm",
+          "rule": "85fed669fd0342636226d27f4ec4900011a6a60880dab985dcec189ec75b6a6c"
+        },
         "reading": {
           "at": "2026-12-08T14:29:29.059Z",
           "core": "0.301.0",
@@ -27174,14 +27400,6 @@
           "items": {
             "official": "5a28c9fa76bebe14f11cdf69ab1f939c741c9fef3eec69903777c4cf4d22bfcc"
           }
-        },
-        "played": {
-          "at": "2026-12-08T15:07:58.243Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-monster-beast-of-the-land-trait-charge",
-          "client": "gm",
-          "rule": "85fed669fd0342636226d27f4ec4900011a6a60880dab985dcec189ec75b6a6c"
         }
       },
       "why": "data lacks it; extra damage and a prone save only after a straight move of 20 feet then a hit with the named attack",
@@ -28606,6 +28824,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T15:09:23.491Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-monster-dancing-item-trait-irrepressible-dance",
+          "client": "gm",
+          "rule": "1dc79f20ce60af35f05766ef7f445d7ec5c9e6ab9225c9b01002215f442da88f"
+        },
         "reading": {
           "at": "2026-12-08T14:29:29.062Z",
           "core": "0.301.0",
@@ -28638,14 +28864,6 @@
           "items": {
             "official": "35711aa388e96c5e963a76700063888eac2047ec56ed62f616c4084ebe81a22b"
           }
-        },
-        "played": {
-          "at": "2026-12-08T15:09:23.491Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-monster-dancing-item-trait-irrepressible-dance",
-          "client": "gm",
-          "rule": "1dc79f20ce60af35f05766ef7f445d7ec5c9e6ab9225c9b01002215f442da88f"
         }
       },
       "why": "data has movement effects but the text needs a start-of-turn aura with a use-time choice of faster or slower, ending at turn end",
@@ -30702,6 +30920,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T15:13:45.323Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-monster-steel-defender-reaction-deflect-attack",
+          "client": "gm",
+          "rule": "67e034f148085a6e2372dc99b2ec6637e39bc7a75bb12023dedb1d5bd91f4b4d"
+        },
         "reading": {
           "at": "2026-12-08T14:29:29.065Z",
           "core": "0.301.0",
@@ -30733,14 +30959,6 @@
           "items": {
             "official": "a83772d72c10a8428f9b2df2a95fe3449e318a91c37707bc3261dd6cd28a4b84"
           }
-        },
-        "played": {
-          "at": "2026-12-08T15:13:45.323Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-monster-steel-defender-reaction-deflect-attack",
-          "client": "gm",
-          "rule": "67e034f148085a6e2372dc99b2ec6637e39bc7a75bb12023dedb1d5bd91f4b4d"
         }
       },
       "why": "data lacks it; reaction imposing disadvantage on a nearby creature's attack, only when aimed at someone else",
@@ -31257,6 +31475,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T15:16:36.431Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-monster-wildfire-spirit-action-fiery-teleportation",
+          "client": "gm",
+          "rule": "7ad01dfc8e852805639004ba0fd32f1a1b5e6dded71eff425e67ac0ee80c7298"
+        },
         "reading": {
           "at": "2026-12-08T14:29:29.067Z",
           "core": "0.301.0",
@@ -31289,14 +31515,6 @@
           "items": {
             "official": "ec591e53e63fc226bda37bfa611b8ceae546094b4d659df30fbdfcffb9ac4e98"
           }
-        },
-        "played": {
-          "at": "2026-12-08T15:16:36.431Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-monster-wildfire-spirit-action-fiery-teleportation",
-          "client": "gm",
-          "rule": "7ad01dfc8e852805639004ba0fd32f1a1b5e6dded71eff425e67ac0ee80c7298"
         }
       },
       "why": "data lacks it; needs a teleport of allies followed by a dexterity save for damage on creatures near the origin space",

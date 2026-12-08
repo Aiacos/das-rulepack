@@ -120,6 +120,116 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "gunner",
+    "name": "Gunner",
+    "page": 80,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The feat's holder shoots with ranged weapons at no penalty when a foe stands next to them.",
+    "entry": {
+      "rangedFeat": {
+        "kind": "weapon",
+        "closeCombat": true
+      }
+    }
+  },
+
+  {
+    "identifier": "call-the-hunt",
+    "name": "Call the Hunt",
+    "page": 24,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Beast 14",
+    "adds": "A creature marked by the Hunting Party effect adds 1d6 of the weapon's type to its first attack damage roll on each of its own turns; the marking use is refused outside Rage.",
+    "entry": {
+      "usageLimits": {
+        "Dz19KRzWnKWKW9xn": {
+          "whileEffect": "rage"
+        }
+      },
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "via": "effect",
+          "fromEffect": "2H2oZFQ1fjbnuQ4U",
+          "oncePerTurn": true,
+          "if": {
+            "activity.isAttack": true,
+            "source.onOwnTurn": true
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "1d6",
+              "damageType": "weapon"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "form-of-the-beast",
+    "name": "Form of the Beast",
+    "page": 24,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Beast 3",
+    "adds": "The bite, claw and tail attacks are refused (forceable) unless the barbarian carries the Rage effect.",
+    "entry": {
+      "usageLimits": {
+        "NNlzWCLqW12iWUrf": {
+          "whileEffect": "rage"
+        },
+        "va1EB0JJHZiNb26z": {
+          "whileEffect": "rage"
+        },
+        "TIPLrpLB6igzjr9o": {
+          "whileEffect": "rage"
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "bestial-soul",
+    "name": "Bestial Soul",
+    "page": 24,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Beast 6",
+    "adds": "The rest activity places only the one adaptation chosen; the aquatic one gives a swim speed and the arboreal one a climb speed equal to walking speed; it ends at the next rest.",
+    "entry": {
+      "choice": {
+        "effects": "one"
+      },
+      "effectChanges": {
+        "CgjFC0BXGqeW5dUL": [
+          {
+            "key": "system.attributes.movement.swim",
+            "type": "upgrade",
+            "value": "@walk"
+          }
+        ],
+        "YQFHCSrTE8Ljoj7n": [
+          {
+            "key": "system.attributes.movement.climb",
+            "type": "upgrade",
+            "value": "@walk"
+          }
+        ]
+      },
+      "effectsExpire": "shortRest"
+    }
+  },
+
+  {
     "identifier": "channel-divinity-balm-of-peace",
     "name": "Channel Divinity: Balm of Peace",
     "page": 32,
