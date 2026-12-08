@@ -240,6 +240,140 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "fraif-biha-babir-tail-marid-form-only",
+    "name": "Tail (Marid Form Only)",
+    "page": 253,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Biha Babir",
+    "adds": "The tail's Prone effect lands only on a creature no bigger than Huge; a Gargantuan target keeps its footing.",
+    "entry": {
+      "effectsIf": {
+        "target.sizeAtMost": "huge"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "fraif-cultist-of-bane-determined-survivor",
+    "name": "Determined Survivor",
+    "page": 254,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Cultist of Bane",
+    "adds": "When its turn begins, a cultist at half hit points or fewer (but not at 0) plays its own 10-point heal automatically.",
+    "entry": {
+      "turnStartHeal": {
+        "activity": "4wfks1nTOxemTdXf",
+        "bloodied": true
+      }
+    }
+  },
+
+  {
+    "identifier": "fraif-dead-three-scion-culling-aura",
+    "name": "Culling Aura",
+    "page": 256,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Dead Three Scion",
+    "adds": "When the scion finishes its turn, the aura's save is played on nearby creatures, sparing those above half their hit points.",
+    "entry": {
+      "emanation": {
+        "on": "ownTurnEnd",
+        "activity": "eq3v2M9mm3Tjd85p"
+      },
+      "targets": {
+        "unaffectedIf": {
+          "target.bloodied": false
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "fraif-drow-of-lolth-drow-hand-crossbow",
+    "name": "Drow Hand Crossbow",
+    "page": 260,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Drow of Lolth",
+    "adds": "A hit chains the Constitution save; the knockout lands only on a miss by 5 or more, ends when the sleeper is hurt, and a neighbour can shake it awake.",
+    "entry": {
+      "actionEnds": {
+        "vhjC0GRAh2K2H5b5": {
+          "by": "other",
+          "verb": "wake"
+        }
+      },
+      "failMargins": {
+        "vhjC0GRAh2K2H5b5": {
+          "min": 5
+        }
+      },
+      "onHit": {
+        "save": "XPUznl9nCszD1Pno"
+      },
+      "triggers": [
+        {
+          "on": "isDamaged",
+          "via": "effect",
+          "fromEffect": "vhjC0GRAh2K2H5b5",
+          "do": [
+            {
+              "type": "remove"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "fraif-karas-chembryl-tyrants-blade",
+    "name": "Tyrant's Blade",
+    "page": 263,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Karas Chembryl",
+    "adds": "On a hit against a creature that is already Frightened, the blade's roll gains 3d6 psychic and the fear effect is not placed again; otherwise the fear effect lands as the data says.",
+    "entry": {
+      "effectsIf": {
+        "not": {
+          "target.hasStatus": "frightened"
+        }
+      },
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "if": {
+            "activity.id": "88FoWZzbnxmZUlw4",
+            "target.hasStatus": "frightened"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "3d6",
+              "damageType": "psychic"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "fraif-karas-chembryl-withdraw",
     "name": "Withdraw",
     "page": 263,
@@ -253,6 +387,56 @@ export const RULES = book(BOOK, [
     },
     "partial": {
       "no-key": 1
+    }
+  },
+
+  {
+    "identifier": "fraif-queen-forfallen-inspiring-presence",
+    "name": "Inspiring Presence",
+    "page": 271,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Queen Forfallen",
+    "adds": "Allies within 30 feet of the queen, not the queen herself, carry an aura copy giving Advantage on attack rolls; it is off while she is Incapacitated.",
+    "entry": {
+      "aura": {
+        "affects": "ally",
+        "radius": 30,
+        "units": "ft",
+        "changes": [
+          {
+            "key": "system.abilities.str.attack.roll.mode",
+            "value": "1",
+            "type": "add"
+          },
+          {
+            "key": "system.abilities.dex.attack.roll.mode",
+            "value": "1",
+            "type": "add"
+          },
+          {
+            "key": "system.abilities.con.attack.roll.mode",
+            "value": "1",
+            "type": "add"
+          },
+          {
+            "key": "system.abilities.int.attack.roll.mode",
+            "value": "1",
+            "type": "add"
+          },
+          {
+            "key": "system.abilities.wis.attack.roll.mode",
+            "value": "1",
+            "type": "add"
+          },
+          {
+            "key": "system.abilities.cha.attack.roll.mode",
+            "value": "1",
+            "type": "add"
+          }
+        ]
+      }
     }
   },
 
@@ -280,6 +464,89 @@ export const RULES = book(BOOK, [
     },
     "partial": {
       "no-key": 1
+    }
+  },
+
+  {
+    "identifier": "fraif-spirit-dragon-wyrmling-time-warping-breath",
+    "name": "Time-Warping Breath",
+    "page": 277,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Spirit Dragon Wyrmling",
+    "adds": "A creature still slowed by an earlier exhalation of the same wyrmling is left out of a new one: no save is rolled and nothing new lands on it.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "target.hasEffectFrom": "fraif-spirit-dragon-wyrmling-time-warping-breath"
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "fraif-valindra-shadowmantle-disrupt-life",
+    "name": "Disrupt Life",
+    "page": 283,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Valindra Shadowmantle",
+    "adds": "Undead creatures caught in the necrotic emanation are left out entirely: they roll no save and take no damage.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "target.creatureType": "undead"
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "fraif-werewyvern-stinger-wyvern-or-hybrid-form-only",
+    "name": "Stinger (Wyvern or Hybrid Form Only)",
+    "page": 284,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Werewyvern",
+    "adds": "Only a humanoid that fails the follow-up save is cursed; a humanoid that saves is marked immune for a day and later failures leave it uncursed. The sting's poison still lands on anyone.",
+    "entry": {
+      "dropsEffects": [
+        "pkPB6zc6lhKyeHfg"
+      ],
+      "triggers": [
+        {
+          "on": "failedSave",
+          "if": {
+            "target.creatureType": "humanoid",
+            "not": {
+              "target.hasMark": "immune:werewyvern-curse"
+            }
+          },
+          "do": [
+            {
+              "type": "status",
+              "status": "cursed"
+            }
+          ]
+        },
+        {
+          "on": "savedSave",
+          "if": {
+            "target.creatureType": "humanoid"
+          },
+          "do": [
+            {
+              "type": "mark",
+              "mark": "immune:werewyvern-curse",
+              "label": "Marque.Immunite",
+              "seconds": 86400
+            }
+          ]
+        }
+      ]
     }
   }
 ]);

@@ -903,13 +903,6 @@
     "confidence": 0.8
   },
   {
-    "key": "fraif:monster:biha-babir/action/tail-marid-form-only",
-    "reason": "person",
-    "by": "drafter-w13-20",
-    "why": "the item effect knocks prone on every hit; no drafter key unlinks it for a gargantuan target",
-    "confidence": 0.8
-  },
-  {
     "key": "fraif:monster:biha-babir/legendary/misty-burst",
     "reason": "person",
     "by": "drafter-w13-21",
@@ -931,13 +924,6 @@
     "confidence": 0.8
   },
   {
-    "key": "fraif:monster:cultist-of-bane/trait/determined-survivor",
-    "reason": "person",
-    "by": "drafter-w13-21",
-    "why": "turn-start self-healing while bloodied: no condition on atTurnStart, no healing word, and the heal amount is missing",
-    "confidence": 0.85
-  },
-  {
     "key": "fraif:monster:cultist-of-bhaal/action/cursed-blade",
     "reason": "person",
     "by": "drafter-w13-21",
@@ -952,13 +938,6 @@
     "confidence": 0.85
   },
   {
-    "key": "fraif:monster:dead-three-scion/trait/culling-aura",
-    "reason": "person",
-    "by": "drafter-w13-21",
-    "why": "the end-of-turn aura only subjects bloodied creatures, and an emanation takes no condition",
-    "confidence": 0.8
-  },
-  {
     "key": "fraif:monster:domestic-wonder/trait/mechanical-determination",
     "reason": "person",
     "by": "drafter-w13-21",
@@ -970,13 +949,6 @@
     "reason": "person",
     "by": "drafter-w13-21",
     "why": "an out-of-combat on/off state worked by a key; the data's unconscious effect is all a key could hold",
-    "confidence": 0.8
-  },
-  {
-    "key": "fraif:monster:drow-of-lolth/action/drow-hand-crossbow",
-    "reason": "person",
-    "by": "drafter-w13-21",
-    "why": "the unconscious rider needs a save failed by 5 or more, which no key says, and the data applies it on any failure",
     "confidence": 0.8
   },
   {
@@ -1036,13 +1008,6 @@
     "confidence": 0.85
   },
   {
-    "key": "fraif:monster:queen-forfallen/trait/inspiring-presence",
-    "reason": "person",
-    "by": "drafter-w13-22",
-    "why": "an advantage aura for chosen allies, but the item has no effect for an aura to copy",
-    "confidence": 0.85
-  },
-  {
     "key": "fraif:monster:rusted-behemoth/reaction/rust-riddled-hide",
     "reason": "person",
     "by": "drafter-w13-22",
@@ -1099,13 +1064,6 @@
     "confidence": 0.85
   },
   {
-    "key": "fraif:monster:spirit-dragon-wyrmling/action/time-warping-breath",
-    "reason": "person",
-    "by": "drafter-w13-23",
-    "why": "the engine already reads it: resave, no reactions, action or bonus; the slow is the item's effect; only the one-minute cap and the already-affected exclusion remain, which no key asserts",
-    "confidence": 0.75
-  },
-  {
     "key": "fraif:monster:spore-of-moander/trait/explosive-core",
     "reason": "engine",
     "by": "drafter-w13-23",
@@ -1125,20 +1083,6 @@
     "by": "drafter-w13-23",
     "why": "damage on a failed repeat save and the temporary hit points for the user have no drafter shape; the rest is the item's data and the engine's resave",
     "confidence": 0.8
-  },
-  {
-    "key": "fraif:monster:valindra-shadowmantle/legendary/disrupt-life",
-    "reason": "person",
-    "by": "drafter-w13-23",
-    "why": "sparing undead entirely and the lockout until her next turn have no clear key; damage and half on success are the item's data",
-    "confidence": 0.75
-  },
-  {
-    "key": "fraif:monster:werewyvern/action/stinger-wyvern-or-hybrid-form-only",
-    "reason": "engine",
-    "by": "drafter-w13-23",
-    "why": "the curse save follows a hit on humanoids only, and onHit takes no creature-type condition; the transformation at 0 HP and the immunity have no key",
-    "confidence": 0.75
   },
   {
     "key": "fraif:monster:young-spirit-dragon/action/time-warping-breath",
@@ -6036,13 +5980,6 @@
     "confidence": 0.85
   },
   {
-    "key": "xdmg:item:axe-of-the-dwarvish-lords",
-    "reason": "person",
-    "by": "drafter-y001",
-    "why": "data has the attacks, summon and blessings; the natural-20 bonus needs a critical fact not offered, and a giant bonus limited to thrown hits would also fire on melee",
-    "confidence": 0.75
-  },
-  {
     "key": "xdmg:item:bag-of-devouring",
     "reason": "person",
     "by": "drafter-y001",
@@ -6050,25 +5987,11 @@
     "confidence": 0.85
   },
   {
-    "key": "xdmg:item:book-of-exalted-deeds",
-    "reason": "person",
-    "by": "drafter-y001",
-    "why": "halo light would follow the always-on effects too; attackers of two creature types rolling at disadvantage has no key; the rest is out of combat",
-    "confidence": 0.75
-  },
-  {
     "key": "xdmg:item:clockwork-amulet",
     "reason": "person",
     "by": "drafter-y001",
     "why": "replacing the attack d20 by a fixed 10 at the roller's choice has no key",
     "confidence": 0.85
-  },
-  {
-    "key": "xdmg:item:dark-shard-amulet",
-    "reason": "code",
-    "by": "drafter-y001",
-    "why": "the cantrip is cast only after a passed check: a chained check then cast needs a script",
-    "confidence": 0.75
   },
   {
     "key": "xdmg:item:figurine-of-wondrous-power-ivory-goats",
@@ -6162,20 +6085,6 @@
     "confidence": 0.8
   },
   {
-    "key": "xdmg:item:potion-of-fire-breath",
-    "reason": "person",
-    "by": "drafter-y002",
-    "why": "the save and half damage are the item's data; the three-breath count and hour limit are not visible to fix",
-    "confidence": 0.8
-  },
-  {
-    "key": "xdmg:item:quaals-feather-token-whip",
-    "reason": "person",
-    "by": "drafter-y002",
-    "why": "a summoned whip that attacks and moves on bonus actions: summons have no drafter key",
-    "confidence": 0.8
-  },
-  {
     "key": "xdmg:item:ring-of-shooting-stars",
     "reason": "person",
     "by": "drafter-y002",
@@ -6197,13 +6106,6 @@
     "confidence": 0.8
   },
   {
-    "key": "xdmg:item:sphere-of-annihilation",
-    "reason": "person",
-    "by": "drafter-y002",
-    "why": "a controlled sphere that moves into spaces has no zone or key; obliteration at 0 hit points is a death trigger",
-    "confidence": 0.8
-  },
-  {
     "key": "xdmg:item:staff-of-the-adder",
     "reason": "person",
     "by": "drafter-y002",
@@ -6216,20 +6118,6 @@
     "by": "drafter-y002",
     "why": "strength, extra thunder and the prone saves are the item's data; object damage and the concentration rider have no key",
     "confidence": 0.8
-  },
-  {
-    "key": "xdmg:item:tome-of-the-stilled-tongue",
-    "reason": "person",
-    "by": "drafter-y002",
-    "why": "casting a written spell without a slot or components has no drafter key",
-    "confidence": 0.8
-  },
-  {
-    "key": "xdmg:item:wave",
-    "reason": "person",
-    "by": "drafter-y003",
-    "why": "the extra necrotic applies only on a natural 20, a fact no drafter condition offers; the rest is the item data and its cast activities",
-    "confidence": 0.75
   },
   {
     "key": "xdmg:item:wind-fan",

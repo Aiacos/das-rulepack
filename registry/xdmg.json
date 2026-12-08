@@ -1936,11 +1936,72 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T23:50:38.254Z",
+          "core": "0.301.0",
+          "rule": "80c753cb20714a599c81746ce3ceccf2d7b83dbae0c63afcf1461c56e43bfc81",
+          "emits": "efcf24f11d321afbe01bf96ba3724869d0b77c4b809e9c16048219f55d03041f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "6c5afbc906cc91f0390740d867f4038cde4d2320e2fb16bbd8740ce4d27f826a"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:15:22.291Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-axe-of-the-dwarvish-lords",
+          "client": "gm",
+          "rule": "80c753cb20714a599c81746ce3ceccf2d7b83dbae0c63afcf1461c56e43bfc81"
         }
       },
       "why": "Extra damage on a natural 20, bonus vs Giants, object max damage and thrown return need rules beyond data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A thrown hit on a Giant gets a second force d8 on top of the one the Throw activity already rolls.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preDamageRoll",
+              "if": {
+                "activity.id": "DNPpfjzR43pxDMD0",
+                "target.creatureType": "giant"
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "1d8",
+                  "damageType": "force"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xdmg-r2-02",
+          "at": "2026-12-07T23:50:24.755Z",
+          "leavesNote": "The extra slashing on a natural 20 (not checked against the item data), full damage to objects, the axe's return, and the summoned elemental's orders stay with the GM."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xdmg:item:azurite",
@@ -3853,11 +3914,88 @@
               "trigger-filter"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T23:50:38.255Z",
+          "core": "0.301.0",
+          "rule": "aa35a35e96c62d30eb1d01ab772feeeb29320883268aa5f3e28786ac96cab783",
+          "emits": "2c3a915e450fe17738886a5d66a7ce5cea7a74c9eafaa87008aab14008ae34f7",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "5f23c865bf8dcbd5f68d0ec8da4733a2f01ff6484ef3295b3aeb8222f9bb7161"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:16:46.786Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-book-of-exalted-deeds",
+          "client": "gm",
+          "rule": "aa35a35e96c62d30eb1d01ab772feeeb29320883268aa5f3e28786ac96cab783"
         }
       },
       "why": "Halo advantage and disadvantage on attackers by creature type, big radiant damage and slot upgrade need rules.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The manifested halo lights its bearer (10 ft bright, 10 ft more dim), and Fiends or Undead within 10 ft attack that bearer with Disadvantage.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "via": "effect",
+              "fromEffect": "xVePaG6sfu3n4Ueq",
+              "if": {
+                "target.hasEffect": {
+                  "item": "book-of-exalted-deeds",
+                  "effect": "xVePaG6sfu3n4Ueq"
+                },
+                "source.creatureType": [
+                  "fiend",
+                  "undead"
+                ],
+                "target.within": {
+                  "distance": 10,
+                  "units": "ft"
+                }
+              },
+              "do": [
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            }
+          ],
+          "light": {
+            "on": "effect",
+            "bright": 10,
+            "dim": 20,
+            "units": "ft"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xdmg-r2-02",
+          "at": "2026-12-07T23:50:26.509Z",
+          "leavesNote": "Persuasion Advantage, the 80 hours of study and the Wisdom gain, the upcast slots, the harm to evil readers, and losing the benefits stay with the GM."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xdmg:item:book-of-vile-darkness",
@@ -8016,11 +8154,68 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T23:50:38.259Z",
+          "core": "0.301.0",
+          "rule": "449c60f31af436a437759bb1c703a7e9b5330bfe6bbaa8c30419cab7aaf7107e",
+          "emits": "51dc4ae247a39cea3841de70a8651f3cdc313dccfd5665353c4435c26df28d1c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b4d1cb0848884e12108e2e151729231e4062c6d7d5141df52b3362d8c9dafbe4"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:17:52.292Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-dark-shard-amulet",
+          "client": "gm",
+          "rule": "449c60f31af436a437759bb1c703a7e9b5330bfe6bbaa8c30419cab7aaf7107e"
         }
       },
       "why": "Check-gated cast of a cantrip not known, once per long rest; official lacks recovery, and the check-then-cast dependency needs a rule.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Gives the amulet's single use a full recovery on a long rest, which the official item lacks, so the attempt comes back.",
+        "entry": {
+          "dataFixes": [
+            {
+              "path": "system.uses.recovery",
+              "from": [],
+              "value": [
+                {
+                  "period": "lr",
+                  "type": "recoverAll"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xdmg-r2-03",
+          "at": "2026-12-07T23:50:28.342Z",
+          "leavesNote": "The Arcana check gating the cast, picking a Warlock cantrip for the cast activity, and use as a Warlock focus stay with the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xdmg:item:decanter-of-endless-water",
@@ -21082,11 +21277,61 @@
               "use-limit"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T23:50:59.972Z",
+          "core": "0.301.0",
+          "rule": "a33149f523d6e1c1c4f79208f7412f4fd1d59732cb3e46b7d47e6a3a9e021424",
+          "emits": "293094711293a23928ecb30469ce38af5d38450a577ba4d455c9d5bf01bf0bd4",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "5d73e3a2d06a0e8f695217a164ecef02eae8df17e5cb9767031f66df32b67e45"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:19:03.779Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-potion-of-fire-breath",
+          "client": "gm",
+          "rule": "a33149f523d6e1c1c4f79208f7412f4fd1d59732cb3e46b7d47e6a3a9e021424"
         }
       },
       "why": "drink then three bonus-action breaths within an hour; data lacks the limit of three and ending",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The fire breath is refused (forceable) while the potion's single use is unspent, so it opens only after the Drink activity.",
+        "entry": {
+          "usageLimits": {
+            "tDobVPzjRHCozb5g": {
+              "whenEmpty": "potion-of-fire-breath"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xdmg-r3-02",
+          "at": "2026-12-07T23:50:43.001Z",
+          "leavesNote": "The one-hour window after drinking is not timed; a stack of several potions may refill the use and keep the breath refused."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xdmg:item:potion-of-fire-giant-strength",
@@ -23498,11 +23743,65 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T23:50:59.973Z",
+          "core": "0.301.0",
+          "rule": "90d2aa5ef6450354c0b2ee4c5def527360424eedb23166efe0f0e607e429b79b",
+          "emits": "60f3d1aedf03c8fa1422672c74eb8f30fbbf1048ddcd8ea53668fd8da7791183",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "e37e9eb422ae372e0b0f4914b49f5b1d8d0c765765c43775b31b87afae121a45"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:20:18.724Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-quaals-feather-token-whip",
+          "client": "gm",
+          "rule": "90d2aa5ef6450354c0b2ee4c5def527360424eedb23166efe0f0e607e429b79b"
         }
       },
       "why": "Whip needs bonus-action melee spell attacks and repositioning; data lacks the attack and the 1 hour or incapacitated end.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The summoned whip joins the combat right after its user, is commanded with the user's Bonus Action (a 20 ft move then one attack), and goes away once the user is Incapacitated or dead.",
+        "entry": {
+          "summon": {
+            "initiative": "after",
+            "pilot": {
+              "cost": "bonus",
+              "distance": 20,
+              "units": "ft"
+            },
+            "endsIfIncapacitated": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xdmg-r3-03",
+          "at": "2026-12-07T23:50:44.725Z",
+          "leavesNote": "Dismissing the whip early with a Magic action is done by hand (remove its token); the 1 hour limit is the engine's own summon duration reading."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xdmg:item:quarterstaff-of-the-acrobat",
@@ -30606,11 +30905,61 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T23:50:59.977Z",
+          "core": "0.301.0",
+          "rule": "4672d9b0e67215e8b7916465625947be8142a5837dd8bea45b1950d4c7c4c0ec",
+          "emits": "54b0a7508fa70ae876c8a0179404e2f83bd4f7b73ac0fb5d532dc39fbd5b2a3b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "1018b97aed604418483e5262d7b9af335c18880a54940fefe864ff6b9c96e755"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:21:34.478Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-sphere-of-annihilation",
+          "client": "gm",
+          "rule": "4672d9b0e67215e8b7916465625947be8142a5837dd8bea45b1950d4c7c4c0ec"
         }
       },
       "why": "Control check, bonus-action movement and a save on the sphere entering a space; data has no movement or entering trigger and the official save lacks an ability.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature brought to 0 HP by the sphere's Dexterity save damage dies outright, with no death saves.",
+        "entry": {
+          "killsAtZero": {
+            "activities": [
+              "eA2EcW8p6IoxeM4n"
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xdmg-r3-04",
+          "at": "2026-12-07T23:50:46.559Z",
+          "leavesNote": "Taking control (the Arcana check), steering the sphere, saves when it enters a space, touch damage on contact, objects and the portal table stay with the DM."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xdmg:item:spinel",
@@ -33201,11 +33550,60 @@
               "use-time-choice"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T23:50:59.979Z",
+          "core": "0.301.0",
+          "rule": "70ca223bcce23a08215e04249414e85211ea7965e33c1f9a2ba2a7b239e83892",
+          "emits": "6b1b595f6884f3f426e12d124fd4ef66f4a96644f8af2e1d7cd3b2e8f6c4d352",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "a674ffa47da4733bc9bcb28f350368b9c58ab496f18a2eed64d015cb64af8b1a"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:23:13.063Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-tome-of-the-stilled-tongue",
+          "client": "gm",
+          "rule": "70ca223bcce23a08215e04249414e85211ea7965e33c1f9a2ba2a7b239e83892"
         }
       },
       "why": "Bonus action to cast a written spell without slot or components once per dawn needs a rule; data has only a generic utility.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Using the book's bonus-action power holds a free cast: the next leveled spell goes off with no slot and no further action cost.",
+        "entry": {
+          "freeCast": {
+            "activity": "0rgdvjQJsCN1p2Fa",
+            "maxLevel": 9
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xdmg-r3-05",
+          "at": "2026-12-07T23:50:48.373Z",
+          "leavesNote": "Table checks the spell is one written in the book and waives its V and S components; spellbook and focus use, the tongue and Vecna's notes stay narrative."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xdmg:item:tome-of-understanding",
@@ -34900,11 +35298,65 @@
               "target-state"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-07T23:50:59.980Z",
+          "core": "0.301.0",
+          "rule": "cc2ca3ae618370e8773bb7d27d15261076aa417d1ef7468171dea8bc2fb6c154",
+          "emits": "80d216796503468a8d7efcd1e665b1065054ba1994e6f098ebd28ff7a6e59369",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c8c593b930c293585bf788ad119822ea625e0e74316bee214d61d944e2edaebc"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:24:27.309Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-wave",
+          "client": "gm",
+          "rule": "cc2ca3ae618370e8773bb7d27d15261076aa417d1ef7468171dea8bc2fb6c154"
         }
       },
       "why": "Plus 3 bonuses, extra necrotic on a natural 20, initiative advantage present as effect; data lacks bonuses and crit rider, globe once-per-dawn needs care.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The trident's beast-command casting leaves unaffected any Beast that has no swimming speed.",
+        "entry": {
+          "spellTargets": {
+            "YtGNeczELIMudLQB": {
+              "unaffectedIf": {
+                "not": {
+                  "target.hasSpeed": "swim"
+                }
+              }
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-xdmg-r3-05",
+          "at": "2026-12-07T23:50:50.068Z",
+          "leavesNote": "Table adds the 21 necrotic on a natural 20 if the item data lacks it, checks the +3, and handles water breathing, sentience, personality and destruction."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "xdmg:item:well-made-tapestry-that-is-10-feet-by-10-feet",

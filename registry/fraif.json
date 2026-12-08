@@ -6153,7 +6153,7 @@
       "edition": "2024",
       "owner": "Biha Babir",
       "section": "action",
-      "identifier": "",
+      "identifier": "fraif-biha-babir-tail-marid-form-only",
       "page": 253,
       "srd": false,
       "text": {
@@ -6229,11 +6229,78 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T23:49:48.908Z",
+          "core": "0.301.0",
+          "rule": "705be2035a9d32584a0f8d798e5d2f2fada140f43b6f99c5393122213d61e6b5",
+          "item": "fa8514394fc87c5657a490651a50b4ba42a08d7d54cf2427df2ce5a15c660dcf",
+          "delta": [
+            "effectsIf"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "tail-marid-form-only",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T23:49:48.908Z",
+          "core": "0.301.0",
+          "rule": "705be2035a9d32584a0f8d798e5d2f2fada140f43b6f99c5393122213d61e6b5",
+          "emits": "3006eeb95f1f2aba9a162b3012249b53c723b6f60c3e2ea9fb02e7669cbca832",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "fa8514394fc87c5657a490651a50b4ba42a08d7d54cf2427df2ce5a15c660dcf"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T23:55:42.031Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-biha-babir-action-tail-marid-form-only",
+          "client": "gm",
+          "rule": "705be2035a9d32584a0f8d798e5d2f2fada140f43b6f99c5393122213d61e6b5"
         }
       },
       "why": "Prone applies only if the target is Huge or smaller; data applies prone unconditionally.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "MlwHFUOiTJ3hSPr8": "fraif-biha-babir-tail-marid-form-only"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The tail's Prone effect lands only on a creature no bigger than Huge; a Gargantuan target keeps its footing.",
+        "entry": {
+          "effectsIf": {
+            "target.sizeAtMost": "huge"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-fraif-r1-01",
+          "at": "2026-12-07T23:49:17.158Z",
+          "leavesNote": "Using the tail only while Biha Babir is in marid form is left to the GM."
+        },
+        "origin": "Biha Babir"
+      },
+      "state": "played"
     },
     {
       "key": "fraif:monster:biha-babir/bonus/fluid-form",
@@ -7142,7 +7209,7 @@
       "edition": "2024",
       "owner": "Cultist of Bane",
       "section": "trait",
-      "identifier": "",
+      "identifier": "fraif-cultist-of-bane-determined-survivor",
       "page": 254,
       "srd": false,
       "text": {
@@ -7190,11 +7257,72 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T23:49:48.914Z",
+          "core": "0.301.0",
+          "rule": "c30bbf51ec17970b769c02e5c2721b7f5317a4a7aed9cedad35e285badc88450",
+          "item": "02d293c199c18a4b34b4d12234f09a99abf66fea3aea79db1c708aeb2a2fd6d4",
+          "delta": [
+            "turnStartHeal"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "determined-survivor",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T23:49:48.914Z",
+          "core": "0.301.0",
+          "rule": "c30bbf51ec17970b769c02e5c2721b7f5317a4a7aed9cedad35e285badc88450",
+          "emits": "16d7f7cd30e61a3cffd3993d7eddee83d840584197bf086afb57247cc16898f3",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "02d293c199c18a4b34b4d12234f09a99abf66fea3aea79db1c708aeb2a2fd6d4"
+          }
+        },
+        "played": {
+          "at": "2026-12-07T23:57:25.740Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-cultist-of-bane-trait-determined-survivor",
+          "client": "gm",
+          "rule": "c30bbf51ec17970b769c02e5c2721b7f5317a4a7aed9cedad35e285badc88450"
         }
       },
       "why": "Turn-start healing only while Bloodied with at least 1 HP; the heal activity has no condition.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "aWOJR6VNvZoKnQiZ": "fraif-cultist-of-bane-determined-survivor"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "When its turn begins, a cultist at half hit points or fewer (but not at 0) plays its own 10-point heal automatically.",
+        "entry": {
+          "turnStartHeal": {
+            "activity": "4wfks1nTOxemTdXf",
+            "bloodied": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-fraif-r1-02",
+          "at": "2026-12-07T23:49:21.978Z"
+        },
+        "origin": "Cultist of Bane"
+      },
+      "state": "played"
     },
     {
       "key": "fraif:monster:cultist-of-bane/trait/spellcasting",
@@ -8026,7 +8154,7 @@
       "edition": "2024",
       "owner": "Dead Three Scion",
       "section": "trait",
-      "identifier": "",
+      "identifier": "fraif-dead-three-scion-culling-aura",
       "page": 256,
       "srd": false,
       "text": {
@@ -8084,11 +8212,78 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T23:49:48.919Z",
+          "core": "0.301.0",
+          "rule": "7a2b3fe91025b39a8b353313f676cd13936f1bc44aca4b7f0e764b596404feb6",
+          "item": "6e852c8f210dce90e6c468a083f48461734b6d42fe24ec388b1c4f7ae3cf5114",
+          "delta": [
+            "emanation",
+            "targets"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "culling-aura",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T23:49:48.919Z",
+          "core": "0.301.0",
+          "rule": "7a2b3fe91025b39a8b353313f676cd13936f1bc44aca4b7f0e764b596404feb6",
+          "emits": "401baaa985482195be409a2e690b51cc7c4b07f32107db6718c722c47ac513d8",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "6e852c8f210dce90e6c468a083f48461734b6d42fe24ec388b1c4f7ae3cf5114"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:00:24.244Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-dead-three-scion-trait-culling-aura",
+          "client": "gm",
+          "rule": "7a2b3fe91025b39a8b353313f676cd13936f1bc44aca4b7f0e764b596404feb6"
         }
       },
       "why": "End-of-turn emanation aura limited to Bloodied creatures; the save activity is not conditioned on that.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "d5v96MsQsm8zIe7a": "fraif-dead-three-scion-culling-aura"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "When the scion finishes its turn, the aura's save is played on nearby creatures, sparing those above half their hit points.",
+        "entry": {
+          "emanation": {
+            "on": "ownTurnEnd",
+            "activity": "eq3v2M9mm3Tjd85p"
+          },
+          "targets": {
+            "unaffectedIf": {
+              "target.bloodied": false
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-fraif-r1-03",
+          "at": "2026-12-07T23:49:26.469Z"
+        },
+        "origin": "Dead Three Scion"
+      },
+      "state": "played"
     },
     {
       "key": "fraif:monster:dead-three-scion/trait/legendary-resistance",
@@ -9583,7 +9778,7 @@
       "edition": "2024",
       "owner": "Drow of Lolth",
       "section": "action",
-      "identifier": "",
+      "identifier": "fraif-drow-of-lolth-drow-hand-crossbow",
       "page": 260,
       "srd": false,
       "text": {
@@ -9646,11 +9841,98 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T23:49:48.929Z",
+          "core": "0.301.0",
+          "rule": "226282d547c80db0b6a33ea0b9ed2995aafca0e8707a6fefa19f875fcd1faa08",
+          "item": "d29c45021dafdea17e7189204b75e3bc363b5dd3f070322e7673f4331c8128a5",
+          "delta": [
+            "actionEnds",
+            "failMargins",
+            "onHit",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "drow-hand-crossbow",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T23:49:48.929Z",
+          "core": "0.301.0",
+          "rule": "226282d547c80db0b6a33ea0b9ed2995aafca0e8707a6fefa19f875fcd1faa08",
+          "emits": "5d21ee8376e25c5940db00b65cbc40834bc98860d9ff345417ba78f8003a1ca2",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "d29c45021dafdea17e7189204b75e3bc363b5dd3f070322e7673f4331c8128a5"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:02:15.849Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-drow-of-lolth-action-drow-hand-crossbow",
+          "client": "gm",
+          "rule": "226282d547c80db0b6a33ea0b9ed2995aafca0e8707a6fefa19f875fcd1faa08"
         }
       },
       "why": "Unconscious only on failing by 5 or more and ends on damage or waking; data applies Unconscious unconditionally.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "8wryFjdk7jqjeNX1": "fraif-drow-of-lolth-drow-hand-crossbow"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A hit chains the Constitution save; the knockout lands only on a miss by 5 or more, ends when the sleeper is hurt, and a neighbour can shake it awake.",
+        "entry": {
+          "onHit": {
+            "save": "XPUznl9nCszD1Pno"
+          },
+          "failMargins": {
+            "vhjC0GRAh2K2H5b5": {
+              "min": 5
+            }
+          },
+          "actionEnds": {
+            "vhjC0GRAh2K2H5b5": {
+              "by": "other",
+              "verb": "wake"
+            }
+          },
+          "triggers": [
+            {
+              "on": "isDamaged",
+              "via": "effect",
+              "fromEffect": "vhjC0GRAh2K2H5b5",
+              "do": [
+                {
+                  "type": "remove"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-fraif-r1-04",
+          "at": "2026-12-07T23:49:28.994Z",
+          "leavesNote": "If the poison ends early (cured), the GM removes the Unconscious effect too; both effects simply share the item's one-hour duration."
+        },
+        "origin": "Drow of Lolth"
+      },
+      "state": "played"
     },
     {
       "key": "fraif:monster:drow-of-lolth/action/rapier",
@@ -10890,7 +11172,7 @@
       "edition": "2024",
       "owner": "Karas Chembryl",
       "section": "action",
-      "identifier": "",
+      "identifier": "fraif-karas-chembryl-tyrants-blade",
       "page": 263,
       "srd": false,
       "text": {
@@ -10952,11 +11234,91 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T23:49:48.933Z",
+          "core": "0.301.0",
+          "rule": "c65008150a9c083e734c98afac8d5c4020df624e0a934fa4550da0f65687f19a",
+          "item": "8e6bcfe627c0cf187869cd58ac878cf10e3d3abc25ccc6894a2e451e7b213c1b",
+          "delta": [
+            "effectsIf",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "tyrants-blade",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T23:49:48.933Z",
+          "core": "0.301.0",
+          "rule": "c65008150a9c083e734c98afac8d5c4020df624e0a934fa4550da0f65687f19a",
+          "emits": "9f7d27c06de6169eb7ec9a21ba870c77e572c8cad04b6ca982ee32e548c30211",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "8e6bcfe627c0cf187869cd58ac878cf10e3d3abc25ccc6894a2e451e7b213c1b"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:04:05.949Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-karas-chembryl-action-tyrants-blade",
+          "client": "gm",
+          "rule": "c65008150a9c083e734c98afac8d5c4020df624e0a934fa4550da0f65687f19a"
         }
       },
       "why": "Extra psychic damage only if the target is already Frightened, otherwise the status; data has both unconditionally.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "3wOC5dZIMHbtFVVv": "fraif-karas-chembryl-tyrants-blade"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "On a hit against a creature that is already Frightened, the blade's roll gains 3d6 psychic and the fear effect is not placed again; otherwise the fear effect lands as the data says.",
+        "entry": {
+          "effectsIf": {
+            "not": {
+              "target.hasStatus": "frightened"
+            }
+          },
+          "triggers": [
+            {
+              "on": "preDamageRoll",
+              "if": {
+                "activity.id": "88FoWZzbnxmZUlw4",
+                "target.hasStatus": "frightened"
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "3d6",
+                  "damageType": "psychic"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-fraif-r1-05",
+          "at": "2026-12-07T23:49:31.478Z",
+          "leavesNote": "The item's separate psychic damage activity stays in the data: the table should not roll it by hand, the hit already adds that damage when it applies."
+        },
+        "origin": "Karas Chembryl"
+      },
+      "state": "played"
     },
     {
       "key": "fraif:monster:karas-chembryl/bonus/withdraw",
@@ -13917,7 +14279,7 @@
       "edition": "2024",
       "owner": "Queen Forfallen",
       "section": "trait",
-      "identifier": "",
+      "identifier": "fraif-queen-forfallen-inspiring-presence",
       "page": 271,
       "srd": false,
       "text": {
@@ -13977,11 +14339,106 @@
               "use-time-choice"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T23:49:48.946Z",
+          "core": "0.301.0",
+          "rule": "22f8faf652e024c3079f8f2799047640897c04b3c658bbdd791d8ee0f0656608",
+          "item": "eec101b957e4b218cb1fd07dd697f718d6362a3f6627c8d3b3b824f5fbafb4a0",
+          "delta": [
+            "aura"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "inspiring-presence",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T23:49:48.946Z",
+          "core": "0.301.0",
+          "rule": "22f8faf652e024c3079f8f2799047640897c04b3c658bbdd791d8ee0f0656608",
+          "emits": "b25032ba80e8c373335534b1bb2d354aedb3a9b55fc44a1e5668801d3fd41964",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "eec101b957e4b218cb1fd07dd697f718d6362a3f6627c8d3b3b824f5fbafb4a0"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:07:14.379Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-queen-forfallen-trait-inspiring-presence",
+          "client": "gm",
+          "rule": "22f8faf652e024c3079f8f2799047640897c04b3c658bbdd791d8ee0f0656608"
         }
       },
       "why": "Aura giving chosen allies advantage on attacks, off while the source is incapacitated.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "Jgxb6hmQ9fLQGVkm": "fraif-queen-forfallen-inspiring-presence"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Allies within 30 feet of the queen, not the queen herself, carry an aura copy giving Advantage on attack rolls; it is off while she is Incapacitated.",
+        "entry": {
+          "aura": {
+            "affects": "ally",
+            "radius": 30,
+            "units": "ft",
+            "changes": [
+              {
+                "key": "system.abilities.str.attack.roll.mode",
+                "value": "1",
+                "type": "add"
+              },
+              {
+                "key": "system.abilities.dex.attack.roll.mode",
+                "value": "1",
+                "type": "add"
+              },
+              {
+                "key": "system.abilities.con.attack.roll.mode",
+                "value": "1",
+                "type": "add"
+              },
+              {
+                "key": "system.abilities.int.attack.roll.mode",
+                "value": "1",
+                "type": "add"
+              },
+              {
+                "key": "system.abilities.wis.attack.roll.mode",
+                "value": "1",
+                "type": "add"
+              },
+              {
+                "key": "system.abilities.cha.attack.roll.mode",
+                "value": "1",
+                "type": "add"
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-fraif-r1-07",
+          "at": "2026-12-07T23:49:39.090Z",
+          "leavesNote": "Her choice is read as all her allies: a GM who wants to leave an ally out, or to include a non-allied creature, does so by hand."
+        },
+        "origin": "Queen Forfallen"
+      },
+      "state": "played"
     },
     {
       "key": "fraif:monster:queen-forfallen/trait/magic-resistance",
@@ -16450,7 +16907,7 @@
       "edition": "2024",
       "owner": "Spirit Dragon Wyrmling",
       "section": "action",
-      "identifier": "",
+      "identifier": "fraif-spirit-dragon-wyrmling-time-warping-breath",
       "page": 277,
       "srd": false,
       "text": {
@@ -16509,9 +16966,71 @@
               "outcome": "second-unsure"
             }
           }
+        },
+        "reading": {
+          "at": "2026-12-07T23:50:17.922Z",
+          "core": "0.301.0",
+          "rule": "2ea737702b4863e6b68241d169a3223f85cf3bac5f1e57e779bf312f0c652454",
+          "item": "e4cb535e1b790785b4ab7b1cf8ad41c1deb638425de99ad1b5bd318d6d71d4b2",
+          "delta": [
+            "targets"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "time-warping-breath",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T23:50:17.922Z",
+          "core": "0.301.0",
+          "rule": "2ea737702b4863e6b68241d169a3223f85cf3bac5f1e57e779bf312f0c652454",
+          "emits": "6839069bf187059a274a18f2303d1835e8be9d1d0c4d593777dd47fd21153e37",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "e4cb535e1b790785b4ab7b1cf8ad41c1deb638425de99ad1b5bd318d6d71d4b2"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:08:36.646Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-spirit-dragon-wyrmling-action-time-warping-breath",
+          "client": "gm",
+          "rule": "2ea737702b4863e6b68241d169a3223f85cf3bac5f1e57e779bf312f0c652454"
         }
       },
-      "state": "triaged"
+      "sources": {
+        "fhCQRM6BzKY0CRdG": "fraif-spirit-dragon-wyrmling-time-warping-breath"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature still slowed by an earlier exhalation of the same wyrmling is left out of a new one: no save is rolled and nothing new lands on it.",
+        "entry": {
+          "targets": {
+            "unaffectedIf": {
+              "target.hasEffectFrom": "fraif-spirit-dragon-wyrmling-time-warping-breath"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-fraif-r3-02",
+          "at": "2026-12-07T23:49:58.783Z"
+        },
+        "origin": "Spirit Dragon Wyrmling"
+      },
+      "state": "played"
     },
     {
       "key": "fraif:monster:spore-of-moander/action/consume",
@@ -17662,7 +18181,7 @@
       "edition": "2024",
       "owner": "Valindra Shadowmantle",
       "section": "legendary",
-      "identifier": "",
+      "identifier": "fraif-valindra-shadowmantle-disrupt-life",
       "page": 283,
       "srd": false,
       "text": {
@@ -17711,11 +18230,73 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T23:50:17.931Z",
+          "core": "0.301.0",
+          "rule": "3d2880689e85b7e38cecb6fcb59d819b08d293c416a0bd516af8af3b63fcfe43",
+          "item": "c097c67034fb7b65ae1db56d0167f69c69527da65a51e90f60fefa3bbbd442be",
+          "delta": [
+            "targets"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "disrupt-life",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T23:50:17.931Z",
+          "core": "0.301.0",
+          "rule": "3d2880689e85b7e38cecb6fcb59d819b08d293c416a0bd516af8af3b63fcfe43",
+          "emits": "3a5e81a27bbe98ff4e6700776f4a31e59b930b49bc8426ff0af5f8df4d9b71c6",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c097c67034fb7b65ae1db56d0167f69c69527da65a51e90f60fefa3bbbd442be"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:09:58.461Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-valindra-shadowmantle-legendary-disrupt-life",
+          "client": "gm",
+          "rule": "3d2880689e85b7e38cecb6fcb59d819b08d293c416a0bd516af8af3b63fcfe43"
         }
       },
       "why": "Area save excluding undead, half on success, and a reuse restriction; filter needs a rule.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "cfbTvFtHXkGWfIOb": "fraif-valindra-shadowmantle-disrupt-life"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Undead creatures caught in the necrotic emanation are left out entirely: they roll no save and take no damage.",
+        "entry": {
+          "targets": {
+            "unaffectedIf": {
+              "target.creatureType": "undead"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-fraif-r3-04",
+          "at": "2026-12-07T23:50:03.570Z"
+        },
+        "origin": "Valindra Shadowmantle"
+      },
+      "state": "played"
     },
     {
       "key": "fraif:monster:valindra-shadowmantle/legendary/eldritch-jaunt",
@@ -18338,7 +18919,7 @@
       "edition": "2024",
       "owner": "Werewyvern",
       "section": "action",
-      "identifier": "",
+      "identifier": "fraif-werewyvern-stinger-wyvern-or-hybrid-form-only",
       "page": 284,
       "srd": false,
       "text": {
@@ -18398,11 +18979,104 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-07T23:50:17.936Z",
+          "core": "0.301.0",
+          "rule": "e426853a0af2b3eeb75bb36a529911865c27b4d6ceb661bd357b71ad570dbb5f",
+          "item": "3245ed6844dd3e78e74811fcad8baf05e98ef4482c68f45be05b7feba3a88112",
+          "delta": [
+            "dropsEffects",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "stinger-wyvern-or-hybrid-form-only",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-07T23:50:17.936Z",
+          "core": "0.301.0",
+          "rule": "e426853a0af2b3eeb75bb36a529911865c27b4d6ceb661bd357b71ad570dbb5f",
+          "emits": "6d7f8d84f9b9083b1de768dab127e7cfdf1870255e8e6d5cbccf068f0a41eeec",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "3245ed6844dd3e78e74811fcad8baf05e98ef4482c68f45be05b7feba3a88112"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:11:46.239Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-werewyvern-action-stinger-wyvern-or-hybrid-form-only",
+          "client": "gm",
+          "rule": "e426853a0af2b3eeb75bb36a529911865c27b4d6ceb661bd357b71ad570dbb5f"
         }
       },
       "why": "Attack with poison rider, follow-up save for a curse, and a death-trigger transformation for humanoids.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "qOcbsULcrJpjT93o": "fraif-werewyvern-stinger-wyvern-or-hybrid-form-only"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Only a humanoid that fails the follow-up save is cursed; a humanoid that saves is marked immune for a day and later failures leave it uncursed. The sting's poison still lands on anyone.",
+        "entry": {
+          "dropsEffects": [
+            "pkPB6zc6lhKyeHfg"
+          ],
+          "triggers": [
+            {
+              "on": "failedSave",
+              "if": {
+                "target.creatureType": "humanoid",
+                "not": {
+                  "target.hasMark": "immune:werewyvern-curse"
+                }
+              },
+              "do": [
+                {
+                  "type": "status",
+                  "status": "cursed"
+                }
+              ]
+            },
+            {
+              "on": "savedSave",
+              "if": {
+                "target.creatureType": "humanoid"
+              },
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "immune:werewyvern-curse",
+                  "label": "Marque.Immunite",
+                  "seconds": 86400
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-fraif-r3-04",
+          "at": "2026-12-07T23:50:05.945Z",
+          "leavesNote": "A cursed target that drops to 0 HP turning into a werewyvern with 20 HP is done by the GM; the immunity mark covers every werewyvern, not only the one that stung."
+        },
+        "origin": "Werewyvern"
+      },
+      "state": "played"
     },
     {
       "key": "fraif:monster:werewyvern/bonus/shape-shift",

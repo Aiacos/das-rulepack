@@ -11,6 +11,11 @@
 - 2024 Player's Handbook, four more engineered rules, each played on the test world: Spell Thief, Tides of Chaos
   (Advantage taken before the bearer's own attack; the use back after a spell cast with a slot), Bend Luck and Expert
   Divination.
+- Adventures in Faerûn, nine monster rules played: Tail (Biha Babir), Determined Survivor (cultist of Bane), Culling Aura
+  (Dead Three scion), Drow Hand Crossbow (drow of Lolth), Tyrant's Blade (Karas Chembryl), Inspiring Presence (Queen
+  Forfallen), Time-Warping Breath (spirit dragon wyrmling), Disrupt Life (Valindra Shadowmantle), Stinger (werewyvern).
+- Dungeon Master's Guide, eight item rules played: Axe of the Dwarvish Lords, Book of Exalted Deeds, Dark Shard Amulet,
+  Potion of Fire Breath, Quaal's Feather Token (Whip), Sphere of Annihilation, Tome of the Stilled Tongue, Wave.
 - Forge of the Artificer, Mind Curse (Dreaming Dark infiltrator) played, four checks: the cursed creature attacks the
   infiltrator with Disadvantage, nobody else. Its rule named the feature by its plain identifier, which a ruled monster feature
   no longer answers to; the gate that catches this now also reads the attacker-specific conditions.
