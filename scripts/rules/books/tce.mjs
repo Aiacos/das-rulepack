@@ -1453,6 +1453,43 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "song-of-victory",
+    "name": "Song of Victory",
+    "page": 76,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Bladesinging 14",
+    "adds": "While a Bladesong effect is on the wizard, each melee weapon damage roll gets an extra part of the weapon's type equal to the Intelligence modifier, never below 1.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "if": {
+            "activity.isWeapon": true,
+            "activity.isMelee": true,
+            "any": [
+              {
+                "source.hasEffect": "tce-bladesong"
+              },
+              {
+                "source.hasEffect": "bladesong"
+              }
+            ]
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "max(@abilities.int.mod, 1)",
+              "damageType": "weapon"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "tce-bladesong",
     "name": "Bladesong",
     "page": 76,
@@ -1467,6 +1504,217 @@ export const RULES = book(BOOK, [
         "incapacitated": "bearer"
       }
     }
+  },
+
+  {
+    "identifier": "awakened-spellbook",
+    "name": "Awakened Spellbook",
+    "page": 77,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Scribes 2",
+    "adds": "Before the damage roll of a damaging wizard spell, the engine offers the spell's own type first and every other damage type, and rolls the one picked.",
+    "entry": {
+      "spellDamageTypes": {
+        "class": "wizard",
+        "types": [
+          "acid",
+          "bludgeoning",
+          "cold",
+          "fire",
+          "force",
+          "lightning",
+          "necrotic",
+          "piercing",
+          "poison",
+          "psychic",
+          "radiant",
+          "slashing",
+          "thunder"
+        ]
+      }
+    }
+  },
+
+  {
+    "identifier": "manifest-mind",
+    "name": "Manifest Mind",
+    "page": 78,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Scribes 6",
+    "adds": "The spectral mind stays out of initiative, spell range is also measured from its square, a bonus-action command moves it 30 ft (no space taken, kept within 300 ft), and it goes when the wizard dies.",
+    "entry": {
+      "summon": {
+        "initiative": "none",
+        "castFrom": true,
+        "vanishesWithCaster": true,
+        "pilot": {
+          "cost": "bonus",
+          "distance": 30,
+          "units": "ft",
+          "occupies": false,
+          "tether": {
+            "distance": 300,
+            "units": "ft"
+          }
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "moon-sickle-3",
+    "name": "+3 Moon Sickle",
+    "page": 133,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "A healing roll of a spell its bearer casts gets an extra 1d4 healing part.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "if": {
+            "activity.isSpell": true,
+            "activity.type": "heal"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "1d4",
+              "damageType": "healing"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "rhythm-makers-drum-3",
+    "name": "+3 Rhythm-Maker's Drum",
+    "page": 134,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Corrects the official +3 drum's carried effect, which grants only +1, so spell DCs and spell attacks rise by 3.",
+    "entry": {
+      "dataFixes": [
+        {
+          "effect": "y7TgdqtXJ5zppR54",
+          "path": "system.changes",
+          "from": [
+            {
+              "key": "system.bonuses.spell.dc",
+              "value": 1
+            },
+            {
+              "key": "system.bonuses.rsak.attack",
+              "value": 1
+            },
+            {
+              "key": "system.bonuses.msak.attack",
+              "value": 1
+            }
+          ],
+          "value": [
+            {
+              "key": "system.bonuses.spell.dc",
+              "type": "add",
+              "value": 3
+            },
+            {
+              "key": "system.bonuses.rsak.attack",
+              "type": "add",
+              "value": 3
+            },
+            {
+              "key": "system.bonuses.msak.attack",
+              "type": "add",
+              "value": 3
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "astromancy-archive",
+    "name": "Astromancy Archive",
+    "page": 120,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "When a seen attacker within 30 ft hits the bearer or a creature on its side, the bearer may spend a charge and its Reaction to cut a d4 from that attack roll.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "if": {
+            "target.within": {
+              "distance": 30,
+              "units": "ft"
+            },
+            "target.seesSource": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "ZW6CFbMvBNG4s3Cz",
+              "target": "source"
+            },
+            {
+              "type": "penalty",
+              "formula": "1d4"
+            }
+          ]
+        },
+        {
+          "on": "allyIsHit",
+          "if": {
+            "target.isSelf": false,
+            "source.nearSelf": {
+              "distance": 30,
+              "units": "ft"
+            },
+            "self.seesSource": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "ZW6CFbMvBNG4s3Cz",
+              "target": "source"
+            },
+            {
+              "type": "penalty",
+              "formula": "1d4"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
   },
 
   {

@@ -3690,31 +3690,10 @@
     "confidence": 0.9
   },
   {
-    "key": "tce:feature:wizard/bladesinging/14/song-of-victory",
-    "reason": "person",
-    "by": "drafter-w13-12",
-    "why": "the damage bonus must hold only while another item's effect is on the user: no key ties them",
-    "confidence": 0.8
-  },
-  {
     "key": "tce:feature:wizard/scribes/14/one-with-the-word",
     "reason": "person",
     "by": "drafter-w13-12",
     "why": "cancelling damage by dismissing the summoned mind, then a dice cost in lost spells: no reduction step or key for it",
-    "confidence": 0.9
-  },
-  {
-    "key": "tce:feature:wizard/scribes/2/awakened-spellbook",
-    "reason": "person",
-    "by": "drafter-w13-12",
-    "why": "a damage type swap picked at casting and faster rituals: use-time choice and out-of-combat, no key",
-    "confidence": 0.9
-  },
-  {
-    "key": "tce:feature:wizard/scribes/6/manifest-mind",
-    "reason": "person",
-    "by": "drafter-w13-12",
-    "why": "a summoned sensor spells are cast from, moved and dismissed by distance: summons and casting origin have no drafter key",
     "confidence": 0.9
   },
   {
@@ -3830,31 +3809,10 @@
     "confidence": 0.85
   },
   {
-    "key": "tce:item:3-moon-sickle",
-    "reason": "engine",
-    "by": "drafter-w13-04",
-    "why": "engine: no key limits the spell bonus to two classes; an extra die added to healing spells has no key",
-    "confidence": 0.85
-  },
-  {
-    "key": "tce:item:3-rhythm-makers-drum",
-    "reason": "engine",
-    "by": "drafter-w13-04",
-    "why": "engine: no key limits the spell bonus to bard spells; restoring a use of a class feature has no key",
-    "confidence": 0.85
-  },
-  {
     "key": "tce:item:astral-shard",
     "reason": "engine",
     "by": "drafter-w13-04",
     "why": "engine: the teleport fires after a Metamagic option is used, a moment no word names; the item has no activity",
-    "confidence": 0.85
-  },
-  {
-    "key": "tce:item:astromancy-archive",
-    "reason": "engine",
-    "by": "drafter-w13-04",
-    "why": "engine: a reaction adding or subtracting a d4 on another creature's roll, sign chosen at use, has no key",
     "confidence": 0.85
   },
   {

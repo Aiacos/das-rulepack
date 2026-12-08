@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Tasha's Cauldron of Everything, six more engineered rules, each played on the test world: Song of Victory,
+  Awakened Spellbook, Manifest Mind, Moon Sickle +3 (its d4 on healing spells), Rhythm-Maker's Drum +3 (a data fix:
+  the official effect carried +1), Astromancy Archive.
 - Tasha's Cauldron of Everything, ten more engineered rules, each played on the test world: Tokens of the Departed,
   Psi-Bolstered Knack, Homing Strikes, Magical Guidance, Tentacle of the Deeps, Grasping Tentacles, Genie's Wrath,
   Elemental Gift, Limited Wish, Song of Defense.

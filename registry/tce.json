@@ -18505,6 +18505,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:29:21.412Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-rogue-phantom-9-tokens-of-the-departed",
+          "client": "gm",
+          "rule": "ad4c036b9d5d3b186090e84c857c3db1909ade248072b1cd2433490ce913c530"
+        },
         "gates": {
           "at": "2026-12-08T19:25:17.220Z",
           "core": "0.301.0",
@@ -18521,14 +18529,6 @@
           "items": {
             "official": "3d1e28f84a866c6550ca3f7cd8deaaa0cae03fa8a6b3fe9f0cba11c9cfbb10fb"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:29:21.412Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-rogue-phantom-9-tokens-of-the-departed",
-          "client": "gm",
-          "rule": "ad4c036b9d5d3b186090e84c857c3db1909ade248072b1cd2433490ce913c530"
         }
       },
       "why": "Reaction trinket creation with a cap, conditional advantage on death and Con saves, and Wails from the Grave trigger; data has only uses.",
@@ -18784,6 +18784,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:31:33.678Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-rogue-soulknife-3-psi-bolstered-knack",
+          "client": "gm",
+          "rule": "04a3e2aee57afa8408c0574dd950eb1a44f00fc2811fe186f7ec80220684f37b"
+        },
         "gates": {
           "at": "2026-12-08T19:25:17.221Z",
           "core": "0.301.0",
@@ -18800,14 +18808,6 @@
           "items": {
             "official": "2e2e99d942c2511e2cbf9320ae539ab29eec8e7f986b5ff1f2807bb169ede9e9"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:31:33.678Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-rogue-soulknife-3-psi-bolstered-knack",
-          "client": "gm",
-          "rule": "04a3e2aee57afa8408c0574dd950eb1a44f00fc2811fe186f7ec80220684f37b"
         }
       },
       "why": "Adds a resource die to a failed proficient check and spends it only on success; conditional at use time.",
@@ -19151,6 +19151,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:33:02.006Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-rogue-soulknife-9-homing-strikes",
+          "client": "gm",
+          "rule": "fba7adf9c588d31ccfbb0ef19c42f3c0ce201cbf92193c14b1f929e422532fbf"
+        },
         "gates": {
           "at": "2026-12-08T19:25:17.221Z",
           "core": "0.301.0",
@@ -19167,14 +19175,6 @@
           "items": {
             "official": "e8613c83581fff3fb5c7f911ff4c65c27f3b842876a8843efc1a1c5e607df395"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:33:02.006Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-rogue-soulknife-9-homing-strikes",
-          "client": "gm",
-          "rule": "fba7adf9c588d31ccfbb0ef19c42f3c0ce201cbf92193c14b1f929e422532fbf"
         }
       },
       "why": "On a missed blade attack, roll a die to add to the roll and spend it only if that turns the miss into a hit.",
@@ -19477,6 +19477,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:34:21.207Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-sorcerer-5-magical-guidance",
+          "client": "gm",
+          "rule": "a56d798aebff64a9fe2ea0153e3303c3223be41b8818be4aa172a861b8a55f3b"
+        },
         "gates": {
           "at": "2026-12-08T19:25:17.222Z",
           "core": "0.301.0",
@@ -19493,14 +19501,6 @@
           "items": {
             "official": "4f6dab6c0f9c794bbc4d105a01e161570bb440b19302b7154b9e52b6289e6d87"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:34:21.207Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-sorcerer-5-magical-guidance",
-          "client": "gm",
-          "rule": "a56d798aebff64a9fe2ea0153e3303c3223be41b8818be4aa172a861b8a55f3b"
         }
       },
       "why": "Spend a sorcery point to reroll a failed ability check and keep the new roll; trigger on a failed roll.",
@@ -21168,6 +21168,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:37:12.552Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-warlock-fathomless-1-tentacle-of-the-deeps",
+          "client": "gm",
+          "rule": "ff4f30aba953712c0a1cc11a663bcc8c91d8a35a7f7d22293e997733ef4c7aca"
+        },
         "gates": {
           "at": "2026-12-08T19:25:17.225Z",
           "core": "0.301.0",
@@ -21184,14 +21192,6 @@
           "items": {
             "official": "969ad6b3490d2dd6079c4eda402881d121cc17be3b409772147be3e4a23298f6"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:37:12.552Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-warlock-fathomless-1-tentacle-of-the-deeps",
-          "client": "gm",
-          "rule": "ff4f30aba953712c0a1cc11a663bcc8c91d8a35a7f7d22293e997733ef4c7aca"
         }
       },
       "why": "Summon plus attack are in data, but speed reduction until next turn, moving the tentacle for repeat attacks and die scaling are missing.",
@@ -21334,6 +21334,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:35:41.807Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-warlock-fathomless-10-grasping-tentacles",
+          "client": "gm",
+          "rule": "a757c3f70cecb71940f3dfd414ee2b05ed895d41d8eeb6c703f320d30140fb02"
+        },
         "gates": {
           "at": "2026-12-08T19:25:17.225Z",
           "core": "0.301.0",
@@ -21350,14 +21358,6 @@
           "items": {
             "official": "19786ce6e9558ab9a05ed3f01e312abfd467d8f2090345b4a88f404b8af7b6bf"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:35:41.807Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-warlock-fathomless-10-grasping-tentacles",
-          "client": "gm",
-          "rule": "a757c3f70cecb71940f3dfd414ee2b05ed895d41d8eeb6c703f320d30140fb02"
         }
       },
       "why": "Free once-per-rest cast of a spell, temp hit points on each cast, and concentration safe from damage; data only has uses and a heal stub.",
@@ -21754,6 +21754,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:40:29.257Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-warlock-genie-1-genies-wrath",
+          "client": "gm",
+          "rule": "29f93facdc368bda56769a52ab17428c1123c9fac24f02bf364014877acdb15b"
+        },
         "gates": {
           "at": "2026-12-08T19:25:17.226Z",
           "core": "0.301.0",
@@ -21770,14 +21778,6 @@
           "items": {
             "official": "a8f8b6989433770b065be367202b4079b33cf6985ced7cb9962eba00915b1db3"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:40:29.257Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-warlock-genie-1-genies-wrath",
-          "client": "gm",
-          "rule": "29f93facdc368bda56769a52ab17428c1123c9fac24f02bf364014877acdb15b"
         }
       },
       "why": "Once per turn extra damage on a hit equal to proficiency, type chosen by patron; data lacks any activity or effect.",
@@ -21973,6 +21973,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:38:28.695Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-warlock-genie-14-limited-wish",
+          "client": "gm",
+          "rule": "f4ef5b42b2109b5c9c9bb158f4168116b2610b83b41862126baafdbbd0a932af"
+        },
         "gates": {
           "at": "2026-12-08T19:25:17.227Z",
           "core": "0.301.0",
@@ -21989,14 +21997,6 @@
           "items": {
             "official": "e917bcb66caad443ea653f16f203db329a289ef6c7f66b0ec0e9076f22f0ca11"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:38:28.695Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-warlock-genie-14-limited-wish",
-          "client": "gm",
-          "rule": "f4ef5b42b2109b5c9c9bb158f4168116b2610b83b41862126baafdbbd0a932af"
         }
       },
       "why": "Cast any lower-level spell chosen at use time; recovery after 1d4 long rests is not in the data.",
@@ -22121,6 +22121,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:41:33.378Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-warlock-genie-6-elemental-gift",
+          "client": "gm",
+          "rule": "0af61222c8adc411ef2bad6d2dba78b5f6072703585ae1b02e0f7464c03e336c"
+        },
         "gates": {
           "at": "2026-12-08T19:25:17.227Z",
           "core": "0.301.0",
@@ -22137,14 +22145,6 @@
           "items": {
             "official": "dadefd873c5cbf61f33535b7710f1537dc7501399dab8b09e75db874728db753"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:41:33.378Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-warlock-genie-6-elemental-gift",
-          "client": "gm",
-          "rule": "0af61222c8adc411ef2bad6d2dba78b5f6072703585ae1b02e0f7464c03e336c"
         }
       },
       "why": "Resistance type depends on patron kind and is not in data; fly effect with duration and uses is.",
@@ -23151,6 +23151,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:43:35.003Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-wizard-bladesinging-10-song-of-defense",
+          "client": "gm",
+          "rule": "2f38218e7d609adc53a953b779f9043e3854341288c8aa6ff564da7afe42408a"
+        },
         "gates": {
           "at": "2026-12-08T19:25:17.228Z",
           "core": "0.301.0",
@@ -23167,14 +23175,6 @@
           "items": {
             "official": "4d8eef4c54000a4e34832471d64ab2b121df325863d930a993100a95774ca9bb"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:43:35.003Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-wizard-bladesinging-10-song-of-defense",
-          "client": "gm",
-          "rule": "2f38218e7d609adc53a953b779f9043e3854341288c8aa6ff564da7afe42408a"
         }
       },
       "why": "Data has only a reaction heal shell; text reduces incoming damage by a slot-level multiple, only while Bladesong is active.",
@@ -23280,11 +23280,75 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:45:24.327Z",
+          "core": "0.301.0",
+          "rule": "782d3d8d249b30e1d3b2ad11c30dfc7af4cfde1be12e7ce9b2fd351cf5cd1665",
+          "emits": "56cc3bd4051ca9d8985262f30057b4a4cbd3fbf6998940ca73af3ff788d6542b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ff39eec5ba5397d271d1da6869ff1865a0166c6e01f24f6d25834d9e5e85f974"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T19:49:56.233Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-wizard-bladesinging-14-song-of-victory",
+          "client": "gm",
+          "rule": "782d3d8d249b30e1d3b2ad11c30dfc7af4cfde1be12e7ce9b2fd351cf5cd1665"
         }
       },
       "why": "Effect adds a melee damage bonus, but text ties it to Bladesong being active and a minimum of +1; data cannot express that link.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "While a Bladesong effect is on the wizard, each melee weapon damage roll gets an extra part of the weapon's type equal to the Intelligence modifier, never below 1.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preDamageRoll",
+              "if": {
+                "activity.isWeapon": true,
+                "activity.isMelee": true,
+                "any": [
+                  {
+                    "source.hasEffect": "tce-bladesong"
+                  },
+                  {
+                    "source.hasEffect": "bladesong"
+                  }
+                ]
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "max(@abilities.int.mod, 1)",
+                  "damageType": "weapon"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r10-01",
+          "at": "2026-12-08T19:45:14.588Z",
+          "leavesNote": "A thrown melee weapon also gets the part (the damage moment does not see the throw). The item's loose effect stays unused; adding it by hand too would count it twice."
+        },
+        "origin": "Bladesinging 14"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:wizard/bladesinging/2/bladesinger-styles",
@@ -23861,6 +23925,31 @@
               "use-limit"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:45:24.329Z",
+          "core": "0.301.0",
+          "rule": "aae763640e8cb1f1141e5b2078caac63e34bf14a71ebcec034d93549ecc61d98",
+          "emits": "48d3c1310cfc77afe1f5e8b9669b98d2fec113d00ba37442205101ebe25502e6",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "616f9f45ac472d28b402e3dd4f1389137abea93f6591c63bc304324badc857f9"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T19:51:42.531Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-wizard-scribes-2-awakened-spellbook",
+          "client": "gm",
+          "rule": "aae763640e8cb1f1141e5b2078caac63e34bf14a71ebcec034d93549ecc61d98"
         }
       },
       "why": "Data has a ritual-cast shell; text also lets the caster swap damage type at cast time, a choice at use time, once per rest.",
@@ -23868,7 +23957,40 @@
       "sources": {
         "tcoescrAwakenedS": "awakened-spellbook"
       },
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Before the damage roll of a damaging wizard spell, the engine offers the spell's own type first and every other damage type, and rolls the one picked.",
+        "entry": {
+          "spellDamageTypes": {
+            "class": "wizard",
+            "types": [
+              "acid",
+              "bludgeoning",
+              "cold",
+              "fire",
+              "force",
+              "lightning",
+              "necrotic",
+              "piercing",
+              "poison",
+              "psychic",
+              "radiant",
+              "slashing",
+              "thunder"
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r10-01",
+          "at": "2026-12-08T19:45:11.140Z",
+          "leavesNote": "The table checks the pick: slot-cast spells only, book in hand, a type found in another book spell of the slot's level. Focus use and the quick ritual stay manual."
+        },
+        "origin": "Scribes 2"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:wizard/scribes/2/order-of-scribes",
@@ -24041,11 +24163,66 @@
               "follow-up-action"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:45:24.330Z",
+          "core": "0.301.0",
+          "rule": "26a283b0f010778af23b25b66ba2f8b85f47bb0b19a560d514dec342f05c37a4",
+          "emits": "90e332b7e0082096d8547835f0b8af2998c01d856ed86ff1c6f62d51d9a862a8",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "8478c93b0f8edccfa6037a09039d73d858556bb49d46baa145975fe34345d0fa"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T19:52:56.234Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-wizard-scribes-6-manifest-mind",
+          "client": "gm",
+          "rule": "26a283b0f010778af23b25b66ba2f8b85f47bb0b19a560d514dec342f05c37a4"
         }
       },
       "why": "Data has summon activities and uses; text adds casting from the spirit's position, movement, range break conditions and a slot-based reuse.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The spectral mind stays out of initiative, spell range is also measured from its square, a bonus-action command moves it 30 ft (no space taken, kept within 300 ft), and it goes when the wizard dies.",
+        "entry": {
+          "summon": {
+            "initiative": "none",
+            "castFrom": true,
+            "vanishesWithCaster": true,
+            "pilot": {
+              "cost": "bonus",
+              "distance": 30,
+              "units": "ft",
+              "occupies": false,
+              "tether": {
+                "distance": 300,
+                "units": "ft"
+              }
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r10-02",
+          "at": "2026-12-08T19:45:12.855Z",
+          "leavesNote": "Counting the proficiency-bonus uses of casting from the mind (spend Consume Use by hand), wizard-only spells, its senses and light, and ending it at 300 ft from the wizard or when dispelled."
+        },
+        "origin": "Scribes 6"
+      },
+      "state": "played"
     },
     {
       "key": "tce:item:1-all-purpose-tool",
@@ -25392,11 +25569,72 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:45:24.332Z",
+          "core": "0.301.0",
+          "rule": "71ed3585b0aa5b336af5402576ca7c2fde691599e28da6727599e5246fe06d24",
+          "emits": "2ac43d0a5bf60b6e97c2b66bd281833520b0538c04898f87cb31540674928cc5",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "1c707b42c0e36aba2ed27f07b43a52b3206612fa9b6274f15629ee4021950d31"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T19:54:12.647Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-3-moon-sickle",
+          "client": "gm",
+          "rule": "71ed3585b0aa5b336af5402576ca7c2fde691599e28da6727599e5246fe06d24"
         }
       },
       "why": "Class-limited bonus plus extra d4 healing when casting a healing spell; data lacks the limit and trigger",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A healing roll of a spell its bearer casts gets an extra 1d4 healing part.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preDamageRoll",
+              "if": {
+                "activity.isSpell": true,
+                "activity.type": "heal"
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "1d4",
+                  "damageType": "healing"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r10-07",
+          "at": "2026-12-08T19:45:05.949Z",
+          "leavesNote": "The +3 spell bonus is not limited to druid and ranger spells; the d4 is added even if the sickle is not held, and not when the caster heals only itself. Focus use is the table's."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:item:3-rhythm-makers-drum",
@@ -25469,11 +25707,93 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:45:24.333Z",
+          "core": "0.301.0",
+          "rule": "cab5d86484a06829a08b2181b4ba1742fa09ea77ed9673fe16adc5579593e45c",
+          "emits": "857cdc54a89d815022b9c55467ef245eaf6694086e3eecebe8541c8425330d07",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "913f4a357b77c601fc728460a163e90754a35c46bd1c075c6f835d593c68f252"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T19:55:22.509Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-3-rhythm-makers-drum",
+          "client": "gm",
+          "rule": "cab5d86484a06829a08b2181b4ba1742fa09ea77ed9673fe16adc5579593e45c"
         }
       },
       "why": "Bonus limited to bard spells; regaining Bardic Inspiration use is a resource effect data lacks",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Corrects the official +3 drum's carried effect, which grants only +1, so spell DCs and spell attacks rise by 3.",
+        "entry": {
+          "dataFixes": [
+            {
+              "effect": "y7TgdqtXJ5zppR54",
+              "path": "system.changes",
+              "from": [
+                {
+                  "key": "system.bonuses.spell.dc",
+                  "value": 1
+                },
+                {
+                  "key": "system.bonuses.rsak.attack",
+                  "value": 1
+                },
+                {
+                  "key": "system.bonuses.msak.attack",
+                  "value": 1
+                }
+              ],
+              "value": [
+                {
+                  "key": "system.bonuses.spell.dc",
+                  "type": "add",
+                  "value": 3
+                },
+                {
+                  "key": "system.bonuses.rsak.attack",
+                  "type": "add",
+                  "value": 3
+                },
+                {
+                  "key": "system.bonuses.msak.attack",
+                  "type": "add",
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r10-08",
+          "at": "2026-12-08T19:45:07.644Z",
+          "leavesNote": "The bonus still applies to every spell the wearer casts, not only bard spells; the table limits it. The Bardic Inspiration regain stays with the item's own activity."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:item:acid-absorbing-tattoo",
@@ -25725,11 +26045,101 @@
               "follow-up-action"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:45:24.334Z",
+          "core": "0.301.0",
+          "rule": "63752bd7b2c2c1d96c3b03521f25876bcbb0cd4fb1f995051916df6d7faf4ddc",
+          "emits": "70f3648cf1ce22a7291fcd7b0e5fa2df968e1da51bc65eef8d1636b0f696872a",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "d563a5d4b305ba27b0a60a268d9a8feb7569a196afafb052caf1352ad6f38c5d"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T19:57:04.191Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-astromancy-archive",
+          "client": "gm",
+          "rule": "63752bd7b2c2c1d96c3b03521f25876bcbb0cd4fb1f995051916df6d7faf4ddc"
         }
       },
       "why": "Reaction to impose a d4 bonus or penalty on another creature's roll, sign chosen at use; data lacks it",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "When a seen attacker within 30 ft hits the bearer or a creature on its side, the bearer may spend a charge and its Reaction to cut a d4 from that attack roll.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "if": {
+                "target.within": {
+                  "distance": 30,
+                  "units": "ft"
+                },
+                "target.seesSource": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "ZW6CFbMvBNG4s3Cz",
+                  "target": "source"
+                },
+                {
+                  "type": "penalty",
+                  "formula": "1d4"
+                }
+              ]
+            },
+            {
+              "on": "allyIsHit",
+              "if": {
+                "target.isSelf": false,
+                "source.nearSelf": {
+                  "distance": 30,
+                  "units": "ft"
+                },
+                "self.seesSource": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "ZW6CFbMvBNG4s3Cz",
+                  "target": "source"
+                },
+                {
+                  "type": "penalty",
+                  "formula": "1d4"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r10-08",
+          "at": "2026-12-08T19:45:09.434Z",
+          "leavesNote": "Manual: the d4 as a bonus, the penalty on checks, saves or attacks that miss, the Study swap of a prepared spell, and its use as spellbook and focus."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:item:atlas-of-endless-horizons",

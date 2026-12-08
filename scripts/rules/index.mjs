@@ -247,6 +247,7 @@ export const SOURCES = Object.freeze({
   "tcoegloLivingLeg": "living-legend",
   "tcoemerHarmHand0": "tce-hand-of-harm",
   "tcoepsiBulwarkOf": "tce-bulwark-of-force",
+  "tcoescrAwakenedS": "awakened-spellbook",
   "tcoewatMortalBul": "mortal-bulwark",
   "tcoewilBlazingRe": "blazing-revival",
   "uEkousO3ok15K08A": "fraif-ancient-spirit-dragon-unearth-ruins",
