@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- A feature printed in two editions under one identifier: the rule written for the second printing is now registered
+  under `<book>-<identifier>` and bound to that printing's official item, which then meets its own rule and no longer the
+  other printing's (items brought in by an importer keep the shared identifier; README, Known limitations).
+- Tasha's Cauldron of Everything, five such rules, each played on the test world: Chemical Mastery, Eldritch Cannon,
+  Arcane Firearm, Steel Defender, Bulwark of Force.
 - Tasha's Cauldron of Everything, four engineered rules outside the bestiary, each played on the test world: Gunner
   (feat), and Form of the Beast, Bestial Soul and Call the Hunt (Path of the Beast).
 - Tasha's Cauldron of Everything, the first four engineered monster rules, each played on the test world: Charge (Beast

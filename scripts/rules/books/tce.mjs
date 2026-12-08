@@ -136,6 +136,95 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "tce-chemical-mastery",
+    "name": "Chemical Mastery",
+    "page": 14,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Alchemist 15",
+    "adds": "While the feature is on the sheet the actor resists Acid and Poison damage and cannot be Poisoned; the item itself carries no effect for these.",
+    "entry": {
+      "grantsResistances": [
+        "acid",
+        "poison"
+      ],
+      "grantsConditionImmunities": [
+        "poisoned"
+      ]
+    }
+  },
+
+  {
+    "identifier": "tce-eldritch-cannon",
+    "name": "Eldritch Cannon",
+    "page": 17,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Artillerist 3",
+    "adds": "The created cannon takes no place in the turn order, is removed when its hit points reach 0, and is gone once an hour of world time has passed.",
+    "entry": {
+      "summon": {
+        "initiative": "none",
+        "vanishesAtZero": true,
+        "lasts": {
+          "value": 1,
+          "units": "hour"
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "tce-arcane-firearm",
+    "name": "Arcane Firearm",
+    "page": 17,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Artillerist 5",
+    "adds": "Each Artificer spell its holder casts gets one extra d8, of the spell's own damage type, on a single damage roll of that cast.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "oncePerCast": true,
+          "if": {
+            "activity.isSpell": true,
+            "activity.classSpell": "artificer"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "1d8",
+              "damageType": "weapon"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "tce-steel-defender",
+    "name": "Steel Defender",
+    "page": 18,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Battle Smith 3",
+    "adds": "The summoned defender acts right after its maker in a running combat, a fresh summon removes the earlier one, and it is gone when the maker dies.",
+    "entry": {
+      "summon": {
+        "initiative": "after",
+        "replaces": true,
+        "vanishesWithCaster": true
+      }
+    }
+  },
+
+  {
     "identifier": "call-the-hunt",
     "name": "Call the Hunt",
     "page": 24,
@@ -281,6 +370,22 @@ export const RULES = book(BOOK, [
     "partial": {
       "no-key": 3,
       "table-ruling": 1
+    }
+  },
+
+  {
+    "identifier": "tce-bulwark-of-force",
+    "name": "Bulwark of Force",
+    "page": 42,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Psi Warrior 15",
+    "adds": "The half cover this feature put on its chosen creatures is removed at once when the psi warrior who granted it becomes Incapacitated.",
+    "entry": {
+      "endsWhen": {
+        "incapacitated": "caster"
+      }
     }
   },
 

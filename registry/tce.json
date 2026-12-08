@@ -359,6 +359,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T15:31:04.188Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feat-gunner",
+          "client": "gm",
+          "rule": "42ec39e9816f5ebf257dcb5f3dfded298bda200695f0ded192b88c5b99936bcf"
+        },
         "gates": {
           "at": "2026-12-08T15:27:22.667Z",
           "core": "0.301.0",
@@ -375,14 +383,6 @@
           "items": {
             "official": "1c43745e8e8649ccfc4df47864da4f18680c85cb888be6f578799cf76000e5bf"
           }
-        },
-        "played": {
-          "at": "2026-12-08T15:31:04.188Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feat-gunner",
-          "client": "gm",
-          "rule": "42ec39e9816f5ebf257dcb5f3dfded298bda200695f0ded192b88c5b99936bcf"
         }
       },
       "why": "Ignores the loading property and removes disadvantage on ranged attacks from adjacent hostiles; data has no activity or effect.",
@@ -1972,7 +1972,7 @@
       "edition": "2014",
       "owner": "Artificer/Alchemist",
       "level": 15,
-      "identifier": "chemical-mastery",
+      "identifier": "tce-chemical-mastery",
       "page": 14,
       "srd": false,
       "text": {
@@ -2024,11 +2024,61 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T15:57:09.325Z",
+          "core": "0.301.0",
+          "rule": "11fa5789af5f094ab522c445bd7a7f970395387f81104764c41c6894fc514e49",
+          "emits": "b970fcf19e2d5141b4212edf7e1b78e8629931b50584e7805c243df62e37adef",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ac8bf4a477916f3fa6720acb85897dc32147d52b5131d6da4f47f674544b1e7e"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T16:03:44.644Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-artificer-alchemist-15-chemical-mastery",
+          "client": "gm",
+          "rule": "11fa5789af5f094ab522c445bd7a7f970395387f81104764c41c6894fc514e49"
         }
       },
       "why": "Data lacks the resistances and poison immunity; also two free casts once per rest each.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "tcoealcChemicalM": "tce-chemical-mastery"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "While the feature is on the sheet the actor resists Acid and Poison damage and cannot be Poisoned; the item itself carries no effect for these.",
+        "entry": {
+          "grantsResistances": [
+            "acid",
+            "poison"
+          ],
+          "grantsConditionImmunities": [
+            "poisoned"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r5-02",
+          "at": "2026-12-08T15:56:46.277Z",
+          "leavesNote": "The two free casts run from the item's own cast activities; holding alchemist's supplies as the focus for them is the player's to track."
+        },
+        "origin": "Alchemist 15"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:artificer/alchemist/3/alchemist",
@@ -3291,7 +3341,7 @@
       "edition": "2014",
       "owner": "Artificer/Artillerist",
       "level": 3,
-      "identifier": "eldritch-cannon",
+      "identifier": "tce-eldritch-cannon",
       "page": 17,
       "srd": false,
       "text": {
@@ -3350,14 +3400,62 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T15:57:09.328Z",
+          "core": "0.301.0",
+          "rule": "78c18a81395b89dd949908ed19e42dcd4cacf9f7d1823739443983bd0a667b8a",
+          "emits": "a6a7d7246577d4e256cf7ed11642b9b451db822f7134d0f069738494ef2c40f3",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "43e56a9a6b0dedb8b81dca0e7dfe5e5ce0b30b6b3a66624a31832facf14b2e35"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T16:06:58.219Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-artificer-artillerist-3-eldritch-cannon",
+          "client": "gm",
+          "rule": "78c18a81395b89dd949908ed19e42dcd4cacf9f7d1823739443983bd0a667b8a"
         }
       },
       "why": "Summon has duration and uses, but lacks the one-cannon limit, ending at 0 HP, and bonus-action command economy. Entry: summon with limits.",
       "hint": "beyond-engine",
       "sources": {
-        "tcoeartEldritchC": "eldritch-cannon"
+        "tcoeartEldritchC": "tce-eldritch-cannon"
       },
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The created cannon takes no place in the turn order, is removed when its hit points reach 0, and is gone once an hour of world time has passed.",
+        "entry": {
+          "summon": {
+            "initiative": "none",
+            "vanishesAtZero": true,
+            "lasts": {
+              "value": 1,
+              "units": "hour"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r5-02",
+          "at": "2026-12-08T15:56:47.998Z",
+          "leavesNote": "One cannon at a time, early dismissal, the bonus action to fire it within 60 ft and its 15 ft walk, and mending repairs stay with the table."
+        },
+        "origin": "Artillerist 3"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:artificer/artillerist/3/tool-proficiency",
@@ -3416,7 +3514,7 @@
       "edition": "2014",
       "owner": "Artificer/Artillerist",
       "level": 5,
-      "identifier": "arcane-firearm",
+      "identifier": "tce-arcane-firearm",
       "page": 17,
       "srd": false,
       "text": {
@@ -3469,11 +3567,71 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T15:57:09.329Z",
+          "core": "0.301.0",
+          "rule": "53ba6cac68dc086b35b595ff8ecd8ab96e7fb86972adbc7092ed5a8b25d1c701",
+          "emits": "41305426babca69b072db33e973d975826fb46e65da9db93d088e977652a3434",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "05d950aecd1e7f481f63ccf3bbfdd33596b6ac156068ad3086d3c30826e64bff"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T16:08:31.121Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-artificer-artillerist-5-arcane-firearm",
+          "client": "gm",
+          "rule": "53ba6cac68dc086b35b595ff8ecd8ab96e7fb86972adbc7092ed5a8b25d1c701"
         }
       },
       "why": "Bonus d8 to one damage roll of spells cast through the focus; data only enchants the item.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "tcoeartArcaneFir": "tce-arcane-firearm"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Each Artificer spell its holder casts gets one extra d8, of the spell's own damage type, on a single damage roll of that cast.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preDamageRoll",
+              "oncePerCast": true,
+              "if": {
+                "activity.isSpell": true,
+                "activity.classSpell": "artificer"
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "1d8",
+                  "damageType": "weapon"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r5-03",
+          "at": "2026-12-08T15:56:39.364Z",
+          "leavesNote": "Whether the spell really went through the carved wand, staff or rod is not checked: the d8 joins any Artificer spell of the bearer."
+        },
+        "origin": "Artillerist 5"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:artificer/artillerist/9/explosive-cannon",
@@ -3739,7 +3897,7 @@
       "edition": "2014",
       "owner": "Artificer/Battle Smith",
       "level": 3,
-      "identifier": "steel-defender",
+      "identifier": "tce-steel-defender",
       "page": 18,
       "srd": false,
       "text": {
@@ -3800,11 +3958,59 @@
               "use-time-choice"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T15:57:09.330Z",
+          "core": "0.301.0",
+          "rule": "77cc0f80cd9a88ef99e035b94184698d480d913de4da1e35934d716aa12c7de0",
+          "emits": "52bbd3a22405fcaaf7b12a4ef46cc71c2058872690aa74512723d509b61f6fe9",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b13cacd84056d3b6dca8e3a773d4cedd720eaf2c996db705e4e989ad8f24ad1f"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T16:09:47.799Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-artificer-battle-smith-3-steel-defender",
+          "client": "gm",
+          "rule": "77cc0f80cd9a88ef99e035b94184698d480d913de4da1e35934d716aa12c7de0"
         }
       },
       "why": "Summon lacks the Dodge-by-default command economy, revival rule, and replacing the previous defender. Entry: summon with command economy.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "tcoebatSteelDefe": "tce-steel-defender"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The summoned defender acts right after its maker in a running combat, a fresh summon removes the earlier one, and it is gone when the maker dies.",
+        "entry": {
+          "summon": {
+            "initiative": "after",
+            "replaces": true,
+            "vanishesWithCaster": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r5-03",
+          "at": "2026-12-08T15:56:58.118Z",
+          "leavesNote": "Dodge-only turns unless commanded by a bonus action, free actions while the maker is incapacitated, Mending's 2d6 and the revival stay manual."
+        },
+        "origin": "Battle Smith 3"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:artificer/battle-smith/3/tool-proficiency",
@@ -4347,6 +4553,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T15:43:11.183Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-barbarian-beast-14-call-the-hunt",
+          "client": "gm",
+          "rule": "800323fe6f1fdd8ee3100847582d3dbd22211948383405886325e5257dc3d1fc"
+        },
         "gates": {
           "at": "2026-12-08T15:27:22.672Z",
           "core": "0.301.0",
@@ -4363,14 +4577,6 @@
           "items": {
             "official": "fcd88ab0859aa197caf805a4a5144eccf3bc7a8239b93b4ee67dc1beef0dcf0a"
           }
-        },
-        "played": {
-          "at": "2026-12-08T15:43:11.183Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-barbarian-beast-14-call-the-hunt",
-          "client": "gm",
-          "rule": "800323fe6f1fdd8ee3100847582d3dbd22211948383405886325e5257dc3d1fc"
         }
       },
       "why": "Rage-entry buff for allies with a once-per-turn damage die; data effect is empty.",
@@ -4477,6 +4683,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T15:44:33.840Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-barbarian-beast-3-form-of-the-beast",
+          "client": "gm",
+          "rule": "cb8a981073fdbc280dac162caa4ada2abc2508276a53727224e64eda23eaa4f8"
+        },
         "gates": {
           "at": "2026-12-08T15:27:22.673Z",
           "core": "0.301.0",
@@ -4493,14 +4707,6 @@
           "items": {
             "official": "d2b8138c5160193c2ca590007d22492e95e68acacaa61ac44e8695dfd3791b71"
           }
-        },
-        "played": {
-          "at": "2026-12-08T15:44:33.840Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-barbarian-beast-3-form-of-the-beast",
-          "client": "gm",
-          "rule": "cb8a981073fdbc280dac162caa4ada2abc2508276a53727224e64eda23eaa4f8"
         }
       },
       "why": "Natural weapons with per-turn riders (heal, extra claw attack, tail AC reaction); data has only plain attacks.",
@@ -4630,6 +4836,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T15:38:13.498Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-barbarian-beast-6-bestial-soul",
+          "client": "gm",
+          "rule": "d4a8b77ae6f72e25bcd3b0ff58fa4d312c3958a1ae2635384473bf4a26a6e711"
+        },
         "gates": {
           "at": "2026-12-08T15:27:22.673Z",
           "core": "0.301.0",
@@ -4646,14 +4860,6 @@
           "items": {
             "official": "7e3f2f95fff6fb8293ff27134e4ec8d465080bf7b883b38eaf67a847dff8c048"
           }
-        },
-        "played": {
-          "at": "2026-12-08T15:38:13.498Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-barbarian-beast-6-bestial-soul",
-          "client": "gm",
-          "rule": "d4a8b77ae6f72e25bcd3b0ff58fa4d312c3958a1ae2635384473bf4a26a6e711"
         }
       },
       "why": "Magical natural weapons plus a choice at rest granting speeds or jump; data effects are empty.",
@@ -11717,7 +11923,7 @@
       "edition": "2014",
       "owner": "Fighter/Psi Warrior",
       "level": 15,
-      "identifier": "bulwark-of-force",
+      "identifier": "tce-bulwark-of-force",
       "page": 42,
       "srd": false,
       "text": {
@@ -11768,14 +11974,57 @@
               "ongoing-effect"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T15:57:09.342Z",
+          "core": "0.301.0",
+          "rule": "ef6ce2f0e1e0aa9c298ac3fec9bed30406c52a2e4cdcf9e26e1e1a428ec2dabc",
+          "emits": "287756df5ebc0ec8924ae0a7c0fef343d950c468f617b2c7223679581c54682b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "e11238b28e6fc1c9e7b07b41597cd081c3d0af6661c6d0af509d7f009d3a60bd"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T16:12:25.670Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-fighter-psi-warrior-15-bulwark-of-force",
+          "client": "gm",
+          "rule": "ef6ce2f0e1e0aa9c298ac3fec9bed30406c52a2e4cdcf9e26e1e1a428ec2dabc"
         }
       },
       "why": "Cover for chosen creatures ends on incapacitation or after a minute; bonus action reuse by die; data only sets half cover.",
       "hint": "beyond-engine",
       "sources": {
-        "tcoepsiBulwarkOf": "bulwark-of-force"
+        "tcoepsiBulwarkOf": "tce-bulwark-of-force"
       },
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The half cover this feature put on its chosen creatures is removed at once when the psi warrior who granted it becomes Incapacitated.",
+        "entry": {
+          "endsWhen": {
+            "incapacitated": "caster"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r5-04",
+          "at": "2026-12-08T15:56:44.636Z",
+          "leavesNote": "Picking who is shielded (count up to the Intelligence modifier, all seen within range) stays with the user; the reuse by a Psionic Energy die is the item's second activity."
+        },
+        "origin": "Psi Warrior 15"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:fighter/psi-warrior/18/telekinetic-master",
