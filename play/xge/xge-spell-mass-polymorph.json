@@ -1,8 +1,8 @@
 {
   "scenario": "xge/xge-spell-mass-polymorph",
   "key": "xge:spell:mass-polymorph",
-  "rule": "2250b3aea6be8d657507a905f81f6b20699d7212f078dc8a8ef25f08900bb138",
+  "rule": "4b2f3c8d8beb9fd5030b7c127369b17b7521bb58b62b6fa986dfdead5fbf186d",
   "handWritten": true,
-  "checks": 3,
-  "covers": "A foe failing the Wisdom save keeps the caster concentrating; a foe passing it ends that concentration at once, with the engine's ending line in chat."
+  "checks": 4,
+  "covers": "A foe failing the Wisdom save keeps the caster concentrating; a foe passing it ends that at once, with the engine's line; a friendly creature declared willing fails with no roll."
 }

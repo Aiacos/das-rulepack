@@ -2410,11 +2410,12 @@ export const RULES = book(BOOK, [
     "kind": "spell",
     "status": "played",
     "handledIn": "table",
-    "adds": "When every chosen creature passes its Wisdom save, the caster's concentration on the spell drops, since nobody was changed.",
+    "adds": "The caster says which non-hostile targets are willing, and those fail without a roll; when every chosen creature passes its Wisdom save, concentration on the spell drops.",
     "entry": {
       "endsWhen": {
         "unaffected": "failedSave"
-      }
+      },
+      "willingFails": true
     },
     "uncovered": [
       {

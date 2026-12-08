@@ -4121,9 +4121,9 @@
           }
         },
         "gates": {
-          "at": "2026-12-08T02:05:18.076Z",
+          "at": "2026-12-08T08:06:35.032Z",
           "core": "0.301.0",
-          "rule": "f0271482f63638468de05b6c84ec36db9b9241e40be471c71d5cc98754ecd75b",
+          "rule": "35e665ac21e1ed254538558a164f275c926a1e9e1cd2a17868733f0f5eb66742",
           "emits": "b583ef9447d85cc44defa814b093b462c2cac98e200807a9232bd1f0f35a12c5",
           "passed": [
             "schema",
@@ -4138,12 +4138,12 @@
           }
         },
         "played": {
-          "at": "2026-12-08T02:10:33.589Z",
+          "at": "2026-12-08T08:12:27.273Z",
           "core": "0.301.0",
           "world": "das-test",
           "scenario": "efa/efa-feature-artificer-alchemist-5-alchemical-savant",
           "client": "gm",
-          "rule": "f0271482f63638468de05b6c84ec36db9b9241e40be471c71d5cc98754ecd75b"
+          "rule": "35e665ac21e1ed254538558a164f275c926a1e9e1cd2a17868733f0f5eb66742"
         }
       },
       "why": "Bonus to one roll of a spell cast with a focus, only for healing or certain damage types. Existing effect is unconditional.",
@@ -4182,8 +4182,8 @@
         ],
         "engineered": {
           "by": "engineer-opus-efa-r1-07",
-          "at": "2026-12-08T02:05:08.817Z",
-          "leavesNote": "The extra part takes the type of the spell's first damage part. The table checks the focus used; the healing half stays on the item's manual Bonus Healing activity."
+          "at": "2026-12-08T08:06:01.591Z",
+          "leavesNote": "The extra part takes the type of the spell's first damage part; a spell whose type the caster picks gets it whatever the pick. The table checks the focus; healing stays on the manual activity."
         },
         "origin": "Alchemist 5"
       },

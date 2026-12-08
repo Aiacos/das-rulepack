@@ -5,7 +5,7 @@ const json = (await import("./xge-spell-immolation.json", { with: { type: "json"
 const ITEM = "Compendium.world.ddb-base-world-ddb-spells.Item.ddbImmolation14I";
 const CAST = "saveImmolationII";
 const FOE = "mmBanditCaptain0";
-const HP = 100;
+const HP = 300;
 const MARK = "immolation-burning";
 // covers: a foe that fails the cast save is left burning (the rule's mark, which sheds light); at the end of its turn
 // it saves again, takes 4d6 fire on a failure and keeps burning, and the burning ends on a success. The foe's Dexterity
@@ -17,7 +17,14 @@ export default handWritten(json, async (h) => {
   const foe = await h.target(FOE);
   if (!caster || !foe) { h.expect(false, "the creatures could not be placed"); return; }
   const itemId = await h.give(caster, ITEM, { spell: true });
-  await h.setHp(foe, HP);
+  // The foe must outlive the cast (the importer item rolls up to 72) and one burn: its maximum is raised for the run,
+  // since hit points set above a creature's maximum are cut back by the next damage.
+  const maxWas = await h.script(`return ${h.actorOf(foe)}?._source?.system?.attributes?.hp?.max ?? null;`);
+  ctx.restore(() => h.script(`await ${h.actorOf(foe)}?.update({ "system.attributes.hp.max": ${JSON.stringify(maxWas)} });
+    return true;`).catch(() => null));
+  await h.script(`await ${h.actorOf(foe)}.update({ "system.attributes.hp.max": 300, "system.attributes.hp.value": 300 });
+    return true;`);
+  await h.pause(500);
 
   // The foe's Dexterity saves are forced: every one fails first, every one passes later. Put back after the run.
   const actor = h.actorOf(foe);

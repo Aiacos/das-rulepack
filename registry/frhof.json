@@ -4025,7 +4025,7 @@
           "activities": [],
           "effects": [],
           "data": {
-            "sha256": "1817ae570ee578bf48851b978bfb8bbd339cc3a8128d1fe2b0f6e822b815be91"
+            "sha256": "372f10f4b25efad71239bc7c7c2e8ea4200a79bc24ad701b33ccf7e65edbfa50"
           }
         },
         {
@@ -4056,18 +4056,10 @@
             ]
           }
         },
-        "played": {
-          "at": "2026-12-07T10:34:35.781Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-feat-zhentarim-tactics",
-          "client": "gm",
-          "rule": "7741c83585fa65150870aab1e7a92e117e6f34305eb0e18c5ea53a66696abb5f"
-        },
         "gates": {
-          "at": "2026-12-08T01:22:38.576Z",
+          "at": "2026-12-08T08:06:35.270Z",
           "core": "0.301.0",
-          "rule": "7741c83585fa65150870aab1e7a92e117e6f34305eb0e18c5ea53a66696abb5f",
+          "rule": "5441565aaf5a6734488897db8a594e41b8b1306d17690d1b87204dd348a8b813",
           "emits": "afa473bd914acf3194fe3b89000127d9aad7543e9cf1bfc29d977d59f5cfe2ee",
           "passed": [
             "schema",
@@ -4078,8 +4070,16 @@
             "unique"
           ],
           "items": {
-            "official": "1817ae570ee578bf48851b978bfb8bbd339cc3a8128d1fe2b0f6e822b815be91"
+            "official": "372f10f4b25efad71239bc7c7c2e8ea4200a79bc24ad701b33ccf7e65edbfa50"
           }
+        },
+        "played": {
+          "at": "2026-12-08T08:14:17.181Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-zhentarim-tactics",
+          "client": "gm",
+          "rule": "5441565aaf5a6734488897db8a594e41b8b1306d17690d1b87204dd348a8b813"
         }
       },
       "why": "Free opportunity attack after being hit in melee; the long-rest expertise choice is out of combat; data lacks the first.",
@@ -4113,8 +4113,8 @@
         ],
         "engineered": {
           "by": "engineer-opus-frhof-r2-02",
-          "at": "2026-12-07T10:19:19.875Z",
-          "leavesNote": "The daily skill Expertise picked after a Long Rest is set on the sheet by the player. The attack back is offered at the hit window, before that blow's damage lands."
+          "at": "2026-12-08T08:06:03.310Z",
+          "leavesNote": "The daily Expertise is set on the sheet. The attack back is offered at the hit window, before the blow's damage; a melee weapon thrown from 5 ft opens it too, and the table refuses that."
         }
       },
       "state": "played"

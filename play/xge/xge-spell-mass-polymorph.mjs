@@ -10,7 +10,7 @@ const SETTING = "endUnaffected";
 const TRIES_EACH = 40;
 
 // covers: a foe that fails the save leaves the caster concentrating; a foe that passes it ends that concentration at once,
-// with the engine's line saying nobody was affected.
+// with the engine's line saying nobody was affected. A friendly creature the caster declares willing fails with no roll.
 export default handWritten(json, async (h) => {
   const { ctx } = h;
   const caster = await h.caster();
@@ -80,4 +80,23 @@ export default handWritten(json, async (h) => {
     h.expect(false, `check 2: no saved save in ${TRIES_EACH} tries`);
     h.expect(false, "check 3: not reached");
   }
+
+  // 4. A friendly creature the caster declares willing: the engine asks, no save is rolled, and the spell holds.
+  await h.script(DROP);
+  await h.pause(500);
+  const friend = (await h.cast({ friend: FOE }, { near: "Lanceur", disposition: 1 }))?.friend ?? null;
+  if (!friend) { h.expect(false, "check 4: the friendly creature could not be placed"); return; }
+  // The cast is not awaited to its end: the caster's question comes first. Options: 0 unwilling, 1 willing.
+  const pending = h.use({ caster, itemId, activityId: CAST, targets: [friend] });
+  const asked = await h.answer(1, 40);
+  const willing = await pending;
+  let held = [];
+  await h.until(async () => (held = (await h.script(CONC)) ?? []).length > 0, 8);
+  await h.pause(2500);
+  held = (await h.script(CONC)) ?? [];
+  const entry = willing.of(friend) ?? null;
+  h.log(`willing friend: asked ${asked}, outcome ${willing.outcome(friend)}, save ${JSON.stringify(entry?.save ?? null)},`
+    + ` autoFail ${entry?.autoFail ?? null}, concentration ${JSON.stringify(held)}`);
+  h.expect(asked && willing.outcome(friend) === "failedSave" && entry?.autoFail === "willing" && held.length === 1,
+    "check 4: a friendly creature declared willing fails without a roll, and the caster keeps concentrating");
 });

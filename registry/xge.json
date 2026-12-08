@@ -9836,9 +9836,9 @@
           "similar": []
         },
         "gates": {
-          "at": "2026-12-08T02:11:16.244Z",
+          "at": "2026-12-08T08:06:35.810Z",
           "core": "0.301.0",
-          "rule": "1634314ab987021181389c8edbbda92c0ea34d4ea64d1f07468e53569d381a47",
+          "rule": "a3aa0a2f0e313b17d60f53dd0a9809c2da1e70e1aad8bde74af65f957105812f",
           "emits": "37625d4da27eea2cdae51ba307b256d8ef29f6859ce1a2006de0ca39ed8a695d",
           "passed": [
             "schema",
@@ -9853,12 +9853,12 @@
           }
         },
         "played": {
-          "at": "2026-12-08T02:15:28.432Z",
+          "at": "2026-12-08T10:16:19.665Z",
           "core": "0.301.0",
           "world": "das-test",
           "scenario": "xge/xge-feature-paladin-redemption-7-aura-of-the-guardian",
           "client": "gm",
-          "rule": "1634314ab987021181389c8edbbda92c0ea34d4ea64d1f07468e53569d381a47"
+          "rule": "a3aa0a2f0e313b17d60f53dd0a9809c2da1e70e1aad8bde74af65f957105812f"
         }
       },
       "why": "no item data; reaction to take damage meant for a creature in aura, unreducible, range scales with level",
@@ -9898,8 +9898,8 @@
         ],
         "engineered": {
           "by": "engineer-opus-xge-r3-05",
-          "at": "2026-12-08T02:11:04.293Z",
-          "leavesNote": "The 30 ft reach from level 18 (no level fact for the reactor); the paladin's own resistances still reduce the moved damage. Shielding a hostile creature is the table's."
+          "at": "2026-12-08T08:06:08.521Z",
+          "leavesNote": "The 30 ft reach from level 18; the paladin's resistances still reduce the moved damage. Shielding a hostile creature, or damage no attack or save resolution deals (turn effects), is the table's."
         },
         "origin": "Redemption 7"
       },
@@ -10919,9 +10919,9 @@
           "similar": []
         },
         "gates": {
-          "at": "2026-12-08T02:11:16.245Z",
+          "at": "2026-12-08T08:06:35.812Z",
           "core": "0.301.0",
-          "rule": "3a671d0a465af6d7eeee0247b06cd80bd0cf0355c3ebeea995542ff9c5057c0b",
+          "rule": "211c3cb3637c29f234401fe18bad87ca7892eea2af3024b408fa1f21e7747cee",
           "emits": "76ad92fdfa21f0ad19f5916b84dbb0ca143318c359efef5edac74dc31df2ff21",
           "passed": [
             "schema",
@@ -10936,12 +10936,12 @@
           }
         },
         "played": {
-          "at": "2026-12-08T02:17:06.923Z",
+          "at": "2026-12-08T10:17:46.007Z",
           "core": "0.301.0",
           "world": "das-test",
           "scenario": "xge/xge-feature-ranger-monster-slayer-11-magic-users-nemesis",
           "client": "gm",
-          "rule": "3a671d0a465af6d7eeee0247b06cd80bd0cf0355c3ebeea995542ff9c5057c0b"
+          "rule": "211c3cb3637c29f234401fe18bad87ca7892eea2af3024b408fa1f21e7747cee"
         }
       },
       "why": "no item data; reaction: target casting or teleporting makes a save vs your DC or the spell fails; once per rest",
@@ -10982,8 +10982,8 @@
         ],
         "engineered": {
           "by": "engineer-opus-xge-r3-08",
-          "at": "2026-12-08T02:11:06.174Z",
-          "leavesNote": "Foiling a teleport, or a spell cast by a non-hostile creature, has no engine window and stays with the table; the save DC is what the importer item's save activity computes."
+          "at": "2026-12-08T08:06:10.206Z",
+          "leavesNote": "Foiling a teleport or a non-hostile caster's spell has no engine window. A foiled spell is not spent: the table takes the slot. The save DC is the importer item's save activity's."
         },
         "origin": "Monster Slayer 11"
       },
@@ -21896,18 +21896,10 @@
           "keys": [],
           "similar": []
         },
-        "played": {
-          "at": "2026-12-03T16:30:10.077Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xge/xge-spell-immolation",
-          "client": "gm",
-          "rule": "c417f1297649c291be4e928855792b4621a975b2eff3b2c3368a8e6de0302a3d"
-        },
         "gates": {
-          "at": "2026-12-07T08:12:30.653Z",
+          "at": "2026-12-08T08:06:35.832Z",
           "core": "0.301.0",
-          "rule": "c417f1297649c291be4e928855792b4621a975b2eff3b2c3368a8e6de0302a3d",
+          "rule": "f797b286277fdf390eb5287d4041e66c01600327c9b191c4a68c6c70ca322bb8",
           "emits": "2a5e21421f7d9dd721cecf6eb25447149eb255134a6a852b88c39c1dda408a27",
           "passed": [
             "schema",
@@ -21920,6 +21912,14 @@
           "items": {
             "ddb-importer": "f879245485b9afac9f06bc3635df834ac869cb0d17dc95b9c8a8ed16974b9581"
           }
+        },
+        "played": {
+          "at": "2026-12-08T10:14:51.666Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-immolation",
+          "client": "gm",
+          "rule": "f797b286277fdf390eb5287d4041e66c01600327c9b191c4a68c6c70ca322bb8"
         }
       },
       "why": "Repeat Dex save at the end of each turn with damage and spell end on success, light, no extinguishing; data lacks the repeat.",
@@ -21973,8 +21973,8 @@
         ],
         "engineered": {
           "by": "engineer-opus-immolation",
-          "at": "2026-12-03T15:17:02.646Z",
-          "leavesNote": "Ending the burn early when the caster's concentration drops, and turning a creature the spell kills to ash, stay with the table."
+          "at": "2026-12-08T08:06:25.035Z",
+          "leavesNote": "The importer item rolls 8d6 and 4d6 at the cast: the table drops the 4d6. Ending the burn when concentration drops, and turning a creature the spell kills to ash, stay with the table."
         }
       },
       "state": "played"
@@ -23248,18 +23248,10 @@
             "confidence": 0.65
           }
         },
-        "played": {
-          "at": "2026-12-03T15:44:28.914Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xge/xge-spell-mass-polymorph",
-          "client": "gm",
-          "rule": "2250b3aea6be8d657507a905f81f6b20699d7212f078dc8a8ef25f08900bb138"
-        },
         "gates": {
-          "at": "2026-12-07T08:12:30.657Z",
+          "at": "2026-12-08T08:06:35.840Z",
           "core": "0.301.0",
-          "rule": "2250b3aea6be8d657507a905f81f6b20699d7212f078dc8a8ef25f08900bb138",
+          "rule": "4b2f3c8d8beb9fd5030b7c127369b17b7521bb58b62b6fa986dfdead5fbf186d",
           "emits": "d27036b1829432ff6d58e300db6df4c1c25c6174d57a52fdec6b4b7ae952cc84",
           "passed": [
             "schema",
@@ -23272,16 +23264,25 @@
           "items": {
             "ddb-importer": "bfbbd6ae7202abf26ec5bac78027a052756c4524ab05b9dd5ead2c0d7e9c6212"
           }
+        },
+        "played": {
+          "at": "2026-12-08T08:16:47.936Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xge/xge-spell-mass-polymorph",
+          "client": "gm",
+          "rule": "4b2f3c8d8beb9fd5030b7c127369b17b7521bb58b62b6fa986dfdead5fbf186d"
         }
       },
       "why": "Data lacks per-target beast form, temp HP from the new form, reversion when temp HP gone, and action limits; save-gated transformation.",
       "rule": {
         "handledIn": "table",
-        "adds": "When every chosen creature passes its Wisdom save, the caster's concentration on the spell drops, since nobody was changed.",
+        "adds": "The caster says which non-hostile targets are willing, and those fail without a roll; when every chosen creature passes its Wisdom save, concentration on the spell drops.",
         "entry": {
           "endsWhen": {
             "unaffected": "failedSave"
-          }
+          },
+          "willingFails": true
         },
         "origins": [
           "ddb-importer"
@@ -23294,8 +23295,8 @@
         ],
         "engineered": {
           "by": "engineer-opus-mass-polymorph",
-          "at": "2026-12-03T15:17:06.920Z",
-          "leavesNote": "The beast forms, their temporary hit points and the reverting, the gear and speech limits, willing creatures that skip the save and shapechangers that pass it are left to the table."
+          "at": "2026-12-08T08:06:05.030Z",
+          "leavesNote": "The beast forms, their temporary hit points and the reverting, the gear and speech limits, and shapechangers that pass the save are left to the table."
         }
       },
       "state": "played"
