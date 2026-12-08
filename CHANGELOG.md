@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Tasha's Cauldron of Everything, ten more engineered rules, each played on the test world: Tokens of the Departed,
+  Psi-Bolstered Knack, Homing Strikes, Magical Guidance, Tentacle of the Deeps, Grasping Tentacles, Genie's Wrath,
+  Elemental Gift, Limited Wish, Song of Defense.
 - Tasha's Cauldron of Everything, six more engineered rules, each played on the test world: Visage of the Astral
   Self, Living Legend, Mortal Bulwark, Aura of the Sentinel, Favored Foe, Writhing Tide.
 - Tasha's Cauldron of Everything, seven more engineered rules, each played on the test world: Fungal Body,

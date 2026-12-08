@@ -1190,6 +1190,269 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "tokens-of-the-departed",
+    "name": "Tokens of the Departed",
+    "page": 62,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Phantom 9",
+    "adds": "When a creature the phantom sees falls to 0 HP within 30 ft, a reaction window offers the item's trinket activity; taking it spends the Reaction and counts one trinket on the item's uses.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "seesDrop",
+          "if": {
+            "source.nearSelf": {
+              "distance": 30,
+              "units": "ft"
+            }
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "f2NnmpNFl40cIXOW",
+              "target": "self"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "psi-bolstered-knack",
+    "name": "Psi-Bolstered Knack",
+    "page": 63,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Soulknife 3",
+    "adds": "After an ability check that misses its known DC, the engine offers the knack's Psionic Energy die; if the total still falls short, the spent pool use is given back.",
+    "entry": {
+      "rollBonus": {
+        "activity": "XyMqIMhALh8AoDDN",
+        "on": [
+          "check"
+        ],
+        "failRefund": true
+      }
+    }
+  },
+
+  {
+    "identifier": "homing-strikes",
+    "name": "Homing Strikes",
+    "page": 63,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Soulknife 9",
+    "adds": "On a missed attack the engine offers the item's activity: a Psionic Energy die is spent, rolled and added, and given back when the attack still misses.",
+    "entry": {
+      "rollBonus": {
+        "activity": "HPqYEBnKF1Bbld9O",
+        "on": [
+          "attack"
+        ],
+        "failRefund": true
+      }
+    }
+  },
+
+  {
+    "identifier": "magical-guidance",
+    "name": "Magical Guidance",
+    "page": 65,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Sorcerer 5",
+    "adds": "After a failed ability check whose DC the roll carries, the engine offers a d20 reroll paid by one sorcery point; the new roll replaces the old one.",
+    "entry": {
+      "rollBonus": {
+        "activity": "SCGrFfyBmAPunQRP",
+        "on": [
+          "check"
+        ],
+        "reroll": {}
+      }
+    }
+  },
+
+  {
+    "identifier": "tentacle-of-the-deeps",
+    "name": "Tentacle of the Deeps",
+    "page": 72,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Fathomless 1",
+    "adds": "A hit by the tentacle's attack places the item's 10 ft speed penalty, removed at the warlock's next turn start; the tentacle stays out of initiative and a new one dismisses the old.",
+    "entry": {
+      "dataFixes": [
+        {
+          "path": "system.activities.vogig2zFkNBwRk72.effects",
+          "from": [],
+          "value": [
+            {
+              "_id": "exyeWOvVhTafsDDJ"
+            }
+          ]
+        }
+      ],
+      "effectEnds": {
+        "exyeWOvVhTafsDDJ": "casterTurnStart"
+      },
+      "summon": {
+        "initiative": "none",
+        "replaces": true
+      }
+    }
+  },
+
+  {
+    "identifier": "grasping-tentacles",
+    "name": "Grasping Tentacles",
+    "page": 72,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Fathomless 10",
+    "adds": "While the warlock's only concentration is on Black Tentacles, taking damage asks for no Concentration save.",
+    "entry": {
+      "keepsConcentration": [
+        "evards-black-tentacles",
+        "black-tentacles"
+      ]
+    }
+  },
+
+  {
+    "identifier": "genies-wrath",
+    "name": "Genie's Wrath",
+    "page": 73,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Genie 1",
+    "adds": "The first attack hit the warlock lands on its own turn adds damage equal to its proficiency bonus, of a type picked before the roll among the four genie kinds.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "oncePerTurn": true,
+          "if": {
+            "activity.isAttack": true,
+            "source.onOwnTurn": true
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "@prof",
+              "damageType": [
+                "bludgeoning",
+                "thunder",
+                "fire",
+                "cold"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "limited-wish",
+    "name": "Limited Wish",
+    "page": 73,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Genie 14",
+    "adds": "Using the feature holds a free cast: the next spell of level 6 or lower the warlock casts that turn spends no slot and no further action.",
+    "entry": {
+      "freeCast": {
+        "activity": "dnd5eactivity000",
+        "maxLevel": 6
+      }
+    }
+  },
+
+  {
+    "identifier": "elemental-gift",
+    "name": "Elemental Gift",
+    "page": 73,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Genie 6",
+    "adds": "Each use of the bonus action spends one of the item's proficiency-bonus uses, and the flight effect it places also lets the warlock hover.",
+    "entry": {
+      "dataFixes": [
+        {
+          "path": "system.activities.tny42J8P90AiHMjs.consumption.targets",
+          "from": [],
+          "value": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            }
+          ]
+        }
+      ],
+      "effectChanges": {
+        "1n5h7rmZUzjU2X4W": [
+          {
+            "key": "system.attributes.movement.hover",
+            "type": "override",
+            "value": true
+          }
+        ]
+      }
+    }
+  },
+
+  {
+    "identifier": "song-of-defense",
+    "name": "Song of Defense",
+    "page": 76,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Bladesinging 10",
+    "adds": "While the Bladesong effect is on the wizard, damage the engine is about to apply opens a reaction window; taken, the item's slot-paid roll comes off that damage instead of healing.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "takesDamage",
+          "if": {
+            "any": [
+              {
+                "self.hasEffect": "tce-bladesong"
+              },
+              {
+                "self.hasEffect": "bladesong"
+              }
+            ]
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "E6zqssxB6Fl0XNq9",
+              "target": "self"
+            },
+            {
+              "type": "reduce"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "tce-bladesong",
     "name": "Bladesong",
     "page": 76,

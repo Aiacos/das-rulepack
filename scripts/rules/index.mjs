@@ -242,6 +242,7 @@ export const SOURCES = Object.freeze({
   "tcoebatSteelDefe": "tce-steel-defender",
   "tcoeblaBladesong": "tce-bladesong",
   "tcoecreAnimating": "animating-performance",
+  "tcoefatGraspingT": "grasping-tentacles",
   "tcoegloGloriousD": "tce-glorious-defense",
   "tcoegloLivingLeg": "living-legend",
   "tcoemerHarmHand0": "tce-hand-of-harm",

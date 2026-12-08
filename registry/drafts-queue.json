@@ -3648,25 +3648,11 @@
     "confidence": 0.85
   },
   {
-    "key": "tce:feature:rogue/phantom/9/tokens-of-the-departed",
-    "reason": "code",
-    "by": "drafter-w13-11",
-    "why": "a death-triggered reaction, a tally of trinkets and advantage while holding one: state kept across turns",
-    "confidence": 0.85
-  },
-  {
     "key": "tce:feature:rogue/soulknife/9/psychic-teleportation",
     "reason": "person",
     "by": "drafter-w13-11",
     "why": "the teleport range comes from a die rolled at use: no key takes a rolled distance",
     "confidence": 0.8
-  },
-  {
-    "key": "tce:feature:sorcerer/5/magical-guidance",
-    "reason": "person",
-    "by": "drafter-w13-11",
-    "why": "a paid reroll of a failed ability check: no key whose meaning is defined says a reroll",
-    "confidence": 0.75
   },
   {
     "key": "tce:feature:sorcerer/aberrant-mind/6/psionic-sorcery",
@@ -3697,85 +3683,10 @@
     "confidence": 0.9
   },
   {
-    "key": "tce:feature:warlock/fathomless/1/tentacle-of-the-deeps",
-    "reason": "low-confidence",
-    "by": "drafter-w13-11",
-    "why": "the slowing effect is not linked to the attack; linked, it ends when the warlock's next turn starts",
-    "confidence": 0.6,
-    "draft": {
-      "handledIn": "table",
-      "adds": "A hit slows the target until the warlock's next turn starts.",
-      "entry": {
-        "dataFixes": [
-          {
-            "path": "system.activities.vogig2zFkNBwRk72.effects",
-            "from": [],
-            "value": [
-              {
-                "_id": "exyeWOvVhTafsDDJ"
-              }
-            ]
-          }
-        ],
-        "effectEnds": {
-          "exyeWOvVhTafsDDJ": "casterTurnStart"
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "roll": "hit"
-          },
-          "expect": {
-            "ends": "casterTurnStart"
-          }
-        }
-      ]
-    }
-  },
-  {
-    "key": "tce:feature:warlock/fathomless/10/grasping-tentacles",
-    "reason": "person",
-    "by": "drafter-w13-11",
-    "why": "a free cast of another spell, temporary hit points on each cast and protected concentration: no drafter key",
-    "confidence": 0.85
-  },
-  {
     "key": "tce:feature:warlock/fathomless/6/guardian-coil",
     "reason": "person",
     "by": "drafter-w13-11",
     "why": "a reaction reducing damage near the tentacle by a die roll: a reduction is not admitted",
-    "confidence": 0.9
-  },
-  {
-    "key": "tce:feature:warlock/genie/1/genies-wrath",
-    "reason": "person",
-    "by": "drafter-w13-12",
-    "why": "the extra damage type follows the patron picked, and the item has no activity to bind a once-per-turn rider to",
-    "confidence": 0.85
-  },
-  {
-    "key": "tce:feature:warlock/genie/14/limited-wish",
-    "reason": "person",
-    "by": "drafter-w13-12",
-    "why": "any spell of 6th level or lower chosen at use time and a recovery over several long rests: no key says either",
-    "confidence": 0.9
-  },
-  {
-    "key": "tce:feature:warlock/genie/6/elemental-gift",
-    "reason": "person",
-    "by": "drafter-w13-12",
-    "why": "the resistance depends on the patron picked, which no fixed list can say; the flight is already the item's own effect",
-    "confidence": 0.85
-  },
-  {
-    "key": "tce:feature:wizard/bladesinging/10/song-of-defense",
-    "reason": "person",
-    "by": "drafter-w13-12",
-    "why": "a reaction reducing damage by a multiple of the slot spent, only during Bladesong: no reduction step is admitted",
     "confidence": 0.9
   },
   {
