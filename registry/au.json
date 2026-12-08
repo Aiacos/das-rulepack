@@ -755,24 +755,32 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-06",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.65,
-          "first": {
-            "by": "triage-w14-20",
-            "confidence": 0.65
-          },
-          "second": {
-            "by": "triage-w14s-06",
-            "confidence": 0.65
-          },
-          "via": "bulk-unsure"
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Temp HP when taking Help for an ally is a trigger the heal activity lacks; cantrip bonus action is covered by the effect.",
+            "triaged": {
+              "by": "triage-w14s-06",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.65,
+              "first": {
+                "by": "triage-w14-20",
+                "confidence": 0.65
+              },
+              "second": {
+                "by": "triage-w14s-06",
+                "confidence": 0.65
+              },
+              "via": "bulk-unsure"
+            }
+          }
         }
       },
-      "why": "Temp HP when taking Help for an ally is a trigger the heal activity lacks; cantrip bonus action is covered by the effect.",
+      "why": "DAS · Core has an entry under this identifier",
       "sources": {
         "aunArcaneSafegid": "arcane-safeguard"
       },
@@ -1206,19 +1214,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-06",
-          "at": "2026-12-01T10:59:55.562Z",
-          "confidence": 0.7,
-          "first": {
-            "by": "triage-w14-20",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Hit die damage activities exist but once per turn, evocation-only and up to two dice limits are missing.",
+            "triaged": {
+              "by": "triage-w14s-06",
+              "at": "2026-12-01T10:59:55.562Z",
+              "confidence": 0.7,
+              "first": {
+                "by": "triage-w14-20",
+                "confidence": 0.65
+              }
+            }
           }
         }
       },
-      "why": "Hit die damage activities exist but once per turn, evocation-only and up to two dice limits are missing.",
+      "why": "DAS · Core has an entry under this identifier",
       "state": "triaged"
     },
     {
@@ -1256,19 +1272,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-06",
-          "at": "2026-12-01T10:59:55.562Z",
-          "confidence": 0.7,
-          "first": {
-            "by": "triage-w14-20",
-            "confidence": 0.6
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Advantage on proficient skill checks with familiar nearby is a circumstance advantage the utility activity does not carry.",
+            "triaged": {
+              "by": "triage-w14s-06",
+              "at": "2026-12-01T10:59:55.562Z",
+              "confidence": 0.7,
+              "first": {
+                "by": "triage-w14-20",
+                "confidence": 0.6
+              }
+            }
           }
         }
       },
-      "why": "Advantage on proficient skill checks with familiar nearby is a circumstance advantage the utility activity does not carry.",
+      "why": "DAS · Core has an entry under this identifier",
       "sources": {
         "aunFamiliarFri4q": "familiar-friend"
       },
@@ -1385,19 +1409,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-06",
-          "at": "2026-12-01T10:59:55.562Z",
-          "confidence": 0.7,
-          "first": {
-            "by": "triage-w14-20",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Healing activities spend hit dice, but the bonus of slot level and the necromancy-only slot trigger are missing.",
+            "triaged": {
+              "by": "triage-w14s-06",
+              "at": "2026-12-01T10:59:55.562Z",
+              "confidence": 0.7,
+              "first": {
+                "by": "triage-w14-20",
+                "confidence": 0.65
+              }
+            }
           }
         }
       },
-      "why": "Healing activities spend hit dice, but the bonus of slot level and the necromancy-only slot trigger are missing.",
+      "why": "DAS · Core has an entry under this identifier",
       "state": "triaged"
     },
     {
@@ -1692,19 +1724,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-06",
-          "at": "2026-12-01T10:59:55.562Z",
-          "confidence": 0.7,
-          "first": {
-            "by": "triage-w14-20",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Speed effect exists, but advantage against forced shape-shifting and the Constitution save reaction bonus are missing.",
+            "triaged": {
+              "by": "triage-w14s-06",
+              "at": "2026-12-01T10:59:55.562Z",
+              "confidence": 0.7,
+              "first": {
+                "by": "triage-w14-20",
+                "confidence": 0.65
+              }
+            }
           }
         }
       },
-      "why": "Speed effect exists, but advantage against forced shape-shifting and the Constitution save reaction bonus are missing.",
+      "why": "DAS · Core has an entry under this identifier",
       "sources": {
         "aunTransmutedAqb": "transmuted-anatomy"
       },
@@ -2347,24 +2387,32 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-07",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.6,
-          "first": {
-            "by": "triage-w14-21",
-            "confidence": 0.68
-          },
-          "second": {
-            "by": "triage-w14s-07",
-            "confidence": 0.6
-          },
-          "via": "bulk-unsure"
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Disadvantage on saves against own spells until next turn after Stunning Strike; the linked effect is not defined in the data.",
+            "triaged": {
+              "by": "triage-w14s-07",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.6,
+              "first": {
+                "by": "triage-w14-21",
+                "confidence": 0.68
+              },
+              "second": {
+                "by": "triage-w14s-07",
+                "confidence": 0.6
+              },
+              "via": "bulk-unsure"
+            }
+          }
         }
       },
-      "why": "Disadvantage on saves against own spells until next turn after Stunning Strike; the linked effect is not defined in the data.",
+      "why": "DAS · Core has an entry under this identifier",
       "state": "triaged"
     },
     {
@@ -2751,19 +2799,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-07",
-          "at": "2026-12-01T10:59:56.127Z",
-          "confidence": 0.72,
-          "first": {
-            "by": "triage-w14-21",
-            "confidence": 0.68
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Summon has no end conditions: vanishes on owner death, Dodge-only command economy, bonus action commands, dismissal; none are in the data.",
+            "triaged": {
+              "by": "triage-w14s-07",
+              "at": "2026-12-01T10:59:56.127Z",
+              "confidence": 0.72,
+              "first": {
+                "by": "triage-w14-21",
+                "confidence": 0.68
+              }
+            }
           }
         }
       },
-      "why": "Summon has no end conditions: vanishes on owner death, Dodge-only command economy, bonus action commands, dismissal; none are in the data.",
+      "why": "DAS · Core has an entry under this identifier",
       "state": "triaged"
     },
     {
@@ -2845,24 +2901,32 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-07",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.68,
-          "first": {
-            "by": "triage-w14-21",
-            "confidence": 0.6
-          },
-          "second": {
-            "by": "triage-w14s-07",
-            "confidence": 0.68
-          },
-          "via": "bulk-unsure"
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Resistance mirrored while near the companion is an aura-like rule the data lacks; the activity only marks a rest reset.",
+            "triaged": {
+              "by": "triage-w14s-07",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.68,
+              "first": {
+                "by": "triage-w14-21",
+                "confidence": 0.6
+              },
+              "second": {
+                "by": "triage-w14s-07",
+                "confidence": 0.68
+              },
+              "via": "bulk-unsure"
+            }
+          }
         }
       },
-      "why": "Resistance mirrored while near the companion is an aura-like rule the data lacks; the activity only marks a rest reset.",
+      "why": "DAS · Core has an entry under this identifier",
       "state": "triaged"
     },
     {
@@ -4611,24 +4675,32 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-08",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.65,
-          "first": {
-            "by": "triage-w14-23",
-            "confidence": 0.6
-          },
-          "second": {
-            "by": "triage-w14s-08",
-            "confidence": 0.65
-          },
-          "via": "bulk-unsure"
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Bonus, stun duration to end of next turn and last-charge destruction roll are not carried by the data; the charge costs and save exist.",
+            "triaged": {
+              "by": "triage-w14s-08",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.65,
+              "first": {
+                "by": "triage-w14-23",
+                "confidence": 0.6
+              },
+              "second": {
+                "by": "triage-w14s-08",
+                "confidence": 0.65
+              },
+              "via": "bulk-unsure"
+            }
+          }
         }
       },
-      "why": "Bonus, stun duration to end of next turn and last-charge destruction roll are not carried by the data; the charge costs and save exist.",
+      "why": "DAS · Core has an entry under this identifier",
       "sources": {
         "aunDiamondStaftz": "diamond-staff"
       },
@@ -4713,9 +4785,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "core",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z"
+        }
+      },
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:item:dispelling-ammunition-bolt",
@@ -4751,9 +4829,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "core",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z"
+        }
+      },
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:item:dispelling-ammunition-bullet-firearm",
@@ -4789,9 +4873,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "core",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z"
+        }
+      },
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:item:dispelling-ammunition-bullet-sling",
@@ -4827,9 +4917,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "core",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z"
+        }
+      },
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:item:dispelling-ammunition-needle",
@@ -4865,9 +4961,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "core",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z"
+        }
+      },
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:item:dissuader",
@@ -5143,9 +5245,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "core",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z"
+        }
+      },
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:item:goading-ammunition-bolt",
@@ -5183,9 +5291,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "core",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z"
+        }
+      },
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:item:goading-ammunition-bullet-firearm",
@@ -5223,9 +5337,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "core",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z"
+        }
+      },
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:item:goading-ammunition-bullet-sling",
@@ -5263,9 +5383,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "core",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z"
+        }
+      },
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:item:goading-ammunition-needle",
@@ -5303,9 +5429,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "core",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z"
+        }
+      },
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:item:goodberry-charm",
@@ -6233,24 +6365,32 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-08",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.6,
-          "first": {
-            "by": "triage-w14-24",
-            "confidence": 0.62
-          },
-          "second": {
-            "by": "triage-w14s-08",
-            "confidence": 0.6
-          },
-          "via": "bulk-unsure"
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Exhale save and damage exist, but the one-minute window after drinking has no effect or duration limiting when it can be used.",
+            "triaged": {
+              "by": "triage-w14s-08",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.6,
+              "first": {
+                "by": "triage-w14-24",
+                "confidence": 0.62
+              },
+              "second": {
+                "by": "triage-w14s-08",
+                "confidence": 0.6
+              },
+              "via": "bulk-unsure"
+            }
+          }
         }
       },
-      "why": "Exhale save and damage exist, but the one-minute window after drinking has no effect or duration limiting when it can be used.",
+      "why": "DAS · Core has an entry under this identifier",
       "state": "triaged"
     },
     {
@@ -6288,24 +6428,32 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-08",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.6,
-          "first": {
-            "by": "triage-w14-24",
-            "confidence": 0.62
-          },
-          "second": {
-            "by": "triage-w14s-08",
-            "confidence": 0.6
-          },
-          "via": "bulk-unsure"
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Exhale save and damage exist, but the one-minute window after drinking has no effect or duration limiting when it can be used.",
+            "triaged": {
+              "by": "triage-w14s-08",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.6,
+              "first": {
+                "by": "triage-w14-24",
+                "confidence": 0.62
+              },
+              "second": {
+                "by": "triage-w14s-08",
+                "confidence": 0.6
+              },
+              "via": "bulk-unsure"
+            }
+          }
         }
       },
-      "why": "Exhale save and damage exist, but the one-minute window after drinking has no effect or duration limiting when it can be used.",
+      "why": "DAS · Core has an entry under this identifier",
       "state": "triaged"
     },
     {
@@ -6343,24 +6491,32 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-08",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.6,
-          "first": {
-            "by": "triage-w14-24",
-            "confidence": 0.62
-          },
-          "second": {
-            "by": "triage-w14s-08",
-            "confidence": 0.6
-          },
-          "via": "bulk-unsure"
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Exhale save and damage exist, but the one-minute window after drinking has no effect or duration limiting when it can be used.",
+            "triaged": {
+              "by": "triage-w14s-08",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.6,
+              "first": {
+                "by": "triage-w14-24",
+                "confidence": 0.62
+              },
+              "second": {
+                "by": "triage-w14s-08",
+                "confidence": 0.6
+              },
+              "via": "bulk-unsure"
+            }
+          }
         }
       },
-      "why": "Exhale save and damage exist, but the one-minute window after drinking has no effect or duration limiting when it can be used.",
+      "why": "DAS · Core has an entry under this identifier",
       "state": "triaged"
     },
     {
@@ -6398,24 +6554,32 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-08",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.6,
-          "first": {
-            "by": "triage-w14-24",
-            "confidence": 0.62
-          },
-          "second": {
-            "by": "triage-w14s-08",
-            "confidence": 0.6
-          },
-          "via": "bulk-unsure"
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Exhale save and damage exist, but the one-minute window after drinking has no effect or duration limiting when it can be used.",
+            "triaged": {
+              "by": "triage-w14s-08",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.6,
+              "first": {
+                "by": "triage-w14-24",
+                "confidence": 0.62
+              },
+              "second": {
+                "by": "triage-w14s-08",
+                "confidence": 0.6
+              },
+              "via": "bulk-unsure"
+            }
+          }
         }
       },
-      "why": "Exhale save and damage exist, but the one-minute window after drinking has no effect or duration limiting when it can be used.",
+      "why": "DAS · Core has an entry under this identifier",
       "state": "triaged"
     },
     {
@@ -6453,24 +6617,32 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-08",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.6,
-          "first": {
-            "by": "triage-w14-24",
-            "confidence": 0.62
-          },
-          "second": {
-            "by": "triage-w14s-08",
-            "confidence": 0.6
-          },
-          "via": "bulk-unsure"
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Exhale save and damage exist, but the one-minute window after drinking has no effect or duration limiting when it can be used.",
+            "triaged": {
+              "by": "triage-w14s-08",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.6,
+              "first": {
+                "by": "triage-w14-24",
+                "confidence": 0.62
+              },
+              "second": {
+                "by": "triage-w14s-08",
+                "confidence": 0.6
+              },
+              "via": "bulk-unsure"
+            }
+          }
         }
       },
-      "why": "Exhale save and damage exist, but the one-minute window after drinking has no effect or duration limiting when it can be used.",
+      "why": "DAS · Core has an entry under this identifier",
       "state": "triaged"
     },
     {
@@ -6668,24 +6840,32 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-08",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.65,
-          "first": {
-            "by": "triage-w14-24",
-            "confidence": 0.65
-          },
-          "second": {
-            "by": "triage-w14s-08",
-            "confidence": 0.65
-          },
-          "via": "bulk-unsure"
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Dice are spent by the activities but nothing adds the rolled total to the failed concentration save or limits it to two dice.",
+            "triaged": {
+              "by": "triage-w14s-08",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.65,
+              "first": {
+                "by": "triage-w14-24",
+                "confidence": 0.65
+              },
+              "second": {
+                "by": "triage-w14s-08",
+                "confidence": 0.65
+              },
+              "via": "bulk-unsure"
+            }
+          }
         }
       },
-      "why": "Dice are spent by the activities but nothing adds the rolled total to the failed concentration save or limits it to two dice.",
+      "why": "DAS · Core has an entry under this identifier",
       "sources": {
         "aunRingofDediccN": "ring-of-dedicated-focus"
       },
@@ -16795,15 +16975,23 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-31",
-          "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.85
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Heals half of necrotic damage dealt, repeatable bonus action on same target only, ends on range or total cover; data lacks the healing and end events.",
+            "triaged": {
+              "by": "triage-w14-31",
+              "at": "2026-12-01T10:51:41.743Z",
+              "confidence": 0.85
+            }
+          }
         }
       },
-      "why": "Heals half of necrotic damage dealt, repeatable bonus action on same target only, ends on range or total cover; data lacks the healing and end events.",
+      "why": "DAS · Core has an entry under this identifier",
       "sources": {
         "aunEnervationNxK": "enervation"
       },
@@ -16844,15 +17032,23 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-31",
-          "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.85
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Stunned target repeats the save each turn ending the spell, and its speed is halved; data lacks the repeat save.",
+            "triaged": {
+              "by": "triage-w14-31",
+              "at": "2026-12-01T10:51:41.743Z",
+              "confidence": 0.85
+            }
+          }
         }
       },
-      "why": "Stunned target repeats the save each turn ending the spell, and its speed is halved; data lacks the repeat save.",
+      "why": "DAS · Core has an entry under this identifier",
       "sources": {
         "aunEntrancingMlx": "entrancing-mirrors"
       },
@@ -16895,15 +17091,23 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-31",
-          "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.9
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Start-of-turn damage on poisoned targets plus end-of-turn repeat save ending the effect; needs triggers.",
+            "triaged": {
+              "by": "triage-w14-31",
+              "at": "2026-12-01T10:51:41.743Z",
+              "confidence": 0.9
+            }
+          }
         }
       },
-      "why": "Start-of-turn damage on poisoned targets plus end-of-turn repeat save ending the effect; needs triggers.",
+      "why": "DAS · Core has an entry under this identifier",
       "sources": {
         "aunFesteringBlzT": "festering-blast"
       },
@@ -16944,15 +17148,23 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-31",
-          "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.88
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Repeat save at end of each turn, spell ends on success or on a successful first save; data lacks the repeat and end.",
+            "triaged": {
+              "by": "triage-w14-31",
+              "at": "2026-12-01T10:51:41.743Z",
+              "confidence": 0.88
+            }
+          }
         }
       },
-      "why": "Repeat save at end of each turn, spell ends on success or on a successful first save; data lacks the repeat and end.",
+      "why": "DAS · Core has an entry under this identifier",
       "sources": {
         "aunFracturedAwZD": "fractured-awareness"
       },
@@ -17337,24 +17549,32 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-11",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.65,
-          "first": {
-            "by": "triage-w14-31",
-            "confidence": 0.6
-          },
-          "second": {
-            "by": "triage-w14s-11",
-            "confidence": 0.65
-          },
-          "via": "bulk-unsure"
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Rewrites a failed d20 result to a fixed value or an attack roll to the minimum; the utility activity carries nothing, so a roll-override rule is needed.",
+            "triaged": {
+              "by": "triage-w14s-11",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.65,
+              "first": {
+                "by": "triage-w14-31",
+                "confidence": 0.6
+              },
+              "second": {
+                "by": "triage-w14s-11",
+                "confidence": 0.65
+              },
+              "via": "bulk-unsure"
+            }
+          }
         }
       },
-      "why": "Rewrites a failed d20 result to a fixed value or an attack roll to the minimum; the utility activity carries nothing, so a roll-override rule is needed.",
+      "why": "DAS · Core has an entry under this identifier",
       "state": "triaged"
     },
     {
@@ -17514,15 +17734,23 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-31",
-          "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.85
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Hit point threshold gate, speed cap, disadvantage, spellcasting save failing wastes the spell, end-of-turn repeat save; data cannot gate or repeat.",
+            "triaged": {
+              "by": "triage-w14-31",
+              "at": "2026-12-01T10:51:41.743Z",
+              "confidence": 0.85
+            }
+          }
         }
       },
-      "why": "Hit point threshold gate, speed cap, disadvantage, spellcasting save failing wastes the spell, end-of-turn repeat save; data cannot gate or repeat.",
+      "why": "DAS · Core has an entry under this identifier",
       "state": "triaged"
     },
     {
@@ -17559,24 +17787,32 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-11",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.6,
-          "first": {
-            "by": "triage-w14-31",
-            "confidence": 0.6
-          },
-          "second": {
-            "by": "triage-w14s-11",
-            "confidence": 0.6
-          },
-          "via": "bulk-unsure"
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Forces a reroll with advantage of another creature's failed d20 and binds the new roll; the success rider (temp HP heal) is only an unlinked activity, so a rule is needed.",
+            "triaged": {
+              "by": "triage-w14s-11",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.6,
+              "first": {
+                "by": "triage-w14-31",
+                "confidence": 0.6
+              },
+              "second": {
+                "by": "triage-w14s-11",
+                "confidence": 0.6
+              },
+              "via": "bulk-unsure"
+            }
+          }
         }
       },
-      "why": "Forces a reroll with advantage of another creature's failed d20 and binds the new roll; the success rider (temp HP heal) is only an unlinked activity, so a rule is needed.",
+      "why": "DAS · Core has an entry under this identifier",
       "sources": {
         "aunReweaveFate6C": "reweave-fate"
       },
@@ -17855,15 +18091,23 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-31",
-          "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.88
+          "by": "rule",
+          "at": "2026-12-08T22:35:51.886Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Paralyzed target repeats the save each turn gaining exhaustion on failure, ends on success or when shaken free; data lacks the repeat.",
+            "triaged": {
+              "by": "triage-w14-31",
+              "at": "2026-12-01T10:51:41.743Z",
+              "confidence": 0.88
+            }
+          }
         }
       },
-      "why": "Paralyzed target repeats the save each turn gaining exhaustion on failure, ends on success or when shaken free; data lacks the repeat.",
+      "why": "DAS · Core has an entry under this identifier",
       "sources": {
         "aunVisionofElaMG": "vision-of-elapsing-eons"
       },

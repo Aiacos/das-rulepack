@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Arcana Unleashed, triage pre-pass run again now that its records have identifiers: 33 more records are counted as
+  automated by DAS · Core 0.301.0.
 - Arcana Unleashed, first two rules played: Mage's Manacle (the bind only reaches a Large or smaller creature that is
   Grappled or Incapacitated) and Tramontane Armor (a failed tendril save pulls the creature toward the wearer; a rule
   for the enchanted armor, R54). The book's inventory was run again: 65 records whose official item stores no
