@@ -553,6 +553,7 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Flyby (Aberrant Death’s Head) | Monster feature | p.243 | Held: the engine already does it |
 | Forbidden Knowledge (Azalin Rex) | Monster feature | p.62 | Held: the engine already does it |
 | Flyby (Death’s Head) | Monster feature | p.242 | Held: the engine already does it |
+| Runic Flare (Ebonbane) | Monster feature | p.null | Held: not reviewed yet |
 | Regeneration (Harkon Lukas) | Monster feature | p.124 | Held: reviewer could not express it |
 | Death Curse (Mist Wanderer) | Monster feature | p.256 | Held: the engine already does it |
 | Flyby (Nightgaunt) | Monster feature | p.259 | Held: the engine already does it |
@@ -760,7 +761,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-373 rules: 310 played, 63 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 61 of them partial (part of the entry left to the table). 277 of them engineered (Ruling R43): proven by a recorded play, not by a review. 216 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 89, its identifier would drop engine behaviour 4, not reviewed yet 3, review disagrees 73, reviewer unsure 5, reviewer could not express it 22, engineered (Ruling R43): no recorded play yet 1, the source gives no page: a person supplies it 3).
+373 rules: 310 played, 63 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 61 of them partial (part of the entry left to the table). 277 of them engineered (Ruling R43): proven by a recorded play, not by a review. 217 more held for a person, not shipped (changes the engine's reading: a person decides 16, the engine already does it 89, its identifier would drop engine behaviour 4, not reviewed yet 4, review disagrees 73, reviewer unsure 5, reviewer could not express it 22, engineered (Ruling R43): no recorded play yet 1, the source gives no page: a person supplies it 3).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

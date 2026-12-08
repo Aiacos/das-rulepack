@@ -1855,6 +1855,13 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:azalin-rex/legendary/eldritch-teleport",
+    "reason": "person",
+    "by": "drafter-rhw5-01",
+    "why": "the engine reads the teleport; the chained attack belongs to other features of the creature, which no key can name",
+    "confidence": 0.85
+  },
+  {
     "key": "rhw:monster:azalin-rex/trait/legendary-resistance",
     "reason": "low-confidence",
     "by": "drafter-w14-05",
@@ -1903,6 +1910,13 @@
     "why": "swapping one attack for another action: no drafter key composes a multiattack",
     "confidence": 0.85,
     "reoffered": true
+  },
+  {
+    "key": "rhw:monster:bodytaker-plant/reaction/transfer-harm",
+    "reason": "person",
+    "by": "drafter-rhw5-01",
+    "why": "splitting the hit's damage with another creature needs a halving step a drafter may not write",
+    "confidence": 0.85
   },
   {
     "key": "rhw:monster:brain-in-a-jar/trait/magic-resistance",
@@ -2367,6 +2381,13 @@
     "confidence": 0.9
   },
   {
+    "key": "rhw:monster:lesser-star-spawn-emissary/legendary/warp-body",
+    "reason": "person",
+    "by": "drafter-rhw5-01",
+    "why": "the engine already reads the rest; only a reuse limit until its next turn remains, which no key says",
+    "confidence": 0.85
+  },
+  {
     "key": "rhw:monster:lesser-star-spawn-emissary/trait/cosmic-transformation",
     "reason": "person",
     "by": "drafter-w14-07",
@@ -2650,6 +2671,13 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:relentless-slasher/legendary/vanishing-strike",
+    "reason": "person",
+    "by": "drafter-rhw5-01",
+    "why": "the engine reads the teleport; the prior attack is another feature's and the reuse limit has no key",
+    "confidence": 0.85
+  },
+  {
     "key": "rhw:monster:rudolph-van-richten/action/shield-of-erasmus",
     "reason": "person",
     "by": "drafter-w14-08",
@@ -2849,6 +2877,13 @@
     "confidence": 0.85
   },
   {
+    "key": "rhw:monster:vampire-nosferatu/reaction/bloodthirsty-slash",
+    "reason": "person",
+    "by": "drafter-rhw5-01",
+    "why": "the engine reads the safe move; the claw strike is another feature's activity, which no key can chain",
+    "confidence": 0.85
+  },
+  {
     "key": "rhw:monster:vampire-nosferatu/trait/regeneration",
     "reason": "code",
     "by": "drafter-w14-09",
@@ -2880,6 +2915,13 @@
     "reoffered": true
   },
   {
+    "key": "rhw:monster:viktra-mordenheim/reaction/redirect-attack",
+    "reason": "person",
+    "by": "drafter-rhw5-01",
+    "why": "main effect is moving the attack onto the ally: no drafter key; a swap alone leaves the attack on her",
+    "confidence": 0.75
+  },
+  {
     "key": "rhw:monster:viktra-mordenheim/trait/bolster-inventions",
     "reason": "person",
     "by": "drafter-w14-09",
@@ -2909,6 +2951,13 @@
     "by": "drafter-rhw3-03",
     "why": "the save on the target's allies follows a hit by another item's attack; no key chains that hit to this save, nor the once-per-turn lock",
     "confidence": 0.85
+  },
+  {
+    "key": "rhw:monster:vladeska-drakov/reaction/redirect-attack",
+    "reason": "person",
+    "by": "drafter-rhw5-01",
+    "why": "main effect is moving the attack onto the ally: no drafter key; a swap alone leaves the attack on her",
+    "confidence": 0.75
   },
   {
     "key": "rhw:monster:waxwork/action/meltable",
@@ -2994,6 +3043,13 @@
     }
   },
   {
+    "key": "rhw:monster:wilfred-godefroy/reaction/redirect-attack",
+    "reason": "person",
+    "by": "drafter-rhw5-01",
+    "why": "main effect is moving the attack onto the charmed creature: no drafter key; a swap alone leaves it on him",
+    "confidence": 0.75
+  },
+  {
     "key": "rhw:monster:wilfred-godefroy/trait/legendary-resistance",
     "reason": "person",
     "by": "drafter-rhw3-03",
@@ -3007,6 +3063,13 @@
     "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
     "confidence": 0.85,
     "reoffered": true
+  },
+  {
+    "key": "rhw:monster:yithian/bonus/mind-swap",
+    "reason": "person",
+    "by": "drafter-rhw5-01",
+    "why": "possession with a stun only once it ends and an untargetable user: no drafter key, and no data fix on a monster",
+    "confidence": 0.85
   },
   {
     "key": "rhw:monster:yithian/trait/magic-resistance",

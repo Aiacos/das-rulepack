@@ -12018,7 +12018,7 @@
       "edition": "2024",
       "owner": "Ebonbane",
       "section": "legendary",
-      "identifier": "runic-flare",
+      "identifier": "rhw-ebonbane-runic-flare",
       "page": null,
       "srd": false,
       "text": {
@@ -12078,11 +12078,95 @@
               "use-limit"
             ]
           }
+        },
+        "drafted": {
+          "by": "drafter-rhw5-01",
+          "at": "2026-12-08T04:59:08.879Z",
+          "core": "0.301.0",
+          "rule": "593aab416110de6618118168d46b551fbbf67532273d8d6482c6296e01569262",
+          "person": true,
+          "because": "effectDurations"
+        },
+        "reading": {
+          "at": "2026-12-08T04:59:27.497Z",
+          "core": "0.301.0",
+          "rule": "593aab416110de6618118168d46b551fbbf67532273d8d6482c6296e01569262",
+          "item": "5619b7369b11db037e773a9b61a81c70f9741909034a896c69d60d56dd234ed3",
+          "delta": [
+            "effectDurations",
+            "zoneAffects"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "runic-flare",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T04:59:27.497Z",
+          "core": "0.301.0",
+          "rule": "593aab416110de6618118168d46b551fbbf67532273d8d6482c6296e01569262",
+          "emits": "3e07ce6822f85a580d74a257d5e1eda26a1f992a2b90cfc92241b0d35412ef67",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "5619b7369b11db037e773a9b61a81c70f9741909034a896c69d60d56dd234ed3"
+          }
         }
       },
       "why": "Save, blind and end-of-turn resave are read; missing the auto success after 1 minute and the once-until-its-next-turn limit on the action.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "bcm4XbqtMZwDAhvb": "rhw-ebonbane-runic-flare"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Blindness from the flare lasts at most a minute; only foes picked by the user are caught.",
+        "entry": {
+          "effectDurations": {
+            "o7TSp4Z8qCfKSfGf": {
+              "seconds": 60
+            }
+          },
+          "zoneAffects": "enemy"
+        },
+        "origins": [
+          "official"
+        ],
+        "assert": [
+          {
+            "given": {},
+            "expect": {
+              "affects": "enemies"
+            }
+          },
+          {
+            "given": {
+              "roll": "failedSave"
+            },
+            "expect": {
+              "condition": {
+                "applied": "blinded"
+              }
+            }
+          }
+        ],
+        "leaves": [
+          {
+            "unexpressed": "use-limit",
+            "count": 1
+          }
+        ],
+        "origin": "Ebonbane"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:ebonbane/reaction/parry",
