@@ -311,6 +311,20 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-blue-dragonflight-drake-spellfreeze-breath",
+    "name": "Spellfreeze Breath",
+    "page": 222,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Blue Dragonflight Drake",
+    "adds": "A creature carrying the drake breath's Spellfrozen effect is warned off casting spells and off magic item actions while the effect lasts.",
+    "entry": {
+      "noSpells": true
+    }
+  },
+
+  {
     "identifier": "wow-commander-springvale-aura-of-desecration",
     "name": "Aura of Desecration",
     "page": 211,
@@ -644,6 +658,22 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-nightmare-corrupted-green-dragon-dream-banishment",
+    "name": "Dream Banishment",
+    "page": 231,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Nightmare-Corrupted Green Dragon",
+    "adds": "A creature that fails the save vanishes from the battlefield (token and combatant hidden) and comes back on its square when the effect ends at the dragon's next turn.",
+    "entry": {
+      "banishes": [
+        "8J39GOTQNSoSSCYC"
+      ]
+    }
+  },
+
+  {
     "identifier": "wow-nraqi-faceless-general-draining-whispers",
     "name": "Draining Whispers",
     "page": 245,
@@ -781,6 +811,38 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-ragnaros-master-of-flames",
+    "name": "Master of Flames",
+    "page": 249,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Ragnaros",
+    "adds": "Fire damage from Wrath of Ragnaros, Magma Blast, his aura, his hammer smash and his elemental fire lands in full on fire-resistant creatures.",
+    "entry": {
+      "ignoresResistance": {
+        "types": [
+          "fire"
+        ],
+        "if": {
+          "activity.identifier": [
+            "fire-aura",
+            "sulfuras-smash",
+            "elemental-fire",
+            "magma-blast",
+            "wrath-of-ragnaros",
+            "wow-ragnaros-fire-aura",
+            "wow-ragnaros-sulfuras-smash",
+            "wow-ragnaros-elemental-fire",
+            "wow-ragnaros-magma-blast",
+            "wow-ragnaros-wrath-of-ragnaros"
+          ]
+        }
+      }
+    }
+  },
+
+  {
     "identifier": "wow-scarlet-commander-mograine-consecrated-aura",
     "name": "Consecrated Aura",
     "page": 205,
@@ -797,6 +859,28 @@ export const RULES = book(BOOK, [
     },
     "partial": {
       "no-key": 1
+    }
+  },
+
+  {
+    "identifier": "wow-springvales-specter-screams-of-the-past",
+    "name": "Screams of the Past",
+    "page": 211,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Each creature that fails the specter's Constitution save has its Concentration ended by the engine, on top of the psychic damage the item already deals.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "breakConcentration"
+            }
+          ]
+        }
+      ]
     }
   },
 
@@ -828,6 +912,46 @@ export const RULES = book(BOOK, [
     "partial": {
       "no-key": 3,
       "use-limit": 1
+    }
+  },
+
+  {
+    "identifier": "wow-thrall-spirit-wolf-strike",
+    "name": "Spirit Wolf Strike",
+    "page": 255,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Thrall",
+    "adds": "A creature failing the save carries an engine mark of this feature; Thrall's attack rolls against a marked creature get Advantage, and the mark drops when his next turn ends.",
+    "entry": {
+      "effectEnds": {
+        "mark:wow-thrall-spirit-wolf-strike": "casterTurnEnd"
+      },
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "mark",
+              "mark": "wow-thrall-spirit-wolf-strike",
+              "label": "Marque.WolfStrike",
+              "seconds": 12
+            }
+          ]
+        },
+        {
+          "on": "preAttackRoll",
+          "if": {
+            "target.hasMark": "wow-thrall-spirit-wolf-strike"
+          },
+          "do": [
+            {
+              "type": "advantage"
+            }
+          ]
+        }
+      ]
     }
   },
 

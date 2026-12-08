@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- World of Warcraft, five more engineered monster rules, each played on the test world: Spellfreeze Breath (blue
+  dragonflight drake), Dream Banishment (nightmare-corrupted green dragon), Master of Flames (Ragnaros), Screams of the
+  Past (Springvale's specter) and Spirit Wolf Strike (Thrall).
 - World of Warcraft, six more engineered monster rules, each played on the test world: Agile Movement (Illidan
   Stormrage), Master of Frost (Jaina Proudmoore), Curse of Fatigue (Krik'thir the Gatewatcher), Defile (Lich King
   Arthas), Draining Whispers (n'raqi faceless general) and Magma Blast (Ragnaros).

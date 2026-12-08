@@ -5091,13 +5091,6 @@
     "confidence": 0.9
   },
   {
-    "key": "wow:monster:blue-dragonflight-drake/action/spellfreeze-breath",
-    "reason": "person",
-    "by": "drafter-wow5-06",
-    "why": "barring spellcasting and the Magic action on a failed save has no drafter key; the engine already reads the end",
-    "confidence": 0.85
-  },
-  {
     "key": "wow:monster:blue-dragonflight-whelp/action/spellfreeze-breath",
     "reason": "person",
     "by": "drafter-wow5-06",
@@ -5651,13 +5644,6 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:monster:nightmare-corrupted-green-dragon/legendary/dream-banishment",
-    "reason": "engine",
-    "by": "drafter-wow5-07",
-    "why": "removal to a demiplane until the dragon's next turn and the once-per-round lockout: no drafter key (the engine reads the end)",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:monster:nightmare-corrupted-green-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w14-31",
@@ -5791,13 +5777,6 @@
     "confidence": 0.8
   },
   {
-    "key": "wow:monster:ragnaros/trait/master-of-flames",
-    "reason": "person",
-    "by": "drafter-w14-32",
-    "why": "ignoring fire resistance applies to five other named features, whose ids are not in this item",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:monster:red-dragonflight-dragon/action/multiattack",
     "reason": "person",
     "by": "drafter-w14-32",
@@ -5868,24 +5847,10 @@
     "confidence": 0.8
   },
   {
-    "key": "wow:monster:springvales-specter/action/screams-of-the-past",
-    "reason": "person",
-    "by": "drafter-w14-33",
-    "why": "a failed save ends the target's concentration: no drafter step for it; the damage is the data's",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:monster:sylvanas-windrunner/trait/avoidance",
     "reason": "engine",
     "by": "drafter-w14-33",
     "why": "incoming save damage cut to none or half, off while incapacitated: no key reduces damage the bearer receives",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:monster:thrall/legendary/spirit-wolf-strike",
-    "reason": "person",
-    "by": "drafter-w14-33",
-    "why": "advantage on attacks against the target after a failed save, plus a once-per-round limit: no drafter key",
     "confidence": 0.8
   },
   {

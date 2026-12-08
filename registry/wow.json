@@ -15329,7 +15329,7 @@
       "edition": "2024",
       "owner": "Blue Dragonflight Drake",
       "section": "action",
-      "identifier": "spellfreeze-breath",
+      "identifier": "wow-blue-dragonflight-drake-spellfreeze-breath",
       "page": 222,
       "srd": false,
       "text": {
@@ -15381,11 +15381,70 @@
               "no-key"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-08T13:47:11.483Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-blue-dragonflight-drake-action-spellfreeze-breath",
+          "client": "gm",
+          "rule": "e6d105ca7b802eae7d0547ddf26478fc0be3d9b847fa023bcaf71c21a85db09a"
+        },
+        "reading": {
+          "at": "2026-12-08T13:42:44.509Z",
+          "core": "0.301.0",
+          "rule": "e6d105ca7b802eae7d0547ddf26478fc0be3d9b847fa023bcaf71c21a85db09a",
+          "item": "ec7403fc9b3a493fced45f63b45a113ad78d727f68a520f3d23c9864b5da0393",
+          "delta": [
+            "noSpells"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "spellfreeze-breath",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T13:42:44.509Z",
+          "core": "0.301.0",
+          "rule": "e6d105ca7b802eae7d0547ddf26478fc0be3d9b847fa023bcaf71c21a85db09a",
+          "emits": "304819a24cb76deef98a13972f3792a67013be0d85de87dfcb32338b4d8d24c5",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ec7403fc9b3a493fced45f63b45a113ad78d727f68a520f3d23c9864b5da0393"
+          }
         }
       },
       "why": "Failed save should stop spellcasting and the Magic action until the caster's next turn; the effect carries no changes.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "aQTara7UkiN4DWIb": "wow-blue-dragonflight-drake-spellfreeze-breath"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature carrying the drake breath's Spellfrozen effect is warned off casting spells and off magic item actions while the effect lasts.",
+        "entry": {
+          "noSpells": true
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r4-04",
+          "at": "2026-12-08T13:42:24.329Z",
+          "leavesNote": "A Magic action that is neither a spell nor a magic item's action (a monster feature tagged Magic) is not checked; the warning can be forced past."
+        },
+        "origin": "Blue Dragonflight Drake"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:blue-dragonflight-drake/trait/ice-walk",
@@ -26199,6 +26258,14 @@
           "at": "2026-12-01T10:51:59.908Z",
           "confidence": 0.8
         },
+        "played": {
+          "at": "2026-12-08T13:26:06.914Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-illidan-stormrage-trait-agile-movement",
+          "client": "gm",
+          "rule": "2b796cffd1064e365eefb2a02c2058de723427643d35391c1b4c4380060ebedc"
+        },
         "reading": {
           "at": "2026-12-08T13:22:25.857Z",
           "core": "0.301.0",
@@ -26230,14 +26297,6 @@
           "items": {
             "official": "5955b40cf12dbb4e9d6d6e9c5062d8f8bbeee181e9f0a6990e1396760932c6f5"
           }
-        },
-        "played": {
-          "at": "2026-12-08T13:26:06.914Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-illidan-stormrage-trait-agile-movement",
-          "client": "gm",
-          "rule": "2b796cffd1064e365eefb2a02c2058de723427643d35391c1b4c4380060ebedc"
         }
       },
       "why": "Disadvantage on opportunity attacks against the creature: a circumstance-bound disadvantage; no data carries it.",
@@ -28609,6 +28668,14 @@
             "confidence": 0.6
           }
         },
+        "played": {
+          "at": "2026-12-08T13:35:19.660Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-jaina-proudmoore-trait-master-of-frost",
+          "client": "gm",
+          "rule": "3f2181d1b8f13eb30cfe8df47f38fb5c68b8e9654699fb2199f4b270b363cb0c"
+        },
         "reading": {
           "at": "2026-12-08T13:22:25.860Z",
           "core": "0.301.0",
@@ -28640,14 +28707,6 @@
           "items": {
             "official": "f0da116a72e042b44be39a6bf9894125d7f0290810c499402e31d5d576013933"
           }
-        },
-        "played": {
-          "at": "2026-12-08T13:35:19.660Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-jaina-proudmoore-trait-master-of-frost",
-          "client": "gm",
-          "rule": "3f2181d1b8f13eb30cfe8df47f38fb5c68b8e9654699fb2199f4b270b363cb0c"
         }
       },
       "why": "Ignores cold resistance for named attacks: a rule on damage, nothing in data.",
@@ -29610,6 +29669,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T13:29:21.735Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-krikthir-the-gatewatcher-legendary-curse-of-fatigue",
+          "client": "gm",
+          "rule": "180b65c983fb2f2334dd39bdc61c64bc386cdd3566aa6196028952d763d2cbbe"
+        },
         "reading": {
           "at": "2026-12-08T13:22:25.868Z",
           "core": "0.301.0",
@@ -29641,14 +29708,6 @@
           "items": {
             "official": "fcf7ddfbb3cbaa31f705ba34f0ad0cc10c9748f42d869dc0fd4db3c2a7020745"
           }
-        },
-        "played": {
-          "at": "2026-12-08T13:29:21.735Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-krikthir-the-gatewatcher-legendary-curse-of-fatigue",
-          "client": "gm",
-          "rule": "180b65c983fb2f2334dd39bdc61c64bc386cdd3566aa6196028952d763d2cbbe"
         }
       },
       "why": "Cursed state lasts until the caster dies and limits action economy and reactions; the engine reads the limits but the end event is not in the data.",
@@ -30705,6 +30764,14 @@
           "at": "2026-12-01T10:52:01.072Z",
           "confidence": 0.8
         },
+        "played": {
+          "at": "2026-12-08T13:30:57.226Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-lich-king-arthas-reaction-defile",
+          "client": "gm",
+          "rule": "d8b215eb2950f2610fb180112e89f9db804e284ac98dc9c01380e522d41c83fa"
+        },
         "reading": {
           "at": "2026-12-08T13:22:25.872Z",
           "core": "0.301.0",
@@ -30737,14 +30804,6 @@
           "items": {
             "official": "f743fd21d6905844487a792b809a499b2f557bae90f71e294941c9f39630f872"
           }
-        },
-        "played": {
-          "at": "2026-12-08T13:30:57.226Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-lich-king-arthas-reaction-defile",
-          "client": "gm",
-          "rule": "d8b215eb2950f2610fb180112e89f9db804e284ac98dc9c01380e522d41c83fa"
         }
       },
       "why": "Cast of a counter spell, then a curse that ends on an event and triggers a burst; the end-triggered damage is not in data.",
@@ -34764,7 +34823,7 @@
       "edition": "2024",
       "owner": "Nightmare-Corrupted Green Dragon",
       "section": "legendary",
-      "identifier": "dream-banishment",
+      "identifier": "wow-nightmare-corrupted-green-dragon-dream-banishment",
       "page": 231,
       "srd": false,
       "text": {
@@ -34786,7 +34845,8 @@
           ],
           "data": {
             "sha256": "c16e94eca2607549b09b1b9036322d4bc3c2e749d0d3c73444e0d085163749ef"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "plutonium",
@@ -34813,11 +34873,72 @@
               "no-key"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-08T13:48:51.121Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-nightmare-corrupted-green-dragon-legendary-dream-banishment",
+          "client": "gm",
+          "rule": "d2e90d05a69b02955a8b267373ea639af626eb7e120f7ecbae5fb2d93f0faedd"
+        },
+        "reading": {
+          "at": "2026-12-08T13:42:44.585Z",
+          "core": "0.301.0",
+          "rule": "d2e90d05a69b02955a8b267373ea639af626eb7e120f7ecbae5fb2d93f0faedd",
+          "item": "c16e94eca2607549b09b1b9036322d4bc3c2e749d0d3c73444e0d085163749ef",
+          "delta": [
+            "banishes"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "dream-banishment",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T13:42:44.585Z",
+          "core": "0.301.0",
+          "rule": "d2e90d05a69b02955a8b267373ea639af626eb7e120f7ecbae5fb2d93f0faedd",
+          "emits": "2878f821fe270576212077a8e7ef70b26ae35f47e77949791e476308ae4db42f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c16e94eca2607549b09b1b9036322d4bc3c2e749d0d3c73444e0d085163749ef"
+          }
         }
       },
       "why": "Engine reads the end of the condition; removal to a demiplane and reappearance, and the repeat lockout, are not carried.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "wowDragonNightbH.xN5dSw3vx1VdDt85": "wow-nightmare-corrupted-green-dragon-dream-banishment"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature that fails the save vanishes from the battlefield (token and combatant hidden) and comes back on its square when the effect ends at the dragon's next turn.",
+        "entry": {
+          "banishes": [
+            "8J39GOTQNSoSSCYC"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r4-04",
+          "at": "2026-12-08T13:42:26.442Z",
+          "leavesNote": "If its square is taken it is put in the nearest free one by the engine; anything about the dream plane beyond being out of play stays with the GM."
+        },
+        "origin": "Nightmare-Corrupted Green Dragon"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:nightmare-corrupted-green-dragon/legendary/pounce",
@@ -35633,6 +35754,14 @@
           "at": "2026-12-01T10:52:02.231Z",
           "confidence": 0.75
         },
+        "played": {
+          "at": "2026-12-08T13:32:18.908Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-nraqi-faceless-general-legendary-draining-whispers",
+          "client": "gm",
+          "rule": "06630adbd0b57b039b2eff7470b0d1ed7fbc71add7081368733f1abb085a277d"
+        },
         "reading": {
           "at": "2026-12-08T13:22:25.889Z",
           "core": "0.301.0",
@@ -35664,14 +35793,6 @@
           "items": {
             "official": "c9eec2b7888d73ed77f319050a840e9e39d21fee81793657f0a22d2139271018"
           }
-        },
-        "played": {
-          "at": "2026-12-08T13:32:18.908Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-nraqi-faceless-general-legendary-draining-whispers",
-          "client": "gm",
-          "rule": "06630adbd0b57b039b2eff7470b0d1ed7fbc71add7081368733f1abb085a277d"
         }
       },
       "why": "Targets only creatures that are stunned and adds an exhaustion level; data affects any creature, no repeat lockout.",
@@ -38647,6 +38768,14 @@
           },
           "via": "bulk-unsure"
         },
+        "played": {
+          "at": "2026-12-08T13:33:35.872Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-ragnaros-action-magma-blast",
+          "client": "gm",
+          "rule": "ce5f9895369b2656952bd9e3bacb776cd8b05e47d9d60414629389dda4d9c094"
+        },
         "reading": {
           "at": "2026-12-08T13:22:25.898Z",
           "core": "0.301.0",
@@ -38678,14 +38807,6 @@
           "items": {
             "official": "8431be3768a96b624d29de1ce9bc9b717377189df235e87bca25779f904f9804"
           }
-        },
-        "played": {
-          "at": "2026-12-08T13:33:35.872Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-ragnaros-action-magma-blast",
-          "client": "gm",
-          "rule": "ce5f9895369b2656952bd9e3bacb776cd8b05e47d9d60414629389dda4d9c094"
         }
       },
       "why": "Half-on-save sphere with burning, but burning must apply on a success too; the effect is tied to failure by default.",
@@ -39197,7 +39318,7 @@
       "edition": "2024",
       "owner": "Ragnaros",
       "section": "trait",
-      "identifier": "master-of-flames",
+      "identifier": "wow-ragnaros-master-of-flames",
       "page": 249,
       "srd": false,
       "text": {
@@ -39228,10 +39349,86 @@
           "by": "triage-w14-51",
           "at": "2026-12-01T10:52:03.402Z",
           "confidence": 0.85
+        },
+        "played": {
+          "at": "2026-12-08T13:50:13.722Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-ragnaros-trait-master-of-flames",
+          "client": "gm",
+          "rule": "54ddba90b5c6ec490686ed561da4d46ceae472a9cff3cdc56d480f6948f554c8"
+        },
+        "reading": {
+          "at": "2026-12-08T13:42:44.601Z",
+          "core": "0.301.0",
+          "rule": "54ddba90b5c6ec490686ed561da4d46ceae472a9cff3cdc56d480f6948f554c8",
+          "item": "4e0b34b69779b6a122f3726a44d0a81474ae8fd1e79d691ff63dacc49acf1b4d",
+          "delta": [
+            "ignoresResistance"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "master-of-flames",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T13:42:44.601Z",
+          "core": "0.301.0",
+          "rule": "54ddba90b5c6ec490686ed561da4d46ceae472a9cff3cdc56d480f6948f554c8",
+          "emits": "0c479574ff190a86ad2e7acfc8960f2334083b3e6641c4f99cc7809e79763d4a",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "4e0b34b69779b6a122f3726a44d0a81474ae8fd1e79d691ff63dacc49acf1b4d"
+          }
         }
       },
       "why": "Ignores fire resistance for a named list of own damage sources; no data carries it.",
-      "state": "triaged"
+      "sources": {
+        "R20IM40W2viZ3oRo": "wow-ragnaros-master-of-flames"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Fire damage from Wrath of Ragnaros, Magma Blast, his aura, his hammer smash and his elemental fire lands in full on fire-resistant creatures.",
+        "entry": {
+          "ignoresResistance": {
+            "types": [
+              "fire"
+            ],
+            "if": {
+              "activity.identifier": [
+                "fire-aura",
+                "sulfuras-smash",
+                "elemental-fire",
+                "magma-blast",
+                "wrath-of-ragnaros",
+                "wow-ragnaros-fire-aura",
+                "wow-ragnaros-sulfuras-smash",
+                "wow-ragnaros-elemental-fire",
+                "wow-ragnaros-magma-blast",
+                "wow-ragnaros-wrath-of-ragnaros"
+              ]
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r4-01",
+          "at": "2026-12-08T13:42:28.663Z"
+        },
+        "origin": "Ragnaros"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:ragnaros/trait/siege-monster",
@@ -42316,7 +42513,7 @@
       "edition": "2024",
       "owner": "Springvale’s Specter",
       "section": "action",
-      "identifier": "screams-of-the-past",
+      "identifier": "wow-springvales-specter-screams-of-the-past",
       "page": 211,
       "srd": false,
       "text": {
@@ -42349,10 +42546,76 @@
           "by": "triage-w14-52",
           "at": "2026-12-01T10:52:03.979Z",
           "confidence": 0.75
+        },
+        "played": {
+          "at": "2026-12-08T13:53:15.719Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-springvales-specter-action-screams-of-the-past",
+          "client": "gm",
+          "rule": "a181faa3ba1aab4a25396de47b2baf5473666c2e06b86b3ad6ca1810493cb49c"
+        },
+        "reading": {
+          "at": "2026-12-08T13:42:44.607Z",
+          "core": "0.301.0",
+          "rule": "a181faa3ba1aab4a25396de47b2baf5473666c2e06b86b3ad6ca1810493cb49c",
+          "item": "6c16a0e2e58303bc919b4b337d4faaf90f65ad5182928fd928369c3767201f46",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "screams-of-the-past",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T13:42:44.607Z",
+          "core": "0.301.0",
+          "rule": "a181faa3ba1aab4a25396de47b2baf5473666c2e06b86b3ad6ca1810493cb49c",
+          "emits": "9ff272dbca02f97dca0f0e4f7b74ef5cd1629fd93b0ba375128dd6e86564535b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "6c16a0e2e58303bc919b4b337d4faaf90f65ad5182928fd928369c3767201f46"
+          }
         }
       },
       "why": "Save damage is in the data but breaking concentration on a failure is not carried.",
-      "state": "triaged"
+      "sources": {
+        "TPZst8EbHgsBJl9i": "wow-springvales-specter-screams-of-the-past"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Each creature that fails the specter's Constitution save has its Concentration ended by the engine, on top of the psychic damage the item already deals.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "failedSave",
+              "do": [
+                {
+                  "type": "breakConcentration"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r4-03",
+          "at": "2026-12-08T13:42:32.859Z"
+        }
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:springvales-specter/action/unholy-empowerment",
@@ -43934,7 +44197,7 @@
       "edition": "2024",
       "owner": "Thrall",
       "section": "legendary",
-      "identifier": "spirit-wolf-strike",
+      "identifier": "wow-thrall-spirit-wolf-strike",
       "page": 255,
       "srd": false,
       "text": {
@@ -43970,10 +44233,96 @@
           "keys": [
             "triggers"
           ]
+        },
+        "reading": {
+          "at": "2026-12-08T13:58:15.930Z",
+          "core": "0.301.0",
+          "rule": "ad5469d20bdeccd307d67858f862d586e6b23b6134f191dd64d525efb745957c",
+          "item": "bf7d22518aeea6d9cd97d1bc80e89c3dd9be0ca0bcfaf65b2258af64eaebfe60",
+          "delta": [
+            "effectEnds",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "spirit-wolf-strike",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T13:58:15.930Z",
+          "core": "0.301.0",
+          "rule": "ad5469d20bdeccd307d67858f862d586e6b23b6134f191dd64d525efb745957c",
+          "emits": "9abfc7eb01e84d1a253ac22325400588825c6020219f257d85b98fa5ae64f0e1",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "bf7d22518aeea6d9cd97d1bc80e89c3dd9be0ca0bcfaf65b2258af64eaebfe60"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T14:02:30.849Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-thrall-legendary-spirit-wolf-strike",
+          "client": "gm",
+          "rule": "ad5469d20bdeccd307d67858f862d586e6b23b6134f191dd64d525efb745957c"
         }
       },
       "why": "Advantage on attacks against the target until next turn is missing (effect empty); also once-per-turn-cycle limit.",
-      "state": "triaged"
+      "sources": {
+        "b4LzFKTzxRj3XmdG": "wow-thrall-spirit-wolf-strike"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature failing the save carries an engine mark of this feature; Thrall's attack rolls against a marked creature get Advantage, and the mark drops when his next turn ends.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "failedSave",
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "wow-thrall-spirit-wolf-strike",
+                  "label": "Marque.WolfStrike",
+                  "seconds": 12
+                }
+              ]
+            },
+            {
+              "on": "preAttackRoll",
+              "if": {
+                "target.hasMark": "wow-thrall-spirit-wolf-strike"
+              },
+              "do": [
+                {
+                  "type": "advantage"
+                }
+              ]
+            }
+          ],
+          "effectEnds": {
+            "mark:wow-thrall-spirit-wolf-strike": "casterTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r4-03",
+          "at": "2026-12-08T13:58:06.081Z",
+          "leavesNote": "The mark is read by name, not by who placed it: a second Thrall would share it. The mark has no localized label in the engine. Out of combat it lasts twelve seconds of world time."
+        },
+        "origin": "Thrall"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:thrall/legendary/strike",
