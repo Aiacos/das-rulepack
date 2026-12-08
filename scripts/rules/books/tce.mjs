@@ -886,6 +886,57 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "visage-of-the-astral-self",
+    "name": "Visage of the Astral Self",
+    "page": 50,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Astral Self 6",
+    "adds": "While the visage effect lasts: a 120 ft sight that works in dark and magical darkness in place of Truesight, advantage on Insight and Intimidation, and the effect ends on Incapacitated.",
+    "entry": {
+      "dataFixes": [
+        {
+          "effect": "R6JJ8IScwXNbppLJ",
+          "path": "system.changes",
+          "from": [
+            {
+              "key": "system.attributes.senses.truesight",
+              "value": 120
+            }
+          ],
+          "value": [
+            {
+              "key": "system.skills.ins.roll.mode",
+              "type": "add",
+              "value": 1
+            },
+            {
+              "key": "system.skills.itm.roll.mode",
+              "type": "add",
+              "value": 1
+            }
+          ]
+        }
+      ],
+      "sense": {
+        "kind": "sight",
+        "range": 120,
+        "units": "ft",
+        "via": "effect",
+        "fromEffect": "R6JJ8IScwXNbppLJ",
+        "through": [
+          "darkness"
+        ],
+        "needs": "sight"
+      },
+      "endsWhen": {
+        "incapacitated": "bearer"
+      }
+    }
+  },
+
+  {
     "identifier": "tce-hand-of-harm",
     "name": "Hand of Harm",
     "page": 49,
@@ -951,6 +1002,190 @@ export const RULES = book(BOOK, [
           ]
         }
       ]
+    }
+  },
+
+  {
+    "identifier": "living-legend",
+    "name": "Living Legend",
+    "page": 53,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Glory 20",
+    "adds": "The one-minute effect the official item places, empty in its data, now gives Advantage on the bearer's Charisma ability checks.",
+    "entry": {
+      "effectChanges": {
+        "U3fCZBYRT5ED425i": [
+          {
+            "key": "system.abilities.cha.check.roll.mode",
+            "type": "add",
+            "value": "1"
+          }
+        ]
+      }
+    }
+  },
+
+  {
+    "identifier": "mortal-bulwark",
+    "name": "Mortal Bulwark",
+    "page": 54,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Watchers 20",
+    "adds": "Under the bulwark's effect: Advantage against five extraplanar creature types; a damaging attack offers the item's Charisma save, a failure banishes, a success gives a day of immunity.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "if": {
+            "source.hasEffect": "mortal-bulwark",
+            "target.creatureType": [
+              "aberration",
+              "celestial",
+              "elemental",
+              "fey",
+              "fiend"
+            ]
+          },
+          "do": [
+            {
+              "type": "advantage"
+            }
+          ]
+        },
+        {
+          "on": "dealsDamage",
+          "free": true,
+          "if": {
+            "activity.isAttack": true,
+            "self.hasEffect": "mortal-bulwark"
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "H9F22YdjxhpHDFB7",
+              "target": "source",
+              "free": true
+            }
+          ]
+        },
+        {
+          "on": "failedSave",
+          "if": {
+            "activity.id": "H9F22YdjxhpHDFB7"
+          },
+          "do": [
+            {
+              "type": "banish"
+            }
+          ]
+        },
+        {
+          "on": "savedSave",
+          "if": {
+            "activity.id": "H9F22YdjxhpHDFB7"
+          },
+          "do": [
+            {
+              "type": "mark",
+              "mark": "immune:mortal-bulwark",
+              "label": "Marque.Immunite",
+              "seconds": 86400
+            }
+          ]
+        }
+      ],
+      "targets": {
+        "unaffectedIf": {
+          "activity.id": "H9F22YdjxhpHDFB7",
+          "target.hasMark": "immune:mortal-bulwark"
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "aura-of-the-sentinel",
+    "name": "Aura of the Sentinel",
+    "page": 54,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Watchers 7",
+    "adds": "The paladin and allies within 10 feet (30 from paladin level 18) carry the item's initiative effect, fixed at the paladin's proficiency bonus; off while the paladin is Incapacitated.",
+    "entry": {
+      "aura": {
+        "includeSelf": true,
+        "affects": "ally",
+        "radius": 10,
+        "units": "ft",
+        "radiusFormula": "10 + 20 * min(1, floor(@classes.paladin.levels / 18))",
+        "effect": "dxvZIzmOG5wZLOZH"
+      }
+    }
+  },
+
+  {
+    "identifier": "favored-foe",
+    "name": "Favored Foe",
+    "page": 56,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Ranger 1",
+    "adds": "On the ranger's turn, the first attack damage roll against its marked foe gains one die of the attack's type (d4; d6 at ranger 6, d8 at 14); the mark's own roll uses up that turn.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "oncePerTurn": true,
+          "if": {
+            "activity.isAttack": true,
+            "source.onOwnTurn": true,
+            "target.hasEffectFrom": "favored-foe"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "1d(4 + 2 * min(1, floor(@classes.ranger.levels / 6)) + 2 * min(1, floor(@classes.ranger.levels / 14)))",
+              "damageType": "weapon"
+            }
+          ]
+        },
+        {
+          "on": "preDamageRoll",
+          "oncePerTurn": true,
+          "if": {
+            "activity.id": "Sltzj5dNESmsWXZs"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "0d4",
+              "damageType": "force"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "writhing-tide",
+    "name": "Writhing Tide",
+    "page": 59,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Swarmkeeper 7",
+    "adds": "The flying and hovering effect placed by the bonus action ends as soon as its bearer becomes Incapacitated.",
+    "entry": {
+      "endsWhen": {
+        "incapacitated": "bearer"
+      }
     }
   },
 

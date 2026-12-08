@@ -12765,6 +12765,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:01:51.821Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-fighter-psi-warrior-3-protective-field",
+          "client": "gm",
+          "rule": "a3def8de310891855013d53b590e5e7b57b485f14272b7e78cdb92f699d34418"
+        },
         "gates": {
           "at": "2026-12-08T18:39:25.098Z",
           "core": "0.301.0",
@@ -12781,14 +12789,6 @@
           "items": {
             "official": "a7c54552ec4f12c728d4c10e2150d540b1726f13a6a7e49cc0091e75c5633916"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:01:51.821Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-fighter-psi-warrior-3-protective-field",
-          "client": "gm",
-          "rule": "a3def8de310891855013d53b590e5e7b57b485f14272b7e78cdb92f699d34418"
         }
       },
       "why": "Data lacks the reaction damage reduction (die plus Int); the activity is a heal with no formula.",
@@ -13749,6 +13749,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T18:48:37.409Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-fighter-rune-knight-3-giants-might",
+          "client": "gm",
+          "rule": "7a7905ce436442fec748fe835c59a69676371412152080e3aee0e2a5d64c5cf6"
+        },
         "gates": {
           "at": "2026-12-08T18:39:25.100Z",
           "core": "0.301.0",
@@ -13765,14 +13773,6 @@
           "items": {
             "official": "654af804e585f897fb9ca79be5b4c1bcd3b43778a0a113b3e17501d9a154edd3"
           }
-        },
-        "played": {
-          "at": "2026-12-08T18:48:37.409Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-fighter-rune-knight-3-giants-might",
-          "client": "gm",
-          "rule": "7a7905ce436442fec748fe835c59a69676371412152080e3aee0e2a5d64c5cf6"
         }
       },
       "why": "Data lacks size change, advantage on Str checks and saves, and the once-per-turn extra damage; effect carries no changes.",
@@ -14053,6 +14053,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T19:03:30.810Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-fighter-rune-knight-7-runic-shield",
+          "client": "gm",
+          "rule": "3f5f0b08aded6959a5a73a764eca1313e7399d1e988d69ba14a098cac561f368"
+        },
         "gates": {
           "at": "2026-12-08T18:39:25.100Z",
           "core": "0.301.0",
@@ -14069,14 +14077,6 @@
           "items": {
             "official": "0b00269c855a6c55418131b45683c2693e7ee86c8cda4f9a68c33743a5a545e0"
           }
-        },
-        "played": {
-          "at": "2026-12-08T19:03:30.810Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-fighter-rune-knight-7-runic-shield",
-          "client": "gm",
-          "rule": "3f5f0b08aded6959a5a73a764eca1313e7399d1e988d69ba14a098cac561f368"
         }
       },
       "why": "Reaction forcing an attacker to reroll an attack on an ally; data has only a bare reaction activity.",
@@ -14723,11 +14723,89 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:05:42.174Z",
+          "core": "0.301.0",
+          "rule": "cbd8d8e3e58b694c9dfe27a4216e075ef510c490d8df0d115da71a8749da597c",
+          "emits": "b209a85a1178aaa3bd6925bbb906b5af25f35152e09c5af0c84fae0b74f70fab",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c085fbd72af5d461889a09196472c9b4a7816379f33856715e10d901af79f367"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T19:13:51.765Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-monk-astral-self-6-visage-of-the-astral-self",
+          "client": "gm",
+          "rule": "cbd8d8e3e58b694c9dfe27a4216e075ef510c490d8df0d115da71a8749da597c"
         }
       },
       "why": "Data sets truesight although the text gives darkvision; advantage on two skills is circumstantial; rule needed.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "While the visage effect lasts: a 120 ft sight that works in dark and magical darkness in place of Truesight, advantage on Insight and Intimidation, and the effect ends on Incapacitated.",
+        "entry": {
+          "dataFixes": [
+            {
+              "effect": "R6JJ8IScwXNbppLJ",
+              "path": "system.changes",
+              "from": [
+                {
+                  "key": "system.attributes.senses.truesight",
+                  "value": 120
+                }
+              ],
+              "value": [
+                {
+                  "key": "system.skills.ins.roll.mode",
+                  "type": "add",
+                  "value": 1
+                },
+                {
+                  "key": "system.skills.itm.roll.mode",
+                  "type": "add",
+                  "value": 1
+                }
+              ]
+            }
+          ],
+          "sense": {
+            "kind": "sight",
+            "range": 120,
+            "units": "ft",
+            "via": "effect",
+            "fromEffect": "R6JJ8IScwXNbppLJ",
+            "through": [
+              "darkness"
+            ],
+            "needs": "sight"
+          },
+          "endsWhen": {
+            "incapacitated": "bearer"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r8-02",
+          "at": "2026-12-08T19:05:30.985Z",
+          "leavesNote": "Directing or amplifying the voice, summoning with the Arms bonus action, and the token's on-screen vision in darkness stay with the table."
+        },
+        "origin": "Astral Self 6"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:monk/mercy/11/flurry-of-healing-and-harm",
@@ -15468,6 +15546,31 @@
               "use-limit"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:05:42.175Z",
+          "core": "0.301.0",
+          "rule": "032f72ff90c33f97951aa0e8e5f716efecfec9c3fc7bd34c0ae4e61cf7b70af7",
+          "emits": "73844b4084fba4a57a21c5e7b10e1b45c5620850395dd18f0acb667616b222f0",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "542d44621216a198ed39e3bdc091a0827df043901d466fb68cf4ff2700ffce40"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T19:15:01.390Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-paladin-glory-20-living-legend",
+          "client": "gm",
+          "rule": "032f72ff90c33f97951aa0e8e5f716efecfec9c3fc7bd34c0ae4e61cf7b70af7"
         }
       },
       "why": "Bonus action buff: advantage on Cha checks, once-per-turn miss to hit, reaction save reroll; data effect is empty.",
@@ -15475,7 +15578,31 @@
       "sources": {
         "tcoegloLivingLeg": "living-legend"
       },
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The one-minute effect the official item places, empty in its data, now gives Advantage on the bearer's Charisma ability checks.",
+        "entry": {
+          "effectChanges": {
+            "U3fCZBYRT5ED425i": [
+              {
+                "key": "system.abilities.cha.check.roll.mode",
+                "type": "add",
+                "value": "1"
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r8-03",
+          "at": "2026-12-08T19:05:27.618Z",
+          "leavesNote": "Turning one missed weapon attack per turn into a hit, and the Reaction reroll of a failed save, stay with the table."
+        },
+        "origin": "Glory 20"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:paladin/glory/3/channel-divinity",
@@ -16033,6 +16160,31 @@
               "immunity-after-save"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:05:42.176Z",
+          "core": "0.301.0",
+          "rule": "42b56bdffb9bb83d879f0e6a70e89a5d15aaeb27a0faf72c8550c25a909d5af5",
+          "emits": "cd5706f97856bd3d11f05e4fd2ee748d8261ee3b0e41449262b9ccdc17a3e1ca",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "66bd85ac1d0edd537cf4347a4677fa3f24501fdd096498e5e29905ff4a056fc7"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T19:16:57.646Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-paladin-watchers-20-mortal-bulwark",
+          "client": "gm",
+          "rule": "42b56bdffb9bb83d879f0e6a70e89a5d15aaeb27a0faf72c8550c25a909d5af5"
         }
       },
       "why": "Truesight data present; lacks advantage against listed creature types, banishing save on hit and the 24 hour immunity.",
@@ -16040,7 +16192,89 @@
       "sources": {
         "tcoewatMortalBul": "mortal-bulwark"
       },
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Under the bulwark's effect: Advantage against five extraplanar creature types; a damaging attack offers the item's Charisma save, a failure banishes, a success gives a day of immunity.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "if": {
+                "source.hasEffect": "mortal-bulwark",
+                "target.creatureType": [
+                  "aberration",
+                  "celestial",
+                  "elemental",
+                  "fey",
+                  "fiend"
+                ]
+              },
+              "do": [
+                {
+                  "type": "advantage"
+                }
+              ]
+            },
+            {
+              "on": "dealsDamage",
+              "free": true,
+              "if": {
+                "activity.isAttack": true,
+                "self.hasEffect": "mortal-bulwark"
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "H9F22YdjxhpHDFB7",
+                  "target": "source",
+                  "free": true
+                }
+              ]
+            },
+            {
+              "on": "failedSave",
+              "if": {
+                "activity.id": "H9F22YdjxhpHDFB7"
+              },
+              "do": [
+                {
+                  "type": "banish"
+                }
+              ]
+            },
+            {
+              "on": "savedSave",
+              "if": {
+                "activity.id": "H9F22YdjxhpHDFB7"
+              },
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "immune:mortal-bulwark",
+                  "label": "Marque.Immunite",
+                  "seconds": 86400
+                }
+              ]
+            }
+          ],
+          "targets": {
+            "unaffectedIf": {
+              "activity.id": "H9F22YdjxhpHDFB7",
+              "target.hasMark": "immune:mortal-bulwark"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r8-04",
+          "at": "2026-12-08T19:05:29.312Z",
+          "leavesNote": "Truesight is already the item's own effect. Paying a 5th-level slot for another use, and judging whether the creature is away from its home plane before taking the offer, stay with the table."
+        },
+        "origin": "Watchers 20"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:paladin/watchers/3/abjure-the-extraplanar",
@@ -16401,11 +16635,59 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:05:42.177Z",
+          "core": "0.301.0",
+          "rule": "6a2bd46c47aa1ecffc9cacbe301958f4d9ebeb389646fe5c99a26ece35789200",
+          "emits": "d0a605355c84a1b24dfbe13a3057f535d5b0855851caaa11c76d95e1940ec22b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "9fc27d0d02d4153a9d3fc0dcd0ecbf0673a34f168213a11568861b902e40f423"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T19:18:10.915Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-paladin-watchers-7-aura-of-the-sentinel",
+          "client": "gm",
+          "rule": "6a2bd46c47aa1ecffc9cacbe301958f4d9ebeb389646fe5c99a26ece35789200"
         }
       },
       "why": "Initiative bonus applies to the bearer only in data; allies within range choice and range growth need a rule.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The paladin and allies within 10 feet (30 from paladin level 18) carry the item's initiative effect, fixed at the paladin's proficiency bonus; off while the paladin is Incapacitated.",
+        "entry": {
+          "aura": {
+            "includeSelf": true,
+            "affects": "ally",
+            "radius": 10,
+            "units": "ft",
+            "radiusFormula": "10 + 20 * min(1, floor(@classes.paladin.levels / 18))",
+            "effect": "dxvZIzmOG5wZLOZH"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r8-04",
+          "at": "2026-12-08T19:05:19.166Z",
+          "leavesNote": "Picking which creatures in range benefit stays with the table: every allied creature in range gets the bonus."
+        },
+        "origin": "Watchers 7"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:ranger/1/deft-explorer",
@@ -16518,11 +16800,83 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:05:42.178Z",
+          "core": "0.301.0",
+          "rule": "6376da33efab34eb83cb45269f224a4595914bebd2a22e250f635830c5460a06",
+          "emits": "c80a131905e78245d9ea6d29a04782f45894d5d7dea94b19cc23e24da8333107",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "6440688c445ec0515b1b103c8a1168098dcffcb57e4b21ec5ab518f03a4f2a47"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T19:19:58.513Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-ranger-1-favored-foe",
+          "client": "gm",
+          "rule": "6376da33efab34eb83cb45269f224a4595914bebd2a22e250f635830c5460a06"
         }
       },
       "why": "Mark on hit with concentration-like duration, once per turn extra damage scaling by level; data lacks the rider.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "On the ranger's turn, the first attack damage roll against its marked foe gains one die of the attack's type (d4; d6 at ranger 6, d8 at 14); the mark's own roll uses up that turn.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preDamageRoll",
+              "oncePerTurn": true,
+              "if": {
+                "activity.isAttack": true,
+                "source.onOwnTurn": true,
+                "target.hasEffectFrom": "favored-foe"
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "1d(4 + 2 * min(1, floor(@classes.ranger.levels / 6)) + 2 * min(1, floor(@classes.ranger.levels / 14)))",
+                  "damageType": "weapon"
+                }
+              ]
+            },
+            {
+              "on": "preDamageRoll",
+              "oncePerTurn": true,
+              "if": {
+                "activity.id": "Sltzj5dNESmsWXZs"
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "0d4",
+                  "damageType": "force"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r8-04",
+          "at": "2026-12-08T19:05:24.292Z",
+          "leavesNote": "Marking stays a manual use of the item's activity after a hit; its own die and damage type are rolled and chosen there."
+        },
+        "origin": "Ranger 1"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:ranger/10/deft-explorer-improvement",
@@ -17697,11 +18051,53 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T19:05:42.180Z",
+          "core": "0.301.0",
+          "rule": "9a5c5fc0a41598060c1fc3ab87fc8dee5ba381da8c5e5d8814d5e02ebb5b93b5",
+          "emits": "a34a053970d004242f7b209b9a6e3f28cd15775f639042f30fdc23a7c48000e8",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "7b62270674e6d34aa08035b17ac1a199a36c138deeae58d86cb62e1fb6691d94"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T19:23:03.291Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-ranger-swarmkeeper-7-writhing-tide",
+          "client": "gm",
+          "rule": "9a5c5fc0a41598060c1fc3ab87fc8dee5ba381da8c5e5d8814d5e02ebb5b93b5"
         }
       },
       "why": "Flying speed effect is in data with uses, but the text ends it on incapacitation or after a minute; event-ending condition needs a rule.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The flying and hovering effect placed by the bonus action ends as soon as its bearer becomes Incapacitated.",
+        "entry": {
+          "endsWhen": {
+            "incapacitated": "bearer"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r8-06",
+          "at": "2026-12-08T19:05:32.640Z"
+        },
+        "origin": "Swarmkeeper 7"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:rogue/3/steady-aim",

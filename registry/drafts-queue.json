@@ -3592,13 +3592,6 @@
     }
   },
   {
-    "key": "tce:feature:monk/astral-self/6/visage-of-the-astral-self",
-    "reason": "person",
-    "by": "drafter-w13-10",
-    "why": "sight through magical darkness, two skill advantages and directed speech have no key; the sense in the data cannot be guarded without its value",
-    "confidence": 0.8
-  },
-  {
     "key": "tce:feature:monk/mercy/11/flurry-of-healing-and-harm",
     "reason": "code",
     "by": "drafter-w13-10",
@@ -3613,67 +3606,10 @@
     "confidence": 0.85
   },
   {
-    "key": "tce:feature:paladin/glory/20/living-legend",
-    "reason": "person",
-    "by": "drafter-w13-10",
-    "why": "advantage on Charisma checks, turning a missed weapon attack into a hit and a reaction reroll of a failed save have no drafter key",
-    "confidence": 0.85
-  },
-  {
     "key": "tce:feature:paladin/watchers/15/vigilant-rebuke",
     "reason": "person",
     "by": "drafter-w13-10",
     "why": "a reaction to a successful mental save by the user or a nearby creature, striking the one who forced it: no declaration shape",
-    "confidence": 0.85
-  },
-  {
-    "key": "tce:feature:paladin/watchers/20/mortal-bulwark",
-    "reason": "person",
-    "by": "drafter-w13-10",
-    "why": "attack advantage by creature type has no drafter step, and the save forced on a hit only banishes, which no key does",
-    "confidence": 0.8
-  },
-  {
-    "key": "tce:feature:paladin/watchers/7/aura-of-the-sentinel",
-    "reason": "low-confidence",
-    "by": "drafter-w13-10",
-    "why": "the initiative effect spreads to allies near the paladin; the incapacitated limit and the wider range at 18th are left",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Allies within 10 feet of the paladin carry its initiative bonus effect.",
-      "entry": {
-        "aura": {
-          "radius": 10,
-          "units": "ft",
-          "affects": "ally",
-          "effect": "dxvZIzmOG5wZLOZH"
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {},
-          "expect": {
-            "affects": "allies"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "no-key",
-          "count": 2
-        }
-      ]
-    }
-  },
-  {
-    "key": "tce:feature:ranger/1/favored-foe",
-    "reason": "code",
-    "by": "drafter-w13-10",
-    "why": "extra damage on the first hit each turn against the marked creature needs the mark kept across turns",
     "confidence": 0.85
   },
   {
@@ -3702,13 +3638,6 @@
     "reason": "person",
     "by": "drafter-w13-11",
     "why": "a once-a-turn pick among three riders after any attack hits, one with a chosen direction: no drafter key",
-    "confidence": 0.85
-  },
-  {
-    "key": "tce:feature:ranger/swarmkeeper/7/writhing-tide",
-    "reason": "engine",
-    "by": "drafter-w13-11",
-    "why": "the flight is in the data; ending it when the user is incapacitated has no endsWhen word",
     "confidence": 0.85
   },
   {

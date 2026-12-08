@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Tasha's Cauldron of Everything, six more engineered rules, each played on the test world: Visage of the Astral
+  Self, Living Legend, Mortal Bulwark, Aura of the Sentinel, Favored Foe, Writhing Tide.
 - Tasha's Cauldron of Everything, seven more engineered rules, each played on the test world: Fungal Body,
   Symbiotic Entity, Fungal Infestation, Dragon (Starry Form), Blazing Revival, Psionic Strike, Psi-Powered Leap, then
   Protective Field, Giant's Might and Runic Shield.
