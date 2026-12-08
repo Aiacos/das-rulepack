@@ -2238,6 +2238,57 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "fire-rune-enchanted",
+    "name": "Fire Rune",
+    "page": 44,
+    "kind": "option",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "On a weapon hit by the bearer of the inscribed item, its rune is offered against the creature hit; while held by it, that creature burns as each of its turns starts and saves again as each ends.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "attackHits",
+          "free": true,
+          "if": {
+            "activity.isWeapon": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "@save:str",
+              "target": "source",
+              "free": true
+            }
+          ]
+        },
+        {
+          "on": "startOfTurn",
+          "via": "effect",
+          "fromEffect": "@effect:restrained",
+          "do": [
+            {
+              "type": "damage",
+              "to": "bearer",
+              "activity": "@save:str"
+            }
+          ]
+        },
+        {
+          "on": "endOfTurn",
+          "via": "effect",
+          "fromEffect": "@effect:restrained",
+          "do": [
+            {
+              "type": "resave"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "tce-homunculus-servant",
     "name": "Homunculus Servant",
     "page": 21,
@@ -2430,6 +2481,47 @@ export const RULES = book(BOOK, [
               "type": "use",
               "activity": "@utility:repulse",
               "target": "source"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "stone-rune-enchanted",
+    "name": "Stone Rune",
+    "page": 45,
+    "kind": "option",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "When a hostile creature the bearer of the inscribed item sees finishes its turn within 30 feet, the rune's reaction is offered against it; the charmed creature saves again as each of its turns ends.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "enemyTurnEnd",
+          "if": {
+            "source.nearSelf": {
+              "distance": 30,
+              "units": "ft"
+            },
+            "self.seesSource": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "@save:wis",
+              "target": "source"
+            }
+          ]
+        },
+        {
+          "on": "endOfTurn",
+          "via": "effect",
+          "fromEffect": "@effect:charmed",
+          "do": [
+            {
+              "type": "resave"
             }
           ]
         }

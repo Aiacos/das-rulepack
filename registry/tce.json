@@ -28170,6 +28170,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T22:04:32.508Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-heart-weavers-primer",
+          "client": "gm",
+          "rule": "4c3b35cb842b4f2ab3e48075a0146b36985e1c96ee6c1b3e29bb47e6a4768f89"
+        },
         "gates": {
           "at": "2026-12-08T22:00:28.894Z",
           "core": "0.301.0",
@@ -28186,14 +28194,6 @@
           "items": {
             "official": "3a215ad9aa0e96ab30ce5c3a4e8c6b71a0be68bcc76415c31fd55d08e6f9d62f"
           }
-        },
-        "played": {
-          "at": "2026-12-08T22:04:32.508Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-item-heart-weavers-primer",
-          "client": "gm",
-          "rule": "4c3b35cb842b4f2ab3e48075a0146b36985e1c96ee6c1b3e29bb47e6a4768f89"
         }
       },
       "why": "Charge spent when casting enchantment spell for disadvantage on first save of one target",
@@ -35659,6 +35659,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T22:06:17.850Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-cloud-rune",
+          "client": "gm",
+          "rule": "9fd11e1d4cd8b0e4152d83312d9c088e9c700587d3edcd090eb92397487e9c36"
+        },
         "gates": {
           "at": "2026-12-08T22:00:28.905Z",
           "core": "0.301.0",
@@ -35675,14 +35683,6 @@
           "items": {
             "official": "73995f7510436d6666f62332e06e7db85b83b4e28d4e243259c968bd0534f978"
           }
-        },
-        "played": {
-          "at": "2026-12-08T22:06:17.850Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-option-cloud-rune",
-          "client": "gm",
-          "rule": "9fd11e1d4cd8b0e4152d83312d9c088e9c700587d3edcd090eb92397487e9c36"
         }
       },
       "why": "Reaction to redirect a hit attack to another creature within range; data has advantage effect and uses but no redirect.",
@@ -36188,16 +36188,10 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-03",
-          "at": "2026-12-01T09:54:06.938Z",
-          "core": "0.297.1",
-          "rule": "912da035c88d3a4753f25c123c423222999cbdf7f3627ef18f2b8b0e90d4791a"
-        },
         "gates": {
-          "at": "2026-12-08T01:24:05.338Z",
+          "at": "2026-12-08T23:11:43.965Z",
           "core": "0.301.0",
-          "rule": "912da035c88d3a4753f25c123c423222999cbdf7f3627ef18f2b8b0e90d4791a",
+          "rule": "f11ac95c24138b0ee4553c0259dc57bc0dc6bb7c5941132220287acf48a289bf",
           "emits": "169eca139530dfb80edd98bd166a929550038f89ad6c319b3f4ba40e43c12151",
           "passed": [
             "schema",
@@ -36210,19 +36204,54 @@
           "items": {
             "official": "f255735ca54decd601bfe29945cf30eda995ec2131de6d91faf2f25b878f12b4"
           }
+        },
+        "played": {
+          "at": "2026-12-08T23:16:29.029Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-fire-rune",
+          "client": "gm",
+          "rule": "f11ac95c24138b0ee4553c0259dc57bc0dc6bb7c5941132220287acf48a289bf"
         }
       },
       "why": "Needs start-of-turn fire damage while restrained and a repeated Strength save each turn; data has the hit rider save and restrained status only.",
       "hint": "beyond-engine",
       "rule": {
         "handledIn": "table",
-        "adds": "The shackled creature retries its save whenever its own turn finishes, breaking free on a success.",
+        "adds": "On a weapon hit by the bearer of the inscribed item, its rune is offered against the creature hit; while held by it, that creature burns as each of its turns starts and saves again as each ends.",
         "entry": {
           "triggers": [
             {
+              "on": "attackHits",
+              "free": true,
+              "if": {
+                "activity.isWeapon": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "@save:str",
+                  "target": "source",
+                  "free": true
+                }
+              ]
+            },
+            {
+              "on": "startOfTurn",
+              "via": "effect",
+              "fromEffect": "@effect:restrained",
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "bearer",
+                  "activity": "@save:str"
+                }
+              ]
+            },
+            {
               "on": "endOfTurn",
               "via": "effect",
-              "fromEffect": "ahI1H59sEloA3zm5",
+              "fromEffect": "@effect:restrained",
               "do": [
                 {
                   "type": "resave"
@@ -36234,73 +36263,14 @@
         "origins": [
           "official"
         ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "restrained"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "ends": "endOfTurn"
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 1,
-                "type": "fire"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "savedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 1,
-                "type": "fire"
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "given": {
-              "moment": "startOfTurn",
-              "targetStatus": "restrained"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 1,
-                "type": "fire"
-              }
-            },
-            "because": "ongoing-effect"
-          },
-          {
-            "unexpressed": "trigger-filter",
-            "count": 1
-          },
-          {
-            "unexpressed": "out-of-combat",
-            "count": 1
-          }
-        ]
+        "enchanted": true,
+        "engineered": {
+          "by": "engineer-opus-tce-r20-01",
+          "at": "2026-12-08T23:11:32.415Z",
+          "leavesNote": "Doubled proficiency on tool checks; whether the rune's 2d6 still lands on a passed save follows the item's own save data."
+        }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "tce:option:frost-rune",
@@ -37473,6 +37443,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T22:07:57.057Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-rebuke-of-the-talisman",
+          "client": "gm",
+          "rule": "950a768fa7a9822c599a4251147b6b7e8ce08c118c6e42442fdc2a33acead684"
+        },
         "gates": {
           "at": "2026-12-08T21:51:11.078Z",
           "core": "0.301.0",
@@ -37489,14 +37467,6 @@
           "items": {
             "official": "636f77d1e65784f833814f1d78decfe40d4d7635c4b60c1e079902eef8d2965d"
           }
-        },
-        "played": {
-          "at": "2026-12-08T22:07:57.057Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-option-rebuke-of-the-talisman",
-          "client": "gm",
-          "rule": "950a768fa7a9822c599a4251147b6b7e8ce08c118c6e42442fdc2a33acead684"
         }
       },
       "why": "Reaction on wearer being hit: psychic damage equal to proficiency and a push; data damage is empty and lacks the push.",
@@ -38114,16 +38084,10 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-03",
-          "at": "2026-12-01T09:54:06.938Z",
-          "core": "0.297.1",
-          "rule": "81a020aa412b5c0f3c7792bad346f9be46b8fe2f4cac2e7d5e2c2a633bb0f923"
-        },
         "gates": {
-          "at": "2026-12-08T01:24:05.340Z",
+          "at": "2026-12-08T23:11:43.971Z",
           "core": "0.301.0",
-          "rule": "81a020aa412b5c0f3c7792bad346f9be46b8fe2f4cac2e7d5e2c2a633bb0f923",
+          "rule": "5ef7fb7152f96df29220b44039475a78f3fff604954f7dc769aec1dac711752e",
           "emits": "41de3f05ae5827ca2bb4395aed5b5964632c0e02ff833acb2199ddb232556060",
           "passed": [
             "schema",
@@ -38136,19 +38100,44 @@
           "items": {
             "official": "30c6f037c76eb7b0808f13e63e677a6b561b22b2ba1e8caef7758f342dfec63b"
           }
+        },
+        "played": {
+          "at": "2026-12-08T23:18:41.406Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-stone-rune",
+          "client": "gm",
+          "rule": "5ef7fb7152f96df29220b44039475a78f3fff604954f7dc769aec1dac711752e"
         }
       },
       "why": "Reaction at a creature turn end, Wisdom save, charmed and incapacitated with speed 0, repeat save each turn; data lacks the repeat and trigger.",
       "hint": "beyond-engine",
       "rule": {
         "handledIn": "table",
-        "adds": "The dazed creature retries its save whenever its own turn finishes, ending the stupor on a success.",
+        "adds": "When a hostile creature the bearer of the inscribed item sees finishes its turn within 30 feet, the rune's reaction is offered against it; the charmed creature saves again as each of its turns ends.",
         "entry": {
           "triggers": [
             {
+              "on": "enemyTurnEnd",
+              "if": {
+                "source.nearSelf": {
+                  "distance": 30,
+                  "units": "ft"
+                },
+                "self.seesSource": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "@save:wis",
+                  "target": "source"
+                }
+              ]
+            },
+            {
               "on": "endOfTurn",
               "via": "effect",
-              "fromEffect": "WydQhdCMJx4V9N5Q",
+              "fromEffect": "@effect:charmed",
               "do": [
                 {
                   "type": "resave"
@@ -38160,44 +38149,14 @@
         "origins": [
           "official"
         ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "charmed"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "incapacitated"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "ends": "endOfTurn"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "table-ruling",
-            "count": 1
-          }
-        ]
+        "enchanted": true,
+        "engineered": {
+          "by": "engineer-opus-tce-r20-01",
+          "at": "2026-12-08T23:11:34.154Z",
+          "leavesNote": "Invoking the rune on a creature that is not hostile; the bearer must wear or carry the inscribed object."
+        }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "tce:option:storm-rune",

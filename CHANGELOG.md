@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Tasha's Cauldron of Everything, Fire Rune and Stone Rune played as rules for the inscribed item (R54): their two
+  drafted rules, written under the feature's own identifier, were withdrawn (R53) and engineered again.
 - Monster Manual (2025), Gnoll Pack Lord's Rampage played (offered on a blow to a foe already Bloodied; Bonus Action,
   one daily use, half its Speed of movement). Ravenloft: two more records counted as automated by DAS · Core.
 - Arcana Unleashed, Illusory Dragon played: the illusion is moved up to 60 ft on the caster's turn for a Bonus Action.
