@@ -10,7 +10,7 @@ import {
   ruleProse
 } from "./gates.mjs";
 import { identifierClashReasons, redraftable, reofferable } from "./batch.mjs";
-import { ACTOR_ITEM_REFUSED, DDB_MONSTER_UNCOVERED, SHARED_EMBEDDED, aliasFor, monsterIdentifier } from "./identifiers.mjs";
+import { ACTOR_ITEM_REFUSED, DDB_MONSTER_UNCOVERED, SHARED_EMBEDDED, aliasFor, editionIdentifier, monsterIdentifier } from "./identifiers.mjs";
 import { bindSources, canonicalIdentifier, sharedEmbeddedId } from "./settle.mjs";
 import { isPartial } from "./leaves.mjs";
 import { againstMark, againstOutcome, redraftableAgainst } from "./against.mjs";
@@ -136,20 +136,28 @@ function resultProblem(record, result, { queuedKeys, offered, redraft, reviewQue
   return confidenceProblem(result.confidence) ?? whyProblem(result.why);
 }
 
+/** Ruling R22: true when the record (not a monster feature) is registered under its edition-scoped identifier. */
+export function isEditionScoped(record) {
+  if (record?.kind === "monster" || !Array.isArray(record?.items)) return false;
+  try { return record.identifier === editionIdentifier(record.book, canonicalIdentifier(record.items, record.name, record.kind)); }
+  catch { return false; }
+}
+
 /**
  * Ruling R32: a ruled record as it was before any draft, for a redraft: no rule, and none of the evidence about it (the
  * draft, the gates, the review, a play, a person's signature, the comparison with the engine's reading); a monster
- * feature's identifier back to the one inventory gives an unruled record (settle.mjs canonicalIdentifier) and its sources
- * unbound. The triage evidence and everything else are kept. The input is not changed.
+ * feature's identifier, or an edition-scoped one (Ruling R22), back to the one inventory gives an unruled record
+ * (settle.mjs canonicalIdentifier) and its sources as inventory binds them. The triage evidence and everything else are kept. The input is not changed.
  */
 export function withoutRule(record) {
   const next = structuredClone(record);
   delete next.rule;
   const { drafted, gates, reviewed, played, person, reading, ...kept } = isObject(next.evidence) ? next.evidence : {};
   next.evidence = kept;
-  if (next.kind === "monster" && Array.isArray(next.items)) {
+  if (Array.isArray(next.items) && (next.kind === "monster" || isEditionScoped(next))) {
+    const monster = next.kind === "monster" ? { ruled: false, scoped: false, sharedId: () => false } : undefined;
     next.identifier = canonicalIdentifier(next.items, next.name, next.kind);
-    const sources = bindSources(next.items, next.identifier, { monster: { ruled: false, scoped: false, sharedId: () => false } });
+    const sources = bindSources(next.items, next.identifier, { monster });
     if (Object.keys(sources).length) next.sources = sources;
     else delete next.sources;
   }
@@ -173,13 +181,18 @@ function draftedRecord(record, draft, { core, embedded, by, at }) {
   return { record: next };
 }
 
+/** Ruling R22: why a record cannot take an edition-scoped identifier: no official document to bind it to. */
+export const EDITION_UNBOUND = "an edition-scoped identifier needs a matched official document to bind (Ruling R22)";
+
 /**
  * A copy of `record` with `rule` written as the tools complete it: the aliases aliasFor gives (Ruling R2), a monster
  * feature's DDB Importer origin uncovered (R3), the display label (R17); for a monster feature, its creature-scoped
  * identifier and the source binding its embedded item (R3, R35; `embedded`: a Map of book code to settle.mjs embeddedIndex).
+ * `editionScoped` (Ruling R22, never a monster feature): the record is registered under identifiers.mjs editionIdentifier and
+ * bound to its official document, because a rule of another edition holds its own identifier.
  * No evidence is written. `{ record }`, or `{ problem }`. The draft ingest and the engineered ingest (Ruling R43) share it.
  */
-export function ruledRecord(record, draft, { core, embedded }) {
+export function ruledRecord(record, draft, { core, embedded, editionScoped = false }) {
   const next = structuredClone(record);
   if (record.kind === "monster") {
     const index = embedded?.get(record.book);
@@ -198,6 +211,16 @@ export function ruledRecord(record, draft, { core, embedded }) {
     if (next.items.some((i) => i.embeddedShared) && core?.actorItemSources !== true) {
       return { problem: `identifier: ${ACTOR_ITEM_REFUSED}` };
     }
+  } else if (editionScoped) {
+    // Ruling R22: a rule of another edition holds the record's identifier. This one is registered under `<book>-<identifier>`
+    // and reaches the official document through `sources` alone (the item itself still carries the shared identifier).
+    let scoped;
+    try { scoped = editionIdentifier(record.book, canonicalIdentifier(next.items, next.name, next.kind)); }
+    catch (e) { return { problem: `identifier: ${e.message}` }; }
+    next.identifier = scoped;
+    const sources = bindSources(next.items, scoped);
+    if (!Object.keys(sources).length) return { problem: `identifier: ${EDITION_UNBOUND}` };
+    next.sources = sources;
   }
   const rule = structuredClone(draft);
   const origins = Array.isArray(rule.origins) ? rule.origins : [];
@@ -210,6 +233,10 @@ export function ruledRecord(record, draft, { core, embedded }) {
     if (alias?.uncovered === SHARED_EMBEDDED) return { problem: `identifier: ${SHARED_EMBEDDED}: the feature cannot be ruled` };
     if (alias?.uncovered) {
       return { problem: `rule.origins: ${origin} cannot be reached (${alias.uncovered}): it goes in rule.uncovered` };
+    }
+    // Ruling R22: an alias would register the very identifier the other edition's rule holds.
+    if (alias?.identifier && editionScoped) {
+      return { problem: `rule.origins: ${origin} is reached only under an identifier a rule of another edition holds: it goes in rule.uncovered` };
     }
     if (alias?.identifier) alsoAs.push({ identifier: alias.identifier, origin });
   }

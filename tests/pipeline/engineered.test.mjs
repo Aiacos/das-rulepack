@@ -9,9 +9,15 @@ import { cacheText } from "../../tools/pipeline/text.mjs";
 import {
   ruleFingerprint, saveBook, saveQueue, loadQueue, loadBook, stateOf, validateRecord
 } from "../../tools/pipeline/registry.mjs";
-import { gateSchema, gateValidator, runGates } from "../../tools/pipeline/gates.mjs";
+import {
+  engineIdentifiers, gateSchema, gateUnique, gateValidator, identifierClashes, identifierTwins, runGates
+} from "../../tools/pipeline/gates.mjs";
 import { emissionOf, HELD_REASONS, ruleFromRecord } from "../../tools/pipeline/generate.mjs";
-import { redraftable, reviewSkipReason } from "../../tools/pipeline/batch.mjs";
+import {
+  CORE_IDENTIFIER, EDITION_IDENTIFIER, SHARED_IDENTIFIER, redraftable, reviewSkipReason
+} from "../../tools/pipeline/batch.mjs";
+import { EDITION_UNBOUND } from "../../tools/pipeline/draft.mjs";
+import { embeddedIndex } from "../../tools/pipeline/settle.mjs";
 import { ingestReviews } from "../../tools/pipeline/review.mjs";
 import { playedFrom, STAMP } from "../../tools/pipeline/played.mjs";
 import {
@@ -179,6 +185,117 @@ describe("ingest --engineered: rejected, nothing half-written", () => {
     const asOwner = { ...next, rule: { ...next.rule, engineered: { by: "engineer-owner", at: AT } } };
     expect(gateSchema(asOwner, { core, textDir, legacy: new Map(), owners: ["engineer-owner"] }).join(" "))
       .toContain("rule.engineered.by");
+  });
+});
+
+describe("ingest --engineered: Ruling R22, an identifier ruled for another edition", () => {
+  // The 2014 printing, already ruled (no evidence.drafted: it ranks first), with its own official documents.
+  const OLD_DOC = "Ol11Ol22Ol33Ol44";
+  const ALSO = "Al11Al22Al33Al44";
+  const twin = (over = {}) => {
+    const base = record({ key: "tst:spell:frost-glimmer-2014", edition: "2014",
+      items: [{ ...item("official"), docId: OLD_DOC }, { ...item("ddb-importer"), docId: "Od11Od22Od33Od44" }], ...over });
+    return { ...base, rule: { handledIn: "table", adds: "The older glimmer.", entry: { glimmerWard: true },
+      origins: ["official"], uncovered: [{ origin: "ddb-importer", because: ENGINEERED_UNCOVERED }] } };
+  };
+  const coreIds = engineIdentifiers(core);
+
+  it("takes <book>-<identifier>, binds the official documents to it, and leaves the other edition's rule alone", () => {
+    const old = twin();
+    const official = { ...item("official"), alsoDocIds: [ALSO] };
+    const r = record({ items: [official, item("ddb-importer"), { origin: "plutonium", match: "unchecked" }] });
+    const out = run([old, r], [result()]);
+    expect(out.rejected).toEqual([]);
+    expect(out.applied).toEqual([r.key]);
+    const next = out.records.find((x) => x.key === r.key);
+    expect(next.identifier).toBe("tst-frost-glimmer");
+    expect(next.sources).toEqual({ [DOC]: "tst-frost-glimmer", [ALSO]: "tst-frost-glimmer" });
+    expect(next.rule.alsoAs).toBeUndefined();
+    expect(next.rule.origins).toEqual(["official"]);
+    expect(validateRecord(next)).toEqual([]);
+    // The item itself keeps the shared identifier: only sources reach it.
+    expect(next.items.find((i) => i.origin === "official").identifier).toBe("frost-glimmer");
+    expect(out.records.find((x) => x.key === old.key)).toEqual(old);
+    // The gates' own functions hold nothing against either record.
+    expect(identifierTwins(out.records)).toEqual({ shared: [], later: [] });
+    expect(identifierClashes(out.records, { coreIdentifiers: coreIds }).get(r.key)).toBeUndefined();
+    expect(identifierClashes(out.records, { coreIdentifiers: coreIds }).get(old.key)).toBeUndefined();
+    expect(gateUnique(out.records, { core })).toEqual([]);
+  });
+
+  it("the bare identifier is kept when no rule of another edition holds it (an unruled twin)", () => {
+    const { rule: _, ...unruled } = twin();
+    const out = run([unruled, record()], [result()]);
+    expect(reasons(out)).toBe("");
+    const next = out.records.find((x) => x.key === record().key);
+    expect(next.identifier).toBe("frost-glimmer");
+    expect(next.sources).toBeUndefined();
+  });
+
+  it("rejects it, naming the edition and the official document, when no 16-character doc id can be bound", () => {
+    const old = twin();
+    const r = record({ items: [{ ...item("official"), docId: "short-id" }, item("ddb-importer")] });
+    const out = run([old, r], [result()]);
+    expect(out.applied).toEqual([]);
+    expect(out.rejected).toHaveLength(1);
+    expect(out.rejected[0].reason).not.toMatch(/^internal:/);
+    expect(out.rejected[0].reason).toContain(EDITION_UNBOUND);
+    expect(out.records.find((x) => x.key === r.key)).toEqual(r);
+  });
+
+  it("rejects a Ruling R52 record (DDB Importer item only): there is no official document to bind", () => {
+    const old = twin();
+    const r = record({ items: [item("ddb-importer"), { origin: "plutonium", match: "unchecked" }] });
+    const out = run([old, r], [result()], { packagedBooks: new Set() });
+    expect(out.applied).toEqual([]);
+    expect(out.rejected[0].reason).not.toMatch(/^internal:/);
+    expect(out.rejected[0].reason).toContain(EDITION_UNBOUND);
+    expect(out.records.find((x) => x.key === r.key)).toEqual(r);
+  });
+
+  it("a monster feature never takes the edition path: its creature-scoped identifier clashes and it is rejected", () => {
+    const own = "Bt11Bt22Bt33Bt44";
+    const monster = (over) => record({ kind: "monster", name: "Bite", owner: "Glimmer Drake", section: "action",
+      identifier: "bite", items: [{ ...item("official"), identifier: "bite", docId: `Ac11Ac22Ac33Ac44.${own}` },
+        { ...item("ddb-importer"), identifier: "bite" }], ...over });
+    const embedded = new Map([["TST", embeddedIndex([{ name: "Glimmer Drake", items: [{ docId: `Ac11Ac22Ac33Ac44.${own}` }] }])]]);
+    // Alone, it is ruled under its creature-scoped identifier.
+    const m = monster({ key: "tst:monster:glimmer-drake/action/bite" });
+    const alone = run([m], [result({ key: m.key })], { embedded });
+    expect(reasons(alone)).toBe("");
+    expect(alone.records[0].identifier).toBe("tst-glimmer-drake-bite");
+    // A 2014 printing of the same creature already holds that identifier.
+    const old = { ...monster({ key: "tst:monster:glimmer-drake/action/bite-2014", edition: "2014",
+      identifier: "tst-glimmer-drake-bite" }), rule: twin().rule };
+    const out = run([old, m], [result({ key: m.key })], { embedded });
+    expect(out.applied).toEqual([]);
+    expect(reasons(out)).toBe(`unique: ${EDITION_IDENTIFIER}`);
+    const kept = out.records.find((x) => x.key === m.key);
+    expect(kept).toEqual(m);
+    expect(kept.identifier).not.toBe("tst-bite");
+  });
+
+  it("a twin of the SAME edition is still rejected as before (no edition-scoped retry)", () => {
+    const same = twin({ edition: "2024" });
+    const out = run([same, record()], [result()]);
+    expect(out.applied).toEqual([]);
+    expect(reasons(out)).toBe(`unique: ${SHARED_IDENTIFIER}`);
+  });
+
+  it("a DAS · Core identifier is still rejected as before, even with a ruled twin of another edition", () => {
+    const inCore = (r) => ({ ...r, identifier: "in-core", items: r.items.map((i) => (i.match === "matched"
+      ? { ...i, identifier: "in-core" } : i)) });
+    const out = run([inCore(twin()), inCore(record())], [result()]);
+    expect(out.applied).toEqual([]);
+    expect(reasons(out)).toContain(CORE_IDENTIFIER);
+  });
+
+  it("the edition-scoped retry must pass the clash check too: a record of its edition already holding it", () => {
+    const holder = { ...twin({ key: "tst:spell:other-glimmer", edition: "2024", identifier: "tst-frost-glimmer",
+      items: [{ ...item("official"), identifier: "tst-frost-glimmer", docId: "Hh11Hh22Hh33Hh44" }] }) };
+    const out = run([twin(), holder, record()], [result()]);
+    expect(out.applied).toEqual([]);
+    expect(reasons(out)).toBe(`unique: ${SHARED_IDENTIFIER}`);
   });
 });
 

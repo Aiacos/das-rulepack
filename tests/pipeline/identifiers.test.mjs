@@ -2,7 +2,7 @@ import { describe, it, expect, beforeEach, afterEach } from "vitest";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { aliasFor, GENERIC_IDENTIFIERS, monsterIdentifier } from "../../tools/pipeline/identifiers.mjs";
+import { aliasFor, editionIdentifier, GENERIC_IDENTIFIERS, monsterIdentifier } from "../../tools/pipeline/identifiers.mjs";
 import { inventory } from "../../tools/pipeline/inventory.mjs";
 import { checkIds, gateSchema, gateValidator } from "../../tools/pipeline/gates.mjs";
 import { stateOf, validateRecord } from "../../tools/pipeline/registry.mjs";
@@ -64,6 +64,22 @@ describe("monsterIdentifier", () => {
   it("monster identifier is book-creature-feature", () => {
     expect(monsterIdentifier(monster())).toBe("tst-dire-wolf-bite");
     expect(monsterIdentifier(monster({ name: "Rending Claw", occurrence: 2 }))).toBe("tst-dire-wolf-rending-claw-2");
+  });
+});
+
+describe("editionIdentifier (Ruling R22)", () => {
+  it("is <book>-<identifier>, the book slugged", () => {
+    expect(editionIdentifier("TST", "frost-glimmer")).toBe("tst-frost-glimmer");
+    expect(editionIdentifier("Tst Two", "frost-glimmer")).toBe("tst-two-frost-glimmer");
+  });
+
+  it("throws for an identifier that is not kebab-case, and for a book that slugs to nothing", () => {
+    for (const bare of ["Frost Glimmer", "frost_glimmer", "", "-frost", undefined]) {
+      expect(() => editionIdentifier("TST", bare)).toThrow(/edition-scoped identifier needs a book and a kebab-case/);
+    }
+    for (const book of ["", "---", "  ", undefined, null]) {
+      expect(() => editionIdentifier(book, "frost-glimmer")).toThrow(/edition-scoped identifier needs a book/);
+    }
   });
 });
 

@@ -249,8 +249,14 @@ The numbers 1, 2, 4, 7 are the stage numbers of the design
    The `unique` gate applies only to records that have a `rule`, the only ones that register an identifier with the engine:
    two ruled records of one edition that register one identifier, their own or an alias, always fail, whatever `sources`
    they bind; across editions (Ruling R22, `gates.mjs` `identifierTwins`) the first rule keeps the identifier, and a rule of
-   another edition under it later fails (it needs an edition-scoped identifier bound through `sources`), the 2024 rule
-   standing in for the older printing's item meanwhile; records
+   another edition under it later fails (it needs an edition-scoped identifier bound through `sources`), the first rule
+   standing in for the other printing's item meanwhile. The engineered ingest gives it one by itself: a result refused
+   for that reason alone is taken again under `<book>-<identifier>` (`identifiers.mjs` `editionIdentifier`), the record's
+   official document ids bound to it (`draft.mjs` `ruledRecord`, `editionScoped`); the engine looks a document's source
+   up before the item's own identifier, so that printing's official item then meets its own rule only. It needs a matched
+   official document, is never a monster feature (its identifier is the creature's, R3), and covers the official origin
+   alone: an item of another origin still carries the shared identifier and meets the first rule. The draft ingest
+   does not do it (a draft may name origins that only an alias reaches); records
    without a rule are ignored (many features and traits share a name). A registered table is merged over the engine's own
    entries identifier by identifier, so an identifier or alias equal to a DAS · Core identifier (`content/index.mjs`
    `SHIPPED` and `SRD_ALIASES` of the clone) fails unless it is the record's own identifier and the rule says `inCore: true`

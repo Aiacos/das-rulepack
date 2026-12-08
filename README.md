@@ -717,6 +717,12 @@ again what it reads: see [What the GM's client does on a player's behalf](https:
   20 seconds.
 - Shadow Blade: with several targets selected, Advantage is given only when all of them are in dim light or darkness.
 - The light on a target is read from DAS · Core (`api.light`); with its light indicator unavailable no Advantage is given.
+- A feature printed in two editions under one name carries one dnd5e identifier in both printings, and the engine
+  knows an item by that identifier. Until the other printing has a rule of its own, the rule written for one printing
+  also reaches the other printing's item (an Alchemist built from the 2014 book meets the 2024 Chemical Mastery rule).
+  A rule the pack writes for the second printing is registered under `<book>-<identifier>` and bound to that printing's
+  official item, which then meets its own rule only; an item brought in by an importer keeps the shared identifier and
+  still meets the first rule (docs/PIPELINE.md, Ruling R22).
 
 ## 🗂️ Layout
 

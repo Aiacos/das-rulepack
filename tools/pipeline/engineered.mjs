@@ -10,7 +10,7 @@
 import { DDB_MONSTER_UNCOVERED } from "./identifiers.mjs";
 import { ENGINEERED_FIELDS, isEngineerHandle } from "./schema.mjs";
 import { checkIds, checkText, packagedBooksOf, ruleIdentifiers, gateSchema, gateValidator } from "./gates.mjs";
-import { identifierClashReasons } from "./batch.mjs";
+import { EDITION_IDENTIFIER, identifierClashReasons } from "./batch.mjs";
 import { ruledRecord } from "./draft.mjs";
 import { cachedText, clip, clipEchoes, echo, forbiddenKeyIn, unknownFields, whyProblem, whyQuotes } from "./intake.mjs";
 
@@ -131,24 +131,33 @@ function takeResult(result, ctx) {
   const rule = { handledIn: "table", adds: result.adds, entry: structuredClone(result.entry), origins: [origin],
     ...(uncovered.length ? { uncovered } : {}),
     ...(Object.hasOwn(result, "leaves") ? { leaves: structuredClone(result.leaves) } : {}), engineered };
-  const ruled = ruledRecord(record, rule, { core, embedded });
-  if (ruled.problem) return { reject: ruled.problem };
-  const candidate = ruled.record;
   const context = { core, textDir, legacy: new Map(), owners: ctx.owners, dumpIds: ctx.dumpIds,
     packagedBooks: ctx.packagedBooks };
-  const schema = gateSchema(candidate, context);
-  const problems = [...new Set(schema.length ? schema : [...gateValidator(candidate, context),
-    ...checkIds(candidate, context).failures, ...checkText(candidate, context).failures])];
-  if (problems.length) {
-    const shown = problems.slice(0, SHOWN_PROBLEMS).map((p) => p.slice(0, SHOWN_PROBLEM_CHARS));
-    const more = problems.length > SHOWN_PROBLEMS ? ` (and ${problems.length - SHOWN_PROBLEMS} more)` : "";
-    return { reject: `${shown.join("; ")}${more}` };
-  }
-  // The unique gate would fail it (a DAS · Core identifier, one shared with another record of its edition...): an engineered
-  // rule has no queue to wait in, so it is rejected with the gate's reason.
-  const all = ctx.out.map((r) => (r === record ? candidate : r));
-  const clash = identifierClashReasons(all, ruleIdentifiers(core), { pending: new Set([record.key]) }).get(record.key);
-  if (clash) return { reject: `unique: ${clash}` };
+  // The record as the rule leaves it, held against every gate an ingest can run; `{ candidate }` or `{ reject }`.
+  const attempt = (editionScoped) => {
+    const ruled = ruledRecord(record, rule, { core, embedded, editionScoped });
+    if (ruled.problem) return { reject: ruled.problem };
+    const candidate = ruled.record;
+    const schema = gateSchema(candidate, context);
+    const problems = [...new Set(schema.length ? schema : [...gateValidator(candidate, context),
+      ...checkIds(candidate, context).failures, ...checkText(candidate, context).failures])];
+    if (problems.length) {
+      const shown = problems.slice(0, SHOWN_PROBLEMS).map((p) => p.slice(0, SHOWN_PROBLEM_CHARS));
+      const more = problems.length > SHOWN_PROBLEMS ? ` (and ${problems.length - SHOWN_PROBLEMS} more)` : "";
+      return { reject: `${shown.join("; ")}${more}` };
+    }
+    // The unique gate would fail it (a DAS · Core identifier, one shared with another record of its edition...): an
+    // engineered rule has no queue to wait in, so it is rejected with the gate's reason.
+    const all = ctx.out.map((r) => (r === record ? candidate : r));
+    const clash = identifierClashReasons(all, ruleIdentifiers(core), { pending: new Set([record.key]) }).get(record.key);
+    return clash ? { reject: `unique: ${clash}`, clash } : { candidate };
+  };
+  let made = attempt(false);
+  // Ruling R22: a rule of another edition holds the identifier. An engineered rule is written for the official item alone, so
+  // it can take the edition-scoped identifier and be bound to that document (never a monster feature: its own is scoped, R3).
+  if (made.clash === EDITION_IDENTIFIER && record.kind !== "monster") made = attempt(true);
+  if (made.reject) return { reject: made.reject };
+  const { candidate } = made;
   return { apply: { record, next: candidate } };
 }
 

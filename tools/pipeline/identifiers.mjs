@@ -169,6 +169,17 @@ export function aliasFor(record, origin, { coreIdentifiers = new Set() } = {}) {
 }
 
 /**
+ * Ruling R22: the identifier of a rule whose own identifier a rule of another edition already holds: `<book>-<identifier>`.
+ * The record's `sources` bind the official document to it, and the engine looks a document's source up before the item's own
+ * identifier, so the two printings stop sharing one entry. `bare`: the identifier the record has without a rule.
+ */
+export function editionIdentifier(book, bare) {
+  const parts = [typeof book === "string" ? slug(book) : "", norm(bare)];
+  if (!parts[0] || !KEBAB.test(parts[1])) throw new Error(`an edition-scoped identifier needs a book and a kebab-case identifier, not ${JSON.stringify(bare)}`);
+  return parts.join("-");
+}
+
+/**
  * The identifier of a ruled monster feature (Ruling R3): `<book>-<creature>-<feature>`, the repeat number appended as `-2`.
  */
 export function monsterIdentifier(record) {

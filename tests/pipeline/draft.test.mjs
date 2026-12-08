@@ -3,7 +3,9 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, 
 import { spawnSync } from "node:child_process";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { ingestDrafts, ruleOriginLabel } from "../../tools/pipeline/draft.mjs";
+import {
+  EDITION_UNBOUND, ingestDrafts, isEditionScoped, ruleOriginLabel, ruledRecord, withoutRule
+} from "../../tools/pipeline/draft.mjs";
 import { cacheText } from "../../tools/pipeline/text.mjs";
 import { embeddedIndex } from "../../tools/pipeline/settle.mjs";
 import { ACTOR_ITEM_REFUSED } from "../../tools/pipeline/identifiers.mjs";
@@ -443,6 +445,67 @@ describe("Ruling R22: identifiers shared per edition", () => {
     // Two ruled records of one edition keep today's message.
     const same = { ...second, key: "tst:spell:frost-glimmer-twin", edition: "2024" };
     expect(gateUnique([first, same], { core }).join(" ")).toMatch(/share the identifier frost-glimmer/);
+  });
+});
+
+describe("Ruling R22: ruledRecord with editionScoped, isEditionScoped, withoutRule", () => {
+  const official = (r) => rule({ entry: { saveDamage: { [A_OFF]: "half" } }, origins: ["official"],
+    uncovered: [{ origin: "ddb-importer", because: "written for the official item" }], ...r });
+
+  it("registers <book>-<identifier> and binds the official document to it", () => {
+    const r = record();
+    const { record: next, problem } = ruledRecord(r, official(), { core, editionScoped: true });
+    expect(problem).toBeUndefined();
+    expect(next.identifier).toBe("tst-frost-glimmer");
+    expect(next.sources).toEqual({ [DOC_OFF]: "tst-frost-glimmer" });
+    expect(r.identifier).toBe("frost-glimmer");
+  });
+
+  it("an origin of rule.origins whose item carries the bare identifier goes in rule.uncovered", () => {
+    const { record: next, problem } = ruledRecord(record(), rule(), { core, editionScoped: true });
+    expect(next).toBeUndefined();
+    expect(problem).toMatch(/^rule\.origins: ddb-importer .*another edition.*it goes in rule\.uncovered$/);
+    // Without the edition scope the same rule is fine (no alias is needed: one identifier for both items).
+    expect(ruledRecord(record(), rule(), { core }).problem).toBeUndefined();
+  });
+
+  it("refuses with EDITION_UNBOUND when no official document can be bound", () => {
+    const r = record({ items: [item("official", { docId: "not-sixteen" }), item("ddb-importer")] });
+    expect(ruledRecord(r, official(), { core, editionScoped: true }).problem).toBe(`identifier: ${EDITION_UNBOUND}`);
+  });
+
+  it("withoutRule takes an edition-scoped record back to its bare identifier and inventory's sources", () => {
+    const r = record();
+    const { record: next } = ruledRecord(r, official(), { core, editionScoped: true });
+    expect(isEditionScoped(next)).toBe(true);
+    const back = withoutRule(next);
+    expect(isEditionScoped(back)).toBe(false);
+    expect(back.identifier).toBe("frost-glimmer");
+    expect(back.sources).toBeUndefined();
+    expect(back.rule).toBeUndefined();
+    expect(back.items).toEqual(r.items);
+    // The input is not changed.
+    expect(next.identifier).toBe("tst-frost-glimmer");
+  });
+
+  it("withoutRule leaves a plain ruled record's identifier as it is", () => {
+    const { record: plain } = ruledRecord(record(), official(), { core });
+    expect(isEditionScoped(plain)).toBe(false);
+    expect(withoutRule(plain).identifier).toBe("frost-glimmer");
+    // Nor does it touch an identifier inventory gave that is not the official item's.
+    const other = { ...record({ identifier: "tst-cold-snap" }), rule: official() };
+    expect(isEditionScoped(other)).toBe(false);
+    expect(withoutRule(other).identifier).toBe("tst-cold-snap");
+  });
+
+  it("a monster feature is never edition-scoped: ruledRecord keeps its creature-scoped identifier", () => {
+    const own = "Bt11Bt22Bt33Bt44";
+    const m = record({ key: "tst:monster:glimmer-drake/action/bite", kind: "monster", name: "Bite", owner: "Glimmer Drake",
+      section: "action", identifier: "bite", items: [item("official", { identifier: "bite", docId: `Ac11Ac22Ac33Ac44.${own}` })] });
+    const embedded = new Map([["TST", embeddedIndex([{ name: "Glimmer Drake", items: [{ docId: `Ac11Ac22Ac33Ac44.${own}` }] }])]]);
+    const { record: next } = ruledRecord(m, official({ uncovered: undefined }), { core, embedded, editionScoped: true });
+    expect(next.identifier).toBe("tst-glimmer-drake-bite");
+    expect(isEditionScoped(next)).toBe(false);
   });
 });
 
