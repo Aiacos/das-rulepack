@@ -2052,6 +2052,49 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "pact-of-the-talisman",
+    "name": "Pact of the Talisman",
+    "page": 71,
+    "kind": "option",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Right after one of its ability checks, offers the warlock the talisman's activity: one use (proficiency bonus per long rest) is spent and its die is rolled and added to the total.",
+    "entry": {
+      "rollBonus": {
+        "activity": "dnd5eactivity000",
+        "on": [
+          "check"
+        ]
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "protection-of-the-talisman",
+    "name": "Protection of the Talisman",
+    "page": 71,
+    "kind": "option",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "After a save the engine judges failed, Concentration saves included, offers the warlock the talisman's activity: one use is spent and its die added to the total, which may make it a success.",
+    "entry": {
+      "rollBonus": {
+        "activity": "SHdM3kSPKEH35fBa",
+        "on": [
+          "save",
+          "concentration"
+        ]
+      }
+    }
+  },
+
+  {
     "identifier": "tashas-otherworldly-guise",
     "name": "Tasha's Otherworldly Guise",
     "page": 116,

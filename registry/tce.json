@@ -27855,6 +27855,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T20:07:06.199Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-guardian-emblem",
+          "client": "gm",
+          "rule": "7e7ec49134c2f12bbc2e42e87f19ba629a1411dca95cce4c183d0170fa6774ba"
+        },
         "gates": {
           "at": "2026-12-08T19:59:05.553Z",
           "core": "0.301.0",
@@ -27871,14 +27879,6 @@
           "items": {
             "official": "88ca3019103e5ca11a09c9ac1077e2c6245803c75b5ff720c12ee886b81f32f4"
           }
-        },
-        "played": {
-          "at": "2026-12-08T20:07:06.199Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-item-guardian-emblem",
-          "client": "gm",
-          "rule": "7e7ec49134c2f12bbc2e42e87f19ba629a1411dca95cce4c183d0170fa6774ba"
         }
       },
       "why": "Reaction turning a critical hit against self or ally into a normal hit; data has only a placeholder",
@@ -28594,6 +28594,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T20:11:00.667Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-natures-mantle",
+          "client": "gm",
+          "rule": "ddd070926737e94f2e2d5b6550045cbe658ee0d570c632a6959c9d4378daad4c"
+        },
         "gates": {
           "at": "2026-12-08T19:59:05.559Z",
           "core": "0.301.0",
@@ -28610,14 +28618,6 @@
           "items": {
             "official": "dc14074f4b4b4cdeeba08e6d8a5b26a5094f87419aa80a069e74a552e501352f"
           }
-        },
-        "played": {
-          "at": "2026-12-08T20:11:00.667Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-item-natures-mantle",
-          "client": "gm",
-          "rule": "ddd070926737e94f2e2d5b6550045cbe658ee0d570c632a6959c9d4378daad4c"
         }
       },
       "why": "Hide as a bonus action only in lightly obscured area; condition limited, data lacks the restriction",
@@ -29039,6 +29039,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T20:12:17.980Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-planecallers-codex",
+          "client": "gm",
+          "rule": "30a7e4711b520f6a4397d4a521fee7fc0f58363cc87af098b5c91c8615173a7c"
+        },
         "gates": {
           "at": "2026-12-08T19:59:05.560Z",
           "core": "0.301.0",
@@ -29055,14 +29063,6 @@
           "items": {
             "official": "1b8a67debac30f6fd2086f7c2f00aa4559b1a62713f7a6b67a54ebb99c5e084b"
           }
-        },
-        "played": {
-          "at": "2026-12-08T20:12:17.980Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-item-planecallers-codex",
-          "client": "gm",
-          "rule": "30a7e4711b520f6a4397d4a521fee7fc0f58363cc87af098b5c91c8615173a7c"
         }
       },
       "why": "Charge grants advantage on attacks for a minute to a summoned creature when casting conjuration",
@@ -29558,6 +29558,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T20:15:12.400Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-shadowfell-shard",
+          "client": "gm",
+          "rule": "f7d44bd99e795c11f61ed740e0849b0a23729c143b6f9c6ead73678bd0574391"
+        },
         "gates": {
           "at": "2026-12-08T19:59:05.562Z",
           "core": "0.301.0",
@@ -29574,14 +29582,6 @@
           "items": {
             "official": "6bf2b343af6f95598321b2088025ba6a758a75fa0bee95336838119be6c7883a"
           }
-        },
-        "played": {
-          "at": "2026-12-08T20:15:12.400Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-item-shadowfell-shard",
-          "client": "gm",
-          "rule": "f7d44bd99e795c11f61ed740e0849b0a23729c143b6f9c6ead73678bd0574391"
         }
       },
       "why": "Curse of a chosen ability score on a target after Metamagic use; choice at use, effects carry no changes",
@@ -36608,11 +36608,62 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T20:32:03.610Z",
+          "core": "0.301.0",
+          "rule": "b3ab9fac524aba4c8f76ff245e1e4c434157ab8fa5c1089fa2033d83ddfd9d65",
+          "emits": "f3b6d94ddc7dfca93ae75dd750cc10fccfb109fcb0b088b4f0727e074b93cdc4",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "3483f2bca33161bee51434cd143cd016d4772cae3b11707e01854f71f167470f"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T20:38:24.715Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-pact-of-the-talisman",
+          "client": "gm",
+          "rule": "b3ab9fac524aba4c8f76ff245e1e4c434157ab8fa5c1089fa2033d83ddfd9d65"
         }
       },
       "why": "Wearer may add a d4 after failing an ability check, limited uses; data has only a bare use.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Right after one of its ability checks, offers the warlock the talisman's activity: one use (proficiency bonus per long rest) is spent and its die is rolled and added to the total.",
+        "entry": {
+          "rollBonus": {
+            "activity": "dnd5eactivity000",
+            "on": [
+              "check"
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r12-01",
+          "at": "2026-12-08T20:31:48.493Z",
+          "leavesNote": "Offered on every check, even one already made when the DC is known: decline then. Only the warlock's own checks; a talisman worn by another creature, its replacement and its ash stay manual."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:option:protection-of-the-talisman",
@@ -36668,11 +36719,57 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T20:32:03.610Z",
+          "core": "0.301.0",
+          "rule": "ad8916c61dfb151671ff839ec8e70125a7e95ee9ee86c3ac5f94f87f193e7e0e",
+          "emits": "fa21cb12a0d0cabec6bb4f1450edf6dec1bdcbcab479c2ece357d5575f11aefb",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "893d8c5760fc44b9fc3fd3ae3ad2af321b4e39f2060716dd333375c240180b6a"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T20:39:51.430Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-protection-of-the-talisman",
+          "client": "gm",
+          "rule": "ad8916c61dfb151671ff839ec8e70125a7e95ee9ee86c3ac5f94f87f193e7e0e"
         }
       },
       "why": "Wearer may add a d4 after failing a saving throw, limited uses; data has only a bare use.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "After a save the engine judges failed, Concentration saves included, offers the warlock the talisman's activity: one use is spent and its die added to the total, which may make it a success.",
+        "entry": {
+          "rollBonus": {
+            "activity": "SHdM3kSPKEH35fBa",
+            "on": [
+              "save",
+              "concentration"
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r12-01",
+          "at": "2026-12-08T20:31:50.274Z",
+          "leavesNote": "Only the warlock's own saves; a talisman worn by another creature, saves the engine does not judge (rolled by hand, death saves) stay manual."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:option:quick-toss",

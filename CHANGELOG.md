@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Tasha's Cauldron of Everything, two more engineered rules, each played on the test world: Pact of the Talisman,
+  Protection of the Talisman.
 - Tasha's Cauldron of Everything, four more engineered rules, each played on the test world: Guardian Emblem,
   Nature's Mantle, Planecaller's Codex, Shadowfell Shard.
 - Tasha's Cauldron of Everything, six more engineered rules, each played on the test world: Song of Victory,
