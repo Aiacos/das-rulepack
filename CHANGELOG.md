@@ -14,6 +14,9 @@
 - Adventures in Faerûn, nine monster rules played: Tail (Biha Babir), Determined Survivor (cultist of Bane), Culling Aura
   (Dead Three scion), Drow Hand Crossbow (drow of Lolth), Tyrant's Blade (Karas Chembryl), Inspiring Presence (Queen
   Forfallen), Time-Warping Breath (spirit dragon wyrmling), Disrupt Life (Valindra Shadowmantle), Stinger (werewyvern).
+- Adventures in Faerûn, three more played: Stoke Paranoia (Zlan, the charm ends when Zlan drops to 0), Cursed Blade
+  (cultist of Bhaal, Advantage against a wounded foe) and Hooves (nimblewright steed, the extra die and Prone after a
+  20-foot run). The Hooves rule no longer claims to bar the item's separate damage activity: that refusal was not seen.
 - Dungeon Master's Guide, eight item rules played: Axe of the Dwarvish Lords, Book of Exalted Deeds, Dark Shard Amulet,
   Potion of Fire Breath, Quaal's Feather Token (Whip), Sphere of Annihilation, Tome of the Stilled Tongue, Wave.
 - Forge of the Artificer, Mind Curse (Dreaming Dark infiltrator) played, four checks: the cursed creature attacks the

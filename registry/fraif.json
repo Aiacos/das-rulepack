@@ -6230,6 +6230,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T23:55:42.031Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-biha-babir-action-tail-marid-form-only",
+          "client": "gm",
+          "rule": "705be2035a9d32584a0f8d798e5d2f2fada140f43b6f99c5393122213d61e6b5"
+        },
         "reading": {
           "at": "2026-12-07T23:49:48.908Z",
           "core": "0.301.0",
@@ -6261,14 +6269,6 @@
           "items": {
             "official": "fa8514394fc87c5657a490651a50b4ba42a08d7d54cf2427df2ce5a15c660dcf"
           }
-        },
-        "played": {
-          "at": "2026-12-07T23:55:42.031Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "fraif/fraif-monster-biha-babir-action-tail-marid-form-only",
-          "client": "gm",
-          "rule": "705be2035a9d32584a0f8d798e5d2f2fada140f43b6f99c5393122213d61e6b5"
         }
       },
       "why": "Prone applies only if the target is Huge or smaller; data applies prone unconditionally.",
@@ -7258,6 +7258,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-07T23:57:25.740Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-cultist-of-bane-trait-determined-survivor",
+          "client": "gm",
+          "rule": "c30bbf51ec17970b769c02e5c2721b7f5317a4a7aed9cedad35e285badc88450"
+        },
         "reading": {
           "at": "2026-12-07T23:49:48.914Z",
           "core": "0.301.0",
@@ -7289,14 +7297,6 @@
           "items": {
             "official": "02d293c199c18a4b34b4d12234f09a99abf66fea3aea79db1c708aeb2a2fd6d4"
           }
-        },
-        "played": {
-          "at": "2026-12-07T23:57:25.740Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "fraif/fraif-monster-cultist-of-bane-trait-determined-survivor",
-          "client": "gm",
-          "rule": "c30bbf51ec17970b769c02e5c2721b7f5317a4a7aed9cedad35e285badc88450"
         }
       },
       "why": "Turn-start healing only while Bloodied with at least 1 HP; the heal activity has no condition.",
@@ -7382,7 +7382,7 @@
       "edition": "2024",
       "owner": "Cultist of Bhaal",
       "section": "action",
-      "identifier": "",
+      "identifier": "fraif-cultist-of-bhaal-cursed-blade",
       "page": 255,
       "srd": false,
       "text": {
@@ -7441,11 +7441,89 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T00:38:41.079Z",
+          "core": "0.301.0",
+          "rule": "a49722d2d4962ff58a97aaab84afd2f348277591c8b4a92df74b0d1e55283522",
+          "item": "06b0aa668450ae93b4c65e861378644fc29b5f7b69df0b848d4db4e14134588e",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "cursed-blade",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T00:38:41.079Z",
+          "core": "0.301.0",
+          "rule": "a49722d2d4962ff58a97aaab84afd2f348277591c8b4a92df74b0d1e55283522",
+          "emits": "49a974399a15c7c3d6cd8bfe3665295d9a8910fdb7dac1fe86085fb299212381",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "06b0aa668450ae93b4c65e861378644fc29b5f7b69df0b848d4db4e14134588e"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:48:42.480Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-cultist-of-bhaal-action-cursed-blade",
+          "client": "gm",
+          "rule": "a49722d2d4962ff58a97aaab84afd2f348277591c8b4a92df74b0d1e55283522"
         }
       },
       "why": "Advantage on the attack against a wounded target and the returning weapon; data lacks the condition.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "XgyI7nMMlkBTtKmp": "fraif-cultist-of-bhaal-cursed-blade"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Attacks with this blade roll with Advantage against a target below its hit point maximum.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "if": {
+                "all": [
+                  {
+                    "activity.id": "Kg1s4ab6OfgHh3zs"
+                  },
+                  {
+                    "target.wounded": true
+                  }
+                ]
+              },
+              "do": [
+                {
+                  "type": "advantage"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-fraif-r1-03",
+          "at": "2026-12-08T00:38:29.180Z",
+          "leavesNote": "The weapon coming back after a throw needs nothing: Foundry never takes a monster's weapon away when it is thrown."
+        },
+        "origin": "Cultist of Bhaal"
+      },
+      "state": "played"
     },
     {
       "key": "fraif:monster:cultist-of-bhaal/action/multiattack",
@@ -8213,6 +8291,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T00:00:24.244Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-dead-three-scion-trait-culling-aura",
+          "client": "gm",
+          "rule": "7a2b3fe91025b39a8b353313f676cd13936f1bc44aca4b7f0e764b596404feb6"
+        },
         "reading": {
           "at": "2026-12-07T23:49:48.919Z",
           "core": "0.301.0",
@@ -8245,14 +8331,6 @@
           "items": {
             "official": "6e852c8f210dce90e6c468a083f48461734b6d42fe24ec388b1c4f7ae3cf5114"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:00:24.244Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "fraif/fraif-monster-dead-three-scion-trait-culling-aura",
-          "client": "gm",
-          "rule": "7a2b3fe91025b39a8b353313f676cd13936f1bc44aca4b7f0e764b596404feb6"
         }
       },
       "why": "End-of-turn emanation aura limited to Bloodied creatures; the save activity is not conditioned on that.",
@@ -9842,6 +9920,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T00:02:15.849Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-drow-of-lolth-action-drow-hand-crossbow",
+          "client": "gm",
+          "rule": "226282d547c80db0b6a33ea0b9ed2995aafca0e8707a6fefa19f875fcd1faa08"
+        },
         "reading": {
           "at": "2026-12-07T23:49:48.929Z",
           "core": "0.301.0",
@@ -9876,14 +9962,6 @@
           "items": {
             "official": "d29c45021dafdea17e7189204b75e3bc363b5dd3f070322e7673f4331c8128a5"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:02:15.849Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "fraif/fraif-monster-drow-of-lolth-action-drow-hand-crossbow",
-          "client": "gm",
-          "rule": "226282d547c80db0b6a33ea0b9ed2995aafca0e8707a6fefa19f875fcd1faa08"
         }
       },
       "why": "Unconscious only on failing by 5 or more and ends on damage or waking; data applies Unconscious unconditionally.",
@@ -11235,6 +11313,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T00:04:05.949Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-karas-chembryl-action-tyrants-blade",
+          "client": "gm",
+          "rule": "c65008150a9c083e734c98afac8d5c4020df624e0a934fa4550da0f65687f19a"
+        },
         "reading": {
           "at": "2026-12-07T23:49:48.933Z",
           "core": "0.301.0",
@@ -11267,14 +11353,6 @@
           "items": {
             "official": "8e6bcfe627c0cf187869cd58ac878cf10e3d3abc25ccc6894a2e451e7b213c1b"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:04:05.949Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "fraif/fraif-monster-karas-chembryl-action-tyrants-blade",
-          "client": "gm",
-          "rule": "c65008150a9c083e734c98afac8d5c4020df624e0a934fa4550da0f65687f19a"
         }
       },
       "why": "Extra psychic damage only if the target is already Frightened, otherwise the status; data has both unconditionally.",
@@ -12828,7 +12906,7 @@
       "edition": "2024",
       "owner": "Nimblewright Steed",
       "section": "action",
-      "identifier": "",
+      "identifier": "fraif-nimblewright-steed-hooves",
       "page": 267,
       "srd": false,
       "text": {
@@ -12892,11 +12970,98 @@
               "trigger-filter"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T00:38:41.105Z",
+          "core": "0.301.0",
+          "rule": "bffdfa74a58b033c153a9b14d0d86365861b928344c7ee94519fa505a2c2b834",
+          "item": "b0515d2c50523be934eff2a5171e7344f886bcc61c37d9e66a48e4bd6dd53386",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "hooves",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T00:38:41.105Z",
+          "core": "0.301.0",
+          "rule": "bffdfa74a58b033c153a9b14d0d86365861b928344c7ee94519fa505a2c2b834",
+          "emits": "04c6f8cd2b6353485a6e1a71c606cb1e4dda285583ae6958e27637f718b260e9",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b0515d2c50523be934eff2a5171e7344f886bcc61c37d9e66a48e4bd6dd53386"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T00:48:43.181Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-nimblewright-steed-action-hooves",
+          "client": "gm",
+          "rule": "bffdfa74a58b033c153a9b14d0d86365861b928344c7ee94519fa505a2c2b834"
         }
       },
       "why": "Bonus damage and Prone only if it moved straight toward the target beforehand and size-limited; data applies them unconditionally.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "6QT5WotOgpcztHWT": "fraif-nimblewright-steed-hooves"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "After a straight 20-foot run at its foe, a hoof hit gains an extra d8 bludgeoning and knocks a foe of Huge size or less Prone.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preDamageRoll",
+              "if": {
+                "activity.id": "MI6ZVfnQFH3EFnUu",
+                "source.chargedFeet": 20
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "1d8",
+                  "damageType": "bludgeoning"
+                }
+              ]
+            },
+            {
+              "on": "hit",
+              "if": {
+                "source.chargedFeet": 20,
+                "target.sizeAtMost": "huge"
+              },
+              "do": [
+                {
+                  "type": "status",
+                  "status": "prone"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-fraif-r1-06",
+          "at": "2026-12-08T00:38:31.706Z",
+          "leavesNote": "The engine judges the run from the turn's movement history; a run it cannot see gives no bonus. The separate extra-damage activity is not barred: do not use it by hand too."
+        },
+        "origin": "Nimblewright Steed"
+      },
+      "state": "played"
     },
     {
       "key": "fraif:monster:nimblewright-steed/bonus/nimble-movement",
@@ -14340,6 +14505,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T00:07:14.379Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-queen-forfallen-trait-inspiring-presence",
+          "client": "gm",
+          "rule": "22f8faf652e024c3079f8f2799047640897c04b3c658bbdd791d8ee0f0656608"
+        },
         "reading": {
           "at": "2026-12-07T23:49:48.946Z",
           "core": "0.301.0",
@@ -14371,14 +14544,6 @@
           "items": {
             "official": "eec101b957e4b218cb1fd07dd697f718d6362a3f6627c8d3b3b824f5fbafb4a0"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:07:14.379Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "fraif/fraif-monster-queen-forfallen-trait-inspiring-presence",
-          "client": "gm",
-          "rule": "22f8faf652e024c3079f8f2799047640897c04b3c658bbdd791d8ee0f0656608"
         }
       },
       "why": "Aura giving chosen allies advantage on attacks, off while the source is incapacitated.",
@@ -16967,6 +17132,14 @@
             }
           }
         },
+        "played": {
+          "at": "2026-12-08T00:08:36.646Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-spirit-dragon-wyrmling-action-time-warping-breath",
+          "client": "gm",
+          "rule": "2ea737702b4863e6b68241d169a3223f85cf3bac5f1e57e779bf312f0c652454"
+        },
         "reading": {
           "at": "2026-12-07T23:50:17.922Z",
           "core": "0.301.0",
@@ -16998,14 +17171,6 @@
           "items": {
             "official": "e4cb535e1b790785b4ab7b1cf8ad41c1deb638425de99ad1b5bd318d6d71d4b2"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:08:36.646Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "fraif/fraif-monster-spirit-dragon-wyrmling-action-time-warping-breath",
-          "client": "gm",
-          "rule": "2ea737702b4863e6b68241d169a3223f85cf3bac5f1e57e779bf312f0c652454"
         }
       },
       "sources": {
@@ -18231,6 +18396,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T00:09:58.461Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-valindra-shadowmantle-legendary-disrupt-life",
+          "client": "gm",
+          "rule": "3d2880689e85b7e38cecb6fcb59d819b08d293c416a0bd516af8af3b63fcfe43"
+        },
         "reading": {
           "at": "2026-12-07T23:50:17.931Z",
           "core": "0.301.0",
@@ -18262,14 +18435,6 @@
           "items": {
             "official": "c097c67034fb7b65ae1db56d0167f69c69527da65a51e90f60fefa3bbbd442be"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:09:58.461Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "fraif/fraif-monster-valindra-shadowmantle-legendary-disrupt-life",
-          "client": "gm",
-          "rule": "3d2880689e85b7e38cecb6fcb59d819b08d293c416a0bd516af8af3b63fcfe43"
         }
       },
       "why": "Area save excluding undead, half on success, and a reuse restriction; filter needs a rule.",
@@ -18980,6 +19145,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T00:11:46.239Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-werewyvern-action-stinger-wyvern-or-hybrid-form-only",
+          "client": "gm",
+          "rule": "e426853a0af2b3eeb75bb36a529911865c27b4d6ceb661bd357b71ad570dbb5f"
+        },
         "reading": {
           "at": "2026-12-07T23:50:17.936Z",
           "core": "0.301.0",
@@ -19012,14 +19185,6 @@
           "items": {
             "official": "3245ed6844dd3e78e74811fcad8baf05e98ef4482c68f45be05b7feba3a88112"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:11:46.239Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "fraif/fraif-monster-werewyvern-action-stinger-wyvern-or-hybrid-form-only",
-          "client": "gm",
-          "rule": "e426853a0af2b3eeb75bb36a529911865c27b4d6ceb661bd357b71ad570dbb5f"
         }
       },
       "why": "Attack with poison rider, follow-up save for a curse, and a death-trigger transformation for humanoids.",
@@ -20306,7 +20471,7 @@
       "edition": "2024",
       "owner": "Zlan",
       "section": "legendary",
-      "identifier": "",
+      "identifier": "fraif-zlan-stoke-paranoia",
       "page": 287,
       "srd": false,
       "text": {
@@ -20358,11 +20523,72 @@
               "no-key"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-08T00:37:37.933Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-zlan-legendary-stoke-paranoia",
+          "client": "gm",
+          "rule": "cbac2a867663e417f75bb73a64a64930c96e99dfc20f71ae703b3875378e5c2f"
+        },
+        "reading": {
+          "at": "2026-12-08T00:29:21.305Z",
+          "core": "0.301.0",
+          "rule": "cbac2a867663e417f75bb73a64a64930c96e99dfc20f71ae703b3875378e5c2f",
+          "item": "ef6cc9b4cb1e56470cf9cf8a32b621c5044d4069d695cc220c79916e7a6c6c2c",
+          "delta": [
+            "endsWhen"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "stoke-paranoia",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T00:29:21.305Z",
+          "core": "0.301.0",
+          "rule": "cbac2a867663e417f75bb73a64a64930c96e99dfc20f71ae703b3875378e5c2f",
+          "emits": "079946f47abe974a9434ec62c1c620b29f104d7a3d52c28c94b5305362384aeb",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ef6cc9b4cb1e56470cf9cf8a32b621c5044d4069d695cc220c79916e7a6c6c2c"
+          }
         }
       },
       "why": "Conditional disadvantage on the save, charm lasting until the caster dies, no-ally rider, and a reuse lockout; data has only a save, half damage and plain charm.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "8rKGjLScrbdZJ9YW": "fraif-zlan-stoke-paranoia"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The charm this legendary action places ends on every bearer as soon as Zlan drops to 0 HP, not only after its minute.",
+        "entry": {
+          "endsWhen": {
+            "zeroHp": "caster"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-fraif-r3-05",
+          "at": "2026-12-08T00:29:11.573Z",
+          "leavesNote": "Disadvantage on the save for a target holding or wearing chardalyn, the charmed target treating no one as an ally, and the lockout until Zlan's next turn are left to the GM."
+        },
+        "origin": "Zlan"
+      },
+      "state": "played"
     },
     {
       "key": "fraif:monster:zlan/trait/chardalyn-sense",

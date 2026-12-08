@@ -924,13 +924,6 @@
     "confidence": 0.8
   },
   {
-    "key": "fraif:monster:cultist-of-bhaal/action/cursed-blade",
-    "reason": "person",
-    "by": "drafter-w13-21",
-    "why": "advantage against a wounded target needs an advantage step, which drafter triggers do not take",
-    "confidence": 0.85
-  },
-  {
     "key": "fraif:monster:cultist-of-myrkul/trait/nearer-to-the-dead",
     "reason": "person",
     "by": "drafter-w13-21",
@@ -991,13 +984,6 @@
     "reason": "person",
     "by": "drafter-w13-22",
     "why": "the engine reads the reaction with proficiency and no melee limit; the text wants a flat 2 on melee hits, changing it is a person's",
-    "confidence": 0.85
-  },
-  {
-    "key": "fraif:monster:nimblewright-steed/action/hooves",
-    "reason": "person",
-    "by": "drafter-w13-22",
-    "why": "the extra damage and fall need a straight 20-foot charge before the hit: no condition fact a drafter may write",
     "confidence": 0.85
   },
   {
@@ -1097,13 +1083,6 @@
     "by": "drafter-w13-23",
     "why": "it uses one of two other attacks of the creature, picked at use: no drafter key names another item's attack",
     "confidence": 0.85
-  },
-  {
-    "key": "fraif:monster:zlan/legendary/stoke-paranoia",
-    "reason": "person",
-    "by": "drafter-w13-23",
-    "why": "what the data lacks (disadvantage for a chardalyn holder, charm ending at the user's death, the ally rider, the lockout) has no drafter key",
-    "confidence": 0.8
   },
   {
     "key": "frhof:feat:boon-of-bountiful-health",

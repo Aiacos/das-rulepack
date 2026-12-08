@@ -279,6 +279,39 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "fraif-cultist-of-bhaal-cursed-blade",
+    "name": "Cursed Blade",
+    "page": 255,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Cultist of Bhaal",
+    "adds": "Attacks with this blade roll with Advantage against a target below its hit point maximum.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "if": {
+            "all": [
+              {
+                "activity.id": "Kg1s4ab6OfgHh3zs"
+              },
+              {
+                "target.wounded": true
+              }
+            ]
+          },
+          "do": [
+            {
+              "type": "advantage"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "fraif-dead-three-scion-culling-aura",
     "name": "Culling Aura",
     "page": 256,
@@ -387,6 +420,48 @@ export const RULES = book(BOOK, [
     },
     "partial": {
       "no-key": 1
+    }
+  },
+
+  {
+    "identifier": "fraif-nimblewright-steed-hooves",
+    "name": "Hooves",
+    "page": 267,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Nimblewright Steed",
+    "adds": "After a straight 20-foot run at its foe, a hoof hit gains an extra d8 bludgeoning and knocks a foe of Huge size or less Prone.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "if": {
+            "activity.id": "MI6ZVfnQFH3EFnUu",
+            "source.chargedFeet": 20
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "1d8",
+              "damageType": "bludgeoning"
+            }
+          ]
+        },
+        {
+          "on": "hit",
+          "if": {
+            "source.chargedFeet": 20,
+            "target.sizeAtMost": "huge"
+          },
+          "do": [
+            {
+              "type": "status",
+              "status": "prone"
+            }
+          ]
+        }
+      ]
     }
   },
 
@@ -547,6 +622,22 @@ export const RULES = book(BOOK, [
           ]
         }
       ]
+    }
+  },
+
+  {
+    "identifier": "fraif-zlan-stoke-paranoia",
+    "name": "Stoke Paranoia",
+    "page": 287,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Zlan",
+    "adds": "The charm this legendary action places ends on every bearer as soon as Zlan drops to 0 HP, not only after its minute.",
+    "entry": {
+      "endsWhen": {
+        "zeroHp": "caster"
+      }
     }
   }
 ]);
