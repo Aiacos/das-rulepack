@@ -31,7 +31,7 @@ export default handWritten(json, async (h) => {
   const kiIdentifier = await h.script(`const i = ${actor}.items.get(${JSON.stringify(kiId)});
     await i?.update({ "system.uses.max": "5", "system.uses.spent": 0 }); return i?.system.identifier ?? null;`);
   h.log(`monk class ${monkClass}, Ki feature identifier ${kiIdentifier}`);
-  h.expect(kiIdentifier === "ki", "check 1: the Ki feature the item consumes carries the identifier the rule's payment names");
+  h.expect(kiIdentifier === "monks-focus", "check 1: the Ki feature the item consumes carries the identifier the rule's payment names");
   const strikeId = await h.give(monk, STRIKE);
   const itemId = await h.give(monk, ITEM);
   await h.pause(1500);

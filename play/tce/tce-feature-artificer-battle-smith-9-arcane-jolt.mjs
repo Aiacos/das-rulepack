@@ -5,6 +5,9 @@ const json = (await import("./tce-feature-artificer-battle-smith-9-arcane-jolt.j
 // An Unarmed Strike (dnd5e 2024 Player's Handbook) for the artificer's attack: one attack roll, settled by the engine.
 const STRIKE = "Compendium.dnd-players-handbook.classes.Item.phbmnkUnarmedStr";
 const JOLT = "Compendium.dnd-tashas-cauldron.tcoe-character-options.Item.tcoebatArcaneJol";
+// The class and subclass the item's damage reads its dice from (@scale.battle-smith.jolt), lent for the run.
+const ARTIFICER = "Compendium.dnd-tashas-cauldron.tcoe-character-options.Item.tcoeArtificer000";
+const BATTLE_SMITH = "Compendium.dnd-tashas-cauldron.tcoe-character-options.Item.tcoeBattleSmith0";
 
 // covers: on a hit the engine offers the feature; taken, one use is spent and its force dice join the strike's damage.
 export default handWritten(json, async (h) => {
@@ -13,6 +16,8 @@ export default handWritten(json, async (h) => {
   // Beside the artificer: an Unarmed Strike reaches 5 feet.
   const target = await h.target("mmBanditCaptain0", "Lanceur");
   if (!target) return;
+  await ctx.ensureItem(artificer, ARTIFICER, { system: { levels: 9 } });
+  await h.give(artificer, BATTLE_SMITH);
   const strikeId = await h.give(artificer, STRIKE);
   const joltId = await h.give(artificer, JOLT);
   await h.pause(1500);

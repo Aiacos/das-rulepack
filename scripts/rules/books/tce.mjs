@@ -260,6 +260,23 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "tce-arcane-jolt",
+    "name": "Arcane Jolt",
+    "page": 18,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Battle Smith 9",
+    "adds": "When the artificer lands an attack, the engine offers the item's force dice for one of its uses, at most once in a turn.",
+    "entry": {
+      "hitRider": {
+        "damage": "zQ5cebwS7cvqyhBW",
+        "oncePerTurn": true
+      }
+    }
+  },
+
+  {
     "identifier": "call-the-hunt",
     "name": "Call the Hunt",
     "page": 24,
@@ -420,6 +437,25 @@ export const RULES = book(BOOK, [
     "entry": {
       "endsWhen": {
         "incapacitated": "caster"
+      }
+    }
+  },
+
+  {
+    "identifier": "tce-hand-of-harm",
+    "name": "Hand of Harm",
+    "page": 49,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Mercy 3",
+    "adds": "An unarmed strike that hits offers the feature once per turn: one Ki use is spent and the item's own Necrotic damage roll joins the hit's damage.",
+    "entry": {
+      "hitRider": {
+        "pays": "monks-focus",
+        "damage": "8kT7HYNwBUKvLnjZ",
+        "unarmed": true,
+        "oncePerTurn": true
       }
     }
   },

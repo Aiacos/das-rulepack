@@ -3117,6 +3117,13 @@
     "confidence": 0.85
   },
   {
+    "key": "tce:feature:artificer/7/flash-of-genius",
+    "reason": "person",
+    "by": "drafter-w13-07",
+    "why": "reaction adding the Int modifier to an ally's check or save: no assertion word for a bonus on another's roll",
+    "confidence": 0.8
+  },
+  {
     "key": "tce:feature:artificer/alchemist/3/experimental-elixir",
     "reason": "low-confidence",
     "by": "drafter-w13-07",
@@ -4429,6 +4436,13 @@
     "by": "drafter-w13-03",
     "why": "a bonus on ranged attacks only, ignoring loading and making ammunition: no key",
     "confidence": 0.85
+  },
+  {
+    "key": "tce:option:repulsion-shield",
+    "reason": "person",
+    "by": "drafter-w13-03",
+    "why": "pushing the attacker by a reaction after a melee hit fits none of the reaction declarations",
+    "confidence": 0.8
   },
   {
     "key": "tce:option:storm-rune",
