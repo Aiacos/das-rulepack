@@ -175,6 +175,113 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "tce-beast-of-the-land-charge",
+    "name": "Charge",
+    "page": 61,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Beast of the Land",
+    "adds": "A Maul hit offers the feature: its d6 of slashing joins the hit's damage, then its Strength save is played and a failure leaves the target Prone.",
+    "entry": {
+      "hitRider": {
+        "damage": "dnd5eactivity000",
+        "save": "dnd5eactivity000",
+        "item": "maul"
+      },
+      "noDamage": [
+        "dnd5eactivity000"
+      ],
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "status",
+              "status": "prone"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "tce-dancing-item-irrepressible-dance",
+    "name": "Irrepressible Dance",
+    "page": 29,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Dancing Item",
+    "adds": "Each creature that begins its turn within the item's 10 ft reach gets the item's speed card, and the item picks the faster or the slower of its two effects; off while the item is Incapacitated.",
+    "entry": {
+      "choice": {
+        "effects": "one"
+      },
+      "emanation": {
+        "on": "turnStart",
+        "activity": "dnd5eactivity000"
+      }
+    }
+  },
+
+  {
+    "identifier": "tce-steel-defender-deflect-attack",
+    "name": "Deflect Attack",
+    "page": 19,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Steel Defender",
+    "adds": "When a hostile creature next to the defender is about to attack someone else, the defender is offered its Reaction, and taking it puts Disadvantage on that roll.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "enemyAttacks",
+          "if": {
+            "source.nearSelf": {
+              "distance": 5,
+              "units": "ft"
+            },
+            "target.isSelf": false,
+            "self.seesSource": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "dnd5eactivity000"
+            },
+            {
+              "type": "disadvantage"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "tce-wildfire-spirit-fiery-teleportation",
+    "name": "Fiery Teleportation",
+    "page": 40,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Wildfire Spirit",
+    "adds": "Using the action teleports the spirit up to the activity's 15 ft range, with the fire burst laid on the square it vacates (spirit excluded); a passed save takes no damage.",
+    "entry": {
+      "saveDamage": {
+        "dnd5eactivity000": "none"
+      },
+      "teleport": {
+        "activity": "dnd5eactivity000",
+        "area": "left"
+      }
+    }
+  },
+
+  {
     "identifier": "tashas-otherworldly-guise",
     "name": "Tasha's Otherworldly Guise",
     "page": 116,

@@ -27065,7 +27065,7 @@
       "edition": "2014",
       "owner": "Beast of the Land",
       "section": "trait",
-      "identifier": "charge",
+      "identifier": "tce-beast-of-the-land-charge",
       "page": 61,
       "srd": false,
       "text": {
@@ -27140,11 +27140,90 @@
               "trigger-filter"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T14:29:29.059Z",
+          "core": "0.301.0",
+          "rule": "85fed669fd0342636226d27f4ec4900011a6a60880dab985dcec189ec75b6a6c",
+          "item": "5a28c9fa76bebe14f11cdf69ab1f939c741c9fef3eec69903777c4cf4d22bfcc",
+          "delta": [
+            "hitRider",
+            "noDamage",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "charge",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T14:29:29.060Z",
+          "core": "0.301.0",
+          "rule": "85fed669fd0342636226d27f4ec4900011a6a60880dab985dcec189ec75b6a6c",
+          "emits": "3040c53db80d519cd2c87e426c1ab0ce73d563fa3e4170e010f33facaaee3a0c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "5a28c9fa76bebe14f11cdf69ab1f939c741c9fef3eec69903777c4cf4d22bfcc"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T15:07:58.243Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-monster-beast-of-the-land-trait-charge",
+          "client": "gm",
+          "rule": "85fed669fd0342636226d27f4ec4900011a6a60880dab985dcec189ec75b6a6c"
         }
       },
       "why": "data lacks it; extra damage and a prone save only after a straight move of 20 feet then a hit with the named attack",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "YqW8puLc9i6P8NR5": "tce-beast-of-the-land-charge"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A Maul hit offers the feature: its d6 of slashing joins the hit's damage, then its Strength save is played and a failure leaves the target Prone.",
+        "entry": {
+          "hitRider": {
+            "damage": "dnd5eactivity000",
+            "save": "dnd5eactivity000",
+            "item": "maul"
+          },
+          "noDamage": [
+            "dnd5eactivity000"
+          ],
+          "triggers": [
+            {
+              "on": "failedSave",
+              "do": [
+                {
+                  "type": "status",
+                  "status": "prone"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r3-01",
+          "at": "2026-12-08T14:29:13.479Z",
+          "leavesNote": "Whether the beast really ran 20 feet in a straight line before the hit is judged by whoever answers the offer; objects that should skip the save are not filtered."
+        },
+        "origin": "Beast of the Land"
+      },
+      "state": "played"
     },
     {
       "key": "tce:monster:beast-of-the-land/trait/primal-bond",
@@ -28471,7 +28550,7 @@
       "edition": "2014",
       "owner": "Dancing Item",
       "section": "trait",
-      "identifier": "irrepressible-dance",
+      "identifier": "tce-dancing-item-irrepressible-dance",
       "page": 29,
       "srd": false,
       "text": {
@@ -28526,11 +28605,77 @@
               "trigger-filter"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T14:29:29.062Z",
+          "core": "0.301.0",
+          "rule": "1dc79f20ce60af35f05766ef7f445d7ec5c9e6ab9225c9b01002215f442da88f",
+          "item": "35711aa388e96c5e963a76700063888eac2047ec56ed62f616c4084ebe81a22b",
+          "delta": [
+            "choice",
+            "emanation"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "irrepressible-dance",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T14:29:29.062Z",
+          "core": "0.301.0",
+          "rule": "1dc79f20ce60af35f05766ef7f445d7ec5c9e6ab9225c9b01002215f442da88f",
+          "emits": "d66f2eca7eae2d6b7e3f9b01474d8c8322fc3e3356cdddafd9adcebcf9bcda76",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "35711aa388e96c5e963a76700063888eac2047ec56ed62f616c4084ebe81a22b"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T15:09:23.491Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-monster-dancing-item-trait-irrepressible-dance",
+          "client": "gm",
+          "rule": "1dc79f20ce60af35f05766ef7f445d7ec5c9e6ab9225c9b01002215f442da88f"
         }
       },
       "why": "data has movement effects but the text needs a start-of-turn aura with a use-time choice of faster or slower, ending at turn end",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "jb0lrORzTp8wh9SQ": "tce-dancing-item-irrepressible-dance"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Each creature that begins its turn within the item's 10 ft reach gets the item's speed card, and the item picks the faster or the slower of its two effects; off while the item is Incapacitated.",
+        "entry": {
+          "emanation": {
+            "on": "turnStart",
+            "activity": "dnd5eactivity000"
+          },
+          "choice": {
+            "effects": "one"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r3-02",
+          "at": "2026-12-08T14:29:15.546Z",
+          "leavesNote": "The question offers no way to skip a creature: if the window times out the first option is applied, so the GM removes an unwanted effect by hand."
+        },
+        "origin": "Dancing Item"
+      },
+      "state": "played"
     },
     {
       "key": "tce:monster:elemental-spirit/action/multiattack",
@@ -30490,7 +30635,7 @@
       "edition": "2014",
       "owner": "Steel Defender",
       "section": "reaction",
-      "identifier": "deflect-attack",
+      "identifier": "tce-steel-defender-deflect-attack",
       "page": 19,
       "srd": false,
       "text": {
@@ -30556,11 +30701,90 @@
               "trigger-filter"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T14:29:29.065Z",
+          "core": "0.301.0",
+          "rule": "67e034f148085a6e2372dc99b2ec6637e39bc7a75bb12023dedb1d5bd91f4b4d",
+          "item": "a83772d72c10a8428f9b2df2a95fe3449e318a91c37707bc3261dd6cd28a4b84",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "deflect-attack",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T14:29:29.065Z",
+          "core": "0.301.0",
+          "rule": "67e034f148085a6e2372dc99b2ec6637e39bc7a75bb12023dedb1d5bd91f4b4d",
+          "emits": "a39f55f1c14b04960af52b99b7ee350b39ee3e6806347def2cda5481d40a0887",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "a83772d72c10a8428f9b2df2a95fe3449e318a91c37707bc3261dd6cd28a4b84"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T15:13:45.323Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-monster-steel-defender-reaction-deflect-attack",
+          "client": "gm",
+          "rule": "67e034f148085a6e2372dc99b2ec6637e39bc7a75bb12023dedb1d5bd91f4b4d"
         }
       },
       "why": "data lacks it; reaction imposing disadvantage on a nearby creature's attack, only when aimed at someone else",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "NfC9HJrj1kIymWH2": "tce-steel-defender-deflect-attack"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "When a hostile creature next to the defender is about to attack someone else, the defender is offered its Reaction, and taking it puts Disadvantage on that roll.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "enemyAttacks",
+              "if": {
+                "source.nearSelf": {
+                  "distance": 5,
+                  "units": "ft"
+                },
+                "target.isSelf": false,
+                "self.seesSource": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "dnd5eactivity000"
+                },
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r3-03",
+          "at": "2026-12-08T14:29:17.527Z"
+        },
+        "origin": "Steel Defender"
+      },
+      "state": "played"
     },
     {
       "key": "tce:monster:steel-defender/trait/vigilant",
@@ -30952,7 +31176,7 @@
       "edition": "2014",
       "owner": "Wildfire Spirit",
       "section": "action",
-      "identifier": "fiery-teleportation",
+      "identifier": "tce-wildfire-spirit-fiery-teleportation",
       "page": 40,
       "srd": false,
       "text": {
@@ -31032,11 +31256,77 @@
               "use-time-choice"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T14:29:29.067Z",
+          "core": "0.301.0",
+          "rule": "7ad01dfc8e852805639004ba0fd32f1a1b5e6dded71eff425e67ac0ee80c7298",
+          "item": "ec591e53e63fc226bda37bfa611b8ceae546094b4d659df30fbdfcffb9ac4e98",
+          "delta": [
+            "saveDamage",
+            "teleport"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "fiery-teleportation",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T14:29:29.067Z",
+          "core": "0.301.0",
+          "rule": "7ad01dfc8e852805639004ba0fd32f1a1b5e6dded71eff425e67ac0ee80c7298",
+          "emits": "7606c68f1adb0291b95d11b6ebe97ba45a6883a27a28ec6b138dfe1402a92cc9",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ec591e53e63fc226bda37bfa611b8ceae546094b4d659df30fbdfcffb9ac4e98"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T15:16:36.431Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-monster-wildfire-spirit-action-fiery-teleportation",
+          "client": "gm",
+          "rule": "7ad01dfc8e852805639004ba0fd32f1a1b5e6dded71eff425e67ac0ee80c7298"
         }
       },
       "why": "data lacks it; needs a teleport of allies followed by a dexterity save for damage on creatures near the origin space",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "7YJU0jxReRQ14Y2y": "tce-wildfire-spirit-fiery-teleportation"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Using the action teleports the spirit up to the activity's 15 ft range, with the fire burst laid on the square it vacates (spirit excluded); a passed save takes no damage.",
+        "entry": {
+          "teleport": {
+            "activity": "dnd5eactivity000",
+            "area": "left"
+          },
+          "saveDamage": {
+            "dnd5eactivity000": "none"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r3-04",
+          "at": "2026-12-08T14:29:19.548Z",
+          "leavesNote": "Willing allies next to the spirit who go along are moved by hand before the use, so the burst does not catch them; the save DC of the summoner is the item's own."
+        },
+        "origin": "Wildfire Spirit"
+      },
+      "state": "played"
     },
     {
       "key": "tce:monster:wildfire-spirit/action/flame-seed",

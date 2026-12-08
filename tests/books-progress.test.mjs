@@ -197,7 +197,11 @@ describe("progress by rulebook", () => {
     const block = renderRules();
     // As shown: the name, with its origin (a creature, a subclass…) when it has one, so "Claw (Ghast)" is not "Claw (Ghoul)".
     const shown = rule => (rule.origin ? `${rule.name} (${rule.origin})` : rule.name);
-    for ( const rule of RULES ) expect(block.split(`| ${shown(rule)} |`).length - 1, rule.identifier).toBe(1);
+    // Two rulebooks can print the same creature with the same feature (the Steel Defender's Deflect Attack, in Tasha and in
+    // Forge of the Artificer): each is a rule of its own, under its own book, so a label has as many rows as rules that show it.
+    const sharing = new Map();
+    for ( const rule of RULES ) sharing.set(shown(rule), (sharing.get(shown(rule)) ?? 0) + 1);
+    for ( const rule of RULES ) expect(block.split(`| ${shown(rule)} |`).length - 1, rule.identifier).toBe(sharing.get(shown(rule)));
     const held = heldRules();
     for ( const row of held ) {
       expect(block.split(`| ${shown(row)} | ${kindLabel(row.kind)} | p.${row.page} | Held: ${HELD_REASONS[row.because]} |`)

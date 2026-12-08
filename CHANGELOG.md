@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Tasha's Cauldron of Everything, the first four engineered monster rules, each played on the test world: Charge (Beast
+  of the Land), Irrepressible Dance (dancing item), Deflect Attack (steel defender) and Fiery Teleportation (wildfire
+  spirit). They act on the activity dnd5e builds for the module's pre-activities items (`dnd5eactivity000`).
 - World of Warcraft: Spellfreeze Breath of the blue dragonflight whelp, the drake's played rule on the whelp's own item,
   played on the test world.
 - World of Warcraft, five more engineered monster rules, each played on the test world: Spellfreeze Breath (blue
