@@ -677,6 +677,55 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "protective-field",
+    "name": "Protective Field",
+    "page": 42,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Psi Warrior 3",
+    "adds": "Before damage lands on the psi warrior, or when a seen ally within 30 feet is hit, the reaction is offered: its heal roll comes off the damage and one Psionic Energy die is spent.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "takesDamage",
+          "do": [
+            {
+              "type": "use",
+              "activity": "Et7gfRbBAX0A1li6",
+              "target": "self"
+            },
+            {
+              "type": "reduce"
+            }
+          ]
+        },
+        {
+          "on": "allyIsHit",
+          "if": {
+            "target.nearSelf": {
+              "distance": 30,
+              "units": "ft"
+            },
+            "target.isSelf": false,
+            "self.seesTarget": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "Et7gfRbBAX0A1li6",
+              "target": "target"
+            },
+            {
+              "type": "reduce"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "psionic-strike",
     "name": "Psionic Strike",
     "page": 42,
@@ -716,6 +765,123 @@ export const RULES = book(BOOK, [
           "whenEmpty": "psi-powered-leap"
         }
       }
+    }
+  },
+
+  {
+    "identifier": "giants-might",
+    "name": "Giant's Might",
+    "page": 44,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Rune Knight 3",
+    "adds": "While the rune knight carries the item's effect, its first weapon or unarmed hit on its own turn adds a die of the weapon's type: d6, d8 with Great Stature, d10 with Runic Juggernaut.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "oncePerTurn": true,
+          "if": {
+            "activity.isAttack": true,
+            "activity.isWeapon": true,
+            "source.onOwnTurn": true,
+            "source.hasEffect": "giants-might",
+            "not": {
+              "any": [
+                {
+                  "source.hasFeature": "great-stature"
+                },
+                {
+                  "source.hasFeature": "runic-juggernaut"
+                }
+              ]
+            }
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "1d6",
+              "damageType": "weapon"
+            }
+          ]
+        },
+        {
+          "on": "preDamageRoll",
+          "oncePerTurn": true,
+          "if": {
+            "activity.isAttack": true,
+            "activity.isWeapon": true,
+            "source.onOwnTurn": true,
+            "source.hasEffect": "giants-might",
+            "source.hasFeature": "great-stature",
+            "not": {
+              "source.hasFeature": "runic-juggernaut"
+            }
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "1d8",
+              "damageType": "weapon"
+            }
+          ]
+        },
+        {
+          "on": "preDamageRoll",
+          "oncePerTurn": true,
+          "if": {
+            "activity.isAttack": true,
+            "activity.isWeapon": true,
+            "source.onOwnTurn": true,
+            "source.hasEffect": "giants-might",
+            "source.hasFeature": "runic-juggernaut"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "1d10",
+              "damageType": "weapon"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "runic-shield",
+    "name": "Runic Shield",
+    "page": 44,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Rune Knight 7",
+    "adds": "When a creature the knight sees within 60 feet is hit, the engine offers the feature's reaction; taken, the attack roll is rolled again and the new total decides the hit.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "allyIsHit",
+          "if": {
+            "target.nearSelf": {
+              "distance": 60,
+              "units": "ft"
+            },
+            "target.isSelf": false,
+            "self.seesTarget": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "Rgx0fGGb6ygXDHoc",
+              "target": "target"
+            },
+            {
+              "type": "reroll"
+            }
+          ]
+        }
+      ]
     }
   },
 
