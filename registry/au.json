@@ -7415,6 +7415,14 @@
           "at": "2026-12-01T10:51:37.878Z",
           "confidence": 0.8
         },
+        "played": {
+          "at": "2026-12-08T22:34:06.704Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "au/au-item-tramontane-armor",
+          "client": "gm",
+          "rule": "c05077f4c81501590655fee85ced74452d5c67eebe71cc3ef70c0ca8d3c0ba3a"
+        },
         "gates": {
           "at": "2026-12-08T22:30:07.718Z",
           "core": "0.301.0",
@@ -7431,14 +7439,6 @@
           "items": {
             "official": "cab7f69fea974bcb8cc120421168b4a07bced75c415c79ed00e711292009b2fe"
           }
-        },
-        "played": {
-          "at": "2026-12-08T22:34:06.704Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "au/au-item-tramontane-armor",
-          "client": "gm",
-          "rule": "c05077f4c81501590655fee85ced74452d5c67eebe71cc3ef70c0ca8d3c0ba3a"
         }
       },
       "why": "Grappled status exists, but the pull of 20 feet toward the wearer on a failed save is missing; the activation duration is also not tracked",
@@ -17267,7 +17267,7 @@
       "kind": "spell",
       "book": "AU",
       "edition": "2024",
-      "identifier": "illusory-dragon",
+      "identifier": "au-illusory-dragon",
       "page": 40,
       "srd": false,
       "text": {
@@ -17314,10 +17314,61 @@
           "by": "triage-w14-31",
           "at": "2026-12-01T10:51:41.743Z",
           "confidence": 0.8
+        },
+        "gates": {
+          "at": "2026-12-08T22:43:51.406Z",
+          "core": "0.301.0",
+          "rule": "0b27cb866998d399697fce7ed952a0d0b0f16b6ae1e3c71bdf973727ab9e54ca",
+          "emits": "96750759c16bf543c73ac3cb3c84dc3d866173fb7e43f8693b84fcc142513a4a",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "946aa5e11fc797d604da6fdc2cbd978f60fb9f8a2857d69617a97621e2631a8a"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T22:48:03.288Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "au/au-spell-illusory-dragon",
+          "client": "gm",
+          "rule": "0b27cb866998d399697fce7ed952a0d0b0f16b6ae1e3c71bdf973727ab9e54ca"
         }
       },
       "why": "Summon with immunity, frightened save on appearance with repeat on losing sight, bonus action move and cone breath, damage type choice; data lacks these.",
-      "state": "triaged"
+      "sources": {
+        "aunIllusoryDralw": "au-illusory-dragon"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The illusion is a piloted summon with no turn of its own: for a Bonus Action on the caster's turn it moves up to 60 ft and uses one of its activities (the breath); its use in the cast turn is free.",
+        "entry": {
+          "summon": {
+            "initiative": "after",
+            "pilot": {
+              "cost": "bonus",
+              "distance": 60,
+              "units": "ft",
+              "onCast": "use"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-au-r3-01",
+          "at": "2026-12-08T22:43:43.637Z",
+          "leavesNote": "The free use in the cast turn is meant for the appearance save, not the breath; moving again after the breath, and Advantage for a creature that saw through the illusion, stay with the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "au:spell:inflict-doubt",

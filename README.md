@@ -42,7 +42,7 @@ Install and enable DAS · Core (`dnd5e-combat`) first: the pack only adds rules 
 ## ✨ What it covers
 
 <!-- auto:summary -->
-**483 rules** from **15 rulebooks**: 421 played in a running world, 62 validated by the engine's
+**484 rules** from **15 rulebooks**: 422 played in a running world, 62 validated by the engine's
 validator but not played.
 The full list, book by book — what each rule adds, where it is handled, how far it was checked: **[docs/RULES.md](https://github.com/Aiacos/das-rulepack/blob/master/docs/RULES.md)**.
 <!-- /auto:summary -->
@@ -70,8 +70,8 @@ The counts and their methods are in `docs/books.json`; the "This pack" column is
 
 | | Books | Entries | DAS · Core | This pack | Core + pack | Monsters resolved |
 |---|---:|---:|---:|---:|---|---:|
-| **All rulebooks** | **43** | **8022** | **2465** | **477 (+4)** | `███████░░░░░░░░░░░░░` 37% | **1232 / 2620** |
-| A. Official Foundry module | 10 | 3754 | 1266 | 381 (+3) | `█████████░░░░░░░░░░░` 44% | 546 / 841 |
+| **All rulebooks** | **43** | **8022** | **2465** | **478 (+4)** | `███████░░░░░░░░░░░░░` 37% | **1232 / 2620** |
+| A. Official Foundry module | 10 | 3754 | 1266 | 382 (+3) | `█████████░░░░░░░░░░░` 44% | 546 / 841 |
 | B. Not on Foundry | 33 | 4268 | 1199 | 96 (+1) | `██████░░░░░░░░░░░░░░` 30% | 686 / 1779 |
 
 Entries are spells, class and subclass features, feats, species traits, options, items and monsters. A monster is one entry, counted under DAS · Core when it is fully resolved (no feature of its stat block left open); the last column repeats that share, which is already in the totals and the bars.
@@ -89,10 +89,10 @@ A book reaches 100% here when none of its records is open: each one is automated
 | FRAIF | Forgotten Realms: Adventures in Faerûn | 277 | 27 | 13 | 162 | 75 | `███████░░░` 73% |
 | FRHOF | Forgotten Realms: Heroes of Faerûn | 153 | 0 | 30 | 68 | 55 | `██████░░░░` 64% |
 | XMM | Monster Manual (2025) | 2147 | 294 | 144 | 1389 | 320 | `█████████░` 85% |
-| AU | Arcana Unleashed | 369 | 40 | 2 | 194 | 133 | `██████░░░░` 64% |
+| AU | Arcana Unleashed | 369 | 40 | 3 | 194 | 132 | `██████░░░░` 64% |
 | RHW | Ravenloft: The Horrors Within | 599 | 13 | 20 | 359 | 207 | `███████░░░` 65% |
 | WOW | Dungeons & Dragons: World of Warcraft | 1028 | 2 | 34 | 543 | 449 | `██████░░░░` 56% |
-| **Total** | 10 books | **7499** | **1161** | **385** | **4066** | **1887** | `███████░░░` 75% |
+| **Total** | 10 books | **7499** | **1161** | **386** | **4066** | **1886** | `███████░░░` 75% |
 
 ### A. Published as an official Foundry VTT module
 
@@ -107,10 +107,10 @@ DAS · Core itself automates the official modules it was written against (see th
 | FRAIF | Forgotten Realms: Adventures in Faerûn | 2025 | setting | `dnd-adventures-faerun` | 60 | 23 | 22 | `████████░░` 75% | 23 / 42 |
 | FRHOF | Forgotten Realms: Heroes of Faerûn | 2025 | setting | `dnd-heroes-faerun` | 133 | 0 | 34 | `███░░░░░░░` 26% | — |
 | XMM | Monster Manual (2025) | 2025 | core | `dnd-monster-manual` | 504 | 369 | 103 | `█████████░` 94% | 369 / 503 |
-| AU | Arcana Unleashed | 2026 | — | `dnd-arcana-unleashed` | 238 | 20 | 2 | `█░░░░░░░░░` 9% | 20 / 38 |
+| AU | Arcana Unleashed | 2026 | — | `dnd-arcana-unleashed` | 238 | 20 | 3 | `█░░░░░░░░░` 10% | 20 / 38 |
 | RHW | Ravenloft: The Horrors Within | 2026 | — | `dnd-ravenloft-horrors-within` | 132 | 71 | 22 | `███████░░░` 70% | 37 / 69 |
 | WOW | Dungeons & Dragons: World of Warcraft | 2026 | — | `dnd-world-warcraft` | 405 | 73 | 44 | `███░░░░░░░` 29% | 69 / 125 |
-| **Total** | 10 books |  |  |  | **3754** | **1266** | **381 (+3)** | `████░░░░░░` 44% | **546 / 841** |
+| **Total** | 10 books |  |  |  | **3754** | **1266** | **382 (+3)** | `████░░░░░░` 44% | **546 / 841** |
 
 Not in the rulebook catalogue, measured from the module itself and counted like any other book: Ravenloft: The Horrors Within (RHW; version 2.0.0, the module's own compendia, read from the test world, 2026-11-20); Arcana Unleashed (AU; version 1.0.2, the module's own compendia, read from the files of the installed package, 2026-11-20); Dungeons & Dragons: World of Warcraft (WOW; version 1.1.0, the module's own compendia, read from the files of the installed package, 2026-11-20).
 
@@ -254,11 +254,11 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 </details>
 
 <details>
-<summary><b>AU</b> · Arcana Unleashed — <code>█░░░░░░░░░</code> 9%</summary>
+<summary><b>AU</b> · Arcana Unleashed — <code>█░░░░░░░░░</code> 10%</summary>
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
-| Spells | 33 | 0 | 0 | `░░░░░░░░░░` 0% |
+| Spells | 33 | 0 | 1 | `░░░░░░░░░░` 3% |
 | Class and subclass features | 61 | 0 | 0 | `░░░░░░░░░░` 0% |
 | Feats | 37 | 0 | 0 | `░░░░░░░░░░` 0% |
 | Items | 69 | 0 | 2 | `░░░░░░░░░░` 3% |

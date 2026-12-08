@@ -591,6 +591,7 @@ Published as an official Foundry VTT module (`dnd-arcana-unleashed`).
 |---|---|---|---|---|---|
 | Mage's Manacle | Item | p.120 | The binding save only reaches a creature of size Large or below that is Grappled or Incapacitated; any other is left unaffected. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Spend the daily use by hand after a bind; move the bound creature along with the wearer; delete Restrained to release it; Disintegrate destroying the chain. | table | Played |
 | Tramontane Armor | Item | p.124 | A creature failing the armor's tendril save is dragged in a line toward the wearer, as far as 20 ft, the wearer picking the distance. | table | Played |
+| Illusory Dragon | Spell | p.40 | The illusion is a piloted summon with no turn of its own: for a Bonus Action on the caster's turn it moves up to 60 ft and uses one of its activities (the breath); its use in the cast turn is free. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The free use in the cast turn is meant for the appearance save, not the breath; moving again after the breath, and Advantage for a creature that saw through the illusion, stay with the table. | table | Played |
 
 Held for a person (Ruling R27): gated, not registered with DAS · Core until a person settles them.
 
@@ -887,7 +888,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-483 rules: 421 played, 62 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 63 of them partial (part of the entry left to the table). 376 of them engineered (Ruling R43): proven by a recorded play, not by a review. 230 more held for a person, not shipped (changes the engine's reading: a person decides 17, the engine already does it 90, its identifier would drop engine behaviour 7, not reviewed yet 3, review disagrees 79, reviewer unsure 5, reviewer could not express it 24, engineered (Ruling R43): no recorded play yet 2, the source gives no page: a person supplies it 3).
+484 rules: 422 played, 62 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 63 of them partial (part of the entry left to the table). 377 of them engineered (Ruling R43): proven by a recorded play, not by a review. 230 more held for a person, not shipped (changes the engine's reading: a person decides 17, the engine already does it 90, its identifier would drop engine behaviour 7, not reviewed yet 3, review disagrees 79, reviewer unsure 5, reviewer could not express it 24, engineered (Ruling R43): no recorded play yet 2, the source gives no page: a person supplies it 3).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

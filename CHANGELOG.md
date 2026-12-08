@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Arcana Unleashed, Illusory Dragon played: the illusion is moved up to 60 ft on the caster's turn for a Bonus Action.
 - Arcana Unleashed, triage pre-pass run again now that its records have identifiers: 33 more records are counted as
   automated by DAS · Core 0.301.0.
 - Arcana Unleashed, first two rules played: Mage's Manacle (the bind only reaches a Large or smaller creature that is

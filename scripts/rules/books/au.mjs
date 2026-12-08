@@ -63,5 +63,26 @@ export const RULES = book(BOOK, [
         }
       ]
     }
+  },
+
+  {
+    "identifier": "au-illusory-dragon",
+    "name": "Illusory Dragon",
+    "page": 40,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The illusion is a piloted summon with no turn of its own: for a Bonus Action on the caster's turn it moves up to 60 ft and uses one of its activities (the breath); its use in the cast turn is free.",
+    "entry": {
+      "summon": {
+        "initiative": "after",
+        "pilot": {
+          "cost": "bonus",
+          "distance": 60,
+          "units": "ft",
+          "onCast": "use"
+        }
+      }
+    }
   }
 ]);

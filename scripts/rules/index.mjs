@@ -110,6 +110,7 @@ export const SOURCES = Object.freeze({
   "aWOJR6VNvZoKnQiZ": "fraif-cultist-of-bane-determined-survivor",
   "aiK182J4iu142UTp": "wow-illidan-stormrage-agile-movement",
   "auSo2QetyWkCGUCR": "efa-vadalis-heir-spur-beast",
+  "aunIllusoryDralw": "au-illusory-dragon",
   "aunTramontaneAyR": "tramontane-armor",
   "b4LzFKTzxRj3XmdG": "wow-thrall-spirit-wolf-strike",
   "b5zpTgAy7494LDeW": "efa-orien-enforcer-lightning-cage",
