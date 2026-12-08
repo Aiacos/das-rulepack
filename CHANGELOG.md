@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Pipeline: a rule can be written for the items its item enchants (`rule.enchanted: true`, Ruling R54): it is registered
+  under `<identifier>-enchanted`, where the engine reads what an enchantment brings. Tasha's Mind Sharpener is the first:
+  played on an armor infused through dnd5e's own method (7 checks). Three stale scenario files of held rules removed.
 - Tasha's Cauldron of Everything: Chalice (Starry Form) and Protective Verses played. Their plays had failed on the
   runner's side: with many creatures to choose from, the engine asks with a list, not buttons. The runner now answers
   a question by its option's label in either form (`answerLabel`).

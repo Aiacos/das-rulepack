@@ -2835,6 +2835,14 @@ never from a world:
   generic identifier (`GENERIC_IDENTIFIERS`: `new-item`, `spellcasting`, `multiattack`, natural weapons, weapon base names),
   a DAS · Core identifier, or one that is not kebab-case; null when the item is already reached. The schema refuses an alias
   equal to the record's own identifier or listed twice; the `unique` gate refuses one shared with another rule or Core.
+- **An entry for the items a rule's item enchants (Ruling R54).** `rule.enchanted: true` registers the entry under
+  `<identifier>-enchanted` (and each alias likewise), the key DAS · Core reads on an item that carries an applied
+  enchantment of that origin (its `enchantmentLayer`). It is for what an infusion or an enchanting feature gives through
+  the item it enchants: a rider activity is copied onto that item under a new id, so the entry cites it with a role
+  selector (`@utility:<name>`), never by the id it has on the feature. One helper decides the key everywhere
+  (`identifiers.mjs` `registeredKey`): the generator, the `unique` gate and `shippedHeld`. The schema accepts `true` only,
+  on a rule that has an entry; an engineered result may carry `enchanted: true`. The record keeps its own identifier (the
+  `ids` gate still reaches the item by it).
 - **Reprints.** The official item of every kind but monsters gets `reprints: [{ package, docId, sameIds, missing? }]` for each
   other official package (any dump file that is not of the book's package, does not start with `ddb.`, `plutonium.` or
   `dnd5e.`, and is not

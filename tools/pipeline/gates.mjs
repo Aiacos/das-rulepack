@@ -17,7 +17,8 @@ import { FIX_KEYS } from "./core.mjs";
 import { hasText, readText, splitWords } from "./text.mjs";
 import { sourceProblems } from "./settle.mjs";
 import {
-  ACTOR_ITEM_REFUSED, boundBySource, identifierProblems, isActorItemKey, reaches, SHARED_EMBEDDED, unaccountedOrigins
+  ACTOR_ITEM_REFUSED, boundBySource, identifierProblems, isActorItemKey, reaches, registeredKey, SHARED_EMBEDDED,
+  unaccountedOrigins
 } from "./identifiers.mjs";
 import {
   capabilityProblems, checkDraftKeys, conditionProblemsOf, engineeredKeyProblems, isEngineeredDdb, isStructural,
@@ -477,7 +478,8 @@ export const gateText = (record, context) => checkText(record, context).failures
 const norm = (id) => (typeof id === "string" ? id.trim().toLowerCase() : "");
 // The identifiers a ruled record registers with the engine: its own and the aliases of its rule (Ruling R2).
 const registeredBy = (record) =>
-  [...new Set([norm(record.identifier), ...(record.rule?.alsoAs ?? []).map((a) => norm(a?.identifier))].filter(Boolean))];
+  [...new Set([norm(record.identifier), ...(record.rule?.alsoAs ?? []).map((a) => norm(a?.identifier))].filter(Boolean))]
+    .map((id) => registeredKey(record.rule, id));
 
 // Who registers an identifier with the engine: a record that has a rule. `batch draft` and `ingest --draft` also count the
 // records that will (verdict entry), through `registers` (identifierClashes).
@@ -576,7 +578,7 @@ function coreCollisions(records, identifiers, registers = hasRule, table = ident
   for (const record of records) {
     if (!isObject(record) || !registers(record)) continue;
     // `inCore` is a person's decision about the record's own identifier; an alias never patches an entry of the engine.
-    const own = norm(record.identifier);
+    const own = registeredKey(record.rule, norm(record.identifier));
     for (const id of registeredBy(record)) {
       if (identifiers.has(id) && !(id === own && record.rule?.inCore === true)) {
         out.push([record, (table?.has(id) ? coreMessage : handledMessage)(record, id), id]);

@@ -2094,6 +2094,25 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "mind-sharpener-enchanted",
+    "name": "Mind Sharpener",
+    "page": 22,
+    "kind": "option",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "After a failed Concentration save, offers the wearer of the infused item its Sharpen Reaction activity; accepted, one of its four charges is spent and the save counts as made, so the spell holds.",
+    "entry": {
+      "rollBonus": {
+        "activity": "@utility:sharpen-reaction",
+        "on": [
+          "concentration"
+        ],
+        "succeed": true
+      }
+    }
+  },
+
+  {
     "identifier": "pact-of-the-talisman",
     "name": "Pact of the Talisman",
     "page": 71,

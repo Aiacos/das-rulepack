@@ -13,6 +13,7 @@ import {
   idsIn, gateSchema, gateValidator, gateIds, gateFixes, gateText, gateUnique, runGates
 } from "../../tools/pipeline/gates.mjs";
 import { ASSERT, sign } from "./fixtures/assert.mjs";
+import { registeredKey } from "../../tools/pipeline/identifiers.mjs";
 
 // Synthetic fixtures only: invented spells and invented ids, no real book content.
 const ACT = "Ab12Cd34Ef56Gh78";
@@ -498,7 +499,8 @@ const REGISTRY_DIR = resolve("registry");
 const recordsOf = (file) => JSON.parse(readFileSync(join(REGISTRY_DIR, file), "utf8")).records;
 const ENGINEERED_IDS = new Set(readdirSync(REGISTRY_DIR).filter((f) => f.endsWith(".json"))
   .flatMap((f) => { const records = recordsOf(f); return Array.isArray(records) ? records : []; })
-  .filter((r) => r?.rule?.engineered).flatMap((r) => [r.identifier, ...(r.rule.alsoAs ?? [])]));
+  .filter((r) => r?.rule?.engineered)
+  .flatMap((r) => [r.identifier, ...(r.rule.alsoAs ?? [])].map((id) => registeredKey(r.rule, id))));
 
 describe.skipIf(!CORE_DIR && !process.env.CI)("with the real DAS · Core", () => {
   it("loads the validator, 60 facts or more, the version and the shipped identifiers", async () => {

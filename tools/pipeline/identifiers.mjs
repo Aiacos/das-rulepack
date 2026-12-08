@@ -188,3 +188,12 @@ export function monsterIdentifier(record) {
   const n = Number.isInteger(record.occurrence) && record.occurrence > 1 ? [String(record.occurrence)] : [];
   return [...parts, ...n].join("-");
 }
+
+/**
+ * The engine reads what an item gives to the items it enchants under `<identifier>-enchanted` (DAS · Core, adapter/content.mjs,
+ * "enchantmentLayer"): an infusion's reaction lives on the copy its enchantment adds to the infused item, never on the feature.
+ * A rule with `enchanted: true` is registered under that key, and so is each of its aliases.
+ */
+export const ENCHANTED_SUFFIX = "-enchanted";
+export const registeredKey = (rule, identifier) =>
+  (rule?.enchanted === true ? `${identifier}${ENCHANTED_SUFFIX}` : identifier);

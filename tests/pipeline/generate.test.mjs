@@ -13,6 +13,7 @@ import {
 } from "../../tools/pipeline/generate.mjs";
 import { extractNotes } from "../../tools/pipeline/migrate.mjs";
 import { currentReading, deltaEntry } from "../../tools/pipeline/engine-reading.mjs";
+import { registeredKey } from "../../tools/pipeline/identifiers.mjs";
 import { fromRegistry } from "../derived.mjs";
 
 const DERIVED = fromRegistry();
@@ -50,7 +51,8 @@ describe("recordFromRule / ruleFromRecord", () => {
   it("round-trips every emitted rule that is not legacy, record to rule to record", () => {
     for (const { record, rule } of DERIVED.emitted.filter(({ record }) => !DERIVED.isLegacy(record))) {
       expect(RULES.find((r) => keyOfRule(r) === keyOfRule(rule)), record.key).toEqual(rule);
-      for (const f of ["identifier", "name", "kind", "book", "page"]) expect(rule[f], `${record.key} ${f}`).toEqual(record[f]);
+      for (const f of ["name", "kind", "book", "page"]) expect(rule[f], `${record.key} ${f}`).toEqual(record[f]);
+      expect(rule.identifier, record.key).toBe(registeredKey(record.rule, record.identifier));
       expect(rule.handledIn === "code" ? "code" : "entry", record.key).toBe(record.verdict);
       expect(rule.status, record.key).toBe({ played: "played", reviewed: "validated", gated: "validated" }[stateOf(record)]);
       expect(rule.alsoIn, record.key).toEqual(record.alsoIn);
@@ -65,7 +67,8 @@ describe("recordFromRule / ruleFromRecord", () => {
           expect(Object.keys(rule.entry).every((k) => Object.hasOwn(record.rule.entry, k)), record.key).toBe(true);
         }
       }
-      expect(rule.alsoAs ?? [], record.key).toEqual((record.rule.alsoAs ?? []).map((a) => a.identifier));
+      expect(rule.alsoAs ?? [], record.key).toEqual((record.rule.alsoAs ?? [])
+        .map((a) => registeredKey(record.rule, a.identifier)));
       expect(rule.uncovered ?? [], record.key).toEqual(record.rule.uncovered ?? []);
     }
   });

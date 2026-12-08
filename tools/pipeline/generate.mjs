@@ -9,7 +9,7 @@ import { RULE_VERDICTS, draftedForPersonReasons, isEngineered } from "./schema.m
 import { REVIEW_REASONS, queueHolds } from "./review.mjs";
 import { QUEUE_THRESHOLD } from "./intake.mjs";
 import { sourceProblems } from "./settle.mjs";
-import { identifierProblems } from "./identifiers.mjs";
+import { identifierProblems, registeredKey } from "./identifiers.mjs";
 import { isPartial, leftCounts } from "./leaves.mjs";
 import { currentReading, deltaEntry } from "./engine-reading.mjs";
 
@@ -181,7 +181,9 @@ export function ruleFromRecord(record, { legacy, queue, monsterRules = false, un
   if (record.page === null || record.page === undefined) {
     throw new Error(`${record.key}: the record has no page, so its rule cannot be emitted`);
   }
-  const out = { identifier: record.identifier, name: record.name, book: record.book, page: record.page, kind: record.kind, status };
+  // A rule for the items this one enchants is emitted under the key the engine reads there (identifiers.mjs registeredKey).
+  const out = { identifier: registeredKey(rule, record.identifier), name: record.name, book: record.book, page: record.page,
+    kind: record.kind, status };
   out.handledIn = rule.handledIn;
   for (const f of ["origin"]) if (f in rule) out[f] = structuredClone(rule[f]);
   if (record.alsoIn) out.alsoIn = structuredClone(record.alsoIn);
@@ -210,7 +212,8 @@ export function ruleFromRecord(record, { legacy, queue, monsterRules = false, un
 }
 
 // The aliases of a record's rule, in their order.
-const aliasesOf = (record) => (Array.isArray(record.rule?.alsoAs) ? record.rule.alsoAs.map((a) => a.identifier) : []);
+const aliasesOf = (record) => (Array.isArray(record.rule?.alsoAs)
+  ? record.rule.alsoAs.map((a) => registeredKey(record.rule, a.identifier)) : []);
 
 /**
  * The `sources` of the records whose rule is emitted: `{ docId: identifier }`, what the pack registers beside its table so that
@@ -362,7 +365,7 @@ export function generate({ registry, out, check = false, unplayed = false }) {
     // Two emitted rules must never register one identifier, aliases included.
     for (const r of records) {
       if (!ruleFromRecord(r, { legacy, queue, unplayed })) continue;
-      for (const id of new Set([r.identifier, ...aliasesOf(r)].map((x) => String(x).trim().toLowerCase()))) {
+      for (const id of new Set([registeredKey(r.rule, r.identifier), ...aliasesOf(r)].map((x) => String(x).trim().toLowerCase()))) {
         if (emitted.has(id)) refused.push(`${r.key}: shares the identifier ${id} with ${emitted.get(id)}`);
         else emitted.set(id, r.key);
       }
@@ -409,7 +412,8 @@ export function shippedHeld(records, { legacy, queue, modules = {} } = {}) {
     const emission = emissionOf(record, { legacy, queue: byKey });
     const rules = Object.hasOwn(modules, record.book) ? modules[record.book] : null;
     if (!emission || emission.emitted || !Array.isArray(rules)) continue;
-    const mine = new Set([record.identifier, ...aliasesOf(record)].map((x) => String(x).trim().toLowerCase()));
+    const mine = new Set([registeredKey(record.rule, record.identifier), ...aliasesOf(record)]
+      .map((x) => String(x).trim().toLowerCase()));
     const registered = rules.some((rule) => [rule?.identifier, ...(Array.isArray(rule?.alsoAs) ? rule.alsoAs : [])]
       .some((x) => mine.has(String(x).trim().toLowerCase())));
     if (registered) {

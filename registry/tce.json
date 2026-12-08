@@ -10418,6 +10418,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T21:09:05.442Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-druid-stars-2-chalice",
+          "client": "gm",
+          "rule": "0d9c5b6ac691e2f763e1f81d55367e2fac9a4dd4900ed8bfaf5b209a672e01f1"
+        },
         "gates": {
           "at": "2026-12-08T21:04:33.471Z",
           "core": "0.301.0",
@@ -10434,14 +10442,6 @@
           "items": {
             "official": "8c8dbb043b9d68a085879d5030999b5d76626b6a3c92ad9424a1701e1c12a61a"
           }
-        },
-        "played": {
-          "at": "2026-12-08T21:09:05.442Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-druid-stars-2-chalice",
-          "client": "gm",
-          "rule": "0d9c5b6ac691e2f763e1f81d55367e2fac9a4dd4900ed8bfaf5b209a672e01f1"
         }
       },
       "why": "Trigger on casting a healing slot spell grants extra healing to a chosen creature; data lacks the trigger.",
@@ -36631,11 +36631,58 @@
               "trigger-filter"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T21:15:43.095Z",
+          "core": "0.301.0",
+          "rule": "793628fb86bbeef25a17f81892616a25667601a5ddae4065d97ec75b02e8fc89",
+          "emits": "f9ed79f98a5b3c74d18eb7d2027feab7884a12c368fac0daf9e508ec84f5db8e",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "82341f0bfc4f4969b430fb5fb5f8900553636ae7369896b947e1794636b02834"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T21:29:53.435Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-mind-sharpener",
+          "client": "gm",
+          "rule": "793628fb86bbeef25a17f81892616a25667601a5ddae4065d97ec75b02e8fc89"
         }
       },
       "why": "Reaction that turns a failed concentration save into a success by spending a charge; data has a generic reaction utility only.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "After a failed Concentration save, offers the wearer of the infused item its Sharpen Reaction activity; accepted, one of its four charges is spent and the save counts as made, so the spell holds.",
+        "entry": {
+          "rollBonus": {
+            "activity": "@utility:sharpen-reaction",
+            "on": [
+              "concentration"
+            ],
+            "succeed": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "enchanted": true,
+        "engineered": {
+          "by": "engineer-fable-tce-r13-01",
+          "at": "2026-12-08T21:15:33.464Z",
+          "leavesNote": "The Reaction is not taken from the turn budget by this path."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:option:pact-of-the-talisman",

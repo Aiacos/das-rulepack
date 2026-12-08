@@ -209,6 +209,10 @@ function checkRule(rule, verdict, errors, identifier, legacy) {
   else for (const o of rule.origins) if (!ORIGINS.includes(o)) errors.push(`rule.origins: unknown origin ${JSON.stringify(o)}`);
   if (verdict === "entry" && !isObject(rule.entry)) errors.push("rule.entry: required when the verdict is entry");
   if (has(rule, "alsoAs")) checkAlsoAs(rule.alsoAs, identifier, errors);
+  // An entry for the items this one enchants (identifiers.mjs registeredKey): `true` or absent, and only with an entry.
+  if (has(rule, "enchanted") && !(rule.enchanted === true && isObject(rule.entry))) {
+    errors.push("rule.enchanted: must be true, on a rule that has an entry (leave it out otherwise)");
+  }
   if (has(rule, "uncovered")) checkUncovered(rule.uncovered, rule.origins, errors);
   if (has(rule, "engineered")) checkEngineered(rule, errors);
 }

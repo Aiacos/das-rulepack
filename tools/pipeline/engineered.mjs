@@ -16,7 +16,8 @@ import { cachedText, clip, clipEchoes, echo, forbiddenKeyIn, unknownFields, whyP
 
 /** The fields of an engineered results file, and of one of its results (docs/PIPELINE.md, "Engineered rules"). */
 export const ENGINEERED_FILE_FIELDS = Object.freeze(["by", "results"]);
-export const ENGINEERED_RESULT_FIELDS = Object.freeze(["key", "entry", "adds", "leaves", "leavesNote", "otherItems", "why"]);
+export const ENGINEERED_RESULT_FIELDS = Object.freeze(["key", "entry", "adds", "enchanted", "leaves", "leavesNote", "otherItems",
+  "why"]);
 /** Why an engineered rule leaves a matched origin other than official uncovered: it is written for the official item. */
 export const ENGINEERED_UNCOVERED = "engineered against the official item only (Ruling R43)";
 /** Ruling R52: why an engineered rule written for the DDB Importer item leaves every other matched origin uncovered. */
@@ -128,7 +129,9 @@ function takeResult(result, ctx) {
     ? DDB_MONSTER_UNCOVERED : origin === "official" ? ENGINEERED_UNCOVERED : ENGINEERED_DDB_UNCOVERED }));
   const engineered = { by, at, ...(Object.hasOwn(result, "otherItems") ? { otherItems: structuredClone(result.otherItems) } : {}),
     ...(Object.hasOwn(result, "leavesNote") ? { leavesNote: result.leavesNote } : {}) };
+  // `enchanted: true`: the entry is for the items this one enchants (identifiers.mjs registeredKey); the schema gate checks it.
   const rule = { handledIn: "table", adds: result.adds, entry: structuredClone(result.entry), origins: [origin],
+    ...(Object.hasOwn(result, "enchanted") ? { enchanted: result.enchanted } : {}),
     ...(uncovered.length ? { uncovered } : {}),
     ...(Object.hasOwn(result, "leaves") ? { leaves: structuredClone(result.leaves) } : {}), engineered };
   const context = { core, textDir, legacy: new Map(), owners: ctx.owners, dumpIds: ctx.dumpIds,
