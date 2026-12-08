@@ -502,5 +502,71 @@ export const RULES = book(BOOK, [
         "Ozopxf6OO4DyLdBk"
       ]
     }
+  },
+
+  {
+    "identifier": "rhw-wereraven-beak-raven-or-hybrid-form-only",
+    "name": "Beak (Raven or Hybrid Form Only)",
+    "page": 280,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Wereraven",
+    "adds": "The curse from the beak's follow-up save lands only on a humanoid; a humanoid that saves is marked immune for a day, and while marked a failed save leaves it uncursed.",
+    "entry": {
+      "effectsIf": {
+        "target.creatureType": "humanoid",
+        "not": {
+          "target.hasMark": "immune:wereraven-curse"
+        }
+      },
+      "triggers": [
+        {
+          "on": "savedSave",
+          "if": {
+            "target.creatureType": "humanoid"
+          },
+          "do": [
+            {
+              "type": "mark",
+              "mark": "immune:wereraven-curse",
+              "label": "Marque.Immunite",
+              "seconds": 86400
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "rhw-yithian-mind-swap",
+    "name": "Mind Swap",
+    "page": 281,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Yithian",
+    "adds": "Only Humanoids receive the hold; the stun waits until the hold is removed. A host dropped to 0 HP is freed.",
+    "entry": {
+      "dropsEffects": [
+        "JlZ1oQFInMVDgE5H"
+      ],
+      "effectThen": {
+        "85JrJnm2V1v8ByrJ": "JlZ1oQFInMVDgE5H"
+      },
+      "effectsIf": {
+        "target.creatureType": "humanoid"
+      },
+      "endsWhen": {
+        "zeroHp": "bearer"
+      }
+    }
   }
 ]);

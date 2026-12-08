@@ -1926,13 +1926,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:bodytaker-plant/reaction/transfer-harm",
-    "reason": "person",
-    "by": "drafter-rhw5-01",
-    "why": "splitting the hit's damage with another creature needs a halving step a drafter may not write",
-    "confidence": 0.85
-  },
-  {
     "key": "rhw:monster:brain-in-a-jar/trait/magic-resistance",
     "reason": "person",
     "by": "drafter-w14-05",
@@ -2982,13 +2975,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:wereraven/action/beak-raven-or-hybrid-form-only",
-    "reason": "person",
-    "by": "drafter-rhw3-03",
-    "why": "onHit cannot limit the chained save to humanoids, and the curse's real weight (turning at 0 hit points, a day of immunity) has no key",
-    "confidence": 0.75
-  },
-  {
     "key": "rhw:monster:wereraven/action/multiattack",
     "reason": "engine",
     "by": "drafter-w14-09",
@@ -3077,13 +3063,6 @@
     "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
     "confidence": 0.85,
     "reoffered": true
-  },
-  {
-    "key": "rhw:monster:yithian/bonus/mind-swap",
-    "reason": "person",
-    "by": "drafter-rhw5-01",
-    "why": "possession with a stun only once it ends and an untargetable user: no drafter key, and no data fix on a monster",
-    "confidence": 0.85
   },
   {
     "key": "rhw:monster:yithian/trait/magic-resistance",

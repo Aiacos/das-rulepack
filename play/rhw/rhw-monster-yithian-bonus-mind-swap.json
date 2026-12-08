@@ -1,0 +1,8 @@
+{
+  "scenario": "rhw/rhw-monster-yithian-bonus-mind-swap",
+  "key": "rhw:monster:yithian/bonus/mind-swap",
+  "rule": "461ccb344757b43d31e00500c2591a4e36d40219fcc669876fb21e0d43b4b9ce",
+  "handWritten": true,
+  "checks": 6,
+  "covers": "A Humanoid that fails is held but not yet stunned, then stunned when the hold is removed; a Giant that fails gets nothing; a held host at 0 HP is released unstunned."
+}

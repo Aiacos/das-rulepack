@@ -7780,7 +7780,7 @@
       "edition": "2024",
       "owner": "Bodytaker Plant",
       "section": "reaction",
-      "identifier": "transfer-harm",
+      "identifier": "rhw-bodytaker-plant-transfer-harm",
       "page": 237,
       "srd": false,
       "text": {
@@ -7816,7 +7816,8 @@
           },
           "differences": [
             "book-unknown"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -7853,11 +7854,81 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T12:14:27.226Z",
+          "core": "0.301.0",
+          "rule": "505f0464c12c7b2cbc6f2165653da135cfbb02899a438926669d30430c6cddad",
+          "item": "164ad4bed1fb02ccd70b536aa9d6114c3cf8207d2933058bdc0743d4cfe51cf3",
+          "delta": [],
+          "same": [],
+          "changes": [
+            "triggers"
+          ],
+          "triggers": "drops",
+          "original": "transfer-harm",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:14:27.226Z",
+          "core": "0.301.0",
+          "rule": "505f0464c12c7b2cbc6f2165653da135cfbb02899a438926669d30430c6cddad",
+          "emits": "d5e4f2c86f9533e7b5f571e74cf8adddbc0baad2a6126c6ab9d656f5635767b7",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "164ad4bed1fb02ccd70b536aa9d6114c3cf8207d2933058bdc0743d4cfe51cf3"
+          }
         }
       },
       "why": "Engine reads the on-hit reaction trigger only; halving the hit damage and dealing the other half to the podling is not in engineReads or data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "Fay02sPo4HI6ciER": "rhw-bodytaker-plant-transfer-harm"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Taking the reaction when struck cuts the plant's damage from that hit in two",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "MYpxFvLvGJwnLPfa"
+                },
+                {
+                  "type": "halve"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r10-01",
+          "at": "2026-12-08T12:14:13.624Z",
+          "leavesNote": "The GM deals the other half to a podling by hand, and checks a podling is close enough before the reaction is taken."
+        },
+        "origin": "Bodytaker Plant"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:bodytaker-plant/trait/podling-link",
@@ -31918,7 +31989,7 @@
       "edition": "2024",
       "owner": "Wereraven",
       "section": "action",
-      "identifier": "beak",
+      "identifier": "rhw-wereraven-beak-raven-or-hybrid-form-only",
       "page": 280,
       "srd": false,
       "text": {
@@ -31987,10 +32058,97 @@
             "confidence": 0.62
           },
           "via": "third-reading"
+        },
+        "reading": {
+          "at": "2026-12-08T12:14:27.299Z",
+          "core": "0.301.0",
+          "rule": "2272e4be33d4a065edc174c452f0dfe8fbd090fe917a657e4ae503f880410181",
+          "item": "e0c869ba6207b56944103e08c3f994beae44f5e0950ce18d1dea001a4e2f65e4",
+          "delta": [
+            "effectsIf",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "beak",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:14:27.299Z",
+          "core": "0.301.0",
+          "rule": "2272e4be33d4a065edc174c452f0dfe8fbd090fe917a657e4ae503f880410181",
+          "emits": "9e128827fd987185e717cc9913fb0bf4bfec3243cb7dc152a34ca742650a8bc9",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "e0c869ba6207b56944103e08c3f994beae44f5e0950ce18d1dea001a4e2f65e4"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T12:20:33.066Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-wereraven-action-beak-raven-or-hybrid-form-only",
+          "client": "gm",
+          "rule": "2272e4be33d4a065edc174c452f0dfe8fbd090fe917a657e4ae503f880410181"
         }
       },
       "why": "Curse save only for Humanoids, 24h immunity on success, and turning at 0 HP are not carried; ddb save uses half on success instead of none",
-      "state": "triaged"
+      "sources": {
+        "ZNTd4mGBAzqn7jkw": "rhw-wereraven-beak-raven-or-hybrid-form-only"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The curse from the beak's follow-up save lands only on a humanoid; a humanoid that saves is marked immune for a day, and while marked a failed save leaves it uncursed.",
+        "entry": {
+          "effectsIf": {
+            "target.creatureType": "humanoid",
+            "not": {
+              "target.hasMark": "immune:wereraven-curse"
+            }
+          },
+          "triggers": [
+            {
+              "on": "savedSave",
+              "if": {
+                "target.creatureType": "humanoid"
+              },
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "immune:wereraven-curse",
+                  "label": "Marque.Immunite",
+                  "seconds": 86400
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r10-03",
+          "at": "2026-12-08T12:14:15.809Z",
+          "leavesNote": "A cursed target dropping to 0 HP and rising as a wereraven with 10 HP is the GM's; the immunity mark covers every wereraven, not only the one that pecked; the AC fix on transform stays manual."
+        },
+        "origin": "Wereraven"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:wereraven/action/mimicry",
@@ -33089,7 +33247,7 @@
       "edition": "2024",
       "owner": "Yithian",
       "section": "bonus",
-      "identifier": "mind-swap",
+      "identifier": "rhw-yithian-mind-swap",
       "page": 281,
       "srd": false,
       "text": {
@@ -33165,11 +33323,84 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T12:15:07.990Z",
+          "core": "0.301.0",
+          "rule": "461ccb344757b43d31e00500c2591a4e36d40219fcc669876fb21e0d43b4b9ce",
+          "item": "15f4d028be62f94a4668f10ae43302ad7c36cfe9cb72261a2489a31c655db594",
+          "delta": [
+            "dropsEffects",
+            "effectThen",
+            "effectsIf",
+            "endsWhen"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "mind-swap",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:15:07.990Z",
+          "core": "0.301.0",
+          "rule": "461ccb344757b43d31e00500c2591a4e36d40219fcc669876fb21e0d43b4b9ce",
+          "emits": "433c16ae72923293a12ad9dd9ad3930bb8f71e2208b82c6770c77db640e92960",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "15f4d028be62f94a4668f10ae43302ad7c36cfe9cb72261a2489a31c655db594"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T12:22:24.030Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-yithian-bonus-mind-swap",
+          "client": "gm",
+          "rule": "461ccb344757b43d31e00500c2591a4e36d40219fcc669876fb21e0d43b4b9ce"
         }
       },
       "why": "Engine reads the immunity mark; data applies stun at once instead of after possession ends, and lacks possession end on 0 HP or bonus action and untargetability",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "uQPa2pcKxMBowuP9": "rhw-yithian-mind-swap"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Only Humanoids receive the hold; the stun waits until the hold is removed. A host dropped to 0 HP is freed.",
+        "entry": {
+          "dropsEffects": [
+            "JlZ1oQFInMVDgE5H"
+          ],
+          "effectThen": {
+            "85JrJnm2V1v8ByrJ": "JlZ1oQFInMVDgE5H"
+          },
+          "endsWhen": {
+            "zeroHp": "bearer"
+          },
+          "effectsIf": {
+            "target.creatureType": "humanoid"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r10-04",
+          "at": "2026-12-08T12:14:58.174Z",
+          "leavesNote": "A host freed at 0 HP gets no stun from the engine: the table adds it if the host is revived. Ending the hold when the Yithian leaves, its hidden body, borrowed stats, 24h immunity: manual."
+        },
+        "origin": "Yithian"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:yithian/trait/magic-resistance",

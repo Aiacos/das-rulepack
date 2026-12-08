@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Ravenloft, two more engineered monster rules, each played on the test world: Beak (wereraven: the curse only on a
+  humanoid, a day's immunity after a passed save) and Mind Swap (Yithian: only a humanoid is held, the stun waits for the
+  hold to end, a host at 0 Hit Points is freed).
 - Six rules corrected after an independent second check of the thirteen once marked unsure (each replayed):
   Mass Polymorph (Xanathar) now lets the caster declare a friendly target willing, which fails with no roll, so a willing
   creature's roll can no longer end the spell (a fourth check plays it). The note to the table of five others now names
