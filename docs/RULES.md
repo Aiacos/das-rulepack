@@ -550,13 +550,13 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 
 | Held rule | Kind | Page | Status |
 |---|---|---|---|
-| Flyby | Monster feature | p.243 | Held: the engine already does it |
+| Flyby (Aberrant Death’s Head) | Monster feature | p.243 | Held: the engine already does it |
 | Forbidden Knowledge (Azalin Rex) | Monster feature | p.62 | Held: the engine already does it |
-| Flyby | Monster feature | p.242 | Held: the engine already does it |
+| Flyby (Death’s Head) | Monster feature | p.242 | Held: the engine already does it |
 | Regeneration (Harkon Lukas) | Monster feature | p.124 | Held: reviewer could not express it |
 | Death Curse (Mist Wanderer) | Monster feature | p.256 | Held: the engine already does it |
 | Flyby (Nightgaunt) | Monster feature | p.259 | Held: the engine already does it |
-| Flyby | Monster feature | p.243 | Held: the engine already does it |
+| Flyby (Petrifying Death’s Head) | Monster feature | p.243 | Held: the engine already does it |
 | Protective Swarm (Strigoi) | Monster feature | p.270 | Held: review disagrees |
 | Swarm (Swarm of Infesting Insects) | Monster feature | p.271 | Held: the engine already does it |
 | Swarm (Swarm of Zombie Limbs) | Monster feature | p.282 | Held: the engine already does it |

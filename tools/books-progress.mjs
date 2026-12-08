@@ -337,7 +337,9 @@ export function heldRules(dir = resolve(ROOT, "registry")) {
     for ( const { state, ...r } of JSON.parse(readFileSync(resolve(dir, f), "utf8")).records ?? [] ) {
       const emission = emissionOf(r, { legacy, queue });
       if ( !emission || emission.emitted ) continue;
-      out.push({ book: r.book, name: r.name, ...(r.rule.origin ? { origin: r.rule.origin } : {}), kind: r.kind, page: r.page,
+      // A monster feature whose rule names no origin is shown with its creature: two "Flyby" of one page are two rows.
+      const origin = r.rule.origin ?? (r.kind === "monster" ? r.owner : undefined);
+      out.push({ book: r.book, name: r.name, ...(origin ? { origin } : {}), kind: r.kind, page: r.page,
         because: emission.because });
     }
   }
