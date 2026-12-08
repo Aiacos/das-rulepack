@@ -24665,11 +24665,72 @@
               "no-key"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-08T21:49:11.533Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-1-moon-sickle",
+          "client": "gm",
+          "rule": "af2fd3124eb134e3683156b4b1b4e1e40d1328933d654b4a7a02b77bf0cf0d00"
+        },
+        "gates": {
+          "at": "2026-12-08T21:45:12.643Z",
+          "core": "0.301.0",
+          "rule": "af2fd3124eb134e3683156b4b1b4e1e40d1328933d654b4a7a02b77bf0cf0d00",
+          "emits": "e73b07ab368226724d68a76f963486e046336c52f7ea4d8597c4263a0ad7f4b6",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "5265d7fd823c0a53ed6b2a2cb2508296657d9b74fd316a4f2b0981f166d3238c"
+          }
         }
       },
       "why": "Class-limited bonus plus extra d4 healing when casting a healing spell; data lacks the limit and trigger",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A healing roll of a spell its bearer casts gets an extra 1d4 healing part.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preDamageRoll",
+              "if": {
+                "activity.isSpell": true,
+                "activity.type": "heal"
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "1d4",
+                  "damageType": "healing"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-fable-tce-r16-01",
+          "at": "2026-12-08T21:45:00.793Z",
+          "leavesNote": "The +1 spell bonus is not limited to druid and ranger spells; the d4 is added even if the sickle is not held, and not when the caster heals only itself. Focus use is the table's."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:item:1-rhythm-makers-drum",
@@ -25140,11 +25201,72 @@
               "no-key"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-08T21:50:39.590Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-2-moon-sickle",
+          "client": "gm",
+          "rule": "b5d51ba37f21793ba7618b9c1b091bd1ecc7d1307a85814fdaf1a6111368f968"
+        },
+        "gates": {
+          "at": "2026-12-08T21:45:12.644Z",
+          "core": "0.301.0",
+          "rule": "b5d51ba37f21793ba7618b9c1b091bd1ecc7d1307a85814fdaf1a6111368f968",
+          "emits": "9d5084c30e8477d06646f54385943f043b3b9d3d200c157226fab1089af94899",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ead0d1999259b350dfc986c97386da0e879d86516f716dceaf1d3cb22e7fcebd"
+          }
         }
       },
       "why": "Class-limited bonus plus extra d4 healing when casting a healing spell; data lacks the limit and trigger",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A healing roll of a spell its bearer casts gets an extra 1d4 healing part.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preDamageRoll",
+              "if": {
+                "activity.isSpell": true,
+                "activity.type": "heal"
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "1d4",
+                  "damageType": "healing"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-fable-tce-r16-02",
+          "at": "2026-12-08T21:45:02.582Z",
+          "leavesNote": "The +2 spell bonus is not limited to druid and ranger spells; the d4 is added even if the sickle is not held, and not when the caster heals only itself. Focus use is the table's."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:item:2-rhythm-makers-drum",
@@ -28047,11 +28169,76 @@
               "trigger-filter"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T22:00:28.894Z",
+          "core": "0.301.0",
+          "rule": "4c3b35cb842b4f2ab3e48075a0146b36985e1c96ee6c1b3e29bb47e6a4768f89",
+          "emits": "b0a143a2788174a751143e13910049c1bb7fb4f0f838028a788e0e569b5ea4a6",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "3a215ad9aa0e96ab30ce5c3a4e8c6b71a0be68bcc76415c31fd55d08e6f9d62f"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T22:04:32.508Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-item-heart-weavers-primer",
+          "client": "gm",
+          "rule": "4c3b35cb842b4f2ab3e48075a0146b36985e1c96ee6c1b3e29bb47e6a4768f89"
         }
       },
       "why": "Charge spent when casting enchantment spell for disadvantage on first save of one target",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Before a hostile creature saves against an Enchantment spell, the bearer may spend a charge, without its Reaction, to give that save Disadvantage.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "enemySaves",
+              "free": true,
+              "if": {
+                "activity.isSpell": true,
+                "activity.school": "enc"
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "dnd5eactivity000",
+                  "free": true
+                },
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r11-02",
+          "at": "2026-12-08T22:00:21.135Z",
+          "leavesNote": "Also offered for an ally's Enchantment spell, for later targets and repeated saves: spend it only on the first save of one target of your own spell. The study swap stays manual."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:item:illuminators-tattoo",
@@ -35002,6 +35189,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T21:37:37.161Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-armor-of-magical-strength",
+          "client": "gm",
+          "rule": "bf86077d70462b27295928309c42db7b0155735cec657a5609ad0c95b5915358"
+        },
         "gates": {
           "at": "2026-12-08T21:33:40.210Z",
           "core": "0.301.0",
@@ -35018,14 +35213,6 @@
           "items": {
             "official": "c7f13d8c87d091802332dd9e49b105b7f2f30e3fb8a6b8ba0f3e9bde01469052"
           }
-        },
-        "played": {
-          "at": "2026-12-08T21:37:37.161Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-option-armor-of-magical-strength",
-          "client": "gm",
-          "rule": "bf86077d70462b27295928309c42db7b0155735cec657a5609ad0c95b5915358"
         }
       },
       "why": "Charge spent at roll time to add Int mod to Str checks/saves, and a reaction to avoid prone; data only has a generic charge activity.",
@@ -35471,11 +35658,65 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T22:00:28.905Z",
+          "core": "0.301.0",
+          "rule": "9fd11e1d4cd8b0e4152d83312d9c088e9c700587d3edcd090eb92397487e9c36",
+          "emits": "68f34d870c571c5089a8e99c6806c059ce9e32a986abb3832ebbfc53d74622a1",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "73995f7510436d6666f62332e06e7db85b83b4e28d4e243259c968bd0534f978"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T22:06:17.850Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-cloud-rune",
+          "client": "gm",
+          "rule": "9fd11e1d4cd8b0e4152d83312d9c088e9c700587d3edcd090eb92397487e9c36"
         }
       },
       "why": "Reaction to redirect a hit attack to another creature within range; data has advantage effect and uses but no redirect.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "When an attack roll hits the bearer of the item the rune is inscribed on, its Invoke Rune reaction is offered; taken, it spends the use and the hit on the bearer becomes a miss before any damage.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "@utility:invoke-rune"
+                },
+                {
+                  "type": "miss"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "enchanted": true,
+        "engineered": {
+          "by": "engineer-opus-tce-r15-02",
+          "at": "2026-12-08T22:00:19.754Z",
+          "leavesNote": "The GM moves the attack, same roll, onto the creature the knight picks within 30 ft; guarding another creature that is hit, and whether a carried object bears the rune, stay manual."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:option:commanding-presence",
@@ -37096,6 +37337,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T21:39:33.188Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-radiant-weapon",
+          "client": "gm",
+          "rule": "8ee2dfb716be8ac467f93cf631dd54148bdf52caf1920be7ac9aa8240ce2851e"
+        },
         "gates": {
           "at": "2026-12-08T21:33:40.216Z",
           "core": "0.301.0",
@@ -37112,14 +37361,6 @@
           "items": {
             "official": "421d0d7976682bd55c9b21c79acd185c69599cbe703d9103b0a0fb0de7e4e5e1"
           }
-        },
-        "played": {
-          "at": "2026-12-08T21:39:33.188Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-option-radiant-weapon",
-          "client": "gm",
-          "rule": "8ee2dfb716be8ac467f93cf631dd54148bdf52caf1920be7ac9aa8240ce2851e"
         }
       },
       "why": "Reaction after being hit: charge spent, Con save against spell DC, blinded until end of attacker next turn; trigger and end event not in data.",
@@ -37231,11 +37472,105 @@
               }
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-08T21:51:11.078Z",
+          "core": "0.301.0",
+          "rule": "950a768fa7a9822c599a4251147b6b7e8ce08c118c6e42442fdc2a33acead684",
+          "emits": "749a81fa65f94380e9de1366b07e2e41e48d326b139292d71f065c6d359d52e9",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "636f77d1e65784f833814f1d78decfe40d4d7635c4b60c1e079902eef8d2965d"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T22:07:57.057Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-rebuke-of-the-talisman",
+          "client": "gm",
+          "rule": "950a768fa7a9822c599a4251147b6b7e8ce08c118c6e42442fdc2a33acead684"
         }
       },
       "why": "Reaction on wearer being hit: psychic damage equal to proficiency and a push; data damage is empty and lacks the push.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "When the warlock or a non-hostile creature is hit by a seen attacker within 30 ft of the warlock, the reaction is offered and deals the warlock's proficiency bonus as psychic damage to it.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isHit",
+              "if": {
+                "target.within": {
+                  "distance": 30,
+                  "units": "ft"
+                },
+                "target.seesSource": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "ovWSSSwhcriNpTcF",
+                  "target": "source"
+                }
+              ]
+            },
+            {
+              "on": "allyIsHit",
+              "if": {
+                "target.isSelf": false,
+                "source.nearSelf": {
+                  "distance": 30,
+                  "units": "ft"
+                },
+                "self.seesSource": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "ovWSSSwhcriNpTcF",
+                  "target": "source"
+                }
+              ]
+            }
+          ],
+          "dataFixes": [
+            {
+              "path": "system.activities.ovWSSSwhcriNpTcF.damage.parts",
+              "from": [
+                {
+                  "types": []
+                }
+              ],
+              "value": [
+                {
+                  "bonus": "@prof",
+                  "types": [
+                    "psychic"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-tce-r12-02",
+          "at": "2026-12-08T21:51:01.356Z",
+          "leavesNote": "Which creature actually wears the talisman is judged at the table (any hit ally qualifies for the offer), and the 10-foot push away from the wearer is moved by hand."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "tce:option:repeating-shot",
@@ -37416,6 +37751,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T21:42:47.514Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "tce/tce-option-repulsion-shield",
+          "client": "gm",
+          "rule": "fb356d0727deabd9182b845857419f820e0cb4516fdab9501e64f1f84b45a593"
+        },
         "gates": {
           "at": "2026-12-08T21:33:40.217Z",
           "core": "0.301.0",
@@ -37432,14 +37775,6 @@
           "items": {
             "official": "8ba80bc41cc24ccf78ed3b9472f7d83ceb5119e2b3e9980f8f366c37ff3ddb50"
           }
-        },
-        "played": {
-          "at": "2026-12-08T21:42:47.514Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "tce/tce-option-repulsion-shield",
-          "client": "gm",
-          "rule": "fb356d0727deabd9182b845857419f820e0cb4516fdab9501e64f1f84b45a593"
         }
       },
       "why": "Reaction after a melee hit to spend a charge and push the attacker 15 ft; data has AC bonus and a bare reaction activity.",

@@ -3718,13 +3718,6 @@
     "confidence": 0.85
   },
   {
-    "key": "tce:item:1-moon-sickle",
-    "reason": "engine",
-    "by": "drafter-w13-04",
-    "why": "engine: no key limits the spell bonus to two classes; an extra die added to healing spells has no key",
-    "confidence": 0.85
-  },
-  {
     "key": "tce:item:1-rhythm-makers-drum",
     "reason": "engine",
     "by": "drafter-w13-04",
@@ -3757,13 +3750,6 @@
     "reason": "engine",
     "by": "drafter-w13-04",
     "why": "engine: no key limits the spell bonus to sorcerer spells; regaining a class resource on a Hit Die roll has no key",
-    "confidence": 0.85
-  },
-  {
-    "key": "tce:item:2-moon-sickle",
-    "reason": "engine",
-    "by": "drafter-w13-04",
-    "why": "engine: no key limits the spell bonus to two classes; an extra die added to healing spells has no key",
     "confidence": 0.85
   },
   {
@@ -3870,13 +3856,6 @@
     "by": "drafter-w13-05",
     "why": "prone only for Large or smaller from a roll-less reaction damage activity: no trigger moment fits; the official Prone effect lists a broken status string",
     "confidence": 0.75
-  },
-  {
-    "key": "tce:item:heart-weavers-primer",
-    "reason": "person",
-    "by": "drafter-w13-05",
-    "why": "disadvantage on one target's first save against the user's enchantment spell: no drafter key",
-    "confidence": 0.85
   },
   {
     "key": "tce:item:lubas-tarokka-of-souls",
@@ -4019,13 +3998,6 @@
     "confidence": 0.85
   },
   {
-    "key": "tce:option:cloud-rune",
-    "reason": "person",
-    "by": "drafter-w13-03",
-    "why": "moving a landed hit onto another creature by reaction is not a drafter key; the check advantage is already data",
-    "confidence": 0.85
-  },
-  {
     "key": "tce:option:enhanced-arcane-focus",
     "reason": "engine",
     "by": "drafter-w13-03",
@@ -4052,13 +4024,6 @@
     "by": "drafter-w13-03",
     "why": "a bonus-action thrown attack adding the superiority die has no drafter key",
     "confidence": 0.85
-  },
-  {
-    "key": "tce:option:rebuke-of-the-talisman",
-    "reason": "person",
-    "by": "drafter-w13-03",
-    "why": "fires only when the talisman's wearer is hit and pushes away from that wearer: no fact or move says either",
-    "confidence": 0.8
   },
   {
     "key": "tce:option:repeating-shot",

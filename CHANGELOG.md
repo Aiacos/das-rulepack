@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Tasha's Cauldron of Everything, five more rules played: Moon Sickle +1 and +2 (the rule the +3 already had), Cloud
+  Rune (a rule for the item the rune is inscribed on, R54), Heart-Weaver's Primer and Rebuke of the Talisman (their
+  rules were right; their scenarios misread the engine's line and the foe's hit points).
 - Tasha's Cauldron of Everything, three more infusions as rules for the infused item (R54), each played on an item
   infused through dnd5e's own method: Radiant Weapon, Repulsion Shield, Armor of Magical Strength.
 - Pipeline: a rule can be written for the items its item enchants (`rule.enchanted: true`, Ruling R54): it is registered

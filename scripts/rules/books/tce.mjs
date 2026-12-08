@@ -1585,6 +1585,74 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "moon-sickle-1",
+    "name": "+1 Moon Sickle",
+    "page": 133,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "A healing roll of a spell its bearer casts gets an extra 1d4 healing part.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "if": {
+            "activity.isSpell": true,
+            "activity.type": "heal"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "1d4",
+              "damageType": "healing"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "moon-sickle-2",
+    "name": "+2 Moon Sickle",
+    "page": 133,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "A healing roll of a spell its bearer casts gets an extra 1d4 healing part.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "if": {
+            "activity.isSpell": true,
+            "activity.type": "heal"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "1d4",
+              "damageType": "healing"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
     "identifier": "moon-sickle-3",
     "name": "+3 Moon Sickle",
     "page": 133,
@@ -1755,6 +1823,44 @@ export const RULES = book(BOOK, [
             },
             {
               "type": "uncrit"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "heart-weavers-primer",
+    "name": "Heart Weaver's Primer",
+    "page": 128,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Before a hostile creature saves against an Enchantment spell, the bearer may spend a charge, without its Reaction, to give that save Disadvantage.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "enemySaves",
+          "free": true,
+          "if": {
+            "activity.isSpell": true,
+            "activity.school": "enc"
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "dnd5eactivity000",
+              "free": true
+            },
+            {
+              "type": "disadvantage"
             }
           ]
         }
@@ -2106,6 +2212,32 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "cloud-rune-enchanted",
+    "name": "Cloud Rune",
+    "page": 44,
+    "kind": "option",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "When an attack roll hits the bearer of the item the rune is inscribed on, its Invoke Rune reaction is offered; taken, it spends the use and the hit on the bearer becomes a miss before any damage.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "do": [
+            {
+              "type": "use",
+              "activity": "@utility:invoke-rune"
+            },
+            {
+              "type": "miss"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "tce-homunculus-servant",
     "name": "Homunculus Servant",
     "page": 21,
@@ -2208,6 +2340,73 @@ export const RULES = book(BOOK, [
       "effectEnds": {
         "@save:con/effect": "bearerTurnEnd"
       }
+    }
+  },
+
+  {
+    "identifier": "rebuke-of-the-talisman",
+    "name": "Rebuke of the Talisman",
+    "page": 71,
+    "kind": "option",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "When the warlock or a non-hostile creature is hit by a seen attacker within 30 ft of the warlock, the reaction is offered and deals the warlock's proficiency bonus as psychic damage to it.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "if": {
+            "target.within": {
+              "distance": 30,
+              "units": "ft"
+            },
+            "target.seesSource": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "ovWSSSwhcriNpTcF",
+              "target": "source"
+            }
+          ]
+        },
+        {
+          "on": "allyIsHit",
+          "if": {
+            "target.isSelf": false,
+            "source.nearSelf": {
+              "distance": 30,
+              "units": "ft"
+            },
+            "self.seesSource": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "ovWSSSwhcriNpTcF",
+              "target": "source"
+            }
+          ]
+        }
+      ],
+      "dataFixes": [
+        {
+          "path": "system.activities.ovWSSSwhcriNpTcF.damage.parts",
+          "from": [
+            {
+              "types": []
+            }
+          ],
+          "value": [
+            {
+              "bonus": "@prof",
+              "types": [
+                "psychic"
+              ]
+            }
+          ]
+        }
+      ]
     }
   },
 
