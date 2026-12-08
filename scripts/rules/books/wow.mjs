@@ -5,6 +5,92 @@ export const BOOK = "WOW";
 
 export const RULES = book(BOOK, [
   {
+    "identifier": "wow-akumai-caustic-bile",
+    "name": "Caustic Bile",
+    "page": 177,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "A creature that fails the save carries an engine mark; when its following turn ends the item's own 1d8 acid activity hits it and the mark goes.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "mark",
+              "mark": "wow-akumai-caustic-bile",
+              "label": "Lecture.Mecanique.turnDamage",
+              "seconds": 12
+            }
+          ]
+        },
+        {
+          "on": "endOfTurn",
+          "via": "effect",
+          "fromMark": "wow-akumai-caustic-bile",
+          "do": [
+            {
+              "type": "damage",
+              "to": "bearer",
+              "activity": "IJqgEgJahs3ha0OP"
+            },
+            {
+              "type": "remove"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "wow-akumai-song-of-nyalotha",
+    "name": "Song of Ny’alotha",
+    "page": 177,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The sleep the song places ends when its bearer takes damage, and a creature beside the sleeper can spend its action to wake it.",
+    "entry": {
+      "actionEnds": {
+        "status:unconscious": {
+          "by": "other",
+          "verb": "wake"
+        }
+      },
+      "triggers": [
+        {
+          "on": "isDamaged",
+          "via": "effect",
+          "do": [
+            {
+              "type": "remove"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "wow-alleria-windrunner-void-stealth",
+    "name": "Void Stealth",
+    "page": 217,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Alleria Windrunner",
+    "adds": "The native teleport is refused when the start or the chosen square is brighter than dim light.",
+    "entry": {
+      "teleport": {
+        "activity": "auHpV3odJmCfUhjB",
+        "maxLight": "dim"
+      }
+    }
+  },
+
+  {
     "identifier": "wow-alzzin-the-wildshaper-alacrity-of-xoroth",
     "name": "Alacrity of Xoroth",
     "page": 190,
@@ -39,6 +125,30 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-anti-spell-tome-anti-spell-field",
+    "name": "Anti-Spell Field",
+    "page": 203,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Anti-Spell Tome",
+    "adds": "Hostile creatures within the tome's 10-foot template carry a copy of the field, and while they do the engine flags their spells and action-activated magic items as a forceable legality issue.",
+    "entry": {
+      "aura": {
+        "affects": "enemy",
+        "changes": [
+          {
+            "key": "flags.das-rulepack.antiSpellField",
+            "value": "1",
+            "type": "override"
+          }
+        ]
+      },
+      "noSpells": true
+    }
+  },
+
+  {
     "identifier": "wow-anubarak-swarm-aura",
     "name": "Swarm Aura",
     "page": 171,
@@ -53,6 +163,109 @@ export const RULES = book(BOOK, [
     },
     "partial": {
       "no-key": 1
+    }
+  },
+
+  {
+    "identifier": "wow-baron-silverlaine-odos-blinding-shadows",
+    "name": "Odo’s Blinding Shadows",
+    "page": 210,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Baron Silverlaine",
+    "adds": "A failed Constitution save leaves the target Blinded, removed when the baron's following turn ends.",
+    "entry": {
+      "effectEnds": {
+        "status:blinded": "casterTurnEnd"
+      },
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "status",
+              "status": "blinded"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "wow-baron-silverlaine-rethilgores-soul-drain",
+    "name": "Rethilgore’s Soul Drain",
+    "page": 210,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Baron Silverlaine",
+    "adds": "A creature that fails the Charisma save is Restrained, and the engine lifts it once the baron's following turn is over.",
+    "entry": {
+      "effectEnds": {
+        "status:restrained": "casterTurnEnd"
+      },
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "status",
+              "status": "restrained"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "wow-bear-form-growl",
+    "name": "Growl",
+    "page": 24,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Bear Form",
+    "adds": "When a hostile creature it sees attacks someone else standing beside the bear, the bear is offered its Reaction before the roll, and taking it gives that roll Disadvantage.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "enemyAttacks",
+          "if": {
+            "target.nearSelf": {
+              "distance": 5,
+              "units": "ft"
+            },
+            "target.isSelf": false,
+            "self.seesSource": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "VsP8d9X0pQ5njoUX"
+            },
+            {
+              "type": "disadvantage"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "wow-black-dragonflight-dragon-pyroclastic-eruption",
+    "name": "Pyroclastic Eruption",
+    "page": 221,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Black Dragonflight Dragon",
+    "adds": "The cylinder left on the ground by the eruption becomes difficult terrain for as long as the area stays (one minute from the activity's data).",
+    "entry": {
+      "difficultTerrain": {}
     }
   },
 
@@ -80,6 +293,20 @@ export const RULES = book(BOOK, [
     },
     "partial": {
       "no-key": 1
+    }
+  },
+
+  {
+    "identifier": "wow-blue-dragonflight-dragon-spellfreeze-breath",
+    "name": "Spellfreeze Breath",
+    "page": 223,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Blue Dragonflight Dragon",
+    "adds": "A creature carrying the breath's Spellfrozen effect is warned off casting spells and off magic item actions while the effect lasts.",
+    "entry": {
+      "noSpells": true
     }
   },
 

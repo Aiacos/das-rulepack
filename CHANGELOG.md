@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- World of Warcraft, nine engineered monster rules, each played on the test world: Caustic Bile and Song of Ny'alotha
+  (Aku'mai), Void Stealth (Alleria Windrunner), Anti-Spell Field (anti-spell tome), Odo's Blinding Shadows and
+  Rethilgore's Soul Drain (Baron Silverlaine), Growl (bear form), Pyroclastic Eruption (black dragonflight dragon) and
+  Spellfreeze Breath (blue dragonflight dragon). Submerge (Anub'arak) is written and held (engine-rebinding).
 - Ravenloft, two more engineered monster rules, each played on the test world: Beak (wereraven: the curse only on a
   humanoid, a day's immunity after a passed save) and Mind Swap (Yithian: only a humanoid is held, the stun waits for the
   hold to end, a host at 0 Hit Points is freed).

@@ -4958,13 +4958,6 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:monster:akumai/action/caustic-bile",
-    "reason": "person",
-    "by": "drafter-w14-27",
-    "why": "the follow-up acid at the end of the target's next turn needs a delayed step no drafter key schedules",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:monster:akumai/action/multiattack",
     "reason": "person",
     "by": "drafter-w14-27",
@@ -4972,60 +4965,11 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:monster:akumai/mythic/song-of-nyalotha",
-    "reason": "person",
-    "by": "drafter-w14-27",
-    "why": "the save links an effect the item lacks; the timed sleep with early waking has no key without it, and no data fix on a monster",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:monster:akumai/trait/legendary-resistance",
     "reason": "person",
     "by": "drafter-wow5-06",
     "why": "turning a failed save into a success has no assertion word, and rollBonus succeed carries no definition to rely on",
     "confidence": 0.75
-  },
-  {
-    "key": "wow:monster:alleria-windrunner/bonus/void-stealth",
-    "reason": "low-confidence",
-    "by": "drafter-w14-27",
-    "why": "self teleport by the activity and invisibility to her next turn start; the light-level limit has no word",
-    "confidence": 0.6,
-    "draft": {
-      "handledIn": "table",
-      "adds": "She teleports by the bonus action and stays unseen until her next turn begins.",
-      "entry": {
-        "teleport": {
-          "activity": "auHpV3odJmCfUhjB"
-        },
-        "effectEnds": {
-          "mCG5ThVYChPDp5wJ": "bearerTurnStart"
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {},
-          "expect": {
-            "teleports": "self"
-          }
-        },
-        {
-          "given": {},
-          "expect": {
-            "ends": "bearerTurnStart"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "trigger-filter",
-          "count": 1
-        }
-      ]
-    }
   },
   {
     "key": "wow:monster:alleria-windrunner/reaction/spatial-rift",
@@ -5063,20 +5007,6 @@
     "confidence": 0.75
   },
   {
-    "key": "wow:monster:anti-spell-tome/trait/anti-spell-field",
-    "reason": "person",
-    "by": "drafter-wow5-06",
-    "why": "an aura forbidding one action type to others nearby has no drafter key",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:anubarak/reaction/submerge",
-    "reason": "code",
-    "by": "drafter-wow5-06",
-    "why": "needs an underground state across turns, healing while in it and emerging on hp or allies' deaths",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:monster:anubarak/trait/undead-fortitude",
     "reason": "person",
     "by": "drafter-w14-27",
@@ -5112,31 +5042,10 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:monster:baron-silverlaine/legendary/odos-blinding-shadows",
-    "reason": "person",
-    "by": "drafter-w14-27",
-    "why": "the save links an effect the item lacks; the timed blindness needs it, and no data fix on a monster",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:monster:baron-silverlaine/legendary/rethilgores-soul-drain",
-    "reason": "person",
-    "by": "drafter-w14-27",
-    "why": "the save links an effect the item lacks; the timed restraint needs it, and no data fix on a monster",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:monster:bear-form/action/mangle",
     "reason": "person",
     "by": "drafter-w14-27",
     "why": "the attack lacks its damage dice and scaling; a data fix is not allowed on a monster feature",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:bear-form/reaction/growl",
-    "reason": "person",
-    "by": "drafter-w14-27",
-    "why": "a reaction imposing disadvantage on attacks against another creature: no reaction shape says it",
     "confidence": 0.85
   },
   {
@@ -5154,56 +5063,6 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:monster:black-dragonflight-dragon/legendary/pyroclastic-eruption",
-    "reason": "low-confidence",
-    "by": "drafter-w14-28",
-    "why": "damage and prone come from the item; the molten area is held a minute as difficult terrain, burning left out",
-    "confidence": 0.6,
-    "draft": {
-      "handledIn": "table",
-      "adds": "The struck area stays a minute as difficult terrain.",
-      "entry": {
-        "difficultTerrain": {
-          "cost": 2
-        },
-        "zoneLasts": {
-          "seconds": 60
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "condition": {
-              "applied": "prone"
-            }
-          }
-        },
-        {
-          "given": {
-            "roll": "savedSave"
-          },
-          "expect": {
-            "damage": {
-              "fraction": 0.5
-            }
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "no-key",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
     "key": "wow:monster:black-dragonflight-drake/action/multiattack",
     "reason": "person",
     "by": "drafter-w14-28",
@@ -5216,13 +5075,6 @@
     "by": "drafter-w14-28",
     "why": "a multiattack whose attack may be traded for a spell: no drafter key sequences it",
     "confidence": 0.9
-  },
-  {
-    "key": "wow:monster:blue-dragonflight-dragon/action/spellfreeze-breath",
-    "reason": "person",
-    "by": "drafter-wow5-06",
-    "why": "barring spellcasting and the Magic action on a failed save has no drafter key; the engine already reads the end",
-    "confidence": 0.85
   },
   {
     "key": "wow:monster:blue-dragonflight-dragon/legendary/pounce",

@@ -8788,7 +8788,7 @@
       "edition": "2024",
       "owner": "Aku’mai",
       "section": "action",
-      "identifier": "caustic-bile",
+      "identifier": "wow-akumai-caustic-bile",
       "page": 177,
       "srd": false,
       "text": {
@@ -8822,10 +8822,95 @@
           "by": "triage-w14-37",
           "at": "2026-12-01T10:51:55.285Z",
           "confidence": 0.7
+        },
+        "reading": {
+          "at": "2026-12-08T12:31:56.718Z",
+          "core": "0.301.0",
+          "rule": "0bbf3c47820269d78bd319c079ac6e2d17a048738b4af5297650f3fa09d06f67",
+          "item": "fd71aae197be70316132f65706dbc797ac92cfc76551fc35ac64869bf3bb3686",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "caustic-bile",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:31:56.718Z",
+          "core": "0.301.0",
+          "rule": "0bbf3c47820269d78bd319c079ac6e2d17a048738b4af5297650f3fa09d06f67",
+          "emits": "2a95034cdf0b459cc503dda7dfde0fb5cce97659e0db7a65b75fcca638304b55",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "fd71aae197be70316132f65706dbc797ac92cfc76551fc35ac64869bf3bb3686"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T12:36:12.676Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-akumai-action-caustic-bile",
+          "client": "gm",
+          "rule": "0bbf3c47820269d78bd319c079ac6e2d17a048738b4af5297650f3fa09d06f67"
         }
       },
       "why": "Recharge area save is present but the ongoing damage at the end of the target's next turn is only a loose activity.",
-      "state": "triaged"
+      "sources": {
+        "2dulkXPMVStHMn44": "wow-akumai-caustic-bile"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature that fails the save carries an engine mark; when its following turn ends the item's own 1d8 acid activity hits it and the mark goes.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "failedSave",
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "wow-akumai-caustic-bile",
+                  "label": "Lecture.Mecanique.turnDamage",
+                  "seconds": 12
+                }
+              ]
+            },
+            {
+              "on": "endOfTurn",
+              "via": "effect",
+              "fromMark": "wow-akumai-caustic-bile",
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "bearer",
+                  "activity": "IJqgEgJahs3ha0OP"
+                },
+                {
+                  "type": "remove"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r1-01",
+          "at": "2026-12-08T12:31:28.598Z",
+          "leavesNote": "Nothing beyond the data: the first damage, half on a success and the recharge are the item's own."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:akumai/action/multiattack",
@@ -8979,7 +9064,7 @@
       "edition": "2024",
       "owner": "Aku’mai",
       "section": "mythic",
-      "identifier": "song-of-nyalotha",
+      "identifier": "wow-akumai-song-of-nyalotha",
       "page": 177,
       "srd": false,
       "text": {
@@ -9012,10 +9097,85 @@
           "by": "triage-w14-37",
           "at": "2026-12-01T10:51:55.285Z",
           "confidence": 0.85
+        },
+        "reading": {
+          "at": "2026-12-08T12:31:56.721Z",
+          "core": "0.301.0",
+          "rule": "9ee939632cd75f3392a8da33519dbd1d009b056140c3fb17994390d876b2bc76",
+          "item": "497958c0ed14c0bc4fda976beddc6deba75671feb64392f2778d13201176cc45",
+          "delta": [
+            "actionEnds",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "song-of-nyalotha",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:31:56.721Z",
+          "core": "0.301.0",
+          "rule": "9ee939632cd75f3392a8da33519dbd1d009b056140c3fb17994390d876b2bc76",
+          "emits": "9bae2961c0e41ebaed45334d64bf0243afb0dcd813f8e3008ba2870fcc9a1eff",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "497958c0ed14c0bc4fda976beddc6deba75671feb64392f2778d13201176cc45"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T12:37:59.057Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-akumai-mythic-song-of-nyalotha",
+          "client": "gm",
+          "rule": "9ee939632cd75f3392a8da33519dbd1d009b056140c3fb17994390d876b2bc76"
         }
       },
       "why": "Unconscious condition ends early when damaged or woken; the early end event is not in the data.",
-      "state": "triaged"
+      "sources": {
+        "tBtAu03gAu5llFxa": "wow-akumai-song-of-nyalotha"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The sleep the song places ends when its bearer takes damage, and a creature beside the sleeper can spend its action to wake it.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isDamaged",
+              "via": "effect",
+              "do": [
+                {
+                  "type": "remove"
+                }
+              ]
+            }
+          ],
+          "actionEnds": {
+            "status:unconscious": {
+              "by": "other",
+              "verb": "wake"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r1-01",
+          "at": "2026-12-08T12:31:30.711Z",
+          "leavesNote": "The once-per-turn limit and the sleep's one-turn length come from the item's data as it is; no extra check of them."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:akumai/mythic/void-body",
@@ -9500,7 +9660,7 @@
       "edition": "2024",
       "owner": "Alleria Windrunner",
       "section": "bonus",
-      "identifier": "void-stealth",
+      "identifier": "wow-alleria-windrunner-void-stealth",
       "page": 217,
       "srd": false,
       "text": {
@@ -9535,10 +9695,72 @@
           "by": "triage-w14-37",
           "at": "2026-12-01T10:51:55.285Z",
           "confidence": 0.7
+        },
+        "reading": {
+          "at": "2026-12-08T12:31:56.722Z",
+          "core": "0.301.0",
+          "rule": "6361464b7e18509715ec1ae778b31ae5e18c348e071b9e97cc08c00f92283461",
+          "item": "9459f1ab787c44da2d30e8429bdd64bb16b9eb2012b70752fe01ecb10d387c0f",
+          "delta": [
+            "teleport"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "void-stealth",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:31:56.722Z",
+          "core": "0.301.0",
+          "rule": "6361464b7e18509715ec1ae778b31ae5e18c348e071b9e97cc08c00f92283461",
+          "emits": "dfebc100a41b93c69f8577593880284237bcaee3c4011c7cf43ecdc407394392",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "9459f1ab787c44da2d30e8429bdd64bb16b9eb2012b70752fe01ecb10d387c0f"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T12:39:12.317Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-alleria-windrunner-bonus-void-stealth",
+          "client": "gm",
+          "rule": "6361464b7e18509715ec1ae778b31ae5e18c348e071b9e97cc08c00f92283461"
         }
       },
       "why": "Teleport only in dim light or darkness and invisible until next turn start; the end event and restriction are missing.",
-      "state": "triaged"
+      "sources": {
+        "vXySQ0leVImqpLcu": "wow-alleria-windrunner-void-stealth"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The native teleport is refused when the start or the chosen square is brighter than dim light.",
+        "entry": {
+          "teleport": {
+            "activity": "auHpV3odJmCfUhjB",
+            "maxLight": "dim"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r1-02",
+          "at": "2026-12-08T12:31:32.797Z",
+          "leavesNote": "If the jump is refused or abandoned, any Invisible the use already laid is the GM's to remove."
+        },
+        "origin": "Alleria Windrunner"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:alleria-windrunner/reaction/spatial-rift",
@@ -11210,7 +11432,7 @@
       "edition": "2024",
       "owner": "Anti-Spell Tome",
       "section": "trait",
-      "identifier": "anti-spell-field",
+      "identifier": "wow-anti-spell-tome-anti-spell-field",
       "page": 203,
       "srd": false,
       "text": {
@@ -11247,10 +11469,80 @@
             "by": "triage-w14-38",
             "confidence": 0.6
           }
+        },
+        "reading": {
+          "at": "2026-12-08T12:31:56.730Z",
+          "core": "0.301.0",
+          "rule": "5c03e8c1ba358983f5be7314f744010cb34e06c08b57a3fc25a91f251d67cb93",
+          "item": "094b445036e42637bc1865d8330718a87c4ac7eb63630b3050772e1084dd6204",
+          "delta": [
+            "aura",
+            "noSpells"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "anti-spell-field",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:31:56.730Z",
+          "core": "0.301.0",
+          "rule": "5c03e8c1ba358983f5be7314f744010cb34e06c08b57a3fc25a91f251d67cb93",
+          "emits": "c7f80ea16be0e0e7c58a3ecf3d742b09de7507e77c9336f02ae1c1c8b2003a2f",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "094b445036e42637bc1865d8330718a87c4ac7eb63630b3050772e1084dd6204"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T12:40:30.170Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-anti-spell-tome-trait-anti-spell-field",
+          "client": "gm",
+          "rule": "5c03e8c1ba358983f5be7314f744010cb34e06c08b57a3fc25a91f251d67cb93"
         }
       },
       "why": "Aura that stops other creatures within 10 feet taking an action; the activity has only a template, no restriction.",
-      "state": "triaged"
+      "sources": {
+        "qRyA2yv4fN3DmGUy": "wow-anti-spell-tome-anti-spell-field"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Hostile creatures within the tome's 10-foot template carry a copy of the field, and while they do the engine flags their spells and action-activated magic items as a forceable legality issue.",
+        "entry": {
+          "aura": {
+            "affects": "enemy",
+            "changes": [
+              {
+                "key": "flags.das-rulepack.antiSpellField",
+                "value": "1",
+                "type": "override"
+              }
+            ]
+          },
+          "noSpells": true
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r1-03",
+          "at": "2026-12-08T12:31:34.842Z",
+          "leavesNote": "Allies of Doan other than Doan stay free; bonus-action and reaction spells are flagged too and must be forced; non-spell magical monster features are not stopped."
+        },
+        "origin": "Anti-Spell Tome"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:anubarak/action/crypt-bolt",
@@ -11490,7 +11782,7 @@
       "edition": "2024",
       "owner": "Anub’arak",
       "section": "reaction",
-      "identifier": "submerge",
+      "identifier": "wow-anubarak-submerge",
       "page": 171,
       "srd": false,
       "text": {
@@ -11540,11 +11832,84 @@
               "self-healing"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T12:31:56.734Z",
+          "core": "0.301.0",
+          "rule": "83f233c9838339596da157483b664ae47330817a5fbd0602195c2fa38792bca0",
+          "item": "3c9ab4107cec6c9173c01d3572bdf91dd6820f0bd29149f0ff7490dc06ab7e52",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "submerge",
+          "carried": [],
+          "dropped": [
+            "triggers"
+          ]
+        },
+        "gates": {
+          "at": "2026-12-08T12:31:56.734Z",
+          "core": "0.301.0",
+          "rule": "83f233c9838339596da157483b664ae47330817a5fbd0602195c2fa38792bca0",
+          "emits": "52448c1d58739758d299bb274ac1a27859555467a7dd587680ac945b7f39a834",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "3c9ab4107cec6c9173c01d3572bdf91dd6820f0bd29149f0ff7490dc06ab7e52"
+          }
         }
       },
       "why": "Reaction on bloodied or damaged: needs bloodied trigger, turn-start healing and an emerge-ending event; engine reads only is-damaged.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "0IQFCyAZus7Tf5lM": "wow-anubarak-submerge"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "While Anub'arak carries the Total Cover effect of his reaction, the engine plays the item's 30-point heal on him whenever his turn begins.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isDamaged",
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "wtlL54hPDGsFzI2S"
+                }
+              ]
+            },
+            {
+              "on": "startOfTurn",
+              "via": "effect",
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "bearer",
+                  "activity": "jPGrNy2Z2aiV2prc"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r1-03",
+          "at": "2026-12-08T12:31:36.913Z",
+          "leavesNote": "The reaction is still offered on any damage, not only when Bloodied; burrowing movement, cover from outside the earth, and emerging at full HP or when allies die stay with the GM."
+        }
+      },
+      "state": "gated"
     },
     {
       "key": "wow:monster:anubarak/trait/legendary-resistance",
@@ -12697,7 +13062,7 @@
       "edition": "2024",
       "owner": "Baron Silverlaine",
       "section": "legendary",
-      "identifier": "odos-blinding-shadows",
+      "identifier": "wow-baron-silverlaine-odos-blinding-shadows",
       "page": 210,
       "srd": false,
       "text": {
@@ -12730,10 +13095,83 @@
           "by": "triage-w14-39",
           "at": "2026-12-01T10:51:56.422Z",
           "confidence": 0.72
+        },
+        "reading": {
+          "at": "2026-12-08T12:31:56.738Z",
+          "core": "0.301.0",
+          "rule": "9eb42a44484e56ff286265bf2a2f04e745e6575cfb1466be9982d21152decfa6",
+          "item": "9f76e3803899c5061699fc0254c1109b721690184c91c43876d2f6faaafa03c3",
+          "delta": [
+            "effectEnds",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "odos-blinding-shadows",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:31:56.738Z",
+          "core": "0.301.0",
+          "rule": "9eb42a44484e56ff286265bf2a2f04e745e6575cfb1466be9982d21152decfa6",
+          "emits": "4751494f1cf796d932eef8aec14210cfdf1cce2eb5ec0d21da02ef89ff246121",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "9f76e3803899c5061699fc0254c1109b721690184c91c43876d2f6faaafa03c3"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T12:42:25.425Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-baron-silverlaine-legendary-odos-blinding-shadows",
+          "client": "gm",
+          "rule": "9eb42a44484e56ff286265bf2a2f04e745e6575cfb1466be9982d21152decfa6"
         }
       },
       "why": "Blinded until end of his next turn is not carried: the save activity points to an effect the item lacks; add a data fix",
-      "state": "triaged"
+      "sources": {
+        "lsj5VcvkX5og6qge": "wow-baron-silverlaine-odos-blinding-shadows"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A failed Constitution save leaves the target Blinded, removed when the baron's following turn ends.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "failedSave",
+              "do": [
+                {
+                  "type": "status",
+                  "status": "blinded"
+                }
+              ]
+            }
+          ],
+          "effectEnds": {
+            "status:blinded": "casterTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r1-04",
+          "at": "2026-12-08T12:31:39.012Z",
+          "leavesNote": "Choosing a target the baron can see is left to the table."
+        },
+        "origin": "Baron Silverlaine"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:baron-silverlaine/legendary/rethilgores-soul-drain",
@@ -12743,7 +13181,7 @@
       "edition": "2024",
       "owner": "Baron Silverlaine",
       "section": "legendary",
-      "identifier": "rethilgores-soul-drain",
+      "identifier": "wow-baron-silverlaine-rethilgores-soul-drain",
       "page": 210,
       "srd": false,
       "text": {
@@ -12776,10 +13214,83 @@
           "by": "triage-w14-39",
           "at": "2026-12-01T10:51:56.422Z",
           "confidence": 0.72
+        },
+        "reading": {
+          "at": "2026-12-08T12:31:56.740Z",
+          "core": "0.301.0",
+          "rule": "63a108ca7db1030ea489f6bd0c51dbb8e2fa488a0ed21e478d0efe6be1977865",
+          "item": "7b070593471f8b9bd402017199e60bdd82a7c708243ebbd3a7e440c1a7731b37",
+          "delta": [
+            "effectEnds",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "rethilgores-soul-drain",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:31:56.740Z",
+          "core": "0.301.0",
+          "rule": "63a108ca7db1030ea489f6bd0c51dbb8e2fa488a0ed21e478d0efe6be1977865",
+          "emits": "dd747b9fe380c74bc7d3d7118d778080a2e485f5badec407968ec43f6fd3efbd",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "7b070593471f8b9bd402017199e60bdd82a7c708243ebbd3a7e440c1a7731b37"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T12:43:51.667Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-baron-silverlaine-legendary-rethilgores-soul-drain",
+          "client": "gm",
+          "rule": "63a108ca7db1030ea489f6bd0c51dbb8e2fa488a0ed21e478d0efe6be1977865"
         }
       },
       "why": "Restrained until end of his next turn is not carried: the save activity points to an effect the item lacks; add a data fix",
-      "state": "triaged"
+      "sources": {
+        "AvEMBS8JNvtJWPWA": "wow-baron-silverlaine-rethilgores-soul-drain"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature that fails the Charisma save is Restrained, and the engine lifts it once the baron's following turn is over.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "failedSave",
+              "do": [
+                {
+                  "type": "status",
+                  "status": "restrained"
+                }
+              ]
+            }
+          ],
+          "effectEnds": {
+            "status:restrained": "casterTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r1-05",
+          "at": "2026-12-08T12:31:41.079Z",
+          "leavesNote": "Whether the baron can actually see the creature he picks is left to the GM."
+        },
+        "origin": "Baron Silverlaine"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:baron-silverlaine/trait/incorporeal-movement",
@@ -12974,7 +13485,7 @@
       "edition": "2024",
       "owner": "Bear Form",
       "section": "reaction",
-      "identifier": "growl",
+      "identifier": "wow-bear-form-growl",
       "page": 24,
       "srd": false,
       "text": {
@@ -13007,10 +13518,90 @@
           "by": "triage-w14-39",
           "at": "2026-12-01T10:51:56.422Z",
           "confidence": 0.85
+        },
+        "reading": {
+          "at": "2026-12-08T12:31:56.742Z",
+          "core": "0.301.0",
+          "rule": "27376e51ec568a6145ae4cab3e28dd3d26cd71d955d0a464e5364d9e7e244f64",
+          "item": "c952f4fcdc1fe0d331984b27df83483ea87e7dbbffa082532d35dc4bd90b75cb",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "growl",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:31:56.742Z",
+          "core": "0.301.0",
+          "rule": "27376e51ec568a6145ae4cab3e28dd3d26cd71d955d0a464e5364d9e7e244f64",
+          "emits": "162d0e629b375e51b6c9d1dd446749667567154e4b99604fd0871a48ad74c0b7",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c952f4fcdc1fe0d331984b27df83483ea87e7dbbffa082532d35dc4bd90b75cb"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T12:49:51.154Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-bear-form-reaction-growl",
+          "client": "gm",
+          "rule": "27376e51ec568a6145ae4cab3e28dd3d26cd71d955d0a464e5364d9e7e244f64"
         }
       },
       "why": "Reaction imposing disadvantage on attacks vs the protected target until next turn, if staying near; no effect in data",
-      "state": "triaged"
+      "sources": {
+        "M4l7zCxsRWSIgcOV": "wow-bear-form-growl"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "When a hostile creature it sees attacks someone else standing beside the bear, the bear is offered its Reaction before the roll, and taking it gives that roll Disadvantage.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "enemyAttacks",
+              "if": {
+                "target.nearSelf": {
+                  "distance": 5,
+                  "units": "ft"
+                },
+                "target.isSelf": false,
+                "self.seesSource": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "VsP8d9X0pQ5njoUX"
+                },
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r1-05",
+          "at": "2026-12-08T12:31:43.149Z",
+          "leavesNote": "Disadvantage on later attacks against the protected creature until the bear's next turn, while the bear stays adjacent, is the GM's: the item has no effect to carry it."
+        },
+        "origin": "Bear Form"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:black-dragonflight-dragon/action/magma-breath",
@@ -13254,7 +13845,7 @@
       "edition": "2024",
       "owner": "Black Dragonflight Dragon",
       "section": "legendary",
-      "identifier": "pyroclastic-eruption",
+      "identifier": "wow-black-dragonflight-dragon-pyroclastic-eruption",
       "page": 221,
       "srd": false,
       "text": {
@@ -13289,10 +13880,69 @@
           "by": "triage-w14-39",
           "at": "2026-12-01T10:51:56.422Z",
           "confidence": 0.85
+        },
+        "reading": {
+          "at": "2026-12-08T12:31:56.744Z",
+          "core": "0.301.0",
+          "rule": "27a260ae82be2ab4d87d61815a1052024d63879c4850064ea511aa7968b0cc3c",
+          "item": "e194e7e74403029234d41ca7f0c4873a5e3412958564691f353fbf9e0eb8f375",
+          "delta": [
+            "difficultTerrain"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "pyroclastic-eruption",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:31:56.744Z",
+          "core": "0.301.0",
+          "rule": "27a260ae82be2ab4d87d61815a1052024d63879c4850064ea511aa7968b0cc3c",
+          "emits": "e7b4b0df9d3dd196a44b7002e8c748e5260de11cc4688e3142161fb951fc5d92",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "e194e7e74403029234d41ca7f0c4873a5e3412958564691f353fbf9e0eb8f375"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T12:46:34.244Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-black-dragonflight-dragon-legendary-pyroclastic-eruption",
+          "client": "gm",
+          "rule": "27a260ae82be2ab4d87d61815a1052024d63879c4850064ea511aa7968b0cc3c"
         }
       },
       "why": "Prone is applied, but molten ground lasting 1 minute with difficult terrain and burning on ending a turn there is missing",
-      "state": "triaged"
+      "sources": {
+        "bIxmfk9arazeDGZb": "wow-black-dragonflight-dragon-pyroclastic-eruption"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The cylinder left on the ground by the eruption becomes difficult terrain for as long as the area stays (one minute from the activity's data).",
+        "entry": {
+          "difficultTerrain": {}
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r1-06",
+          "at": "2026-12-08T12:31:45.087Z",
+          "leavesNote": "A creature that ends its turn on the molten ground catching fire is left to the table (set the Burning status by hand); the engine marks the terrain as magical."
+        },
+        "origin": "Black Dragonflight Dragon"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:black-dragonflight-dragon/trait/legendary-resistance",
@@ -14220,7 +14870,7 @@
       "edition": "2024",
       "owner": "Blue Dragonflight Dragon",
       "section": "action",
-      "identifier": "spellfreeze-breath",
+      "identifier": "wow-blue-dragonflight-dragon-spellfreeze-breath",
       "page": 223,
       "srd": false,
       "text": {
@@ -14272,11 +14922,70 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T12:31:56.748Z",
+          "core": "0.301.0",
+          "rule": "800637d4b5eb10b17643baf128a6d702a38256f13d030a1f26f9745179a3ee50",
+          "item": "92cb10f18e4b65f74c8b11d0fbc3e460be261a077e4c213c1da9d8ecfa1c05d3",
+          "delta": [
+            "noSpells"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "spellfreeze-breath",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:31:56.749Z",
+          "core": "0.301.0",
+          "rule": "800637d4b5eb10b17643baf128a6d702a38256f13d030a1f26f9745179a3ee50",
+          "emits": "040da172e359a15c071152bd1f07b587334f1c7f4f791c41a3466a1c417749ea",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "92cb10f18e4b65f74c8b11d0fbc3e460be261a077e4c213c1da9d8ecfa1c05d3"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T12:48:00.219Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-blue-dragonflight-dragon-action-spellfreeze-breath",
+          "client": "gm",
+          "rule": "800637d4b5eb10b17643baf128a6d702a38256f13d030a1f26f9745179a3ee50"
         }
       },
       "why": "Failed save should stop spellcasting and the Magic action until the caster's next turn; the effect carries no changes.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "uxyAlhaWQKXoVnf2": "wow-blue-dragonflight-dragon-spellfreeze-breath"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature carrying the breath's Spellfrozen effect is warned off casting spells and off magic item actions while the effect lasts.",
+        "entry": {
+          "noSpells": true
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r1-06",
+          "at": "2026-12-08T12:31:47.065Z",
+          "leavesNote": "A Magic action that is neither a spell nor a magic item's action (a monster feature tagged Magic) is not checked; the warning can be forced past."
+        },
+        "origin": "Blue Dragonflight Dragon"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:blue-dragonflight-dragon/legendary/dispel",
