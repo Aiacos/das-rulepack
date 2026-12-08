@@ -6,6 +6,7 @@ const json = (await import("./fraif-monster-nimblewright-steed-action-hooves.jso
 // (Compendium.dnd-adventures-faerun.actors.Actor.aifNimblewrightS.Item.6QT5WotOgpcztHWT).
 const CREATURE = ["Compendium.dnd-adventures-faerun.actors.Actor.aifNimblewrightS", "aifNimblewrightS"];
 const ITEM = "6QT5WotOgpcztHWT";
+const EXTRA = "Wykbe2adF4CJyO6N";
 const ATTACK = "MI6ZVfnQFH3EFnUu";
 // The item's separate damage activity (the extra die and Prone), which the rule plays itself on a charge.
 const FOE = "mmBanditCaptain0";
@@ -14,7 +15,7 @@ const ENGINE = "/modules/dnd5e-combat/scripts";
 const HIT_FACE = 16;
 
 // covers: a hoof hit without a run adds nothing; after a straight 20-foot walk at a Medium foe in the steed's turn, the hit
-// rolls one more bludgeoning die and knocks the foe Prone.
+// rolls one more bludgeoning die and knocks the foe Prone; using the separate damage activity by hand is warned.
 export default handWritten(json, async (h) => {
   const { ctx } = h;
   const cast = await h.cast({ steed: CREATURE }, { near: "Lanceur", disposition: 1 });
@@ -103,4 +104,11 @@ export default handWritten(json, async (h) => {
   const down = await h.until(async () => h.hasStatus(foe, "prone"), 12);
   h.expect(down, "check 4: after the run the hit knocks the Medium foe Prone");
   await standUp();
+
+  // 5. The separate damage activity, used by hand at a designated foe as its bearer would, is stopped by the engine's warning.
+  // (With no target designated the engine first asks for one and the warning never comes: the foe is targeted before the use.)
+  await h.script(`canvas.tokens.setTargets([${JSON.stringify(foe.id)}]); return true;`);
+  await h.playerUse({ caster: steed, itemId: ITEM, activityId: EXTRA });
+  h.expect(await h.warned("automatic"), "check 5: using the extra-damage activity by hand is warned as already automatic");
+  await h.script(`canvas.tokens.setTargets([]); return true;`);
 });

@@ -461,7 +461,12 @@ export const RULES = book(BOOK, [
             }
           ]
         }
-      ]
+      ],
+      "usageLimits": {
+        "Wykbe2adF4CJyO6N": {
+          "automatic": true
+        }
+      }
     }
   },
 

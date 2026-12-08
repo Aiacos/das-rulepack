@@ -14,6 +14,8 @@
 - Adventures in Faerûn, nine monster rules played: Tail (Biha Babir), Determined Survivor (cultist of Bane), Culling Aura
   (Dead Three scion), Drow Hand Crossbow (drow of Lolth), Tyrant's Blade (Karas Chembryl), Inspiring Presence (Queen
   Forfallen), Time-Warping Breath (spirit dragon wyrmling), Disrupt Life (Valindra Shadowmantle), Stinger (werewyvern).
+- Hooves (nimblewright steed, Adventures in Faerûn) bars the item's separate damage activity again: used by hand at a
+  designated foe, the engine's warning was seen in play (five checks).
 - Aligned with the official modules now installed: Heroes of Faerûn 2.1.1 and Tasha's Cauldron of Everything 4.1.1
   (item fingerprints refreshed). Two unplayed Heroes of Faerûn drafts were withdrawn, Eventide's Splendor and Moon's
   Inspiration: the effects they named are no longer in the module's items.

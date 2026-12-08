@@ -7442,6 +7442,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T00:48:42.480Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-cultist-of-bhaal-action-cursed-blade",
+          "client": "gm",
+          "rule": "a49722d2d4962ff58a97aaab84afd2f348277591c8b4a92df74b0d1e55283522"
+        },
         "reading": {
           "at": "2026-12-08T00:38:41.079Z",
           "core": "0.301.0",
@@ -7473,14 +7481,6 @@
           "items": {
             "official": "06b0aa668450ae93b4c65e861378644fc29b5f7b69df0b848d4db4e14134588e"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:48:42.480Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "fraif/fraif-monster-cultist-of-bhaal-action-cursed-blade",
-          "client": "gm",
-          "rule": "a49722d2d4962ff58a97aaab84afd2f348277591c8b4a92df74b0d1e55283522"
         }
       },
       "why": "Advantage on the attack against a wounded target and the returning weapon; data lacks the condition.",
@@ -12972,12 +12972,13 @@
           }
         },
         "reading": {
-          "at": "2026-12-08T00:38:41.105Z",
+          "at": "2026-12-08T01:41:49.777Z",
           "core": "0.301.0",
-          "rule": "bffdfa74a58b033c153a9b14d0d86365861b928344c7ee94519fa505a2c2b834",
+          "rule": "8f4f8210f6316f0ab018b8b03757a4b30c4bcad4d51301b33adafc64b2b48099",
           "item": "b0515d2c50523be934eff2a5171e7344f886bcc61c37d9e66a48e4bd6dd53386",
           "delta": [
-            "triggers"
+            "triggers",
+            "usageLimits"
           ],
           "same": [],
           "changes": [],
@@ -12987,9 +12988,9 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-08T00:38:41.105Z",
+          "at": "2026-12-08T01:41:49.777Z",
           "core": "0.301.0",
-          "rule": "bffdfa74a58b033c153a9b14d0d86365861b928344c7ee94519fa505a2c2b834",
+          "rule": "8f4f8210f6316f0ab018b8b03757a4b30c4bcad4d51301b33adafc64b2b48099",
           "emits": "04c6f8cd2b6353485a6e1a71c606cb1e4dda285583ae6958e27637f718b260e9",
           "passed": [
             "schema",
@@ -13004,12 +13005,12 @@
           }
         },
         "played": {
-          "at": "2026-12-08T00:48:43.181Z",
+          "at": "2026-12-08T01:46:23.056Z",
           "core": "0.301.0",
           "world": "das-test",
           "scenario": "fraif/fraif-monster-nimblewright-steed-action-hooves",
           "client": "gm",
-          "rule": "bffdfa74a58b033c153a9b14d0d86365861b928344c7ee94519fa505a2c2b834"
+          "rule": "8f4f8210f6316f0ab018b8b03757a4b30c4bcad4d51301b33adafc64b2b48099"
         }
       },
       "why": "Bonus damage and Prone only if it moved straight toward the target beforehand and size-limited; data applies them unconditionally.",
@@ -13049,15 +13050,20 @@
                 }
               ]
             }
-          ]
+          ],
+          "usageLimits": {
+            "Wykbe2adF4CJyO6N": {
+              "automatic": true
+            }
+          }
         },
         "origins": [
           "official"
         ],
         "engineered": {
           "by": "engineer-opus-fraif-r1-06",
-          "at": "2026-12-08T00:38:31.706Z",
-          "leavesNote": "The engine judges the run from the turn's movement history; a run it cannot see gives no bonus. The separate extra-damage activity is not barred: do not use it by hand too."
+          "at": "2026-12-08T01:41:40.332Z",
+          "leavesNote": "The engine judges the run from the turn's movement history; a run it cannot see (moved outside combat, or by hand edits) gives no bonus."
         },
         "origin": "Nimblewright Steed"
       },
