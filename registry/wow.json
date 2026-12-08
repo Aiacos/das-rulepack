@@ -8823,6 +8823,14 @@
           "at": "2026-12-01T10:51:55.285Z",
           "confidence": 0.7
         },
+        "played": {
+          "at": "2026-12-08T12:36:12.676Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-akumai-action-caustic-bile",
+          "client": "gm",
+          "rule": "0bbf3c47820269d78bd319c079ac6e2d17a048738b4af5297650f3fa09d06f67"
+        },
         "reading": {
           "at": "2026-12-08T12:31:56.718Z",
           "core": "0.301.0",
@@ -8854,14 +8862,6 @@
           "items": {
             "official": "fd71aae197be70316132f65706dbc797ac92cfc76551fc35ac64869bf3bb3686"
           }
-        },
-        "played": {
-          "at": "2026-12-08T12:36:12.676Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-akumai-action-caustic-bile",
-          "client": "gm",
-          "rule": "0bbf3c47820269d78bd319c079ac6e2d17a048738b4af5297650f3fa09d06f67"
         }
       },
       "why": "Recharge area save is present but the ongoing damage at the end of the target's next turn is only a loose activity.",
@@ -9098,6 +9098,14 @@
           "at": "2026-12-01T10:51:55.285Z",
           "confidence": 0.85
         },
+        "played": {
+          "at": "2026-12-08T12:37:59.057Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-akumai-mythic-song-of-nyalotha",
+          "client": "gm",
+          "rule": "9ee939632cd75f3392a8da33519dbd1d009b056140c3fb17994390d876b2bc76"
+        },
         "reading": {
           "at": "2026-12-08T12:31:56.721Z",
           "core": "0.301.0",
@@ -9130,14 +9138,6 @@
           "items": {
             "official": "497958c0ed14c0bc4fda976beddc6deba75671feb64392f2778d13201176cc45"
           }
-        },
-        "played": {
-          "at": "2026-12-08T12:37:59.057Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-akumai-mythic-song-of-nyalotha",
-          "client": "gm",
-          "rule": "9ee939632cd75f3392a8da33519dbd1d009b056140c3fb17994390d876b2bc76"
         }
       },
       "why": "Unconscious condition ends early when damaged or woken; the early end event is not in the data.",
@@ -9696,6 +9696,14 @@
           "at": "2026-12-01T10:51:55.285Z",
           "confidence": 0.7
         },
+        "played": {
+          "at": "2026-12-08T12:39:12.317Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-alleria-windrunner-bonus-void-stealth",
+          "client": "gm",
+          "rule": "6361464b7e18509715ec1ae778b31ae5e18c348e071b9e97cc08c00f92283461"
+        },
         "reading": {
           "at": "2026-12-08T12:31:56.722Z",
           "core": "0.301.0",
@@ -9727,14 +9735,6 @@
           "items": {
             "official": "9459f1ab787c44da2d30e8429bdd64bb16b9eb2012b70752fe01ecb10d387c0f"
           }
-        },
-        "played": {
-          "at": "2026-12-08T12:39:12.317Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-alleria-windrunner-bonus-void-stealth",
-          "client": "gm",
-          "rule": "6361464b7e18509715ec1ae778b31ae5e18c348e071b9e97cc08c00f92283461"
         }
       },
       "why": "Teleport only in dim light or darkness and invisible until next turn start; the end event and restriction are missing.",
@@ -11470,6 +11470,14 @@
             "confidence": 0.6
           }
         },
+        "played": {
+          "at": "2026-12-08T12:40:30.170Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-anti-spell-tome-trait-anti-spell-field",
+          "client": "gm",
+          "rule": "5c03e8c1ba358983f5be7314f744010cb34e06c08b57a3fc25a91f251d67cb93"
+        },
         "reading": {
           "at": "2026-12-08T12:31:56.730Z",
           "core": "0.301.0",
@@ -11502,14 +11510,6 @@
           "items": {
             "official": "094b445036e42637bc1865d8330718a87c4ac7eb63630b3050772e1084dd6204"
           }
-        },
-        "played": {
-          "at": "2026-12-08T12:40:30.170Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-anti-spell-tome-trait-anti-spell-field",
-          "client": "gm",
-          "rule": "5c03e8c1ba358983f5be7314f744010cb34e06c08b57a3fc25a91f251d67cb93"
         }
       },
       "why": "Aura that stops other creatures within 10 feet taking an action; the activity has only a template, no restriction.",
@@ -13096,6 +13096,14 @@
           "at": "2026-12-01T10:51:56.422Z",
           "confidence": 0.72
         },
+        "played": {
+          "at": "2026-12-08T12:42:25.425Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-baron-silverlaine-legendary-odos-blinding-shadows",
+          "client": "gm",
+          "rule": "9eb42a44484e56ff286265bf2a2f04e745e6575cfb1466be9982d21152decfa6"
+        },
         "reading": {
           "at": "2026-12-08T12:31:56.738Z",
           "core": "0.301.0",
@@ -13128,14 +13136,6 @@
           "items": {
             "official": "9f76e3803899c5061699fc0254c1109b721690184c91c43876d2f6faaafa03c3"
           }
-        },
-        "played": {
-          "at": "2026-12-08T12:42:25.425Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-baron-silverlaine-legendary-odos-blinding-shadows",
-          "client": "gm",
-          "rule": "9eb42a44484e56ff286265bf2a2f04e745e6575cfb1466be9982d21152decfa6"
         }
       },
       "why": "Blinded until end of his next turn is not carried: the save activity points to an effect the item lacks; add a data fix",
@@ -13215,6 +13215,14 @@
           "at": "2026-12-01T10:51:56.422Z",
           "confidence": 0.72
         },
+        "played": {
+          "at": "2026-12-08T12:43:51.667Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-baron-silverlaine-legendary-rethilgores-soul-drain",
+          "client": "gm",
+          "rule": "63a108ca7db1030ea489f6bd0c51dbb8e2fa488a0ed21e478d0efe6be1977865"
+        },
         "reading": {
           "at": "2026-12-08T12:31:56.740Z",
           "core": "0.301.0",
@@ -13247,14 +13255,6 @@
           "items": {
             "official": "7b070593471f8b9bd402017199e60bdd82a7c708243ebbd3a7e440c1a7731b37"
           }
-        },
-        "played": {
-          "at": "2026-12-08T12:43:51.667Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-baron-silverlaine-legendary-rethilgores-soul-drain",
-          "client": "gm",
-          "rule": "63a108ca7db1030ea489f6bd0c51dbb8e2fa488a0ed21e478d0efe6be1977865"
         }
       },
       "why": "Restrained until end of his next turn is not carried: the save activity points to an effect the item lacks; add a data fix",
@@ -13519,6 +13519,14 @@
           "at": "2026-12-01T10:51:56.422Z",
           "confidence": 0.85
         },
+        "played": {
+          "at": "2026-12-08T12:49:51.154Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-bear-form-reaction-growl",
+          "client": "gm",
+          "rule": "27376e51ec568a6145ae4cab3e28dd3d26cd71d955d0a464e5364d9e7e244f64"
+        },
         "reading": {
           "at": "2026-12-08T12:31:56.742Z",
           "core": "0.301.0",
@@ -13550,14 +13558,6 @@
           "items": {
             "official": "c952f4fcdc1fe0d331984b27df83483ea87e7dbbffa082532d35dc4bd90b75cb"
           }
-        },
-        "played": {
-          "at": "2026-12-08T12:49:51.154Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-bear-form-reaction-growl",
-          "client": "gm",
-          "rule": "27376e51ec568a6145ae4cab3e28dd3d26cd71d955d0a464e5364d9e7e244f64"
         }
       },
       "why": "Reaction imposing disadvantage on attacks vs the protected target until next turn, if staying near; no effect in data",
@@ -13881,6 +13881,14 @@
           "at": "2026-12-01T10:51:56.422Z",
           "confidence": 0.85
         },
+        "played": {
+          "at": "2026-12-08T12:46:34.244Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-black-dragonflight-dragon-legendary-pyroclastic-eruption",
+          "client": "gm",
+          "rule": "27a260ae82be2ab4d87d61815a1052024d63879c4850064ea511aa7968b0cc3c"
+        },
         "reading": {
           "at": "2026-12-08T12:31:56.744Z",
           "core": "0.301.0",
@@ -13912,14 +13920,6 @@
           "items": {
             "official": "e194e7e74403029234d41ca7f0c4873a5e3412958564691f353fbf9e0eb8f375"
           }
-        },
-        "played": {
-          "at": "2026-12-08T12:46:34.244Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-black-dragonflight-dragon-legendary-pyroclastic-eruption",
-          "client": "gm",
-          "rule": "27a260ae82be2ab4d87d61815a1052024d63879c4850064ea511aa7968b0cc3c"
         }
       },
       "why": "Prone is applied, but molten ground lasting 1 minute with difficult terrain and burning on ending a turn there is missing",
@@ -14923,6 +14923,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-08T12:48:00.219Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-blue-dragonflight-dragon-action-spellfreeze-breath",
+          "client": "gm",
+          "rule": "800637d4b5eb10b17643baf128a6d702a38256f13d030a1f26f9745179a3ee50"
+        },
         "reading": {
           "at": "2026-12-08T12:31:56.748Z",
           "core": "0.301.0",
@@ -14954,14 +14962,6 @@
           "items": {
             "official": "92cb10f18e4b65f74c8b11d0fbc3e460be261a077e4c213c1da9d8ecfa1c05d3"
           }
-        },
-        "played": {
-          "at": "2026-12-08T12:48:00.219Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-blue-dragonflight-dragon-action-spellfreeze-breath",
-          "client": "gm",
-          "rule": "800637d4b5eb10b17643baf128a6d702a38256f13d030a1f26f9745179a3ee50"
         }
       },
       "why": "Failed save should stop spellcasting and the Magic action until the caster's next turn; the effect carries no changes.",
@@ -17669,7 +17669,7 @@
       "edition": "2024",
       "owner": "Commander Springvale",
       "section": "trait",
-      "identifier": "aura-of-desecration",
+      "identifier": "wow-commander-springvale-aura-of-desecration",
       "page": 211,
       "srd": false,
       "text": {
@@ -17702,10 +17702,109 @@
           "by": "triage-w14-41",
           "at": "2026-12-01T10:51:57.590Z",
           "confidence": 0.9
+        },
+        "reading": {
+          "at": "2026-12-08T12:59:28.265Z",
+          "core": "0.301.0",
+          "rule": "e73ef263b97f28097c3c101365695ed0059812c4c3f5826253c8d93397c14a7c",
+          "item": "1e2f513a8494ad10ae4c81907779295cac620396544449c32b13acb5fc93e221",
+          "delta": [
+            "aura",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "aura-of-desecration",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:59:28.265Z",
+          "core": "0.301.0",
+          "rule": "e73ef263b97f28097c3c101365695ed0059812c4c3f5826253c8d93397c14a7c",
+          "emits": "b68284b52613b7e4fd5c296be1b29c52a64f8ff3f9bd7920594aed4c84bea224",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "1e2f513a8494ad10ae4c81907779295cac620396544449c32b13acb5fc93e221"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T13:03:30.128Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-commander-springvale-trait-aura-of-desecration",
+          "client": "gm",
+          "rule": "e73ef263b97f28097c3c101365695ed0059812c4c3f5826253c8d93397c14a7c"
         }
       },
       "why": "aura with end-of-turn damage and terrain limited to non-undead; needs a rule",
-      "state": "triaged"
+      "sources": {
+        "ZVDw7Ft27P2JRwf5": "wow-commander-springvale-aura-of-desecration"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Every non-Undead creature within 20 feet carries the aura (off while he is Incapacitated) and takes the item's necrotic damage when its own turn ends there.",
+        "entry": {
+          "aura": {
+            "radius": 20,
+            "units": "ft",
+            "affects": "any",
+            "types": [
+              "aberration",
+              "beast",
+              "celestial",
+              "construct",
+              "dragon",
+              "elemental",
+              "fey",
+              "fiend",
+              "giant",
+              "humanoid",
+              "monstrosity",
+              "ooze",
+              "plant"
+            ],
+            "changes": [
+              {
+                "key": "flags.das-rulepack.auraOfDesecration",
+                "value": "1",
+                "type": "override"
+              }
+            ]
+          },
+          "triggers": [
+            {
+              "on": "endOfTurn",
+              "via": "effect",
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "bearer",
+                  "activity": "2BEeN2QsgwF176Uj"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r2-01",
+          "at": "2026-12-08T12:59:03.883Z",
+          "leavesNote": "The rough ground the aura makes for anyone but Undead stays manual; the copy is not tied to combat unless the world's auras-in-combat-only setting is on."
+        },
+        "origin": "Commander Springvale"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:commander-springvale/trait/legendary-resistance",
@@ -18783,7 +18882,7 @@
       "edition": "2024",
       "owner": "Edwin VanCleef",
       "section": "action",
-      "identifier": "scimitar",
+      "identifier": "wow-edwin-vancleef-scimitar",
       "page": 183,
       "srd": false,
       "text": {
@@ -18835,11 +18934,93 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T12:59:28.270Z",
+          "core": "0.301.0",
+          "rule": "79ca867f1d96fa4d006b10452d4b4f751bad0cea7aab7aec50174a098b5273ac",
+          "item": "d1f590239322a788d3e3ed288d372f602de0c32bca103d93f348ec43c1760cf9",
+          "delta": [
+            "effectsIf",
+            "onHit"
+          ],
+          "same": [
+            "triggers"
+          ],
+          "changes": [],
+          "triggers": "same",
+          "original": "scimitar",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:59:28.270Z",
+          "core": "0.301.0",
+          "rule": "79ca867f1d96fa4d006b10452d4b4f751bad0cea7aab7aec50174a098b5273ac",
+          "emits": "ff5363a016eb778d5c461f59c15e3fec54217f7fbcdffc1b92127f54d8db58af",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "d1f590239322a788d3e3ed288d372f602de0c32bca103d93f348ec43c1760cf9"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T13:15:03.963Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-edwin-vancleef-action-scimitar",
+          "client": "gm",
+          "rule": "79ca867f1d96fa4d006b10452d4b4f751bad0cea7aab7aec50174a098b5273ac"
         }
       },
       "why": "repeating start-of-turn loss, early end by spell healing or stanching, only if no wound yet; data partial",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "6fnpyLXhRlTFWHfA": "wow-edwin-vancleef-scimitar"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A hit chains the wound save; a foe already wounded gets no second wound; each turn start the wound drains 2d6 via the item's own activity.",
+        "entry": {
+          "onHit": {
+            "save": "uIRE4hOy3ZItytPu"
+          },
+          "effectsIf": {
+            "not": {
+              "target.hasEffect": "wow-edwin-vancleef-scimitar"
+            }
+          },
+          "triggers": [
+            {
+              "on": "startOfTurn",
+              "via": "effect",
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "bearer",
+                  "activity": "jYZDQpkfpR5EQsU4"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r2-01",
+          "at": "2026-12-08T12:59:05.959Z",
+          "leavesNote": "Closing the wound early stays manual: spell healing, or the Stanch Wound check by the bearer or an adjacent creature. A wounded foe is still asked the save."
+        },
+        "origin": "Edwin VanCleef"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:edwin-vancleef/bonus/shadowstep",
@@ -19728,7 +19909,7 @@
       "edition": "2024",
       "owner": "Felhound",
       "section": "bonus",
-      "identifier": "drink-magic",
+      "identifier": "wow-felhound-drink-magic",
       "page": 228,
       "srd": false,
       "text": {
@@ -19761,10 +19942,87 @@
           "by": "triage-w14-42",
           "at": "2026-12-01T10:51:58.194Z",
           "confidence": 0.75
+        },
+        "reading": {
+          "at": "2026-12-08T12:59:28.274Z",
+          "core": "0.301.0",
+          "rule": "6988ddd7867b23e5c2f1c984c7eac741ce8d127d84256474a44b680638d5a00d",
+          "item": "9d0df16148bf6698df304e4e51cd26c21c367ab67613c88037858a3f6c592161",
+          "delta": [
+            "effectEnds",
+            "noSpells",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "drink-magic",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:59:28.274Z",
+          "core": "0.301.0",
+          "rule": "6988ddd7867b23e5c2f1c984c7eac741ce8d127d84256474a44b680638d5a00d",
+          "emits": "c177fbaa0d4cbbe3915fe8e35e93262f5453d791d58d6d2621f6ebe8d674a098",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "9d0df16148bf6698df304e4e51cd26c21c367ab67613c88037858a3f6c592161"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T13:07:35.851Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-felhound-bonus-drink-magic",
+          "client": "gm",
+          "rule": "6988ddd7867b23e5c2f1c984c7eac741ce8d127d84256474a44b680638d5a00d"
         }
       },
       "why": "Save and damage exist, but the lost Magic action until next turn and grappled-only target are not carried.",
-      "state": "triaged"
+      "sources": {
+        "ZeD9oOEpevkIRFBq": "wow-felhound-drink-magic"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature failing the save carries an engine mark of this feature; while marked, its spells and magic item actions are flagged, and the mark drops as the felhound starts its next turn.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "failedSave",
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "wow-felhound-drink-magic",
+                  "label": "Marque.DrinkMagic",
+                  "seconds": 6
+                }
+              ]
+            }
+          ],
+          "effectEnds": {
+            "mark:wow-felhound-drink-magic": "casterTurnStart"
+          },
+          "noSpells": true
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r2-02",
+          "at": "2026-12-08T12:59:08.028Z",
+          "leavesNote": "Only a creature the felhound grapples, Medium or smaller, is a valid target: not checked. The mark has no localized label in the engine. Out of combat it lasts six seconds of world time."
+        },
+        "origin": "Felhound"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:felhound/trait/demonic-restoration",
@@ -19863,7 +20121,7 @@
       "edition": "2024",
       "owner": "Felhound",
       "section": "trait",
-      "identifier": "smell-magic",
+      "identifier": "wow-felhound-smell-magic",
       "page": 228,
       "srd": false,
       "text": {
@@ -19894,10 +20152,76 @@
           "by": "triage-w14-42",
           "at": "2026-12-01T10:51:58.194Z",
           "confidence": 0.8
+        },
+        "reading": {
+          "at": "2026-12-08T12:59:28.275Z",
+          "core": "0.301.0",
+          "rule": "b2701de03594a34e794d9689b2e5f3c571ed30622be80e59acfe34c6d67ef28e",
+          "item": "5b443d19b40840505405c71da297d5f2a9542d4c6fb419b2c0a84537ada98ae7",
+          "delta": [
+            "sense"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "smell-magic",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:59:28.275Z",
+          "core": "0.301.0",
+          "rule": "b2701de03594a34e794d9689b2e5f3c571ed30622be80e59acfe34c6d67ef28e",
+          "emits": "1a27c1fb74d0f028b24b399579adc7e4bb14cb3d41b8eeb91e88e83fb92167e4",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "5b443d19b40840505405c71da297d5f2a9542d4c6fb419b2c0a84537ada98ae7"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T13:08:46.794Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-felhound-trait-smell-magic",
+          "client": "gm",
+          "rule": "b2701de03594a34e794d9689b2e5f3c571ed30622be80e59acfe34c6d67ef28e"
         }
       },
       "why": "Advantage on attacks against recent casters is missing; the magic sense is out of combat.",
-      "state": "triaged"
+      "sources": {
+        "SSd92wHPwxb8fM0a": "wow-felhound-smell-magic"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The felhound knows where any creature carrying magic (a magical effect, or a magic item on it) stands within 120 ft, without seeing it.",
+        "entry": {
+          "sense": {
+            "kind": "locate",
+            "range": 120,
+            "units": "ft",
+            "detects": {
+              "target.carriesMagic": true
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r2-02",
+          "at": "2026-12-08T12:59:10.157Z",
+          "leavesNote": "Advantage against a creature that cast a spell or took the Magic action since the felhound's last turn ended is manual: the engine has no fact for it. Magic objects on the ground are not sensed."
+        },
+        "origin": "Felhound"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:felsworn-satyr/action/claw",
@@ -21147,7 +21471,7 @@
       "edition": "2024",
       "owner": "Gelihast",
       "section": "action",
-      "identifier": "sticky-net",
+      "identifier": "wow-gelihast-sticky-net",
       "page": 176,
       "srd": false,
       "text": {
@@ -21207,11 +21531,72 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T12:59:28.281Z",
+          "core": "0.301.0",
+          "rule": "d75f0b138bb1797117f0fd0af5d4d10c5a15a00f1ebf99421286a809a07df333",
+          "item": "41075d8937aa9d8eff85f27a3ac5bf59b917b5e17d2c1da622c2496557145c5e",
+          "delta": [
+            "saveAutoSuccess"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "sticky-net",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:59:28.281Z",
+          "core": "0.301.0",
+          "rule": "d75f0b138bb1797117f0fd0af5d4d10c5a15a00f1ebf99421286a809a07df333",
+          "emits": "326d44b4ed49d71260f6ace2a6269c77a7b6d6856644985598e63179c0e6ea5c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "41075d8937aa9d8eff85f27a3ac5bf59b917b5e17d2c1da622c2496557145c5e"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T13:10:09.456Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-gelihast-action-sticky-net",
+          "client": "gm",
+          "rule": "d75f0b138bb1797117f0fd0af5d4d10c5a15a00f1ebf99421286a809a07df333"
         }
       },
       "why": "Restrained save exists, but the end by net destruction or escape is missing.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "ThcZcjkmVR6cDKaX": "wow-gelihast-sticky-net"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A Huge or bigger creature succeeds on the net's Dexterity save without rolling, so only Large or smaller targets get held.",
+        "entry": {
+          "saveAutoSuccess": {
+            "sizeAtLeast": "huge"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r2-03",
+          "at": "2026-12-08T12:59:12.248Z",
+          "leavesNote": "The net as a breakable object (its AC, hit points and immunities) and the action check that frees the bearer or an adjacent ally: end the hold by hand."
+        },
+        "origin": "Gelihast"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:gelihast/legendary/intercept",
@@ -22432,7 +22817,7 @@
       "edition": "2024",
       "owner": "Green Dragonflight Dragon",
       "section": "legendary",
-      "identifier": "dream-banishment",
+      "identifier": "wow-green-dragonflight-dragon-dream-banishment",
       "page": 231,
       "srd": false,
       "text": {
@@ -22454,7 +22839,8 @@
           ],
           "data": {
             "sha256": "8e7a728029c8946a6aa29da510578ec37efb656b1be4fdb1d3de2580ebb98799"
-          }
+          },
+          "embeddedShared": true
         },
         {
           "origin": "plutonium",
@@ -22481,11 +22867,72 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T12:59:28.289Z",
+          "core": "0.301.0",
+          "rule": "07a49e36d3c449a50ac16984a6243c85190c6997bef0043101c07cb9f81d92f7",
+          "item": "8e7a728029c8946a6aa29da510578ec37efb656b1be4fdb1d3de2580ebb98799",
+          "delta": [
+            "banishes"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "dream-banishment",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:59:28.289Z",
+          "core": "0.301.0",
+          "rule": "07a49e36d3c449a50ac16984a6243c85190c6997bef0043101c07cb9f81d92f7",
+          "emits": "b1cde4e4dcc96f20d634d580934bf7e20497dc8a2369ea24ec2ea325b7bbe505",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "8e7a728029c8946a6aa29da510578ec37efb656b1be4fdb1d3de2580ebb98799"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T13:11:32.617Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-green-dragonflight-dragon-legendary-dream-banishment",
+          "client": "gm",
+          "rule": "07a49e36d3c449a50ac16984a6243c85190c6997bef0043101c07cb9f81d92f7"
         }
       },
       "why": "Engine reads the incapacitated end; missing are the removal to a demiplane and reappearance, and the repeat limit.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "wowDragonGreentj.xN5dSw3vx1VdDt85": "wow-green-dragonflight-dragon-dream-banishment"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature that fails the save vanishes from the battlefield (token and combatant hidden) and comes back on its square when the effect ends at the dragon's next turn.",
+        "entry": {
+          "banishes": [
+            "8J39GOTQNSoSSCYC"
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r2-04",
+          "at": "2026-12-08T12:59:14.275Z",
+          "leavesNote": "If its square is taken it is put in the nearest free one by the engine; anything about the dream plane beyond being out of play stays with the GM."
+        },
+        "origin": "Green Dragonflight Dragon"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:green-dragonflight-dragon/legendary/pounce",
@@ -23758,7 +24205,7 @@
       "edition": "2024",
       "owner": "Hadronox",
       "section": "action",
-      "identifier": "leech-poison",
+      "identifier": "wow-hadronox-leech-poison",
       "page": 170,
       "srd": false,
       "text": {
@@ -23807,11 +24254,94 @@
               "self-healing"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-08T12:59:28.294Z",
+          "core": "0.301.0",
+          "rule": "8f494d3f7c4125266f6413e2975972aa4db9e841763809bfac9c00bd051f234f",
+          "item": "8c9a8c5a65933c3ca3151e0018e986843fdc8e4f3ac3d05fc811289c2b495a9d",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "leech-poison",
+          "carried": [],
+          "dropped": [
+            "triggers"
+          ]
+        },
+        "gates": {
+          "at": "2026-12-08T12:59:28.294Z",
+          "core": "0.301.0",
+          "rule": "8f494d3f7c4125266f6413e2975972aa4db9e841763809bfac9c00bd051f234f",
+          "emits": "5ddfafb3a6921012b87dd277a3267a12230b535289f6ad9d149a3b547ef53df8",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "8c9a8c5a65933c3ca3151e0018e986843fdc8e4f3ac3d05fc811289c2b495a9d"
+          }
         }
       },
       "why": "Start-of-turn poison damage with matching healing for Hadronox, and automatic success after a minute, are not carried by data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "QbuFJE5X9P7Z5n4Y": "wow-hadronox-leech-poison"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature left Poisoned by this action takes the item's own 4d6 poison activity at the start of each of its turns while it stays Poisoned.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "endOfTurn",
+              "via": "effect",
+              "do": [
+                {
+                  "type": "resave"
+                }
+              ]
+            },
+            {
+              "on": "failedSave",
+              "do": [
+                {
+                  "type": "status",
+                  "status": "poisoned"
+                }
+              ]
+            },
+            {
+              "on": "startOfTurn",
+              "via": "effect",
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "bearer",
+                  "activity": "8kKpAlNdLARdSlVo"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r2-05",
+          "at": "2026-12-08T12:59:16.309Z",
+          "leavesNote": "Hadronox regaining HP equal to the poison damage (only if above 0 HP), and the automatic success after one minute, stay with the GM."
+        },
+        "origin": "Hadronox"
+      },
+      "state": "gated"
     },
     {
       "key": "wow:monster:hadronox/action/multiattack",
@@ -25062,7 +25592,7 @@
       "edition": "2024",
       "owner": "Houndmaster Loksey",
       "section": "trait",
-      "identifier": "aura-of-loyalty",
+      "identifier": "wow-houndmaster-loksey-aura-of-loyalty",
       "page": 202,
       "srd": false,
       "text": {
@@ -25099,10 +25629,103 @@
           "by": "triage-w14-44",
           "at": "2026-12-01T10:51:59.335Z",
           "confidence": 0.85
+        },
+        "reading": {
+          "at": "2026-12-08T12:59:28.299Z",
+          "core": "0.301.0",
+          "rule": "103fbb4ecf13100bd120c37349cd6ee7c27667cc9e8be8006fd19a068784dc6c",
+          "item": "f2d0bd88e98bd4366e91fe5fe65fbaae1165178a429d3e89f278d0d3484781c8",
+          "delta": [
+            "aura",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "aura-of-loyalty",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-08T12:59:28.299Z",
+          "core": "0.301.0",
+          "rule": "103fbb4ecf13100bd120c37349cd6ee7c27667cc9e8be8006fd19a068784dc6c",
+          "emits": "a4d9ebeca7ebf5c9683f690eecc2f3989fbfb8e2610a48742c5555a6f1a02e67",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "f2d0bd88e98bd4366e91fe5fe65fbaae1165178a429d3e89f278d0d3484781c8"
+          }
+        },
+        "played": {
+          "at": "2026-12-08T13:12:58.898Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-houndmaster-loksey-trait-aura-of-loyalty",
+          "client": "gm",
+          "rule": "103fbb4ecf13100bd120c37349cd6ee7c27667cc9e8be8006fd19a068784dc6c"
         }
       },
       "why": "Aura granting beasts advantage on saves, temp hit points at turn start and extra damage on hit; data lacks the aura application.",
-      "state": "triaged"
+      "sources": {
+        "MTTxsYBLAuLYQZpH": "wow-houndmaster-loksey-aura-of-loyalty"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Copies the item's save-advantage effect onto Beasts within 30 feet while the bearer is not incapacitated; a Beast carrying it gains the temp HP roll at turn start and adds 1d10 to attack damage.",
+        "entry": {
+          "aura": {
+            "affects": "any",
+            "types": [
+              "beast"
+            ],
+            "effect": "DXbQojl2JL3t8SvI"
+          },
+          "triggers": [
+            {
+              "on": "startOfTurn",
+              "via": "effect",
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "bearer",
+                  "activity": "O7RLCbY3bDeTJhp7"
+                }
+              ]
+            },
+            {
+              "on": "preDamageRoll",
+              "via": "effect",
+              "if": {
+                "activity.isAttack": true
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "formula": "1d10",
+                  "damageType": "weapon"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r2-07",
+          "at": "2026-12-08T12:59:18.469Z",
+          "leavesNote": "The extra d10 takes the attack's first damage type; an attack with no typed damage gets none, and the GM adds it by hand."
+        },
+        "origin": "Houndmaster Loksey"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:houndmaster-loksey/trait/legendary-resistance",

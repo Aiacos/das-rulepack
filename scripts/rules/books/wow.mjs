@@ -311,6 +311,131 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-commander-springvale-aura-of-desecration",
+    "name": "Aura of Desecration",
+    "page": 211,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Commander Springvale",
+    "adds": "Every non-Undead creature within 20 feet carries the aura (off while he is Incapacitated) and takes the item's necrotic damage when its own turn ends there.",
+    "entry": {
+      "aura": {
+        "radius": 20,
+        "units": "ft",
+        "affects": "any",
+        "types": [
+          "aberration",
+          "beast",
+          "celestial",
+          "construct",
+          "dragon",
+          "elemental",
+          "fey",
+          "fiend",
+          "giant",
+          "humanoid",
+          "monstrosity",
+          "ooze",
+          "plant"
+        ],
+        "changes": [
+          {
+            "key": "flags.das-rulepack.auraOfDesecration",
+            "value": "1",
+            "type": "override"
+          }
+        ]
+      },
+      "triggers": [
+        {
+          "on": "endOfTurn",
+          "via": "effect",
+          "do": [
+            {
+              "type": "damage",
+              "to": "bearer",
+              "activity": "2BEeN2QsgwF176Uj"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "wow-edwin-vancleef-scimitar",
+    "name": "Scimitar",
+    "page": 183,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Edwin VanCleef",
+    "adds": "A hit chains the wound save; a foe already wounded gets no second wound; each turn start the wound drains 2d6 via the item's own activity.",
+    "entry": {
+      "effectsIf": {
+        "not": {
+          "target.hasEffect": "wow-edwin-vancleef-scimitar"
+        }
+      },
+      "onHit": {
+        "save": "uIRE4hOy3ZItytPu"
+      }
+    }
+  },
+
+  {
+    "identifier": "wow-felhound-drink-magic",
+    "name": "Drink Magic",
+    "page": 228,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Felhound",
+    "adds": "A creature failing the save carries an engine mark of this feature; while marked, its spells and magic item actions are flagged, and the mark drops as the felhound starts its next turn.",
+    "entry": {
+      "effectEnds": {
+        "mark:wow-felhound-drink-magic": "casterTurnStart"
+      },
+      "noSpells": true,
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "mark",
+              "mark": "wow-felhound-drink-magic",
+              "label": "Marque.DrinkMagic",
+              "seconds": 6
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "wow-felhound-smell-magic",
+    "name": "Smell Magic",
+    "page": 228,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Felhound",
+    "adds": "The felhound knows where any creature carrying magic (a magical effect, or a magic item on it) stands within 120 ft, without seeing it.",
+    "entry": {
+      "sense": {
+        "kind": "locate",
+        "range": 120,
+        "units": "ft",
+        "detects": {
+          "target.carriesMagic": true
+        }
+      }
+    }
+  },
+
+  {
     "identifier": "wow-foreman-rhahkzor-whirlwind-maul",
     "name": "Whirlwind Maul",
     "page": 181,
@@ -340,6 +465,22 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-gelihast-sticky-net",
+    "name": "Sticky Net",
+    "page": 176,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Gelihast",
+    "adds": "A Huge or bigger creature succeeds on the net's Dexterity save without rolling, so only Large or smaller targets get held.",
+    "entry": {
+      "saveAutoSuccess": {
+        "sizeAtLeast": "huge"
+      }
+    }
+  },
+
+  {
     "identifier": "wow-gelihast-intercept",
     "name": "Intercept",
     "page": 176,
@@ -354,6 +495,69 @@ export const RULES = book(BOOK, [
     "partial": {
       "follow-up-action": 1,
       "use-limit": 1
+    }
+  },
+
+  {
+    "identifier": "wow-green-dragonflight-dragon-dream-banishment",
+    "name": "Dream Banishment",
+    "page": 231,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Green Dragonflight Dragon",
+    "adds": "A creature that fails the save vanishes from the battlefield (token and combatant hidden) and comes back on its square when the effect ends at the dragon's next turn.",
+    "entry": {
+      "banishes": [
+        "8J39GOTQNSoSSCYC"
+      ]
+    }
+  },
+
+  {
+    "identifier": "wow-houndmaster-loksey-aura-of-loyalty",
+    "name": "Aura of Loyalty",
+    "page": 202,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Houndmaster Loksey",
+    "adds": "Copies the item's save-advantage effect onto Beasts within 30 feet while the bearer is not incapacitated; a Beast carrying it gains the temp HP roll at turn start and adds 1d10 to attack damage.",
+    "entry": {
+      "aura": {
+        "affects": "any",
+        "types": [
+          "beast"
+        ],
+        "effect": "DXbQojl2JL3t8SvI"
+      },
+      "triggers": [
+        {
+          "on": "startOfTurn",
+          "via": "effect",
+          "do": [
+            {
+              "type": "damage",
+              "to": "bearer",
+              "activity": "O7RLCbY3bDeTJhp7"
+            }
+          ]
+        },
+        {
+          "on": "preDamageRoll",
+          "via": "effect",
+          "if": {
+            "activity.isAttack": true
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "1d10",
+              "damageType": "weapon"
+            }
+          ]
+        }
+      ]
     }
   },
 

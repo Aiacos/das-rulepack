@@ -5161,13 +5161,6 @@
     "confidence": 0.9
   },
   {
-    "key": "wow:monster:commander-springvale/trait/aura-of-desecration",
-    "reason": "person",
-    "by": "drafter-w14-28",
-    "why": "damage at each creature's own turn end in an aura, sparing undead and paused while incapacitated: no fitting key",
-    "confidence": 0.75
-  },
-  {
     "key": "wow:monster:commander-springvale/trait/legendary-resistance",
     "reason": "person",
     "by": "drafter-w14-28",
@@ -5252,59 +5245,6 @@
     "confidence": 0.8
   },
   {
-    "key": "wow:monster:edwin-vancleef/action/scimitar",
-    "reason": "low-confidence",
-    "by": "drafter-wow5-06",
-    "why": "hit forces the wound save; the wound ends after a minute, on spell healing or a stanching check; the no-second-wound filter is left",
-    "confidence": 0.6,
-    "draft": {
-      "handledIn": "table",
-      "adds": "A hit calls for the wound save; the wound lasts a minute and ends on magic healing or a stanch check.",
-      "entry": {
-        "onHit": {
-          "save": "uIRE4hOy3ZItytPu"
-        },
-        "effectDurations": {
-          "8O72MsY8qg5e3nrH": {
-            "seconds": 60
-          }
-        },
-        "endsWhen": {
-          "healedByMagic": true
-        },
-        "actionEnds": {
-          "8O72MsY8qg5e3nrH": {
-            "by": "bearer",
-            "roll": "check"
-          }
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "roll": "hit"
-          },
-          "expect": {
-            "affects": "target"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "target-state",
-          "count": 1
-        },
-        {
-          "unexpressed": "no-key",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
     "key": "wow:monster:edwin-vancleef/trait/evasion",
     "reason": "person",
     "by": "drafter-w14-28",
@@ -5326,25 +5266,11 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:monster:felhound/bonus/drink-magic",
-    "reason": "person",
-    "by": "drafter-w14-29",
-    "why": "only a creature it grapples and the barred Magic action have no key; the damage is the item's data",
-    "confidence": 0.85
-  },
-  {
     "key": "wow:monster:felhound/trait/magic-resistance",
     "reason": "person",
     "by": "drafter-w14-29",
     "why": "core reads magic resistance generically; no drafter word says advantage against magic",
     "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:felhound/trait/smell-magic",
-    "reason": "code",
-    "by": "drafter-w14-29",
-    "why": "advantage against whoever cast magic since its last turn needs state across turns",
-    "confidence": 0.8
   },
   {
     "key": "wow:monster:ferra/trait/magic-resistance",
@@ -5382,13 +5308,6 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:monster:gelihast/action/sticky-net",
-    "reason": "person",
-    "by": "drafter-wow5-06",
-    "why": "engine applies restrained; its end by breaking or escaping the net has no item effect id to bind, the size limit is targeting",
-    "confidence": 0.75
-  },
-  {
     "key": "wow:monster:ghamoo-ra/legendary/pursue",
     "reason": "person",
     "by": "drafter-w14-29",
@@ -5410,13 +5329,6 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:monster:green-dragonflight-dragon/legendary/dream-banishment",
-    "reason": "engine",
-    "by": "drafter-wow5-07",
-    "why": "removal to a demiplane until the dragon's next turn and the once-per-round lockout: no drafter key (the engine reads the end)",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:monster:green-dragonflight-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w14-29",
@@ -5436,13 +5348,6 @@
     "by": "drafter-wow5-07",
     "why": "the item's own effect applies the condition on any hit; no drafter key gates that effect by target size",
     "confidence": 0.75
-  },
-  {
-    "key": "wow:monster:hadronox/action/leech-poison",
-    "reason": "engine",
-    "by": "drafter-wow5-07",
-    "why": "damage on each poisoned creature's turn start through the effect, and healing the user by that amount: no drafter step",
-    "confidence": 0.8
   },
   {
     "key": "wow:monster:hadronox/action/web-grab",
@@ -5513,47 +5418,6 @@
     "by": "drafter-w14-30",
     "why": "the bonus damage hinges on a beast standing next to the target, a fact the condition list does not offer",
     "confidence": 0.8
-  },
-  {
-    "key": "wow:monster:houndmaster-loksey/trait/aura-of-loyalty",
-    "reason": "low-confidence",
-    "by": "drafter-w14-30",
-    "why": "the save advantage effect rides an aura on beasts; the turn-start temporary hit points, the bonus damage and the off switch stay manual",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Beasts near Loksey carry the advantage-on-saves effect while they stay inside his aura.",
-      "entry": {
-        "aura": {
-          "effect": "DXbQojl2JL3t8SvI",
-          "types": [
-            "beast"
-          ],
-          "affects": "any"
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {},
-          "expect": {
-            "roll": {
-              "mode": "advantage",
-              "on": "save",
-              "for": "ally"
-            }
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "no-key",
-          "count": 3
-        }
-      ]
-    }
   },
   {
     "key": "wow:monster:illidan-stormrage/action/multiattack",

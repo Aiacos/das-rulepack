@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- World of Warcraft, seven more engineered monster rules, each played on the test world: Aura of Desecration (Commander
+  Springvale), Scimitar (Edwin VanCleef), Drink Magic and Smell Magic (felhound), Sticky Net (Gelihast), Dream
+  Banishment (green dragonflight dragon) and Aura of Loyalty (Houndmaster Loksey). Leech Poison (Hadronox) is written
+  and held (engine-rebinding).
 - World of Warcraft, nine engineered monster rules, each played on the test world: Caustic Bile and Song of Ny'alotha
   (Aku'mai), Void Stealth (Alleria Windrunner), Anti-Spell Field (anti-spell tome), Odo's Blinding Shadows and
   Rethilgore's Soul Drain (Baron Silverlaine), Growl (bear form), Pyroclastic Eruption (black dragonflight dragon) and
