@@ -1937,9 +1937,17 @@
             ]
           }
         },
-        "gates": {
-          "at": "2026-12-07T23:50:38.254Z",
+        "played": {
+          "at": "2026-12-08T00:15:22.291Z",
           "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-axe-of-the-dwarvish-lords",
+          "client": "gm",
+          "rule": "80c753cb20714a599c81746ce3ceccf2d7b83dbae0c63afcf1461c56e43bfc81"
+        },
+        "gates": {
+          "at": "2026-12-09T20:39:52.666Z",
+          "core": "0.302.0",
           "rule": "80c753cb20714a599c81746ce3ceccf2d7b83dbae0c63afcf1461c56e43bfc81",
           "emits": "efcf24f11d321afbe01bf96ba3724869d0b77c4b809e9c16048219f55d03041f",
           "passed": [
@@ -1953,14 +1961,6 @@
           "items": {
             "official": "6c5afbc906cc91f0390740d867f4038cde4d2320e2fb16bbd8740ce4d27f826a"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:15:22.291Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xdmg/xdmg-item-axe-of-the-dwarvish-lords",
-          "client": "gm",
-          "rule": "80c753cb20714a599c81746ce3ceccf2d7b83dbae0c63afcf1461c56e43bfc81"
         }
       },
       "why": "Extra damage on a natural 20, bonus vs Giants, object max damage and thrown return need rules beyond data.",
@@ -3915,9 +3915,17 @@
             ]
           }
         },
-        "gates": {
-          "at": "2026-12-07T23:50:38.255Z",
+        "played": {
+          "at": "2026-12-08T00:16:46.786Z",
           "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-book-of-exalted-deeds",
+          "client": "gm",
+          "rule": "aa35a35e96c62d30eb1d01ab772feeeb29320883268aa5f3e28786ac96cab783"
+        },
+        "gates": {
+          "at": "2026-12-09T20:39:52.667Z",
+          "core": "0.302.0",
           "rule": "aa35a35e96c62d30eb1d01ab772feeeb29320883268aa5f3e28786ac96cab783",
           "emits": "2c3a915e450fe17738886a5d66a7ce5cea7a74c9eafaa87008aab14008ae34f7",
           "passed": [
@@ -3931,14 +3939,6 @@
           "items": {
             "official": "5f23c865bf8dcbd5f68d0ec8da4733a2f01ff6484ef3295b3aeb8222f9bb7161"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:16:46.786Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xdmg/xdmg-item-book-of-exalted-deeds",
-          "client": "gm",
-          "rule": "aa35a35e96c62d30eb1d01ab772feeeb29320883268aa5f3e28786ac96cab783"
         }
       },
       "why": "Halo advantage and disadvantage on attackers by creature type, big radiant damage and slot upgrade need rules.",
@@ -4114,8 +4114,8 @@
           "rule": "4171f353f01f254c0a1f3c2025da2f3459fb58ebc2b29e66f28164e09ad9ace6"
         },
         "gates": {
-          "at": "2026-12-07T08:12:30.628Z",
-          "core": "0.301.0",
+          "at": "2026-12-09T20:39:52.668Z",
+          "core": "0.302.0",
           "rule": "4171f353f01f254c0a1f3c2025da2f3459fb58ebc2b29e66f28164e09ad9ace6",
           "emits": "6baef410f06cc511de80110ac56ca399a2cc7fcdc7ff35961e5918524576124f",
           "passed": [
@@ -6743,8 +6743,8 @@
           "because": "dataFixes"
         },
         "gates": {
-          "at": "2026-12-07T08:12:30.628Z",
-          "core": "0.301.0",
+          "at": "2026-12-09T20:39:52.669Z",
+          "core": "0.302.0",
           "rule": "6945e2af40dca8023fb061be0a520dbeb906126f0f49bbde4b0e65447d17bf3a",
           "emits": "1c2df9af1d541e910bc1093482fcbff85c12461ffae0ad499e76cca30cc4c1a0",
           "passed": [
@@ -8155,9 +8155,17 @@
             ]
           }
         },
-        "gates": {
-          "at": "2026-12-07T23:50:38.259Z",
+        "played": {
+          "at": "2026-12-08T00:17:52.292Z",
           "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-dark-shard-amulet",
+          "client": "gm",
+          "rule": "449c60f31af436a437759bb1c703a7e9b5330bfe6bbaa8c30419cab7aaf7107e"
+        },
+        "gates": {
+          "at": "2026-12-09T20:39:52.670Z",
+          "core": "0.302.0",
           "rule": "449c60f31af436a437759bb1c703a7e9b5330bfe6bbaa8c30419cab7aaf7107e",
           "emits": "51dc4ae247a39cea3841de70a8651f3cdc313dccfd5665353c4435c26df28d1c",
           "passed": [
@@ -8171,14 +8179,6 @@
           "items": {
             "official": "b4d1cb0848884e12108e2e151729231e4062c6d7d5141df52b3362d8c9dafbe4"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:17:52.292Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xdmg/xdmg-item-dark-shard-amulet",
-          "client": "gm",
-          "rule": "449c60f31af436a437759bb1c703a7e9b5330bfe6bbaa8c30419cab7aaf7107e"
         }
       },
       "why": "Check-gated cast of a cantrip not known, once per long rest; official lacks recovery, and the check-then-cast dependency needs a rule.",
@@ -21278,9 +21278,17 @@
             ]
           }
         },
-        "gates": {
-          "at": "2026-12-07T23:50:59.972Z",
+        "played": {
+          "at": "2026-12-08T00:19:03.779Z",
           "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-potion-of-fire-breath",
+          "client": "gm",
+          "rule": "a33149f523d6e1c1c4f79208f7412f4fd1d59732cb3e46b7d47e6a3a9e021424"
+        },
+        "gates": {
+          "at": "2026-12-09T20:39:52.674Z",
+          "core": "0.302.0",
           "rule": "a33149f523d6e1c1c4f79208f7412f4fd1d59732cb3e46b7d47e6a3a9e021424",
           "emits": "293094711293a23928ecb30469ce38af5d38450a577ba4d455c9d5bf01bf0bd4",
           "passed": [
@@ -21294,14 +21302,6 @@
           "items": {
             "official": "5d73e3a2d06a0e8f695217a164ecef02eae8df17e5cb9767031f66df32b67e45"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:19:03.779Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xdmg/xdmg-item-potion-of-fire-breath",
-          "client": "gm",
-          "rule": "a33149f523d6e1c1c4f79208f7412f4fd1d59732cb3e46b7d47e6a3a9e021424"
         }
       },
       "why": "drink then three bonus-action breaths within an hour; data lacks the limit of three and ending",
@@ -23744,9 +23744,17 @@
             ]
           }
         },
-        "gates": {
-          "at": "2026-12-07T23:50:59.973Z",
+        "played": {
+          "at": "2026-12-08T00:20:18.724Z",
           "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-quaals-feather-token-whip",
+          "client": "gm",
+          "rule": "90d2aa5ef6450354c0b2ee4c5def527360424eedb23166efe0f0e607e429b79b"
+        },
+        "gates": {
+          "at": "2026-12-09T20:39:52.675Z",
+          "core": "0.302.0",
           "rule": "90d2aa5ef6450354c0b2ee4c5def527360424eedb23166efe0f0e607e429b79b",
           "emits": "60f3d1aedf03c8fa1422672c74eb8f30fbbf1048ddcd8ea53668fd8da7791183",
           "passed": [
@@ -23760,14 +23768,6 @@
           "items": {
             "official": "e37e9eb422ae372e0b0f4914b49f5b1d8d0c765765c43775b31b87afae121a45"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:20:18.724Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xdmg/xdmg-item-quaals-feather-token-whip",
-          "client": "gm",
-          "rule": "90d2aa5ef6450354c0b2ee4c5def527360424eedb23166efe0f0e607e429b79b"
         }
       },
       "why": "Whip needs bonus-action melee spell attacks and repositioning; data lacks the attack and the 1 hour or incapacitated end.",
@@ -26230,8 +26230,8 @@
           "rule": "eb40fd1103fe463c31496e500ea2ebf4f8b70c83d4f173d118bb89b7ebd0fce4"
         },
         "gates": {
-          "at": "2026-12-07T08:12:30.635Z",
-          "core": "0.301.0",
+          "at": "2026-12-09T20:39:52.676Z",
+          "core": "0.302.0",
           "rule": "eb40fd1103fe463c31496e500ea2ebf4f8b70c83d4f173d118bb89b7ebd0fce4",
           "emits": "17889f56cbf6ed23568ff1be580b0bbca30cdb54fa6704240617f4fb1e7fcaec",
           "passed": [
@@ -30906,9 +30906,17 @@
             ]
           }
         },
-        "gates": {
-          "at": "2026-12-07T23:50:59.977Z",
+        "played": {
+          "at": "2026-12-08T00:21:34.478Z",
           "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-sphere-of-annihilation",
+          "client": "gm",
+          "rule": "4672d9b0e67215e8b7916465625947be8142a5837dd8bea45b1950d4c7c4c0ec"
+        },
+        "gates": {
+          "at": "2026-12-09T20:39:52.677Z",
+          "core": "0.302.0",
           "rule": "4672d9b0e67215e8b7916465625947be8142a5837dd8bea45b1950d4c7c4c0ec",
           "emits": "54b0a7508fa70ae876c8a0179404e2f83bd4f7b73ac0fb5d532dc39fbd5b2a3b",
           "passed": [
@@ -30922,14 +30930,6 @@
           "items": {
             "official": "1018b97aed604418483e5262d7b9af335c18880a54940fefe864ff6b9c96e755"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:21:34.478Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xdmg/xdmg-item-sphere-of-annihilation",
-          "client": "gm",
-          "rule": "4672d9b0e67215e8b7916465625947be8142a5837dd8bea45b1950d4c7c4c0ec"
         }
       },
       "why": "Control check, bonus-action movement and a save on the sphere entering a space; data has no movement or entering trigger and the official save lacks an ability.",
@@ -32703,8 +32703,8 @@
           "rule": "f973e169d401181d541b8c2aa2aef11346aae20483c1c7acc370c2fb77e56b20"
         },
         "gates": {
-          "at": "2026-12-07T08:12:30.637Z",
-          "core": "0.301.0",
+          "at": "2026-12-09T20:39:52.678Z",
+          "core": "0.302.0",
           "rule": "f973e169d401181d541b8c2aa2aef11346aae20483c1c7acc370c2fb77e56b20",
           "emits": "4ab5fc3f8db0524812b0cd8cf0d011c6d1acf3e2760b2d70f8c080608be8a8a8",
           "passed": [
@@ -33551,9 +33551,17 @@
             ]
           }
         },
-        "gates": {
-          "at": "2026-12-07T23:50:59.979Z",
+        "played": {
+          "at": "2026-12-08T00:23:13.063Z",
           "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-tome-of-the-stilled-tongue",
+          "client": "gm",
+          "rule": "70ca223bcce23a08215e04249414e85211ea7965e33c1f9a2ba2a7b239e83892"
+        },
+        "gates": {
+          "at": "2026-12-09T20:39:52.678Z",
+          "core": "0.302.0",
           "rule": "70ca223bcce23a08215e04249414e85211ea7965e33c1f9a2ba2a7b239e83892",
           "emits": "6b1b595f6884f3f426e12d124fd4ef66f4a96644f8af2e1d7cd3b2e8f6c4d352",
           "passed": [
@@ -33567,14 +33575,6 @@
           "items": {
             "official": "a674ffa47da4733bc9bcb28f350368b9c58ab496f18a2eed64d015cb64af8b1a"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:23:13.063Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xdmg/xdmg-item-tome-of-the-stilled-tongue",
-          "client": "gm",
-          "rule": "70ca223bcce23a08215e04249414e85211ea7965e33c1f9a2ba2a7b239e83892"
         }
       },
       "why": "Bonus action to cast a written spell without slot or components once per dawn needs a rule; data has only a generic utility.",
@@ -35299,9 +35299,17 @@
             ]
           }
         },
-        "gates": {
-          "at": "2026-12-07T23:50:59.980Z",
+        "played": {
+          "at": "2026-12-08T00:24:27.309Z",
           "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "xdmg/xdmg-item-wave",
+          "client": "gm",
+          "rule": "cc2ca3ae618370e8773bb7d27d15261076aa417d1ef7468171dea8bc2fb6c154"
+        },
+        "gates": {
+          "at": "2026-12-09T20:39:52.679Z",
+          "core": "0.302.0",
           "rule": "cc2ca3ae618370e8773bb7d27d15261076aa417d1ef7468171dea8bc2fb6c154",
           "emits": "80d216796503468a8d7efcd1e665b1065054ba1994e6f098ebd28ff7a6e59369",
           "passed": [
@@ -35315,14 +35323,6 @@
           "items": {
             "official": "c8c593b930c293585bf788ad119822ea625e0e74316bee214d61d944e2edaebc"
           }
-        },
-        "played": {
-          "at": "2026-12-08T00:24:27.309Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xdmg/xdmg-item-wave",
-          "client": "gm",
-          "rule": "cc2ca3ae618370e8773bb7d27d15261076aa417d1ef7468171dea8bc2fb6c154"
         }
       },
       "why": "Plus 3 bonuses, extra necrotic on a natural 20, initiative advantage present as effect; data lacks bonuses and crit rider, globe once-per-dawn needs care.",

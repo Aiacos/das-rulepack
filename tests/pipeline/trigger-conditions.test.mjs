@@ -24,6 +24,7 @@ import { LEAVE_REASONS } from "../../tools/pipeline/leaves.mjs";
 import { loadCore } from "../../tools/pipeline/core.mjs";
 import { resolveShape } from "../../tools/pipeline/shapes.mjs";
 import { variants } from "./fixtures/shapes.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 const SAVE = "Sv10Sv21Sv32Sv43";
 const FX = "Fx10Fx21Fx32Fx43";
@@ -401,7 +402,7 @@ describe("leaves reasons stay for what the vocabulary still cannot say", () => {
   });
 });
 
-const CORE = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/recipes.mjs"))
+const CORE = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/recipes.mjs"))
   ? process.env.DAS_CORE : null;
 describe.skipIf(!CORE)("against the DAS_CORE clone", () => {
   it("loadCore gives the engine's fact list with subject and argument kind, and its closed value lists", async () => {

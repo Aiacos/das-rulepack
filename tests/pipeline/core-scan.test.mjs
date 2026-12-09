@@ -9,6 +9,7 @@ import {
   isIdentifierWord, readEngineScripts, scanRuntime, scanSystemHandled
 } from "../../tools/pipeline/core-scan.mjs";
 import { loadCore } from "../../tools/pipeline/core.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 const file = (path, ...lines) => ({ path, source: lines.join("\n") });
 const ids = (map) => [...map.keys()].sort();
@@ -233,7 +234,7 @@ describe("readEngineScripts and loadCore on a synthetic engine", () => {
   });
 });
 
-const CORE_DIR = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/content.mjs"))
+const CORE_DIR = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/content.mjs"))
   ? process.env.DAS_CORE : null;
 
 describe.skipIf(!CORE_DIR)("with the real DAS · Core", () => {
@@ -249,7 +250,8 @@ describe.skipIf(!CORE_DIR)("with the real DAS · Core", () => {
       expect(core.runtimeIdentifiers.has(id), id).toBe(true);
     }
     const [at] = core.runtimeIdentifiers.get("devouring-blade");
-    expect(at.file).toBe("adapter/turn.mjs");
+    // Flat up to 0.301.0, in its domain folder since 0.302.0.
+    expect(at.file).toMatch(/^adapter\/(turn\/)?turn\.mjs$/);
     expect(at.line).toBeGreaterThan(0);
   });
 

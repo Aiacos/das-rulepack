@@ -53,6 +53,7 @@ import { engineeredFileProblem, ingestEngineered } from "./engineered.mjs";
 import { parseRunnerLog, playedFrom } from "./played.mjs";
 import { isCoreVersion, isScenarioId, isWorld, PLAY_CLIENTS } from "./schema.mjs";
 import { hasText, readText } from "./text.mjs";
+import { enginePath } from "./engine-paths.mjs";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const REGISTRY = process.env.RULEPACK_REGISTRY || join(ROOT, "registry");
@@ -1265,7 +1266,7 @@ async function ingestItemRereadCommand(args) {
   const out = ingestItemRereads(all, input.results, {
     textDir, by: input.by, core, offered, current, second, draftsQueue: loadQueue(REGISTRY, "drafts"),
     reviewQueued: new Set(loadQueue(REGISTRY, "review").map((q) => q.key)), triageQueued: queuedKeys(REGISTRY), unreadMonster,
-    again, mechanismExists: (path) => existsSync(join(coreDir, "module", "scripts", path)), swept: viewOf.sweptCore
+    again, mechanismExists: (path) => existsSync(enginePath(coreDir, path)), swept: viewOf.sweptCore
   });
   const changed = second ? [...out.agreed, ...out.disagreed, ...out.unsureReverted] : [...out.covered, ...out.beyond];
   if (!commitIngest(books, out.records, changed, [], second ? [] : out.dequeued, { queue: "drafts" })) return;

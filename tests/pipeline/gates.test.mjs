@@ -14,6 +14,7 @@ import {
 } from "../../tools/pipeline/gates.mjs";
 import { ASSERT, sign } from "./fixtures/assert.mjs";
 import { registeredKey } from "../../tools/pipeline/identifiers.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 // Synthetic fixtures only: invented spells and invented ids, no real book content.
 const ACT = "Ab12Cd34Ef56Gh78";
@@ -491,7 +492,7 @@ describe("runGates", () => {
   });
 });
 
-const CORE_DIR = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/content.mjs"))
+const CORE_DIR = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/content.mjs"))
   ? process.env.DAS_CORE : null;
 
 // The identifiers (and aliases) of the registry's engineered rules (Ruling R43).

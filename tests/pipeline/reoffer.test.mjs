@@ -17,6 +17,7 @@ import { cacheText } from "../../tools/pipeline/text.mjs";
 import { loadQueue, queueText, saveBook, saveQueue, stateOf, validateQueueEntry, validateRecord }
   from "../../tools/pipeline/registry.mjs";
 import { dataFingerprint } from "../../tools/pipeline/dumps.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 const BODY = "Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi rho sigma tau upsilon";
 const AT = "2026-01-01T00:00:00.000Z";
@@ -207,7 +208,7 @@ describe("drafts-queue.json: the mark reoffered", () => {
   });
 });
 
-const CORE_DIR = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/monster-layer.mjs"))
+const CORE_DIR = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/monster-layer.mjs"))
   ? process.env.DAS_CORE : null;
 const PUSH = "<p>Strength Saving Throw: DC 12, one creature within 5 feet. Failure: 7 Bludgeoning damage. If the target is"
   + " Medium or smaller, it is pushed 10 feet straight away from the gust and has the Prone condition.</p>";

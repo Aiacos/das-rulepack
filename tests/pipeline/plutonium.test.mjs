@@ -13,6 +13,7 @@ import { unaccountedOrigins } from "../../tools/pipeline/identifiers.mjs";
 import { validateRecord, saveBook } from "../../tools/pipeline/registry.mjs";
 import { cacheText } from "../../tools/pipeline/text.mjs";
 import { loadDocuments } from "../../tools/pipeline/cli.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 // Synthetic fixtures only: invented names, ids and data.
 const ACT = "actPlu0000000001";
@@ -270,7 +271,7 @@ describe("loadDocuments: the gates' documents", () => {
 });
 
 describe("pipeline CLI: batch draft and the Plutonium origin", () => {
-  const withCore = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/content.mjs"));
+  const withCore = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/content.mjs"));
   let registry, out, structure, dumps, text;
   const run = (args) => spawnSync("node", ["tools/pipeline/cli.mjs", ...args], {
     encoding: "utf8", env: {

@@ -14,6 +14,7 @@ import { saveBook, validateRecord } from "../../tools/pipeline/registry.mjs";
 import { engineIdentifiers, gateUnique } from "../../tools/pipeline/gates.mjs";
 import { CORE_IDENTIFIER, draftSkipReason, identifierClashReasons } from "../../tools/pipeline/batch.mjs";
 import { ASSERT } from "./fixtures/assert.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 const BODY = "Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi rho sigma";
 let textDir;
@@ -228,7 +229,7 @@ describe("the unique gate and batch draft hold what the engine handles outside i
   });
 });
 
-const CORE_DIR = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/content.mjs"))
+const CORE_DIR = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/content.mjs"))
   ? process.env.DAS_CORE : null;
 
 // On the command line, with the real engine: invented records named after identifiers its code recognises.
@@ -252,7 +253,7 @@ describe.skipIf(!CORE_DIR)("triage --core-prepass on the command line", () => {
     const report = join(tmp, "report.json");
     const r = cli(["triage", "TST", "--core-prepass", "--report", report]);
     expect(r.status, r.stderr).toBe(0);
-    expect(r.stdout).toMatch(/tst:feature:devouring-blade\s+code\s+adapter\/turn\.mjs:\d+/);
+    expect(r.stdout).toMatch(/tst:feature:devouring-blade\s+code\s+adapter\/(turn\/)?turn\.mjs:\d+/);
     expect(r.stdout).toMatch(/changed: 1/);
     const book = readBook();
     const blade = book.records.find((x) => x.key === "tst:feature:devouring-blade");
@@ -262,7 +263,7 @@ describe.skipIf(!CORE_DIR)("triage --core-prepass on the command line", () => {
     const written = JSON.parse(readFileSync(report, "utf8"));
     expect(written.changed).toEqual([expect.objectContaining({
       key: "tst:feature:devouring-blade", source: "code", was: { verdict: "entry", by: READ.by },
-      at: [expect.stringMatching(/^adapter\/turn\.mjs:\d+$/)]
+      at: [expect.stringMatching(/^adapter\/(turn\/)?turn\.mjs:\d+$/)]
     })]);
   });
 

@@ -8,8 +8,9 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { loadBook, saveBook } from "../../tools/pipeline/registry.mjs";
 import { ASSERT, sign } from "./fixtures/assert.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
-const CORE_DIR = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/content.mjs"))
+const CORE_DIR = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/content.mjs"))
   ? process.env.DAS_CORE : null;
 
 const ACT = "Qz12Wx34Ec56Rv78";

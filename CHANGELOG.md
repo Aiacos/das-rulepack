@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Checked against DAS · Core 0.302.0, which moved its scripts into domain folders: the pipeline and the contract
+  tests now find an engine file by its layer and its file name (`tools/pipeline/engine-paths.mjs`), in either layout.
 - Tasha's Cauldron of Everything, Fire Rune and Stone Rune played as rules for the inscribed item (R54): their two
   drafted rules, written under the feature's own identifier, were withdrawn (R53) and engineered again.
 - Monster Manual (2025), Gnoll Pack Lord's Rampage played (offered on a blow to a foe already Bloodied; Bonus Action,

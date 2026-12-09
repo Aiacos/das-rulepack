@@ -24,6 +24,7 @@ import { cacheText } from "../../tools/pipeline/text.mjs";
 import { stateOf } from "../../tools/pipeline/registry.mjs";
 import { resolveShape } from "../../tools/pipeline/shapes.mjs";
 import { variants } from "./fixtures/shapes.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 const spell = { origins: ["official"], kind: "spell" };
 const TYPES = ["construct", "plant", "undead"];
@@ -204,9 +205,9 @@ describe("ingest --draft", () => {
 
 // The clone of DAS · Core (DAS_CORE): its main branch has the key, its latest release may not. What is checked follows the
 // clone: the engine's own validator text says whether it knows the key.
-const CORE_DIR = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/content.mjs"))
+const CORE_DIR = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/content.mjs"))
   ? process.env.DAS_CORE : null;
-const ENTRY_FILE = CORE_DIR ? join(CORE_DIR, "module/scripts/core/content/entry.mjs") : null;
+const ENTRY_FILE = CORE_DIR ? enginePath(CORE_DIR, "core/content/entry.mjs") : null;
 const CLONE_HAS = !!ENTRY_FILE && existsSync(ENTRY_FILE) && readFileSync(ENTRY_FILE, "utf8").includes('"saveAutoFail" in entry');
 
 describe.skipIf(!CORE_DIR)("against the DAS_CORE clone", () => {

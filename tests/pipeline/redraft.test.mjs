@@ -15,6 +15,7 @@ import { cacheText } from "../../tools/pipeline/text.mjs";
 import { embeddedIndex } from "../../tools/pipeline/settle.mjs";
 import { loadQueue, ruleFingerprint, saveBook, stateOf, validateRecord } from "../../tools/pipeline/registry.mjs";
 import { dataFingerprint } from "../../tools/pipeline/dumps.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 const AT = "2026-11-22T00:00:00.000Z";
 const LATER = "2026-11-23T00:00:00.000Z";
@@ -248,7 +249,7 @@ describe("evidence.drafted.redrafted: true when present", () => {
   });
 });
 
-const CORE_DIR = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/monster-layer.mjs"))
+const CORE_DIR = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/monster-layer.mjs"))
   ? process.env.DAS_CORE : null;
 const PUSH = "<p>Strength Saving Throw: DC 12, one creature within 5 feet. Failure: 7 Bludgeoning damage. If the target is"
   + " Medium or smaller, it is pushed 10 feet straight away from the gust and has the Prone condition.</p>";

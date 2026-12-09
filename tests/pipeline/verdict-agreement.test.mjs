@@ -8,8 +8,9 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { loadCore } from "../../tools/pipeline/core.mjs";
 import { compareWithReading, deltaEntry } from "../../tools/pipeline/engine-reading.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
-const VERDICT = process.env.DAS_CORE ? join(process.env.DAS_CORE, "module/scripts/core/content/verdict.mjs") : null;
+const VERDICT = process.env.DAS_CORE ? enginePath(process.env.DAS_CORE, "core/content/verdict.mjs") : null;
 const HAS_VERDICT = Boolean(VERDICT && existsSync(VERDICT));
 
 // The engine's reading of an invented feature, and rules written over it: every strategy of the engine's merge is met

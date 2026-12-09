@@ -11,6 +11,7 @@ import { cacheText } from "../../tools/pipeline/text.mjs";
 import { loadCore } from "../../tools/pipeline/core.mjs";
 import { saveBook } from "../../tools/pipeline/registry.mjs";
 import { variants } from "./fixtures/shapes.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 // Synthetic fixtures only: invented text and entries.
 const sha = (n) => String(n).padStart(64, "0");
@@ -126,7 +127,7 @@ describe.skipIf(!process.env.DAS_CORE)("I2a: the draft shapes against the engine
   it("a value built from each key's shape (every alternative) is accepted by validateEntry", async () => {
     const real = await loadCore(process.env.DAS_CORE);
     const v = draftVocabulary({ ...real }, {});
-    const { validateEntry } = await import(`${process.env.DAS_CORE}/module/scripts/core/content.mjs`);
+    const { validateEntry } = await import(enginePath(process.env.DAS_CORE, "core/content.mjs"));
     // Ruling R30: a trigger's condition names facts; the engine looks a fact up as a key of the object it is given (gates.mjs).
     const facts = Object.fromEntries(real.facts.map((name) => [name, true]));
     let n = 0;
@@ -152,7 +153,7 @@ describe("I3 and the report file, through the CLI", () => {
   const run = (args, env = {}) => spawnSync("node", ["tools/pipeline/cli.mjs", ...args], {
     encoding: "utf8", env: { PATH: process.env.PATH, RULEPACK_REGISTRY: registry, ...env }
   });
-  const withCore = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/content.mjs"));
+  const withCore = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/content.mjs"));
   beforeEach(() => {
     tmp = mkdtempSync(join(tmpdir(), "bdraft2-"));
     registry = join(tmp, "registry"); out = join(tmp, "out"); structure = join(tmp, "private"); dumps = join(tmp, "dumps");

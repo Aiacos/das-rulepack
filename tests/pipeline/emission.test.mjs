@@ -14,6 +14,7 @@ import {
 import { normaliseAssert } from "../../tools/pipeline/assert.mjs";
 import { compareWithReading, readingEvidence } from "../../tools/pipeline/engine-reading.mjs";
 import { heldRules } from "../../tools/books-progress.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 const ROOT = resolve(fileURLToPath(import.meta.url), "../../..");
 const ACT = "Ac00Ac11Ac22Ac33";
@@ -278,7 +279,7 @@ describe("generate and the gates with held rules", () => {
     expect(shippedHeld([set.reviewed, set.stamped, set.disputed, set.fresh], { queue: set.queue, modules: { TST: mod.RULES } }))
       .toEqual([`emit: ${set.disputed.key} is held (review disagrees) but the generated module of TST registers it`]);
     expect(shippedHeld([set.disputed], { queue: set.queue, modules: {} })).toEqual([]);
-    if (process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/content.mjs"))) {
+    if (process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/content.mjs"))) {
       const ci = cli(["gates", "--ci"]);
       expect(ci.status).toBe(1);
       expect(ci.stderr).toContain(`emit: ${set.disputed.key} is held (review disagrees)`);

@@ -17,6 +17,7 @@ import { LEAVE_REASONS } from "../../tools/pipeline/leaves.mjs";
 import { beyondOf } from "../../tools/pipeline/reread.mjs";
 import { runGates } from "../../tools/pipeline/gates.mjs";
 import { dataFingerprint } from "../../tools/pipeline/dumps.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 const AT = "2026-11-22T00:00:00.000Z";
 const SAVE = "Sv00Sv11Sv22Sv33";
@@ -592,7 +593,7 @@ describe("gates: a reread judged against another reading is a local note", () =>
 
 // On the command line, with the real engine: an invented creature in an actor dump of the 2024 Monster Manual's package
 // (docs/foundry-modules.json maps XMM to it), in a registry, a dumps folder and a text cache of the test's own.
-const CORE_DIR = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/monster-layer.mjs"))
+const CORE_DIR = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/monster-layer.mjs"))
   ? process.env.DAS_CORE : null;
 const PUSH = "<p>Strength Saving Throw: DC 12, one creature within 5 feet. Failure: 7 Bludgeoning damage. If the target is"
   + " Medium or smaller, it is pushed 10 feet straight away from the gust and has the Prone condition.</p>";

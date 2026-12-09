@@ -13,6 +13,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { locator, readEngineScripts, scanRuntime, scanSystemHandled } from "./core-scan.mjs";
+import { enginePath } from "./engine-paths.mjs";
 
 export const MIN_FACTS = 60;
 
@@ -41,7 +42,7 @@ export function statusNames(source) {
   return [...new Set([...m[1].matchAll(/"([a-z]+)"/g)].map((x) => x[1]))];
 }
 
-const load = (dir, path) => import(pathToFileURL(join(dir, "module", "scripts", path)).href);
+const load = (dir, path) => import(pathToFileURL(enginePath(dir, path)).href);
 
 /**
  * The words of the engine's schema: every string of the exported enumerations of the given modules (an array's strings, a
@@ -259,21 +260,21 @@ export async function loadCore(dir) {
     "adapter/facts.mjs", "core/eligibility.mjs", "core/monster-text.mjs", "core/recipes.mjs", "../module.json"
   ];
   for (const f of files) {
-    if (!existsSync(join(dir, "module", "scripts", f))) throw new Error(`DAS_CORE ${dir}: module/scripts/${f} is missing`);
+    if (!existsSync(enginePath(dir, f))) throw new Error(`DAS_CORE ${dir}: module/scripts/${f} is missing`);
   }
   const { validateEntry, mergeEntries, validateSources } = await load(dir, "core/content.mjs");
   const { matchesFrom, getPath } = await load(dir, "core/data-fixes.mjs");
   const { SHIPPED, SRD_ALIASES, SOURCES } = await load(dir, "content/index.mjs");
   // Ruling R29: the engine's own reading of a monster feature (its pure text layer) and its merge of entry layers. Optional
   // here: an engine without them still gates; engine-reading.mjs says clearly that it cannot read when they are missing.
-  const layer = existsSync(join(dir, "module", "scripts", "core", "monster-layer.mjs"))
+  const layer = existsSync(enginePath(dir, "core/monster-layer.mjs"))
     ? await load(dir, "core/monster-layer.mjs") : {};
   if (typeof validateEntry !== "function" || typeof matchesFrom !== "function" || typeof getPath !== "function") {
     throw new Error(`DAS_CORE ${dir}: validateEntry, matchesFrom or getPath is not exported`);
   }
   if (!SHIPPED || typeof SHIPPED !== "object") throw new Error(`DAS_CORE ${dir}: content/index.mjs does not export SHIPPED`);
 
-  const facts = factNames(readFileSync(join(dir, "module", "scripts", "adapter", "facts.mjs"), "utf8"));
+  const facts = factNames(readFileSync(enginePath(dir, "adapter/facts.mjs"), "utf8"));
   if (facts.length < MIN_FACTS) {
     throw new Error(`DAS_CORE ${dir}: only ${facts.length} facts found, expected at least ${MIN_FACTS}`);
   }
@@ -294,7 +295,7 @@ export async function loadCore(dir) {
   const entryKeys = new Set(enums.ENTRY_KEYS);
   // The enumerations rule assertions are checked against (assert.mjs).
   const { CREATURE_TYPES } = await load(dir, "core/eligibility.mjs");
-  const statuses = statusNames(readFileSync(join(dir, "module", "scripts", "core", "monster-text.mjs"), "utf8"));
+  const statuses = statusNames(readFileSync(enginePath(dir, "core/monster-text.mjs"), "utf8"));
   if (statuses.length < MIN_STATUSES) throw new Error(`DAS_CORE ${dir}: only ${statuses.length} statuses found`);
   const lists = { creatureTypes: CREATURE_TYPES, moveModes: enums.MOVE_MODES, effectEnds: enums.EFFECT_ENDS,
     damageTypes: enums.DAMAGE_TYPES, abilities: enums.ABILITIES };
@@ -314,18 +315,18 @@ export async function loadCore(dir) {
   }
   const moments = Object.keys(triggers.MOMENTS);
   // Ruling R33: optional here (an engine without them still gates; the zone tests fail on it).
-  const emanation = existsSync(join(dir, "module", "scripts", "core", "emanation.mjs"))
+  const emanation = existsSync(enginePath(dir, "core/emanation.mjs"))
     ? await load(dir, "core/emanation.mjs") : {};
   const emanationMoments = Array.isArray(emanation.EMANATION_MOMENTS) ? [...emanation.EMANATION_MOMENTS] : [];
   const auraAffects = Array.isArray(enums.AURA_AFFECTS) ? [...enums.AURA_AFFECTS] : [];
-  const summonSource = existsSync(join(dir, "module", "scripts", "core", "summon-source.mjs"))
+  const summonSource = existsSync(enginePath(dir, "core/summon-source.mjs"))
     ? await load(dir, "core/summon-source.mjs") : {};
   const named = Array.isArray(summonSource.CARRIED_AURA_KEYS) ? { CARRIED_AURA_KEYS: [...summonSource.CARRIED_AURA_KEYS] } : {};
   let zoneFields;
   const readZoneFields = () => {
     if (zoneFields === undefined) {
       const text = (f) => {
-        const path = join(dir, "module", "scripts", "core", "content", f);
+        const path = enginePath(dir, `core/content/${f}`);
         return existsSync(path) ? readFileSync(path, "utf8") : "";
       };
       zoneFields = zoneFieldsOf({ steps: text("steps.mjs"), annex: text("annex.mjs"), entry: text("entry.mjs"), named });
@@ -338,7 +339,7 @@ export async function loadCore(dir) {
   const readWardFields = () => {
     if (wardFields === undefined) {
       const text = (f) => {
-        const path = join(dir, "module", "scripts", "core", "content", f);
+        const path = enginePath(dir, `core/content/${f}`);
         return existsSync(path) ? readFileSync(path, "utf8") : "";
       };
       wardFields = wardFieldsOf({ annex: text("annex.mjs"), extras: text("extras.mjs"), entry: text("entry.mjs") });
@@ -348,10 +349,10 @@ export async function loadCore(dir) {
   // Ruling R38: the reaction, teleport and light field lists, and the step and declaration fields of validateStep and
   // validateTrigger (the reaction tests fail when they are missing).
   const contentText = (f) => {
-    const path = join(dir, "module", "scripts", "core", "content", f);
+    const path = enginePath(dir, `core/content/${f}`);
     return existsSync(path) ? readFileSync(path, "utf8") : "";
   };
-  const lightPath = join(dir, "module", "scripts", "core", "light.mjs");
+  const lightPath = enginePath(dir, "core/light.mjs");
   let reactionFields;
   const readReactionFields = () => {
     if (reactionFields === undefined) {

@@ -15,6 +15,7 @@ import { dataFingerprint } from "../../tools/pipeline/dumps.mjs";
 import { readingOfRecord } from "../../tools/pipeline/cli.mjs";
 import { gateUnique, namedItems, rebindingClashes, renamedItemClashes, runGates } from "../../tools/pipeline/gates.mjs";
 import { HINTS, engineReadingPrepass } from "../../tools/pipeline/triage.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 const SAVE = "Sv00Sv11Sv22Sv33";
 const HIT = "At00At11At22At33";
@@ -285,7 +286,7 @@ describe("triage --engine-reading: a hint on the monster entry records the engin
   });
 });
 
-const CORE_DIR = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/monster-layer.mjs"))
+const CORE_DIR = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/monster-layer.mjs"))
   ? process.env.DAS_CORE : null;
 
 describe.skipIf(!CORE_DIR)("the engine's reading, computed by the DAS_CORE clone's own function", () => {

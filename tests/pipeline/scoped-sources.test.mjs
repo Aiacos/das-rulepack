@@ -18,6 +18,7 @@ import { currentReading, engineComparison, engineReading, originalIdentifierOf }
 import { readingOfRecord } from "../../tools/pipeline/cli.mjs";
 import { stateOf } from "../../tools/pipeline/registry.mjs";
 import { ASSERT } from "./fixtures/assert.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 const WOLF = "Wo00Wo11Wo22Wo33";
 const BEAR = "Be00Be11Be22Be33";
@@ -27,9 +28,9 @@ const PROBE_OLD = (sources) => Object.keys(sources).filter((k) => !/^[A-Za-z0-9]
 const PROBE_NEW = (sources) => Object.keys(sources)
   .filter((k) => !k.split(".").every((p) => /^[A-Za-z0-9]{16}$/.test(p)) || k.split(".").length > 2).map((k) => `${k}: no`);
 
-const CORE_DIR = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/content.mjs"))
+const CORE_DIR = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/content.mjs"))
   ? process.env.DAS_CORE : null;
-const HAS_KEY_LOOKUP = !!CORE_DIR && existsSync(join(CORE_DIR, "module/scripts/core/source-keys.mjs"));
+const HAS_KEY_LOOKUP = !!CORE_DIR && existsSync(enginePath(CORE_DIR, "core/source-keys.mjs"));
 
 describe("the capability is read from the engine itself (loadCore, no version sniffing)", () => {
   it("is true only when the engine's validateSources accepts a key of two 16-character ids", () => {
@@ -251,7 +252,7 @@ describe("the engine's reading and the carry use the item of the creature the ru
 
 describe.skipIf(!HAS_KEY_LOOKUP)("the engine's own key lookup (core/source-keys.mjs sourceKeys) with the pack's sources", () => {
   it("finds the wolf's feature, in the compendium and as a world copy, and never the bear's", async () => {
-    const { sourceKeys } = await import(pathToFileURL(join(CORE_DIR, "module/scripts/core/source-keys.mjs")).href);
+    const { sourceKeys } = await import(pathToFileURL(enginePath(CORE_DIR, "core/source-keys.mjs")).href);
     const SOURCES = { [`${WOLF}.${BITE}`]: "tst-dire-wolf-bite" };
     const found = (o) => sourceKeys(o).find((k) => k in SOURCES);
     const itemSource = `Compendium.tst-monsters.features.Item.${BITE}`;

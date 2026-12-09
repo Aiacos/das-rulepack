@@ -4,6 +4,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { SPELLS, SENSES, FEATURES, RULES, TABLE } from "../scripts/rules/index.mjs";
 import { fromRegistry } from "./derived.mjs";
+import { enginePath } from "../tools/pipeline/engine-paths.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const derived = fromRegistry();
@@ -12,7 +13,7 @@ const derived = fromRegistry();
 // this workspace. Without a clone the contract tests are skipped locally and fail in CI.
 const candidates = [process.env.DAS_CORE, "../../darshyne-das/dnd5e-combat", "../../dnd5e-combat", "../core"]
   .filter(Boolean).map(p => resolve(HERE, p));
-const CORE = candidates.find(p => existsSync(resolve(p, "module/scripts/core/content.mjs")));
+const CORE = candidates.find(p => existsSync(enginePath(p, "core/content.mjs")));
 
 describe("rule table", () => {
   it("identifiers are dnd5e identifiers (lowercase, hyphens)", () => {
@@ -29,14 +30,14 @@ describe("rule table", () => {
 
 describe.skipIf(!CORE && !process.env.CI)("contract with DAS · Core", () => {
   it("every entry passes the engine's validator", async () => {
-    const { validateEntry } = await import(pathToFileURL(resolve(CORE, "module/scripts/core/content.mjs")).href);
+    const { validateEntry } = await import(pathToFileURL(enginePath(CORE, "core/content.mjs")).href);
     const facts = new Proxy({}, { has: () => true, get: () => true });
     const errors = Object.entries(SPELLS).flatMap(([id, entry]) => validateEntry(entry, { facts }).map(e => `${id}: ${e}`));
     expect(errors).toEqual([]);
   });
 
   it("an unknown key is refused, so a typo cannot make a rule silently inert", async () => {
-    const { validateEntry } = await import(pathToFileURL(resolve(CORE, "module/scripts/core/content.mjs")).href);
+    const { validateEntry } = await import(pathToFileURL(enginePath(CORE, "core/content.mjs")).href);
     const facts = new Proxy({}, { has: () => true, get: () => true });
     expect(validateEntry({ recastt: true }, { facts }).length).toBeGreaterThan(0);
   });
@@ -84,7 +85,7 @@ describe("senses table", () => {
 
 describe.skipIf(!CORE && !process.env.CI)("senses: contract with DAS · Core", () => {
   it("every entry passes the validator of an engine that knows the `sense` key (skipped on one that does not)", async ctx => {
-    const { validateEntry, ENTRY_KEYS } = await import(pathToFileURL(resolve(CORE, "module/scripts/core/content.mjs")).href);
+    const { validateEntry, ENTRY_KEYS } = await import(pathToFileURL(enginePath(CORE, "core/content.mjs")).href);
     if ( !ENTRY_KEYS?.includes("sense") ) return ctx.skip();
     const facts = new Proxy({}, { has: () => true, get: () => true });
     const errors = Object.entries(SENSES).flatMap(([id, entry]) => validateEntry(entry, { facts }).map(e => `${id}: ${e}`));
@@ -110,8 +111,8 @@ describe("feature overrides", () => {
 
 describe.skipIf(!CORE && !process.env.CI)("feature overrides: contract with DAS · Core", () => {
   it("every entry passes the engine's validator; one under an identifier the engine ships completes that entry", async () => {
-    const { validateEntry } = await import(pathToFileURL(resolve(CORE, "module/scripts/core/content.mjs")).href);
-    const { CONTENT } = await import(pathToFileURL(resolve(CORE, "module/scripts/content/index.mjs")).href);
+    const { validateEntry } = await import(pathToFileURL(enginePath(CORE, "core/content.mjs")).href);
+    const { CONTENT } = await import(pathToFileURL(enginePath(CORE, "content/index.mjs")).href);
     const facts = new Proxy({}, { has: () => true, get: () => true });
     // Ruling R44: against an engine older than a nested key an engineered rule holds (CI's latest release), that key being
     // unknown to it is the one problem allowed; the shipped module leaves such a rule out on that engine by itself.

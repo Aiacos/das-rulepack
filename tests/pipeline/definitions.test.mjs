@@ -15,6 +15,7 @@ import { DRAFT_FACTS } from "../../tools/pipeline/conditions.mjs";
 import { LEAVE_REASONS, TURN_ENDS } from "../../tools/pipeline/leaves.mjs";
 import { draftVocabulary, reviewVocabulary } from "../../tools/pipeline/batch.mjs";
 import { loadCore } from "../../tools/pipeline/core.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 // The engine's lists as this copy of the definitions was written against (DAS · Core core/content/enums.mjs EFFECT_ENDS,
 // MOVE_MODES; core/triggers.mjs MOMENTS). A new engine word changes the clone's list: the DAS_CORE test below then fails.
@@ -95,7 +96,7 @@ describe("definitions of the closed words", () => {
   });
 });
 
-const CORE = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/content.mjs"))
+const CORE = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/content.mjs"))
   ? process.env.DAS_CORE : null;
 describe.skipIf(!CORE)("definitions against the DAS_CORE clone", () => {
   it("every word of EFFECT_ENDS, MOMENTS and MOVE_MODES of the engine has a definition", async () => {

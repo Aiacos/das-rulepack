@@ -5,6 +5,7 @@ import { pathToFileURL } from "node:url";
 import { DRAFT_KEYS, SLOTS, checkDraftKeys, draftKeysFor, engineKnows } from "../../tools/pipeline/draft-keys.mjs";
 import { checkIds } from "../../tools/pipeline/gates.mjs";
 import { loadCore } from "../../tools/pipeline/core.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 // Synthetic fixtures only: invented ids. What a drafter may write (Ruling R6) and the slot its ids sit in (Ruling R4).
 const A_OFF = "Ao00Ao11Ao22Ao33";
@@ -148,7 +149,7 @@ describe.skipIf(!CORE_DIR)("DRAFT_KEYS against the engine (DAS_CORE)", () => {
   });
 
   it("the engine's validator accepts each key with its ids at the slot DRAFT_KEYS names", async () => {
-    const file = join(CORE_DIR, "module", "scripts", "core", "content.mjs");
+    const file = enginePath(CORE_DIR, "core/content.mjs");
     expect(existsSync(file)).toBe(true);
     const { validateEntry } = await import(pathToFileURL(file).href);
     const core = await loadCore(CORE_DIR);

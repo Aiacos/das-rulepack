@@ -12,6 +12,7 @@ import { DRAFT_KEYS, checkDraftKeys } from "../../tools/pipeline/draft-keys.mjs"
 import { typeProblem } from "../../tools/pipeline/fix-types.mjs";
 import { variants } from "./fixtures/shapes.mjs";
 import { saveBook, saveQueue } from "../../tools/pipeline/registry.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 // Synthetic fixtures only: invented entries.
 const sha = (n) => String(n).padStart(64, "0");
@@ -318,7 +319,7 @@ describe("pipeline CLI: batch draft", () => {
     expect(run(["batch", "draft", "TST", "--out", out, "--structure", structure, "--size", "0"]).status).toBe(2);
   });
 
-  const withCore = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/content.mjs"));
+  const withCore = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/content.mjs"));
   it.skipIf(!withCore)("refuses a book whose package has no dump files, writing nothing", () => {
     // XPHB is a book a Foundry package maps to (docs/foundry-modules.json); a book no package maps to is drafted on the items
     // of the other origins (plutonium.test.mjs).

@@ -26,6 +26,7 @@ import {
   validateRecord
 } from "../../tools/pipeline/registry.mjs";
 import { countsLine } from "../../tools/books-progress.mjs";
+import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 
 const BODY = "Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu nu xi omicron pi rho sigma tau upsilon";
 const AT = "2026-01-01T00:00:00.000Z";
@@ -386,7 +387,7 @@ describe("emission and the RULES.md count", () => {
   });
 });
 
-const CORE_DIR = process.env.DAS_CORE && existsSync(join(process.env.DAS_CORE, "module/scripts/core/monster-layer.mjs"))
+const CORE_DIR = process.env.DAS_CORE && existsSync(enginePath(process.env.DAS_CORE, "core/monster-layer.mjs"))
   ? process.env.DAS_CORE : null;
 const PUSH = "<p>Strength Saving Throw: DC 12, one creature within 5 feet. Failure: 7 Bludgeoning damage. If the target is"
   + " Medium or smaller, it has the Prone condition.</p>";
