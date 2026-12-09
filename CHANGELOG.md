@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Xanathar's Guide to Everything, Power Word Pain and Negative Energy Flood withdrawn from the pack: DAS · Core ships its
+  own rules under `power-word-pain` and `negative-energy-flood` (checked against 0.302.0), and by Ruling R50 the pack
+  registers nothing under an identifier the engine has rules for (the maintainer's answer on issue #333). Both records
+  keep only the verdict `core` (by rule); Power Word Pain is no longer a legacy rule (22 remain), and the engineered rule
+  of Negative Energy Flood, which the unique gate had stopped from shipping, goes with its play scenario. 486 rules.
 - Checked against DAS · Core 0.302.0, which moved its scripts into domain folders: the pipeline and the contract
   tests now find an engine file by its layer and its file name (`tools/pipeline/engine-paths.mjs`), in either layout.
 - Tasha's Cauldron of Everything, Fire Rune and Stone Rune played as rules for the inscribed item (R54): their two

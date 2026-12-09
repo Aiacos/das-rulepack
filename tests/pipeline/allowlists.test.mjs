@@ -191,10 +191,10 @@ describe("text fields: printable ASCII; code, catalog and origin", () => {
     expect(schema("scripts/no-such-script.mjs").join("; ")).toMatch(/schema: rule\.code: scripts\/no-such-script\.mjs is not/);
   });
 
-  // Legacy pin: the 9 code and origin values of the 23 legacy rules, which the schema does not check on a legacy record.
+  // Legacy pin: the 9 code and origin values of the 22 legacy rules, which the schema does not check on a legacy record.
   it("the legacy rules' code and origin values pass these formats anyway", () => {
     const ruled = fromRegistry().records.filter((r) => r.rule && r.legacy === true);
-    expect(ruled).toHaveLength(23);
+    expect(ruled).toHaveLength(22);
     const values = ruled.flatMap((r) => ["code", "origin"].filter((f) => f in r.rule).map((f) => [r.key, f, r.rule[f]]));
     expect(values).toHaveLength(9);
     for (const [key, f, v] of values) {

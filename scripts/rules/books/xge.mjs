@@ -213,31 +213,6 @@ export const RULES = book(BOOK, [
     }
   },
 
-  // Power Word Pain (XGE p.163): the effect lets its bearer repeat the save at the end of each of its turns.
-  {
-    "identifier": "power-word-pain",
-    "name": "Power Word Pain",
-    "page": 163,
-    "kind": "spell",
-    "status": "validated",
-    "handledIn": "table",
-    "adds": "The target repeats the Constitution save at the end of each of its turns.",
-    "entry": {
-      "triggers": [
-        {
-          "on": "endOfTurn",
-          "via": "effect",
-          "fromEffect": "zZ96n2pATqQe1y8v",
-          "do": [
-            {
-              "type": "resave"
-            }
-          ]
-        }
-      ]
-    }
-  },
-
   // Wall of Light (XGE p.170): the blinding effect lets its bearer repeat the save at the end of each of its
   // turns.
   {

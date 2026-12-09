@@ -42,7 +42,7 @@ Install and enable DAS · Core (`dnd5e-combat`) first: the pack only adds rules 
 ## ✨ What it covers
 
 <!-- auto:summary -->
-**487 rules** from **15 rulebooks**: 425 played in a running world, 62 validated by the engine's
+**486 rules** from **15 rulebooks**: 425 played in a running world, 61 validated by the engine's
 validator but not played.
 The full list, book by book — what each rule adds, where it is handled, how far it was checked: **[docs/RULES.md](https://github.com/Aiacos/das-rulepack/blob/master/docs/RULES.md)**.
 <!-- /auto:summary -->
@@ -70,9 +70,9 @@ The counts and their methods are in `docs/books.json`; the "This pack" column is
 
 | | Books | Entries | DAS · Core | This pack | Core + pack | Monsters resolved |
 |---|---:|---:|---:|---:|---|---:|
-| **All rulebooks** | **43** | **8022** | **2465** | **481 (+4)** | `███████░░░░░░░░░░░░░` 37% | **1232 / 2620** |
+| **All rulebooks** | **43** | **8022** | **2465** | **480 (+4)** | `███████░░░░░░░░░░░░░` 37% | **1232 / 2620** |
 | A. Official Foundry module | 10 | 3754 | 1266 | 385 (+3) | `█████████░░░░░░░░░░░` 44% | 546 / 841 |
-| B. Not on Foundry | 33 | 4268 | 1199 | 96 (+1) | `██████░░░░░░░░░░░░░░` 30% | 686 / 1779 |
+| B. Not on Foundry | 33 | 4268 | 1199 | 95 (+1) | `██████░░░░░░░░░░░░░░` 30% | 686 / 1779 |
 
 Entries are spells, class and subclass features, feats, species traits, options, items and monsters. A monster is one entry, counted under DAS · Core when it is fully resolved (no feature of its stat block left open); the last column repeats that share, which is already in the totals and the bars.
 
@@ -128,7 +128,7 @@ The content of these books reaches the table through importers, with no rules at
 | SCAG | Sword Coast Adventurer's Guide | 2015 | setting | 39 | 2 | 0 | `█░░░░░░░░░` 5% | — |
 | VGM | Volo's Guide to Monsters | 2016 | supplement | 150 | 57 | 0 | `████░░░░░░` 38% | 57 / 143 |
 | OGA | One Grung Above | 2017 | supplement-alt | 1 | 0 | 0 | `░░░░░░░░░░` 0% | — |
-| XGE | Xanathar's Guide to Everything | 2017 | supplement | 379 | 26 | 94 | `███░░░░░░░` 32% | 1 / 2 |
+| XGE | Xanathar's Guide to Everything | 2017 | supplement | 379 | 26 | 93 | `███░░░░░░░` 31% | 1 / 2 |
 | GGR | Guildmasters' Guide to Ravnica | 2018 | setting | 121 | 25 | 0 | `██░░░░░░░░` 21% | 25 / 79 |
 | MTF | Mordenkainen's Tome of Foes | 2018 | supplement | 145 | 40 | 0 | `███░░░░░░░` 28% | 40 / 140 |
 | AI | Acquisitions Incorporated | 2019 | supplement | 52 | 14 | 1 | `███░░░░░░░` 29% | 13 / 22 |
@@ -155,7 +155,7 @@ The content of these books reaches the table through importers, with no rules at
 | ABH | Astarion's Book of Hungers | 2025 | supplement-alt | 21 | 2 | 0 | `█░░░░░░░░░` 10% | 2 / 5 |
 | LFL | Lorwyn: First Light | 2025 | setting-alt | 12 | 5 | 0 | `████░░░░░░` 42% | 5 / 8 |
 | NF | Netheril's Fall | 2025 | setting-alt | 14 | 6 | 0 | `████░░░░░░` 43% | 6 / 6 |
-| **Total** | 33 books |  |  | **4268** | **1199** | **96 (+1)** | `███░░░░░░░` 30% | **686 / 1779** |
+| **Total** | 33 books |  |  | **4268** | **1199** | **95 (+1)** | `███░░░░░░░` 30% | **686 / 1779** |
 
 ### Each rulebook, part by part
 
@@ -367,11 +367,11 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 </details>
 
 <details>
-<summary><b>XGE</b> · Xanathar's Guide to Everything — <code>███░░░░░░░</code> 32%</summary>
+<summary><b>XGE</b> · Xanathar's Guide to Everything — <code>███░░░░░░░</code> 31%</summary>
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
-| Spells | 95 | 11 | 53 | `███████░░░` 67% |
+| Spells | 95 | 11 | 52 | `███████░░░` 66% |
 | Class and subclass features | 202 | 13 | 33 | `██░░░░░░░░` 23% |
 | Feats | 15 | 0 | 6 | `████░░░░░░` 40% |
 | Options (invocations, metamagic, manoeuvres…) | 22 | 1 | 2 | `█░░░░░░░░░` 14% |
@@ -701,7 +701,9 @@ again what it reads: see [What the GM's client does on a player's behalf](https:
   a sheet, run the world diagnostic of DAS · Core (or drag the spell onto the sheet again).
 - Zephyr Strike: the one-time Advantage, bonus 1d8 force and extra speed are not automated.
 - Holy Weapon: the extra 2d8 radiant on each hit is not automated.
-- Power Word Pain: the imported item asks for a saving throw when the spell is cast; the text has none. The speed cap and the Disadvantage are not automated.
+- Power Word Pain and Negative Energy Flood are no longer handled by the pack: DAS · Core ships its own rules for them
+  (checked against 0.302.0), and the pack registers nothing under an identifier the engine has rules for (docs/PIPELINE.md,
+  Ruling R50). On a DAS · Core without them the spells are left as the imported items give them.
 - Snare: the Intelligence (Arcana) check to free the creature is not automated.
 - Otto's Irresistible Dance (2014): the Disadvantage on Dexterity saving throws is not automated.
 - Tasha's Cauldron of Everything now has an official Foundry module. The pack's rules for its spells were written against
@@ -743,7 +745,7 @@ docs/
   PIPELINE.md              how to run the rulebook pipeline
 registry/
   <code>.json              one record per rulebook entry, rules included: the source of the book modules
-  legacy.json              the 23 rules that predate the pipeline, with a fingerprint of each as migrated
+  legacy.json              the 22 rules that predate the pipeline, with a fingerprint of each as migrated
 tools/books-progress.mjs   writes the generated blocks of this README and of docs/RULES.md (`npm run books`)
 tools/pipeline/            the rulebook pipeline: inventory, triage, gates, generation of the book modules
 tests/
@@ -765,7 +767,7 @@ record of a book comes from the inventory (`npm run inventory -- <BOOK> <kind|al
 spells, feats, optional features, class and subclass features, species and their traits, backgrounds, items and monster
 features. A rule is a record whose verdict is `entry` or `code` and that carries a `rule`; drafting that `rule` through
 the pipeline is not built yet, so a person writes it into the record and the gates check it. `sense` records exist only
-among the legacy rules: inventory never produces one. The 23 rules that predate the pipeline are
+among the legacy rules: inventory never produces one. The 22 rules that predate the pipeline are
 *legacy* (`registry/legacy.json`): editing in place anything the module emits for one (its rule, identifier, name, book,
 page, kind, verdict, status or `alsoIn`) makes the gates fail and `build:rules` refuse, until it is redone through the
 pipeline (docs/PIPELINE.md, "Legacy rules"). A book of group A or B is laid out the same way; the

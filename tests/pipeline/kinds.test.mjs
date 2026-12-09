@@ -58,9 +58,9 @@ describe("keyOf with owner and level", () => {
     expect(keyOf({ book: "XPHB", kind: "spell", name: "Tasha's Hideous Laughter" })).toBe("xphb:spell:tashas-hideous-laughter");
     expect(keyOf({ book: "MM", kind: "action", name: "Frost Bite", creature: "Rime Wolf" })).toBe("mm:action:rime-wolf:frost-bite");
   });
-  it("keeps all 23 legacy keys", () => {
+  it("keeps all 22 legacy keys", () => {
     const legacy = Object.keys(JSON.parse(readFileSync(join(root, "registry", "legacy.json"), "utf8")));
-    expect(legacy).toHaveLength(23);
+    expect(legacy).toHaveLength(22);
     const books = readdirSync(join(root, "registry")).filter((f) => f.endsWith(".json") && !NOT_BOOKS.includes(f));
     const records = books
       .flatMap((f) => JSON.parse(readFileSync(join(root, "registry", f), "utf8")).records);

@@ -44,7 +44,7 @@ Where things are: `README.md` (project, the generated status block "📚 Progres
 8. **Generated progress in the same commit.** The per-rulebook progress block of the README is regenerated with
    `npm run books` in the same commit as any change to the rules or to the coverage counts (`docs/books.json`); a test and
    CI fail when the block is stale.
-9. **Legacy rules are not edited in place.** The 23 rules of `registry/legacy.json` predate the pipeline: changing what the
+9. **Legacy rules are not edited in place.** The 22 rules of `registry/legacy.json` predate the pipeline: changing what the
    module emits for one makes the gates fail until it is redone through the pipeline (`docs/PIPELINE.md`, "Legacy rules").
 
 ## 📜 Constitution — mandatory principles

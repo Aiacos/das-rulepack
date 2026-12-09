@@ -23855,62 +23855,15 @@
           }
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xge-008",
-          "at": "2026-11-21T20:21:47.973Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": []
-        },
-        "played": {
-          "at": "2026-12-03T16:34:39.364Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xge/xge-spell-negative-energy-flood",
-          "client": "gm",
-          "rule": "9ffc03f7e7c6988c38d6a4f5349aa03be53ed77ebecc0db353640abc5bed4585"
+          "by": "rule",
+          "at": "2026-12-09T20:47:19.000Z"
         }
       },
-      "why": "Undead target gets temporary HP instead of a save and a slain target rises as a zombie; data lacks the conditional branch.",
-      "rule": {
-        "handledIn": "table",
-        "adds": "Routes the spell by creature type: the necrotic save activity spares undead, and the temporary hit point activity spares anyone who is not undead.",
-        "entry": {
-          "targets": {
-            "unaffectedIf": {
-              "any": [
-                {
-                  "activity.id": "saveNegaEnerFloo",
-                  "target.creatureType": "undead"
-                },
-                {
-                  "activity.id": "addUndeadTarget1",
-                  "not": {
-                    "target.creatureType": "undead"
-                  }
-                }
-              ]
-            }
-          }
-        },
-        "origins": [
-          "ddb-importer"
-        ],
-        "uncovered": [
-          {
-            "origin": "plutonium",
-            "because": "engineered against the DDB Importer item only (Ruling R52)"
-          }
-        ],
-        "engineered": {
-          "by": "engineer-opus-negative-energy-flood",
-          "at": "2026-12-03T15:17:09.877Z",
-          "leavesNote": "Raising a slain foe as a zombie at the start of the caster's next turn, and that zombie's behaviour, stay with the table through the item's summon activity."
-        }
-      },
-      "state": "drafted"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xge:spell:power-word-pain",
@@ -23956,35 +23909,16 @@
           }
         }
       ],
-      "verdict": "entry",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The target repeats the Constitution save at the end of each of its turns.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "endOfTurn",
-              "via": "effect",
-              "fromEffect": "zZ96n2pATqQe1y8v",
-              "do": [
-                {
-                  "type": "resave"
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "ddb-importer"
-        ]
+      "verdict": "core",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-09T20:47:19.000Z"
+        }
       },
-      "legacy": true,
-      "legacyStatus": "validated",
-      "evidence": {},
-      "order": 9,
-      "note": "Power Word Pain (XGE p.163): the effect lets its bearer repeat the save at the end of each of its turns.",
+      "why": "DAS · Core has an entry under this identifier",
       "srd": false,
-      "state": "drafted"
+      "state": "triaged"
     },
     {
       "key": "xge:spell:primal-savagery",

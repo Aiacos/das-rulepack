@@ -165,20 +165,6 @@ exports[`what is registered with DAS · Core > with exactly these entries 1`] = 
       },
     ],
   },
-  "power-word-pain": {
-    "triggers": [
-      {
-        "do": [
-          {
-            "type": "resave",
-          },
-        ],
-        "fromEffect": "zZ96n2pATqQe1y8v",
-        "on": "endOfTurn",
-        "via": "effect",
-      },
-    ],
-  },
   "psychic-scream": {
     "triggers": [
       {

@@ -16,7 +16,7 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const root = resolve(HERE, "..");
 const byId = id => RULES.find(rule => rule.identifier === id);
 const derived = fromRegistry();
-// The 23 legacy rules (registry/legacy.json, with standing), by "<book>|<identifier>".
+// The 22 legacy rules (registry/legacy.json, with standing), by "<book>|<identifier>".
 const LEGACY = new Set(derived.emitted.filter(({ record }) => derived.isLegacy(record))
   .map(({ rule }) => `${rule.book}|${rule.identifier}`));
 const isLegacyRule = rule => LEGACY.has(`${rule.book}|${rule.identifier}`);
@@ -67,10 +67,10 @@ describe("per-book rule modules", () => {
     }
   });
 
-  // Legacy pin: the 23 hand-written rules keep every property they shipped with.
+  // Legacy pin: the 22 hand-written rules keep every property they shipped with.
   it("every rule has an identifier, a name, a page, a kind, a status, where it is handled and one line for the README", () => {
     const legacy = RULES.filter(isLegacyRule);
-    expect(legacy).toHaveLength(23);
+    expect(legacy).toHaveLength(22);
     for ( const rule of legacy ) expectShape(rule);
   });
 
@@ -87,7 +87,7 @@ describe("per-book rule modules", () => {
 
   // The one guard against silent growth: docs/RULES.md, written by `npm run books` and committed, states the rules of each
   // book and their status; the ones that are not legacy must be what registry/ emits. A new rule shows in that file's diff.
-  it("docs/RULES.md states, book by book, the rules registry/ emits beyond the 23 legacy ones", () => {
+  it("docs/RULES.md states, book by book, the rules registry/ emits beyond the 22 legacy ones", () => {
     const stated = rulesDocCounts();
     const legacy = newRulesByBook(derived.emitted, record => !derived.isLegacy(record));
     const beyond = {};
@@ -103,7 +103,7 @@ describe("per-book rule modules", () => {
       (expected[record.book] ??= {})[`held:${because}`] = (expected[record.book][`held:${because}`] ?? 0) + 1;
     }
     expect(beyond).toEqual(expected);
-    expect(Object.values(legacy).flatMap(Object.values).reduce((a, b) => a + b, 0)).toBe(23);
+    expect(Object.values(legacy).flatMap(Object.values).reduce((a, b) => a + b, 0)).toBe(22);
   });
 
   // Ruling R27: a rule held for a person is in no module and in the registered table under none of its identifiers.

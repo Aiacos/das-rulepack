@@ -172,7 +172,7 @@ describe("generate: aliases", () => {
     expect(ruleFingerprint(r.rule)).toMatch(/^[0-9a-f]{64}$/);
   });
 
-  it("the 23 legacy rules still register the same table", () => {
+  it("the 22 legacy rules still register the same table", () => {
     const root = fileURLToPath(new URL("../../", import.meta.url));
     const out = join(dir, "rules");
     cpSync(join(root, "scripts", "rules"), out, { recursive: true });

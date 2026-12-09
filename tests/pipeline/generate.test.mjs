@@ -34,11 +34,11 @@ const rules = () => [
 ];
 
 describe("recordFromRule / ruleFromRecord", () => {
-  // Legacy pin: the 23 legacy rules, rule -> record -> rule, exactly.
+  // Legacy pin: the 22 legacy rules, rule -> record -> rule, exactly.
   it("round-trips every shipped rule, optional properties staying absent and catalog null staying null", () => {
     const legacy = new Set(DERIVED.emitted.filter(({ record }) => DERIVED.isLegacy(record)).map(({ rule }) => keyOfRule(rule)));
     const shipped = RULES.filter((r) => legacy.has(keyOfRule(r)));
-    expect(shipped).toHaveLength(23);
+    expect(shipped).toHaveLength(22);
     for (const r of shipped) {
       const record = recordFromRule(r);
       expect(ruleFromRecord(record, { legacy: legacyOf([record]) }), r.identifier).toEqual(r);
