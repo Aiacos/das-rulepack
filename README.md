@@ -84,7 +84,7 @@ A book reaches 100% here when none of its records is open: each one is automated
 |---|---|---:|---:|---:|---:|---:|---|
 | TCE | Tasha's Cauldron of Everything | 608 | 13 | 75 | 232 | 288 | `█████░░░░░` 53% |
 | XDMG | Dungeon Master's Guide (2024) | 596 | 170 | 10 | 324 | 92 | `████████░░` 85% |
-| XPHB | Player's Handbook (2024) | 1464 | 589 | 25 | 646 | 204 | `█████████░` 86% |
+| XPHB | Player's Handbook (2024) | 1464 | 590 | 25 | 650 | 199 | `█████████░` 86% |
 | EFA | Eberron: Forge of the Artificer | 258 | 13 | 34 | 149 | 62 | `████████░░` 76% |
 | FRAIF | Forgotten Realms: Adventures in Faerûn | 277 | 27 | 13 | 162 | 75 | `███████░░░` 73% |
 | FRHOF | Forgotten Realms: Heroes of Faerûn | 153 | 0 | 30 | 68 | 55 | `██████░░░░` 64% |
@@ -92,7 +92,7 @@ A book reaches 100% here when none of its records is open: each one is automated
 | AU | Arcana Unleashed | 369 | 40 | 3 | 194 | 132 | `██████░░░░` 64% |
 | RHW | Ravenloft: The Horrors Within | 599 | 15 | 20 | 359 | 205 | `███████░░░` 66% |
 | WOW | Dungeons & Dragons: World of Warcraft | 1028 | 2 | 34 | 543 | 449 | `██████░░░░` 56% |
-| **Total** | 10 books | **7499** | **1163** | **389** | **4066** | **1881** | `███████░░░` 75% |
+| **Total** | 10 books | **7499** | **1164** | **389** | **4070** | **1876** | `███████░░░` 75% |
 
 ### A. Published as an official Foundry VTT module
 

@@ -2932,18 +2932,19 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-k001",
-            "at": "2026-11-23T00:24:06.508Z",
-            "confidence": 0.8,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "0c66ca732e2af03c6b09072184424d01de7c1ffde44510e5500e7c7d5dbdd68e"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
-                  "activity": "attack"
+                  "moment": "preAttackRoll",
+                  "targetWithin": 5
                 },
                 "expect": {
                   "roll": {
@@ -2955,7 +2956,6 @@
               }
             ],
             "unexpressed": [
-              "target-state",
               "target-size",
               "no-key"
             ]
@@ -4585,11 +4585,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-s005",
-            "at": "2026-11-23T06:53:25.048Z",
-            "confidence": 0.75,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "d0b5bf68cdf766820bb7ac58ebc033b3f445297881d652230706716fa97c0c94"
             },
             "covered": false,
@@ -4773,16 +4773,17 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-s005",
-            "at": "2026-11-23T06:53:25.048Z",
-            "confidence": 0.75,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "d0b5bf68cdf766820bb7ac58ebc033b3f445297881d652230706716fa97c0c94"
             },
             "covered": false,
             "unexpressed": [
-              "use-time-choice"
+              "use-time-choice",
+              "no-key"
             ]
           }
         }
@@ -4924,11 +4925,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-s005",
-            "at": "2026-11-23T06:53:25.048Z",
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "6114552cdae051b9914fd62d9f39cd267f0a3b2f60bf6352e1950597b9ed6d05"
             },
             "covered": false,
@@ -6114,17 +6115,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i001",
-            "at": "2026-11-22T23:41:41.043Z",
-            "confidence": 0.8,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "6114552cdae051b9914fd62d9f39cd267f0a3b2f60bf6352e1950597b9ed6d05"
             },
             "covered": false,
             "unexpressed": [
-              "no-key",
-              "trigger-filter"
+              "trigger-filter",
+              "use-time-choice",
+              "no-key"
             ]
           }
         }
@@ -6307,14 +6309,32 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i001",
-            "at": "2026-11-22T23:41:41.043Z",
-            "confidence": 0.75,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "turnStart"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              },
+              {
+                "given": {
+                  "roll": "failedSave"
+                },
+                "expect": {
+                  "ends": "currentTurnEnd"
+                }
+              }
+            ],
             "unexpressed": [
               "no-key"
             ]
@@ -7164,16 +7184,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-k001",
-            "at": "2026-11-23T00:24:06.508Z",
-            "confidence": 0.85,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "1bd11312cf0e919dbd52dfb6d886543ef8e4b294d337ed82e2652beb634cd965"
             },
             "covered": false,
             "unexpressed": [
-              "use-time-choice"
+              "no-key"
             ]
           }
         }
@@ -7580,11 +7600,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-v001",
-            "at": "2026-11-23T05:30:04.247Z",
-            "confidence": 0.8,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "4998b8719b52595f4a75b34f3139984664c49ca2db4dd29aa1015a016a5cfa81"
             },
             "covered": false,
@@ -8373,16 +8393,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-s005",
-            "at": "2026-11-23T06:53:25.048Z",
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "unexpressed": [
-              "follow-up-action"
+              "no-key"
             ]
           }
         }
@@ -8439,11 +8459,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-k001",
-            "at": "2026-11-23T00:24:06.508Z",
-            "confidence": 0.75,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "bbb22a6b129ba5dc2afc04469e3202369ff1c7de8cca3c7c206039f42166d678"
             },
             "covered": false,
@@ -8460,9 +8480,6 @@
                   }
                 }
               }
-            ],
-            "unexpressed": [
-              "use-limit"
             ]
           }
         }
@@ -8957,35 +8974,34 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
-      "why": "Two attacks per Attack action, with a cantrip allowed in place of one attack; data lacks it.",
+      "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-004",
-          "at": "2026-11-21T19:50:45.648Z",
-          "confidence": 0.7,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-12T12:00:29.686Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Two attacks per Attack action, with a cantrip allowed in place of one attack; data lacks it.",
+            "triaged": {
+              "by": "reader-xphb-004",
+              "at": "2026-11-21T19:50:45.648Z",
+              "confidence": 0.7,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-v001",
-            "at": "2026-11-23T05:30:04.247Z",
-            "confidence": 0.7,
+            "by": "reader-x12a",
+            "at": "2026-12-12T12:00:29.686Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
-              "sha": "f75c612d512a748632b4ac05f9a95fa743cfbbfcbc9e93fc46b0e16688032afa"
+              "core": "0.303.0",
+              "sha": "9b7e68aa3163055ebd6c69c3cef49d11d56669196f87fe39c6c97b28bfe710f8"
             },
             "covered": true,
             "coveredBy": "engine",
-            "second": {
-              "by": "reread-u001",
-              "at": "2026-11-23T05:31:58.872Z",
-              "confidence": 0.6,
-              "view": {
-                "core": "0.290.0",
-                "sha": "f75c612d512a748632b4ac05f9a95fa743cfbbfcbc9e93fc46b0e16688032afa"
-              },
-              "outcome": "second-unsure"
-            }
+            "provisional": true
           }
         }
       },
@@ -9984,16 +10000,30 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w003",
-            "at": "2026-11-23T08:41:41.178Z",
-            "confidence": 0.75,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.291.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "attackHits",
+                  "activity": "weapon",
+                  "onOwnTurn": true
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 1
+                  }
+                }
+              }
+            ],
             "unexpressed": [
-              "use-time-choice"
+              "use-limit"
             ]
           }
         }
@@ -10449,17 +10479,19 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i001",
-            "at": "2026-11-22T23:41:41.043Z",
-            "confidence": 0.8,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "beyond": [
               {
-                "given": {},
+                "given": {
+                  "targetWithin": 60
+                },
                 "expect": {
                   "roll": {
                     "mode": "disadvantage",
@@ -11244,11 +11276,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i001",
-            "at": "2026-11-22T23:41:41.043Z",
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
             "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -11433,16 +11465,17 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-s005",
-            "at": "2026-11-23T06:53:25.048Z",
-            "confidence": 0.7,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "unexpressed": [
-              "no-key"
+              "no-key",
+              "death-trigger"
             ]
           }
         }
@@ -12548,16 +12581,30 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w003",
-            "at": "2026-11-23T08:41:41.178Z",
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.291.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "attackHits",
+                  "activity": "weapon",
+                  "onOwnTurn": true
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 1
+                  }
+                }
+              }
+            ],
             "unexpressed": [
-              "use-time-choice"
+              "use-limit"
             ]
           }
         }
@@ -13308,17 +13355,17 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i001",
-            "at": "2026-11-22T23:41:41.043Z",
-            "confidence": 0.75,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
-              "no-key",
-              "use-time-choice"
+              "use-time-choice",
+              "no-key"
             ]
           }
         }
@@ -13547,17 +13594,17 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i002",
-            "at": "2026-11-22T23:41:41.780Z",
-            "confidence": 0.8,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
-              "no-key",
-              "use-time-choice"
+              "use-time-choice",
+              "no-key"
             ]
           }
         }
@@ -13748,16 +13795,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-v001",
-            "at": "2026-11-23T05:30:04.247Z",
-            "confidence": 0.75,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "unexpressed": [
-              "no-key"
+              "trigger-filter"
             ]
           }
         }
@@ -14022,16 +14069,23 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i002",
-            "at": "2026-11-22T23:41:41.780Z",
-            "confidence": 0.7,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
-            "unexpressed": [
-              "no-key"
+            "beyond": [
+              {
+                "given": {
+                  "selfStatus": "incapacitated"
+                },
+                "expect": {
+                  "ends": "gainsCondition"
+                }
+              }
             ]
           }
         }
@@ -15711,17 +15765,17 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i002",
-            "at": "2026-11-22T23:41:41.780Z",
-            "confidence": 0.8,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
-              "no-key",
-              "use-limit"
+              "use-limit",
+              "no-key"
             ]
           }
         }
@@ -16886,11 +16940,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-k001",
-            "at": "2026-11-23T00:24:06.508Z",
-            "confidence": 0.8,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "48190ec357d6c09659021d52ea46cc231cee03153fa4fa6fa1917b75dd6ed8ad"
             },
             "covered": false,
@@ -17078,17 +17132,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-k001",
-            "at": "2026-11-23T00:24:06.508Z",
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "bbb22a6b129ba5dc2afc04469e3202369ff1c7de8cca3c7c206039f42166d678"
             },
             "covered": false,
             "unexpressed": [
-              "follow-up-action",
-              "ongoing-effect"
+              "follow-up-action"
             ]
           }
         }
@@ -17149,11 +17202,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w003",
-            "at": "2026-11-23T08:41:41.178Z",
-            "confidence": 0.8,
+            "by": "reader-x12b",
+            "at": "2026-12-12T12:00:30.441Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.291.0",
+              "core": "0.303.0",
               "sha": "7de784851ceb08fb3a2c7ece503d546436efabed9791c5d158619869f3a89682"
             },
             "covered": false,
@@ -19192,11 +19245,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-u001",
-            "at": "2026-11-23T07:29:52.249Z",
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.291.0",
+              "core": "0.303.0",
               "sha": "8713677867287e94504feca18b407045a88a8d24201e692ff81786b4a8f7df99"
             },
             "covered": false,
@@ -19751,18 +19804,17 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i002",
-            "at": "2026-11-22T23:41:41.780Z",
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
               "use-time-choice",
-              "no-key",
-              "use-limit"
+              "no-key"
             ]
           }
         }
@@ -20372,11 +20424,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i002",
-            "at": "2026-11-22T23:41:41.780Z",
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -22835,11 +22887,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i003",
-            "at": "2026-11-22T23:41:42.670Z",
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -24654,11 +24706,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i003",
-            "at": "2026-11-22T23:41:42.670Z",
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -24716,11 +24768,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i003",
-            "at": "2026-11-22T23:41:42.670Z",
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
             "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -25327,11 +25379,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i003",
-            "at": "2026-11-22T23:41:42.670Z",
-            "confidence": 0.8,
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -25357,8 +25409,7 @@
             ],
             "unexpressed": [
               "follow-up-action",
-              "use-time-choice",
-              "no-key"
+              "use-time-choice"
             ]
           }
         }
@@ -27700,11 +27751,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i003",
-            "at": "2026-11-22T23:41:42.670Z",
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -28227,17 +28278,28 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i003",
-            "at": "2026-11-22T23:41:42.670Z",
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
             "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "failedSave"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 2
+                  }
+                }
+              }
+            ],
             "unexpressed": [
-              "trigger-filter",
-              "no-key"
+              "trigger-filter"
             ]
           }
         }
@@ -28467,11 +28529,11 @@
           },
           "via": "bulk-unsure",
           "reread": {
-            "by": "reread-v002",
-            "at": "2026-11-23T05:30:05.116Z",
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "8713677867287e94504feca18b407045a88a8d24201e692ff81786b4a8f7df99"
             },
             "covered": false,
@@ -28745,11 +28807,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-k001",
-            "at": "2026-11-23T00:24:06.508Z",
-            "confidence": 0.7,
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "041d4e678c1018cf03f6a72830c40fa7e886dfed340112b34e19306501196239"
             },
             "covered": false,
@@ -28894,17 +28956,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-v002",
-            "at": "2026-11-23T05:30:05.116Z",
-            "confidence": 0.85,
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "unexpressed": [
-              "no-key",
-              "trigger-filter"
+              "no-key"
             ]
           }
         }
@@ -28963,11 +29024,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-v002",
-            "at": "2026-11-23T05:30:05.116Z",
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -30596,11 +30657,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-s005",
-            "at": "2026-11-23T06:53:25.048Z",
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -30704,11 +30765,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i003",
-            "at": "2026-11-22T23:41:42.670Z",
-            "confidence": 0.7,
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -30893,11 +30954,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i003",
-            "at": "2026-11-22T23:41:42.670Z",
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
             "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -31309,16 +31370,16 @@
           },
           "via": "bulk-unsure",
           "reread": {
-            "by": "reread-s005",
-            "at": "2026-11-23T06:53:25.048Z",
-            "confidence": 0.75,
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
-              "use-time-choice"
+              "no-key"
             ]
           }
         }
@@ -31373,16 +31434,17 @@
             "confidence": 0.65
           },
           "reread": {
-            "by": "reread-s005",
-            "at": "2026-11-23T06:53:25.048Z",
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
             "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
-              "use-time-choice"
+              "use-time-choice",
+              "use-limit"
             ]
           }
         }
@@ -31606,11 +31668,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i004",
-            "at": "2026-11-22T23:41:43.472Z",
-            "confidence": 0.75,
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -32739,22 +32801,14 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i004",
-            "at": "2026-11-22T23:41:43.472Z",
-            "confidence": 0.75,
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
-            "beyond": [
-              {
-                "given": {},
-                "expect": {
-                  "teleports": "self"
-                }
-              }
-            ],
             "unexpressed": [
               "follow-up-action",
               "trigger-filter"
@@ -33730,18 +33784,17 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-k001",
-            "at": "2026-11-23T00:24:06.508Z",
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
             "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "8f8b232e8a3ce4a4689c498118bd2a6873a9aa50675d674523e66b2b428c1900"
             },
             "covered": false,
             "unexpressed": [
               "target-state",
-              "use-limit",
-              "no-key"
+              "use-limit"
             ]
           }
         }
@@ -38060,12 +38113,12 @@
             "confidence": 0.65
           },
           "reread": {
-            "by": "reread-u001",
-            "at": "2026-11-23T07:29:52.249Z",
-            "confidence": 0.8,
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.291.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              "core": "0.303.0",
+              "sha": "88d8e1b40171770cf058940a209d79084150862ebebc4ca8cfe14e90968e38c1"
             },
             "covered": false,
             "unexpressed": [
@@ -48038,16 +48091,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-19",
-            "at": "2026-12-01T09:23:09.790Z",
+            "by": "reader-x12c",
+            "at": "2026-12-12T12:00:31.227Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
+              "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
             "covered": false,
             "unexpressed": [
-              "follow-up-action"
+              "no-key"
             ]
           }
         }
@@ -48629,11 +48682,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-y001",
-            "at": "2026-11-23T11:14:25.344Z",
-            "confidence": 0.8,
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.291.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -48786,11 +48839,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-y001",
-            "at": "2026-11-23T11:14:25.344Z",
-            "confidence": 0.8,
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.291.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -48971,11 +49024,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-y001",
-            "at": "2026-11-23T11:14:25.344Z",
-            "confidence": 0.8,
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.291.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -49049,16 +49102,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-19",
-            "at": "2026-12-01T09:23:09.790Z",
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
+              "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
             "covered": false,
             "unexpressed": [
-              "follow-up-action"
+              "no-key"
             ]
           }
         }
@@ -49282,11 +49335,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-q001",
-            "at": "2026-11-23T12:51:37.684Z",
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.291.0",
+              "core": "0.303.0",
               "sha": "5126ca842e013f08d0651dc204f46bc82fd39dbfca3608f64255939efdbd8434"
             },
             "covered": false,
@@ -49486,16 +49539,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-19",
-            "at": "2026-12-01T09:23:09.790Z",
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
+              "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
             "covered": false,
             "unexpressed": [
-              "follow-up-action"
+              "no-key"
             ]
           }
         }
@@ -49625,31 +49678,37 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "data",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-018",
-          "at": "2026-11-21T19:50:49.918Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-12T12:00:32.006Z",
+          "was": {
+            "verdict": "entry",
+            "why": "On hit, the spirit picks a creature nearby for temp HP; a choice at use time, data has a heal activity only.",
+            "triaged": {
+              "by": "reader-xphb-018",
+              "at": "2026-11-21T19:50:49.918Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-w12-19",
-            "at": "2026-12-01T09:23:09.790Z",
-            "confidence": 0.72,
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
-            "covered": false,
-            "unexpressed": [
-              "use-time-choice"
-            ]
+            "covered": true,
+            "coveredBy": "data",
+            "provisional": true
           }
         }
       },
-      "why": "On hit, the spirit picks a creature nearby for temp HP; a choice at use time, data has a heal activity only.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core plays this item's own activities and effects and a reader found they do all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -49712,16 +49771,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-19",
-            "at": "2026-12-01T09:23:09.790Z",
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
+              "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
             "covered": false,
             "unexpressed": [
-              "follow-up-action"
+              "no-key"
             ]
           }
         }
@@ -50374,16 +50433,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-19",
-            "at": "2026-12-01T09:23:09.790Z",
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
+              "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
             "covered": false,
             "unexpressed": [
-              "follow-up-action"
+              "no-key"
             ]
           }
         }
@@ -50590,16 +50649,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-19",
-            "at": "2026-12-01T09:23:09.790Z",
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
+              "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
             "covered": false,
             "unexpressed": [
-              "follow-up-action"
+              "no-key"
             ]
           }
         }
@@ -50859,16 +50918,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-19",
-            "at": "2026-12-01T09:23:09.790Z",
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
+              "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
             "covered": false,
             "unexpressed": [
-              "follow-up-action"
+              "no-key"
             ]
           }
         }
@@ -51290,16 +51349,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-19",
-            "at": "2026-12-01T09:23:09.790Z",
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
+              "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
             "covered": false,
             "unexpressed": [
-              "follow-up-action"
+              "no-key"
             ]
           }
         }
@@ -51370,11 +51429,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-y001",
-            "at": "2026-11-23T11:14:25.344Z",
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.291.0",
+              "core": "0.303.0",
               "sha": "1efd219d23076a46768f91a278621a0cf98677eaeb89cb77ae83f213029c454e"
             },
             "covered": false,
@@ -51445,11 +51504,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-y001",
-            "at": "2026-11-23T11:14:25.344Z",
-            "confidence": 0.75,
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.291.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -51616,16 +51675,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-19",
-            "at": "2026-12-01T09:23:09.790Z",
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
+              "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
             "covered": false,
             "unexpressed": [
-              "follow-up-action"
+              "no-key"
             ]
           }
         }
@@ -52156,11 +52215,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-y001",
-            "at": "2026-11-23T11:14:25.344Z",
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.291.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -52368,16 +52427,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-19",
-            "at": "2026-12-01T09:23:09.790Z",
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
+              "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
             "covered": false,
             "unexpressed": [
-              "follow-up-action"
+              "no-key"
             ]
           }
         }
@@ -52725,31 +52784,37 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "data",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-019",
-          "at": "2026-11-21T19:50:50.217Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-12T12:00:32.006Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Movement through creatures and force damage when ending inside an object; data has a bare damage activity.",
+            "triaged": {
+              "by": "reader-xphb-019",
+              "at": "2026-11-21T19:50:50.217Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-y001",
-            "at": "2026-11-23T11:14:25.344Z",
-            "confidence": 0.8,
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.291.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "data",
+            "provisional": true
           }
         }
       },
-      "why": "Movement through creatures and force damage when ending inside an object; data has a bare damage activity.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core plays this item's own activities and effects and a reader found they do all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -53879,11 +53944,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-i004",
-            "at": "2026-11-22T23:41:43.472Z",
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
             "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -57971,41 +58036,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "data",
       "evidence": {
         "triaged": {
-          "by": "third-t9",
-          "at": "2026-11-21T23:14:45.659Z",
-          "confidence": 0.75,
-          "keys": [],
-          "similar": [],
-          "first": {
-            "by": "srd-classification-2026-11",
-            "confidence": 0.5
+          "by": "rule",
+          "at": "2026-12-12T12:00:32.006Z",
+          "was": {
+            "verdict": "entry",
+            "why": "entry: temp HP equal to first form HP, ends early on a bonus action; transform activities carry no effects for these",
+            "triaged": {
+              "by": "third-t9",
+              "at": "2026-11-21T23:14:45.659Z",
+              "confidence": 0.75,
+              "keys": [],
+              "similar": [],
+              "first": {
+                "by": "srd-classification-2026-11",
+                "confidence": 0.5
+              },
+              "second": {
+                "by": "second-s50",
+                "confidence": 0.6
+              },
+              "via": "third-reading"
+            }
           },
-          "second": {
-            "by": "second-s50",
-            "confidence": 0.6
-          },
-          "via": "third-reading",
           "reread": {
-            "by": "reread-v002",
-            "at": "2026-11-23T05:30:05.116Z",
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
-            "covered": false,
-            "unexpressed": [
-              "form-change",
-              "use-time-choice"
-            ]
+            "covered": true,
+            "coveredBy": "data",
+            "provisional": true
           }
         }
       },
-      "why": "entry: temp HP equal to first form HP, ends early on a bonus action; transform activities carry no effects for these",
-      "hint": "beyond-engine",
+      "why": "DAS · Core plays this item's own activities and effects and a reader found they do all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -68226,17 +68296,17 @@
           },
           "via": "third-reading",
           "reread": {
-            "by": "reread-i004",
-            "at": "2026-11-22T23:41:43.472Z",
-            "confidence": 0.85,
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
-              "no-key",
-              "use-time-choice"
+              "use-time-choice",
+              "no-key"
             ]
           }
         }
@@ -76081,40 +76151,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "data",
       "evidence": {
         "triaged": {
-          "by": "third-t9",
-          "at": "2026-11-21T23:14:45.659Z",
-          "confidence": 0.72,
-          "keys": [],
-          "similar": [],
-          "first": {
-            "by": "srd-classification-2026-11",
-            "confidence": 0.5
+          "by": "rule",
+          "at": "2026-12-12T12:00:32.006Z",
+          "was": {
+            "verdict": "entry",
+            "why": "entry: temp HP from first form, retained stats and re-shift by action; transform activities carry no effects for these",
+            "triaged": {
+              "by": "third-t9",
+              "at": "2026-11-21T23:14:45.659Z",
+              "confidence": 0.72,
+              "keys": [],
+              "similar": [],
+              "first": {
+                "by": "srd-classification-2026-11",
+                "confidence": 0.5
+              },
+              "second": {
+                "by": "second-s50",
+                "confidence": 0.6
+              },
+              "via": "third-reading"
+            }
           },
-          "second": {
-            "by": "second-s50",
-            "confidence": 0.6
-          },
-          "via": "third-reading",
           "reread": {
-            "by": "reread-s006",
-            "at": "2026-11-23T06:53:25.711Z",
-            "confidence": 0.75,
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
-            "covered": false,
-            "unexpressed": [
-              "form-change"
-            ]
+            "covered": true,
+            "coveredBy": "data",
+            "provisional": true
           }
         }
       },
-      "why": "entry: temp HP from first form, retained stats and re-shift by action; transform activities carry no effects for these",
-      "hint": "beyond-engine",
+      "why": "DAS · Core plays this item's own activities and effects and a reader found they do all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -79806,17 +79882,16 @@
           },
           "via": "third-reading",
           "reread": {
-            "by": "reread-s006",
-            "at": "2026-11-23T06:53:25.711Z",
-            "confidence": 0.85,
+            "by": "reader-x12d",
+            "at": "2026-12-12T12:00:32.006Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "unexpressed": [
-              "form-change",
-              "use-time-choice"
+              "form-change"
             ]
           }
         }

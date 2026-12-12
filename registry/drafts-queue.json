@@ -8992,13 +8992,6 @@
     "confidence": 0.9
   },
   {
-    "key": "xphb:monster:celestial-spirit/action/radiant-mace-defender-only",
-    "reason": "person",
-    "by": "drafter-w13-37",
-    "why": "temporary hit points to a creature picked on a hit: no key chains the heal activity to the hit or says the pick",
-    "confidence": 0.85
-  },
-  {
     "key": "xphb:monster:construct-spirit/action/multiattack",
     "reason": "person",
     "by": "drafter-w13-37",
@@ -9090,13 +9083,6 @@
     "confidence": 0.75
   },
   {
-    "key": "xphb:monster:undead-spirit/trait/incorporeal-passage-ghostly-only",
-    "reason": "person",
-    "by": "drafter-w13-38",
-    "why": "moving through creatures and objects, then a shunt with damage per distance: no drafter key",
-    "confidence": 0.85
-  },
-  {
     "key": "xphb:option:fiendish-vigor",
     "reason": "person",
     "by": "drafter-w13-32",
@@ -9111,24 +9097,10 @@
     "confidence": 0.85
   },
   {
-    "key": "xphb:spell:animal-shapes",
-    "reason": "person",
-    "by": "drafter-w13-30",
-    "why": "a change of form for willing targets; no drafter key says it, and the transform data already grants the first form's temporary HP",
-    "confidence": 0.85
-  },
-  {
     "key": "xphb:spell:hallow",
     "reason": "person",
     "by": "drafter-w13-30",
     "why": "a warded area by chosen creature types plus one option picked at casting; the utility activity carries no effect for any key to bind",
-    "confidence": 0.85
-  },
-  {
-    "key": "xphb:spell:shapechange",
-    "reason": "person",
-    "by": "drafter-w13-30",
-    "why": "a self change of form among many creatures; form changes have no drafter key and the transform data holds the temporary HP",
     "confidence": 0.85
   },
   {
