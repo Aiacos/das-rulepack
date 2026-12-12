@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.8.0 — 2026-12-12 (beta)
+
+Checked against DAS · Core 0.302.0 and 0.303.0 (suite and gates on both; the plays were recorded on 0.302.0 and earlier).
+
 - Two more languages, from contributors: Brazilian Portuguese (#3) and French (#4). The fallback title of Green-Flame
   Blade's leap question is now a localized string, and a test checks that every declared language has every key of
   `lang/en.json` with the same placeholders. Three Booming Blade strings the pack no longer uses were left out of both.
