@@ -166,7 +166,7 @@ async function askLeap(message) {
   if ( candidates.length ) {
     const buttons = candidates.map((t, i) => ({ action: `t${i}`, label: t.name, callback: () => t.uuid }));
     buttons.push({ action: "none", label: loc("Blade.NoLeap"), callback: () => null });
-    chosen = await foundry.applications.api.DialogV2.wait({ window: { title: spell?.name ?? "Green-Flame Blade" },
+    chosen = await foundry.applications.api.DialogV2.wait({ window: { title: spell?.name ?? loc("Blade.GreenFlameName") },
       content: `<p>${loc("Blade.LeapTo", { target: target.name })}</p>`, buttons, rejectClose: false });
   }
   const payload = { message: message.id, token: chosen ?? null };

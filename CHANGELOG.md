@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Two more languages, from contributors: Brazilian Portuguese (#3) and French (#4). The fallback title of Green-Flame
+  Blade's leap question is now a localized string, and a test checks that every declared language has every key of
+  `lang/en.json` with the same placeholders. Three Booming Blade strings the pack no longer uses were left out of both.
 - Xanathar's Guide to Everything, Power Word Pain and Negative Energy Flood withdrawn from the pack: DAS · Core ships its
   own rules under `power-word-pain` and `negative-energy-flood` (checked against 0.302.0), and by Ruling R50 the pack
   registers nothing under an identifier the engine has rules for (the maintainer's answer on issue #333). Both records
