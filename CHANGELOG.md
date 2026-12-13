@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.8.5 — 2026-12-13 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). 518 rules (456 played, 62 validated only). Released at the owner's
+request with Ravenloft: The Horrors Within at 76%, not complete.
+
 - The 31 plays recorded on 2026-12-13 (releases 0.8.2 to 0.8.4) stated DAS · Core 0.301.0 in the registry while the engine
   that ran was 0.303.0: the test server had the scripts of 0.303.0 and the manifest of 0.301.0, and the stamp reads the
   manifest. The manifest was corrected and the 31 scenarios were played again; all held and now state 0.303.0.
