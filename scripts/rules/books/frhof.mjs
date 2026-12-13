@@ -820,6 +820,67 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "cacophonic-shield",
+    "name": "Cacophonic Shield",
+    "page": 143,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The cast lays a 10-foot ring on the caster that replays the Constitution save on foes entering it or ending a turn there, once per turn, and ranged attacks at the shielded caster get Disadvantage.",
+    "entry": {
+      "selfZone": {
+        "Kp4FocISru3OyCeK": {
+          "type": "radius",
+          "size": 10,
+          "units": "ft"
+        }
+      },
+      "zoneAffects": "enemy",
+      "triggers": [
+        {
+          "on": [
+            "enter",
+            "turnEnd"
+          ],
+          "do": [
+            {
+              "type": "replay",
+              "activity": "lLOy0jFLtFX4TtFv"
+            }
+          ]
+        },
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "fromEffect": "mFaLCt7nvzFRKyJG",
+          "if": {
+            "target.hasEffect": {
+              "item": "cacophonic-shield",
+              "effect": "mFaLCt7nvzFRKyJG"
+            },
+            "activity.isAttack": true,
+            "activity.isMelee": false
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            }
+          ]
+        }
+      ],
+      "dropsEffects": [
+        "mFaLCt7nvzFRKyJG"
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
     "identifier": "dirge",
     "name": "Dirge",
     "page": 144,

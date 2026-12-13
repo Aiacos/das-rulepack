@@ -3531,6 +3531,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T17:38:56.556Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-spellfire-adept",
+          "client": "gm",
+          "rule": "cc40b52eea5ed487c7377b5e848339de02953dd9171f77264a2727c0b6678482"
+        },
         "gates": {
           "at": "2026-12-13T17:16:52.672Z",
           "core": "0.303.0",
@@ -3547,14 +3555,6 @@
           "items": {
             "official": "bc08e3d5532b0638183bb1e8c207dbaa7ca7d6aa6358a4ca02e6d457092dc91b"
           }
-        },
-        "played": {
-          "at": "2026-12-13T17:38:56.556Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-feat-spellfire-adept",
-          "client": "gm",
-          "rule": "cc40b52eea5ed487c7377b5e848339de02953dd9171f77264a2727c0b6678482"
         }
       },
       "why": "Once-per-turn extra hit dice added to Radiant spell damage, and ignoring Radiant resistance; data lacks these.",
@@ -6920,6 +6920,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T17:38:57.155Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feature-rogue-scion-of-the-three-9-strike-fear",
+          "client": "gm",
+          "rule": "520518a3bdfec59ada69d1dafffb194ff411182cd7ddd6cc61f4434de0965e72"
+        },
         "gates": {
           "at": "2026-12-13T17:16:52.683Z",
           "core": "0.303.0",
@@ -6936,14 +6944,6 @@
           "items": {
             "official": "2633726b3354c2ba597b724d1a673fedf036e52056e08f9050e1ce9413fc8166"
           }
-        },
-        "played": {
-          "at": "2026-12-13T17:38:57.155Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-feature-rogue-scion-of-the-three-9-strike-fear",
-          "client": "gm",
-          "rule": "520518a3bdfec59ada69d1dafffb194ff411182cd7ddd6cc61f4434de0965e72"
         }
       },
       "why": "Cunning Strike option with a repeated save each turn, advantage against the frightened target and the cost die.",
@@ -9622,9 +9622,9 @@
           }
         },
         "gates": {
-          "at": "2026-12-13T17:16:52.686Z",
+          "at": "2026-12-13T18:14:19.177Z",
           "core": "0.303.0",
-          "rule": "a68c1b37322a96b800f718e5d7ebf7e55d63dfe394891592b936242ed50179f8",
+          "rule": "a15f0c1fe7838463caecd7aebc6e332155c9d60d5a86e14a9934e9f66dacab80",
           "emits": "9fa1aa90d1793350b0cdd44b2455ef5b083edfcce5d7ffd40568f99e6cadec56",
           "passed": [
             "schema",
@@ -9637,6 +9637,14 @@
           "items": {
             "official": "b4e5a30a288231f539d71641bd6273bdaab1f1a97b02672c43faf21c1609d6a7"
           }
+        },
+        "played": {
+          "at": "2026-12-13T18:19:40.237Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-spell-cacophonic-shield",
+          "client": "gm",
+          "rule": "a15f0c1fe7838463caecd7aebc6e332155c9d60d5a86e14a9934e9f66dacab80"
         }
       },
       "why": "Emanation aura with save once per turn on enter or end turn, deafened until next caster turn, ranged attacks at disadvantage; aura and timing are not in data.",
@@ -9684,6 +9692,9 @@
                 }
               ]
             }
+          ],
+          "dropsEffects": [
+            "mFaLCt7nvzFRKyJG"
           ]
         },
         "origins": [
@@ -9698,10 +9709,10 @@
         "engineered": {
           "by": "engineer-opus-frhof-r12-03",
           "at": "2026-12-13T17:16:26.257Z",
-          "leavesNote": "Sparing creatures other than the caster's allies is the table's call; a melee weapon thrown at the caster is not seen as a ranged attack before the roll."
+          "leavesNote": "The caster puts Shielded on with the card's button. Sparing creatures other than allies is the table's call; a thrown melee weapon is not seen as a ranged attack before the roll."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "frhof:spell:conjure-constructs",
@@ -10063,6 +10074,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T17:49:58.095Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-spell-dirge",
+          "client": "gm",
+          "rule": "140d5541e586d5311474bb6c1b2430a7411ee9001a2f6c71fafc6da526be2d90"
+        },
         "gates": {
           "at": "2026-12-13T17:16:52.687Z",
           "core": "0.303.0",
@@ -10079,14 +10098,6 @@
           "items": {
             "official": "81d5e6e0be051fffaf173f82248f16d04e5ebe099cd1d7ce51c54d5c48fb6c9a"
           }
-        },
-        "played": {
-          "at": "2026-12-13T17:49:58.095Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-spell-dirge",
-          "client": "gm",
-          "rule": "140d5541e586d5311474bb6c1b2430a7411ee9001a2f6c71fafc6da526be2d90"
         }
       },
       "why": "Aura blocking healing, save on entry or turn end once per turn with prone and halved speed on success; plus circle options. Data lacks the repeat trigger and no-heal rule.",
@@ -10231,6 +10242,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T17:38:57.818Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-spell-doomtide",
+          "client": "gm",
+          "rule": "96da7fc6aabf8a675e44fa37149a3edaa6fa0f3e6e67c0d774e028f7ed54f78d"
+        },
         "gates": {
           "at": "2026-12-13T17:16:52.688Z",
           "core": "0.303.0",
@@ -10247,14 +10266,6 @@
           "items": {
             "official": "d7e0ad7e83f807a76f67b359abe676223be15e072e11686f976acc1c8d2fb1ee"
           }
-        },
-        "played": {
-          "at": "2026-12-13T17:38:57.818Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-spell-doomtide",
-          "client": "gm",
-          "rule": "96da7fc6aabf8a675e44fa37149a3edaa6fa0f3e6e67c0d774e028f7ed54f78d"
         }
       },
       "why": "Moving sphere with repeated save on entry, turn end or movement, once per turn, and save penalty die until next turn end; data has only the first save.",
@@ -10405,6 +10416,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T17:51:09.965Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-spell-elminsters-effulgent-spheres",
+          "client": "gm",
+          "rule": "c8c5cd4d4350921673c8e52d92109d0e8b44765c0a86d1214720355f27ee8f5a"
+        },
         "gates": {
           "at": "2026-12-13T17:16:52.689Z",
           "core": "0.303.0",
@@ -10421,14 +10440,6 @@
           "items": {
             "official": "daf14406a9f2c2679c19dc1ca214699a96f6646f3546e75a1f09fa0bd7efdd47"
           }
-        },
-        "played": {
-          "at": "2026-12-13T17:51:09.965Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-spell-elminsters-effulgent-spheres",
-          "client": "gm",
-          "rule": "c8c5cd4d4350921673c8e52d92109d0e8b44765c0a86d1214720355f27ee8f5a"
         }
       },
       "why": "Sphere pool with reaction resistance choice by damage type and ranged bonus attack with chosen type; spell ends at zero spheres. Choice at use time and ending are missing.",
@@ -11259,6 +11270,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T17:38:58.430Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-spell-spellfire-storm",
+          "client": "gm",
+          "rule": "3b4ce244c089234f768a4b8468407012a18cf15e96b774c4cd7041938ed120d3"
+        },
         "gates": {
           "at": "2026-12-13T17:16:52.692Z",
           "core": "0.303.0",
@@ -11275,14 +11294,6 @@
           "items": {
             "official": "6b0c65b74cf02cf2ce83f5ff503dacb6d65e47193f304b100b72daa407a47d0f"
           }
-        },
-        "played": {
-          "at": "2026-12-13T17:38:58.430Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-spell-spellfire-storm",
-          "client": "gm",
-          "rule": "3b4ce244c089234f768a4b8468407012a18cf15e96b774c4cd7041938ed120d3"
         }
       },
       "why": "Cylinder with repeated save on first entry or turn end once per turn, plus a save when a creature inside casts that can nullify the spell; data has only the initial save.",
@@ -11415,6 +11426,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T17:38:59.054Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-spell-sylunes-viper",
+          "client": "gm",
+          "rule": "30566713bf31b76bd01693d877c431183525fdd422385aebfb6a15365528234f"
+        },
         "gates": {
           "at": "2026-12-13T17:16:52.692Z",
           "core": "0.303.0",
@@ -11431,14 +11450,6 @@
           "items": {
             "official": "4fc4c1f7efb316d9d981c27f327affcb5985ee3ee8d008f7fd41080a4630e646"
           }
-        },
-        "played": {
-          "at": "2026-12-13T17:38:59.054Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-spell-sylunes-viper",
-          "client": "gm",
-          "rule": "30566713bf31b76bd01693d877c431183525fdd422385aebfb6a15365528234f"
         }
       },
       "why": "Temp HP tied to spell duration ending at zero, climb speed, bite poisoning with linked incapacitated until next turn; data lacks the end-on-zero condition and timed linkage.",
@@ -11576,6 +11587,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T17:38:59.649Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-spell-wardaway",
+          "client": "gm",
+          "rule": "4fc0c2b5c227a2a684cb3dbfcd31b817a584c9f801ad3b765f5f1443e89445ea"
+        },
         "gates": {
           "at": "2026-12-13T17:17:34.266Z",
           "core": "0.303.0",
@@ -11592,14 +11611,6 @@
           "items": {
             "official": "954e7ce06f48b6b699cb8462d24006cf239ca98ac8ed414ff226b15292141d3a"
           }
-        },
-        "played": {
-          "at": "2026-12-13T17:38:59.649Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-spell-wardaway",
-          "client": "gm",
-          "rule": "4fc0c2b5c227a2a684cb3dbfcd31b817a584c9f801ad3b765f5f1443e89445ea"
         }
       },
       "why": "Save for half with halved speed; Constructs and Undead auto succeed and the target gets only action or bonus action next turn. Data lacks the type exemption and action limit.",
