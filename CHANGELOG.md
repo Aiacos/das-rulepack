@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.8.1 — 2026-12-13 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). No rule added or changed: the module registers the same 486 rules as
+0.8.0, and nothing was played again on 0.303.0. Released at the owner's request with the Player's Handbook (2024) at 91%,
+not complete.
+
 - Pipeline, Ruling R55 (owner's decision, 2026-12-13): a rulebook item with no text of its own (a row of a table: plain
   weapons, armor, gear) and a matched official item is `data`, and a species described by its traits is `none`; both
   were counted open and could never close. `triage --no-text` applies it alone. 151 items and 149 species shells over
