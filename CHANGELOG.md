@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+## 0.8.3 — 2026-12-13 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). 501 rules (441 played, 60 validated only). Released at the owner's
+request with Forge of the Artificer at 81%, not complete.
+
+- Eberron: Forge of the Artificer: seven engineered rules, each played on DAS · Core 0.303.0 with the official module's
+  items: Mark of Sentinel (the reaction that takes the blow and trades places), Improved Defender, Ingenious Movement,
+  Lethargy Resilience (Khoravar), Primal Fear (Dreaming Dark Mindkiller), Words of Reason (Sivis Scribe) and Aberrant
+  Strike (Tarkanan Marauder). Four of them replace drafts that waited in the review queue (Ruling R53).
+- Smackback (Daask Bruiser) is written and gated but not emitted: it rewrites what the engine reads from the item.
+- Twenty-nine other entries of the book were read again on 0.303.0 and declined: they need an engine capability
+  (Darshyne/dnd5e-combat#432).
+
 ## 0.8.2 — 2026-12-13 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). 494 rules (434 played, 60 validated only). Released at the owner's

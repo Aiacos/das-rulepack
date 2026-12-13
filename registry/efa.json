@@ -2377,16 +2377,10 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-24",
-          "at": "2026-12-01T09:53:43.859Z",
-          "core": "0.297.1",
-          "rule": "c72115704da6a4d50e985666f33ca0d442a4d0f803753c49d0c13ac50515d0d0"
-        },
         "gates": {
-          "at": "2026-12-12T10:55:13.503Z",
+          "at": "2026-12-13T18:59:29.306Z",
           "core": "0.303.0",
-          "rule": "c72115704da6a4d50e985666f33ca0d442a4d0f803753c49d0c13ac50515d0d0",
+          "rule": "bfb429a289e68ffabf5f816e90ec3736608184b450eeec2662d6021c1dbcfb6e",
           "emits": "0fcec4af492872f9b29f4d7f8d3c0b4a4bf1be9c47af3b17edf862b1c7b430fd",
           "passed": [
             "schema",
@@ -2399,42 +2393,61 @@
           "items": {
             "official": "c1592926505d2e67101fb73669205b372d9a38dfa21246f7af0254dff3dd8ea0"
           }
+        },
+        "played": {
+          "at": "2026-12-13T19:08:54.027Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feat-mark-of-sentinel",
+          "client": "gm",
+          "rule": "bfb429a289e68ffabf5f816e90ec3736608184b450eeec2662d6021c1dbcfb6e"
         }
       },
       "why": "Reaction to swap places and take the hit instead has no effect in data; the check bonus part is carried by effect.",
       "hint": "beyond-engine",
       "rule": {
         "handledIn": "table",
-        "adds": "Using the guardian reaction swaps the user with the adjacent creature that was struck.",
+        "adds": "When an adjacent ally takes damage from an attack, the bearer may spend the guardian reaction: the two trade squares and the bearer takes that damage.",
         "entry": {
+          "triggers": [
+            {
+              "on": "allyIsDamaged",
+              "if": {
+                "activity.isAttack": true,
+                "target.nearSelf": {
+                  "distance": 5,
+                  "units": "ft"
+                },
+                "target.isSelf": false,
+                "self.seesTarget": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "w3tGc2nw2JehIbXc",
+                  "target": "target"
+                },
+                {
+                  "type": "interpose"
+                }
+              ]
+            }
+          ],
           "swapPlaces": {
-            "activity": "w3tGc2nw2JehIbXc"
+            "activity": "w3tGc2nw2JehIbXc",
+            "teleport": true
           }
         },
         "origins": [
           "official"
         ],
-        "assert": [
-          {
-            "given": {},
-            "expect": {
-              "teleports": "swapsWithTarget"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "given": {
-              "moment": "allyIsHit"
-            },
-            "expect": {
-              "affects": "self"
-            },
-            "because": "no-key"
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-efa-r12o-04",
+          "at": "2026-12-13T18:59:19.509Z",
+          "leavesNote": "Hostile creatures are never offered; on-hit riders of the blow stay on the first target; the swap moves both tokens without spending movement; the free Shield cast and spell list are manual."
+        }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "efa:feat:mark-of-shadow",
@@ -5438,11 +5451,77 @@
               "table-ruling"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-13T18:59:29.315Z",
+          "core": "0.303.0",
+          "rule": "c11a22f3ac9edb5e8418776408fa1092d2fd9ac47855579589207e1dab94b1eb",
+          "emits": "7f72e0bbb2e2384a28504ea87c12e9a5b0c77ccda72b24ff3933c5c30da0c8f6",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "5b2cece7801c847105aac2f5e4c8adbc4a8874ec24d4bd11a59a792cd6828714"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T19:10:21.239Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-battle-smith-15-improved-defender",
+          "client": "gm",
+          "rule": "c11a22f3ac9edb5e8418776408fa1092d2fd9ac47855579589207e1dab94b1eb"
         }
       },
       "why": "Upgrades to extra damage and healing dice and a retaliation damage on deflect; data has only a damage stub.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The summoned defender gets an upgraded deflect option: its Reaction gives the foe's roll Disadvantage and hits that foe with the feature's Force damage.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "enemyAttacks",
+              "reactor": "summon",
+              "summonedBy": "steel-defender",
+              "if": {
+                "source.nearSelf": {
+                  "distance": 5,
+                  "units": "ft"
+                },
+                "target.isSelf": false,
+                "self.seesSource": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "088GWwOazZFEahqh",
+                  "target": "source"
+                },
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            }
+          ],
+          "untypedDamage": "force"
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r12o-07",
+          "at": "2026-12-13T18:59:14.002Z",
+          "leavesNote": "The defender's plain Deflect Attack is still offered beside it: pick the upgraded one. The larger Arcane Jolt dice are not set by this rule."
+        },
+        "origin": "Battle Smith 15"
+      },
+      "state": "played"
     },
     {
       "key": "efa:feature:artificer/battle-smith/3/battle-ready",
@@ -5792,12 +5871,12 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-s008",
-            "at": "2026-11-23T06:53:27.326Z",
-            "confidence": 0.8,
+            "by": "reader-e13a1",
+            "at": "2026-12-13T19:12:58.419Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              "core": "0.303.0",
+              "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
             },
             "covered": false,
             "unexpressed": [
@@ -6514,19 +6593,11 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-27",
-          "at": "2026-12-01T09:53:47.487Z",
-          "core": "0.297.1",
-          "rule": "91e5b80d9105355a02d3df6f840efb60fa4246d01c5ed920f3d8bf400b20c0f9",
-          "person": true,
-          "because": "teleport"
-        },
         "gates": {
-          "at": "2026-12-12T10:55:13.513Z",
+          "at": "2026-12-13T18:59:29.319Z",
           "core": "0.303.0",
-          "rule": "91e5b80d9105355a02d3df6f840efb60fa4246d01c5ed920f3d8bf400b20c0f9",
-          "emits": "6d16c9b25c629c0b1a48988d83daf27e7aba6a6286426a6e24b0bb6d03ebf6ca",
+          "rule": "a0e5e7dde2dcf9fbf289b000c17735b9e39e04f362b86360dab28dbfde7fcd58",
+          "emits": "c86212ee83442104dc16d13d636fef2481cd141e918a2bb8b41d0c43859b37a0",
           "passed": [
             "schema",
             "validator",
@@ -6538,13 +6609,21 @@
           "items": {
             "official": "3ef72135bea9df7fcf8e311223abab0e846ece3f398b26174d983e11de7e4d78"
           }
+        },
+        "played": {
+          "at": "2026-12-13T19:11:27.517Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-cartographer-9-ingenious-movement",
+          "client": "gm",
+          "rule": "a0e5e7dde2dcf9fbf289b000c17735b9e39e04f362b86360dab28dbfde7fcd58"
         }
       },
       "why": "Rider on Flash of Genius reaction letting a creature teleport a short distance; data lacks the rider.",
       "hint": "beyond-engine",
       "rule": {
         "handledIn": "table",
-        "adds": "Using the reaction also teleports the artificer up to 30 feet to a space it sees.",
+        "adds": "Using the feature's reaction opens the engine's 30-foot self-teleport, checked for range, a free square and sight.",
         "entry": {
           "teleport": {
             "distance": 30,
@@ -6555,23 +6634,14 @@
         "origins": [
           "official"
         ],
-        "assert": [
-          {
-            "given": {},
-            "expect": {
-              "teleports": "self"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "use-time-choice",
-            "count": 1
-          }
-        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r12o-08",
+          "at": "2026-12-13T18:59:15.860Z",
+          "leavesNote": "Sending a willing ally within 30 ft instead of the artificer is done by hand; the engine teleports only the user."
+        },
         "origin": "Cartographer 9"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "efa:item:boots-of-the-winding-path",
@@ -8216,7 +8286,7 @@
       "edition": "2024",
       "owner": "Daask Bruiser",
       "section": "reaction",
-      "identifier": "smackback",
+      "identifier": "efa-daask-bruiser-smackback",
       "page": 58,
       "srd": false,
       "text": {
@@ -8273,11 +8343,90 @@
               }
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-13T18:59:07.809Z",
+          "core": "0.303.0",
+          "rule": "413da3fe4514f7d24bf0826bc2ec0981560ef6247d2efcf6330bafd212816817",
+          "item": "775cfa8426283287783805b1343cdd049bef8512afbe2a3f2dfbc2e58ce70ca5",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "smackback",
+          "carried": [],
+          "dropped": [
+            "triggers"
+          ]
+        },
+        "gates": {
+          "at": "2026-12-13T18:59:07.809Z",
+          "core": "0.303.0",
+          "rule": "413da3fe4514f7d24bf0826bc2ec0981560ef6247d2efcf6330bafd212816817",
+          "emits": "72d575a0872f36e56a534eb4d3f26a8fafe1dce6637297befbe1bd06726231f7",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "775cfa8426283287783805b1343cdd049bef8512afbe2a3f2dfbc2e58ce70ca5"
+          }
         }
       },
       "why": "Reaction triggered by taking damage from a creature within 5 ft, making a free attack at the triggerer; data has an empty utility.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "kejJnh4eA9NUFFVd": "efa-daask-bruiser-smackback"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Hurt by an adjacent creature, the bruiser may spend its Reaction on a melee strike with its own attack against that attacker.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isDamaged",
+              "if": {
+                "target.within": {
+                  "distance": 5,
+                  "units": "ft"
+                }
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "target": "source",
+                  "weapon": true
+                }
+              ]
+            },
+            {
+              "on": "isDamaged",
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "j3fUGsDS8HiP3s8O"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r12m-01",
+          "at": "2026-12-13T18:58:51.890Z",
+          "leavesNote": "The engine strikes with the first melee attack on the sheet (Pummel on the stock bruiser); the text layer's empty option stays offered beside it."
+        },
+        "origin": "Daask Bruiser"
+      },
+      "state": "gated"
     },
     {
       "key": "efa:monster:daask-bruiser/trait/blood-frenzy",
@@ -9021,16 +9170,10 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-28",
-          "at": "2026-12-01T09:53:48.617Z",
-          "core": "0.297.1",
-          "rule": "1e136f05b4849a4682e187ca956466bb7e429ff517241a18126a621f04d65302"
-        },
         "reading": {
-          "at": "2026-12-12T10:55:13.527Z",
+          "at": "2026-12-13T18:59:07.826Z",
           "core": "0.303.0",
-          "rule": "1e136f05b4849a4682e187ca956466bb7e429ff517241a18126a621f04d65302",
+          "rule": "4d00771ca23ade8b90009fd1025e2b5805c631ae8dabfd3c74e2b08f349cf103",
           "item": "dcfa1939f63785070b69e543a2609ce70280fa72811d72d25e1cd1f081a826dc",
           "delta": [
             "actionOrBonus"
@@ -9043,9 +9186,9 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-12T10:55:13.527Z",
+          "at": "2026-12-13T18:59:07.826Z",
           "core": "0.303.0",
-          "rule": "1e136f05b4849a4682e187ca956466bb7e429ff517241a18126a621f04d65302",
+          "rule": "4d00771ca23ade8b90009fd1025e2b5805c631ae8dabfd3c74e2b08f349cf103",
           "emits": "b5e8f7ffb7834c79dcf18409e6e0aa97488eb5aa0a3b1aff1f69640f3779de0e",
           "passed": [
             "schema",
@@ -9058,6 +9201,14 @@
           "items": {
             "official": "dcfa1939f63785070b69e543a2609ce70280fa72811d72d25e1cd1f081a826dc"
           }
+        },
+        "played": {
+          "at": "2026-12-13T19:04:02.302Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-dreaming-dark-mindkiller-action-primal-fear",
+          "client": "gm",
+          "rule": "4d00771ca23ade8b90009fd1025e2b5805c631ae8dabfd3c74e2b08f349cf103"
         }
       },
       "why": "Frightened plus a restriction to one of move/action/bonus action per turn; the data effect has no keys for the restriction.",
@@ -9067,7 +9218,7 @@
       },
       "rule": {
         "handledIn": "table",
-        "adds": "A frightened target may use an action or a bonus action on its turn, not both.",
+        "adds": "While this fear lasts the target may use its action or its Bonus Action on a turn, never both.",
         "entry": {
           "actionOrBonus": [
             "5ldz7PrCaeBRLFrv"
@@ -9076,35 +9227,14 @@
         "origins": [
           "official"
         ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "denies": "actionAndBonus"
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "frightened"
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          }
-        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r12m-01",
+          "at": "2026-12-13T18:58:53.879Z",
+          "leavesNote": "Movement is not counted: a frightened target that moves and then acts, or acts and then moves, must be stopped by the table."
+        },
         "origin": "Dreaming Dark Mindkiller"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "efa:monster:dreaming-dark-mindkiller/trait/slayers-puppet",
@@ -9384,24 +9514,25 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-y002",
-            "at": "2026-11-23T11:14:27.656Z",
+            "by": "reader-e13a1",
+            "at": "2026-12-13T19:12:58.419Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.291.0",
-              "sha": "1b8b94b81afde0882cadb464af0c7c8c2c2b05be8c9e87aa67969992f560fda3"
+              "core": "0.303.0",
+              "sha": "7184cc2310eb8c5a614032238feca0c297a12b230391fed7cb40f2643d98303c"
             },
             "covered": true,
-            "coveredBy": "data",
+            "coveredBy": "engine",
             "second": {
-              "by": "reread-z002",
-              "at": "2026-11-23T11:16:19.618Z",
-              "confidence": 0.6,
+              "by": "reader-e13b1",
+              "at": "2026-12-13T19:13:50.429Z",
+              "confidence": 0.72,
               "view": {
-                "core": "0.291.0",
-                "sha": "1b8b94b81afde0882cadb464af0c7c8c2c2b05be8c9e87aa67969992f560fda3"
+                "core": "0.303.0",
+                "sha": "7184cc2310eb8c5a614032238feca0c297a12b230391fed7cb40f2643d98303c"
               },
-              "outcome": "second-unsure"
+              "covered": true,
+              "coveredBy": "data"
             }
           }
         }
@@ -12755,7 +12886,7 @@
       "edition": "2024",
       "owner": "Shadow-Marked Agent",
       "section": "bonus",
-      "identifier": "efa-shadow-marked-agent-shadow-cloak",
+      "identifier": "",
       "page": 84,
       "srd": false,
       "text": {
@@ -12811,73 +12942,11 @@
               }
             ]
           }
-        },
-        "drafted": {
-          "by": "drafter-w13-29",
-          "at": "2026-12-01T09:53:50.145Z",
-          "core": "0.297.1",
-          "rule": "5c5539b5906a5873e2d1334699d6a17220e44a93d551136eaa1107b5c81248d5"
-        },
-        "reading": {
-          "at": "2026-12-12T10:55:13.547Z",
-          "core": "0.303.0",
-          "rule": "5c5539b5906a5873e2d1334699d6a17220e44a93d551136eaa1107b5c81248d5",
-          "item": "05f022448475fc25ce4f49eba05ce08bec674dd8ac96872e7763c2f12be05d0d",
-          "delta": [
-            "effectEnds"
-          ],
-          "same": [],
-          "changes": [],
-          "triggers": "none",
-          "original": "shadow-cloak",
-          "carried": [],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-12T10:55:13.547Z",
-          "core": "0.303.0",
-          "rule": "5c5539b5906a5873e2d1334699d6a17220e44a93d551136eaa1107b5c81248d5",
-          "emits": "aa5f73415f80d36214c631135ae5c9f64682fac80f946542257450f5d29325bc",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "05f022448475fc25ce4f49eba05ce08bec674dd8ac96872e7763c2f12be05d0d"
-          }
         }
       },
       "why": "Invisibility until next turn that ends early after an attack roll; data lacks the end-on-attack event.",
       "hint": "beyond-engine",
-      "sources": {
-        "YB9uCRBNUfGmvUzz": "efa-shadow-marked-agent-shadow-cloak"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "The invisibility ends when the agent's next turn begins.",
-        "entry": {
-          "effectEnds": {
-            "AAoAnOhOZAI9shmm": "casterTurnStart"
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {},
-            "expect": {
-              "ends": "casterTurnStart"
-            }
-          }
-        ],
-        "origin": "Shadow-Marked Agent"
-      },
-      "state": "gated"
+      "state": "triaged"
     },
     {
       "key": "efa:monster:shadow-marked-agent/trait/spellcasting",
@@ -13137,7 +13206,7 @@
       "edition": "2024",
       "owner": "Sivis Scribe",
       "section": "trait",
-      "identifier": "",
+      "identifier": "efa-sivis-scribe-words-of-reason",
       "page": 84,
       "srd": false,
       "text": {
@@ -13199,11 +13268,87 @@
               "trigger-filter"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-13T18:59:07.864Z",
+          "core": "0.303.0",
+          "rule": "cff0a2a57ee59e8b9c923ad05ca6f648d2cdcd21099aef4e4c383864a235f7d9",
+          "item": "90387ae5bd6d19a7a8f81cce5348ad5fb077a95f61da853777a396f0d0735f0a",
+          "delta": [
+            "aura"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "words-of-reason",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T18:59:07.865Z",
+          "core": "0.303.0",
+          "rule": "cff0a2a57ee59e8b9c923ad05ca6f648d2cdcd21099aef4e4c383864a235f7d9",
+          "emits": "a199c77f09a9a509d845dc3102c81e60112edf5707cd2aee82b18809467a844e",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "90387ae5bd6d19a7a8f81cce5348ad5fb077a95f61da853777a396f0d0735f0a"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T19:05:39.446Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-sivis-scribe-trait-words-of-reason",
+          "client": "gm",
+          "rule": "cff0a2a57ee59e8b9c923ad05ca6f648d2cdcd21099aef4e4c383864a235f7d9"
         }
       },
       "why": "Emanation aura giving allies advantage on saves vs charmed/frightened, off when incapacitated; data has only an empty utility template.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "VpFbHvLUlFrZ6nqN": "efa-sivis-scribe-words-of-reason"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Allies within 10 feet of the scribe carry an aura copy that gives them Advantage on saves against Charmed or Frightened; the copy is lifted while the scribe is Incapacitated.",
+        "entry": {
+          "aura": {
+            "radius": 10,
+            "units": "ft",
+            "affects": "ally",
+            "includeSelf": false,
+            "changes": [
+              {
+                "key": "flags.dnd5e-combat.saveAdvantage.charmed",
+                "value": "true",
+                "type": "override"
+              },
+              {
+                "key": "flags.dnd5e-combat.saveAdvantage.frightened",
+                "value": "true",
+                "type": "override"
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r12m-04",
+          "at": "2026-12-13T18:58:56.012Z",
+          "leavesNote": "A Charmed or Frightened condition placed by an activity that does not carry the status in its own effect gets no Advantage; the GM grants it by hand."
+        },
+        "origin": "Sivis Scribe"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:steel-defender/action/force-empowered-rend",
@@ -13527,7 +13672,7 @@
       "edition": "2024",
       "owner": "Tarkanan Marauder",
       "section": "action",
-      "identifier": "",
+      "identifier": "efa-tarkanan-marauder-aberrant-strike",
       "page": 73,
       "srd": false,
       "text": {
@@ -13576,11 +13721,73 @@
               "trigger-filter"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-13T18:59:07.868Z",
+          "core": "0.303.0",
+          "rule": "566d6e6eaf27695732f9a4a79c9e15a9184d02e0f140dd99568cc4fb967a27fb",
+          "item": "02b7c5fa498d7c05d6568f6019ec31c7b92725baaf2a37cbdd8447e1756cf39d",
+          "delta": [
+            "hitRider"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "aberrant-strike",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T18:59:07.868Z",
+          "core": "0.303.0",
+          "rule": "566d6e6eaf27695732f9a4a79c9e15a9184d02e0f140dd99568cc4fb967a27fb",
+          "emits": "5cdd9483076a08b42dfe0a48ac3cf1a086259c850c18788b632056c8c3c2c93b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "02b7c5fa498d7c05d6568f6019ec31c7b92725baaf2a37cbdd8447e1756cf39d"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T19:07:09.187Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-tarkanan-marauder-action-aberrant-strike",
+          "client": "gm",
+          "rule": "566d6e6eaf27695732f9a4a79c9e15a9184d02e0f140dd99568cc4fb967a27fb"
         }
       },
       "why": "Extra force damage only when the attack had advantage; data splits it into a separate damage activity with no condition.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "SNtQY1dNTtNEURuq": "efa-tarkanan-marauder-aberrant-strike"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "On a hit with this attack the engine offers the item's 6d6 force activity in its on-hit window; taken, those dice join the hit's damage roll.",
+        "entry": {
+          "hitRider": {
+            "damage": "u6ZdgEsZ8pNqL2hz",
+            "item": "efa-tarkanan-marauder-aberrant-strike"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r12m-04",
+          "at": "2026-12-13T18:58:58.062Z",
+          "leavesNote": "The engine cannot tell whether the attack roll had Advantage for a damage activity: the offer comes on every hit and the GM takes it only when it did."
+        },
+        "origin": "Tarkanan Marauder"
+      },
+      "state": "played"
     },
     {
       "key": "efa:monster:tarkanan-marauder/action/multiattack",
@@ -16467,11 +16674,61 @@
               "use-limit"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-13T18:59:29.398Z",
+          "core": "0.303.0",
+          "rule": "a0c98843792fff5f5e5350761e1db1c1f5257cb38e253c3494516c2c0b511d07",
+          "emits": "8be7c05c1684ae89d763ff629325e79fc1d9d23beb5dfc6be337865bc4cdc245",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "048283b8a5d0beb6312a65c34af038269d88f6164b8234170c5493c1d089b8e7"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T19:12:48.087Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "efa/efa-species-khoravar-lethargy-resilience",
+          "client": "gm",
+          "rule": "a0c98843792fff5f5e5350761e1db1c1f5257cb38e253c3494516c2c0b511d07"
         }
       },
       "why": "Reaction-like choice to turn a failed save versus Unconscious into success, with limited uses; data has only a use counter, no trigger.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A failed engine-resolved save whose effect would make the bearer Unconscious, or keep it so, is offered as a success, paid with the trait's use.",
+        "entry": {
+          "rollBonus": {
+            "activity": "oKnBduKxskIea7te",
+            "on": [
+              "save"
+            ],
+            "statuses": [
+              "unconscious"
+            ],
+            "succeed": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-efa-r12o-08",
+          "at": "2026-12-13T18:59:17.669Z",
+          "leavesNote": "The use comes back after 1d4 Long Rests: the item has no recovery, so the table resets it. Saves rolled outside an engine resolution are not offered."
+        },
+        "origin": "Khoravar"
+      },
+      "state": "played"
     },
     {
       "key": "efa:species:khoravar/skill-versatility",

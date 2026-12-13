@@ -1,0 +1,4 @@
+# False positives of the generic-api-key rule: an Active Effect change key (flags.dnd5e-combat.saveAdvantage.charmed),
+# not a secret. One fingerprint per finding; everything else is still scanned.
+scripts/rules/books/efa.mjs:generic-api-key:908
+registry/efa.json:generic-api-key:13329

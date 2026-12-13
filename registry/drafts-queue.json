@@ -665,13 +665,6 @@
     "confidence": 0.85
   },
   {
-    "key": "efa:feature:artificer/battle-smith/15/improved-defender",
-    "reason": "person",
-    "by": "drafter-w13-27",
-    "why": "the retaliation fires on the defender's deflect, another creature, and the stub damage has no type; the jolt dice live on another feature",
-    "confidence": 0.75
-  },
-  {
     "key": "efa:feature:artificer/cartographer/15/superior-atlas",
     "reason": "code",
     "by": "drafter-w13-27",
@@ -707,13 +700,6 @@
     "confidence": 0.9
   },
   {
-    "key": "efa:monster:daask-bruiser/reaction/smackback",
-    "reason": "person",
-    "by": "drafter-w13-28",
-    "why": "the response is an attack of another item of the creature after damage: no declaration says it",
-    "confidence": 0.85
-  },
-  {
     "key": "efa:monster:daask-raider/reaction/smackback",
     "reason": "person",
     "by": "drafter-w13-28",
@@ -725,13 +711,6 @@
     "reason": "person",
     "by": "drafter-w13-28",
     "why": "advantage depends on an ally near the target, a fact not offered to drafters",
-    "confidence": 0.85
-  },
-  {
-    "key": "efa:monster:emerald-claw-commander/action/javelin",
-    "reason": "person",
-    "by": "drafter-w13-28",
-    "why": "the extra damage hinges on the user being bloodied, no fact for it; the data's second activity covers it",
     "confidence": 0.85
   },
   {
@@ -777,25 +756,11 @@
     "confidence": 0.75
   },
   {
-    "key": "efa:monster:sivis-scribe/trait/words-of-reason",
-    "reason": "person",
-    "by": "drafter-w13-29",
-    "why": "an ally aura of save advantage against two conditions needs an effect the item lacks; no key carries it",
-    "confidence": 0.8
-  },
-  {
     "key": "efa:monster:steel-defender/trait/steel-bond",
     "reason": "person",
     "by": "drafter-w13-29",
     "why": "a flat proficiency bonus to checks and saves is actor data; no activity and no drafter key",
     "confidence": 0.85
-  },
-  {
-    "key": "efa:monster:tarkanan-marauder/action/aberrant-strike",
-    "reason": "code",
-    "by": "drafter-w13-29",
-    "why": "the bonus damage depends on the attack having had advantage, a fact the engine lacks",
-    "confidence": 0.8
   },
   {
     "key": "efa:monster:tarkanan-ruffian/trait/aberrant-surge",
@@ -831,13 +796,6 @@
     "by": "drafter-w13-29",
     "why": "immunity to sleep caused by magic: no status word for it, unconscious would be too broad",
     "confidence": 0.85
-  },
-  {
-    "key": "efa:species:khoravar/lethargy-resilience",
-    "reason": "engine",
-    "by": "drafter-w13-25",
-    "why": "turning one failed save into a success only for saves about the Unconscious condition: no key or fact limits a success swap to that condition",
-    "confidence": 0.8
   },
   {
     "key": "efa:species:shifter/shifting",

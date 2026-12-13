@@ -153,6 +153,46 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "mark-sentinel",
+    "name": "Mark of Sentinel",
+    "page": 41,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "When an adjacent ally takes damage from an attack, the bearer may spend the guardian reaction: the two trade squares and the bearer takes that damage.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "allyIsDamaged",
+          "if": {
+            "activity.isAttack": true,
+            "target.nearSelf": {
+              "distance": 5,
+              "units": "ft"
+            },
+            "target.isSelf": false,
+            "self.seesTarget": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "w3tGc2nw2JehIbXc",
+              "target": "target"
+            },
+            {
+              "type": "interpose"
+            }
+          ]
+        }
+      ],
+      "swapPlaces": {
+        "activity": "w3tGc2nw2JehIbXc",
+        "teleport": true
+      }
+    }
+  },
+
+  {
     "identifier": "spell-storing-item",
     "name": "Spell-Storing Item",
     "page": 11,
@@ -344,6 +384,45 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "improved-defender",
+    "name": "Improved Defender",
+    "page": 19,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Battle Smith 15",
+    "adds": "The summoned defender gets an upgraded deflect option: its Reaction gives the foe's roll Disadvantage and hits that foe with the feature's Force damage.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "enemyAttacks",
+          "reactor": "summon",
+          "summonedBy": "steel-defender",
+          "if": {
+            "source.nearSelf": {
+              "distance": 5,
+              "units": "ft"
+            },
+            "target.isSelf": false,
+            "self.seesSource": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "088GWwOazZFEahqh",
+              "target": "source"
+            },
+            {
+              "type": "disadvantage"
+            }
+          ]
+        }
+      ],
+      "untypedDamage": "force"
+    }
+  },
+
+  {
     "identifier": "steel-defender",
     "name": "Steel Defender",
     "page": 18,
@@ -424,6 +503,24 @@ export const RULES = book(BOOK, [
       "keepsConcentration": [
         "faerie-fire"
       ]
+    }
+  },
+
+  {
+    "identifier": "ingenious-movement",
+    "name": "Ingenious Movement",
+    "page": 21,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Cartographer 9",
+    "adds": "Using the feature's reaction opens the engine's 30-foot self-teleport, checked for range, a free square and sight.",
+    "entry": {
+      "teleport": {
+        "distance": 30,
+        "units": "ft",
+        "activity": "aTFKuncx16tOHiMD"
+      }
     }
   },
 
@@ -532,6 +629,22 @@ export const RULES = book(BOOK, [
             }
           ]
         }
+      ]
+    }
+  },
+
+  {
+    "identifier": "efa-dreaming-dark-mindkiller-primal-fear",
+    "name": "Primal Fear",
+    "page": 60,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Dreaming Dark Mindkiller",
+    "adds": "While this fear lasts the target may use its action or its Bonus Action on a turn, never both.",
+    "entry": {
+      "actionOrBonus": [
+        "5ldz7PrCaeBRLFrv"
       ]
     }
   },
@@ -776,6 +889,37 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "efa-sivis-scribe-words-of-reason",
+    "name": "Words of Reason",
+    "page": 84,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Sivis Scribe",
+    "adds": "Allies within 10 feet of the scribe carry an aura copy that gives them Advantage on saves against Charmed or Frightened; the copy is lifted while the scribe is Incapacitated.",
+    "entry": {
+      "aura": {
+        "radius": 10,
+        "units": "ft",
+        "affects": "ally",
+        "includeSelf": false,
+        "changes": [
+          {
+            "key": "flags.dnd5e-combat.saveAdvantage.charmed",
+            "value": "true",
+            "type": "override"
+          },
+          {
+            "key": "flags.dnd5e-combat.saveAdvantage.frightened",
+            "value": "true",
+            "type": "override"
+          }
+        ]
+      }
+    }
+  },
+
+  {
     "identifier": "efa-steel-defender-deflect-attack",
     "name": "Deflect Attack",
     "page": 19,
@@ -807,6 +951,23 @@ export const RULES = book(BOOK, [
           ]
         }
       ]
+    }
+  },
+
+  {
+    "identifier": "efa-tarkanan-marauder-aberrant-strike",
+    "name": "Aberrant Strike",
+    "page": 73,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Tarkanan Marauder",
+    "adds": "On a hit with this attack the engine offers the item's 6d6 force activity in its on-hit window; taken, those dice join the hit's damage roll.",
+    "entry": {
+      "hitRider": {
+        "damage": "u6ZdgEsZ8pNqL2hz",
+        "item": "efa-tarkanan-marauder-aberrant-strike"
+      }
     }
   },
 
@@ -912,6 +1073,29 @@ export const RULES = book(BOOK, [
             "target.hasStatus": "poisoned"
           }
         }
+      }
+    }
+  },
+
+  {
+    "identifier": "lethargy-resilience",
+    "name": "Lethargy Resilience",
+    "page": 36,
+    "kind": "species",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Khoravar",
+    "adds": "A failed engine-resolved save whose effect would make the bearer Unconscious, or keep it so, is offered as a success, paid with the trait's use.",
+    "entry": {
+      "rollBonus": {
+        "activity": "oKnBduKxskIea7te",
+        "on": [
+          "save"
+        ],
+        "statuses": [
+          "unconscious"
+        ],
+        "succeed": true
       }
     }
   },
