@@ -5,6 +5,96 @@ export const BOOK = "RHW";
 
 export const RULES = book(BOOK, [
   {
+    "identifier": "divine-reaper",
+    "name": "Divine Reaper",
+    "page": null,
+    "kind": "feature",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwCSDivineRea8I"
+    },
+    "handledIn": "table",
+    "origin": "Grave Domain 17",
+    "adds": "When a hostile creature the cleric sees drops to 0 within 60 feet, Keeper of Souls is offered at no Reaction cost and heals the cleric, spending the feature's single use.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "seesDrop",
+          "free": true,
+          "if": {
+            "target.allied": false,
+            "source.nearSelf": {
+              "distance": 60,
+              "units": "ft"
+            }
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "pUr8uamxX6DHwfFE",
+              "target": "self",
+              "free": true
+            }
+          ]
+        }
+      ],
+      "dataFixes": [
+        {
+          "path": "system.activities.pUr8uamxX6DHwfFE.consumption.targets",
+          "from": [],
+          "value": [
+            {
+              "type": "itemUses",
+              "value": "1"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "beasts-of-ill-omen",
+    "name": "Beasts of Ill Omen",
+    "page": null,
+    "kind": "feature",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwSSBeastsofIjA"
+    },
+    "handledIn": "table",
+    "origin": "Shadow Sorcery 6",
+    "adds": "A new beast summoned through one of this feature's casts dismisses the beast an earlier cast through that same activity left on the scene.",
+    "entry": {
+      "summon": {
+        "initiative": "after",
+        "replaces": true
+      }
+    }
+  },
+
+  {
+    "identifier": "wayfarer-spirit",
+    "name": "Wayfarer Spirit",
+    "page": null,
+    "kind": "item",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwCSWayfarerSqp"
+    },
+    "handledIn": "table",
+    "adds": "The speed effect the spirit places is removed as soon as its bearer has no temporary hit points left.",
+    "entry": {
+      "endsWhen": {
+        "tempHpGone": true
+      }
+    }
+  },
+
+  {
     "identifier": "rhw-ankhtepot-hand-of-fate",
     "name": "Hand of Fate",
     "page": 88,
@@ -72,6 +162,116 @@ export const RULES = book(BOOK, [
         "because": "DDB Importer monster features: world ids and generic identifiers"
       }
     ]
+  },
+
+  {
+    "identifier": "rhw-carrion-stalker-stinger",
+    "name": "Stinger",
+    "page": null,
+    "kind": "monster",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwCarrionStalke.Un9uL9CKCtllMZMX"
+    },
+    "handledIn": "table",
+    "origin": "Carrion Stalker",
+    "adds": "The stinger's own attack roll gains Advantage against a creature that carries the carrion stalker's attachment mark.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "if": {
+            "all": [
+              {
+                "target.hasMark": "rhw-carrion-stalker-attached"
+              },
+              {
+                "activity.id": "eqlTEhsT2bqaze89"
+              }
+            ]
+          },
+          "do": [
+            {
+              "type": "advantage"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "rhw-carrion-stalker-tentacle",
+    "name": "Tentacle",
+    "page": null,
+    "kind": "monster",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwCarrionStalke.4tM280Qr1ZwMvON4"
+    },
+    "handledIn": "table",
+    "origin": "Carrion Stalker",
+    "adds": "A tentacle hit leaves an engine mark for the stalker's hold on that creature; the mark drops once the two tokens stand more than 5 feet apart.",
+    "entry": {
+      "endsWhen": {
+        "apart": {
+          "distance": 5,
+          "units": "ft",
+          "at": "move"
+        }
+      },
+      "triggers": [
+        {
+          "on": "hit",
+          "do": [
+            {
+              "type": "mark",
+              "mark": "rhw-carrion-stalker-attached",
+              "label": "Marque.Attache"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "rhw-chakuna-barbed-spear",
+    "name": "Barbed Spear",
+    "page": null,
+    "kind": "monster",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwChakuna000000.WSLjCUT20BoUKWpD"
+    },
+    "handledIn": "table",
+    "origin": "Chakuna",
+    "adds": "A creature already wounded by a barbed spear gets no second wound from a later hit, and magical healing closes the wound.",
+    "entry": {
+      "effectsIf": {
+        "not": {
+          "target.hasEffect": "rhw-chakuna-barbed-spear"
+        }
+      },
+      "endsWhen": {
+        "healedByMagic": true
+      }
+    }
   },
 
   {
@@ -237,6 +437,89 @@ export const RULES = book(BOOK, [
     "entry": {
       "endsWhen": {
         "reused": true
+      }
+    }
+  },
+
+  {
+    "identifier": "rhw-gallows-speaker-howling-wind",
+    "name": "Howling Wind",
+    "page": null,
+    "kind": "monster",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwGallowsSpeake.e0roIguDxJ1VLbNQ"
+    },
+    "handledIn": "table",
+    "origin": "Gallows Speaker",
+    "adds": "The fear-and-deafness effect also carries the silenced status, which the engine's legality check reads to stop spells needing a Verbal component.",
+    "entry": {
+      "effectStatuses": {
+        "49rXXBWDl0SA9G5G": [
+          "silenced"
+        ]
+      }
+    }
+  },
+
+  {
+    "identifier": "rhw-gallows-speaker-aura-of-violence",
+    "name": "Aura of Violence",
+    "page": null,
+    "kind": "monster",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwGallowsSpeake.EAivnKOgUiHdrP1L"
+    },
+    "handledIn": "table",
+    "origin": "Gallows Speaker",
+    "adds": "When the speaker's turn ends, its Wisdom save activity is played on every hostile creature within the 30-foot aura; its own side is spared.",
+    "entry": {
+      "emanation": {
+        "on": "ownTurnEnd",
+        "affects": "enemy"
+      }
+    }
+  },
+
+  {
+    "identifier": "rhw-greater-star-spawn-emissary-unearthly-bile",
+    "name": "Unearthly Bile",
+    "page": null,
+    "kind": "monster",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwGreaterStarSp.ObipnuT0vRiBo1lM"
+    },
+    "handledIn": "table",
+    "origin": "Greater Star Spawn Emissary",
+    "adds": "A gibbering mouther placed by the item's summon activity joins the running combat with an initiative just below the emissary's, so it acts right after it.",
+    "entry": {
+      "summon": {
+        "initiative": "after"
+      }
+    }
+  },
+
+  {
+    "identifier": "rhw-gug-chew",
+    "name": "Chew",
+    "page": null,
+    "kind": "monster",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwGug0000000000.r6g6Z6O7TM7sMgNi"
+    },
+    "handledIn": "table",
+    "origin": "Gug",
+    "adds": "The Restrained and half-cover effect this action leaves on a chewed creature is removed once the gug is down to 0 Hit Points.",
+    "entry": {
+      "endsWhen": {
+        "zeroHp": "caster"
       }
     }
   },
@@ -416,6 +699,59 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-mordenheims-monster-violent-leap",
+    "name": "Violent Leap",
+    "page": null,
+    "kind": "monster",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwMordenheimsMo.18iT0VWz1L1t5frJ"
+    },
+    "handledIn": "table",
+    "adds": "In combat, using the leap charges 10 feet against the monster's movement for the turn, refused (forceable) when less is left.",
+    "entry": {
+      "usageLimits": {
+        "psGtgMiQRb04VSAx": {
+          "movement": {
+            "distance": 10,
+            "units": "ft"
+          }
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "rhw-priest-of-osybus-soul-tattoo",
+    "name": "Soul Tattoo",
+    "page": null,
+    "kind": "monster",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwPriestofOsybu.KKQ4hk8IPs4riPb0"
+    },
+    "handledIn": "table",
+    "origin": "Priest of Osybus",
+    "adds": "The shadow joins the fight right after the priest, a new use dismisses the previous shadow, and it leaves when the priest dies or when it is reduced to 0 HP.",
+    "entry": {
+      "summon": {
+        "initiative": "after",
+        "replaces": true,
+        "vanishesWithCaster": true,
+        "vanishesAtZero": true
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "rhw-ramya-vasavadan-illusory-disguise",
     "name": "Illusory Disguise",
     "page": 116,
@@ -528,6 +864,72 @@ export const RULES = book(BOOK, [
         "Ozopxf6OO4DyLdBk"
       ]
     }
+  },
+
+  {
+    "identifier": "rhw-waxwork-meltable",
+    "name": "Meltable",
+    "page": null,
+    "kind": "monster",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwWaxwork000000.qezDHCo0SVdY9OGu"
+    },
+    "handledIn": "table",
+    "origin": "Waxwork",
+    "adds": "On fire damage the waxwork gets the item slowing effect, now also with Disadvantage on all six saves, lasting through its following turn.",
+    "entry": {
+      "effectChanges": {
+        "3R2OJyxpf7nK3yfG": [
+          {
+            "key": "system.abilities.str.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.dex.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.con.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.int.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.wis.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.cha.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      },
+      "effectEnds": {
+        "3R2OJyxpf7nK3yfG": "bearerTurnEnd"
+      },
+      "onDamageTaken": {
+        "types": [
+          "fire"
+        ],
+        "effect": "3R2OJyxpf7nK3yfG"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
   },
 
   {

@@ -1421,6 +1421,31 @@
               "no-key"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-13T20:10:54.678Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-feature-cleric-grave-domain-17-divine-reaper",
+          "client": "gm",
+          "rule": "006d1e827f6aabada96f745199c67e2474427117cd68725a8cc7bcf394920b13"
+        },
+        "gates": {
+          "at": "2026-12-13T20:05:06.081Z",
+          "core": "0.303.0",
+          "rule": "006d1e827f6aabada96f745199c67e2474427117cd68725a8cc7bcf394920b13",
+          "emits": "b50518e6714c080148381eddbfa1b1cf70be30d2c4350c019eaf45b4019bd493",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "cc73bd9a2e7b3fbbbb86aa8b28c4c7c771adb29fbe3f8d146e11070b163f663a"
+          }
         }
       },
       "why": "Second target for a necromancy spell on a Channel Divinity use, heal on enemy death with restore by slot; data lacks values and triggers.",
@@ -1428,7 +1453,55 @@
         "rhwCSDivineRea8I": "divine-reaper"
       },
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "When a hostile creature the cleric sees drops to 0 within 60 feet, Keeper of Souls is offered at no Reaction cost and heals the cleric, spending the feature's single use.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "seesDrop",
+              "free": true,
+              "if": {
+                "target.allied": false,
+                "source.nearSelf": {
+                  "distance": 60,
+                  "units": "ft"
+                }
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "pUr8uamxX6DHwfFE",
+                  "target": "self",
+                  "free": true
+                }
+              ]
+            }
+          ],
+          "dataFixes": [
+            {
+              "path": "system.activities.pUr8uamxX6DHwfFE.consumption.targets",
+              "from": [],
+              "value": [
+                {
+                  "type": "itemUses",
+                  "value": "1"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r1-02",
+          "at": "2026-12-13T20:04:24.075Z",
+          "leavesNote": "Enhanced Necromancy's second target; healing another creature instead of the cleric; a foe that drops unseen or only dies later; restoring the use with a slot stays as the data's own activity."
+        },
+        "origin": "Grave Domain 17"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:feature:cleric/grave-domain/3/circle-of-mortality",
@@ -2710,6 +2783,31 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-13T20:05:06.083Z",
+          "core": "0.303.0",
+          "rule": "a6a7c2d2af331631489a0e63f3320b74652ac97a9f8ed95055e7430af630b819",
+          "emits": "5563f4f8d1a9f02b397b9ca347d4a810eec4b6cd762d59c54c1f0de5197767d2",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "ef2aff10fc179755757bb6cdc944d83e6a03203e713f4a8b12ca61128d72a85e"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T20:47:14.996Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-feature-sorcerer-shadow-sorcery-6-beasts-of-ill-omen",
+          "client": "gm",
+          "rule": "a6a7c2d2af331631489a0e63f3320b74652ac97a9f8ed95055e7430af630b819"
         }
       },
       "why": "Summon Beast cast with a points cost, optional no-concentration modification and disadvantage on saves near the creature.",
@@ -2717,7 +2815,26 @@
         "rhwSSBeastsofIjA": "beasts-of-ill-omen"
       },
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "A new beast summoned through one of this feature's casts dismisses the beast an earlier cast through that same activity left on the scene.",
+        "entry": {
+          "summon": {
+            "initiative": "after",
+            "replaces": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r1-03",
+          "at": "2026-12-13T20:04:22.296Z",
+          "leavesNote": "Enemies within 5 ft of the beast saving at disadvantage against your spells; ending the 1-minute beast when Summon Beast is cast by another activity or a slot."
+        },
+        "origin": "Shadow Sorcery 6"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:feature:warlock/undead-patron/10/necrotic-husk",
@@ -6307,6 +6424,31 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-13T20:05:06.086Z",
+          "core": "0.303.0",
+          "rule": "9d00d460d4917d96d80d80e1bef192ce0584849fa9ec5372c21907cc5b4940b9",
+          "emits": "67496696f93cb74dbc8006e2a9bed0dbb83c63e445301193f829c6c37412c227",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "4750d6650c201cc36e844b5c3944715c8d331244411a70de1afe77208c568234"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T20:33:17.541Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-item-wayfarer-spirit",
+          "client": "gm",
+          "rule": "9d00d460d4917d96d80d80e1bef192ce0584849fa9ec5372c21907cc5b4940b9"
         }
       },
       "why": "Temp HP heal exists, but the speed bonus must end when those temp HP are gone and the data has no such end event.",
@@ -6314,7 +6456,24 @@
         "rhwCSWayfarerSqp": "wayfarer-spirit"
       },
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The speed effect the spirit places is removed as soon as its bearer has no temporary hit points left.",
+        "entry": {
+          "endsWhen": {
+            "tempHpGone": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r2-01",
+          "at": "2026-12-13T20:04:25.946Z",
+          "leavesNote": "If the target already held more temporary hit points than the spirit gives, or later gains others, whose pool counts is for the table to judge."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "rhw:item:wolfs-tooth-necklace",
@@ -9810,7 +9969,7 @@
       "edition": "2024",
       "owner": "Carrion Stalker",
       "section": "action",
-      "identifier": "stinger",
+      "identifier": "rhw-carrion-stalker-stinger",
       "page": null,
       "srd": false,
       "text": {
@@ -9852,7 +10011,8 @@
           },
           "differences": [
             "book-unknown"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -9882,11 +10042,95 @@
               "target-state"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-13T20:14:34.684Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-carrion-stalker-action-stinger",
+          "client": "gm",
+          "rule": "2e49512bafa0cdfd4c990f5317a4f4f166634ff48de92ff50f2e7dbae7943c70"
+        },
+        "reading": {
+          "at": "2026-12-13T20:05:06.102Z",
+          "core": "0.303.0",
+          "rule": "2e49512bafa0cdfd4c990f5317a4f4f166634ff48de92ff50f2e7dbae7943c70",
+          "item": "6428db015b76b53a7b31219afbabad71ac722d9cafe2322e2c8a464639bc1c7d",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "stinger",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T20:05:06.102Z",
+          "core": "0.303.0",
+          "rule": "2e49512bafa0cdfd4c990f5317a4f4f166634ff48de92ff50f2e7dbae7943c70",
+          "emits": "7f57fafdbd494cb6b64fa0c10b668bcab94d8f84aa6fc7e478e22dab6970e8ee",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "6428db015b76b53a7b31219afbabad71ac722d9cafe2322e2c8a464639bc1c7d"
+          }
         }
       },
       "why": "Advantage on the attack while attached is a stated circumstance, plus the 24-hour larva death on continued poisoning; data lacks both.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "Un9uL9CKCtllMZMX": "rhw-carrion-stalker-stinger"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The stinger's own attack roll gains Advantage against a creature that carries the carrion stalker's attachment mark.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "if": {
+                "all": [
+                  {
+                    "target.hasMark": "rhw-carrion-stalker-attached"
+                  },
+                  {
+                    "activity.id": "eqlTEhsT2bqaze89"
+                  }
+                ]
+              },
+              "do": [
+                {
+                  "type": "advantage"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r3-02",
+          "at": "2026-12-13T20:04:28.079Z",
+          "leavesNote": "The larva's 24-hour clock and the death that ends it stay with the GM; the Advantage relies on the Tentacle rule's mark, and a mark left by another stalker counts too."
+        },
+        "origin": "Carrion Stalker"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:carrion-stalker/action/tentacle",
@@ -9896,7 +10140,7 @@
       "edition": "2024",
       "owner": "Carrion Stalker",
       "section": "action",
-      "identifier": "tentacle",
+      "identifier": "rhw-carrion-stalker-tentacle",
       "page": null,
       "srd": false,
       "text": {
@@ -9932,7 +10176,8 @@
           },
           "differences": [
             "book-unknown"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -9967,11 +10212,95 @@
               "no-key"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-13T20:16:01.221Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-carrion-stalker-action-tentacle",
+          "client": "gm",
+          "rule": "a8ae6b17a8f490c4fdfb6b64126b6812af17c65fa0aa0606a7a7e827e3836d55"
+        },
+        "reading": {
+          "at": "2026-12-13T20:05:06.104Z",
+          "core": "0.303.0",
+          "rule": "a8ae6b17a8f490c4fdfb6b64126b6812af17c65fa0aa0606a7a7e827e3836d55",
+          "item": "0fba6080440c09ea48905e925d2151dc74b48b7a211c73f814812abb27106596",
+          "delta": [
+            "endsWhen",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "tentacle",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T20:05:06.104Z",
+          "core": "0.303.0",
+          "rule": "a8ae6b17a8f490c4fdfb6b64126b6812af17c65fa0aa0606a7a7e827e3836d55",
+          "emits": "31b8b2c1cc5b9a4db0b26e06c52f4737742eab740f6a3515815d3a91e9b12ab4",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "0fba6080440c09ea48905e925d2151dc74b48b7a211c73f814812abb27106596"
+          }
         }
       },
       "why": "Attached state restricts attacks on others and sets detach conditions; no data carries it.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "4tM280Qr1ZwMvON4": "rhw-carrion-stalker-tentacle"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A tentacle hit leaves an engine mark for the stalker's hold on that creature; the mark drops once the two tokens stand more than 5 feet apart.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "hit",
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "rhw-carrion-stalker-attached",
+                  "label": "Marque.Attache"
+                }
+              ]
+            }
+          ],
+          "endsWhen": {
+            "apart": {
+              "distance": 5,
+              "units": "ft",
+              "at": "move"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r3-02",
+          "at": "2026-12-13T20:04:30.360Z",
+          "leavesNote": "Detaching while still adjacent (5 ft of movement, or an action) means removing the mark by hand; the Tentacle limit while attached is not enforced; the mark's label shows as a raw key."
+        },
+        "origin": "Carrion Stalker"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:carrionette/action/silver-needle",
@@ -10133,7 +10462,7 @@
       "edition": "2024",
       "owner": "Chakuna",
       "section": "action",
-      "identifier": "barbed-spear",
+      "identifier": "rhw-chakuna-barbed-spear",
       "page": null,
       "srd": false,
       "text": {
@@ -10188,11 +10517,78 @@
               "use-limit"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-13T20:17:44.865Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-chakuna-action-barbed-spear",
+          "client": "gm",
+          "rule": "5fc809fc371643e9c1051272808c42fe0fe1014f38cb634312af8b5ec218a3d3"
+        },
+        "reading": {
+          "at": "2026-12-13T20:05:06.107Z",
+          "core": "0.303.0",
+          "rule": "5fc809fc371643e9c1051272808c42fe0fe1014f38cb634312af8b5ec218a3d3",
+          "item": "c51fc49fc28f4258470135bdb46ed945ff3723429093228cde08cc81ec245709",
+          "delta": [
+            "effectsIf",
+            "endsWhen"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "barbed-spear",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T20:05:06.108Z",
+          "core": "0.303.0",
+          "rule": "5fc809fc371643e9c1051272808c42fe0fe1014f38cb634312af8b5ec218a3d3",
+          "emits": "9ba38fb1d90ab960e1a603250fe6588788a2baf5b224176a65d5d1fba19b7984",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c51fc49fc28f4258470135bdb46ed945ff3723429093228cde08cc81ec245709"
+          }
         }
       },
       "why": "Turn-start damage is engine-read; the wound ending on healing, staunching or after a minute, and the one-wound limit, are missing.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "WSLjCUT20BoUKWpD": "rhw-chakuna-barbed-spear"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature already wounded by a barbed spear gets no second wound from a later hit, and magical healing closes the wound.",
+        "entry": {
+          "effectsIf": {
+            "not": {
+              "target.hasEffect": "rhw-chakuna-barbed-spear"
+            }
+          },
+          "endsWhen": {
+            "healedByMagic": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r3-02",
+          "at": "2026-12-13T20:04:32.504Z",
+          "leavesNote": "Staunching with an action and a check is done by hand; healing from a potion or magic item also closes the wound here, though the text names spells only."
+        },
+        "origin": "Chakuna"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:chakuna/action/bite",
@@ -14521,7 +14917,7 @@
       "edition": "2024",
       "owner": "Gallows Speaker",
       "section": "action",
-      "identifier": "howling-wind",
+      "identifier": "rhw-gallows-speaker-howling-wind",
       "page": null,
       "srd": false,
       "text": {
@@ -14579,11 +14975,74 @@
               "no-key"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-13T20:19:05.164Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-gallows-speaker-action-howling-wind",
+          "client": "gm",
+          "rule": "d8146bfe91cc6c8fe025d94b43e3aa875ddf83f9416d964d955108bf388bc04a"
+        },
+        "reading": {
+          "at": "2026-12-13T20:05:06.131Z",
+          "core": "0.303.0",
+          "rule": "d8146bfe91cc6c8fe025d94b43e3aa875ddf83f9416d964d955108bf388bc04a",
+          "item": "f81360c8579b32c245695ebe5d22ffa9fa784368e0da9ebf7384dd280f37913e",
+          "delta": [
+            "effectStatuses"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "howling-wind",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T20:05:06.131Z",
+          "core": "0.303.0",
+          "rule": "d8146bfe91cc6c8fe025d94b43e3aa875ddf83f9416d964d955108bf388bc04a",
+          "emits": "b4f4fdc1fe9773eecc4fc08354e7802215dd614d61cb648dcb74d28f98223bb2",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "f81360c8579b32c245695ebe5d22ffa9fa784368e0da9ebf7384dd280f37913e"
+          }
         }
       },
       "why": "Resave is engine-read, but the extra rider barring spells with a Verbal component while frightened is not carried.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "e0roIguDxJ1VLbNQ": "rhw-gallows-speaker-howling-wind"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The fear-and-deafness effect also carries the silenced status, which the engine's legality check reads to stop spells needing a Verbal component.",
+        "entry": {
+          "effectStatuses": {
+            "49rXXBWDl0SA9G5G": [
+              "silenced"
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r4-01",
+          "at": "2026-12-13T20:04:34.578Z",
+          "leavesNote": "The forced shrieking is flavour for the GM; the legality warning can still be overridden by hand, as for Silence."
+        },
+        "origin": "Gallows Speaker"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:gallows-speaker/action/multiattack",
@@ -14686,7 +15145,7 @@
       "edition": "2024",
       "owner": "Gallows Speaker",
       "section": "trait",
-      "identifier": "aura-of-violence",
+      "identifier": "rhw-gallows-speaker-aura-of-violence",
       "page": null,
       "srd": false,
       "text": {
@@ -14744,11 +15203,73 @@
               "use-time-choice"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-13T20:20:26.807Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-gallows-speaker-trait-aura-of-violence",
+          "client": "gm",
+          "rule": "bfdc00b6e21c6ea294d8c61a4c97fcd920b070743dc63462f628a42040d49aaa"
+        },
+        "reading": {
+          "at": "2026-12-13T20:05:06.133Z",
+          "core": "0.303.0",
+          "rule": "bfdc00b6e21c6ea294d8c61a4c97fcd920b070743dc63462f628a42040d49aaa",
+          "item": "d3bf531035d42a46205d4393fc14fa94c33c2f91b0a2fcc3f80e5e3de6c102f9",
+          "delta": [
+            "emanation"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "aura-of-violence",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T20:05:06.133Z",
+          "core": "0.303.0",
+          "rule": "bfdc00b6e21c6ea294d8c61a4c97fcd920b070743dc63462f628a42040d49aaa",
+          "emits": "f03e3942bb905753f73b321c4314ecc88ea646abad91a357be41984c60ae271a",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "d3bf531035d42a46205d4393fc14fa94c33c2f91b0a2fcc3f80e5e3de6c102f9"
+          }
         }
       },
       "why": "End-of-turn aura with a save; failure forces a reaction melee attack or damage if no target in reach.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "EAivnKOgUiHdrP1L": "rhw-gallows-speaker-aura-of-violence"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "When the speaker's turn ends, its Wisdom save activity is played on every hostile creature within the 30-foot aura; its own side is spared.",
+        "entry": {
+          "emanation": {
+            "on": "ownTurnEnd",
+            "affects": "enemy"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r4-02",
+          "at": "2026-12-13T20:04:36.790Z",
+          "leavesNote": "A failed save always takes the item's psychic damage; if the creature has someone in its reach, the GM undoes that damage and has it spend its Reaction on a melee attack instead."
+        },
+        "origin": "Gallows Speaker"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:gallows-speaker/trait/whirling-form",
@@ -15309,7 +15830,7 @@
       "edition": "2024",
       "owner": "Greater Star Spawn Emissary",
       "section": "action",
-      "identifier": "unearthly-bile",
+      "identifier": "rhw-greater-star-spawn-emissary-unearthly-bile",
       "page": null,
       "srd": false,
       "text": {
@@ -15356,11 +15877,72 @@
               "no-key"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-13T20:21:43.020Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-greater-star-spawn-emissary-action-unearthly-bile",
+          "client": "gm",
+          "rule": "4e89369acb19f40685184febe60876c2ce72e74324100a34347debbff262c95e"
+        },
+        "reading": {
+          "at": "2026-12-13T20:05:06.136Z",
+          "core": "0.303.0",
+          "rule": "4e89369acb19f40685184febe60876c2ce72e74324100a34347debbff262c95e",
+          "item": "2b7a6df5ae4134d2323b0602d1d1907b03e82f78c58b2e37957c5bf4903b7af1",
+          "delta": [
+            "summon"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "unearthly-bile",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T20:05:06.136Z",
+          "core": "0.303.0",
+          "rule": "4e89369acb19f40685184febe60876c2ce72e74324100a34347debbff262c95e",
+          "emits": "5a2ca95145c0ff269d7a0d520f2db98d2979e02ee4d20cc8bfa5f8a0fce0f91c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "2b7a6df5ae4134d2323b0602d1d1907b03e82f78c58b2e37957c5bf4903b7af1"
+          }
         }
       },
       "why": "Save, damage and area are in the data; the summoned mouthers' initiative placement and fight-to-destruction are not.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "ObipnuT0vRiBo1lM": "rhw-greater-star-spawn-emissary-unearthly-bile"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "A gibbering mouther placed by the item's summon activity joins the running combat with an initiative just below the emissary's, so it acts right after it.",
+        "entry": {
+          "summon": {
+            "initiative": "after"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r4-02",
+          "at": "2026-12-13T20:04:38.967Z",
+          "leavesNote": "The GM uses the summon activity once per creature that failed the save and places each mouther within 30 feet of that creature; mouthers stay until destroyed."
+        },
+        "origin": "Greater Star Spawn Emissary"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:greater-star-spawn-emissary/legendary/forced-mutations",
@@ -16011,7 +16593,7 @@
       "edition": "2024",
       "owner": "Gug",
       "section": "action",
-      "identifier": "chew",
+      "identifier": "rhw-gug-chew",
       "page": null,
       "srd": false,
       "text": {
@@ -16098,11 +16680,72 @@
               "death-trigger"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-13T20:05:06.142Z",
+          "core": "0.303.0",
+          "rule": "12f85857f1e9f4d3cc08af03be1094e35f9cd34bac61aedd783a8279f770761d",
+          "item": "2a457c429c10eef7d104b78bdd1516232a28b8016b50d16b1c6351207a67d9fa",
+          "delta": [
+            "endsWhen"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "chew",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T20:05:06.142Z",
+          "core": "0.303.0",
+          "rule": "12f85857f1e9f4d3cc08af03be1094e35f9cd34bac61aedd783a8279f770761d",
+          "emits": "5a7cf705046ce4d933cac898a7946caa47df237eeb011be6e84c9e09d4660508",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "2a457c429c10eef7d104b78bdd1516232a28b8016b50d16b1c6351207a67d9fa"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T20:36:50.928Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-gug-action-chew",
+          "client": "gm",
+          "rule": "12f85857f1e9f4d3cc08af03be1094e35f9cd34bac61aedd783a8279f770761d"
         }
       },
       "why": "Engine-read start-of-turn damage covers part of it; the four-creature cap, escape and release on death are missing.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "r6g6Z6O7TM7sMgNi": "rhw-gug-chew"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The Restrained and half-cover effect this action leaves on a chewed creature is removed once the gug is down to 0 Hit Points.",
+        "entry": {
+          "endsWhen": {
+            "zeroHp": "caster"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r4-03",
+          "at": "2026-12-13T20:04:41.099Z",
+          "leavesNote": "Dropping the grapple on a failed save, the four-victim cap, cover not counting against the gug, and the prone exit after it dies (the item's own utility activity) stay manual."
+        },
+        "origin": "Gug"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:gug/action/claw",
@@ -21943,6 +22586,14 @@
             "detail": []
           }
         },
+        "played": {
+          "at": "2026-12-13T19:57:01.422Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-madam-eva-action-apocalyptic-visions",
+          "client": "gm",
+          "rule": "6851d5068fe54bfa8ce61ac84c2c6d9966873de833953f4d658afa2832892c36"
+        },
         "reading": {
           "at": "2026-12-12T10:55:13.747Z",
           "core": "0.303.0",
@@ -21974,14 +22625,6 @@
           "items": {
             "official": "1ae641d16b7fb7b5d98ac0d9af3d5ab271ceea3e6f0bf5c62c3e8d12787ecaae"
           }
-        },
-        "played": {
-          "at": "2026-12-13T19:57:01.422Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-madam-eva-action-apocalyptic-visions",
-          "client": "gm",
-          "rule": "6851d5068fe54bfa8ce61ac84c2c6d9966873de833953f4d658afa2832892c36"
         }
       },
       "why": "fear effect lasts until the start of her next turn; the data has no end for it",
@@ -23846,7 +24489,7 @@
       "edition": "2024",
       "owner": "Mordenheim’s Monster",
       "section": "bonus",
-      "identifier": "violent-leap",
+      "identifier": "rhw-mordenheims-monster-violent-leap",
       "page": null,
       "srd": false,
       "text": {
@@ -23905,11 +24548,76 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-13T20:26:09.503Z",
+          "core": "0.303.0",
+          "rule": "dddb40bf01f42f7b986a1eb36e652ab1ea46ca5ce583d132a34baf11409b6c53",
+          "item": "51922064405e2da0f1dd719d07a3a7850037e3f2a5d391fc7b1947180d30096a",
+          "delta": [
+            "usageLimits"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "violent-leap",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T20:26:09.503Z",
+          "core": "0.303.0",
+          "rule": "dddb40bf01f42f7b986a1eb36e652ab1ea46ca5ce583d132a34baf11409b6c53",
+          "emits": "f6ce3b2042f20116e05a1d23b53a072dd74a12dae719746efbf4aa6a0c199ca8",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "51922064405e2da0f1dd719d07a3a7850037e3f2a5d391fc7b1947180d30096a"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T20:40:55.094Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-mordenheims-monster-bonus-violent-leap",
+          "client": "gm",
+          "rule": "dddb40bf01f42f7b986a1eb36e652ab1ea46ca5ce583d132a34baf11409b6c53"
         }
       },
       "why": "Leap is tied to a save: targets are those in the landing space (no template), and every target is shoved to the nearest free space, which data lacks",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "18iT0VWz1L1t5frJ": "rhw-mordenheims-monster-violent-leap"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "In combat, using the leap charges 10 feet against the monster's movement for the turn, refused (forceable) when less is left.",
+        "entry": {
+          "usageLimits": {
+            "psGtgMiQRb04VSAx": {
+              "movement": {
+                "distance": 10,
+                "units": "ft"
+              }
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r13m-01",
+          "at": "2026-12-13T20:25:57.269Z",
+          "leavesNote": "The GM moves the monster into the chosen occupied space at no further movement, picks the creatures there, and shifts each of them to the closest free square."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:mordenheims-monster/trait/greater-lightning-absorption",
@@ -24600,7 +25308,7 @@
       "edition": "2024",
       "owner": "Necrichor",
       "section": "action",
-      "identifier": "blood-puppeteering",
+      "identifier": "rhw-necrichor-blood-puppeteering",
       "page": null,
       "srd": false,
       "text": {
@@ -24685,11 +25393,83 @@
               "immunity-after-save"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-13T20:05:06.176Z",
+          "core": "0.303.0",
+          "rule": "2651f1b8ed88fddecd47bc8cb6be1d707bf4bcd12cb4769c476265adb872b9c0",
+          "item": "05247800dc78213b0e273a219c016e21abf9de58747eb045c419b16966e11b47",
+          "delta": [],
+          "same": [],
+          "changes": [
+            "targets"
+          ],
+          "triggers": "none",
+          "original": "blood-puppeteering",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T20:05:06.176Z",
+          "core": "0.303.0",
+          "rule": "2651f1b8ed88fddecd47bc8cb6be1d707bf4bcd12cb4769c476265adb872b9c0",
+          "emits": "96f75417fa9897fb0953713aea30cb92bc7248222a5e9eceb86bf1bf11e3a09c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "05247800dc78213b0e273a219c016e21abf9de58747eb045c419b16966e11b47"
+          }
         }
       },
       "why": "Possession on failed save with end conditions and control of the body; engine reads immunity marks but not the possession lifecycle.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "fiw80gvKH0lptwqZ": "rhw-necrichor-blood-puppeteering"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Only a creature at half its hit points or fewer can be taken over; anyone above that is left out with no save and no effect.",
+        "entry": {
+          "targets": {
+            "unaffectedIf": {
+              "any": [
+                {
+                  "any": [
+                    {
+                      "target.creatureType": "construct"
+                    },
+                    {
+                      "target.creatureType": "undead"
+                    }
+                  ]
+                },
+                {
+                  "target.hasMark": "immune:blood-puppeteering"
+                },
+                {
+                  "target.bloodied": false
+                }
+              ]
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r5-02",
+          "at": "2026-12-13T20:04:43.261Z",
+          "leavesNote": "The necrichor vanishing and reappearing, control of the body, its untargetability, borrowed scores, the ending at 0 HP or by its choice, and immunity after a possession stay manual."
+        },
+        "origin": "Necrichor"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:necrichor/action/multiattack",
@@ -25814,7 +26594,7 @@
       "edition": "2024",
       "owner": "Priest of Osybus",
       "section": "bonus",
-      "identifier": "soul-tattoo",
+      "identifier": "rhw-priest-of-osybus-soul-tattoo",
       "page": null,
       "srd": false,
       "text": {
@@ -25851,7 +26631,8 @@
           "differences": [
             "activityTypes",
             "book-unknown"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -25881,11 +26662,81 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-13T20:05:06.180Z",
+          "core": "0.303.0",
+          "rule": "5df24a47066912a34c08573e57afe35a3e7478d84f06b2e91d207d660b2e2f52",
+          "item": "7298bd91d0b552352045cc4714a39240e22ed3d7534c3d5ef2293612c477325a",
+          "delta": [
+            "summon"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "soul-tattoo",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T20:05:06.181Z",
+          "core": "0.303.0",
+          "rule": "5df24a47066912a34c08573e57afe35a3e7478d84f06b2e91d207d660b2e2f52",
+          "emits": "bc8f85db68908178096654b91a0357c883ba6744136f162ec4abc095e2976b2d",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "7298bd91d0b552352045cc4714a39240e22ed3d7534c3d5ef2293612c477325a"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T20:45:26.929Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-priest-of-osybus-bonus-soul-tattoo",
+          "client": "gm",
+          "rule": "5df24a47066912a34c08573e57afe35a3e7478d84f06b2e91d207d660b2e2f52"
         }
       },
       "why": "Summon with end conditions (distance, caster death, re-use) and command economy; data has only a plain summon.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "KKQ4hk8IPs4riPb0": "rhw-priest-of-osybus-soul-tattoo"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The shadow joins the fight right after the priest, a new use dismisses the previous shadow, and it leaves when the priest dies or when it is reduced to 0 HP.",
+        "entry": {
+          "summon": {
+            "initiative": "after",
+            "replaces": true,
+            "vanishesWithCaster": true,
+            "vanishesAtZero": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r5-02",
+          "at": "2026-12-13T20:04:45.361Z",
+          "leavesNote": "The shadow ending once it is over 120 feet from the priest, and its obedience to the priest's orders, are left to the GM."
+        },
+        "origin": "Priest of Osybus"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:ramya-vasavadan/action/dread-blade",
@@ -32330,7 +33181,7 @@
       "edition": "2024",
       "owner": "Vampire Mind Flayer",
       "section": "trait",
-      "identifier": "sunlight-hypersensitivity",
+      "identifier": "rhw-vampire-mind-flayer-sunlight-hypersensitivity",
       "page": 276,
       "srd": false,
       "text": {
@@ -32368,7 +33219,8 @@
           },
           "differences": [
             "book-unknown"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -32394,11 +33246,95 @@
               "trigger-filter"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-13T20:26:09.541Z",
+          "core": "0.303.0",
+          "rule": "085bdc8c8f76ef981ed3e3052aa0b04c66cf8300a7ae682b877758466bd7c312",
+          "item": "657fb1af1132e0c642cc1465ec82876d3c486864189e3ef5f8441f5f4bb90afd",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "sunlight-hypersensitivity",
+          "carried": [],
+          "dropped": [
+            "triggers"
+          ]
+        },
+        "gates": {
+          "at": "2026-12-13T20:26:09.541Z",
+          "core": "0.303.0",
+          "rule": "085bdc8c8f76ef981ed3e3052aa0b04c66cf8300a7ae682b877758466bd7c312",
+          "emits": "e8ed18fcc2824877fb9f9724b9fcb655cf8f0593cfac1d0fc20d3a375c4aa8a1",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "657fb1af1132e0c642cc1465ec82876d3c486864189e3ef5f8441f5f4bb90afd"
+          }
         }
       },
       "why": "Start-of-turn sunlight damage is not carried by engine reading nor data amount; disadvantage already read.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "jxgxAAZwilJRNWrA": "rhw-vampire-mind-flayer-sunlight-hypersensitivity"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "When its turn begins while standing in sunlight, the creature is hit by the trait's own radiant damage activity.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "if": {
+                "source.inSunlight": true
+              },
+              "do": [
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            },
+            {
+              "on": "startOfTurn",
+              "if": {
+                "self.inSunlight": true
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "self",
+                  "activity": "rufjkuIgCP6hfvX5"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r13m-02",
+          "at": "2026-12-13T20:25:59.456Z",
+          "leavesNote": "Sunlight is what the engine reads as sunlight (bright global light, Daylight, Sunbeam); other sunlight sources in a scene are for the GM to judge."
+        },
+        "origin": "Vampire Mind Flayer"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:vampire-nosferatu/action/bite",
@@ -32827,7 +33763,7 @@
       "edition": "2024",
       "owner": "Vampire Nosferatu",
       "section": "trait",
-      "identifier": "sunlight-hypersensitivity",
+      "identifier": "rhw-vampire-nosferatu-sunlight-hypersensitivity",
       "page": 275,
       "srd": false,
       "text": {
@@ -32876,11 +33812,89 @@
               "trigger-filter"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-13T20:05:06.207Z",
+          "core": "0.303.0",
+          "rule": "fc5ed62151deeff3e1c0af258696348303e4d108a95341fd70df67a92e3131ed",
+          "item": "d9855eb680fe1dcef0509f0e4f6a019795e9006ce884a301f174ed539c038e18",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "sunlight-hypersensitivity",
+          "carried": [],
+          "dropped": [
+            "triggers"
+          ]
+        },
+        "gates": {
+          "at": "2026-12-13T20:05:06.207Z",
+          "core": "0.303.0",
+          "rule": "fc5ed62151deeff3e1c0af258696348303e4d108a95341fd70df67a92e3131ed",
+          "emits": "96626ca33491449d1f37167245bd1711132fd488df7769fe882d994a1cb070cf",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "d9855eb680fe1dcef0509f0e4f6a019795e9006ce884a301f174ed539c038e18"
+          }
         }
       },
       "why": "Engine reads the disadvantage parts; start-of-turn damage only when in sunlight is not carried",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "NAgdRSOwQzKLkPM8": "rhw-vampire-nosferatu-sunlight-hypersensitivity"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "When its turn begins while standing in sunlight, the creature is hit by the trait's own radiant damage activity.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "if": {
+                "source.inSunlight": true
+              },
+              "do": [
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            },
+            {
+              "on": "startOfTurn",
+              "if": {
+                "self.inSunlight": true
+              },
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "self",
+                  "activity": "rufjkuIgCP6hfvX5"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r9-01",
+          "at": "2026-12-13T20:04:49.706Z",
+          "leavesNote": "Sunlight is what the engine reads as sunlight (bright global light, Daylight, Sunbeam); other sources of sunlight in a scene are for the GM to judge."
+        },
+        "origin": "Vampire Nosferatu"
+      },
+      "state": "gated"
     },
     {
       "key": "rhw:monster:viktra-mordenheim/action/lightning-rod",
@@ -34119,7 +35133,7 @@
       "edition": "2024",
       "owner": "Waxwork",
       "section": "action",
-      "identifier": "meltable",
+      "identifier": "rhw-waxwork-meltable",
       "page": null,
       "srd": false,
       "text": {
@@ -34156,7 +35170,8 @@
           "differences": [
             "activityTypes",
             "book-unknown"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -34209,11 +35224,120 @@
               "no-key"
             ]
           }
+        },
+        "played": {
+          "at": "2026-12-13T20:25:50.957Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-waxwork-action-meltable",
+          "client": "gm",
+          "rule": "0387fc440652d82144d50d5a2ebc5103987644abf90c68adda94e11e32700d1b"
+        },
+        "reading": {
+          "at": "2026-12-13T20:05:06.215Z",
+          "core": "0.303.0",
+          "rule": "0387fc440652d82144d50d5a2ebc5103987644abf90c68adda94e11e32700d1b",
+          "item": "c4951f041bc889424827e40df0936e082e83ec812827506aa483a0d3b1e49aeb",
+          "delta": [
+            "effectChanges",
+            "effectEnds",
+            "onDamageTaken"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "meltable",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T20:05:06.216Z",
+          "core": "0.303.0",
+          "rule": "0387fc440652d82144d50d5a2ebc5103987644abf90c68adda94e11e32700d1b",
+          "emits": "98929e8ca14c9113befe5cbba49ac18ba6f358dd6f174356e219583a1cee7ecb",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c4951f041bc889424827e40df0936e082e83ec812827506aa483a0d3b1e49aeb"
+          }
         }
       },
       "why": "Speed and save penalty is triggered by fire damage and short-lived; data has an always-on transfer effect without trigger or end",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "qezDHCo0SVdY9OGu": "rhw-waxwork-meltable"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "On fire damage the waxwork gets the item slowing effect, now also with Disadvantage on all six saves, lasting through its following turn.",
+        "entry": {
+          "onDamageTaken": {
+            "types": [
+              "fire"
+            ],
+            "effect": "3R2OJyxpf7nK3yfG"
+          },
+          "effectEnds": {
+            "3R2OJyxpf7nK3yfG": "bearerTurnEnd"
+          },
+          "effectChanges": {
+            "3R2OJyxpf7nK3yfG": [
+              {
+                "key": "system.abilities.str.save.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.dex.save.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.con.save.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.int.save.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.wis.save.roll.mode",
+                "type": "add",
+                "value": "-1"
+              },
+              {
+                "key": "system.abilities.cha.save.roll.mode",
+                "type": "add",
+                "value": "-1"
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r6-03",
+          "at": "2026-12-13T20:04:47.483Z",
+          "leavesNote": "Nothing; the item activity that places the effect by hand stays available to the table."
+        },
+        "origin": "Waxwork"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:waxwork/action/multiattack",

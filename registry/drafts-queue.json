@@ -1290,14 +1290,6 @@
     "confidence": 0.8
   },
   {
-    "key": "rhw:feature:cleric/grave-domain/17/divine-reaper",
-    "reason": "person",
-    "by": "drafter-w14-04",
-    "why": "an extra spell target and healing set off by an enemy's death have no drafter key",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "rhw:feature:ranger/hollow-warden/11/rot-and-violence",
     "reason": "person",
     "by": "drafter-w14-04",
@@ -1333,14 +1325,6 @@
     "by": "drafter-w14-04",
     "why": "it modifies two other features and acts at initiative; nothing on this item to bind",
     "confidence": 0.85
-  },
-  {
-    "key": "rhw:feature:sorcerer/shadow-sorcery/6/beasts-of-ill-omen",
-    "reason": "person",
-    "by": "drafter-w14-04",
-    "why": "a cast summon variant and a save penalty near the summoned beast: summons have no drafter key",
-    "confidence": 0.85,
-    "reoffered": true
   },
   {
     "key": "rhw:feature:warlock/undead-patron/14/superior-dread",
@@ -1612,14 +1596,6 @@
     "confidence": 0.85
   },
   {
-    "key": "rhw:item:wayfarer-spirit",
-    "reason": "engine",
-    "by": "drafter-p1-10",
-    "why": "the speed boost must end once the granted temporary hit points are gone: no end condition for that",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:ankhtepot/action/multiattack",
     "reason": "person",
     "by": "drafter-w14-05",
@@ -1651,81 +1627,11 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:carrion-stalker/action/stinger",
-    "reason": "low-confidence",
-    "by": "drafter-rhw3-01",
-    "why": "chains the hit into the item's Constitution save; attached advantage and the larva outcome stay manual",
-    "confidence": 0.6,
-    "draft": {
-      "handledIn": "table",
-      "adds": "A hit with the stinger forces the item's poison save on the target.",
-      "entry": {
-        "onHit": {
-          "save": "LTFpzmaPxikP5PWM"
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "roll": "hit"
-          },
-          "expect": {
-            "affects": "target"
-          }
-        },
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "condition": {
-              "applied": "poisoned"
-            }
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "given": {},
-          "expect": {
-            "roll": {
-              "mode": "advantage",
-              "on": "attack",
-              "for": "self"
-            }
-          },
-          "because": "target-state"
-        },
-        {
-          "unexpressed": "out-of-combat",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
-    "key": "rhw:monster:carrion-stalker/action/tentacle",
-    "reason": "code",
-    "by": "drafter-rhw3-01",
-    "why": "attachment is a state kept across turns that limits targets and ends by movement or an action",
-    "confidence": 0.85
-  },
-  {
     "key": "rhw:monster:carrionette/action/silver-needle",
     "reason": "person",
     "by": "drafter-rhw3-01",
     "why": "the save only applies to humanoids not yet cursed; the item's save applies its effect to anyone and no key gates the save itself",
     "confidence": 0.75
-  },
-  {
-    "key": "rhw:monster:chakuna/action/barbed-spear",
-    "reason": "person",
-    "by": "drafter-rhw3-01",
-    "why": "beyond the read turn-start loss: wound endings (one minute, spell healing, staunch check) and the single-wound limit have no assertable key",
-    "confidence": 0.7
   },
   {
     "key": "rhw:monster:chakuna/action/multiattack",
@@ -1823,34 +1729,11 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:gallows-speaker/action/howling-wind",
-    "reason": "person",
-    "by": "drafter-rhw3-01",
-    "why": "resave and half damage are read; the ban on verbal spells while frightened has no key",
-    "confidence": 0.85
-  },
-  {
-    "key": "rhw:monster:gallows-speaker/trait/aura-of-violence",
-    "reason": "person",
-    "by": "drafter-w14-06",
-    "why": "a failure forces the target to spend its reaction on a melee attack, damage only with nobody in reach: no key",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:gennifer-weathermay-foxgrove/action/esoteric-ward",
     "reason": "person",
     "by": "drafter-rhw3-01",
     "why": "stun for undead only, yet the item's save applies it to every failure; no data fix on a monster feature",
     "confidence": 0.8
-  },
-  {
-    "key": "rhw:monster:greater-star-spawn-emissary/action/unearthly-bile",
-    "reason": "person",
-    "by": "drafter-w14-06",
-    "why": "save and half damage are data; the summoned mouther on a failure and its initiative have no drafter key",
-    "confidence": 0.85,
-    "reoffered": true
   },
   {
     "key": "rhw:monster:greater-star-spawn-emissary/legendary/teleporting-lash",
@@ -1865,13 +1748,6 @@
     "by": "drafter-rhw3-01",
     "why": "a lair region a mile wide giving chosen creatures disadvantage on fear saves: no key for it",
     "confidence": 0.85
-  },
-  {
-    "key": "rhw:monster:gug/action/chew",
-    "reason": "person",
-    "by": "drafter-rhw3-01",
-    "why": "turn-start damage is read; the grapple ending on a chew, the targeting of grappled creatures, the four-creature cap and the release on death have no drafter step",
-    "confidence": 0.75
   },
   {
     "key": "rhw:monster:harkon-lukas/action/bite-dire-wolf-or-hybrid-form-only",
@@ -2057,13 +1933,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:mordenheims-monster/bonus/violent-leap",
-    "reason": "person",
-    "by": "drafter-rhw3-02",
-    "why": "damage and prone on a failure are the item's data; the leap and the shove to a free space have no key",
-    "confidence": 0.8
-  },
-  {
     "key": "rhw:monster:mordenheims-monster/trait/greater-lightning-absorption",
     "reason": "person",
     "by": "drafter-rhw3-02",
@@ -2078,25 +1947,10 @@
     "confidence": 0.8
   },
   {
-    "key": "rhw:monster:necrichor/action/blood-puppeteering",
-    "reason": "person",
-    "by": "drafter-rhw3-02",
-    "why": "possession (vanishing into the host, untargetable, body control, ends at 0 HP) has no drafter key; incapacitated is data",
-    "confidence": 0.8
-  },
-  {
     "key": "rhw:monster:nightgaunt/action/multiattack",
     "reason": "person",
     "by": "drafter-w14-08",
     "why": "swapping one attack for another action: no drafter key",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:priest-of-osybus/bonus/soul-tattoo",
-    "reason": "person",
-    "by": "drafter-w14-08",
-    "why": "a summon with its own end conditions and turn order: no drafter key",
     "confidence": 0.85,
     "reoffered": true
   },
@@ -2342,24 +2196,10 @@
     "confidence": 0.85
   },
   {
-    "key": "rhw:monster:vampire-mind-flayer/trait/sunlight-hypersensitivity",
-    "reason": "person",
-    "by": "drafter-rhw3-02",
-    "why": "engine reads the disadvantage; damage on starting a turn in sunlight needs a sunlight fact not offered",
-    "confidence": 0.85
-  },
-  {
     "key": "rhw:monster:vampire-nosferatu/reaction/bloodthirsty-slash",
     "reason": "person",
     "by": "drafter-rhw5-01",
     "why": "the engine reads the safe move; the claw strike is another feature's activity, which no key can chain",
-    "confidence": 0.85
-  },
-  {
-    "key": "rhw:monster:vampire-nosferatu/trait/sunlight-hypersensitivity",
-    "reason": "person",
-    "by": "drafter-rhw3-02",
-    "why": "engine reads the disadvantage; damage on starting a turn in sunlight needs a sunlight fact not offered",
     "confidence": 0.85
   },
   {
@@ -2406,14 +2246,6 @@
     "by": "drafter-rhw5-01",
     "why": "main effect is moving the attack onto the ally: no drafter key; a swap alone leaves the attack on her",
     "confidence": 0.75
-  },
-  {
-    "key": "rhw:monster:waxwork/action/meltable",
-    "reason": "person",
-    "by": "drafter-w14-09",
-    "why": "a slow and save penalty started by fire damage; the item's effect is always on and no drafter step applies an effect",
-    "confidence": 0.8,
-    "reoffered": true
   },
   {
     "key": "rhw:monster:wilfred-godefroy/action/possessive-aura",
