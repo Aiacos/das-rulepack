@@ -2,9 +2,23 @@
 
 ## Unreleased
 
+## 0.8.4 — 2026-12-13 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). 518 rules (455 played, 63 validated only). Released at the owner's
+request with Ravenloft: The Horrors Within at 75%, not complete.
+
 - A rule of a book that exists only as an official Foundry package and gives no page is now cited by its compendium
   document (package and document id) instead of being held for a person to supply a page (Ruling R56, after
   Darshyne/dnd5e-combat#357). Rules already written and held only for that reason are emitted.
+- Ravenloft: The Horrors Within: fourteen more rules played on DAS · Core 0.303.0 with the official module's items.
+  Thirteen are engineered: Divine Reaper, Beasts of Ill Omen, Wayfarer Spirit, Violent Leap (Mordenheim's Monster),
+  Stinger and Tentacle (Carrion Stalker), Barbed Spear (Chakuna), Howling Wind and Aura of Violence (Gallows Speaker),
+  Unearthly Bile (Greater Star Spawn Emissary), Chew (Gug), Soul Tattoo (Priest of Osybus) and Meltable (Waxwork).
+  Madam Eva's Apocalyptic Visions, already shipped, is now played too.
+- The item reread of the book on 0.303.0 found 39 more entries the engine already does by itself; they are closed.
+- Written and held, not emitted: Blood Puppeteering (Necrichor), Transfer Harm (Bodytaker Plant) and the Sunlight
+  Hypersensitivity of the Vampire Nosferatu and of the Vampire Mind Flayer: each would change what the engine reads.
+- What is left of the book mostly needs an engine capability (Darshyne/dnd5e-combat#434).
 
 ## 0.8.3 — 2026-12-13 (beta)
 
