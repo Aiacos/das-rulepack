@@ -36,7 +36,8 @@ export default handWritten(json, async (h) => {
     .endsWith(".Item." + ${J(itemId)})).map((r) => ({ id: r.id, lasting: !!r.getFlag("dnd5e-combat", "area")?.usage }));`;
   // The item's effects on the foe (origin the lent item), removed between the phases and at the end.
   const CLEAR = `const a = ${foeActor};
-    const ids = (a?.effects?.contents ?? []).filter((e) => String(e.origin ?? "").includes(${J(`Item.${itemId}`)})).map((e) => e.id);
+    const ids = (a?.effects?.contents ?? []).filter((e) => String(e.origin ?? "").includes(${J(`Item.${itemId}`)})
+      || String(e._stats?.duplicateSource ?? "").includes(${J(`Item.${itemId}.ActiveEffect.`)})).map((e) => e.id);
     if (ids.length) await a.deleteEmbeddedDocuments("ActiveEffect", ids); return ids.length;`;
   ctx.restore(async () => {
     await h.script(CLEAR).catch(() => null);

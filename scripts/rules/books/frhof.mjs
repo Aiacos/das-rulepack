@@ -820,6 +820,49 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "dirge",
+    "name": "Dirge",
+    "page": 144,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The cast lays a 60-foot ring on the caster that does nothing at once, then replays the Constitution save on foes entering or ending a turn in it, once per turn; slowing lands only on a success.",
+    "entry": {
+      "selfZone": {
+        "6AEnf6WomTBwbtPX": {
+          "type": "radius",
+          "size": 60,
+          "units": "ft"
+        }
+      },
+      "quietPose": true,
+      "zoneAffects": "enemy",
+      "savedEffects": [
+        "VS69LzoYn6mQrNVz"
+      ],
+      "triggers": [
+        {
+          "on": [
+            "enter",
+            "turnEnd"
+          ],
+          "do": [
+            {
+              "type": "replay"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
     "identifier": "doomtide",
     "name": "Doomtide",
     "page": 144,
@@ -859,6 +902,35 @@ export const RULES = book(BOOK, [
       "light": {
         "on": "area",
         "darkness": true
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "effulgent-spheres",
+    "name": "Elminster's Effulgent Spheres",
+    "page": 144,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Absorbing energy places the one resistance sphere the caster picks instead of all five, and both sphere activities are refused once the orbiting effect of the cast is gone.",
+    "entry": {
+      "choice": {
+        "effects": "one"
+      },
+      "usageLimits": {
+        "DgArj81LsdVxGk2q": {
+          "whileEffect": "A9xO0s6vBbdsnF8i"
+        },
+        "waTx1EQN0rVbAgQs": {
+          "whileEffect": "A9xO0s6vBbdsnF8i"
+        }
       }
     },
     "uncovered": [

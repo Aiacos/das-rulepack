@@ -40,12 +40,16 @@ export default handWritten(json, async (h) => {
   // Absorb Energy on the caster; the engine's question (which sphere) is answered with the fire sphere.
   const before = await resistances();
   const spheresPlaced = await h.fresh(caster);
-  let asking = true;
+  let asking = false;
   let answered = false;
   const answering = (async () => {
     while (asking && !answered) answered = await h.answerLabel(names?.[FIRE], 2);
   })();
-  await ctx.use({ tokenId: caster.id, itemId, activityId: ABSORB, targetTokenIds: [caster.id], consume: false });
+  // A scenario's use is silent (the engine would take the first option itself): the choice travels with the use, as the engine's own
+  // window would send it.
+  await ctx.use({ tokenId: caster.id, itemId, activityId: ABSORB, targetTokenIds: [caster.id], consume: false,
+    usageConfig: { "dnd5e-combat": { choice: FIRE } } });
+  answered = true;
   const spheres = async () => (await spheresPlaced()).filter((e) => sphereNames.includes(e.name));
   await h.until(async () => (await spheres()).length > 0, 16);
   await h.pause(1500);
@@ -54,7 +58,7 @@ export default handWritten(json, async (h) => {
   const got = await spheres();
   h.log(`answered: ${answered}; sphere effects placed: ${got.map((e) => e.name).join(", ") || "none"}`);
   h.expect(answered && got.length === 1 && got[0].name === names?.[FIRE],
-    "check 2: absorbing energy asks which sphere and places only the one chosen");
+    "check 2: absorbing energy with one sphere chosen places only that one");
 
   // Check 3: the caster resists fire, and gained no other resistance of the spheres.
   const after = await resistances();

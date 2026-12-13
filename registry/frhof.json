@@ -10079,6 +10079,14 @@
           "items": {
             "official": "81d5e6e0be051fffaf173f82248f16d04e5ebe099cd1d7ce51c54d5c48fb6c9a"
           }
+        },
+        "played": {
+          "at": "2026-12-13T17:49:58.095Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-spell-dirge",
+          "client": "gm",
+          "rule": "140d5541e586d5311474bb6c1b2430a7411ee9001a2f6c71fafc6da526be2d90"
         }
       },
       "why": "Aura blocking healing, save on entry or turn end once per turn with prone and halved speed on success; plus circle options. Data lacks the repeat trigger and no-heal rule.",
@@ -10128,7 +10136,7 @@
           "leavesNote": "No healing inside the ring, the circle casting (exhaustion that blocks long rest recovery, secondary casters and their slots) and sparing anyone beyond allies stay with the table."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "frhof:spell:doomtide",
@@ -10413,6 +10421,14 @@
           "items": {
             "official": "daf14406a9f2c2679c19dc1ca214699a96f6646f3546e75a1f09fa0bd7efdd47"
           }
+        },
+        "played": {
+          "at": "2026-12-13T17:51:09.965Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-spell-elminsters-effulgent-spheres",
+          "client": "gm",
+          "rule": "c8c5cd4d4350921673c8e52d92109d0e8b44765c0a86d1214720355f27ee8f5a"
         }
       },
       "why": "Sphere pool with reaction resistance choice by damage type and ranged bonus attack with chosen type; spell ends at zero spheres. Choice at use time and ending are missing.",
@@ -10448,7 +10464,7 @@
           "leavesNote": "No reaction prompt on incoming damage (the player uses it and picks the type); the Thunder sphere data grants Acid; the spell does not end at zero spheres."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "frhof:spell:elminsters-elusion",
