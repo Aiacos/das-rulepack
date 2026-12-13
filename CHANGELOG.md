@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Ravenloft: The Horrors Within: 65 entries a first reading had found incomplete were read again against the engine's
+  source (Ruling R48, never run on this book before); ten are closed as done by the engine or by the item's data (two blind
+  readings). The book is at 81%. No rule changes.
+- What a reader is told about the engine's `blocksHealing` now includes the trait with no effect (the creature itself);
+  `sharesSpace` and the Multiattack plan are described too.
+
 ## 0.8.7 — 2026-12-13 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). 526 rules (464 played, 62 validated only). Released at the owner's

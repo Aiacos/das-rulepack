@@ -50,7 +50,8 @@ export const WARD_KEYS = Object.freeze({
   wardsAtZero: key("The first time damage would drop the bearer of an effect of the item to 0 hit points, it drops to 1"
     + " instead and that effect is removed.", "engine adapter/ward.mjs"),
   blocksHealing: key("The bearer of an effect of the item (`true`: any of its effects; a list: those effects) regains no"
-    + " hit points while it lasts.", "engine runtime/cantrips.mjs"),
+    + " hit points while it lasts. On an item that has no effect at all, `true` is about the creature that carries the item"
+    + " itself: it regains no hit points (engine core/health/healing-block.mjs).", "engine runtime/cantrips.mjs"),
   blocksTempHp: key("The bearer of an effect of the item (`true`: any of its effects, and also the creature that carries"
     + " the item itself; a list: those effects only) gains no temporary hit points.", "engine runtime/cantrips.mjs")
 });

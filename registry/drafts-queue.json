@@ -1335,136 +1335,11 @@
     "reoffered": true
   },
   {
-    "key": "rhw:feature:warlock/undead-patron/3/form-of-dread",
-    "reason": "identifier is DAS · Core's: a person decides inCore",
-    "by": "drafter-p1-10",
-    "why": "the fear rider lasts to the end of the warlock's next turn, once a turn; the hit trigger and form ending are manual",
-    "confidence": 0.7,
-    "draft": {
-      "handledIn": "table",
-      "adds": "The avatar's fear lasts until the end of the warlock's next turn, once per turn.",
-      "entry": {
-        "effectEnds": {
-          "3K2zIjA7tFdREiJA": "casterTurnEnd"
-        },
-        "usageLimits": {
-          "Oqz9j7aHHPnRKdD9": {
-            "oncePerTurn": true
-          }
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "condition": {
-              "applied": "frightened"
-            }
-          }
-        },
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "ends": "casterTurnEnd"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "table-ruling",
-          "count": 1
-        },
-        {
-          "given": {},
-          "expect": {
-            "condition": {
-              "ended": "frightened"
-            }
-          },
-          "because": "no-key"
-        },
-        {
-          "unexpressed": "no-key",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
     "key": "rhw:feature:warlock/undead-patron/6/grave-touched",
     "reason": "person",
     "by": "drafter-p1-10",
     "why": "only the necrotic resistance bypass has a key and nothing can assert it; the type swap and extra die have none",
     "confidence": 0.8
-  },
-  {
-    "key": "rhw:item:coward-spirit",
-    "reason": "identifier is DAS · Core's: a person decides inCore",
-    "by": "drafter-p1-10",
-    "why": "the effect lacks the frightened status, its end at the user's next turn start and the action-or-bonus limit",
-    "confidence": 0.75,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Failing the save frightens the creature to the user's next turn, one action or bonus action only.",
-      "entry": {
-        "effectStatuses": {
-          "HKUw9TEea19fIOjW": [
-            "frightened"
-          ]
-        },
-        "effectEnds": {
-          "HKUw9TEea19fIOjW": "casterTurnStart"
-        },
-        "actionOrBonus": [
-          "HKUw9TEea19fIOjW"
-        ],
-        "zoneAffects": "enemy"
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "condition": {
-              "applied": "frightened"
-            }
-          }
-        },
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "ends": "casterTurnStart"
-          }
-        },
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "denies": "actionAndBonus"
-          }
-        },
-        {
-          "given": {},
-          "expect": {
-            "affects": "enemies"
-          }
-        }
-      ]
-    }
   },
   {
     "key": "rhw:item:feral-pounce",
@@ -1528,65 +1403,12 @@
     "confidence": 0.75
   },
   {
-    "key": "rhw:item:shade-spirit",
-    "reason": "identifier is DAS · Core's: a person decides inCore",
-    "by": "drafter-p1-10",
-    "why": "invisibility ends at the end of the bearer's next turn or on attacking, dealing damage or casting; the burst on ending has no key",
-    "confidence": 0.75,
-    "draft": {
-      "handledIn": "table",
-      "adds": "The invisibility lapses after the bearer's next turn, or once it attacks, harms or casts.",
-      "entry": {
-        "effectEnds": {
-          "fzN2X69eyByhtaYu": "bearerTurnEnd"
-        },
-        "breaksOn": [
-          "attack",
-          "damage",
-          "spell"
-        ]
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {},
-          "expect": {
-            "condition": {
-              "applied": "invisible"
-            }
-          }
-        },
-        {
-          "given": {},
-          "expect": {
-            "ends": "bearerTurnEnd"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "no-key",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
     "key": "rhw:item:soul-trinkets",
     "reason": "person",
     "by": "drafter-p1-10",
     "why": "the advantage depends on trinkets left, the free use rides on another feature, and the query is out of combat: no key",
     "confidence": 0.85,
     "reoffered": true
-  },
-  {
-    "key": "rhw:item:vampiric-bite",
-    "reason": "person",
-    "by": "drafter-w14-03",
-    "why": "the empowerments scale with damage dealt and exclude some creature types by choice; no key says either",
-    "confidence": 0.85
   },
   {
     "key": "rhw:monster:azalin-rex/legendary/eldritch-teleport",
@@ -1794,14 +1616,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:lord-soth-of-sithicus/action/marshal-undead",
-    "reason": "person",
-    "by": "drafter-w14-07",
-    "why": "an aura of advantage for chosen undead allies, but the item has no effect for an aura to copy and monster data cannot be fixed",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:lord-soth-of-sithicus/legendary/punish",
     "reason": "person",
     "by": "drafter-w14-07",
@@ -1853,14 +1667,6 @@
     "by": "drafter-rhw3-02",
     "why": "the burst fires when she reverts at a hit-point threshold and the form change: no moment or key; the fright is data",
     "confidence": 0.8
-  },
-  {
-    "key": "rhw:monster:ramya-vasavadan/action/marshal-undead",
-    "reason": "person",
-    "by": "drafter-w14-08",
-    "why": "aura of advantage for chosen undead allies needs an effect the item lacks; no key creates one",
-    "confidence": 0.8,
-    "reoffered": true
   },
   {
     "key": "rhw:monster:ramya-vasavadan/legendary/lunge",
@@ -1920,14 +1726,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:relentless-juggernaut/trait/regeneration",
-    "reason": "code",
-    "by": "drafter-w14-08",
-    "why": "healing switched off for a turn after radiant or critical damage needs state across turns",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:relentless-slasher/legendary/vanishing-strike",
     "reason": "person",
     "by": "drafter-rhw5-01",
@@ -1940,53 +1738,6 @@
     "by": "drafter-w14-08",
     "why": "resistances held only while he is bloodied: no key ties them to his own hit points",
     "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:saidra-dhonaire/legendary/shadow-veil",
-    "reason": "low-confidence",
-    "by": "drafter-w14-08",
-    "why": "self invisibility ends at her next turn start or once she deals damage; the effect is flagged transfer in the data, which a person must check",
-    "confidence": 0.6,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Her invisibility ends at the start of her next turn, or as soon as she deals damage.",
-      "entry": {
-        "effectEnds": {
-          "3FJI2gtOiaXvSxrs": "casterTurnStart"
-        },
-        "breaksOn": [
-          "damage"
-        ]
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {},
-          "expect": {
-            "affects": "self"
-          }
-        },
-        {
-          "given": {},
-          "expect": {
-            "ends": "casterTurnStart"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "no-key",
-          "count": 1
-        },
-        {
-          "unexpressed": "use-limit",
-          "count": 1
-        }
-      ]
-    },
     "reoffered": true
   },
   {

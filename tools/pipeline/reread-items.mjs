@@ -80,8 +80,22 @@ const isObject = (v) => v !== null && typeof v === "object" && !Array.isArray(v)
 const isItemKind = (r, unreadMonster) => typeof r?.kind === "string" && r.kind !== "sense"
   && (r.kind !== "monster" || (typeof unreadMonster === "function" && unreadMonster(r) === true));
 
+/**
+ * Engine rule keys no drafter writes, described for the rereader from the engine's own documentation of its entries
+ * (core/content/content.mjs): without a description a reader can only be unsure of what the engine does.
+ */
+const READ_ONLY_KEYS = Object.freeze({
+  sharesSpace: "The creature that carries the item can enter another creature's space and stop there (`enter`); with"
+    + " `mutual`, other creatures can enter and stop in its space too.",
+  multiattack: "The engine reads the Multiattack's text into a plan (how many uses, of which items, with which"
+    + " alternatives, swaps and extra uses) and lets exactly those uses pass within the one action. When the reading"
+    + " shows `entry.multiattackPlan`, that is the plan read for this actor; a group whose `items` is empty fits nothing"
+    + " on the sheet."
+});
+
 /** The short definition of a rule key (the drafter keys' of zones.mjs, wards.mjs, reactions.mjs), or NO_DEFINITION. */
 export function ruleKeyMeaning(key) {
+  if (Object.hasOwn(READ_ONLY_KEYS, key)) return READ_ONLY_KEYS[key];
   for (const table of [ZONE_KEYS, WARD_KEYS, REACTION_KEYS]) {
     if (Object.hasOwn(table, key) && typeof table[key]?.means === "string") return table[key].means;
   }
