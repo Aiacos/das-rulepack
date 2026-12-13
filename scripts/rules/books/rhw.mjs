@@ -800,6 +800,46 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-loup-garou-multiattack",
+    "name": "Multiattack",
+    "page": 252,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Loup Garou",
+    "adds": "Declares the plan by the sheet's own identifiers: a pair of blade or claw strikes mixed freely, one of them swappable for the bite.",
+    "entry": {
+      "multiattackPlan": {
+        "options": [
+          [
+            {
+              "n": 2,
+              "refs": [
+                "identifier:longsword",
+                "identifier:rend"
+              ]
+            }
+          ]
+        ],
+        "replace": [
+          {
+            "n": 1,
+            "refs": [
+              "identifier:bite"
+            ]
+          }
+        ]
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "rhw-madam-eva-apocalyptic-visions",
     "name": "Apocalyptic Visions",
     "page": 253,

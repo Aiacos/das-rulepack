@@ -1589,14 +1589,6 @@
     "confidence": 0.85
   },
   {
-    "key": "rhw:monster:ankhtepot/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-05",
-    "why": "swapping one attack for a spell cast: no drafter key composes a multiattack",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:azalin-rex/legendary/eldritch-teleport",
     "reason": "person",
     "by": "drafter-rhw5-01",
@@ -1612,27 +1604,11 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:bodytaker-plant/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-05",
-    "why": "swapping one attack for another action: no drafter key composes a multiattack",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:carrionette/action/silver-needle",
     "reason": "person",
     "by": "drafter-rhw3-01",
     "why": "the save only applies to humanoids not yet cursed; the item's save applies its effect to anyone and no key gates the save itself",
     "confidence": 0.75
-  },
-  {
-    "key": "rhw:monster:chakuna/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-05",
-    "why": "a mix of attacks with an optional swap: no drafter key composes a multiattack",
-    "confidence": 0.85,
-    "reoffered": true
   },
   {
     "key": "rhw:monster:chakuna/legendary/pounce",
@@ -1772,20 +1748,6 @@
     "confidence": 0.85
   },
   {
-    "key": "rhw:monster:inquisitor-of-the-tome/action/multiattack",
-    "reason": "person",
-    "by": "drafter-rhw3-01",
-    "why": "a multiattack sequence with a spell swap: no drafter key",
-    "confidence": 0.9
-  },
-  {
-    "key": "rhw:monster:ivan-dilisnya/action/multiattack",
-    "reason": "person",
-    "by": "drafter-rhw3-02",
-    "why": "attack count and swapping one attack for another action: no drafter key says either",
-    "confidence": 0.85
-  },
-  {
     "key": "rhw:monster:jiangshi/action/consume-energy",
     "reason": "person",
     "by": "drafter-w14-07",
@@ -1856,27 +1818,11 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:loup-garou/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-07",
-    "why": "multiattack with a swap for another attack: no drafter key",
-    "confidence": 0.9,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:loup-garou/legendary/surprise-bite",
     "reason": "person",
     "by": "drafter-rhw3-02",
     "why": "a form change then a chained bite, with a reuse limit: no drafter key for any of them",
     "confidence": 0.85
-  },
-  {
-    "key": "rhw:monster:mi-go/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-07",
-    "why": "multiattack with a swap for another action: no drafter key",
-    "confidence": 0.9,
-    "reoffered": true
   },
   {
     "key": "rhw:monster:mi-go/action/pincer",
@@ -1887,26 +1833,10 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:mist-horror/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-07",
-    "why": "multiattack with a swap for a spell: no drafter key",
-    "confidence": 0.9,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:mist-horror/trait/one-with-the-mists",
     "reason": "person",
     "by": "drafter-w14-07",
     "why": "conditions toggled by standing in fog or mist: no fact says where the creature stands",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:mist-wanderer/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-08",
-    "why": "swapping one attack for a spell use: no drafter key",
     "confidence": 0.85,
     "reoffered": true
   },
@@ -1923,14 +1853,6 @@
     "by": "drafter-rhw3-02",
     "why": "the burst fires when she reverts at a hit-point threshold and the form change: no moment or key; the fright is data",
     "confidence": 0.8
-  },
-  {
-    "key": "rhw:monster:nightgaunt/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-08",
-    "why": "swapping one attack for another action: no drafter key",
-    "confidence": 0.85,
-    "reoffered": true
   },
   {
     "key": "rhw:monster:ramya-vasavadan/action/marshal-undead",
@@ -2076,14 +1998,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:shoggoth/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-08",
-    "why": "swapping one attack for another action: no drafter key",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:shoggoth/action/pseudopod",
     "reason": "person",
     "by": "drafter-rhw3-02",
@@ -2103,14 +2017,6 @@
     "by": "drafter-w14-09",
     "why": "disadvantage only on saves against one condition: saveAdvantage has no disadvantage twin",
     "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:strahd-skeleton/action/multiattack",
-    "reason": "engine",
-    "by": "drafter-w14-09",
-    "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
-    "confidence": 0.85,
     "reoffered": true
   },
   {

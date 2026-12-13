@@ -6921,16 +6921,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-06",
-          "at": "2026-12-01T10:51:45.144Z",
-          "confidence": 0.75
+          "by": "rule",
+          "at": "2026-12-13T22:21:51.075Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Multiattack with one attack replaceable by a spell cast; swap needs an entry.",
+            "triaged": {
+              "by": "triage-w14-06",
+              "at": "2026-12-01T10:51:45.144Z",
+              "confidence": 0.75
+            }
+          },
+          "reread": {
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "c8535fa728c1b62ef0cb37207c41b6bf71eeb55a3fedaaeeef176cdd6ffd07a9"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r16s1",
+              "at": "2026-12-13T22:22:47.819Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "c8535fa728c1b62ef0cb37207c41b6bf71eeb55a3fedaaeeef176cdd6ffd07a9"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Multiattack with one attack replaceable by a spell cast; swap needs an entry.",
       "state": "triaged"
     },
     {
@@ -8566,16 +8596,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-06",
-          "at": "2026-12-01T10:51:45.144Z",
-          "confidence": 0.75
+          "by": "rule",
+          "at": "2026-12-13T22:21:51.075Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Multiattack with one attack replaceable by another action; swap needs an entry.",
+            "triaged": {
+              "by": "triage-w14-06",
+              "at": "2026-12-01T10:51:45.144Z",
+              "confidence": 0.75
+            }
+          },
+          "reread": {
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "22a1ecd5e8726564d0b9690e221c4a6c1d243a415e4e209f20e87b581d5e4c81"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r16s1",
+              "at": "2026-12-13T22:22:47.819Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "22a1ecd5e8726564d0b9690e221c4a6c1d243a415e4e209f20e87b581d5e4c81"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Multiattack with one attack replaceable by another action; swap needs an entry.",
       "state": "triaged"
     },
     {
@@ -10599,16 +10659,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-07",
-          "at": "2026-12-01T10:51:45.712Z",
-          "confidence": 0.75
+          "by": "rule",
+          "at": "2026-12-13T22:21:51.075Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Multiattack with a variable mix of two attacks and an optional swap of one for Bite.",
+            "triaged": {
+              "by": "triage-w14-07",
+              "at": "2026-12-01T10:51:45.712Z",
+              "confidence": 0.75
+            }
+          },
+          "reread": {
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "a6bf4fe472c2bc17b8979ebcd2890aaeaa95d2fbfe28ded9cfed9728b96240c0"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r16s1",
+              "at": "2026-12-13T22:22:47.819Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "a6bf4fe472c2bc17b8979ebcd2890aaeaa95d2fbfe28ded9cfed9728b96240c0"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Multiattack with a variable mix of two attacks and an optional swap of one for Bite.",
       "state": "triaged"
     },
     {
@@ -11364,6 +11454,14 @@
           "at": "2026-12-01T10:51:45.712Z",
           "confidence": 0.75
         },
+        "played": {
+          "at": "2026-12-13T22:05:38.566Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-cthulhu-action-multiattack",
+          "client": "gm",
+          "rule": "6afac2d67ec80e475f45171e52b2e7f175a437d067f6616d7cabb6d8002a9595"
+        },
         "reading": {
           "at": "2026-12-13T22:01:41.560Z",
           "core": "0.303.0",
@@ -11395,14 +11493,6 @@
           "items": {
             "official": "0d6ba1bceceb7c6a4fceab54ba6d3f77b2c105006644cdcc13ce4a7ba836ff26"
           }
-        },
-        "played": {
-          "at": "2026-12-13T22:05:38.566Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-cthulhu-action-multiattack",
-          "client": "gm",
-          "rule": "6afac2d67ec80e475f45171e52b2e7f175a437d067f6616d7cabb6d8002a9595"
         }
       },
       "hint": "core-generic",
@@ -15746,37 +15836,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
-      "why": "Attack count is fixed, but one attack can be swapped for the bile action; swaps are not in the data.",
-      "hint": "core-generic",
+      "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-09",
-          "at": "2026-12-01T10:51:46.864Z",
-          "confidence": 0.75,
+          "by": "rule",
+          "at": "2026-12-13T22:21:51.075Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count is fixed, but one attack can be swapped for the bile action; swaps are not in the data.",
+            "triaged": {
+              "by": "triage-w14-09",
+              "at": "2026-12-01T10:51:46.864Z",
+              "confidence": 0.75
+            }
+          },
           "reread": {
-            "by": "reader-r13a3",
-            "at": "2026-12-13T19:56:26.004Z",
-            "confidence": 0.7,
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
-              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              "sha": "3f7eb09dc84cc56b71b57df7aa2f822dd9530b0f631c3caebcfb41e5d678f38e"
             },
             "covered": true,
             "coveredBy": "engine",
             "second": {
-              "by": "reader-r13b1",
-              "at": "2026-12-13T19:58:33.544Z",
-              "confidence": 0.65,
+              "by": "reader-r16s1",
+              "at": "2026-12-13T22:22:47.819Z",
+              "confidence": 0.8,
               "view": {
                 "core": "0.303.0",
-                "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+                "sha": "3f7eb09dc84cc56b71b57df7aa2f822dd9530b0f631c3caebcfb41e5d678f38e"
               },
-              "outcome": "second-unsure"
+              "covered": true,
+              "coveredBy": "engine"
             }
           }
         }
       },
+      "hint": "core-generic",
       "state": "triaged"
     },
     {
@@ -17049,6 +17148,14 @@
             }
           }
         },
+        "played": {
+          "at": "2026-12-13T22:07:09.931Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-harkon-lukas-action-multiattack",
+          "client": "gm",
+          "rule": "476e3e1180a7e42a4fc445f7cefcd627ba6d93b9256450f585991c59025169f1"
+        },
         "reading": {
           "at": "2026-12-13T22:01:41.597Z",
           "core": "0.303.0",
@@ -17080,14 +17187,6 @@
           "items": {
             "official": "93f2cc64b2562b5e7433321bd1ec374863a6fb7942f7caac178ecf3621b97b85"
           }
-        },
-        "played": {
-          "at": "2026-12-13T22:07:09.931Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-harkon-lukas-action-multiattack",
-          "client": "gm",
-          "rule": "476e3e1180a7e42a4fc445f7cefcd627ba6d93b9256450f585991c59025169f1"
         }
       },
       "sources": {
@@ -18462,6 +18561,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T22:14:15.730Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-inquisitor-of-the-mind-fire-action-multiattack",
+          "client": "gm",
+          "rule": "761212728ec423182e2fb9a7dc366aa74fd1e6a78b739b61b31e462f2ccbfee5"
+        },
         "reading": {
           "at": "2026-12-13T22:01:41.602Z",
           "core": "0.303.0",
@@ -18493,14 +18600,6 @@
           "items": {
             "official": "672c063ee3acc3c65e2a44155c3e5094d777d50675b02db0d2c7b6f908acac14"
           }
-        },
-        "played": {
-          "at": "2026-12-13T22:14:15.730Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-inquisitor-of-the-mind-fire-action-multiattack",
-          "client": "gm",
-          "rule": "761212728ec423182e2fb9a7dc366aa74fd1e6a78b739b61b31e462f2ccbfee5"
         }
       },
       "why": "Multiattack with a choice of attack type and a swap for casting a spell: variable sequence.",
@@ -19108,33 +19207,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-03",
-          "at": "2026-12-01T11:00:00.130Z",
-          "confidence": 0.82,
-          "first": {
-            "by": "triage-w14-10",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-13T22:21:51.075Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Multiattack that lets one attack be swapped for casting a spell.",
+            "triaged": {
+              "by": "triage-w14s-03",
+              "at": "2026-12-01T11:00:00.130Z",
+              "confidence": 0.82,
+              "first": {
+                "by": "triage-w14-10",
+                "confidence": 0.65
+              }
+            }
           },
           "reread": {
-            "by": "reader-r13a4",
-            "at": "2026-12-13T19:56:27.553Z",
-            "confidence": 0.75,
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
-              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              "sha": "e5d572122cf6942668da5bf6bb6b1e52156e3889c6726a7037754ac83caf567f"
             },
-            "covered": false,
-            "unexpressed": [
-              "use-time-choice"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r16s1",
+              "at": "2026-12-13T22:22:47.819Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "e5d572122cf6942668da5bf6bb6b1e52156e3889c6726a7037754ac83caf567f"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Multiattack that lets one attack be swapped for casting a spell.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -19481,33 +19596,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-03",
-          "at": "2026-12-01T11:00:00.130Z",
-          "confidence": 0.82,
-          "first": {
-            "by": "triage-w14-10",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-13T22:21:51.075Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Multiattack that lets one attack be swapped for a use of another action.",
+            "triaged": {
+              "by": "triage-w14s-03",
+              "at": "2026-12-01T11:00:00.130Z",
+              "confidence": 0.82,
+              "first": {
+                "by": "triage-w14-10",
+                "confidence": 0.65
+              }
+            }
           },
           "reread": {
-            "by": "reader-r13a4",
-            "at": "2026-12-13T19:56:27.553Z",
-            "confidence": 0.75,
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
-              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              "sha": "3166f61755b5e61ff6d00754397a80cce63477155cc0b2c08d7f97f07904a2c9"
             },
-            "covered": false,
-            "unexpressed": [
-              "use-time-choice"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r16s1",
+              "at": "2026-12-13T22:22:47.819Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "3166f61755b5e61ff6d00754397a80cce63477155cc0b2c08d7f97f07904a2c9"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Multiattack that lets one attack be swapped for a use of another action.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -22152,7 +22283,7 @@
       "edition": "2024",
       "owner": "Loup Garou",
       "section": "action",
-      "identifier": "multiattack",
+      "identifier": "rhw-loup-garou-multiattack",
       "page": 252,
       "srd": false,
       "text": {
@@ -22188,7 +22319,8 @@
           },
           "differences": [
             "book-unknown"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -22202,23 +22334,108 @@
           "at": "2026-12-01T10:51:47.980Z",
           "confidence": 0.75,
           "reread": {
-            "by": "reader-r13a4",
-            "at": "2026-12-13T19:56:27.553Z",
-            "confidence": 0.75,
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
-              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              "sha": "12146a66666f09793eaa141f0fee21cbfceb72dbba49b5e293d656047c121a45"
             },
             "covered": false,
             "unexpressed": [
-              "use-time-choice"
+              "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-13T22:23:14.867Z",
+          "core": "0.303.0",
+          "rule": "1e19fca6f0b1e2bfac6e6aafcb71058bbac13f71b1523fbd1b2bdec56b83af04",
+          "item": "046d15758df7642c2bf3913450bc6210d67db70b48d23a8300f82e2c39ede0e4",
+          "delta": [
+            "multiattackPlan"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "multiattack",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T22:23:14.867Z",
+          "core": "0.303.0",
+          "rule": "1e19fca6f0b1e2bfac6e6aafcb71058bbac13f71b1523fbd1b2bdec56b83af04",
+          "emits": "6c83bedaffde3840980f19a7b46baf53197885ade40f217c3639d9a1311cfc2c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "046d15758df7642c2bf3913450bc6210d67db70b48d23a8300f82e2c39ede0e4"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T22:27:09.339Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-loup-garou-action-multiattack",
+          "client": "gm",
+          "rule": "1e19fca6f0b1e2bfac6e6aafcb71058bbac13f71b1523fbd1b2bdec56b83af04"
         }
       },
       "why": "multiattack allowing an attack to be swapped for another one",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "XpPJ4obwe52rHsYZ": "rhw-loup-garou-multiattack"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Declares the plan by the sheet's own identifiers: a pair of blade or claw strikes mixed freely, one of them swappable for the bite.",
+        "entry": {
+          "multiattackPlan": {
+            "options": [
+              [
+                {
+                  "n": 2,
+                  "refs": [
+                    "identifier:longsword",
+                    "identifier:rend"
+                  ]
+                }
+              ]
+            ],
+            "replace": [
+              {
+                "n": 1,
+                "refs": [
+                  "identifier:bite"
+                ]
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r17m-01",
+          "at": "2026-12-13T22:23:04.789Z",
+          "leavesNote": "Which shape the creature is in, and so which of its form-limited attacks it may really pick, stays for the GM to judge."
+        },
+        "origin": "Loup Garou"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:loup-garou/action/rend-dire-wolf-or-hybrid-form-only",
@@ -23317,29 +23534,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-11",
-          "at": "2026-12-01T10:51:47.980Z",
-          "confidence": 0.7,
+          "by": "rule",
+          "at": "2026-12-13T22:21:51.075Z",
+          "was": {
+            "verdict": "entry",
+            "why": "multiattack that lets an attack be swapped for the ray",
+            "triaged": {
+              "by": "triage-w14-11",
+              "at": "2026-12-01T10:51:47.980Z",
+              "confidence": 0.7
+            }
+          },
           "reread": {
-            "by": "reader-r13a4",
-            "at": "2026-12-13T19:56:27.553Z",
-            "confidence": 0.75,
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
-              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              "sha": "e43d317859e4cf0fc0548f963ebbcc72b1e5affc7366b8d46a2f2fb30d16beec"
             },
-            "covered": false,
-            "unexpressed": [
-              "use-time-choice"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r16s1",
+              "at": "2026-12-13T22:22:47.819Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "e43d317859e4cf0fc0548f963ebbcc72b1e5affc7366b8d46a2f2fb30d16beec"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "multiattack that lets an attack be swapped for the ray",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -23683,29 +23916,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-12",
-          "at": "2026-12-01T10:51:48.558Z",
-          "confidence": 0.8,
+          "by": "rule",
+          "at": "2026-12-13T22:21:51.075Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Multiattack lets one attack be swapped for a spell cast: variable attacks.",
+            "triaged": {
+              "by": "triage-w14-12",
+              "at": "2026-12-01T10:51:48.558Z",
+              "confidence": 0.8
+            }
+          },
           "reread": {
-            "by": "reader-r13a4",
-            "at": "2026-12-13T19:56:27.553Z",
-            "confidence": 0.75,
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
-              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              "sha": "d2c2e147cce107761d2a584e2fc0185c66b62cdd7cf13527797baae5b029fe0a"
             },
-            "covered": false,
-            "unexpressed": [
-              "use-time-choice"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r16s1",
+              "at": "2026-12-13T22:22:47.819Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "d2c2e147cce107761d2a584e2fc0185c66b62cdd7cf13527797baae5b029fe0a"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Multiattack lets one attack be swapped for a spell cast: variable attacks.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -24157,29 +24406,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-12",
-          "at": "2026-12-01T10:51:48.558Z",
-          "confidence": 0.8,
+          "by": "rule",
+          "at": "2026-12-13T22:21:51.075Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Multiattack lets one attack be swapped for a spell cast: variable attacks.",
+            "triaged": {
+              "by": "triage-w14-12",
+              "at": "2026-12-01T10:51:48.558Z",
+              "confidence": 0.8
+            }
+          },
           "reread": {
-            "by": "reader-r13a4",
-            "at": "2026-12-13T19:56:27.553Z",
-            "confidence": 0.75,
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
-              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              "sha": "84d8334989028528e8443e5c7c993663e0306a41826c854cb7e057432582066c"
             },
-            "covered": false,
-            "unexpressed": [
-              "use-time-choice"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r16s1",
+              "at": "2026-12-13T22:22:47.819Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "84d8334989028528e8443e5c7c993663e0306a41826c854cb7e057432582066c"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Multiattack lets one attack be swapped for a spell cast: variable attacks.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -26043,19 +26308,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-13",
-          "at": "2026-12-01T10:51:49.112Z",
-          "confidence": 0.75,
-          "keys": [
-            "triggers"
-          ]
+          "by": "rule",
+          "at": "2026-12-13T22:21:51.075Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Two attacks from a set, with an attack swappable for a different action (Ascend): variable swap rule.",
+            "triaged": {
+              "by": "triage-w14-13",
+              "at": "2026-12-01T10:51:49.112Z",
+              "confidence": 0.75,
+              "keys": [
+                "triggers"
+              ]
+            }
+          },
+          "reread": {
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "20b0cb5727387a8d9cdb9fa31a1706aefeb7d8ae6b7fb59aae6f15f9521ae75b"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r16s1",
+              "at": "2026-12-13T22:22:47.819Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "20b0cb5727387a8d9cdb9fa31a1706aefeb7d8ae6b7fb59aae6f15f9521ae75b"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Two attacks from a set, with an attack swappable for a different action (Ascend): variable swap rule.",
       "state": "triaged"
     },
     {
@@ -28458,6 +28753,14 @@
           "at": "2026-12-01T10:51:49.684Z",
           "confidence": 0.85
         },
+        "played": {
+          "at": "2026-12-13T22:10:06.078Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-relentless-nightmare-action-multiattack",
+          "client": "gm",
+          "rule": "0574a6f0f7b8f3b011f5e75e6fc2f69c4ba10e501a1047ba538d875391b1e0d6"
+        },
         "reading": {
           "at": "2026-12-13T22:01:41.643Z",
           "core": "0.303.0",
@@ -28489,14 +28792,6 @@
           "items": {
             "official": "0d2ba75e9622124396f1febd0b9235b6349ac329dd6dbc41d7059804a90fc1a8"
           }
-        },
-        "played": {
-          "at": "2026-12-13T22:10:06.078Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-relentless-nightmare-action-multiattack",
-          "client": "gm",
-          "rule": "0574a6f0f7b8f3b011f5e75e6fc2f69c4ba10e501a1047ba538d875391b1e0d6"
         }
       },
       "hint": "core-generic",
@@ -29439,6 +29734,14 @@
           "at": "2026-12-01T10:51:49.684Z",
           "confidence": 0.85
         },
+        "played": {
+          "at": "2026-12-13T22:11:27.967Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-saidra-dhonaire-action-multiattack",
+          "client": "gm",
+          "rule": "a61ca2a5bd0269f0fef48dc4870ed10edb70c01c9f4895a0daf997712da276cb"
+        },
         "reading": {
           "at": "2026-12-13T22:01:41.646Z",
           "core": "0.303.0",
@@ -29470,14 +29773,6 @@
           "items": {
             "official": "66b3362c20e0076472b95e35b72d1ec40b893b2d67dabc3364c4411675fd13f2"
           }
-        },
-        "played": {
-          "at": "2026-12-13T22:11:27.967Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-saidra-dhonaire-action-multiattack",
-          "client": "gm",
-          "rule": "a61ca2a5bd0269f0fef48dc4870ed10edb70c01c9f4895a0daf997712da276cb"
         }
       },
       "hint": "core-generic",
@@ -30138,16 +30433,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-14",
-          "at": "2026-12-01T10:51:49.684Z",
-          "confidence": 0.85
+          "by": "rule",
+          "at": "2026-12-13T22:21:51.075Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count with one attack replaceable by another action; swap is not handled by data.",
+            "triaged": {
+              "by": "triage-w14-14",
+              "at": "2026-12-01T10:51:49.684Z",
+              "confidence": 0.85
+            }
+          },
+          "reread": {
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "c1143a8fcdf3ed86bfb67511553d35e9e999d731dea31117b4e87835cdd831de"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r16s1",
+              "at": "2026-12-13T22:22:47.819Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "c1143a8fcdf3ed86bfb67511553d35e9e999d731dea31117b4e87835cdd831de"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Attack count with one attack replaceable by another action; swap is not handled by data.",
       "state": "triaged"
     },
     {
@@ -30616,16 +30941,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-14",
-          "at": "2026-12-01T10:51:49.684Z",
-          "confidence": 0.85
+          "by": "rule",
+          "at": "2026-12-13T22:21:51.075Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count with one attack replaceable by another action; swap is not handled by data.",
+            "triaged": {
+              "by": "triage-w14-14",
+              "at": "2026-12-01T10:51:49.684Z",
+              "confidence": 0.85
+            }
+          },
+          "reread": {
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "9215ee71241278b016c6caae1555342fb100de1ba4212c16b6dd33af83954f29"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r16s1",
+              "at": "2026-12-13T22:22:47.819Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "9215ee71241278b016c6caae1555342fb100de1ba4212c16b6dd33af83954f29"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Attack count with one attack replaceable by another action; swap is not handled by data.",
       "state": "triaged"
     },
     {
@@ -31065,6 +31420,14 @@
             }
           }
         },
+        "played": {
+          "at": "2026-12-13T22:12:46.630Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-strahd-von-zarovich-action-multiattack",
+          "client": "gm",
+          "rule": "05301727ab2538626c579d839ad4721c95cb2e6ac63e459fafd3f63a58f817f2"
+        },
         "reading": {
           "at": "2026-12-13T22:01:41.654Z",
           "core": "0.303.0",
@@ -31096,14 +31459,6 @@
           "items": {
             "official": "c5221803d982be83965acbaafaac51f9d2de5b831e78d8ec2aa6d52621a66f54"
           }
-        },
-        "played": {
-          "at": "2026-12-13T22:12:46.630Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-strahd-von-zarovich-action-multiattack",
-          "client": "gm",
-          "rule": "05301727ab2538626c579d839ad4721c95cb2e6ac63e459fafd3f63a58f817f2"
         }
       },
       "sources": {
@@ -32275,11 +32630,25 @@
         "triaged": {
           "by": "triage-w14-15",
           "at": "2026-12-01T10:51:50.238Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "1f36291d0db6844ec66a115521419e512093ee63557af3fac6c9bcb15d406fea"
+            },
+            "covered": false,
+            "unexpressed": [
+              "healing-block",
+              "no-key"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Restriction on regaining HP and temp HP; no effect or engine key in the data.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -32402,11 +32771,25 @@
         "triaged": {
           "by": "triage-w14-15",
           "at": "2026-12-01T10:51:50.238Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "1f36291d0db6844ec66a115521419e512093ee63557af3fac6c9bcb15d406fea"
+            },
+            "covered": false,
+            "unexpressed": [
+              "healing-block",
+              "no-key"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Restriction on regaining HP and temp HP; no effect or engine key in the data.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -33075,37 +33458,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
-      "why": "Multiattack with a variable choice of attacks and using another action.",
-      "hint": "core-generic",
+      "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-15",
-          "at": "2026-12-01T10:51:50.238Z",
-          "confidence": 0.8,
+          "by": "rule",
+          "at": "2026-12-13T22:21:51.075Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Multiattack with a variable choice of attacks and using another action.",
+            "triaged": {
+              "by": "triage-w14-15",
+              "at": "2026-12-01T10:51:50.238Z",
+              "confidence": 0.8
+            }
+          },
           "reread": {
-            "by": "reader-r13a6",
-            "at": "2026-12-13T19:56:30.540Z",
-            "confidence": 0.7,
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
-              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              "sha": "a6668be8713de7ddcb93c586b5f0af787fd6bb6e644d5c8aa3070439d1cba280"
             },
             "covered": true,
             "coveredBy": "engine",
             "second": {
-              "by": "reader-r13b2",
-              "at": "2026-12-13T19:58:34.971Z",
-              "confidence": 0.6,
+              "by": "reader-r16s1",
+              "at": "2026-12-13T22:22:47.819Z",
+              "confidence": 0.8,
               "view": {
                 "core": "0.303.0",
-                "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+                "sha": "a6668be8713de7ddcb93c586b5f0af787fd6bb6e644d5c8aa3070439d1cba280"
               },
-              "outcome": "second-unsure"
+              "covered": true,
+              "coveredBy": "engine"
             }
           }
         }
       },
+      "hint": "core-generic",
       "state": "triaged"
     },
     {
@@ -34039,40 +34431,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
-      "why": "Multiattack lets one attack be swapped for another action",
-      "hint": "core-generic",
+      "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-16",
-          "at": "2026-12-01T10:51:50.797Z",
-          "confidence": 0.8,
-          "keys": [
-            "triggers"
-          ],
+          "by": "rule",
+          "at": "2026-12-13T22:21:51.075Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Multiattack lets one attack be swapped for another action",
+            "triaged": {
+              "by": "triage-w14-16",
+              "at": "2026-12-01T10:51:50.797Z",
+              "confidence": 0.8,
+              "keys": [
+                "triggers"
+              ]
+            }
+          },
           "reread": {
-            "by": "reader-r13a6",
-            "at": "2026-12-13T19:56:30.540Z",
-            "confidence": 0.7,
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
-              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              "sha": "badb4073502fa011b36df197ea6406ac7ef899c416e2129b352f4f9770ca0db0"
             },
             "covered": true,
             "coveredBy": "engine",
             "second": {
-              "by": "reader-r13b2",
-              "at": "2026-12-13T19:58:34.971Z",
-              "confidence": 0.6,
+              "by": "reader-r16s1",
+              "at": "2026-12-13T22:22:47.819Z",
+              "confidence": 0.8,
               "view": {
                 "core": "0.303.0",
-                "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+                "sha": "badb4073502fa011b36df197ea6406ac7ef899c416e2129b352f4f9770ca0db0"
               },
-              "outcome": "second-unsure"
+              "covered": true,
+              "coveredBy": "engine"
             }
           }
         }
       },
+      "hint": "core-generic",
       "state": "triaged"
     },
     {
@@ -36818,37 +37219,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
-      "why": "Multiattack lets one attack be swapped for another action, so a variable sequence.",
-      "hint": "core-generic",
+      "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-17",
-          "at": "2026-12-01T10:51:51.356Z",
-          "confidence": 0.8,
+          "by": "rule",
+          "at": "2026-12-13T22:21:51.075Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Multiattack lets one attack be swapped for another action, so a variable sequence.",
+            "triaged": {
+              "by": "triage-w14-17",
+              "at": "2026-12-01T10:51:51.356Z",
+              "confidence": 0.8
+            }
+          },
           "reread": {
-            "by": "reader-r13a6",
-            "at": "2026-12-13T19:56:30.540Z",
-            "confidence": 0.7,
+            "by": "reader-r16a1",
+            "at": "2026-12-13T22:21:51.075Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
-              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              "sha": "7305d4959604cca3f799d5c391057d49e9d3f789028116860f34b1f1351aa1a3"
             },
             "covered": true,
             "coveredBy": "engine",
             "second": {
-              "by": "reader-r13b2",
-              "at": "2026-12-13T19:58:34.971Z",
-              "confidence": 0.6,
+              "by": "reader-r16s1",
+              "at": "2026-12-13T22:22:47.819Z",
+              "confidence": 0.8,
               "view": {
                 "core": "0.303.0",
-                "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+                "sha": "7305d4959604cca3f799d5c391057d49e9d3f789028116860f34b1f1351aa1a3"
               },
-              "outcome": "second-unsure"
+              "covered": true,
+              "coveredBy": "engine"
             }
           }
         }
       },
+      "hint": "core-generic",
       "state": "triaged"
     },
     {

@@ -115,6 +115,7 @@ export const SOURCES = Object.freeze({
   "WoHnqFrL9QuOcKAM": "efa-sentinel-marshal-longsword",
   "X2TcdltZnddvrAvV": "rhw-ez-davenir-bolster-allies",
   "XgyI7nMMlkBTtKmp": "fraif-cultist-of-bhaal-cursed-blade",
+  "XpPJ4obwe52rHsYZ": "rhw-loup-garou-multiattack",
   "Y4Nr1fWPuaomtwSw": "efa-dreaming-dark-infiltrator-mind-curse",
   "YqW8puLc9i6P8NR5": "tce-beast-of-the-land-charge",
   "ZNTd4mGBAzqn7jkw": "rhw-wereraven-beak-raven-or-hybrid-form-only",

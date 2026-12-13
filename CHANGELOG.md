@@ -2,6 +2,21 @@
 
 ## Unreleased
 
+## 0.8.7 — 2026-12-13 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). 526 rules (464 played, 62 validated only). Released at the owner's
+request with Ravenloft: The Horrors Within at 80%, not complete.
+
+- Ravenloft: The Horrors Within: the Multiattack of Loup Garou, played on DAS · Core 0.303.0. Read live, the engine's
+  plan named attacks that match no item of the sheet (the items carry a form tag in their names); the rule declares the
+  plan by item identifier.
+- Fifteen other Multiattack entries of the book are closed: the engine's plan, read live for each actor, holds everything
+  the text gives (two blind readings).
+
+- Correction to 0.8.6: the Multiattack rule of Relentless Nightmare is redundant. Read live, DAS · Core 0.303.0 already
+  builds the same plan from the text (the item is linked, so its name is never compared); the rule changes nothing and is
+  to be taken out. The six others are confirmed by the same live reading.
+
 ## 0.8.6 — 2026-12-13 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). 525 rules (463 played, 62 validated only). Released at the owner's
