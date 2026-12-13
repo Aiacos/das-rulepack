@@ -109,6 +109,14 @@ Where things are: `README.md` (project, the generated status block "📚 Progres
     in place of another, a component waived, an extra reaction). Record which features were read, and check that the
     item data in the world actually carries what the feature says: an official module may ship the text of a feature
     without applying it. A check that skipped this step is reported as incomplete, not as "correct".
+19. **A release for every completed book.** The pack is released each time a rulebook or a compendium is completed: its
+    row of the README's "📚 Progress by rulebook" block reaches 100%, no record of it left open. A round of work that
+    completes no book is committed and pushed, not released. One exception: a realignment with DAS · Core (a new engine
+    release the pack had to follow: rules withdrawn because the engine now ships them, paths or keys that changed, gate
+    evidence refreshed) is released as soon as it is done and checked, without waiting for a book. A release is the whole
+    procedure, never a tag alone: version in `module.json`, `package.json` and `package-lock.json`, the dated heading in
+    `CHANGELOG.md`, the checks of principle 6, `./build.sh`, CI green on the release commit, then the GitHub release with
+    both files, its notes saying which engine versions it was checked against and what was and was not played on them.
 
 DAS · Core is someone else's project: a change to it goes upstream as an issue or a pull request, following its
 maintainer's conventions, never as a patch applied from this module.
