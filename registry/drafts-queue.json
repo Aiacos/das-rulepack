@@ -1659,14 +1659,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:cthulhu/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-05",
-    "why": "attacks plus a spell cast and a swap: no drafter key composes a multiattack",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:cthulhu/legendary/fold-space",
     "reason": "engine",
     "by": "drafter-w14-05",
@@ -1764,13 +1756,6 @@
     "by": "drafter-rhw3-01",
     "why": "a form change then an attack of another item, with a reuse limit: no key for either",
     "confidence": 0.85
-  },
-  {
-    "key": "rhw:monster:inquisitor-of-the-mind-fire/action/multiattack",
-    "reason": "person",
-    "by": "drafter-rhw3-01",
-    "why": "a multiattack sequence with a spell swap: no drafter key",
-    "confidence": 0.9
   },
   {
     "key": "rhw:monster:inquisitor-of-the-mind-fire/action/silvered-longsword",
@@ -2021,14 +2006,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:relentless-nightmare/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-08",
-    "why": "swapping one attack for another action: no drafter key",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:relentless-slasher/legendary/vanishing-strike",
     "reason": "person",
     "by": "drafter-rhw5-01",
@@ -2040,14 +2017,6 @@
     "reason": "person",
     "by": "drafter-w14-08",
     "why": "resistances held only while he is bloodied: no key ties them to his own hit points",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:saidra-dhonaire/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-08",
-    "why": "swapping one attack for a spell use: no drafter key",
     "confidence": 0.85,
     "reoffered": true
   },

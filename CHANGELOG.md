@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+## 0.8.6 — 2026-12-13 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). 525 rules (463 played, 62 validated only). Released at the owner's
+request with Ravenloft: The Horrors Within at 77%, not complete.
+
+- Ravenloft: The Horrors Within: seven Multiattack rules, each played on DAS · Core 0.303.0 with the official module's
+  actors: Ebonbane, Cthulhu, Harkon Lukas, Inquisitor of the Mind Fire, Relentless Nightmare, Saidra d'Honaire and
+  Strahd von Zarovich. Each declares the plan of the action (the attacks, and the action or spell one of them can be
+  swapped for) where the engine's reading of the text misses the swap or cannot match the sheet's item names.
+- The other sixteen Multiattack entries of the book that were still open were read against the engine's own reader: it
+  reads all of each. They stay open in the registry until two readers close them.
+
 ## 0.8.5 — 2026-12-13 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). 518 rules (456 played, 62 validated only). Released at the owner's

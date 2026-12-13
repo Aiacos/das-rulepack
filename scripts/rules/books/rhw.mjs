@@ -275,6 +275,50 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-cthulhu-multiattack",
+    "name": "Multiattack",
+    "page": 106,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Cthulhu",
+    "adds": "Declares the Multiattack plan: three claw strikes, one of which may be traded for the Tentacle, plus one spell cast on top.",
+    "entry": {
+      "multiattackPlan": {
+        "options": [
+          [
+            {
+              "n": 3,
+              "refs": [
+                "name:eldritch claw"
+              ]
+            }
+          ]
+        ],
+        "replace": [
+          {
+            "n": 1,
+            "refs": [
+              "name:tentacle"
+            ],
+            "of": [
+              "name:eldritch claw"
+            ]
+          }
+        ],
+        "extra": [
+          {
+            "refs": [
+              "name:befuddlement",
+              "name:mind spike"
+            ]
+          }
+        ]
+      }
+    }
+  },
+
+  {
     "identifier": "rhw-cthulhu-warp",
     "name": "Warp",
     "page": 106,
@@ -363,6 +407,43 @@ export const RULES = book(BOOK, [
         "because": "DDB Importer monster features: world ids and generic identifiers"
       }
     ]
+  },
+
+  {
+    "identifier": "rhw-ebonbane-multiattack",
+    "name": "Multiattack",
+    "page": null,
+    "kind": "monster",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwEbonbane00000.GA9PvNBZO0zyXY37"
+    },
+    "handledIn": "table",
+    "origin": "Ebonbane",
+    "adds": "Declares the Multiattack plan so one of the three slashes may be traded for the possession feature inside the same action.",
+    "entry": {
+      "multiattackPlan": {
+        "options": [
+          [
+            {
+              "n": 3,
+              "refs": [
+                "name:darkflame slash"
+              ]
+            }
+          ]
+        ],
+        "replace": [
+          {
+            "n": 1,
+            "refs": [
+              "name:possess dead"
+            ]
+          }
+        ]
+      }
+    }
   },
 
   {
@@ -499,6 +580,43 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-harkon-lukas-multiattack",
+    "name": "Multiattack",
+    "page": 124,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Harkon Lukas",
+    "adds": "Declares the Multiattack plan by the sheet's own feature names: two swipes, one of which may be traded for the bite or the performance.",
+    "entry": {
+      "multiattackPlan": {
+        "options": [
+          [
+            {
+              "n": 2,
+              "refs": [
+                "name:swipe (dire wolf or hybrid form only)",
+                "identifier:swipe"
+              ]
+            }
+          ]
+        ],
+        "replace": [
+          {
+            "n": 1,
+            "refs": [
+              "name:bite (dire wolf or hybrid form only)",
+              "identifier:bite",
+              "name:enthralling performance (humanoid form only)",
+              "identifier:enthralling-performance"
+            ]
+          }
+        ]
+      }
+    }
+  },
+
+  {
     "identifier": "rhw-harkon-lukas-crushing-insult",
     "name": "Crushing Insult",
     "page": 124,
@@ -515,6 +633,47 @@ export const RULES = book(BOOK, [
       "no-key": 1,
       "target-state": 1,
       "use-limit": 1
+    }
+  },
+
+  {
+    "identifier": "rhw-inquisitor-of-the-mind-fire-multiattack",
+    "name": "Multiattack",
+    "page": 272,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Inquisitor of the Mind Fire",
+    "adds": "Declares the Multiattack plan: three sword strikes or three Mind Fire uses, with one slot tradable for a Hold Monster cast.",
+    "entry": {
+      "multiattackPlan": {
+        "options": [
+          [
+            {
+              "n": 3,
+              "refs": [
+                "name:silvered longsword"
+              ]
+            }
+          ],
+          [
+            {
+              "n": 3,
+              "refs": [
+                "name:mind fire"
+              ]
+            }
+          ]
+        ],
+        "replace": [
+          {
+            "n": 1,
+            "refs": [
+              "name:hold monster"
+            ]
+          }
+        ]
+      }
     }
   },
 
@@ -792,6 +951,42 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-relentless-nightmare-multiattack",
+    "name": "Multiattack",
+    "page": 263,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Relentless Nightmare",
+    "adds": "Declares the Multiattack plan by identifier: two spear attacks, one of which may be traded for the exhausting gaze, whatever apostrophe the spear's name is written with.",
+    "entry": {
+      "multiattackPlan": {
+        "options": [
+          [
+            {
+              "n": 2,
+              "refs": [
+                "identifier:haunters-spear",
+                "name:haunter’s spear",
+                "name:haunter's spear"
+              ]
+            }
+          ]
+        ],
+        "replace": [
+          {
+            "n": 1,
+            "refs": [
+              "identifier:exhausting-gaze",
+              "name:exhausting gaze"
+            ]
+          }
+        ]
+      }
+    }
+  },
+
+  {
     "identifier": "rhw-rudolph-van-richten-silver-sword-cane",
     "name": "Silver Sword Cane",
     "page": 264,
@@ -809,6 +1004,38 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-saidra-dhonaire-multiattack",
+    "name": "Multiattack",
+    "page": 72,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Declares the plan: three bursts per Multiattack, one of which may be traded for a casting from her Spellcasting feature.",
+    "entry": {
+      "multiattackPlan": {
+        "options": [
+          [
+            {
+              "n": 3,
+              "refs": [
+                "name:necrotic burst"
+              ]
+            }
+          ]
+        ],
+        "replace": [
+          {
+            "n": 1,
+            "refs": [
+              "name:spellcasting"
+            ]
+          }
+        ]
+      }
+    }
+  },
+
+  {
     "identifier": "rhw-shoggoth-suction-burst",
     "name": "Suction Burst",
     "page": 266,
@@ -820,6 +1047,42 @@ export const RULES = book(BOOK, [
     "entry": {
       "effectEnds": {
         "wpXDGfPuQMjlX3nY": "bearerTurnEnd"
+      }
+    }
+  },
+
+  {
+    "identifier": "rhw-strahd-von-zarovich-multiattack",
+    "name": "Multiattack",
+    "page": 42,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Strahd von Zarovich",
+    "adds": "Declares the Multiattack plan: two Death Strikes, one of which may be traded for his bite or a Fireball cast, all inside the same action.",
+    "entry": {
+      "multiattackPlan": {
+        "options": [
+          [
+            {
+              "n": 2,
+              "refs": [
+                "name:death strike"
+              ]
+            }
+          ]
+        ],
+        "replace": [
+          {
+            "n": 1,
+            "refs": [
+              "name:bite (bat or vampire form only)",
+              "identifier:bite",
+              "name:fireball",
+              "identifier:fireball"
+            ]
+          }
+        ]
       }
     }
   },

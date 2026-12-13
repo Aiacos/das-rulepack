@@ -11330,7 +11330,7 @@
       "edition": "2024",
       "owner": "Cthulhu",
       "section": "action",
-      "identifier": "multiattack",
+      "identifier": "rhw-cthulhu-multiattack",
       "page": 106,
       "srd": false,
       "text": {
@@ -11363,11 +11363,100 @@
           "by": "triage-w14-07",
           "at": "2026-12-01T10:51:45.712Z",
           "confidence": 0.75
+        },
+        "reading": {
+          "at": "2026-12-13T22:01:41.560Z",
+          "core": "0.303.0",
+          "rule": "6afac2d67ec80e475f45171e52b2e7f175a437d067f6616d7cabb6d8002a9595",
+          "item": "0d6ba1bceceb7c6a4fceab54ba6d3f77b2c105006644cdcc13ce4a7ba836ff26",
+          "delta": [
+            "multiattackPlan"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "multiattack",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T22:01:41.560Z",
+          "core": "0.303.0",
+          "rule": "6afac2d67ec80e475f45171e52b2e7f175a437d067f6616d7cabb6d8002a9595",
+          "emits": "7d2a4ba9e32073c71d89cd7b9587c9296c86dde00458b047831c8982befc865e",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "0d6ba1bceceb7c6a4fceab54ba6d3f77b2c105006644cdcc13ce4a7ba836ff26"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T22:05:38.566Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-cthulhu-action-multiattack",
+          "client": "gm",
+          "rule": "6afac2d67ec80e475f45171e52b2e7f175a437d067f6616d7cabb6d8002a9595"
         }
       },
       "hint": "core-generic",
       "why": "Multiattack mixing Claw attacks with a spellcasting action and an optional swap for Tentacle.",
-      "state": "triaged"
+      "sources": {
+        "em0NMq8buG87RC0X": "rhw-cthulhu-multiattack"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Declares the Multiattack plan: three claw strikes, one of which may be traded for the Tentacle, plus one spell cast on top.",
+        "entry": {
+          "multiattackPlan": {
+            "options": [
+              [
+                {
+                  "n": 3,
+                  "refs": [
+                    "name:eldritch claw"
+                  ]
+                }
+              ]
+            ],
+            "replace": [
+              {
+                "n": 1,
+                "refs": [
+                  "name:tentacle"
+                ],
+                "of": [
+                  "name:eldritch claw"
+                ]
+              }
+            ],
+            "extra": [
+              {
+                "refs": [
+                  "name:befuddlement",
+                  "name:mind spike"
+                ]
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r16m-02",
+          "at": "2026-12-13T22:01:20.247Z",
+          "leavesNote": "Which spell is cast (the stronger one only while it still has a use) and its slot level stay with the GM."
+        },
+        "origin": "Cthulhu"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:cthulhu/action/spellcasting",
@@ -13234,7 +13323,7 @@
       "edition": "2024",
       "owner": "Ebonbane",
       "section": "action",
-      "identifier": "multiattack",
+      "identifier": "rhw-ebonbane-multiattack",
       "page": null,
       "srd": false,
       "text": {
@@ -13290,9 +13379,87 @@
               "outcome": "second-unsure"
             }
           }
+        },
+        "played": {
+          "at": "2026-12-13T21:55:22.815Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-ebonbane-action-multiattack",
+          "client": "gm",
+          "rule": "4c02d229735abc5ba7c59da9c34b26b31e2087e406d3ba9cfedab5a6dffc32a6"
+        },
+        "reading": {
+          "at": "2026-12-13T21:51:27.585Z",
+          "core": "0.303.0",
+          "rule": "4c02d229735abc5ba7c59da9c34b26b31e2087e406d3ba9cfedab5a6dffc32a6",
+          "item": "41e35717e2fb096010cc6f51c28a4dac53ffeffc12a77fd1ff5f8a1867c26971",
+          "delta": [
+            "multiattackPlan"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "multiattack",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T21:51:27.585Z",
+          "core": "0.303.0",
+          "rule": "4c02d229735abc5ba7c59da9c34b26b31e2087e406d3ba9cfedab5a6dffc32a6",
+          "emits": "4ae6ea34467c68cbcb34c1ce68f03ed8e296113f05329bb56a2570c45deb0d59",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "41e35717e2fb096010cc6f51c28a4dac53ffeffc12a77fd1ff5f8a1867c26971"
+          }
         }
       },
-      "state": "triaged"
+      "sources": {
+        "GA9PvNBZO0zyXY37": "rhw-ebonbane-multiattack"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Declares the Multiattack plan so one of the three slashes may be traded for the possession feature inside the same action.",
+        "entry": {
+          "multiattackPlan": {
+            "options": [
+              [
+                {
+                  "n": 3,
+                  "refs": [
+                    "name:darkflame slash"
+                  ]
+                }
+              ]
+            ],
+            "replace": [
+              {
+                "n": 1,
+                "refs": [
+                  "name:possess dead"
+                ]
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r15m-03",
+          "at": "2026-12-13T21:51:17.608Z",
+          "leavesNote": "Whether the possession feature is available (its uses or recharge) and the choice of corpse stay with the GM."
+        },
+        "origin": "Ebonbane"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:ebonbane/action/possess-dead",
@@ -16825,7 +16992,7 @@
       "edition": "2024",
       "owner": "Harkon Lukas",
       "section": "action",
-      "identifier": "multiattack",
+      "identifier": "rhw-harkon-lukas-multiattack",
       "page": 124,
       "srd": false,
       "text": {
@@ -16881,9 +17048,91 @@
               "outcome": "second-unsure"
             }
           }
+        },
+        "reading": {
+          "at": "2026-12-13T22:01:41.597Z",
+          "core": "0.303.0",
+          "rule": "476e3e1180a7e42a4fc445f7cefcd627ba6d93b9256450f585991c59025169f1",
+          "item": "93f2cc64b2562b5e7433321bd1ec374863a6fb7942f7caac178ecf3621b97b85",
+          "delta": [
+            "multiattackPlan"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "multiattack",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T22:01:41.597Z",
+          "core": "0.303.0",
+          "rule": "476e3e1180a7e42a4fc445f7cefcd627ba6d93b9256450f585991c59025169f1",
+          "emits": "86e15a514324770706287e468ddf25377feda0bf208b4ae5c76f42d4593553d2",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "93f2cc64b2562b5e7433321bd1ec374863a6fb7942f7caac178ecf3621b97b85"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T22:07:09.931Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-harkon-lukas-action-multiattack",
+          "client": "gm",
+          "rule": "476e3e1180a7e42a4fc445f7cefcd627ba6d93b9256450f585991c59025169f1"
         }
       },
-      "state": "triaged"
+      "sources": {
+        "LcP8nktwp4EpulIE": "rhw-harkon-lukas-multiattack"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Declares the Multiattack plan by the sheet's own feature names: two swipes, one of which may be traded for the bite or the performance.",
+        "entry": {
+          "multiattackPlan": {
+            "options": [
+              [
+                {
+                  "n": 2,
+                  "refs": [
+                    "name:swipe (dire wolf or hybrid form only)",
+                    "identifier:swipe"
+                  ]
+                }
+              ]
+            ],
+            "replace": [
+              {
+                "n": 1,
+                "refs": [
+                  "name:bite (dire wolf or hybrid form only)",
+                  "identifier:bite",
+                  "name:enthralling performance (humanoid form only)",
+                  "identifier:enthralling-performance"
+                ]
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r16m-02",
+          "at": "2026-12-13T22:01:22.414Z",
+          "leavesNote": "Which form he is in, and so which of the swipe, bite or performance he may really use, stays with the GM."
+        },
+        "origin": "Harkon Lukas"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:harkon-lukas/action/swipe-dire-wolf-or-hybrid-form-only",
@@ -18162,7 +18411,7 @@
       "edition": "2024",
       "owner": "Inquisitor of the Mind Fire",
       "section": "action",
-      "identifier": "multiattack",
+      "identifier": "rhw-inquisitor-of-the-mind-fire-multiattack",
       "page": 272,
       "srd": false,
       "text": {
@@ -18212,11 +18461,97 @@
               "use-time-choice"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-13T22:01:41.602Z",
+          "core": "0.303.0",
+          "rule": "761212728ec423182e2fb9a7dc366aa74fd1e6a78b739b61b31e462f2ccbfee5",
+          "item": "672c063ee3acc3c65e2a44155c3e5094d777d50675b02db0d2c7b6f908acac14",
+          "delta": [
+            "multiattackPlan"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "multiattack",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T22:01:41.602Z",
+          "core": "0.303.0",
+          "rule": "761212728ec423182e2fb9a7dc366aa74fd1e6a78b739b61b31e462f2ccbfee5",
+          "emits": "ec3eeb48505d21d87478595f511ed766d6bacfcbc278945b455bc202a8a87a8a",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "672c063ee3acc3c65e2a44155c3e5094d777d50675b02db0d2c7b6f908acac14"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T22:14:15.730Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-inquisitor-of-the-mind-fire-action-multiattack",
+          "client": "gm",
+          "rule": "761212728ec423182e2fb9a7dc366aa74fd1e6a78b739b61b31e462f2ccbfee5"
         }
       },
       "why": "Multiattack with a choice of attack type and a swap for casting a spell: variable sequence.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "bGAsFeY64xKifqZq": "rhw-inquisitor-of-the-mind-fire-multiattack"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Declares the Multiattack plan: three sword strikes or three Mind Fire uses, with one slot tradable for a Hold Monster cast.",
+        "entry": {
+          "multiattackPlan": {
+            "options": [
+              [
+                {
+                  "n": 3,
+                  "refs": [
+                    "name:silvered longsword"
+                  ]
+                }
+              ],
+              [
+                {
+                  "n": 3,
+                  "refs": [
+                    "name:mind fire"
+                  ]
+                }
+              ]
+            ],
+            "replace": [
+              {
+                "n": 1,
+                "refs": [
+                  "name:hold monster"
+                ]
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r16m-03",
+          "at": "2026-12-13T22:01:24.534Z",
+          "leavesNote": "Whether a Hold Monster casting is still available (its daily uses) and the targets of each use stay with the GM."
+        },
+        "origin": "Inquisitor of the Mind Fire"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:inquisitor-of-the-mind-fire/action/silvered-longsword",
@@ -28089,7 +28424,7 @@
       "edition": "2024",
       "owner": "Relentless Nightmare",
       "section": "action",
-      "identifier": "multiattack",
+      "identifier": "rhw-relentless-nightmare-multiattack",
       "page": 263,
       "srd": false,
       "text": {
@@ -28122,11 +28457,92 @@
           "by": "triage-w14-14",
           "at": "2026-12-01T10:51:49.684Z",
           "confidence": 0.85
+        },
+        "reading": {
+          "at": "2026-12-13T22:01:41.643Z",
+          "core": "0.303.0",
+          "rule": "0574a6f0f7b8f3b011f5e75e6fc2f69c4ba10e501a1047ba538d875391b1e0d6",
+          "item": "0d2ba75e9622124396f1febd0b9235b6349ac329dd6dbc41d7059804a90fc1a8",
+          "delta": [
+            "multiattackPlan"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "multiattack",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T22:01:41.643Z",
+          "core": "0.303.0",
+          "rule": "0574a6f0f7b8f3b011f5e75e6fc2f69c4ba10e501a1047ba538d875391b1e0d6",
+          "emits": "b3189383d6ffa6476fdb5b2ab4d76313ebdfb45e8f74c038b876dce77e17d710",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "0d2ba75e9622124396f1febd0b9235b6349ac329dd6dbc41d7059804a90fc1a8"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T22:10:06.078Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-relentless-nightmare-action-multiattack",
+          "client": "gm",
+          "rule": "0574a6f0f7b8f3b011f5e75e6fc2f69c4ba10e501a1047ba538d875391b1e0d6"
         }
       },
       "hint": "core-generic",
       "why": "Attack count fixed but one attack may be swapped for another action; the data has no swap handling.",
-      "state": "triaged"
+      "sources": {
+        "NougO4ghmlVxJCDo": "rhw-relentless-nightmare-multiattack"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Declares the Multiattack plan by identifier: two spear attacks, one of which may be traded for the exhausting gaze, whatever apostrophe the spear's name is written with.",
+        "entry": {
+          "multiattackPlan": {
+            "options": [
+              [
+                {
+                  "n": 2,
+                  "refs": [
+                    "identifier:haunters-spear",
+                    "name:haunter’s spear",
+                    "name:haunter's spear"
+                  ]
+                }
+              ]
+            ],
+            "replace": [
+              {
+                "n": 1,
+                "refs": [
+                  "identifier:exhausting-gaze",
+                  "name:exhausting gaze"
+                ]
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r16m-05",
+          "at": "2026-12-13T22:01:26.936Z",
+          "leavesNote": "Whether the gaze is ready (its recharge or uses) and its targets stay with the GM."
+        },
+        "origin": "Relentless Nightmare"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:relentless-nightmare/legendary/dreamwalk",
@@ -28989,7 +29405,7 @@
       "edition": "2024",
       "owner": "Saidra d’Honaire",
       "section": "action",
-      "identifier": "multiattack",
+      "identifier": "rhw-saidra-dhonaire-multiattack",
       "page": 72,
       "srd": false,
       "text": {
@@ -29022,11 +29438,88 @@
           "by": "triage-w14-14",
           "at": "2026-12-01T10:51:49.684Z",
           "confidence": 0.85
+        },
+        "reading": {
+          "at": "2026-12-13T22:01:41.646Z",
+          "core": "0.303.0",
+          "rule": "a61ca2a5bd0269f0fef48dc4870ed10edb70c01c9f4895a0daf997712da276cb",
+          "item": "66b3362c20e0076472b95e35b72d1ec40b893b2d67dabc3364c4411675fd13f2",
+          "delta": [
+            "multiattackPlan"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "multiattack",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T22:01:41.646Z",
+          "core": "0.303.0",
+          "rule": "a61ca2a5bd0269f0fef48dc4870ed10edb70c01c9f4895a0daf997712da276cb",
+          "emits": "d12ae761535c52db62d2b41739cc7d8a1d7bc234ce51d7bad7a5637977288f44",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "66b3362c20e0076472b95e35b72d1ec40b893b2d67dabc3364c4411675fd13f2"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T22:11:27.967Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-saidra-dhonaire-action-multiattack",
+          "client": "gm",
+          "rule": "a61ca2a5bd0269f0fef48dc4870ed10edb70c01c9f4895a0daf997712da276cb"
         }
       },
       "hint": "core-generic",
       "why": "Attack count with one attack replaceable by another action; swap is not handled by data.",
-      "state": "triaged"
+      "sources": {
+        "Ok0SNjp30aj3jYkx": "rhw-saidra-dhonaire-multiattack"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Declares the plan: three bursts per Multiattack, one of which may be traded for a casting from her Spellcasting feature.",
+        "entry": {
+          "multiattackPlan": {
+            "options": [
+              [
+                {
+                  "n": 3,
+                  "refs": [
+                    "name:necrotic burst"
+                  ]
+                }
+              ]
+            ],
+            "replace": [
+              {
+                "n": 1,
+                "refs": [
+                  "name:spellcasting"
+                ]
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r16m-06",
+          "at": "2026-12-13T22:01:29.245Z",
+          "leavesNote": "Which spell she casts, its slot or daily uses, and its targets stay with the GM."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:saidra-dhonaire/action/necrotic-burst",
@@ -30515,7 +31008,7 @@
       "edition": "2024",
       "owner": "Strahd von Zarovich",
       "section": "action",
-      "identifier": "multiattack",
+      "identifier": "rhw-strahd-von-zarovich-multiattack",
       "page": 42,
       "srd": false,
       "text": {
@@ -30571,9 +31064,90 @@
               "outcome": "second-unsure"
             }
           }
+        },
+        "reading": {
+          "at": "2026-12-13T22:01:41.654Z",
+          "core": "0.303.0",
+          "rule": "05301727ab2538626c579d839ad4721c95cb2e6ac63e459fafd3f63a58f817f2",
+          "item": "c5221803d982be83965acbaafaac51f9d2de5b831e78d8ec2aa6d52621a66f54",
+          "delta": [
+            "multiattackPlan"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "multiattack",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T22:01:41.654Z",
+          "core": "0.303.0",
+          "rule": "05301727ab2538626c579d839ad4721c95cb2e6ac63e459fafd3f63a58f817f2",
+          "emits": "b349a12acb47226b24274223d0eb3db9aa303ad01524c41ea9077e97d9b1bfb6",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c5221803d982be83965acbaafaac51f9d2de5b831e78d8ec2aa6d52621a66f54"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T22:12:46.630Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-strahd-von-zarovich-action-multiattack",
+          "client": "gm",
+          "rule": "05301727ab2538626c579d839ad4721c95cb2e6ac63e459fafd3f63a58f817f2"
         }
       },
-      "state": "triaged"
+      "sources": {
+        "0cJitouE00FEAWbI": "rhw-strahd-von-zarovich-multiattack"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Declares the Multiattack plan: two Death Strikes, one of which may be traded for his bite or a Fireball cast, all inside the same action.",
+        "entry": {
+          "multiattackPlan": {
+            "options": [
+              [
+                {
+                  "n": 2,
+                  "refs": [
+                    "name:death strike"
+                  ]
+                }
+              ]
+            ],
+            "replace": [
+              {
+                "n": 1,
+                "refs": [
+                  "name:bite (bat or vampire form only)",
+                  "identifier:bite",
+                  "name:fireball",
+                  "identifier:fireball"
+                ]
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r16m-07",
+          "at": "2026-12-13T22:01:31.427Z",
+          "leavesNote": "Whether the bite is allowed in his current form and whether a Fireball casting is still available stay with the GM."
+        },
+        "origin": "Strahd von Zarovich"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:strahd-von-zarovich/action/spellcasting",
@@ -31409,6 +31983,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T21:24:38.525Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-strigoi-bonus-protective-swarm",
+          "client": "gm",
+          "rule": "efb75afff8948d267fdfbcaaf09119f302c64ff81c3691813085f68b3b425bb3"
+        },
         "reading": {
           "at": "2026-12-13T21:08:27.964Z",
           "core": "0.303.0",
@@ -31440,14 +32022,6 @@
           "items": {
             "official": "98514125c5cdfb74d15542913c5b3f54e7984079e437b224977db5f8b25b0e8a"
           }
-        },
-        "played": {
-          "at": "2026-12-13T21:24:38.525Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-strigoi-bonus-protective-swarm",
-          "client": "gm",
-          "rule": "efb75afff8948d267fdfbcaaf09119f302c64ff81c3691813085f68b3b425bb3"
         }
       },
       "why": "Aura-like swarm with a once-per-turn save on entering or ending turn, concentration and timed poison; needs a rule.",
