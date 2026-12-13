@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- World of Warcraft and Arcana Unleashed read against the engine for the first time (the engine view had no entry for
+  either book: 221 and 89 open entries): 93 are closed as done by the engine or by the item's data (two blind readings),
+  54 and 39. Arcana Unleashed is at 75%, World of Warcraft at 69%. No rule changes.
+
 ## 0.8.8 — 2026-12-14 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). 528 rules (466 played, 62 validated only). Ravenloft: The Horrors

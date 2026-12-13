@@ -89,10 +89,10 @@ A book reaches 100% here when none of its records is open: each one is automated
 | FRAIF | Forgotten Realms: Adventures in Faerûn | 277 | 27 | 13 | 162 | 75 | `███████░░░` 73% |
 | FRHOF | Forgotten Realms: Heroes of Faerûn | 153 | 1 | 39 | 71 | 42 | `███████░░░` 73% |
 | XMM | Monster Manual (2025) | 2147 | 294 | 145 | 1389 | 319 | `█████████░` 85% |
-| AU | Arcana Unleashed | 369 | 40 | 3 | 194 | 132 | `██████░░░░` 64% |
+| AU | Arcana Unleashed | 369 | 77 | 3 | 196 | 93 | `███████░░░` 75% |
 | RHW | Ravenloft: The Horrors Within | 599 | 80 | 45 | 364 | 110 | `████████░░` 82% |
-| WOW | Dungeons & Dragons: World of Warcraft | 1028 | 2 | 34 | 621 | 371 | `██████░░░░` 64% |
-| **Total** | 10 books | **7499** | **1240** | **430** | **4229** | **1600** | `████████░░` 79% |
+| WOW | Dungeons & Dragons: World of Warcraft | 1028 | 51 | 34 | 626 | 317 | `███████░░░` 69% |
+| **Total** | 10 books | **7499** | **1326** | **430** | **4236** | **1507** | `████████░░` 80% |
 
 ### A. Published as an official Foundry VTT module
 
