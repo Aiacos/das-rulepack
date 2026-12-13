@@ -7172,9 +7172,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-13T16:13:19.385Z"
+        }
+      },
+      "why": "a species described by its traits: each trait is a record of its own",
+      "state": "triaged"
     },
     {
       "key": "vrgr:species:dhampir/ancestral-legacy",
@@ -7344,9 +7350,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-13T16:13:19.385Z"
+        }
+      },
+      "why": "a species described by its traits: each trait is a record of its own",
+      "state": "triaged"
     },
     {
       "key": "vrgr:species:hexblood/ancestral-legacy",
@@ -7514,9 +7526,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-13T16:13:19.385Z"
+        }
+      },
+      "why": "a species described by its traits: each trait is a record of its own",
+      "state": "triaged"
     },
     {
       "key": "vrgr:species:reborn/ancestral-legacy",

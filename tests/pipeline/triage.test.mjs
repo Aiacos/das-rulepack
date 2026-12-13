@@ -25,10 +25,10 @@ const record = (name, over = {}) => {
     text: { sha256: sha, source: "5etools", chars: 10 }, items: [], verdict: null, evidence: {}, ...rest
   };
 };
-// No text but an official item: something a reader could have verified, so unverifiable (a record with no item either is a
-// placeholder, see rulings.test.mjs).
-const noText = (name) => record(name, {
-  text: null, items: [{ origin: "official", match: "matched", identifier: "x", docId: "d", activities: [], effects: [] }]
+// No text and an importer's item only: nothing to verify it against, so unverifiable (a record with no item either is a
+// placeholder, one with a matched official item is `data`: Ruling R55, see rulings.test.mjs and review-fixes.test.mjs).
+const noText = (name, origin = "ddb-importer") => record(name, {
+  text: null, items: [{ origin, match: "matched", identifier: "x", docId: "d", activities: [], effects: [] }]
 });
 const core = new Set(["in-core"]);
 // A stand-in for the engine's entry keys (core.entryKeys).
@@ -298,6 +298,22 @@ describe("pipeline CLI: triage and ingest on temporary folders", () => {
     saveBook(registry, { book: "TST", records: [record("Dim Glow"), noText("Gone Dark"), record("Cold Snap")] });
   });
   afterEach(() => rmSync(tmp, { recursive: true, force: true }));
+
+  it("triage --no-text judges the textless records only, and turns the rules' own unverifiable into data (R55)", () => {
+    const stale = { ...noText("Plain Blade", "official"), kind: "item", verdict: "unverifiable", why: "the rulebook entry has no text of its own",
+      evidence: { triaged: { by: "rule", at: AT } } };
+    const read = { ...stale, name: "Read Blade", key: stale.key.replace("plain-blade", "read-blade"),
+      evidence: { triaged: { by: "reader-t1", at: AT, confidence: 0.9 } } };
+    saveBook(registry, { book: "TST", records: [record("Dim Glow"), stale, read] });
+    const out = run(["triage", "TST", "--no-text"]);
+    expect(out.status, out.stderr).toBe(0);
+    const [withText, redone, kept] = readBook().records;
+    expect(withText.verdict ?? null).toBeNull();
+    expect(redone).toMatchObject({ verdict: "data", evidence: { triaged: { by: "rule" } } });
+    expect(redone.evidence.triaged.at).not.toBe(AT);
+    expect(kept).toMatchObject({ verdict: "unverifiable", evidence: { triaged: { by: "reader-t1" } } });
+    expect(run(["triage", "TST", "--no-text", "--redo-rule"]).status).toBe(2);
+  });
 
   it("triage and ingest need their environment variables", () => {
     expect(run(["triage", "TST"], { DAS_CORE: "" }).status).toBe(2);

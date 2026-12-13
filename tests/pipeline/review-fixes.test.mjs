@@ -133,6 +133,18 @@ describe("I2: rule-based triage on shared identifiers", () => {
     expect(triage(rec("lost", { text: { sha256: "a".repeat(64), source: "5etools", chars: 1 } })))
       .toEqual({ verdict: "unverifiable", why: "the rulebook text is not in the cache", by: "rule" });
   });
+  it("gives data to a textless item with a matched official item, never to another kind or another origin (R55)", () => {
+    expect(triage(rec("named-otherwise", { kind: "feature", text: null, items: [matched] }))?.verdict).toBe("unverifiable");
+    const OWN = { verdict: "data", why: "no text of its own in the rulebook: the official item's data is the whole entry", by: "rule" };
+    expect(triage(rec("plain-blade", { kind: "item", text: null, items: [matched] }))).toEqual(OWN);
+    expect(triage(rec("plain-blade", { kind: "item", text: null, items: [{ ...matched, origin: "ddb-importer" }, matched] }))).toEqual(OWN);
+    expect(triage(rec("plain-blade", { kind: "item", text: null, items: [{ ...matched, match: "ambiguous" }] }))?.verdict)
+      .toBe("unverifiable");
+    expect(triage(rec("plain-blade", { kind: "item", text: null, items: [{ ...matched, origin: "plutonium" }] }))?.verdict)
+      .toBe("unverifiable");
+    expect(triage(rec("claw", { kind: "monster", owner: "Beast", section: "action", text: null, items: [matched] }))?.verdict)
+      .toBe("unverifiable");
+  });
   it("keeps the hint with a verdict given for the text", () => {
     const m = rec("in-core", { kind: "monster", owner: "Beast", section: "trait", text: null });
     expect(triage(m)).toEqual({ verdict: "unverifiable", why: "the rulebook entry has no text of its own", by: "rule",
@@ -141,8 +153,9 @@ describe("I2: rule-based triage on shared identifiers", () => {
   it("leaves a species shell described by its traits, and none only to the kinds that have nothing else", () => {
     const shell = rec("glimmerkin", { kind: "species", name: "Glimmerkin", text: null, items: [] });
     const trait = rec("dim-sight", { kind: "species", name: "Dim Sight", owner: "Glimmerkin", key: "tst:species:glimmerkin/dim" });
-    expect(triage(shell, [shell, trait])).toBeNull();
-    expect(triage({ ...shell, items: [matched] }, [shell, trait])).toBeNull();
+    const SHELL = { verdict: "none", why: "a species described by its traits: each trait is a record of its own", by: "rule" };
+    expect(triage(shell, [shell, trait])).toEqual(SHELL);
+    expect(triage({ ...shell, items: [matched] }, [shell, trait])).toEqual(SHELL);
     for (const kind of ["item", "feature", "option", "feat", "background", "spell"]) {
       expect(triage(rec("bare", { kind, text: null, items: [] }))?.verdict, kind).toBe("none");
     }

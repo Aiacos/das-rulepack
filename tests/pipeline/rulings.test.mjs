@@ -183,8 +183,10 @@ describe("ruling F: a placeholder with no text and no item is none, by rule", ()
     expect(triage({ ...base, items: [] })?.verdict).toBe("none");
     expect(triage({ ...base, items: [{ origin: "official", match: "absent" }] })?.verdict).toBe("none");
   });
-  it("leaves unverifiable a record without text that has an official item, matched or ambiguous", () => {
+  it("gives data to an item without text whose official item is matched (R55), unverifiable to an ambiguous one", () => {
+
     const matched = { origin: "official", match: "matched", docId: "d", identifier: "x", activities: [], effects: [] };
+    expect(triage({ ...base, kind: "item", items: [matched] })?.verdict).toBe("data");
     expect(triage({ ...base, items: [matched] })?.verdict).toBe("unverifiable");
     expect(triage({ ...base, items: [{ origin: "official", match: "ambiguous", candidates: [], differences: [] }] })?.verdict)
       .toBe("unverifiable");

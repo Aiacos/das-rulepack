@@ -15152,9 +15152,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-13T16:13:03.180Z"
+        }
+      },
+      "why": "a species described by its traits: each trait is a record of its own",
+      "state": "triaged"
     },
     {
       "key": "ggr:species:loxodon/age",
@@ -15522,9 +15528,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-13T16:13:03.180Z"
+        }
+      },
+      "why": "a species described by its traits: each trait is a record of its own",
+      "state": "triaged"
     },
     {
       "key": "ggr:species:simic-hybrid/age",
@@ -15692,9 +15704,15 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-13T16:13:03.180Z"
+        }
+      },
+      "why": "a species described by its traits: each trait is a record of its own",
+      "state": "triaged"
     },
     {
       "key": "ggr:species:vedalken/age",

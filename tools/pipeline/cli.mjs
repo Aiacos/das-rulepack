@@ -26,7 +26,7 @@ import { quotationCheck, ruleIdentifiers, ruleProse, runGates } from "./gates.mj
 import { generate, shippedHeld } from "./generate.mjs";
 import {
   autoTriage, choiceOptions, clip, corePrepass, engineReadingPrepass, ingest, ingestSecond, ingestThird, isReaderHandle,
-  restorePrepass, setByRule, settleUnsure, triageContext, BY
+  restorePrepass, setByRule, settleUnsure, textlessOpen, triageContext, BY
 } from "./triage.mjs";
 import {
   cutBatches, cutDraftBatches, cutReviewBatches, DEFAULT_BATCH_SIZE, DRAFT_BATCH_SIZE, draftReport, draftSkipReason,
@@ -399,14 +399,16 @@ function loadBookOrFail(code) {
 
 // `triage <BOOK>` applies the rules to the records without a verdict; with `--redo-rule` it also re-evaluates the records whose
 // verdict the rules set (never one set by ingest, never a record that has a rule), clearing what the rules no longer give and
-// giving back the previous verdict of a record the pre-pass turned to `core`. With `--core-prepass` it applies the `core` rule
+// giving back the previous verdict of a record the pre-pass turned to `core`.
+// With `--no-text` it judges only the records without a text (Ruling R55): those with no verdict and those the rules left
+// `unverifiable` for having no text of their own; nothing else is touched. With `--core-prepass` it applies the `core` rule
 // alone to the records whose verdict is `entry` or none, whoever set it (triage.mjs corePrepass), and prints, and with
 // `--report <file>` (outside the registry) writes, what it changed with the engine's file and line.
 async function triageCommand(args) {
-  const usage = "Usage: triage <BOOK> [--redo-rule | --core-prepass [--report <file>] | --engine-reading [--report <file>]]";
+  const usage = "Usage: triage <BOOK> [--redo-rule | --no-text | --core-prepass [--report <file>] | --engine-reading [--report <file>]]";
   const positional = [];
   let report = null;
-  const FLAGS = ["--redo-rule", "--core-prepass", "--engine-reading"];
+  const FLAGS = ["--redo-rule", "--no-text", "--core-prepass", "--engine-reading"];
   for (let i = 0; i < args.length; i++) {
     if (args[i] === "--report") {
       report = args[++i];
@@ -414,10 +416,11 @@ async function triageCommand(args) {
     } else if (!FLAGS.includes(args[i])) positional.push(args[i]);
   }
   const redo = args.includes("--redo-rule");
+  const textless = args.includes("--no-text");
   const prepass = args.includes("--core-prepass");
   const reading = args.includes("--engine-reading");
   const [book, ...rest] = positional;
-  if (!book || rest.length || [redo, prepass, reading].filter(Boolean).length > 1 || (report && !prepass && !reading)) {
+  if (!book || rest.length || [redo, textless, prepass, reading].filter(Boolean).length > 1 || (report && !prepass && !reading)) {
     throw new UsageError(usage);
   }
   if (report && (isInside(realPathOf(report), realPathOf(REGISTRY)) || (existsSync(report) && statSync(report).isDirectory()))) {
@@ -438,7 +441,7 @@ async function triageCommand(args) {
   const at = new Date().toISOString();
   if (prepass) return corePrepassCommand(found, { base, all, core, at, report });
 
-  const open = (r) => !r.verdict || (redo && !r.rule && setByRule(r));
+  const open = (r) => (textless ? textlessOpen(r) : !r.verdict || (redo && !r.rule && setByRule(r)));
   const counts = {};
   let cleared = 0;
   let restored = 0;

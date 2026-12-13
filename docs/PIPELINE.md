@@ -36,7 +36,7 @@ excepted.
 |---|---|---|---|---|
 | 1 | Inventory | `npm run inventory -- <BOOK> <kind|all> [--allow-collisions]` | `RULEPACK_DATASET` (not for a Ruling R51 book), `RULEPACK_DUMPS`, `RULEPACK_TEXT` | a person |
 | 1b | Settle a match | `npm run resolve -- <key> <origin> --doc <docId> --because "<one line>"` (see "Settling matches") | `RULEPACK_DUMPS` (`--doc`) | a person |
-| 2a | Triage by rule | `npm run triage -- <BOOK> [--redo-rule \| --core-prepass [--report <file>]]` | `DAS_CORE`, `RULEPACK_TEXT` (`RULEPACK_DUMPS`: a feature's options) | a person |
+| 2a | Triage by rule | `npm run triage -- <BOOK> [--redo-rule \| --no-text \| --core-prepass [--report <file>]]` | `DAS_CORE`, `RULEPACK_TEXT` (`RULEPACK_DUMPS`: a feature's options) | a person |
 | 2a' | Engine reading | `npm run triage -- <BOOK> --engine-reading [--report <file>]` | `DAS_CORE`, `RULEPACK_DUMPS` | a person |
 | 2b | Cut batches | `npm run batch -- triage <BOOK> --out <dir> [--structure <private dir>] [--size 40] [--kind <kind>] [--without-items]` | nothing (`--structure`: `RULEPACK_DUMPS`, and `DAS_CORE` for monster features) | a person |
 | 2c | Read a batch | (no command: a reader agent reads files) | `RULEPACK_TEXT` | the Claude Code session, via reader agents |
@@ -126,10 +126,17 @@ The numbers 1, 2, 4, 7 are the stage numbers of the design
        those keys merge as "replace", and the pack's list would remove the engine's. The triage pre-pass is unchanged for
        now: it still gives `core` to an entry whose identifier is in the engine's table, data-fix-only or not, so those
        entries wait for a reader to look at them again.
-     - **No text in the dataset** (`text: null`): a species whose traits are records of their own is left alone (its traits
-       describe it); a record with a matched or ambiguous item in some origin is `unverifiable` ("the rulebook entry has no
-       text of its own"); a record of kind spell, feat, option, feature, background or item with no item in any origin (a
-       placeholder such as a "Subclass Feature" line) is `none` ("no text and no item in any origin"); any other is left.
+     - **No text in the dataset** (`text: null`, Ruling R55): a species whose traits are records of their own is `none`
+       ("a species described by its traits: each trait is a record of its own"); a record of kind `item`
+       with a **matched official** item is `data` ("no text of its own in the rulebook: the official item's data is the
+       whole entry": a row of a table of the book, such as plain weapons, armor, mounts and vehicles; the rule's verdict,
+       signed `by: "rule"`, which a reader's verdict may replace); any other record with a matched or ambiguous item
+       in some origin (an item an importer alone has, a feature the dataset names otherwise) is `unverifiable` ("the rulebook entry has no text of its own"); a record of kind
+       spell, feat, option, feature, background or item with no item in any origin (a placeholder such as a "Subclass
+       Feature" line) is `none` ("no text and no item in any origin"); any other is left. `--no-text` applies these
+       rules alone: it judges the textless records that have no verdict and those the rules themselves left
+       `unverifiable` for having no text of their own, and touches no other record. It cannot be combined with
+       `--redo-rule` or `--core-prepass`.
      - **A text fingerprint missing from the cache** is `unverifiable` ("the rulebook text is not in the cache").
      - Anything else, SRD or not, is left for a reader (SRD content that Core lacks is a finding for upstream, not a rule
        for this pack).

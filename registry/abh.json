@@ -1418,10 +1418,17 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-13T16:12:50.066Z"
+        }
+      },
       "alsoIn": [],
-      "state": "inventoried"
+      "hint": "core-parts",
+      "why": "a species described by its traits: each trait is a record of its own",
+      "state": "triaged"
     },
     {
       "key": "abh:species:dhampir/darkvision",

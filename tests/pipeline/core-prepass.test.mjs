@@ -67,11 +67,14 @@ describe("autoTriage: the core rule over what the engine handles outside its tab
     expect(tri(parent, [parent, ...kids])).toEqual({ verdict: "core", why: CORE_WHY.parts, by: "rule" });
     expect(CORE_WHY.parts).toBe("every option of this feature is handled by DAS · Core");
     const mixed = [kids[0], { ...kids[1], verdict: "entry" }];
-    expect(tri(parent, [parent, ...mixed])).toEqual({ hint: "core-parts" });
+    // Not all handled: the shell itself has nothing of its own (R55), the hint stays.
+    const SHELL = { verdict: "none", why: "a species described by its traits: each trait is a record of its own", by: "rule" };
+    expect(tri(parent, [parent, ...mixed])).toEqual({ ...SHELL, hint: "core-parts" });
     // A child of another book, or a monster feature named after it, is not a part.
     const elsewhere = kids.map((k) => ({ ...k, book: "OTH", key: k.key.replace("tst:", "oth:") }));
     expect(tri(parent, [parent, ...elsewhere])).toBeNull();
-    expect(tri({ ...parent, edition: "2014" }, [{ ...parent, edition: "2014" }, ...kids])).toEqual({ hint: "core-parts" });
+    expect(tri({ ...parent, edition: "2014" }, [{ ...parent, edition: "2014" }, ...kids]))
+      .toEqual({ ...SHELL, hint: "core-parts" });
   });
 
   it("parts: a record whose item offers a choice of options the engine all handles", () => {

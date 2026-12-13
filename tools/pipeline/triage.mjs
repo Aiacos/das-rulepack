@@ -35,6 +35,8 @@ const WHY = Object.freeze({
   core: CORE_WHY.table,
   none: "no text and no item in any origin",
   noOwnText: "the rulebook entry has no text of its own",
+  ownData: "no text of its own in the rulebook: the official item's data is the whole entry",
+  shell: "a species described by its traits: each trait is a record of its own",
   notCached: "the rulebook text is not in the cache"
 });
 
@@ -107,8 +109,11 @@ function partsOf(record, { childVerdicts, optionsOf, handled }) {
  *   leave to the system (`systemHandled`), each with its own why (CORE_WHY). With none of them, under the same conditions, a
  *   record whose parts are all handled is `core` too: its registry children (`childVerdicts`: all `core`) and the options its
  *   item offers (`optionsOf(record)`, choiceOptions: all among `handledIdentifiers`); some handled only, `hint: "core-parts"`.
- * - No text in the dataset: a species described by its traits is left alone; with an item in some origin, `unverifiable`;
- *   with none, `none` for the kinds whose such records are placeholders.
+ * - No text in the dataset (Ruling R55): a species described by its traits is `none` (the traits are records of their own);
+ *   an item (kind `item` only) with a matched official item is `data` (a table row of the book: the item's data is the
+ *   whole entry; a textless feature may only be named otherwise in the dataset, so it stays for a reader); any other record
+ *   with an item in some origin, `unverifiable`; with none, `none` for
+ *   the kinds whose such records are placeholders.
  * - A text fingerprint missing from the cache: `unverifiable`.
  * SRD content that Core lacks is a finding for upstream, not a rule for this pack: it is left to a reader like the rest.
  */
@@ -135,7 +140,11 @@ export function autoTriage(record, context = {}) {
   const hinted = (outcome) => (hint ? { ...outcome, hint } : outcome);
   const nothing = hint ? { hint } : null;
   if (!record.text) {
-    if (record.kind === "species" && !record.owner && traitOwners?.has(`${record.book}|${record.name}`)) return nothing;
+    if (record.kind === "species" && !record.owner && traitOwners?.has(`${record.book}|${record.name}`)) {
+      return hinted({ verdict: "none", why: WHY.shell, by: "rule" });
+    }
+    const official = (record.items ?? []).some((i) => i?.origin === "official" && i?.match === "matched");
+    if (official && record.kind === "item") return hinted({ verdict: "data", why: WHY.ownData, by: "rule" });
     const hasItem = (record.items ?? []).some((i) => i?.match === "matched" || i?.match === "ambiguous");
     if (hasItem) return hinted({ verdict: "unverifiable", why: WHY.noOwnText, by: "rule" });
     return PLACEHOLDER_KINDS.includes(record.kind) ? hinted({ verdict: "none", why: WHY.none, by: "rule" }) : nothing;
@@ -143,6 +152,11 @@ export function autoTriage(record, context = {}) {
   if (!hasText(textDir, record.text.sha256)) return hinted({ verdict: "unverifiable", why: WHY.notCached, by: "rule" });
   return nothing; // SRD or not, a reader decides from here
 }
+
+/** A record the textless rules (R55) may judge again: no text, and no verdict or the rules' own "no text of its own". */
+export const textlessOpen = (r) => !r.text && !r.rule
+  && (!r.verdict || (r.verdict === "unverifiable" && r.why === WHY.noOwnText && r.evidence?.triaged?.by === "rule"
+    && !("confidence" in r.evidence.triaged)));
 
 // A verdict the rule-based step set: `evidence.triaged.by` is "rule" (ingest always records a confidence, the rule never). A
 // `core` a reread set (reread.mjs: by rule, from a reader's judgement in `evidence.triaged.reread`) is not the rules' to redo:

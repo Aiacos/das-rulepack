@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- Pipeline, Ruling R55 (owner's decision, 2026-12-13): a rulebook item with no text of its own (a row of a table: plain
+  weapons, armor, gear) and a matched official item is `data`, and a species described by its traits is `none`; both
+  were counted open and could never close. `triage --no-text` applies it alone. 151 items and 149 species shells over
+  24 books; textless features and items only an importer has stay `unverifiable`.
+- Player's Handbook (2024): item reread, source reading and blind second reading on DAS · Core 0.303.0.
+
 ## 0.8.0 — 2026-12-12 (beta)
 
 Checked against DAS · Core 0.302.0 and 0.303.0 (suite and gates on both; the plays were recorded on 0.302.0 and earlier).
