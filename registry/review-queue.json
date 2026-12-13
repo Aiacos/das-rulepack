@@ -2185,6 +2185,70 @@
     }
   },
   {
+    "key": "rhw:monster:ebonbane/legendary/runic-flare",
+    "reason": "effectDurations",
+    "by": "reviewer-r13a1",
+    "why": "Area save picks only foes; failing blinds; end-of-turn resave is engine-read; 1-minute cap and once-per-round limit are not expressible",
+    "confidence": 0.75,
+    "draft": {
+      "by": "drafter-rhw5-01",
+      "rule": "593aab416110de6618118168d46b551fbbf67532273d8d6482c6296e01569262",
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "affects": "enemies"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "blinded"
+            }
+          }
+        }
+      ],
+      "implied": [
+        "expect.affects=enemies"
+      ],
+      "leaves": [
+        {
+          "unexpressed": "use-limit",
+          "count": 1
+        }
+      ]
+    },
+    "review": {
+      "rule": "593aab416110de6618118168d46b551fbbf67532273d8d6482c6296e01569262",
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "blinded"
+            }
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "affects": "enemies"
+          }
+        }
+      ],
+      "agrees": true,
+      "onlyDraft": [],
+      "onlyReview": [],
+      "baseline": [],
+      "detail": []
+    }
+  },
+  {
     "key": "rhw:monster:harkon-lukas/trait/regeneration",
     "reason": "atTurnStart",
     "by": "reviewer-rhw3-01",

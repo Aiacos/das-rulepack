@@ -362,7 +362,7 @@ export const RULES = book(BOOK, [
     "name": "Apocalyptic Visions",
     "page": 253,
     "kind": "monster",
-    "status": "validated",
+    "status": "played",
     "handledIn": "table",
     "origin": "Madam Eva",
     "adds": "The fear placed by a failed save lasts until the start of the user's next turn.",

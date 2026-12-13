@@ -494,18 +494,48 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-02",
-          "at": "2026-12-01T10:51:42.860Z",
-          "confidence": 0.72,
-          "keys": [
-            "triggers"
-          ]
+          "by": "rule",
+          "at": "2026-12-13T19:56:23.228Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Advantage on checks only during two named actions, with a use refunded on failure; the data has only a uses-tracking utility activity and no effect carrying the advantage.",
+            "triaged": {
+              "by": "triage-w14-02",
+              "at": "2026-12-01T10:51:42.860Z",
+              "confidence": 0.72,
+              "keys": [
+                "triggers"
+              ]
+            }
+          },
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "c2a85beab9d06ccff085607924f9f0519699da8805beb562dca4cd16e7f4e6fe"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.303.0",
+                "sha": "c2a85beab9d06ccff085607924f9f0519699da8805beb562dca4cd16e7f4e6fe"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Advantage on checks only during two named actions, with a use refunded on failure; the data has only a uses-tracking utility activity and no effect carrying the advantage.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -730,13 +760,28 @@
         "triaged": {
           "by": "triage-w14-03",
           "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "self-healing",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Life Transfer heals by the companion's current HP and kills it; the heal activity has no value and nothing ties it to the companion.",
       "sources": {
         "rhwRERefinedRebY": "refined-reanimation"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -782,13 +827,27 @@
         "triaged": {
           "by": "triage-w14-03",
           "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "1957bce76ae3059d952c623cbb78fe7585f817a82befbd5c719691b9a74be204"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Summon needs end conditions: ends on rest or dismissal, one companion at a time, dies with its owner, slot alternative; data only has a plain summon.",
       "sources": {
         "rhwRECompanionqV": "reanimated-companion"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -979,13 +1038,28 @@
         "triaged": {
           "by": "triage-w14-03",
           "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.72
+          "confidence": 0.72,
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "death-trigger",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Raises the Death Burst dice and makes the companion's necrotic damage ignore resistance; the data carries neither.",
       "sources": {
         "rhwREImprovedRlq": "improved-reanimation"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1093,13 +1167,27 @@
             "by": "triage-w14s-01",
             "confidence": 0.6
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-time-choice"
+            ]
+          }
         }
       },
       "sources": {
         "rhwCSMysticalCK7": "mystical-connection"
       },
       "why": "Data lacks any activity: the table roll of the parent feature gains a roll-twice-and-pick choice (any result on doubles), a choice at use time.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1253,13 +1341,27 @@
         "triaged": {
           "by": "triage-w14-03",
           "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "4c24e0190e7330dc49d9013fac43c26df0f16330daed1672fb49bd15d396036c"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Once-per-turn d6 bonus on a spell's damage or healing, plus a free Spirit Guardians cast and a half cover rider with a rest limit.",
       "sources": {
         "rhwCSEmpoweredtO": "empowered-channeling"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1304,13 +1406,28 @@
         "triaged": {
           "by": "triage-w14-03",
           "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "death-trigger",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Second target for a necromancy spell on a Channel Divinity use, heal on enemy death with restore by slot; data lacks values and triggers.",
       "sources": {
         "rhwCSDivineRea8I": "divine-reaper"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1349,15 +1466,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-03",
-          "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.8
+          "by": "rule",
+          "at": "2026-12-13T19:56:23.228Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Once per turn extra necrotic damage on a wounded target that scales; healing dice maximized; the damage part has no dice.",
+            "triaged": {
+              "by": "triage-w14-03",
+              "at": "2026-12-01T10:51:43.404Z",
+              "confidence": 0.8
+            }
+          },
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "0cfd1d04b1cf06154d6388d7a48e46f6304ae74ff985e024fdb60f5d476f8dd6"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "0cfd1d04b1cf06154d6388d7a48e46f6304ae74ff985e024fdb60f5d476f8dd6"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Once per turn extra necrotic damage on a wounded target that scales; healing dice maximized; the damage part has no dice.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "sources": {
         "rhwCSCircleofMOG": "circle-of-mortality"
       },
@@ -1448,15 +1595,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-03",
-          "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.8
+          "by": "rule",
+          "at": "2026-12-13T19:56:23.228Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Curse imposes disadvantage on attack rolls and saves until next turn and can end early for extra damage; data effect covers only saves and no cure/amount.",
+            "triaged": {
+              "by": "triage-w14-03",
+              "at": "2026-12-01T10:51:43.404Z",
+              "confidence": 0.8
+            }
+          },
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "0d395e84890e38c79703f83d6bd7cc1c6a105f220fe308154b199c441af53656"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "0d395e84890e38c79703f83d6bd7cc1c6a105f220fe308154b199c441af53656"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Curse imposes disadvantage on attack rolls and saves until next turn and can end early for extra damage; data effect covers only saves and no cure/amount.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "sources": {
         "rhwCSPathtotheCb": "path-to-the-grave"
       },
@@ -1497,15 +1674,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-03",
-          "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.75
+          "by": "rule",
+          "at": "2026-12-13T19:56:23.228Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Reaction halves an attack's damage and cancels critical effects, with a uses count; the activity has no halving.",
+            "triaged": {
+              "by": "triage-w14-03",
+              "at": "2026-12-01T10:51:43.404Z",
+              "confidence": 0.75
+            }
+          },
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "74a09a4b970909c43205a945d41dd35a2bfdebf78873513cf332ff537251349f"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "74a09a4b970909c43205a945d41dd35a2bfdebf78873513cf332ff537251349f"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Reaction halves an attack's damage and cancels critical effects, with a uses count; the activity has no halving.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "sources": {
         "rhwCSSentinelaOa": "sentinel-at-deaths-door"
       },
@@ -1549,13 +1756,29 @@
         "triaged": {
           "by": "triage-w14-03",
           "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "healing-block",
+              "no-key",
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Adds Hit Point and reaction denial on a failed aura save, and lets two mastery properties apply at once; none of it is in the data.",
       "sources": {
         "rhwHWRotandVioEY": "rot-and-violence"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1596,15 +1819,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-03",
-          "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.75
+          "by": "rule",
+          "at": "2026-12-13T19:56:23.228Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Extra damage versus frightened targets toggled by hand, HP set on dropping to 0, slot restore, exhaustion immunity; trigger on 0 HP is missing.",
+            "triaged": {
+              "by": "triage-w14-03",
+              "at": "2026-12-01T10:51:43.404Z",
+              "confidence": 0.75
+            }
+          },
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "6cd8abc24f432cb27637bfb60df1dd8bc500bed83940b1f39bb77d2a9b9e4cc1"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "6cd8abc24f432cb27637bfb60df1dd8bc500bed83940b1f39bb77d2a9b9e4cc1"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Extra damage versus frightened targets toggled by hand, HP set on dropping to 0, slot restore, exhaustion immunity; trigger on 0 HP is missing.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "sources": {
         "rhwHWAncientMibA": "ancient-might"
       },
@@ -1704,13 +1957,27 @@
         "triaged": {
           "by": "triage-w14-03",
           "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "f104a89ebc93dc4ab3c383ce28400fd6ff84dba008dbffcd8d9cc3286a7998d4"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Transformation with AC bonus, reaction opportunity attack and a save aura at each turn start; the engine needs a recurring trigger.",
       "sources": {
         "rhwHWWrathofth3C": "wrath-of-the-wild"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1753,13 +2020,29 @@
         "triaged": {
           "by": "triage-w14-03",
           "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "6114552cdae051b9914fd62d9f39cd267f0a3b2f60bf6352e1950597b9ed6d05"
+            },
+            "covered": false,
+            "unexpressed": [
+              "self-healing",
+              "use-limit",
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Con save bonus plus once-per-turn heal on a hit while Bloodied and transformed; the healing activity has no value and no trigger.",
       "sources": {
         "rhwHWHungeringoi": "hungering-might"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1805,13 +2088,27 @@
         "triaged": {
           "by": "triage-w14-03",
           "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "8220de38705ceb94d68db62d0e170fe2fd16349a25aa2da1c3270b13d2f2ed5e"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Spectral form: attacks against you at disadvantage, force damage if ending turn inside something; effect carries fly only.",
       "sources": {
         "rhwPRGhostWalkKY": "ghost-walk"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1852,13 +2149,27 @@
         "triaged": {
           "by": "triage-w14-03",
           "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "ed31ae1c2b125078061982464188da530e3b876a8565a4d8ed7e10ed11596bc1"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Extends Wails from the Grave to hit both creatures and grants a soul trinket when initiative is rolled; modifies other features.",
       "sources": {
         "rhwPRDeathsFriHo": "deaths-friend"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -1896,15 +2207,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-03",
-          "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.75
+          "by": "rule",
+          "at": "2026-12-13T19:56:23.228Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Half the sneak attack dice as necrotic damage to a second creature with limited uses; the damage part has no dice formula.",
+            "triaged": {
+              "by": "triage-w14-03",
+              "at": "2026-12-01T10:51:43.404Z",
+              "confidence": 0.75
+            }
+          },
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "8cd7bc818789de72fd7837bb615e00f322aa6fa92363c49fbc5b9e6eaaf39039"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "8cd7bc818789de72fd7837bb615e00f322aa6fa92363c49fbc5b9e6eaaf39039"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Half the sneak attack dice as necrotic damage to a second creature with limited uses; the damage part has no dice formula.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "sources": {
         "rhwPRWailsfromLz": "wails-from-the-grave"
       },
@@ -2223,15 +2564,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-03",
-          "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.75
+          "by": "rule",
+          "at": "2026-12-13T19:56:23.228Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Strength of the Grave is a save with a damage-based DC and sets HP on success; data has a half-damage save and a bare heal, both wrong.",
+            "triaged": {
+              "by": "triage-w14-03",
+              "at": "2026-12-01T10:51:43.404Z",
+              "confidence": 0.75
+            }
+          },
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "25bbf41fa1c08d915432694987057b39ad8efbde49cb8380160457f39a64e434"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.78,
+              "view": {
+                "core": "0.303.0",
+                "sha": "25bbf41fa1c08d915432694987057b39ad8efbde49cb8380160457f39a64e434"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Strength of the Grave is a save with a damage-based DC and sets HP on success; data has a half-damage save and a bare heal, both wrong.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "sources": {
         "rhwSSPowerofShNG": "power-of-shadow"
       },
@@ -2325,13 +2696,27 @@
         "triaged": {
           "by": "triage-w14-03",
           "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Summon Beast cast with a points cost, optional no-concentration modification and disadvantage on saves near the creature.",
       "sources": {
         "rhwSSBeastsofIjA": "beasts-of-ill-omen"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2440,13 +2825,27 @@
         "triaged": {
           "by": "triage-w14-03",
           "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Form-bound resistances, fly, incorporeal damage and spell component changes; the effects live on another feature.",
       "sources": {
         "rhwUPSuperiorDCk": "superior-dread"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2495,13 +2894,35 @@
         "triaged": {
           "by": "triage-w14-03",
           "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "b91699849737cbc15fb6bdfc7c81265c36f4ed198cd0ffcec327c6701fd83a35"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "condition": {
+                    "ended": "frightened"
+                  },
+                  "affects": "self"
+                }
+              }
+            ]
+          }
         }
       },
       "why": "Transformation with temporary HP, frightened immunity and a once per turn frighten rider on hit; several riders beyond the activities.",
       "sources": {
         "rhwUPFormofDreOJ": "form-of-dread"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2589,13 +3010,28 @@
         "triaged": {
           "by": "triage-w14-03",
           "at": "2026-12-01T10:51:43.404Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "f5b6b58f7fc290564d83fdd1532357dfdb0fe77536460d77bcfe22b6941bc0c9"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key",
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Necrotic ignores resistance, once-per-turn damage type change, an extra die while in form; data has only trait grants.",
       "sources": {
         "rhwUPGraveToucq1": "grave-touched"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2764,18 +3200,48 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-04",
-          "at": "2026-12-01T10:51:44.037Z",
-          "confidence": 0.75,
-          "keys": [
-            "triggers"
-          ]
+          "by": "rule",
+          "at": "2026-12-13T19:56:23.228Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Damage rider on melee hits against the target until end of next turn; the effect carries no change, so a trigger rule is needed.",
+            "triaged": {
+              "by": "triage-w14-04",
+              "at": "2026-12-01T10:51:44.037Z",
+              "confidence": 0.75,
+              "keys": [
+                "triggers"
+              ]
+            }
+          },
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "4ba0d242988a58fec4021ab7815b48432edd15fbd0dd4e9b5980be16bba431fc"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "4ba0d242988a58fec4021ab7815b48432edd15fbd0dd4e9b5980be16bba431fc"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Damage rider on melee hits against the target until end of next turn; the effect carries no change, so a trigger rule is needed.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "sources": {
         "rhwCSAvengerSpv2": "avenger-spirit"
       },
@@ -3113,18 +3579,48 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-04",
-          "at": "2026-12-01T10:51:44.037Z",
-          "confidence": 0.72,
-          "keys": [
-            "dataFixes"
-          ]
+          "by": "rule",
+          "at": "2026-12-13T19:56:23.228Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Save and thunder damage exist, but the Prone condition on a failed save is missing from the activity effects in the only origin.",
+            "triaged": {
+              "by": "triage-w14-04",
+              "at": "2026-12-01T10:51:44.037Z",
+              "confidence": 0.72,
+              "keys": [
+                "dataFixes"
+              ]
+            }
+          },
+          "reread": {
+            "by": "reader-r13a1",
+            "at": "2026-12-13T19:56:23.228Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "9ddb8f0c6a9244504ab102469bdad6a573e5a2553037033cd9786c46cd2e4823"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "9ddb8f0c6a9244504ab102469bdad6a573e5a2553037033cd9786c46cd2e4823"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Save and thunder damage exist, but the Prone condition on a failed save is missing from the activity effects in the only origin.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "sources": {
         "rhwCSBruteSpir1q": "brute-spirit"
       },
@@ -3299,13 +3795,34 @@
           "confidence": 0.7,
           "keys": [
             "dataFixes"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "19d375dac418ca9b9a0659a1c255a61aa98cc4fd7cd3ebfeac6c3fe918a6b0f3"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "failedSave"
+                },
+                "expect": {
+                  "ends": "casterTurnStart"
+                }
+              }
+            ]
+          }
         }
       },
       "why": "Frightened status is not set on the effect (only a speed change); the action/bonus action limit and until-next-turn end need a data fix.",
       "sources": {
         "rhwCSCowardSpi34": "coward-spirit"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -3756,13 +4273,40 @@
           "confidence": 0.75,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "5ffb1efacedf63660f45854bfdc70cd8a221745926acea8ae0a11bc68dd4d5fd"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "failedSave"
+                },
+                "expect": {
+                  "move": {
+                    "mode": "push",
+                    "distance": 5
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "use-time-choice"
+            ]
+          }
         }
       },
       "why": "Once-per-turn rider letting an unarmed hit use both damage and shove is not expressed by the activities; slashing swap is present.",
       "sources": {
         "rhwFeralPounce7E": "feral-pounce"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -3850,13 +4394,42 @@
           "confidence": 0.75,
           "keys": [
             "dataFixes"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "e1cb02b17c09be20b5c820cb863d8222dd9d5852121cc307aa9d330e22b33819"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "roll": {
+                    "mode": "advantage",
+                    "on": "check",
+                    "for": "target"
+                  }
+                }
+              },
+              {
+                "given": {},
+                "expect": {
+                  "ends": "casterTurnStart"
+                }
+              }
+            ]
+          }
         }
       },
       "why": "Advantage effect is malformed: Charisma check is missing and Charisma save appears twice, so a data fix is needed.",
       "sources": {
         "rhwCSFortuneTeZz": "fortune-teller-spirit"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -4952,13 +5525,32 @@
         "triaged": {
           "by": "triage-w14-05",
           "at": "2026-12-01T10:51:44.598Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "2fcab7f44593334d41b6359fb1e3b2ac813a225954dbf49e22e3b0f27dd9a13d"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "ends": "bearerTurnEnd"
+                }
+              }
+            ]
+          }
         }
       },
       "why": "Invisibility ends on attack, damage or spell, then a save-or-damage emanation triggers; the data has no end event.",
       "sources": {
         "rhwCSShadeSpirvt": "shade-spirit"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -5056,10 +5648,24 @@
           "first": {
             "by": "triage-w14-05",
             "confidence": 0.68
+          },
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
           }
         }
       },
       "why": "Advantage on death and Con saves holds only while trinkets remain, and the sneak-attack-triggered free feature use is not in the data; needs conditions.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -5452,13 +6058,34 @@
             "by": "triage-w14s-02",
             "confidence": 0.8
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "failedSave"
+                },
+                "expect": {
+                  "ends": "casterTurnStart"
+                }
+              }
+            ]
+          }
         }
       },
       "sources": {
         "rhwCSTricksterO6": "trickster-spirit"
       },
       "why": "Save, half damage and charmed effect exist; data shows no duration ending the charm at the start of the caster's next turn and no visible damage dice.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -5554,13 +6181,27 @@
         "triaged": {
           "by": "triage-w14-05",
           "at": "2026-12-01T10:51:44.598Z",
-          "confidence": 0.72
+          "confidence": 0.72,
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "06f4a4f6cb812d1d878e1eeebd881a004ee6f3f199f9f52c49a0c6195e1dc4f4"
+            },
+            "covered": false,
+            "unexpressed": [
+              "self-healing"
+            ]
+          }
         }
       },
       "why": "Replaces unarmed damage with a Con-based piercing bite and a bonus equal to damage dealt; activities cover it only partly, with no per-hit tie.",
       "sources": {
         "rhwVampiricBitnE": "vampiric-bite"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -5652,6 +6293,19 @@
           "first": {
             "by": "triage-w14-05",
             "confidence": 0.68
+          },
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
           }
         }
       },
@@ -5659,6 +6313,7 @@
       "sources": {
         "rhwCSWayfarerSqp": "wayfarer-spirit"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -6711,15 +7366,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-06",
-          "at": "2026-12-01T10:51:45.144Z",
-          "confidence": 0.7
+          "by": "rule",
+          "at": "2026-12-13T19:56:24.567Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Choose to succeed on a failed save; a choice at the moment of use.",
+            "triaged": {
+              "by": "triage-w14-06",
+              "at": "2026-12-01T10:51:45.144Z",
+              "confidence": 0.7
+            }
+          },
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "ebb509f57c22ff962594c633f83466b8c780b321e70f30d66b29685f868ac66f"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "ebb509f57c22ff962594c633f83466b8c780b321e70f30d66b29685f868ac66f"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Choose to succeed on a failed save; a choice at the moment of use.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -6771,16 +7456,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-06",
-          "at": "2026-12-01T10:51:45.144Z",
-          "confidence": 0.8
+          "by": "rule",
+          "at": "2026-12-13T19:56:24.567Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Advantage on saves versus spells and magic effects; stated circumstance.",
+            "triaged": {
+              "by": "triage-w14-06",
+              "at": "2026-12-01T10:51:45.144Z",
+              "confidence": 0.8
+            }
+          },
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Advantage on saves versus spells and magic effects; stated circumstance.",
       "state": "triaged"
     },
     {
@@ -7575,15 +8290,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-06",
-          "at": "2026-12-01T10:51:45.144Z",
-          "confidence": 0.7
+          "by": "rule",
+          "at": "2026-12-13T19:56:24.567Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Choose to succeed on a failed save; a choice at the moment of use.",
+            "triaged": {
+              "by": "triage-w14-06",
+              "at": "2026-12-01T10:51:45.144Z",
+              "confidence": 0.7
+            }
+          },
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "ebb509f57c22ff962594c633f83466b8c780b321e70f30d66b29685f868ac66f"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "ebb509f57c22ff962594c633f83466b8c780b321e70f30d66b29685f868ac66f"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Choose to succeed on a failed save; a choice at the moment of use.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -7651,10 +8396,50 @@
         "triaged": {
           "by": "triage-w14-06",
           "at": "2026-12-01T10:51:45.144Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "failedSave",
+                  "targetSizeAtMost": "lg"
+                },
+                "expect": {
+                  "condition": {
+                    "ended": "grappled"
+                  }
+                }
+              },
+              {
+                "given": {
+                  "roll": "failedSave",
+                  "targetSizeAtMost": "lg"
+                },
+                "expect": {
+                  "move": {
+                    "mode": "pull"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "target-state",
+              "no-key",
+              "death-trigger"
+            ]
+          }
         }
       },
       "why": "Pod trap: conditions, total cover, timed death, release check, release on plant death; data lacks these.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -8912,16 +9697,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-06",
-          "at": "2026-12-01T10:51:45.144Z",
-          "confidence": 0.8
+          "by": "rule",
+          "at": "2026-12-13T19:56:24.567Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Advantage on saves versus spells and magic effects; stated circumstance.",
+            "triaged": {
+              "by": "triage-w14-06",
+              "at": "2026-12-01T10:51:45.144Z",
+              "confidence": 0.8
+            }
+          },
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Advantage on saves versus spells and magic effects; stated circumstance.",
       "state": "triaged"
     },
     {
@@ -9053,10 +9868,24 @@
           "first": {
             "by": "triage-w14-07",
             "confidence": 0.65
+          },
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "target-state"
+            ]
           }
         }
       },
       "why": "Advantage on the attack while attached is a stated circumstance, plus the 24-hour larva death on continued poisoning; data lacks both.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -9124,10 +9953,24 @@
             "by": "triage-w14s-03",
             "confidence": 0.68
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Attached state restricts attacks on others and sets detach conditions; no data carries it.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -9202,11 +10045,24 @@
             "by": "triage-w14s-03",
             "confidence": 0.68
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "54caa5f69d466dff4344ee0247a7cb860d998d529cf19171d9da532a84ebca74"
+            },
+            "covered": false,
+            "unexpressed": [
+              "target-state"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Curse applies only to Humanoids not already cursed (type limit), lasts 1 minute with speed reduction; data has no such restriction.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -9670,10 +10526,24 @@
         "triaged": {
           "by": "triage-w14-07",
           "at": "2026-12-01T10:51:45.712Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Movement tied to a Scratch attack as a legendary action.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -9732,10 +10602,26 @@
         "triaged": {
           "by": "triage-w14-07",
           "at": "2026-12-01T10:51:45.712Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action",
+              "use-limit",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Attack that keeps invisibility from ending, with a once-until-next-turn limit.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -9794,10 +10680,26 @@
         "triaged": {
           "by": "triage-w14-07",
           "at": "2026-12-01T10:51:45.712Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "form-change",
+              "follow-up-action",
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Shape Shift then Bite as a legendary action with a reuse limit; swaps form tied to an attack.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -9975,26 +10877,56 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "third-rhw-t1",
-          "at": "2026-12-08T02:55:08.561Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": [],
-          "first": {
-            "by": "triage-w14-07",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-13T19:56:24.567Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Data only spends a legendary resistance use; turning a failed save into a success needs a prompt on the failed save, engineReads null.",
+            "triaged": {
+              "by": "third-rhw-t1",
+              "at": "2026-12-08T02:55:08.561Z",
+              "confidence": 0.85,
+              "keys": [],
+              "similar": [],
+              "first": {
+                "by": "triage-w14-07",
+                "confidence": 0.65
+              },
+              "second": {
+                "by": "triage-w14s-03",
+                "confidence": 0.85
+              },
+              "via": "third-reading"
+            }
           },
-          "second": {
-            "by": "triage-w14s-03",
-            "confidence": 0.85
-          },
-          "via": "third-reading"
+          "reread": {
+            "by": "reader-r13a2",
+            "at": "2026-12-13T19:56:24.567Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "ebb509f57c22ff962594c633f83466b8c780b321e70f30d66b29685f868ac66f"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "ebb509f57c22ff962594c633f83466b8c780b321e70f30d66b29685f868ac66f"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Data only spends a legendary resistance use; turning a failed save into a success needs a prompt on the failed save, engineReads null.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -10036,6 +10968,8 @@
         }
       ],
       "verdict": "entry",
+      "why": "Grapple is limited to Large or smaller targets and to two limbs at once; the data effect carries neither limit.",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
           "by": "triage-w14s-03",
@@ -10049,10 +10983,33 @@
             "by": "triage-w14s-03",
             "confidence": 0.62
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "5b70a40c126d5f520fe2b5a12406ba399c0f3ecebf593468cccc9b954f14bc59"
+            },
+            "covered": true,
+            "coveredBy": "data",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.303.0",
+                "sha": "5b70a40c126d5f520fe2b5a12406ba399c0f3ecebf593468cccc9b954f14bc59"
+              },
+              "covered": false,
+              "unexpressed": [
+                "no-key"
+              ]
+            }
+          }
         }
       },
-      "why": "Grapple is limited to Large or smaller targets and to two limbs at once; the data effect carries neither limit.",
       "state": "triaged"
     },
     {
@@ -10413,10 +11370,25 @@
         "triaged": {
           "by": "triage-w14-07",
           "at": "2026-12-01T10:51:45.712Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key",
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Failure teleports targets and a reuse limit follows; data has only save, template and damage.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -10665,26 +11637,56 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "third-rhw-t1",
-          "at": "2026-12-08T02:55:08.561Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": [],
-          "first": {
-            "by": "triage-w14-07",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-13T19:56:26.004Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Data only spends a legendary resistance use; turning a failed save into a success needs a prompt on the failed save, engineReads null.",
+            "triaged": {
+              "by": "third-rhw-t1",
+              "at": "2026-12-08T02:55:08.561Z",
+              "confidence": 0.85,
+              "keys": [],
+              "similar": [],
+              "first": {
+                "by": "triage-w14-07",
+                "confidence": 0.65
+              },
+              "second": {
+                "by": "triage-w14s-03",
+                "confidence": 0.85
+              },
+              "via": "third-reading"
+            }
           },
-          "second": {
-            "by": "triage-w14s-03",
-            "confidence": 0.85
-          },
-          "via": "third-reading"
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "ebb509f57c22ff962594c633f83466b8c780b321e70f30d66b29685f868ac66f"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "ebb509f57c22ff962594c633f83466b8c780b321e70f30d66b29685f868ac66f"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Data only spends a legendary resistance use; turning a failed save into a success needs a prompt on the failed save, engineReads null.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -10720,16 +11722,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-07",
-          "at": "2026-12-01T10:51:45.712Z",
-          "confidence": 0.85
+          "by": "rule",
+          "at": "2026-12-13T19:56:26.004Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Advantage on saves in a stated circumstance (spells and magical effects).",
+            "triaged": {
+              "by": "triage-w14-07",
+              "at": "2026-12-01T10:51:45.712Z",
+              "confidence": 0.85
+            }
+          },
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Advantage on saves in a stated circumstance (spells and magical effects).",
       "state": "triaged"
     },
     {
@@ -11799,10 +12831,25 @@
         "triaged": {
           "by": "triage-w14-08",
           "at": "2026-12-01T10:51:46.295Z",
-          "confidence": 0.85
+          "confidence": 0.85,
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "trigger-filter",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Conditional advantage on Dex saves for self and mount plus redirecting attacks to the rider; data carries nothing.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -11945,15 +12992,36 @@
         }
       ],
       "verdict": "entry",
+      "why": "Three attacks with one swappable for Possess Dead: attacks can be replaced by another action.",
+      "hint": "core-generic",
       "evidence": {
         "triaged": {
           "by": "triage-w14-08",
           "at": "2026-12-01T10:51:46.295Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.65,
+              "view": {
+                "core": "0.303.0",
+                "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              },
+              "outcome": "second-unsure"
+            }
+          }
         }
       },
-      "hint": "core-generic",
-      "why": "Three attacks with one swappable for Possess Dead: attacks can be replaced by another action.",
       "state": "triaged"
     },
     {
@@ -11999,10 +13067,25 @@
         "triaged": {
           "by": "triage-w14-08",
           "at": "2026-12-01T10:51:46.295Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "form-change",
+              "death-trigger"
+            ]
+          }
         }
       },
       "why": "Possession with speed change, end on 0 HP or bonus action, no repeat on the same corpse; data lacks the end events and restriction.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -12091,10 +13174,24 @@
         "triaged": {
           "by": "triage-w14-08",
           "at": "2026-12-01T10:51:46.295Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Move up to half speed then one attack as a legendary action: movement tied to an attack.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -12381,15 +13478,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-08",
-          "at": "2026-12-01T10:51:46.295Z",
-          "confidence": 0.7
+          "by": "rule",
+          "at": "2026-12-13T19:56:26.004Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Choice at the moment of use to turn a failed save into a success; data only consumes a resource.",
+            "triaged": {
+              "by": "triage-w14-08",
+              "at": "2026-12-01T10:51:46.295Z",
+              "confidence": 0.7
+            }
+          },
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "ebb509f57c22ff962594c633f83466b8c780b321e70f30d66b29685f868ac66f"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "ebb509f57c22ff962594c633f83466b8c780b321e70f30d66b29685f868ac66f"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Choice at the moment of use to turn a failed save into a success; data only consumes a resource.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -12425,16 +13552,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-08",
-          "at": "2026-12-01T10:51:46.295Z",
-          "confidence": 0.85
+          "by": "rule",
+          "at": "2026-12-13T19:56:26.004Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Advantage on saves against spells and magical effects: advantage in a stated circumstance.",
+            "triaged": {
+              "by": "triage-w14-08",
+              "at": "2026-12-01T10:51:46.295Z",
+              "confidence": 0.85
+            }
+          },
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Advantage on saves against spells and magical effects: advantage in a stated circumstance.",
       "state": "triaged"
     },
     {
@@ -12527,10 +13684,25 @@
         "triaged": {
           "by": "triage-w14-08",
           "at": "2026-12-01T10:51:46.295Z",
-          "confidence": 0.85
+          "confidence": 0.85,
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "ongoing-effect",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Save with half damage is in data, but the one-minute extra damage whenever the target takes a Magic action is missing.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -12622,11 +13794,24 @@
         "triaged": {
           "by": "triage-w14-08",
           "at": "2026-12-01T10:51:46.295Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "570dd111b071ef7214488e8348aa82633d621bb2f69c32b09e6fd12241d156ae"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Exhaustion and stun apply only if the target is already charmed; data applies them on every failure.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -12710,16 +13895,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-08",
-          "at": "2026-12-01T10:51:46.295Z",
-          "confidence": 0.85
+          "by": "rule",
+          "at": "2026-12-13T19:56:26.004Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Advantage on saves against spells and magical effects: advantage in a stated circumstance.",
+            "triaged": {
+              "by": "triage-w14-08",
+              "at": "2026-12-01T10:51:46.295Z",
+              "confidence": 0.85
+            }
+          },
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Advantage on saves against spells and magical effects: advantage in a stated circumstance.",
       "state": "triaged"
     },
     {
@@ -13503,10 +14718,36 @@
         "triaged": {
           "by": "triage-w14-08",
           "at": "2026-12-01T10:51:46.295Z",
-          "confidence": 0.85
+          "confidence": 0.85,
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "ownTurnEnd"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              }
+            ],
+            "unexpressed": [
+              "follow-up-action",
+              "no-key",
+              "use-time-choice"
+            ]
+          }
         }
       },
       "why": "End-of-turn aura with a save; failure forces a reaction melee attack or damage if no target in reach.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -14028,15 +15269,36 @@
         }
       ],
       "verdict": "entry",
+      "why": "Attack count is fixed, but one attack can be swapped for the bile action; swaps are not in the data.",
+      "hint": "core-generic",
       "evidence": {
         "triaged": {
           "by": "triage-w14-09",
           "at": "2026-12-01T10:51:46.864Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.65,
+              "view": {
+                "core": "0.303.0",
+                "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              },
+              "outcome": "second-unsure"
+            }
+          }
         }
       },
-      "hint": "core-generic",
-      "why": "Attack count is fixed, but one attack can be swapped for the bile action; swaps are not in the data.",
       "state": "triaged"
     },
     {
@@ -14080,10 +15342,24 @@
         "triaged": {
           "by": "triage-w14-09",
           "at": "2026-12-01T10:51:46.864Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Save, damage and area are in the data; the summoned mouthers' initiative placement and fight-to-destruction are not.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -14380,10 +15656,25 @@
           "first": {
             "by": "triage-w14-09",
             "confidence": 0.65
+          },
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "trigger-filter",
+              "no-key"
+            ]
           }
         }
       },
       "why": "Disadvantage on saves against fear within a distance of the lair is a stated circumstance; nothing in data.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -14598,16 +15889,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-09",
-          "at": "2026-12-01T10:51:46.864Z",
-          "confidence": 0.8
+          "by": "rule",
+          "at": "2026-12-13T19:56:26.004Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Advantage on saves against spells; official item has no effect, only ddb-importer carries a flag.",
+            "triaged": {
+              "by": "triage-w14-09",
+              "at": "2026-12-01T10:51:46.864Z",
+              "confidence": 0.8
+            }
+          },
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Advantage on saves against spells; official item has no effect, only ddb-importer carries a flag.",
       "state": "triaged"
     },
     {
@@ -14644,6 +15965,8 @@
         }
       ],
       "verdict": "entry",
+      "why": "Space sharing and squeezing are movement only, but the trait also blocks all healing and temporary HP gain; no activity or effect carries that block and engineReads is null.",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
           "by": "reader-rhw4-01",
@@ -14651,11 +15974,33 @@
           "confidence": 0.75,
           "keys": [
             "dataFixes"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "1f36291d0db6844ec66a115521419e512093ee63557af3fac6c9bcb15d406fea"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b1",
+              "at": "2026-12-13T19:58:33.544Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.303.0",
+                "sha": "1f36291d0db6844ec66a115521419e512093ee63557af3fac6c9bcb15d406fea"
+              },
+              "covered": false,
+              "unexpressed": [
+                "healing-block"
+              ]
+            }
+          }
         }
       },
-      "hint": "core-generic",
-      "why": "Space sharing and squeezing are movement only, but the trait also blocks all healing and temporary HP gain; no activity or effect carries that block and engineReads is null.",
       "state": "triaged"
     },
     {
@@ -14889,15 +16234,39 @@
         }
       ],
       "verdict": "entry",
+      "why": "Advantage on attacks when an ally is adjacent to the target and not incapacitated.",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
           "by": "triage-w14-09",
           "at": "2026-12-01T10:51:46.864Z",
-          "confidence": 0.85
+          "confidence": 0.85,
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "5126ca842e013f08d0651dc204f46bc82fd39dbfca3608f64255939efdbd8434"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.303.0",
+                "sha": "5126ca842e013f08d0651dc204f46bc82fd39dbfca3608f64255939efdbd8434"
+              },
+              "covered": false,
+              "unexpressed": [
+                "trigger-filter"
+              ]
+            }
+          }
         }
       },
-      "hint": "core-generic",
-      "why": "Advantage on attacks when an ally is adjacent to the target and not incapacitated.",
       "state": "triaged"
     },
     {
@@ -14944,11 +16313,27 @@
         "triaged": {
           "by": "triage-w14-09",
           "at": "2026-12-01T10:51:46.864Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "c83f8b9554ef853e28f6c0b6e987423a9355f2d42cf2691a916de5f2db8e5e18"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key",
+              "death-trigger",
+              "form-change",
+              "immunity-after-save"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Curse save exists, but the werewolf outcome at 0 hit points, curse persistence and 24 hour immunity are not encoded.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -15035,15 +16420,36 @@
         }
       ],
       "verdict": "entry",
+      "why": "Two attacks where one can be replaced by bite or the charm action; the swap is variable.",
+      "hint": "core-generic",
       "evidence": {
         "triaged": {
           "by": "triage-w14-09",
           "at": "2026-12-01T10:51:46.864Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.6,
+              "view": {
+                "core": "0.303.0",
+                "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              },
+              "outcome": "second-unsure"
+            }
+          }
         }
       },
-      "hint": "core-generic",
-      "why": "Two attacks where one can be replaced by bite or the charm action; the swap is variable.",
       "state": "triaged"
     },
     {
@@ -15083,26 +16489,56 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "data",
       "evidence": {
         "triaged": {
-          "by": "third-rhw-t1",
-          "at": "2026-12-08T02:55:08.561Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
-          "first": {
-            "by": "triage-w14-09",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-13T19:56:26.004Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack applies prone on any hit; the text limits prone to Medium or smaller targets, a size condition the data cannot express.",
+            "triaged": {
+              "by": "third-rhw-t1",
+              "at": "2026-12-08T02:55:08.561Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": [],
+              "first": {
+                "by": "triage-w14-09",
+                "confidence": 0.65
+              },
+              "second": {
+                "by": "triage-w14s-03",
+                "confidence": 0.6
+              },
+              "via": "third-reading"
+            }
           },
-          "second": {
-            "by": "triage-w14s-03",
-            "confidence": 0.6
-          },
-          "via": "third-reading"
+          "reread": {
+            "by": "reader-r13a3",
+            "at": "2026-12-13T19:56:26.004Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "5057f121b71d9a6b15e9005d79d2ef907655e131e40ebb2d190632a755c56c37"
+            },
+            "covered": true,
+            "coveredBy": "data",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "5057f121b71d9a6b15e9005d79d2ef907655e131e40ebb2d190632a755c56c37"
+              },
+              "covered": true,
+              "coveredBy": "data"
+            }
+          }
         }
       },
-      "why": "Attack applies prone on any hit; the text limits prone to Medium or smaller targets, a size condition the data cannot express.",
+      "why": "DAS · Core plays this item's own activities and effects and a reader found they do all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -15344,10 +16780,24 @@
         "triaged": {
           "by": "triage-w14-09",
           "at": "2026-12-01T10:51:46.864Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Movement of half speed tied to a swipe attack.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -15401,10 +16851,26 @@
             "by": "triage-w14s-03",
             "confidence": 0.58
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "form-change",
+              "follow-up-action",
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Utility with nothing, engineReads null; shape change then one Bite, and a once-until-next-turn limit on the legendary action.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -16168,16 +17634,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-09",
-          "at": "2026-12-01T10:51:46.864Z",
-          "confidence": 0.8
+          "by": "rule",
+          "at": "2026-12-13T19:56:27.553Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Advantage on saves against spells and magical effects; no effect in the data.",
+            "triaged": {
+              "by": "triage-w14-09",
+              "at": "2026-12-01T10:51:46.864Z",
+              "confidence": 0.8
+            }
+          },
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.303.0",
+                "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Advantage on saves against spells and magical effects; no effect in the data.",
       "state": "triaged"
     },
     {
@@ -16313,11 +17809,24 @@
           "first": {
             "by": "triage-w14-10",
             "confidence": 0.65
+          },
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-time-choice"
+            ]
           }
         }
       },
-      "hint": "core-generic",
       "why": "Multiattack with a choice of attack type and a swap for casting a spell: variable sequence.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -16884,11 +18393,24 @@
           "first": {
             "by": "triage-w14-10",
             "confidence": 0.65
+          },
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-time-choice"
+            ]
           }
         }
       },
-      "hint": "core-generic",
       "why": "Multiattack that lets one attack be swapped for casting a spell.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -17244,11 +18766,24 @@
           "first": {
             "by": "triage-w14-10",
             "confidence": 0.65
+          },
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-time-choice"
+            ]
           }
         }
       },
-      "hint": "core-generic",
       "why": "Multiattack that lets one attack be swapped for a use of another action.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -17996,11 +19531,26 @@
           "confidence": 0.8,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "9d576ac7ef9f71f9ef12e6bbe5051f81ce96075f799fa8d1be88743a1758f134"
+            },
+            "covered": false,
+            "unexpressed": [
+              "death-trigger",
+              "follow-up-action",
+              "no-key"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Healing equal to the necrotic damage dealt is missing, and the fly speed effect is set to transfer permanently instead of a timed bonus",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -18230,10 +19780,25 @@
         "triaged": {
           "by": "triage-w14-10",
           "at": "2026-12-01T10:51:47.414Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "table-ruling",
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Fear of reflection reaction move and, with a holy symbol, losing frightened immunity and auto-failing those saves; effect is always on",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -18837,10 +20402,24 @@
         "triaged": {
           "by": "triage-w14-11",
           "at": "2026-12-01T10:51:47.980Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "table-ruling"
+            ]
+          }
         }
       },
       "why": "damage to creatures nearby when a creature shifts back is event-triggered, not handled by data",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -18929,10 +20508,25 @@
         "triaged": {
           "by": "triage-w14-11",
           "at": "2026-12-01T10:51:47.980Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "trigger-filter",
+              "use-time-choice"
+            ]
+          }
         }
       },
       "why": "lair-wide disadvantage on saves against fear in a circumstance is not carried",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -19181,11 +20775,24 @@
         "triaged": {
           "by": "triage-w14-11",
           "at": "2026-12-01T10:51:47.980Z",
-          "confidence": 0.85
+          "confidence": 0.85,
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "24f91f22aeae3adffbb2d3ee7b53c4b6325b0170d6c3de657e35e4a4e69bfa1f"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "aura giving advantage to undead allies on attacks and saves is not in the data",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -19373,10 +20980,24 @@
         "triaged": {
           "by": "triage-w14-11",
           "at": "2026-12-01T10:51:47.980Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "move then attack as a legendary action, engine reads nothing of it",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -19607,16 +21228,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-11",
-          "at": "2026-12-01T10:51:47.980Z",
-          "confidence": 0.8
+          "by": "rule",
+          "at": "2026-12-13T19:56:27.553Z",
+          "was": {
+            "verdict": "entry",
+            "why": "advantage on saves against magic is a circumstance rule, not carried by origin data",
+            "triaged": {
+              "by": "triage-w14-11",
+              "at": "2026-12-01T10:51:47.980Z",
+              "confidence": 0.8
+            }
+          },
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.303.0",
+                "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "advantage on saves against magic is a circumstance rule, not carried by origin data",
       "state": "triaged"
     },
     {
@@ -19684,11 +21335,26 @@
         "triaged": {
           "by": "triage-w14-11",
           "at": "2026-12-01T10:51:47.980Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "c83f8b9554ef853e28f6c0b6e987423a9355f2d42cf2691a916de5f2db8e5e18"
+            },
+            "covered": false,
+            "unexpressed": [
+              "target-state",
+              "death-trigger",
+              "immunity-after-save"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "curse that turns the dead into a werewolf and persists until the monster dies, only humanoids",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -19810,11 +21476,24 @@
         "triaged": {
           "by": "triage-w14-11",
           "at": "2026-12-01T10:51:47.980Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-time-choice"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "multiattack allowing an attack to be swapped for another one",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -19873,15 +21552,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "data",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-11",
-          "at": "2026-12-01T10:51:47.980Z",
-          "confidence": 0.75
+          "by": "rule",
+          "at": "2026-12-13T19:56:27.553Z",
+          "was": {
+            "verdict": "entry",
+            "why": "prone limited to Medium or smaller is not in the data; the effect applies at any size",
+            "triaged": {
+              "by": "triage-w14-11",
+              "at": "2026-12-01T10:51:47.980Z",
+              "confidence": 0.75
+            }
+          },
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "5057f121b71d9a6b15e9005d79d2ef907655e131e40ebb2d190632a755c56c37"
+            },
+            "covered": true,
+            "coveredBy": "data",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "5057f121b71d9a6b15e9005d79d2ef907655e131e40ebb2d190632a755c56c37"
+              },
+              "covered": true,
+              "coveredBy": "data"
+            }
+          }
         }
       },
-      "why": "prone limited to Medium or smaller is not in the data; the effect applies at any size",
+      "why": "DAS · Core plays this item's own activities and effects and a reader found they do all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -20087,10 +21796,26 @@
             "by": "triage-w14s-04",
             "confidence": 0.7
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "form-change",
+              "follow-up-action",
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Both origins have only a utility activity: data lacks the shape change followed by a Bite attack, and the reuse limit until its next turn",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -20249,6 +21974,14 @@
           "items": {
             "official": "1ae641d16b7fb7b5d98ac0d9af3d5ab271ceea3e6f0bf5c62c3e8d12787ecaae"
           }
+        },
+        "played": {
+          "at": "2026-12-13T19:57:01.422Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-madam-eva-action-apocalyptic-visions",
+          "client": "gm",
+          "rule": "6851d5068fe54bfa8ce61ac84c2c6d9966873de833953f4d658afa2832892c36"
         }
       },
       "why": "fear effect lasts until the start of her next turn; the data has no end for it",
@@ -20298,7 +22031,7 @@
         ],
         "origin": "Madam Eva"
       },
-      "state": "reviewed"
+      "state": "played"
     },
     {
       "key": "rhw:monster:madam-eva/action/cursed-dagger",
@@ -20689,16 +22422,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-11",
-          "at": "2026-12-01T10:51:47.980Z",
-          "confidence": 0.8
+          "by": "rule",
+          "at": "2026-12-13T19:56:27.553Z",
+          "was": {
+            "verdict": "entry",
+            "why": "advantage on saves against magic is a circumstance rule, not carried by origin data",
+            "triaged": {
+              "by": "triage-w14-11",
+              "at": "2026-12-01T10:51:47.980Z",
+              "confidence": 0.8
+            }
+          },
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.303.0",
+                "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "advantage on saves against magic is a circumstance rule, not carried by origin data",
       "state": "triaged"
     },
     {
@@ -20835,11 +22598,24 @@
         "triaged": {
           "by": "triage-w14-11",
           "at": "2026-12-01T10:51:47.980Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-time-choice"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "multiattack that lets an attack be swapped for the ray",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -20884,10 +22660,24 @@
         "triaged": {
           "by": "triage-w14-11",
           "at": "2026-12-01T10:51:47.980Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "5057f121b71d9a6b15e9005d79d2ef907655e131e40ebb2d190632a755c56c37"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "grapple limited to Medium or smaller with an escape DC is not in the data",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -20970,16 +22760,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-12",
-          "at": "2026-12-01T10:51:48.558Z",
-          "confidence": 0.75
+          "by": "rule",
+          "at": "2026-12-13T19:56:27.553Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Advantage on saves against magic is a stated-circumstance roll modifier; no effect in the data carries it.",
+            "triaged": {
+              "by": "triage-w14-12",
+              "at": "2026-12-01T10:51:48.558Z",
+              "confidence": 0.75
+            }
+          },
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.303.0",
+                "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Advantage on saves against magic is a stated-circumstance roll modifier; no effect in the data carries it.",
       "state": "triaged"
     },
     {
@@ -21144,11 +22964,24 @@
         "triaged": {
           "by": "triage-w14-12",
           "at": "2026-12-01T10:51:48.558Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-time-choice"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Multiattack lets one attack be swapped for a spell cast: variable attacks.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -21395,10 +23228,24 @@
         "triaged": {
           "by": "triage-w14-12",
           "at": "2026-12-01T10:51:48.558Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "table-ruling"
+            ]
+          }
         }
       },
       "why": "Invisible while in fog, incapacitated outside; condition toggle tied to location missing from official data.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -21591,11 +23438,24 @@
         "triaged": {
           "by": "triage-w14-12",
           "at": "2026-12-01T10:51:48.558Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-r13a4",
+            "at": "2026-12-13T19:56:27.553Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-time-choice"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Multiattack lets one attack be swapped for a spell cast: variable attacks.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -22031,10 +23891,24 @@
             "by": "triage-w14s-04",
             "confidence": 0.7
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "5057f121b71d9a6b15e9005d79d2ef907655e131e40ebb2d190632a755c56c37"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Leap is tied to a save: targets are those in the landing space (no template), and every target is shoved to the nearest free space, which data lacks",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -22181,16 +24055,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-12",
-          "at": "2026-12-01T10:51:48.558Z",
-          "confidence": 0.75
+          "by": "rule",
+          "at": "2026-12-13T19:56:29.077Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Advantage on saves against magic is a stated-circumstance roll modifier; no effect in the data carries it.",
+            "triaged": {
+              "by": "triage-w14-12",
+              "at": "2026-12-01T10:51:48.558Z",
+              "confidence": 0.75
+            }
+          },
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.303.0",
+                "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Advantage on saves against magic is a stated-circumstance roll modifier; no effect in the data carries it.",
       "state": "triaged"
     },
     {
@@ -23962,10 +25866,25 @@
           "confidence": 0.8,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "death-trigger",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Summon with end conditions (distance, caster death, re-use) and command economy; data has only a plain summon.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -24057,11 +25976,24 @@
           "confidence": 0.85,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "24f91f22aeae3adffbb2d3ee7b53c4b6325b0170d6c3de657e35e4a4e69bfa1f"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Aura granting advantage on attacks and saves to chosen undead allies, off while incapacitated; the data has only a utility shell.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -24459,10 +26391,25 @@
           "confidence": 0.8,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Move then attack as a legendary action: movement tied to an attack, not expressed in the data.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -24790,19 +26737,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-13",
-          "at": "2026-12-01T10:51:49.112Z",
-          "confidence": 0.85,
-          "keys": [
-            "triggers"
-          ]
+          "by": "rule",
+          "at": "2026-12-13T19:56:29.077Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Advantage on saves against spells and magical effects: circumstance advantage with no data carrying it.",
+            "triaged": {
+              "by": "triage-w14-13",
+              "at": "2026-12-01T10:51:49.112Z",
+              "confidence": 0.85,
+              "keys": [
+                "triggers"
+              ]
+            }
+          },
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.303.0",
+                "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Advantage on saves against spells and magical effects: circumstance advantage with no data carrying it.",
       "state": "triaged"
     },
     {
@@ -24900,24 +26877,54 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-04",
-          "at": "2026-12-01T11:00:00.697Z",
-          "confidence": 0.7,
-          "keys": [
-            "triggers",
-            "dataFixes"
-          ],
-          "first": {
-            "by": "triage-w14-13",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-13T19:56:29.077Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Explosion on death needs a trigger; DC formula is empty in data and the damage part exists but cannot fire on its own.",
+            "triaged": {
+              "by": "triage-w14s-04",
+              "at": "2026-12-01T11:00:00.697Z",
+              "confidence": 0.7,
+              "keys": [
+                "triggers",
+                "dataFixes"
+              ],
+              "first": {
+                "by": "triage-w14-13",
+                "confidence": 0.65
+              }
+            }
+          },
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "1efd219d23076a46768f91a278621a0cf98677eaeb89cb77ae83f213029c454e"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.303.0",
+                "sha": "1efd219d23076a46768f91a278621a0cf98677eaeb89cb77ae83f213029c454e"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Explosion on death needs a trigger; DC formula is empty in data and the damage part exists but cannot fire on its own.",
       "state": "triaged"
     },
     {
@@ -25198,10 +27205,25 @@
           "confidence": 0.8,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-limit",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Move then a save on creatures in the path with prone, plus a no-repeat restriction: movement tied to a save.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -25475,18 +27497,48 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "data",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-13",
-          "at": "2026-12-01T10:51:49.112Z",
-          "confidence": 0.75,
-          "keys": [
-            "triggers"
-          ]
+          "by": "rule",
+          "at": "2026-12-13T19:56:29.077Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Curse that blocks exhaustion reduction on a long rest: missing rest rule, and the effect is mislabeled as a status.",
+            "triaged": {
+              "by": "triage-w14-13",
+              "at": "2026-12-01T10:51:49.112Z",
+              "confidence": 0.75,
+              "keys": [
+                "triggers"
+              ]
+            }
+          },
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": true,
+            "coveredBy": "data",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.303.0",
+                "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              },
+              "covered": true,
+              "coveredBy": "data"
+            }
+          }
         }
       },
-      "why": "Curse that blocks exhaustion reduction on a long rest: missing rest rule, and the effect is mislabeled as a status.",
+      "why": "DAS · Core plays this item's own activities and effects and a reader found they do all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -26210,10 +28262,24 @@
         "triaged": {
           "by": "triage-w14-14",
           "at": "2026-12-01T10:51:49.684Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Resistances apply only while bloodied; the data has transfer effect changes without that condition.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -26700,11 +28766,24 @@
         "triaged": {
           "by": "triage-w14-14",
           "at": "2026-12-01T10:51:49.684Z",
-          "confidence": 0.85
+          "confidence": 0.85,
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "1d9a023d22b610cd277a4282859a4bb3fe7258a0e008136970c814565cda337a"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-limit"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Invisibility ends early on dealing damage plus flight and repeat restriction; the data lacks the ending event.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -26791,10 +28870,24 @@
         "triaged": {
           "by": "triage-w14-14",
           "at": "2026-12-01T10:51:49.684Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "table-ruling"
+            ]
+          }
         }
       },
       "why": "Damage when ending a turn inside an object; the data has a bare self damage activity.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -27078,10 +29171,24 @@
             "by": "triage-w14s-04",
             "confidence": 0.75
           },
-          "via": "third-reading"
+          "via": "third-reading",
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Attack, damage, grapple and escape check are in data; the cap of four grappled creatures (one per pseudopod) is not",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -27375,10 +29482,24 @@
         "triaged": {
           "by": "triage-w14-14",
           "at": "2026-12-01T10:51:49.684Z",
-          "confidence": 0.9
+          "confidence": 0.9,
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Disadvantage on saves tied to the charmed condition; neither activity nor effect carries it.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -27511,15 +29632,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "data",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-14",
-          "at": "2026-12-01T10:51:49.684Z",
-          "confidence": 0.7
+          "by": "rule",
+          "at": "2026-12-13T19:56:29.077Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Prone applies only to medium or smaller targets; the effect applies on any failure.",
+            "triaged": {
+              "by": "triage-w14-14",
+              "at": "2026-12-01T10:51:49.684Z",
+              "confidence": 0.7
+            }
+          },
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "5057f121b71d9a6b15e9005d79d2ef907655e131e40ebb2d190632a755c56c37"
+            },
+            "covered": true,
+            "coveredBy": "data",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "5057f121b71d9a6b15e9005d79d2ef907655e131e40ebb2d190632a755c56c37"
+              },
+              "covered": true,
+              "coveredBy": "data"
+            }
+          }
         }
       },
-      "why": "Prone applies only to medium or smaller targets; the effect applies on any failure.",
+      "why": "DAS · Core plays this item's own activities and effects and a reader found they do all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -27601,16 +29752,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-15",
-          "at": "2026-12-01T10:51:50.238Z",
-          "confidence": 0.85
+          "by": "rule",
+          "at": "2026-12-13T19:56:29.077Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Death-save-style con save at 0 HP with exceptions; no activity or engine reading carries it.",
+            "triaged": {
+              "by": "triage-w14-15",
+              "at": "2026-12-01T10:51:50.238Z",
+              "confidence": 0.85
+            }
+          },
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "a4ec6f4ffbebf0fdc825a5de8769b7bad78eae71bb6be90615676d16950a74b8"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "a4ec6f4ffbebf0fdc825a5de8769b7bad78eae71bb6be90615676d16950a74b8"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Death-save-style con save at 0 HP with exceptions; no activity or engine reading carries it.",
       "state": "triaged"
     },
     {
@@ -27765,11 +29946,25 @@
         "triaged": {
           "by": "triage-w14-15",
           "at": "2026-12-01T10:51:50.238Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-r13a5",
+            "at": "2026-12-13T19:56:29.077Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "death-trigger",
+              "form-change"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Triggered at 0 HP: becomes mist, timed return, then paralyzed until healed; nothing in the data or engine carries this.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -27808,15 +30003,36 @@
         }
       ],
       "verdict": "entry",
+      "why": "Multiattack lets an attack be swapped for another action or a spell; variable sequence.",
+      "hint": "core-generic",
       "evidence": {
         "triaged": {
           "by": "triage-w14-15",
           "at": "2026-12-01T10:51:50.238Z",
-          "confidence": 0.85
+          "confidence": 0.85,
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.6,
+              "view": {
+                "core": "0.303.0",
+                "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              },
+              "outcome": "second-unsure"
+            }
+          }
         }
       },
-      "hint": "core-generic",
-      "why": "Multiattack lets an attack be swapped for another action or a spell; variable sequence.",
       "state": "triaged"
     },
     {
@@ -27950,10 +30166,24 @@
             "by": "triage-w14s-04",
             "confidence": 0.65
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Cast activity exists, but the rider that the bite does not end the charm and the willing target need a rule.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -28003,11 +30233,24 @@
           "first": {
             "by": "triage-w14-15",
             "confidence": 0.65
+          },
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "da2889e0afdfaba93c759ddc7307f9c43d049376e94788dc9643d987b6a07b5e"
+            },
+            "covered": false,
+            "unexpressed": [
+              "form-change"
+            ]
           }
         }
       },
-      "hint": "core-generic",
       "why": "Form change alters speeds, grants resistances in mist form and restricts actions; transform activity has no mode set.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -28096,10 +30339,24 @@
         "triaged": {
           "by": "triage-w14-15",
           "at": "2026-12-01T10:51:50.238Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Movement tied to an attack, as a legendary action; the data has only a use-expending utility.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -29541,24 +31798,54 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-04",
-          "at": "2026-12-01T11:00:00.697Z",
-          "confidence": 0.75,
-          "keys": [
-            "triggers",
-            "dataFixes"
-          ],
-          "first": {
-            "by": "triage-w14-15",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-13T19:56:30.540Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Start of turn healing needing at least 1 hit point; the heal activity in data has no amount.",
+            "triaged": {
+              "by": "triage-w14s-04",
+              "at": "2026-12-01T11:00:00.697Z",
+              "confidence": 0.75,
+              "keys": [
+                "triggers",
+                "dataFixes"
+              ],
+              "first": {
+                "by": "triage-w14-15",
+                "confidence": 0.65
+              }
+            }
+          },
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "789e64fa53e1387cef6801f35543afa679aca5069096fb636eb1798cc7a5ba28"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "789e64fa53e1387cef6801f35543afa679aca5069096fb636eb1798cc7a5ba28"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Start of turn healing needing at least 1 hit point; the heal activity in data has no amount.",
       "state": "triaged"
     },
     {
@@ -29876,15 +32163,36 @@
         }
       ],
       "verdict": "entry",
+      "why": "Multiattack with a variable choice of attacks and using another action.",
+      "hint": "core-generic",
       "evidence": {
         "triaged": {
           "by": "triage-w14-15",
           "at": "2026-12-01T10:51:50.238Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.6,
+              "view": {
+                "core": "0.303.0",
+                "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              },
+              "outcome": "second-unsure"
+            }
+          }
         }
       },
-      "hint": "core-generic",
-      "why": "Multiattack with a variable choice of attacks and using another action.",
       "state": "triaged"
     },
     {
@@ -30431,6 +32739,8 @@
         }
       ],
       "verdict": "entry",
+      "why": "Heal activity exists but the suppression after radiant damage on next turn is not carried",
+      "hint": "core-generic",
       "evidence": {
         "triaged": {
           "by": "triage-w14-16",
@@ -30438,11 +32748,30 @@
           "confidence": 0.72,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "789e64fa53e1387cef6801f35543afa679aca5069096fb636eb1798cc7a5ba28"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.6,
+              "view": {
+                "core": "0.303.0",
+                "sha": "789e64fa53e1387cef6801f35543afa679aca5069096fb636eb1798cc7a5ba28"
+              },
+              "outcome": "second-unsure"
+            }
+          }
         }
       },
-      "hint": "core-generic",
-      "why": "Heal activity exists but the suppression after radiant damage on next turn is not carried",
       "state": "triaged"
     },
     {
@@ -30635,6 +32964,8 @@
         }
       ],
       "verdict": "entry",
+      "why": "Multiattack lets one attack be swapped for another action",
+      "hint": "core-generic",
       "evidence": {
         "triaged": {
           "by": "triage-w14-16",
@@ -30642,11 +32973,30 @@
           "confidence": 0.8,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.6,
+              "view": {
+                "core": "0.303.0",
+                "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              },
+              "outcome": "second-unsure"
+            }
+          }
         }
       },
-      "hint": "core-generic",
-      "why": "Multiattack lets one attack be swapped for another action",
       "state": "triaged"
     },
     {
@@ -30876,10 +33226,25 @@
           "confidence": 0.8,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action",
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Move then attack as a legendary action, with a repeat restriction",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -31053,10 +33418,35 @@
           "confidence": 0.72,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "ownTurnEnd",
+                  "targetType": "construct"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Temp hit points to allies of one creature type at turn end, off while incapacitated; data lacks the type and condition limits",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -31281,19 +33671,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-16",
-          "at": "2026-12-01T10:51:50.797Z",
-          "confidence": 0.8,
-          "keys": [
-            "triggers"
-          ]
+          "by": "rule",
+          "at": "2026-12-13T19:56:30.540Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Multiattack lets one attack be swapped for another attack",
+            "triaged": {
+              "by": "triage-w14-16",
+              "at": "2026-12-01T10:51:50.797Z",
+              "confidence": 0.8,
+              "keys": [
+                "triggers"
+              ]
+            }
+          },
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.303.0",
+                "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Multiattack lets one attack be swapped for another attack",
       "state": "triaged"
     },
     {
@@ -31385,10 +33805,24 @@
           "confidence": 0.8,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
         }
       },
       "why": "Move then attack as a legendary action",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -31737,10 +34171,48 @@
           "confidence": 0.8,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "isDamaged",
+                  "damageType": "fire"
+                },
+                "expect": {
+                  "roll": {
+                    "mode": "disadvantage",
+                    "on": "save",
+                    "for": "self"
+                  }
+                }
+              },
+              {
+                "given": {
+                  "moment": "isDamaged",
+                  "damageType": "fire"
+                },
+                "expect": {
+                  "ends": "bearerTurnEnd"
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Speed and save penalty is triggered by fire damage and short-lived; data has an always-on transfer effect without trigger or end",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -32279,19 +34751,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-16",
-          "at": "2026-12-01T10:51:50.797Z",
-          "confidence": 0.8,
-          "keys": [
-            "triggers"
-          ]
+          "by": "rule",
+          "at": "2026-12-13T19:56:30.540Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Multiattack lets one attack be swapped for another attack",
+            "triaged": {
+              "by": "triage-w14-16",
+              "at": "2026-12-01T10:51:50.797Z",
+              "confidence": 0.8,
+              "keys": [
+                "triggers"
+              ]
+            }
+          },
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.303.0",
+                "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Multiattack lets one attack be swapped for another attack",
       "state": "triaged"
     },
     {
@@ -33047,22 +35549,52 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-04",
-          "at": "2026-12-01T11:00:00.697Z",
-          "confidence": 0.75,
-          "keys": [
-            "triggers"
-          ],
-          "first": {
-            "by": "triage-w14-17",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-13T19:56:30.540Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Choice at the moment of a failed save to succeed instead, spending a limited resource.",
+            "triaged": {
+              "by": "triage-w14s-04",
+              "at": "2026-12-01T11:00:00.697Z",
+              "confidence": 0.75,
+              "keys": [
+                "triggers"
+              ],
+              "first": {
+                "by": "triage-w14-17",
+                "confidence": 0.65
+              }
+            }
+          },
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "ebb509f57c22ff962594c633f83466b8c780b321e70f30d66b29685f868ac66f"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.303.0",
+                "sha": "ebb509f57c22ff962594c633f83466b8c780b321e70f30d66b29685f868ac66f"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Choice at the moment of a failed save to succeed instead, spending a limited resource.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -33101,15 +35633,36 @@
         }
       ],
       "verdict": "entry",
+      "why": "Multiattack lets one attack be swapped for another action, so a variable sequence.",
+      "hint": "core-generic",
       "evidence": {
         "triaged": {
           "by": "triage-w14-17",
           "at": "2026-12-01T10:51:51.356Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.6,
+              "view": {
+                "core": "0.303.0",
+                "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              },
+              "outcome": "second-unsure"
+            }
+          }
         }
       },
-      "hint": "core-generic",
-      "why": "Multiattack lets one attack be swapped for another action, so a variable sequence.",
       "state": "triaged"
     },
     {
@@ -33451,16 +36004,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-17",
-          "at": "2026-12-01T10:51:51.356Z",
-          "confidence": 0.8
+          "by": "rule",
+          "at": "2026-12-13T19:56:30.540Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Advantage on saves against magic, a circumstance-bound advantage; no effect carries it.",
+            "triaged": {
+              "by": "triage-w14-17",
+              "at": "2026-12-01T10:51:51.356Z",
+              "confidence": 0.8
+            }
+          },
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b2",
+              "at": "2026-12-13T19:58:34.971Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.303.0",
+                "sha": "03233cef8353de9649871bb4555a4841e310c72d49eec9234e243d1da23da838"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Advantage on saves against magic, a circumstance-bound advantage; no effect carries it.",
       "state": "triaged"
     },
     {
@@ -33955,16 +36538,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-17",
-          "at": "2026-12-01T10:51:51.356Z",
-          "confidence": 0.85
+          "by": "rule",
+          "at": "2026-12-13T19:56:30.540Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Drop to 1 hit point on a Constitution save at zero, with exceptions; no activity or effect carries it.",
+            "triaged": {
+              "by": "triage-w14-17",
+              "at": "2026-12-01T10:51:51.356Z",
+              "confidence": 0.85
+            }
+          },
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "a4ec6f4ffbebf0fdc825a5de8769b7bad78eae71bb6be90615676d16950a74b8"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b3",
+              "at": "2026-12-13T19:58:36.410Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "a4ec6f4ffbebf0fdc825a5de8769b7bad78eae71bb6be90615676d16950a74b8"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Drop to 1 hit point on a Constitution save at zero, with exceptions; no activity or effect carries it.",
       "state": "triaged"
     },
     {
@@ -34141,16 +36754,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-17",
-          "at": "2026-12-01T10:51:51.356Z",
-          "confidence": 0.85
+          "by": "rule",
+          "at": "2026-12-13T19:56:30.540Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Drop to 1 hit point on a Constitution save at zero, with exceptions; no activity or effect carries it.",
+            "triaged": {
+              "by": "triage-w14-17",
+              "at": "2026-12-01T10:51:51.356Z",
+              "confidence": 0.85
+            }
+          },
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "a4ec6f4ffbebf0fdc825a5de8769b7bad78eae71bb6be90615676d16950a74b8"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b3",
+              "at": "2026-12-13T19:58:36.410Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "a4ec6f4ffbebf0fdc825a5de8769b7bad78eae71bb6be90615676d16950a74b8"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Drop to 1 hit point on a Constitution save at zero, with exceptions; no activity or effect carries it.",
       "state": "triaged"
     },
     {
@@ -34547,16 +37190,48 @@
         }
       ],
       "verdict": "entry",
+      "sources": {
+        "rhwHowlA3f2I58L3": "howl"
+      },
+      "why": "Save, template and uses exist, but the effect only touches saving throws: attack disadvantage and the end at the next turn start are missing.",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
           "by": "triage-w14-18",
           "at": "2026-12-01T10:51:51.919Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r13a6",
+            "at": "2026-12-13T19:56:30.540Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "0e283e6b84f37e0e5fcd4a3e2b4a1d5e065b9bc7f8dd61d9f3d7813a75164060"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r13b3",
+              "at": "2026-12-13T19:58:36.410Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "0e283e6b84f37e0e5fcd4a3e2b4a1d5e065b9bc7f8dd61d9f3d7813a75164060"
+              },
+              "covered": false,
+              "beyond": [
+                {
+                  "given": {
+                    "roll": "failedSave"
+                  },
+                  "expect": {
+                    "ends": "casterTurnStart"
+                  }
+                }
+              ]
+            }
+          }
         }
-      },
-      "why": "Save, template and uses exist, but the effect only touches saving throws: attack disadvantage and the end at the next turn start are missing.",
-      "sources": {
-        "rhwHowlA3f2I58L3": "howl"
       },
       "state": "triaged"
     },

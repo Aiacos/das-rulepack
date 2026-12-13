@@ -1260,14 +1260,6 @@
     "confidence": 0.8
   },
   {
-    "key": "rhw:feat:sharp-eye",
-    "reason": "code",
-    "by": "drafter-w14-01",
-    "why": "opt-in advantage tied to two non-combat actions, with the charge refunded only when the check fails: needs a player prompt and a check-outcome refund no key says",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "rhw:feature:artificer/reanimator/15/refined-reanimation",
     "reason": "person",
     "by": "drafter-w14-04",
@@ -1306,77 +1298,12 @@
     "reoffered": true
   },
   {
-    "key": "rhw:feature:cleric/grave-domain/3/circle-of-mortality",
-    "reason": "person",
-    "by": "drafter-w14-04",
-    "why": "bonus damage on any of the user's spells or attacks once a turn, scaling by level, plus maximized healing dice: no fitting key",
-    "confidence": 0.75
-  },
-  {
-    "key": "rhw:feature:cleric/grave-domain/3/path-to-the-grave",
-    "reason": "identifier is DAS · Core's: a person decides inCore",
-    "by": "drafter-p1-10",
-    "why": "curse ends when the cleric's next turn begins; attack disadvantage and the spend-for-damage option have no key",
-    "confidence": 0.7,
-    "draft": {
-      "handledIn": "table",
-      "adds": "The curse lasts until the cleric's next turn starts.",
-      "entry": {
-        "effectEnds": {
-          "mQRlujPiGJbczcyZ": "casterTurnStart"
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {},
-          "expect": {
-            "ends": "casterTurnStart"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "given": {},
-          "expect": {
-            "roll": {
-              "mode": "disadvantage",
-              "on": "attack",
-              "for": "target"
-            }
-          },
-          "because": "no-key"
-        },
-        {
-          "unexpressed": "no-key",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
-    "key": "rhw:feature:cleric/grave-domain/6/sentinel-at-deaths-door",
-    "reason": "person",
-    "by": "drafter-w14-04",
-    "why": "halving a hit's damage and undoing critical riders by reaction are not admitted for drafters",
-    "confidence": 0.9
-  },
-  {
     "key": "rhw:feature:ranger/hollow-warden/11/rot-and-violence",
     "reason": "person",
     "by": "drafter-w14-04",
     "why": "it changes another feature's aura and weapon mastery use; this item has no activity or effect to bind",
     "confidence": 0.85,
     "reoffered": true
-  },
-  {
-    "key": "rhw:feature:ranger/hollow-warden/15/ancient-might",
-    "reason": "person",
-    "by": "drafter-w14-04",
-    "why": "bonus damage on any hit against a frightened foe and a rescue at 0 hit points: no drafter key fits",
-    "confidence": 0.8
   },
   {
     "key": "rhw:feature:ranger/hollow-warden/3/wrath-of-the-wild",
@@ -1405,20 +1332,6 @@
     "reason": "person",
     "by": "drafter-w14-04",
     "why": "it modifies two other features and acts at initiative; nothing on this item to bind",
-    "confidence": 0.85
-  },
-  {
-    "key": "rhw:feature:rogue/phantom/3/wails-from-the-grave",
-    "reason": "person",
-    "by": "drafter-w14-04",
-    "why": "damage to a second creature after sneak attack, sized from sneak attack dice: no trigger or formula key fits",
-    "confidence": 0.8
-  },
-  {
-    "key": "rhw:feature:sorcerer/shadow-sorcery/3/power-of-shadow",
-    "reason": "person",
-    "by": "drafter-w14-04",
-    "why": "a save at dropping to 0 with a DC from the damage taken needs a moment and a fact the engine lacks",
     "confidence": 0.85
   },
   {
@@ -1506,69 +1419,6 @@
     "by": "drafter-p1-10",
     "why": "only the necrotic resistance bypass has a key and nothing can assert it; the type swap and extra die have none",
     "confidence": 0.8
-  },
-  {
-    "key": "rhw:item:avenger-spirit",
-    "reason": "person",
-    "by": "drafter-w14-03",
-    "why": "retaliation damage rides on an effect borne by another creature; a declaration carried via an effect is not admitted",
-    "confidence": 0.8
-  },
-  {
-    "key": "rhw:item:brute-spirit",
-    "reason": "identifier is DAS · Core's: a person decides inCore",
-    "by": "drafter-p1-10",
-    "why": "half on a save is in the data; a failed save also knocks prone; only chosen creatures are caught",
-    "confidence": 0.8,
-    "draft": {
-      "handledIn": "table",
-      "adds": "A failed save also leaves the creature prone; the user picks who is caught.",
-      "entry": {
-        "triggers": [
-          {
-            "on": "failedSave",
-            "do": [
-              {
-                "type": "status",
-                "status": "prone"
-              }
-            ]
-          }
-        ],
-        "zoneAffects": "enemy"
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "condition": {
-              "applied": "prone"
-            }
-          }
-        },
-        {
-          "given": {
-            "roll": "savedSave"
-          },
-          "expect": {
-            "damage": {
-              "fraction": 0.5
-            }
-          }
-        },
-        {
-          "given": {},
-          "expect": {
-            "affects": "enemies"
-          }
-        }
-      ]
-    }
   },
   {
     "key": "rhw:item:coward-spirit",
@@ -1778,87 +1628,11 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:ankhtepot/trait/legendary-resistance",
-    "reason": "low-confidence",
-    "by": "drafter-w14-05",
-    "why": "turning a failed save into a success, paid by the expend-use activity; the meaning of succeed is unconfirmed",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Spending a use turns one of its failed saves into a success.",
-      "entry": {
-        "rollBonus": {
-          "activity": "nLPRJi7ipeAet7ir",
-          "on": [
-            "save"
-          ],
-          "succeed": true
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {},
-          "expect": {
-            "uses": {
-              "spent": 1
-            }
-          }
-        }
-      ]
-    },
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:ankhtepot/trait/magic-resistance",
-    "reason": "person",
-    "by": "drafter-w14-05",
-    "why": "advantage on saves against spells and magic: saveAdvantage takes conditions only",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:azalin-rex/legendary/eldritch-teleport",
     "reason": "person",
     "by": "drafter-rhw5-01",
     "why": "the engine reads the teleport; the chained attack belongs to other features of the creature, which no key can name",
     "confidence": 0.85
-  },
-  {
-    "key": "rhw:monster:azalin-rex/trait/legendary-resistance",
-    "reason": "low-confidence",
-    "by": "drafter-w14-05",
-    "why": "turning a failed save into a success, paid by the expend-use activity; the meaning of succeed is unconfirmed",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Spending a use turns one of its failed saves into a success.",
-      "entry": {
-        "rollBonus": {
-          "activity": "nLPRJi7ipeAet7ir",
-          "on": [
-            "save"
-          ],
-          "succeed": true
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {},
-          "expect": {
-            "uses": {
-              "spent": 1
-            }
-          }
-        }
-      ]
-    },
-    "reoffered": true
   },
   {
     "key": "rhw:monster:bodytaker-plant/action/entrapping-pod",
@@ -1874,14 +1648,6 @@
     "by": "drafter-w14-05",
     "why": "swapping one attack for another action: no drafter key composes a multiattack",
     "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:brain-in-a-jar/trait/magic-resistance",
-    "reason": "person",
-    "by": "drafter-w14-05",
-    "why": "advantage on saves against spells and magic: saveAdvantage takes conditions only",
-    "confidence": 0.8,
     "reoffered": true
   },
   {
@@ -1994,20 +1760,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:chakuna/trait/legendary-resistance",
-    "reason": "person",
-    "by": "drafter-rhw3-01",
-    "why": "turning a failed save into a success at will: no defined key or assertion word for it",
-    "confidence": 0.75
-  },
-  {
-    "key": "rhw:monster:cthulhu/action/eldritch-claw",
-    "reason": "person",
-    "by": "drafter-rhw3-01",
-    "why": "the grapple is limited to Large or smaller, but the item applies it on every hit; no data fix on a monster feature",
-    "confidence": 0.8
-  },
-  {
     "key": "rhw:monster:cthulhu/action/multiattack",
     "reason": "person",
     "by": "drafter-w14-05",
@@ -2024,21 +1776,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:cthulhu/trait/legendary-resistance",
-    "reason": "person",
-    "by": "drafter-rhw3-01",
-    "why": "turning a failed save into a success at will: no defined key or assertion word for it",
-    "confidence": 0.75
-  },
-  {
-    "key": "rhw:monster:cthulhu/trait/magic-resistance",
-    "reason": "person",
-    "by": "drafter-w14-05",
-    "why": "advantage on saves against spells and magic: saveAdvantage takes conditions only",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:dullahan/action/beheading-blade",
     "reason": "person",
     "by": "drafter-rhw3-01",
@@ -2051,14 +1788,6 @@
     "by": "drafter-w14-06",
     "why": "needs a mounted state and attack redirection to the rider, facts the engine lacks",
     "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:ebonbane/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-06",
-    "why": "multiattack with an action swapped in: no drafter key sequences attacks",
-    "confidence": 0.9,
     "reoffered": true
   },
   {
@@ -2078,22 +1807,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:ebonbane/trait/legendary-resistance",
-    "reason": "person",
-    "by": "drafter-w14-06",
-    "why": "turning a failed save into a success at will has no assertion word; batch and structure also disagree on the activity id",
-    "confidence": 0.6,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:ebonbane/trait/magic-resistance",
-    "reason": "person",
-    "by": "drafter-w14-06",
-    "why": "advantage against magical effects: no drafter key says it (saveAdvantage takes conditions only)",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:elder-thing/action/mind-scouring-spores",
     "reason": "person",
     "by": "drafter-w14-06",
@@ -2106,14 +1819,6 @@
     "reason": "person",
     "by": "drafter-w14-06",
     "why": "the item applies stun and exhaustion on every failure; only charmed targets should get them, and a monster feature takes no data fix",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:elder-thing/trait/magic-resistance",
-    "reason": "person",
-    "by": "drafter-w14-06",
-    "why": "advantage against magical effects: no drafter key says it (saveAdvantage takes conditions only)",
     "confidence": 0.8,
     "reoffered": true
   },
@@ -2140,14 +1845,6 @@
     "confidence": 0.8
   },
   {
-    "key": "rhw:monster:greater-star-spawn-emissary/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-06",
-    "why": "multiattack with an action swapped in: no drafter key sequences attacks",
-    "confidence": 0.9,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:greater-star-spawn-emissary/action/unearthly-bile",
     "reason": "person",
     "by": "drafter-w14-06",
@@ -2170,69 +1867,11 @@
     "confidence": 0.85
   },
   {
-    "key": "rhw:monster:gremishka/trait/magic-resistance",
-    "reason": "person",
-    "by": "drafter-w14-06",
-    "why": "advantage against magical effects: no drafter key says it (saveAdvantage takes conditions only)",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:gremishka/trait/swarm-swarm-form-only",
-    "reason": "low-confidence",
-    "by": "drafter-rhw4-01",
-    "why": "healing and temp HP blocked on the carrier; the trait holds only in swarm form, which no key limits, so a person checks it",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "The swarm regains no hit points and gains no temporary hit points.",
-      "entry": {
-        "blocksHealing": true,
-        "blocksTempHp": true
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {},
-          "expect": {
-            "denies": "healing"
-          }
-        },
-        {
-          "given": {},
-          "expect": {
-            "denies": "tempHp"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "no-key",
-          "count": 1
-        },
-        {
-          "unexpressed": "form-change",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
     "key": "rhw:monster:gug/action/chew",
     "reason": "person",
     "by": "drafter-rhw3-01",
     "why": "turn-start damage is read; the grapple ending on a chew, the targeting of grappled creatures, the four-creature cap and the release on death have no drafter step",
     "confidence": 0.75
-  },
-  {
-    "key": "rhw:monster:gug/trait/pack-tactics",
-    "reason": "person",
-    "by": "drafter-w14-06",
-    "why": "advantage needs an ally next to the target, a fact excluded from drafter conditions",
-    "confidence": 0.85,
-    "reoffered": true
   },
   {
     "key": "rhw:monster:harkon-lukas/action/bite-dire-wolf-or-hybrid-form-only",
@@ -2241,21 +1880,6 @@
     "why": "the curse save applies to humanoids only (onHit takes no condition); werewolf at 0 HP and the day of immunity have no key",
     "confidence": 0.75,
     "reoffered": true
-  },
-  {
-    "key": "rhw:monster:harkon-lukas/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-06",
-    "why": "multiattack with an action swapped in: no drafter key sequences attacks",
-    "confidence": 0.9,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:harkon-lukas/action/swipe-dire-wolf-or-hybrid-form-only",
-    "reason": "person",
-    "by": "drafter-rhw3-01",
-    "why": "prone only for Medium or smaller, but the item applies it on every hit; no data fix on a monster feature",
-    "confidence": 0.8
   },
   {
     "key": "rhw:monster:harkon-lukas/legendary/pounce",
@@ -2271,14 +1895,6 @@
     "by": "drafter-rhw3-01",
     "why": "a form change then an attack of another item, with a reuse limit: no key for either",
     "confidence": 0.85
-  },
-  {
-    "key": "rhw:monster:hazlik/trait/magic-resistance",
-    "reason": "person",
-    "by": "drafter-w14-06",
-    "why": "advantage against magical effects: no drafter key says it (saveAdvantage takes conditions only)",
-    "confidence": 0.8,
-    "reoffered": true
   },
   {
     "key": "rhw:monster:inquisitor-of-the-mind-fire/action/multiattack",
@@ -2378,14 +1994,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:lord-soth-of-sithicus/trait/magic-resistance",
-    "reason": "person",
-    "by": "drafter-w14-07",
-    "why": "advantage on saves against magic: the saveAdvantage shape takes conditions only, nothing for spells or magic",
-    "confidence": 0.75,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:loup-garou/action/bite-dire-wolf-or-hybrid-form-only",
     "reason": "person",
     "by": "drafter-w14-07",
@@ -2402,27 +2010,11 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:loup-garou/action/rend-dire-wolf-or-hybrid-form-only",
-    "reason": "person",
-    "by": "drafter-w14-07",
-    "why": "prone is the item's own effect on every hit; the Medium-or-smaller limit needs that link removed, and monster data cannot be fixed",
-    "confidence": 0.75,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:loup-garou/legendary/surprise-bite",
     "reason": "person",
     "by": "drafter-rhw3-02",
     "why": "a form change then a chained bite, with a reuse limit: no drafter key for any of them",
     "confidence": 0.85
-  },
-  {
-    "key": "rhw:monster:madam-eva/trait/magic-resistance",
-    "reason": "person",
-    "by": "drafter-w14-07",
-    "why": "advantage on saves against magic: the saveAdvantage shape takes conditions only, nothing for spells or magic",
-    "confidence": 0.75,
-    "reoffered": true
   },
   {
     "key": "rhw:monster:mi-go/action/multiattack",
@@ -2437,14 +2029,6 @@
     "reason": "person",
     "by": "drafter-w14-07",
     "why": "grappled is the item's own effect on every hit; the Medium-or-smaller limit and escape DC need data changes not allowed on a monster",
-    "confidence": 0.75,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:mi-go/trait/magic-resistance",
-    "reason": "person",
-    "by": "drafter-w14-07",
-    "why": "advantage on saves against magic: the saveAdvantage shape takes conditions only, nothing for spells or magic",
     "confidence": 0.75,
     "reoffered": true
   },
@@ -2485,14 +2069,6 @@
     "by": "drafter-rhw3-02",
     "why": "engine already reads the absorption; a speed boost set off by lightning damage has no drafter key",
     "confidence": 0.85
-  },
-  {
-    "key": "rhw:monster:mordenheims-monster/trait/magic-resistance",
-    "reason": "person",
-    "by": "drafter-w14-08",
-    "why": "advantage on saves against magic: saveAdvantage takes conditions only, no key for magic sources",
-    "confidence": 0.75,
-    "reoffered": true
   },
   {
     "key": "rhw:monster:mother-lorinda/bonus/mothers-visage",
@@ -2582,21 +2158,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:ramya-vasavadan/trait/magic-resistance",
-    "reason": "person",
-    "by": "drafter-w14-08",
-    "why": "advantage on saves against magic: saveAdvantage takes conditions only, no key for magic sources",
-    "confidence": 0.75,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:reanimated-companion/trait/death-burst",
-    "reason": "person",
-    "by": "drafter-rhw3-02",
-    "why": "it fires on death, which no moment names; its empty save DC would need a fix a monster feature may not take",
-    "confidence": 0.9
-  },
-  {
     "key": "rhw:monster:relentless-juggernaut/legendary/implacable-advance",
     "reason": "person",
     "by": "drafter-w14-08",
@@ -2610,14 +2171,6 @@
     "by": "drafter-w14-08",
     "why": "healing switched off for a turn after radiant or critical damage needs state across turns",
     "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:relentless-nightmare/action/haunters-spear",
-    "reason": "person",
-    "by": "drafter-w14-08",
-    "why": "a curse acting at long rests on exhaustion: out of combat, no key; the effect's exhaustion status looks wrong",
-    "confidence": 0.85,
     "reoffered": true
   },
   {
@@ -2745,34 +2298,10 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:strahd-skeleton/action/shield-bash",
-    "reason": "person",
-    "by": "drafter-w14-09",
-    "why": "the item's effect knocks any failed target prone; the size limit needs that link removed, and monster features take no data fix",
-    "confidence": 0.75,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:strahd-skeleton/trait/undead-fortitude",
-    "reason": "engine",
-    "by": "drafter-w14-09",
-    "why": "a save at zero hit points with a DC from the damage taken and type exceptions: no moment or key for it",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:strahd-von-zarovich/action/misty-escape",
     "reason": "person",
     "by": "drafter-w14-09",
     "why": "a death trigger forcing a change into mist, travel and a rest-place recovery: form change and out-of-combat",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:strahd-von-zarovich/action/multiattack",
-    "reason": "engine",
-    "by": "drafter-w14-09",
-    "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
     "confidence": 0.85,
     "reoffered": true
   },
@@ -2813,21 +2342,6 @@
     "confidence": 0.85
   },
   {
-    "key": "rhw:monster:unspeakable-horror/trait/regeneration",
-    "reason": "person",
-    "by": "drafter-rhw4-01",
-    "why": "turn-start self healing has no assertion word, the alive-only limit no fact, and the amount is neither in the text nor the data summary",
-    "confidence": 0.8
-  },
-  {
-    "key": "rhw:monster:vampire-mind-flayer/action/multiattack",
-    "reason": "engine",
-    "by": "drafter-w14-09",
-    "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:vampire-mind-flayer/trait/sunlight-hypersensitivity",
     "reason": "person",
     "by": "drafter-rhw3-02",
@@ -2842,27 +2356,11 @@
     "confidence": 0.85
   },
   {
-    "key": "rhw:monster:vampire-nosferatu/trait/regeneration",
-    "reason": "code",
-    "by": "drafter-w14-09",
-    "why": "the heal must be suppressed on the next turn after radiant damage: state carried across turns",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:vampire-nosferatu/trait/sunlight-hypersensitivity",
     "reason": "person",
     "by": "drafter-rhw3-02",
     "why": "engine reads the disadvantage; damage on starting a turn in sunlight needs a sunlight fact not offered",
     "confidence": 0.85
-  },
-  {
-    "key": "rhw:monster:viktra-mordenheim/action/multiattack",
-    "reason": "engine",
-    "by": "drafter-w14-09",
-    "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
-    "confidence": 0.85,
-    "reoffered": true
   },
   {
     "key": "rhw:monster:viktra-mordenheim/legendary/shocking-prod",
@@ -2885,14 +2383,6 @@
     "by": "drafter-w14-09",
     "why": "an emanation for allies of one creature type, off while incapacitated: emanation offers no ally or type filter",
     "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:vladeska-drakov/action/multiattack",
-    "reason": "engine",
-    "by": "drafter-w14-09",
-    "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
-    "confidence": 0.85,
     "reoffered": true
   },
   {
@@ -2923,14 +2413,6 @@
     "by": "drafter-w14-09",
     "why": "a slow and save penalty started by fire damage; the item's effect is always on and no drafter step applies an effect",
     "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:wereraven/action/multiattack",
-    "reason": "engine",
-    "by": "drafter-w14-09",
-    "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
-    "confidence": 0.85,
     "reoffered": true
   },
   {
@@ -3001,50 +2483,11 @@
     "confidence": 0.75
   },
   {
-    "key": "rhw:monster:wilfred-godefroy/trait/legendary-resistance",
-    "reason": "person",
-    "by": "drafter-rhw3-03",
-    "why": "the activity id in the batch and in the structure differ, and turning a failed save into a success has no defined key or assertion word",
-    "confidence": 0.6
-  },
-  {
-    "key": "rhw:monster:yithian/action/multiattack",
-    "reason": "engine",
-    "by": "drafter-w14-09",
-    "why": "a fixed attack count with one attack swappable for another feature: no drafter key sequences attacks",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:yithian/trait/magic-resistance",
-    "reason": "engine",
-    "by": "drafter-w14-09",
-    "why": "advantage on saves against spells and magic: saveAdvantage takes only condition words",
-    "confidence": 0.75,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:zombie-clot/action/flesh-entomb",
     "reason": "person",
     "by": "drafter-rhw3-03",
     "why": "the item's save links the entombing effect for every size; the size limit would need that link made conditional, and freeing by destroying the flesh has no key",
     "confidence": 0.75
-  },
-  {
-    "key": "rhw:monster:zombie-clot/trait/undead-fortitude",
-    "reason": "engine",
-    "by": "drafter-w14-10",
-    "why": "a save when damage would drop it to zero, DC from the damage, radiant and critical exempt: no drafter key or moment says it (wardsAtZero is a one-time effect ward)",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:zombie-plague-spreader/trait/undead-fortitude",
-    "reason": "engine",
-    "by": "drafter-w14-10",
-    "why": "a save when damage would drop it to zero, DC from the damage, radiant and critical exempt: no drafter key or moment says it (wardsAtZero is a one-time effect ward)",
-    "confidence": 0.85,
-    "reoffered": true
   },
   {
     "key": "tce:feat:metamagic-adept",
