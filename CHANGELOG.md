@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+## 0.8.2 — 2026-12-13 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). 494 rules (434 played, 60 validated only). Released at the owner's
+request with Heroes of Faerûn at 73%, not complete.
+
+- Forgotten Realms: Heroes of Faerûn: ten drafted rules that waited in the review queue were withdrawn (Ruling R53) and
+  written again as engineered rules with hand-written scenarios. Nine were played on DAS · Core 0.303.0: Spellfire Adept,
+  Strike Fear, Doomtide, Spellfire Storm, Sylune's Viper, Wardaway, Dirge, Elminster's Effulgent Spheres, Cacophonic
+  Shield (its Shielded effect is put on by the caster with the card's button). Frozen Haunt is written and gated but
+  did not hold in play, so it ships nothing (Darshyne/dnd5e-combat#430).
+- Heroes of Faerûn: item reread on DAS · Core 0.303.0 (the Bladesinger's Extra Attack is the engine's).
+
 ## 0.8.1 — 2026-12-13 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). No rule added or changed: the module registers the same 486 rules as
