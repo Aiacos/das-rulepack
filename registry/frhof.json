@@ -6584,17 +6584,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-14",
-            "at": "2026-12-01T09:24:43.274Z",
-            "confidence": 0.75,
+            "by": "reader-f13a1",
+            "at": "2026-12-13T16:46:46.641Z",
+            "confidence": 0.9,
             "view": {
-              "core": "0.297.1",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
-              "no-key",
-              "use-time-choice"
+              "table-ruling",
+              "use-time-choice",
+              "no-key"
             ]
           }
         }
@@ -7832,31 +7833,47 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-frhof-003",
-          "at": "2026-11-21T19:58:30.894Z",
-          "confidence": 0.7,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-13T16:46:46.641Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Data lacks it: replacing one attack with a Wizard cantrip cast as part of the Attack action.",
+            "triaged": {
+              "by": "reader-frhof-003",
+              "at": "2026-11-21T19:58:30.894Z",
+              "confidence": 0.7,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-w12-14",
-            "at": "2026-12-01T09:24:43.274Z",
+            "by": "reader-f13a1",
+            "at": "2026-12-13T16:46:46.641Z",
             "confidence": 0.75,
             "view": {
-              "core": "0.297.1",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              "core": "0.303.0",
+              "sha": "1d5ccf1510758d8ff6ecb1943b1c2bd58c3abc8aaffce0c708b3d56cabf124aa"
             },
-            "covered": false,
-            "unexpressed": [
-              "follow-up-action"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-f13b1",
+              "at": "2026-12-13T16:47:28.609Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "1d5ccf1510758d8ff6ecb1943b1c2bd58c3abc8aaffce0c708b3d56cabf124aa"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Data lacks it: replacing one attack with a Wizard cantrip cast as part of the Attack action.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {

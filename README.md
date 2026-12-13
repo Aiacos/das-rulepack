@@ -87,12 +87,12 @@ A book reaches 100% here when none of its records is open: each one is automated
 | XPHB | Player's Handbook (2024) | 1464 | 600 | 25 | 714 | 125 | `█████████░` 91% |
 | EFA | Eberron: Forge of the Artificer | 258 | 13 | 34 | 154 | 57 | `████████░░` 78% |
 | FRAIF | Forgotten Realms: Adventures in Faerûn | 277 | 27 | 13 | 162 | 75 | `███████░░░` 73% |
-| FRHOF | Forgotten Realms: Heroes of Faerûn | 153 | 0 | 30 | 71 | 52 | `███████░░░` 66% |
+| FRHOF | Forgotten Realms: Heroes of Faerûn | 153 | 1 | 30 | 71 | 51 | `███████░░░` 67% |
 | XMM | Monster Manual (2025) | 2147 | 294 | 145 | 1389 | 319 | `█████████░` 85% |
 | AU | Arcana Unleashed | 369 | 40 | 3 | 194 | 132 | `██████░░░░` 64% |
 | RHW | Ravenloft: The Horrors Within | 599 | 15 | 20 | 359 | 205 | `███████░░░` 66% |
 | WOW | Dungeons & Dragons: World of Warcraft | 1028 | 2 | 34 | 621 | 371 | `██████░░░░` 64% |
-| **Total** | 10 books | **7499** | **1174** | **389** | **4224** | **1712** | `████████░░` 77% |
+| **Total** | 10 books | **7499** | **1175** | **389** | **4224** | **1711** | `████████░░` 77% |
 
 ### A. Published as an official Foundry VTT module
 
