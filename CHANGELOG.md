@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- The 31 plays recorded on 2026-12-13 (releases 0.8.2 to 0.8.4) stated DAS · Core 0.301.0 in the registry while the engine
+  that ran was 0.303.0: the test server had the scripts of 0.303.0 and the manifest of 0.301.0, and the stamp reads the
+  manifest. The manifest was corrected and the 31 scenarios were played again; all held and now state 0.303.0.
+
 - Ravenloft: The Horrors Within: Protective Swarm (Strigoi) written again as an engineered rule and played on DAS · Core
   0.303.0: the cloud stays on the strigoi, and a creature it reaches, that walks in or that ends its turn inside makes the
   save again, at most once a turn.
