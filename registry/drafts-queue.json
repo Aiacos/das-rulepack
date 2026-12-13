@@ -28,13 +28,6 @@
     "confidence": 0.85
   },
   {
-    "key": "au:item:boon-companions-bands",
-    "reason": "code",
-    "by": "drafter-w14-15",
-    "why": "shielding the partner wearer from someone else's area save is a prompt across two items at use time; no key says it",
-    "confidence": 0.8
-  },
-  {
     "key": "au:item:dream-weaver",
     "reason": "code",
     "by": "drafter-w14-15",
@@ -47,13 +40,6 @@
     "by": "drafter-w14-15",
     "why": "casts and an aura gated on the bird singing, an aura from an object, and a counter reaction: no key fits",
     "confidence": 0.85
-  },
-  {
-    "key": "au:item:spell-duelists-trophy",
-    "reason": "engine",
-    "by": "drafter-w14-15",
-    "why": "a dispel cast riding a melee spell hit and dropping somatic components need keys the engine lacks",
-    "confidence": 0.8
   },
   {
     "key": "au:item:staff-of-the-lost",
@@ -70,67 +56,11 @@
     "confidence": 0.75
   },
   {
-    "key": "au:monster:battle-familiar-brute/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-17",
-    "why": "an attack count scaled by the summoning level has no drafter key",
-    "confidence": 0.9
-  },
-  {
-    "key": "au:monster:battle-familiar-flyer/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-17",
-    "why": "an attack count scaled by the summoning level has no drafter key",
-    "confidence": 0.9
-  },
-  {
-    "key": "au:monster:battle-familiar-stalker/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-17",
-    "why": "an attack count scaled by the summoning level, with a swap for another action: no drafter key",
-    "confidence": 0.9
-  },
-  {
-    "key": "au:monster:celestial-vestige-companion/bonus/divine-power",
-    "reason": "person",
-    "by": "drafter-w14-17",
-    "why": "ending one condition picked from three has no drafter step; the healing is already the item's own",
-    "confidence": 0.85
-  },
-  {
     "key": "au:monster:fiendish-vestige-companion/action/vestiges-strike",
     "reason": "person",
     "by": "drafter-w14-17",
     "why": "the missing flat and summoner bonus on damage is a data fix, which monster features may not take",
     "confidence": 0.85
-  },
-  {
-    "key": "au:monster:spirit-fungus/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-18",
-    "why": "attack count scales with the summoning spell level; no key sets a count, nothing to automate beyond the data",
-    "confidence": 0.85
-  },
-  {
-    "key": "au:monster:spirit-tree/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-18",
-    "why": "attack count scales with the summoning spell level; no key sets a count, nothing to automate beyond the data",
-    "confidence": 0.85
-  },
-  {
-    "key": "au:monster:spirit-vine/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-18",
-    "why": "attack count scales with the summoning spell level; no key sets a count, nothing to automate beyond the data",
-    "confidence": 0.85
-  },
-  {
-    "key": "au:monster:taisus/action/brain-drain",
-    "reason": "engine",
-    "by": "drafter-w14-18",
-    "why": "main effect drains the target's top unspent spell slot on a failed save: no step expends slots, no fact for having slots",
-    "confidence": 0.8
   },
   {
     "key": "au:monster:venger/trait/mounted-adept",
@@ -166,13 +96,6 @@
     "by": "drafter-w14-11",
     "why": "a summon with a form pick, a temporary hit point pool that ends the spell and familiar replacement: no drafter key",
     "confidence": 0.9
-  },
-  {
-    "key": "au:spell:disruptive-tune",
-    "reason": "person",
-    "by": "drafter-w14-11",
-    "why": "the main effect, breaking the target's concentration on a failed save, has no drafter step",
-    "confidence": 0.8
   },
   {
     "key": "au:spell:distorted-distance",
@@ -2929,25 +2852,11 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:monster:akumai/trait/legendary-resistance",
-    "reason": "person",
-    "by": "drafter-wow5-06",
-    "why": "turning a failed save into a success has no assertion word, and rollBonus succeed carries no definition to rely on",
-    "confidence": 0.75
-  },
-  {
     "key": "wow:monster:alleria-windrunner/reaction/spatial-rift",
     "reason": "person",
     "by": "drafter-wow5-06",
     "why": "engine reads the reaction and the teleport; halving the hit by a reaction is not admitted for drafters",
     "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:alleria-windrunner/trait/legendary-resistance",
-    "reason": "person",
-    "by": "drafter-wow5-06",
-    "why": "turning a failed save into a success has no assertion word, and rollBonus succeed carries no definition to rely on",
-    "confidence": 0.75
   },
   {
     "key": "wow:monster:alzzin-the-wildshaper/action/multiattack",
@@ -2961,20 +2870,6 @@
     "reason": "person",
     "by": "drafter-wow5-06",
     "why": "engine reads the push; the dropped burning object and its holder's penalty follow an object, no key says it",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:alzzin-the-wildshaper/trait/legendary-resistance",
-    "reason": "person",
-    "by": "drafter-wow5-06",
-    "why": "turning a failed save into a success has no assertion word, and rollBonus succeed carries no definition to rely on",
-    "confidence": 0.75
-  },
-  {
-    "key": "wow:monster:anubarak/trait/undead-fortitude",
-    "reason": "person",
-    "by": "drafter-w14-27",
-    "why": "a save when dropped to 0 hit points: a death trigger no drafter key says",
     "confidence": 0.85
   },
   {
@@ -3118,13 +3013,6 @@
     }
   },
   {
-    "key": "wow:monster:felguard/trait/pack-tactics",
-    "reason": "person",
-    "by": "drafter-w14-29",
-    "why": "core reads pack tactics generically; no fact says an ally stands beside the target",
-    "confidence": 0.85
-  },
-  {
     "key": "wow:monster:foreman-rhahkzor/reaction/no-sell",
     "reason": "person",
     "by": "drafter-wow5-06",
@@ -3165,13 +3053,6 @@
     "by": "drafter-w14-29",
     "why": "a half-speed move then another item's attack: no key beyond the legendary use",
     "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:gryphon/action/rend",
-    "reason": "engine",
-    "by": "drafter-wow5-07",
-    "why": "the item's own effect applies the condition on any hit; no drafter key gates that effect by target size",
-    "confidence": 0.75
   },
   {
     "key": "wow:monster:hadronox/action/web-grab",
@@ -3237,32 +3118,11 @@
     "confidence": 0.8
   },
   {
-    "key": "wow:monster:illidan-stormrage/legendary/strike",
-    "reason": "person",
-    "by": "drafter-w14-30",
-    "why": "a move followed by a choice of attack on a legendary action: no key chains movement and an attack",
-    "confidence": 0.85
-  },
-  {
     "key": "wow:monster:jaina-proudmoore/action/shattering-lance",
     "reason": "person",
     "by": "drafter-w14-30",
     "why": "ending another feature's effect on the target and a burst centred on it: no key or step says either",
     "confidence": 0.8
-  },
-  {
-    "key": "wow:monster:jaina-proudmoore/legendary/ice-barrier",
-    "reason": "person",
-    "by": "drafter-wow5-07",
-    "why": "the temporary hit point amount is absent from text and data, and monster features take no data fix",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:king-gordok/legendary/berserk-charge",
-    "reason": "person",
-    "by": "drafter-w14-30",
-    "why": "a move then one weapon attack on a legendary action: no key chains movement and an attack",
-    "confidence": 0.85
   },
   {
     "key": "wow:monster:krikthir-the-gatewatcher/action/mind-web",
@@ -3286,38 +3146,10 @@
     "confidence": 0.8
   },
   {
-    "key": "wow:monster:krikthir-the-gatewatcher/legendary/lunge",
-    "reason": "person",
-    "by": "drafter-w14-30",
-    "why": "split movement around a claw attack on a legendary action: no key chains movement and an attack",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:krikthir-the-gatewatcher/trait/pack-tactics",
-    "reason": "person",
-    "by": "drafter-w14-31",
-    "why": "advantage when an ally stands next to the target: that fact is excluded from drafter conditions",
-    "confidence": 0.85
-  },
-  {
     "key": "wow:monster:lich-king-arthas/action/frostmourne",
     "reason": "person",
     "by": "drafter-w27b",
     "why": "engine reads the kill at zero; the rest is attunement lore or paladin-only aura perks tied to Aura of Protection and a pick of undead, no key",
-    "confidence": 0.75
-  },
-  {
-    "key": "wow:monster:lich-king-arthas/legendary/strike",
-    "reason": "person",
-    "by": "drafter-w14-31",
-    "why": "a move up to its speed then one attack: no drafter key for a move before an attack",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:lich-king-arthas/trait/marshal-undead",
-    "reason": "person",
-    "by": "drafter-w14-31",
-    "why": "a one-mile aura on chosen undead off while the bearer is incapacitated; its effect carries no changes, and aura has no assertion word",
     "confidence": 0.75
   },
   {
@@ -3335,13 +3167,6 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:monster:nightmare-corrupted-green-dragon/legendary/pounce",
-    "reason": "person",
-    "by": "drafter-w14-31",
-    "why": "a move of half its speed then one attack: no drafter key for a move before an attack",
-    "confidence": 0.85
-  },
-  {
     "key": "wow:monster:nraqi-faceless-general/action/pincer",
     "reason": "engine",
     "by": "drafter-wow5-07",
@@ -3353,13 +3178,6 @@
     "reason": "person",
     "by": "drafter-w14-31",
     "why": "a counterspell cast plus a ban on recasting that spell next turn: no drafter key for the ban",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:nraqi-faceless-general/legendary/strike",
-    "reason": "person",
-    "by": "drafter-w14-31",
-    "why": "a move up to its speed then one attack: no drafter key for a move before an attack",
     "confidence": 0.85
   },
   {
@@ -3398,32 +3216,11 @@
     "confidence": 0.8
   },
   {
-    "key": "wow:monster:red-dragonflight-dragon/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-32",
-    "why": "a sequence of attacks with one swappable for another option: no drafter key",
-    "confidence": 0.9
-  },
-  {
-    "key": "wow:monster:red-dragonflight-dragon/legendary/pounce",
-    "reason": "person",
-    "by": "drafter-w14-32",
-    "why": "a move then an attack of another feature: a follow-up action with no drafter key",
-    "confidence": 0.9
-  },
-  {
     "key": "wow:monster:red-dragonflight-dragon/legendary/renewing-flame",
     "reason": "person",
     "by": "drafter-w14-32",
     "why": "ending one condition of the user's choice from a list has no drafter key; the temporary hit points are the item's data",
     "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:red-dragonflight-drake/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-32",
-    "why": "a sequence of attacks with one swappable for another option: no drafter key",
-    "confidence": 0.9
   },
   {
     "key": "wow:monster:scarlet-champion-herod/bonus/heroic-leap",
@@ -3452,13 +3249,6 @@
     "by": "drafter-wow5-08",
     "why": "cutting the hit's damage by a flat amount has no drafter key (reduce is not admitted); the splash is the engine's reading",
     "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:sylvanas-windrunner/trait/avoidance",
-    "reason": "engine",
-    "by": "drafter-w14-33",
-    "why": "incoming save damage cut to none or half, off while incapacitated: no key reduces damage the bearer receives",
-    "confidence": 0.8
   },
   {
     "key": "wow:monster:two-headed-ogre/action/morningstar",

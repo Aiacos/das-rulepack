@@ -87,6 +87,22 @@ const isItemKind = (r, unreadMonster) => typeof r?.kind === "string" && r.kind !
 const READ_ONLY_KEYS = Object.freeze({
   sharesSpace: "The creature that carries the item can enter another creature's space and stop there (`enter`); with"
     + " `mutual`, other creatures can enter and stop in its space too.",
+  legendaryResistance: "A Legendary Resistance feature: when its bearer fails a saving throw the engine offers to spend one"
+    + " of the feature's uses to succeed instead (engine core/content/handled.mjs).",
+  fortitude: "Damage that would drop the bearer to 0 hit points makes it roll a Constitution save (DC 5 + the damage"
+    + " taken), unless the damage is radiant or from a critical hit; on a success it stays at 1 hit point.",
+  evasion: "On a Dexterity save for half damage the bearer takes none on a success and half on a failure, not while"
+    + " Incapacitated; with `effect`, the same for whoever bears an effect the item placed.",
+  regeneration: "The item's healing activity plays at the start of the bearer's turn; what stops it for a turn and"
+    + " dying only at 0 hit points without regenerating are read from the item's text, or declared in the entry.",
+  summon: "How the creatures the item summons act: when they take their turn (`initiative`), who pilots them, whether"
+    + " the spell ends with them, and `chooseCount` when the caster chooses how many of up to N.",
+  targetedSummon: "The summoning activity is aimed with a click at a target (a corpse, a creature); without it a summon"
+    + " never asks for a target.",
+  onFell: "When an enemy drops to 0 hit points from the bearer's damage, or within `radius` of it, the named activity"
+    + " (default: the item's first healing one) plays; `whileEffect`: only while that effect is on.",
+  weaponDamage: "The named activity's damage roll adds the damage of an equipped weapon (one that fires ammunition, with"
+    + " `ammunition`): a save that stands in for the attack roll.",
   multiattack: "The engine reads the Multiattack's text into a plan (how many uses, of which items, with which"
     + " alternatives, swaps and extra uses) and lets exactly those uses pass within the one action. When the reading"
     + " shows `entry.multiattackPlan`, that is the plan read for this actor; a group whose `items` is empty fits nothing"

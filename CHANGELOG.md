@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- World of Warcraft and Arcana Unleashed: the entries a first reading found incomplete were read again against the
+  engine's source (Ruling R48, 199 entries); 31 more are closed (two blind readings). What a reader is told about the
+  engine now describes eight more of its keys (Legendary Resistance, Undead Fortitude, Evasion, Regeneration, the two
+  summoning keys, the heal on a kill, the weapon's damage added to an activity).
+
 - World of Warcraft and Arcana Unleashed read against the engine for the first time (the engine view had no entry for
   either book: 221 and 89 open entries): 93 are closed as done by the engine or by the item's data (two blind readings),
   54 and 39. Arcana Unleashed is at 75%, World of Warcraft at 69%. No rule changes.

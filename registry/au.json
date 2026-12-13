@@ -1196,35 +1196,16 @@
           "at": "2026-12-01T10:51:35.654Z",
           "confidence": 0.7,
           "reread": {
-            "by": "reader-u1a1",
-            "at": "2026-12-13T23:26:39.218Z",
-            "confidence": 0.7,
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.75,
             "view": {
               "core": "0.303.0",
               "sha": "165d7b7205148d47b19e5cda9f066a6848615e1c57a75b3bfe7d5eeb9e321783"
             },
             "covered": false,
-            "beyond": [
-              {
-                "given": {},
-                "expect": {
-                  "roll": {
-                    "mode": "advantage",
-                    "on": "check",
-                    "for": "ally"
-                  }
-                }
-              },
-              {
-                "given": {},
-                "expect": {
-                  "roll": {
-                    "mode": "disadvantage",
-                    "on": "check",
-                    "for": "enemy"
-                  }
-                }
-              }
+            "unexpressed": [
+              "no-key"
             ]
           }
         }
@@ -2102,10 +2083,24 @@
         "triaged": {
           "by": "triage-w14-21",
           "at": "2026-12-01T10:51:36.194Z",
-          "confidence": 0.7
+          "confidence": 0.7,
+          "reread": {
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "25cdffe7aecf783ba8ee734635b89aa303859894ea4f9f1244e745c50b3195c8"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-limit"
+            ]
+          }
         }
       },
       "why": "Fortifying temp HP lacks the level bonus; Tenacious imposes a die penalty on a save, which the data cannot express.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2444,6 +2439,8 @@
         }
       ],
       "verdict": "entry",
+      "why": "Once-per-turn rider on a ranged ammunition attack with a chosen option and scaling die; the item has uses but no activity or effect.",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
           "by": "triage-w14s-07",
@@ -2454,23 +2451,32 @@
             "confidence": 0.68
           },
           "reread": {
-            "by": "reader-u1a1",
-            "at": "2026-12-13T23:26:39.218Z",
-            "confidence": 0.75,
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.7,
             "view": {
               "core": "0.303.0",
               "sha": "694f192afb203fd0eb9ed5dfdd027230194af1a8230468ee3019d449731c531f"
             },
-            "covered": false,
-            "unexpressed": [
-              "use-limit",
-              "use-time-choice"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "adapter/characters/smite.mjs",
+            "second": {
+              "by": "reader-u3b1",
+              "at": "2026-12-13T23:42:17.776Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.303.0",
+                "sha": "694f192afb203fd0eb9ed5dfdd027230194af1a8230468ee3019d449731c531f"
+              },
+              "covered": false,
+              "unexpressed": [
+                "use-limit"
+              ]
+            }
           }
         }
       },
-      "why": "Once-per-turn rider on a ranged ammunition attack with a chosen option and scaling die; the item has uses but no activity or effect.",
-      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2577,10 +2583,24 @@
             "by": "triage-w14s-07",
             "confidence": 0.62
           },
-          "via": "bulk-unsure"
+          "via": "bulk-unsure",
+          "reread": {
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Activities and uses exist, but the Darkening penalty, its duration and the early-end by removal are not carried by any effect.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -2991,9 +3011,9 @@
           },
           "via": "bulk-unsure",
           "reread": {
-            "by": "reader-u1a1",
-            "at": "2026-12-13T23:26:39.218Z",
-            "confidence": 0.8,
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
@@ -3471,8 +3491,8 @@
           },
           "via": "bulk-unsure",
           "reread": {
-            "by": "reader-u1a1",
-            "at": "2026-12-13T23:26:39.218Z",
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
             "confidence": 0.75,
             "view": {
               "core": "0.303.0",
@@ -4161,10 +4181,24 @@
         "triaged": {
           "by": "triage-w14-21",
           "at": "2026-12-01T10:51:36.194Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "c2d4b611e3c96fa6f3d774d2f15ac3c6ad0b91877c8b4f8a1108b8ef88a63560"
+            },
+            "covered": false,
+            "unexpressed": [
+              "trigger-filter"
+            ]
+          }
         }
       },
       "why": "Ignoring necrotic resistance for wizard damage is a damage-resolution rule absent from the data.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -4355,8 +4389,8 @@
             "triggers"
           ],
           "reread": {
-            "by": "reader-u1a1",
-            "at": "2026-12-13T23:26:39.218Z",
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
             "confidence": 0.8,
             "view": {
               "core": "0.303.0",
@@ -4981,15 +5015,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-23",
-          "at": "2026-12-01T10:51:37.308Z",
-          "confidence": 0.8
+          "by": "rule",
+          "at": "2026-12-13T23:37:47.243Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Lets a paired wearer auto-succeed and take no damage from an area effect, once per dawn; this changes a save result and needs a rule. Data only spends a use.",
+            "triaged": {
+              "by": "triage-w14-23",
+              "at": "2026-12-01T10:51:37.308Z",
+              "confidence": 0.8
+            }
+          },
+          "reread": {
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "75144797d0b23ac882f390a1d9833ad84893a8cf0c3b9438fd8add59044f111d"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "runtime/engine/engine.mjs",
+            "second": {
+              "by": "reader-u3b1",
+              "at": "2026-12-13T23:42:17.776Z",
+              "confidence": 0.78,
+              "view": {
+                "core": "0.303.0",
+                "sha": "75144797d0b23ac882f390a1d9833ad84893a8cf0c3b9438fd8add59044f111d"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Lets a paired wearer auto-succeed and take no damage from an area effect, once per dawn; this changes a save result and needs a rule. Data only spends a use.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -5503,9 +5568,9 @@
           "at": "2026-12-01T10:51:37.308Z",
           "confidence": 0.8,
           "reread": {
-            "by": "reader-u1a1",
-            "at": "2026-12-13T23:26:39.218Z",
-            "confidence": 0.75,
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.8,
             "view": {
               "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
@@ -7333,13 +7398,27 @@
         "triaged": {
           "by": "triage-w14-24",
           "at": "2026-12-01T10:51:37.878Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Singing duration, the hour wait after reverting, the 15-foot truth aura and the singing-gated counterspell are not in the data; the casts only consume charges",
       "sources": {
         "aunQueenEhlissFM": "queen-ehlissas-marvelous-nightingale"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -7608,15 +7687,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-24",
-          "at": "2026-12-01T10:51:37.878Z",
-          "confidence": 0.7
+          "by": "rule",
+          "at": "2026-12-13T23:37:47.243Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Dispel cast and Mage Hand exist, but casting without somatic components is not carried by anything",
+            "triaged": {
+              "by": "triage-w14-24",
+              "at": "2026-12-01T10:51:37.878Z",
+              "confidence": 0.7
+            }
+          },
+          "reread": {
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "1bf17056a53dea742b8792c5540bd8ac413f284b2ebb1003e2a41cfe0c58d1db"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-u3b1",
+              "at": "2026-12-13T23:42:17.776Z",
+              "confidence": 0.76,
+              "view": {
+                "core": "0.303.0",
+                "sha": "1bf17056a53dea742b8792c5540bd8ac413f284b2ebb1003e2a41cfe0c58d1db"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Dispel cast and Mage Hand exist, but casting without somatic components is not carried by anything",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "sources": {
         "aunSpellDuelispp": "spell-duelists-trophy"
       },
@@ -7780,9 +7889,9 @@
           "at": "2026-12-01T10:51:37.878Z",
           "confidence": 0.8,
           "reread": {
-            "by": "reader-u1a1",
-            "at": "2026-12-13T23:26:39.218Z",
-            "confidence": 0.72,
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.75,
             "view": {
               "core": "0.303.0",
               "sha": "f2b6420f1711f37ea2a4f7f562e975cf4ebf3c30926c858615d37ef53c011473"
@@ -8491,27 +8600,17 @@
           "at": "2026-12-01T10:51:37.878Z",
           "confidence": 0.85,
           "reread": {
-            "by": "reader-u1a2",
-            "at": "2026-12-13T23:26:40.472Z",
-            "confidence": 0.75,
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.8,
             "view": {
               "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
-            "beyond": [
-              {
-                "given": {
-                  "moment": "ownTurnStart"
-                },
-                "expect": {
-                  "subjected": "activity"
-                }
-              }
-            ],
             "unexpressed": [
-              "use-time-choice",
-              "no-key"
+              "ongoing-effect",
+              "use-time-choice"
             ]
           }
         }
@@ -9583,29 +9682,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-25",
-          "at": "2026-12-01T10:51:38.447Z",
-          "confidence": 0.85,
+          "by": "rule",
+          "at": "2026-12-13T23:37:47.243Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count depends on the summoning spell level: a variable number of attacks.",
+            "triaged": {
+              "by": "triage-w14-25",
+              "at": "2026-12-01T10:51:38.447Z",
+              "confidence": 0.85
+            }
+          },
           "reread": {
-            "by": "reader-u1a2",
-            "at": "2026-12-13T23:26:40.472Z",
-            "confidence": 0.8,
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.72,
             "view": {
               "core": "0.303.0",
               "sha": "f1c6b3a955546a93ab26c616c57707977a2709df4b32ff31812d4771723885b9"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "second": {
+              "by": "reader-u3b1",
+              "at": "2026-12-13T23:42:17.776Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.303.0",
+                "sha": "f1c6b3a955546a93ab26c616c57707977a2709df4b32ff31812d4771723885b9"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Attack count depends on the summoning spell level: a variable number of attacks.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -9735,29 +9851,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-25",
-          "at": "2026-12-01T10:51:38.447Z",
-          "confidence": 0.85,
+          "by": "rule",
+          "at": "2026-12-13T23:37:47.243Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count depends on the summoning spell level: a variable number of attacks.",
+            "triaged": {
+              "by": "triage-w14-25",
+              "at": "2026-12-01T10:51:38.447Z",
+              "confidence": 0.85
+            }
+          },
           "reread": {
-            "by": "reader-u1a2",
-            "at": "2026-12-13T23:26:40.472Z",
-            "confidence": 0.8,
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.72,
             "view": {
               "core": "0.303.0",
               "sha": "f1c6b3a955546a93ab26c616c57707977a2709df4b32ff31812d4771723885b9"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "second": {
+              "by": "reader-u3b1",
+              "at": "2026-12-13T23:42:17.776Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.303.0",
+                "sha": "f1c6b3a955546a93ab26c616c57707977a2709df4b32ff31812d4771723885b9"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Attack count depends on the summoning spell level: a variable number of attacks.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -9967,29 +10100,40 @@
         }
       ],
       "verdict": "entry",
+      "why": "Variable attack count by spell level, with one attack replaceable by another action.",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
           "by": "triage-w14-25",
           "at": "2026-12-01T10:51:38.447Z",
           "confidence": 0.85,
           "reread": {
-            "by": "reader-u1a2",
-            "at": "2026-12-13T23:26:40.472Z",
-            "confidence": 0.8,
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.7,
             "view": {
               "core": "0.303.0",
               "sha": "f1c6b3a955546a93ab26c616c57707977a2709df4b32ff31812d4771723885b9"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key",
-              "use-time-choice"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "second": {
+              "by": "reader-u3b1",
+              "at": "2026-12-13T23:42:17.776Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "f1c6b3a955546a93ab26c616c57707977a2709df4b32ff31812d4771723885b9"
+              },
+              "covered": false,
+              "unexpressed": [
+                "use-time-choice"
+              ]
+            }
           }
         }
       },
-      "why": "Variable attack count by spell level, with one attack replaceable by another action.",
-      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -10221,15 +10365,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-25",
-          "at": "2026-12-01T10:51:38.447Z",
-          "confidence": 0.75
+          "by": "rule",
+          "at": "2026-12-13T23:37:47.243Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Healing is in data, but ending one of three named conditions on the target is a condition removal the engine tracks.",
+            "triaged": {
+              "by": "triage-w14-25",
+              "at": "2026-12-01T10:51:38.447Z",
+              "confidence": 0.75
+            }
+          },
+          "reread": {
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "c7c95875f20d978e1ce02934c8f5dc260a8f12e01ee6593379e1acca02f1697f"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-u3b1",
+              "at": "2026-12-13T23:42:17.776Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.303.0",
+                "sha": "c7c95875f20d978e1ce02934c8f5dc260a8f12e01ee6593379e1acca02f1697f"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Healing is in data, but ending one of three named conditions on the target is a condition removal the engine tracks.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -15089,29 +15263,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-28",
-          "at": "2026-12-01T10:51:40.096Z",
-          "confidence": 0.7,
+          "by": "rule",
+          "at": "2026-12-13T23:37:47.243Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count depends on the summon level, so it varies; needs a rule for the count.",
+            "triaged": {
+              "by": "triage-w14-28",
+              "at": "2026-12-01T10:51:40.096Z",
+              "confidence": 0.7
+            }
+          },
           "reread": {
-            "by": "reader-u1a2",
-            "at": "2026-12-13T23:26:40.472Z",
-            "confidence": 0.8,
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.72,
             "view": {
               "core": "0.303.0",
               "sha": "f1c6b3a955546a93ab26c616c57707977a2709df4b32ff31812d4771723885b9"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "second": {
+              "by": "reader-u3b1",
+              "at": "2026-12-13T23:42:17.776Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "f1c6b3a955546a93ab26c616c57707977a2709df4b32ff31812d4771723885b9"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Attack count depends on the summon level, so it varies; needs a rule for the count.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -15198,29 +15389,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-28",
-          "at": "2026-12-01T10:51:40.096Z",
-          "confidence": 0.7,
+          "by": "rule",
+          "at": "2026-12-13T23:37:47.243Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count depends on the summon level, so it varies; needs a rule for the count.",
+            "triaged": {
+              "by": "triage-w14-28",
+              "at": "2026-12-01T10:51:40.096Z",
+              "confidence": 0.7
+            }
+          },
           "reread": {
-            "by": "reader-u1a2",
-            "at": "2026-12-13T23:26:40.472Z",
-            "confidence": 0.8,
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.72,
             "view": {
               "core": "0.303.0",
               "sha": "f1c6b3a955546a93ab26c616c57707977a2709df4b32ff31812d4771723885b9"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "second": {
+              "by": "reader-u3b1",
+              "at": "2026-12-13T23:42:17.776Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "f1c6b3a955546a93ab26c616c57707977a2709df4b32ff31812d4771723885b9"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Attack count depends on the summon level, so it varies; needs a rule for the count.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -15398,33 +15606,50 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-09",
-          "at": "2026-12-01T10:59:57.245Z",
-          "confidence": 0.75,
-          "first": {
-            "by": "triage-w14-28",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-13T23:37:47.243Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Number of attacks varies with the summoning slot level; a variable multiattack count is not carried by the utility activity.",
+            "triaged": {
+              "by": "triage-w14s-09",
+              "at": "2026-12-01T10:59:57.245Z",
+              "confidence": 0.75,
+              "first": {
+                "by": "triage-w14-28",
+                "confidence": 0.65
+              }
+            }
           },
           "reread": {
-            "by": "reader-u1a2",
-            "at": "2026-12-13T23:26:40.472Z",
-            "confidence": 0.8,
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.72,
             "view": {
               "core": "0.303.0",
               "sha": "86e345ded93f5fb48740ee125c4858a0054e6b04af2566cc2b1a73f06c465a4b"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "second": {
+              "by": "reader-u3b1",
+              "at": "2026-12-13T23:42:17.776Z",
+              "confidence": 0.78,
+              "view": {
+                "core": "0.303.0",
+                "sha": "86e345ded93f5fb48740ee125c4858a0054e6b04af2566cc2b1a73f06c465a4b"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Number of attacks varies with the summoning slot level; a variable multiattack count is not carried by the utility activity.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -15614,33 +15839,50 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-09",
-          "at": "2026-12-01T10:59:57.245Z",
-          "confidence": 0.75,
-          "first": {
-            "by": "triage-w14-28",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-13T23:37:47.243Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Number of attacks varies with the summoning slot level; a variable multiattack count is not carried by the utility activity.",
+            "triaged": {
+              "by": "triage-w14s-09",
+              "at": "2026-12-01T10:59:57.245Z",
+              "confidence": 0.75,
+              "first": {
+                "by": "triage-w14-28",
+                "confidence": 0.65
+              }
+            }
           },
           "reread": {
-            "by": "reader-u1a2",
-            "at": "2026-12-13T23:26:40.472Z",
-            "confidence": 0.8,
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.72,
             "view": {
               "core": "0.303.0",
               "sha": "86e345ded93f5fb48740ee125c4858a0054e6b04af2566cc2b1a73f06c465a4b"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "second": {
+              "by": "reader-u3b1",
+              "at": "2026-12-13T23:42:17.776Z",
+              "confidence": 0.78,
+              "view": {
+                "core": "0.303.0",
+                "sha": "86e345ded93f5fb48740ee125c4858a0054e6b04af2566cc2b1a73f06c465a4b"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Number of attacks varies with the summoning slot level; a variable multiattack count is not carried by the utility activity.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -15771,29 +16013,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-28",
-          "at": "2026-12-01T10:51:40.096Z",
-          "confidence": 0.7,
+          "by": "rule",
+          "at": "2026-12-13T23:37:47.243Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count depends on the summon level, so it varies; needs a rule for the count.",
+            "triaged": {
+              "by": "triage-w14-28",
+              "at": "2026-12-01T10:51:40.096Z",
+              "confidence": 0.7
+            }
+          },
           "reread": {
-            "by": "reader-u1a3",
-            "at": "2026-12-13T23:26:41.717Z",
-            "confidence": 0.8,
+            "by": "reader-u3a1",
+            "at": "2026-12-13T23:37:47.243Z",
+            "confidence": 0.72,
             "view": {
               "core": "0.303.0",
               "sha": "f1c6b3a955546a93ab26c616c57707977a2709df4b32ff31812d4771723885b9"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "second": {
+              "by": "reader-u3b1",
+              "at": "2026-12-13T23:42:17.776Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "f1c6b3a955546a93ab26c616c57707977a2709df4b32ff31812d4771723885b9"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Attack count depends on the summon level, so it varies; needs a rule for the count.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -15925,15 +16184,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-28",
-          "at": "2026-12-01T10:51:40.096Z",
-          "confidence": 0.7
+          "by": "rule",
+          "at": "2026-12-13T23:37:48.609Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack is present and the save activity exists, but expending the highest spell slot on failure is missing.",
+            "triaged": {
+              "by": "triage-w14-28",
+              "at": "2026-12-01T10:51:40.096Z",
+              "confidence": 0.7
+            }
+          },
+          "reread": {
+            "by": "reader-u3a2",
+            "at": "2026-12-13T23:37:48.609Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "d510d1ab4f86ff88fe0acb226fa858dda3ff6979878c723ce721251165b94119"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-u3b1",
+              "at": "2026-12-13T23:42:17.776Z",
+              "confidence": 0.78,
+              "view": {
+                "core": "0.303.0",
+                "sha": "d510d1ab4f86ff88fe0acb226fa858dda3ff6979878c723ce721251165b94119"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Attack is present and the save activity exists, but expending the highest spell slot on failure is missing.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -17513,16 +17802,15 @@
           "at": "2026-12-01T10:51:40.645Z",
           "confidence": 0.85,
           "reread": {
-            "by": "reader-u1a3",
-            "at": "2026-12-13T23:26:41.717Z",
-            "confidence": 0.85,
+            "by": "reader-u3a2",
+            "at": "2026-12-13T23:37:48.609Z",
+            "confidence": 0.9,
             "view": {
               "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
-              "trigger-filter",
               "no-key"
             ]
           }
@@ -17583,8 +17871,8 @@
           },
           "via": "bulk-unsure",
           "reread": {
-            "by": "reader-u1a3",
-            "at": "2026-12-13T23:26:41.717Z",
+            "by": "reader-u3a2",
+            "at": "2026-12-13T23:37:48.609Z",
             "confidence": 0.75,
             "view": {
               "core": "0.303.0",
@@ -18036,10 +18324,24 @@
         "triaged": {
           "by": "triage-w14-30",
           "at": "2026-12-01T10:51:41.193Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-u3a2",
+            "at": "2026-12-13T23:37:48.609Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "497851a78a156c9c2d0a0487a65c8b5454b5c43cb6e99552718ede1e69148293"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "needs a seen-recently and long-range check, ignores cover, reveals location, and adds weapon damage; data has only the save and extra damage",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -18128,13 +18430,27 @@
         "triaged": {
           "by": "triage-w14-31",
           "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-u3a2",
+            "at": "2026-12-13T23:37:48.609Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "f9961b7966b2a98dea4541e9335bd817cc5a1cfdaeaaea3f196e757e26401bc7"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Aura grants save advantage and evasion-style half/none damage, with an incapacitated exception; data has only a roll-mode change, no aura or damage rewrite.",
       "sources": {
         "aunAuraofEvasiIJ": "aura-of-evasion"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -18177,16 +18493,17 @@
           "at": "2026-12-01T10:51:41.743Z",
           "confidence": 0.75,
           "reread": {
-            "by": "reader-u1a3",
-            "at": "2026-12-13T23:26:41.717Z",
-            "confidence": 0.8,
+            "by": "reader-u3a2",
+            "at": "2026-12-13T23:37:48.609Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "bfc6d17863460289251f2fdef42d9929fc76548452e3a86cc5b1cb9ec8a842a2"
             },
             "covered": false,
             "unexpressed": [
-              "form-change"
+              "form-change",
+              "no-key"
             ]
           }
         }
@@ -18366,32 +18683,48 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-31",
-          "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.85,
+          "by": "rule",
+          "at": "2026-12-13T23:37:48.609Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Failed save ends target concentration and imposes disadvantage on concentration saves; data only has the roll-mode change, no loss of concentration.",
+            "triaged": {
+              "by": "triage-w14-31",
+              "at": "2026-12-01T10:51:41.743Z",
+              "confidence": 0.85
+            }
+          },
           "reread": {
-            "by": "reader-u1a3",
-            "at": "2026-12-13T23:26:41.717Z",
-            "confidence": 0.7,
+            "by": "reader-u3a2",
+            "at": "2026-12-13T23:37:48.609Z",
+            "confidence": 0.75,
             "view": {
               "core": "0.303.0",
               "sha": "f6058261e0027fec2e8009c4caa113329a12eeb0e53caa28ba3f7b42f92481bb"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-u3b1",
+              "at": "2026-12-13T23:42:17.776Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.303.0",
+                "sha": "f6058261e0027fec2e8009c4caa113329a12eeb0e53caa28ba3f7b42f92481bb"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Failed save ends target concentration and imposes disadvantage on concentration saves; data only has the roll-mode change, no loss of concentration.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "sources": {
         "aunDisruptiveTaN": "disruptive-tune"
       },
-      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -18438,8 +18771,8 @@
           "at": "2026-12-01T10:51:41.743Z",
           "confidence": 0.8,
           "reread": {
-            "by": "reader-u1a3",
-            "at": "2026-12-13T23:26:41.717Z",
+            "by": "reader-u3a2",
+            "at": "2026-12-13T23:37:48.609Z",
             "confidence": 0.85,
             "view": {
               "core": "0.303.0",
@@ -18466,6 +18799,7 @@
             ],
             "unexpressed": [
               "use-time-choice",
+              "use-limit",
               "no-key"
             ]
           }
@@ -18520,8 +18854,8 @@
           "at": "2026-12-01T10:51:41.743Z",
           "confidence": 0.85,
           "reread": {
-            "by": "reader-u1a3",
-            "at": "2026-12-13T23:26:41.717Z",
+            "by": "reader-u3a2",
+            "at": "2026-12-13T23:37:48.609Z",
             "confidence": 0.85,
             "view": {
               "core": "0.303.0",
@@ -18530,6 +18864,7 @@
             "covered": false,
             "unexpressed": [
               "death-trigger",
+              "trigger-filter",
               "no-key"
             ]
           }
@@ -19196,10 +19531,25 @@
         "triaged": {
           "by": "triage-w14-31",
           "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.85
+          "confidence": 0.85,
+          "reread": {
+            "by": "reader-u3a2",
+            "at": "2026-12-13T23:37:48.609Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "7509bd2ffc959d9b7997cf3113de77581ed056d179d57129c0dc34d7489e5452"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-time-choice",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Save when emanation enters a space, a creature enters or ends turn inside, plus a deafened rider and a line action; needs area triggers.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -19364,10 +19714,24 @@
         "triaged": {
           "by": "triage-w14-31",
           "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.75
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-u3a2",
+            "at": "2026-12-13T23:37:48.609Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "4847811827c269e3f1fa48ef72579524ff56f01d45763f8fa23986ea164ac257"
+            },
+            "covered": false,
+            "unexpressed": [
+              "death-trigger"
+            ]
+          }
         }
       },
       "why": "Zombie rises on a humanoid kill at next turn start under verbal orders for 24 hours, undead gains a benefit; summon lacks the trigger and end conditions.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -19549,10 +19913,25 @@
         "triaged": {
           "by": "triage-w14-31",
           "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.8
+          "confidence": 0.8,
+          "reread": {
+            "by": "reader-u3a2",
+            "at": "2026-12-13T23:37:48.609Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "d8e9f3ba37b7b42ee29450f0d83988777fac8b628d1ecd732df3d71c58f84485"
+            },
+            "covered": false,
+            "unexpressed": [
+              "ongoing-effect",
+              "no-key"
+            ]
+          }
         }
       },
       "why": "Soul fragments gained when enemies die in dim light, capped by ability modifier, spent for three effects, ward gives disadvantage on attacks; needs tracked state.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -19752,8 +20131,8 @@
           "at": "2026-12-01T10:51:41.743Z",
           "confidence": 0.85,
           "reread": {
-            "by": "reader-u1a3",
-            "at": "2026-12-13T23:26:41.717Z",
+            "by": "reader-u3a2",
+            "at": "2026-12-13T23:37:48.609Z",
             "confidence": 0.85,
             "view": {
               "core": "0.303.0",
@@ -19776,7 +20155,8 @@
             ],
             "unexpressed": [
               "no-key",
-              "immunity-after-save"
+              "immunity-after-save",
+              "table-ruling"
             ]
           }
         }
@@ -20006,8 +20386,8 @@
           "at": "2026-12-01T10:51:41.743Z",
           "confidence": 0.85,
           "reread": {
-            "by": "reader-u1a3",
-            "at": "2026-12-13T23:26:41.717Z",
+            "by": "reader-u3a2",
+            "at": "2026-12-13T23:37:48.609Z",
             "confidence": 0.7,
             "view": {
               "core": "0.303.0",
