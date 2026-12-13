@@ -3531,19 +3531,11 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-16",
-          "at": "2026-12-01T09:54:00.615Z",
-          "core": "0.297.1",
-          "rule": "c3f0ea0a805a7bdb7ae7404119554b12e0889818102e810201b4b7f60f45083c",
-          "person": true,
-          "because": "ignoresResistance"
-        },
         "gates": {
-          "at": "2026-12-12T10:55:13.633Z",
+          "at": "2026-12-13T17:16:52.672Z",
           "core": "0.303.0",
-          "rule": "c3f0ea0a805a7bdb7ae7404119554b12e0889818102e810201b4b7f60f45083c",
-          "emits": "f1a2b41e832f4760f013d41300b2a2f082afcdff5d2592f011e4e198661d4e6d",
+          "rule": "cc40b52eea5ed487c7377b5e848339de02953dd9171f77264a2727c0b6678482",
+          "emits": "ebe6b8ec49f1a0a76a5533f2a14d68c30d6bd67b70069007a6fd8a939c231467",
           "passed": [
             "schema",
             "validator",
@@ -3555,13 +3547,21 @@
           "items": {
             "official": "bc08e3d5532b0638183bb1e8c207dbaa7ca7d6aa6358a4ca02e6d457092dc91b"
           }
+        },
+        "played": {
+          "at": "2026-12-13T17:38:56.556Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feat-spellfire-adept",
+          "client": "gm",
+          "rule": "cc40b52eea5ed487c7377b5e848339de02953dd9171f77264a2727c0b6678482"
         }
       },
       "why": "Once-per-turn extra hit dice added to Radiant spell damage, and ignoring Radiant resistance; data lacks these.",
       "hint": "beyond-engine",
       "rule": {
         "handledIn": "table",
-        "adds": "Radiant damage the user deals ignores resistance to radiant.",
+        "adds": "Radiant damage the bearer deals through the engine bypasses the target's radiant resistance.",
         "entry": {
           "ignoresResistance": {
             "types": [
@@ -3572,27 +3572,13 @@
         "origins": [
           "official"
         ],
-        "assert": [
-          {
-            "given": {
-              "damageType": "radiant"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 1,
-                "type": "radiant"
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-frhof-r12-01",
+          "at": "2026-12-13T17:16:36.252Z",
+          "leavesNote": "The once-per-turn Hit Die boost to a radiant spell stays with the item's own activity and the table; the engine's Hit Die key cannot be limited to radiant spells."
+        }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "frhof:feat:spellfire-spark",
@@ -6037,19 +6023,11 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-18",
-          "at": "2026-12-01T09:54:03.062Z",
-          "core": "0.297.1",
-          "rule": "8b651125dc879c884de19309c531c46e88552e5f7cf8c728ed71cb26d44360ee",
-          "person": true,
-          "because": "emanation"
-        },
         "gates": {
-          "at": "2026-12-12T10:55:13.638Z",
+          "at": "2026-12-13T17:16:52.679Z",
           "core": "0.303.0",
-          "rule": "8b651125dc879c884de19309c531c46e88552e5f7cf8c728ed71cb26d44360ee",
-          "emits": "867b38301953fce14946bbcaed79ce2b249a6580dce136b7de9f848e7ef5f346",
+          "rule": "6d62511d40df74490710469c2a8c8c738d9bf2b5aebc68e390f6c7e1336257ea",
+          "emits": "0fcc953bcfeef1e284ea79bd91a14b5326d7f751c60ad9361e3ab3d6c907548f",
           "passed": [
             "schema",
             "validator",
@@ -6067,38 +6045,26 @@
       "hint": "beyond-engine",
       "rule": {
         "handledIn": "table",
-        "adds": "While in the form, the cold pulse hits chosen creatures around the ranger at the start of each of its turns.",
+        "adds": "While the ghostly form is up, the item's 2d4 cold pulse hits chosen foes within 15 ft when the form begins and as each of the ranger's turns starts.",
         "entry": {
           "emanation": {
             "on": "ownTurnStart",
-            "activity": "fmd3RftvhB8jMgI3",
             "affects": "enemy",
-            "whileActive": true
+            "activity": "fmd3RftvhB8jMgI3",
+            "radius": 15,
+            "units": "ft",
+            "whileActive": true,
+            "atStart": true
           }
         },
         "origins": [
           "official"
         ],
-        "assert": [
-          {
-            "given": {
-              "moment": "ownTurnStart"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 3
-          },
-          {
-            "unexpressed": "table-ruling",
-            "count": 1
-          }
-        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r12-02",
+          "at": "2026-12-13T17:16:33.312Z",
+          "leavesNote": "Adopting the form on casting Hunter's Mark and ending it with that spell, passing through creatures and objects, the 1d10 force for ending a turn inside one, and the shunt stay manual."
+        },
         "origin": "Winter Walker 15"
       },
       "state": "gated"
@@ -6954,16 +6920,10 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-18",
-          "at": "2026-12-01T09:54:03.062Z",
-          "core": "0.297.1",
-          "rule": "7b914c7d0ae06c622e285ebcf10da4b5d16a2fa7848008df32e8de81c39ed2cf"
-        },
         "gates": {
-          "at": "2026-12-12T10:55:13.640Z",
+          "at": "2026-12-13T17:16:52.683Z",
           "core": "0.303.0",
-          "rule": "7b914c7d0ae06c622e285ebcf10da4b5d16a2fa7848008df32e8de81c39ed2cf",
+          "rule": "520518a3bdfec59ada69d1dafffb194ff411182cd7ddd6cc61f4434de0965e72",
           "emits": "edf911f208ecd9ca57034e5b8e1aa4c77c6bf84e238f43c017e0dfb88f4f1360",
           "passed": [
             "schema",
@@ -6976,14 +6936,28 @@
           "items": {
             "official": "2633726b3354c2ba597b724d1a673fedf036e52056e08f9050e1ce9413fc8166"
           }
+        },
+        "played": {
+          "at": "2026-12-13T17:38:57.155Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-feature-rogue-scion-of-the-three-9-strike-fear",
+          "client": "gm",
+          "rule": "520518a3bdfec59ada69d1dafffb194ff411182cd7ddd6cc61f4434de0965e72"
         }
       },
       "why": "Cunning Strike option with a repeated save each turn, advantage against the frightened target and the cost die.",
       "hint": "beyond-engine",
       "rule": {
         "handledIn": "table",
-        "adds": "Once its own turn is over, the scared creature tries the save again; a success frees it.",
+        "adds": "Terrify joins the Cunning Strike choices for one Sneak Attack die; the scared creature saves again after each of its turns, and the rogue attacks it with Advantage meanwhile.",
         "entry": {
+          "cunningStrikes": {
+            "terrify": {
+              "cost": 1,
+              "activity": "p0Sf2KiK0hWXSc6x"
+            }
+          },
           "triggers": [
             {
               "on": "endOfTurn",
@@ -6994,57 +6968,34 @@
                   "type": "resave"
                 }
               ]
+            },
+            {
+              "on": "preAttackRoll",
+              "if": {
+                "target.hasEffectFrom": {
+                  "item": "strike-fear",
+                  "effect": "QCrtOB3YmjifFdTO"
+                }
+              },
+              "do": [
+                {
+                  "type": "advantage"
+                }
+              ]
             }
           ]
         },
         "origins": [
           "official"
         ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "frightened"
-              }
-            }
-          },
-          {
-            "given": {
-              "moment": "endOfTurn",
-              "roll": "savedSave"
-            },
-            "expect": {
-              "condition": {
-                "ended": "frightened"
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "given": {
-              "targetStatus": "frightened"
-            },
-            "expect": {
-              "roll": {
-                "mode": "advantage",
-                "on": "attack",
-                "for": "self"
-              }
-            },
-            "because": "no-key"
-          },
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          }
-        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r12-02",
+          "at": "2026-12-13T17:16:39.849Z",
+          "leavesNote": "The Cunning Strike window names the option by its raw engine label key (no translation string for it in the engine)."
+        },
         "origin": "Scion of the Three 9"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "frhof:feature:sorcerer/spellfire/14/honed-spellfire",
@@ -9670,19 +9621,11 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-14",
-          "at": "2026-12-01T09:53:58.719Z",
-          "core": "0.297.1",
-          "rule": "8c787202ba96acd190c4135d3afcc70b88236533b4a87663248264cd3bde3cde",
-          "person": true,
-          "because": "selfZone"
-        },
         "gates": {
-          "at": "2026-12-12T10:55:13.642Z",
+          "at": "2026-12-13T17:16:52.686Z",
           "core": "0.303.0",
-          "rule": "8c787202ba96acd190c4135d3afcc70b88236533b4a87663248264cd3bde3cde",
-          "emits": "6afa0eb631e2d27b291981c1b5ab57571d04c8776d7dabbe20551c6e469ad0ae",
+          "rule": "a68c1b37322a96b800f718e5d7ebf7e55d63dfe394891592b936242ed50179f8",
+          "emits": "9fa1aa90d1793350b0cdd44b2455ef5b083edfcce5d7ffd40568f99e6cadec56",
           "passed": [
             "schema",
             "validator",
@@ -9700,7 +9643,7 @@
       "hint": "beyond-engine",
       "rule": {
         "handledIn": "table",
-        "adds": "Creatures entering the noise field or ending a turn in it save again; deafness fades when the caster's next turn begins.",
+        "adds": "The cast lays a 10-foot ring on the caster that replays the Constitution save on foes entering it or ending a turn there, once per turn, and ranged attacks at the shielded caster get Disadvantage.",
         "entry": {
           "selfZone": {
             "Kp4FocISru3OyCeK": {
@@ -9709,6 +9652,7 @@
               "units": "ft"
             }
           },
+          "zoneAffects": "enemy",
           "triggers": [
             {
               "on": [
@@ -9721,12 +9665,26 @@
                   "activity": "lLOy0jFLtFX4TtFv"
                 }
               ]
+            },
+            {
+              "on": "preAttackRoll",
+              "via": "effect",
+              "fromEffect": "mFaLCt7nvzFRKyJG",
+              "if": {
+                "target.hasEffect": {
+                  "item": "cacophonic-shield",
+                  "effect": "mFaLCt7nvzFRKyJG"
+                },
+                "activity.isAttack": true,
+                "activity.isMelee": false
+              },
+              "do": [
+                {
+                  "type": "disadvantage"
+                }
+              ]
             }
-          ],
-          "zoneAffects": "enemy",
-          "effectEnds": {
-            "rYj32NuxdH8RJw72": "casterTurnStart"
-          }
+          ]
         },
         "origins": [
           "official"
@@ -9734,67 +9692,14 @@
         "uncovered": [
           {
             "origin": "ddb-importer",
-            "because": "the replay names one activity id; the official item holds it"
+            "because": "engineered against the official item only (Ruling R43)"
           }
         ],
-        "assert": [
-          {
-            "given": {
-              "moment": "enter"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "moment": "turnEnd"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "deafened"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "ends": "casterTurnStart"
-            }
-          },
-          {
-            "given": {
-              "roll": "savedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0.5
-              }
-            }
-          },
-          {
-            "given": {},
-            "expect": {
-              "affects": "enemies"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "trigger-filter",
-            "count": 1
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-frhof-r12-03",
+          "at": "2026-12-13T17:16:26.257Z",
+          "leavesNote": "Sparing creatures other than the caster's allies is the table's call; a melee weapon thrown at the caster is not seen as a ranged attack before the roll."
+        }
       },
       "state": "gated"
     },
@@ -10158,19 +10063,11 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-14",
-          "at": "2026-12-01T09:53:58.719Z",
-          "core": "0.297.1",
-          "rule": "ce864cc6566a75deb6a1d5e4328655882e012ea255c598ccbb867e9b1bff37f7",
-          "person": true,
-          "because": "aura"
-        },
         "gates": {
-          "at": "2026-12-12T10:55:13.644Z",
+          "at": "2026-12-13T17:16:52.687Z",
           "core": "0.303.0",
-          "rule": "ce864cc6566a75deb6a1d5e4328655882e012ea255c598ccbb867e9b1bff37f7",
-          "emits": "b92ce90f2c217eed3cd3c0d3aceccc99b59ae7a33877534bafbfae7ab9507084",
+          "rule": "140d5541e586d5311474bb6c1b2430a7411ee9001a2f6c71fafc6da526be2d90",
+          "emits": "86948ac099a338753edaeaadf234346e7176a7e00e7a509581953fbeb2cd5fd1",
           "passed": [
             "schema",
             "validator",
@@ -10188,7 +10085,7 @@
       "hint": "beyond-engine",
       "rule": {
         "handledIn": "table",
-        "adds": "The dirge field makes creatures that enter or end a turn in it save again, and those inside cannot heal.",
+        "adds": "The cast lays a 60-foot ring on the caster that does nothing at once, then replays the Constitution save on foes entering or ending a turn in it, once per turn; slowing lands only on a success.",
         "entry": {
           "selfZone": {
             "6AEnf6WomTBwbtPX": {
@@ -10197,6 +10094,11 @@
               "units": "ft"
             }
           },
+          "quietPose": true,
+          "zoneAffects": "enemy",
+          "savedEffects": [
+            "VS69LzoYn6mQrNVz"
+          ],
           "triggers": [
             {
               "on": [
@@ -10209,16 +10111,6 @@
                 }
               ]
             }
-          ],
-          "zoneAffects": "enemy",
-          "aura": {
-            "radius": 60,
-            "units": "ft",
-            "affects": "enemy",
-            "effect": "jbTn1EbfuRxsuR92"
-          },
-          "blocksHealing": [
-            "jbTn1EbfuRxsuR92"
           ]
         },
         "origins": [
@@ -10227,65 +10119,14 @@
         "uncovered": [
           {
             "origin": "ddb-importer",
-            "because": "the aura names one effect id; the official item holds it"
+            "because": "engineered against the official item only (Ruling R43)"
           }
         ],
-        "assert": [
-          {
-            "given": {
-              "moment": "enter"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "moment": "turnEnd"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "prone"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "savedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0.5
-              }
-            }
-          },
-          {
-            "given": {},
-            "expect": {
-              "affects": "enemies"
-            }
-          },
-          {
-            "given": {},
-            "expect": {
-              "denies": "healing"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 2
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-frhof-r12-03",
+          "at": "2026-12-13T17:16:28.125Z",
+          "leavesNote": "No healing inside the ring, the circle casting (exhaustion that blocks long rest recovery, secondary casters and their slots) and sparing anyone beyond allies stay with the table."
+        }
       },
       "state": "gated"
     },
@@ -10382,19 +10223,11 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-14",
-          "at": "2026-12-01T09:53:58.719Z",
-          "core": "0.297.1",
-          "rule": "d16c8a837eb5877e93ceb727b3d14ae31b8af0c88a45da38665307c576ba3ec9",
-          "person": true,
-          "because": "selfZone"
-        },
         "gates": {
-          "at": "2026-12-12T10:55:13.644Z",
+          "at": "2026-12-13T17:16:52.688Z",
           "core": "0.303.0",
-          "rule": "d16c8a837eb5877e93ceb727b3d14ae31b8af0c88a45da38665307c576ba3ec9",
-          "emits": "0285a3567f0e762449e7e8a71065714d93ddab4eafec6c06228fc2719267b7d0",
+          "rule": "96da7fc6aabf8a675e44fa37149a3edaa6fa0f3e6e67c0d774e028f7ed54f78d",
+          "emits": "c5248228586a89948edabaf96d2d07163e3a8536ce9cba93edd07e77de6967f2",
           "passed": [
             "schema",
             "validator",
@@ -10406,13 +10239,21 @@
           "items": {
             "official": "d7e0ad7e83f807a76f67b359abe676223be15e072e11686f976acc1c8d2fb1ee"
           }
+        },
+        "played": {
+          "at": "2026-12-13T17:38:57.818Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-spell-doomtide",
+          "client": "gm",
+          "rule": "96da7fc6aabf8a675e44fa37149a3edaa6fa0f3e6e67c0d774e028f7ed54f78d"
         }
       },
       "why": "Moving sphere with repeated save on entry, turn end or movement, once per turn, and save penalty die until next turn end; data has only the first save.",
       "hint": "beyond-engine",
       "rule": {
         "handledIn": "table",
-        "adds": "Creatures entering the fog or ending a turn in it save again; the save penalty ends after the target's next turn.",
+        "adds": "The fog stays as a lasting zone of magical darkness, replays the Wisdom save on creatures entering it or ending a turn inside, once per turn, and drifts 10 feet from the caster each caster turn.",
         "entry": {
           "selfZone": {
             "1IG4whzRRbDvWzxo": {
@@ -10434,8 +10275,17 @@
               ]
             }
           ],
-          "effectEnds": {
-            "7Nj8ryyHdxKpoEQe": "bearerTurnEnd"
+          "casterPulse": {
+            "at": "turnStart",
+            "by": [],
+            "away": {
+              "distance": 10,
+              "units": "ft"
+            }
+          },
+          "light": {
+            "on": "area",
+            "darkness": true
           }
         },
         "origins": [
@@ -10444,57 +10294,16 @@
         "uncovered": [
           {
             "origin": "ddb-importer",
-            "because": "the area and replay are set on the official activity only"
+            "because": "engineered against the official item only (Ruling R43)"
           }
         ],
-        "assert": [
-          {
-            "given": {
-              "moment": "enter"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "moment": "turnEnd"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "ends": "bearerTurnEnd"
-            }
-          },
-          {
-            "given": {
-              "roll": "savedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0.5
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 2
-          },
-          {
-            "unexpressed": "out-of-combat",
-            "count": 1
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-frhof-r12-03",
+          "at": "2026-12-13T17:16:29.846Z",
+          "leavesNote": "A strong wind dispersing the fog and the circle casting (range, duration, pearls, secondary casters) stay with the table."
+        }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "frhof:spell:elminsters-effulgent-spheres",
@@ -10588,16 +10397,10 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-14",
-          "at": "2026-12-01T09:53:58.719Z",
-          "core": "0.297.1",
-          "rule": "3398361599a0e8ed11383e60dc2352805c50c66567925bb2d81ae1bef38216e6"
-        },
         "gates": {
-          "at": "2026-12-12T10:55:13.645Z",
+          "at": "2026-12-13T17:16:52.689Z",
           "core": "0.303.0",
-          "rule": "3398361599a0e8ed11383e60dc2352805c50c66567925bb2d81ae1bef38216e6",
+          "rule": "c8c5cd4d4350921673c8e52d92109d0e8b44765c0a86d1214720355f27ee8f5a",
           "emits": "a4c2a5710521a9aef6f1558ab632ea1ce1cc418b75c7b46ec7fa41d0a958c781",
           "passed": [
             "schema",
@@ -10608,8 +10411,7 @@
             "unique"
           ],
           "items": {
-            "official": "daf14406a9f2c2679c19dc1ca214699a96f6646f3546e75a1f09fa0bd7efdd47",
-            "ddb-importer": "372721368e42bfb667ad02f1eaa163d251b1122d4b223bc06eaff4eb25571cfd"
+            "official": "daf14406a9f2c2679c19dc1ca214699a96f6646f3546e75a1f09fa0bd7efdd47"
           }
         }
       },
@@ -10617,58 +10419,34 @@
       "hint": "beyond-engine",
       "rule": {
         "handledIn": "table",
-        "adds": "Absorbing energy picks a single resistance sphere, which fades when the caster's next turn starts.",
+        "adds": "Absorbing energy places the one resistance sphere the caster picks instead of all five, and both sphere activities are refused once the orbiting effect of the cast is gone.",
         "entry": {
           "choice": {
             "effects": "one"
           },
-          "effectEnds": {
-            "Dqub3USZoPPxwiLE": "casterTurnStart",
-            "jool4VGnsBOI3AyP": "casterTurnStart",
-            "no9gAtdli0aOOueV": "casterTurnStart",
-            "BFluXbNH5nXNnzId": "casterTurnStart",
-            "R2rdmvqYSGl1cHhD": "casterTurnStart",
-            "fJOTcYhd2fFZlbLn": "casterTurnStart",
-            "3jE6fTfBYmgIBWUN": "casterTurnStart",
-            "rZEkMLEgHp7TzT43": "casterTurnStart",
-            "mLvCDwLV89cnSaBx": "casterTurnStart",
-            "2rZqoF8J95MlgMdb": "casterTurnStart"
+          "usageLimits": {
+            "DgArj81LsdVxGk2q": {
+              "whileEffect": "A9xO0s6vBbdsnF8i"
+            },
+            "waTx1EQN0rVbAgQs": {
+              "whileEffect": "A9xO0s6vBbdsnF8i"
+            }
           }
         },
         "origins": [
-          "official",
-          "ddb-importer"
+          "official"
         ],
-        "assert": [
+        "uncovered": [
           {
-            "given": {},
-            "expect": {
-              "chooses": "oneEffect"
-            }
-          },
-          {
-            "given": {},
-            "expect": {
-              "ends": "casterTurnStart"
-            }
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
           }
         ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          },
-          {
-            "unexpressed": "use-time-choice",
-            "count": 1
-          }
-        ],
-        "alsoAs": [
-          {
-            "identifier": "elminsters-effulgent-spheres",
-            "origin": "ddb-importer"
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-frhof-r12-04",
+          "at": "2026-12-13T17:16:31.651Z",
+          "leavesNote": "No reaction prompt on incoming damage (the player uses it and picks the type); the Thunder sphere data grants Acid; the spell does not end at zero spheres."
+        }
       },
       "state": "gated"
     },
@@ -11465,19 +11243,11 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-14",
-          "at": "2026-12-01T09:53:58.719Z",
-          "core": "0.297.1",
-          "rule": "5d54d0daaed43b08da26465a91d88fd2ec489c054c5126213a912ad830aee987",
-          "person": true,
-          "because": "selfZone"
-        },
         "gates": {
-          "at": "2026-12-12T10:55:13.648Z",
+          "at": "2026-12-13T17:16:52.692Z",
           "core": "0.303.0",
-          "rule": "5d54d0daaed43b08da26465a91d88fd2ec489c054c5126213a912ad830aee987",
-          "emits": "5ce979520be0c93c2e9095dd15c404aab2d3bdbe8fabd7235382825040e05886",
+          "rule": "3b4ce244c089234f768a4b8468407012a18cf15e96b774c4cd7041938ed120d3",
+          "emits": "45eabf27186fbf47fc0e15034dc19627791ce3e87ebab906f287289284b905ae",
           "passed": [
             "schema",
             "validator",
@@ -11489,21 +11259,22 @@
           "items": {
             "official": "6b0c65b74cf02cf2ce83f5ff503dacb6d65e47193f304b100b72daa407a47d0f"
           }
+        },
+        "played": {
+          "at": "2026-12-13T17:38:58.430Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-spell-spellfire-storm",
+          "client": "gm",
+          "rule": "3b4ce244c089234f768a4b8468407012a18cf15e96b774c4cd7041938ed120d3"
         }
       },
       "why": "Cylinder with repeated save on first entry or turn end once per turn, plus a save when a creature inside casts that can nullify the spell; data has only the initial save.",
       "hint": "beyond-engine",
       "rule": {
         "handledIn": "table",
-        "adds": "Creatures entering the pillar or ending a turn inside save again; designated creatures are spared.",
+        "adds": "A creature entering the storm or ending its turn in it repeats the radiant save once per turn, the caster's allies are spared by default, and the area sheds 20 feet of bright light.",
         "entry": {
-          "selfZone": {
-            "FYfPb6ScQN3lS7vL": {
-              "type": "circle",
-              "size": 20,
-              "units": "ft"
-            }
-          },
           "triggers": [
             {
               "on": [
@@ -11517,7 +11288,13 @@
               ]
             }
           ],
-          "zoneAffects": "enemy"
+          "zoneAffects": "enemy",
+          "light": {
+            "on": "area",
+            "bright": 20,
+            "dim": 20,
+            "units": "ft"
+          }
         },
         "origins": [
           "official"
@@ -11525,55 +11302,16 @@
         "uncovered": [
           {
             "origin": "ddb-importer",
-            "because": "the area and replay are set on the official activity only"
+            "because": "engineered against the official item only (Ruling R43)"
           }
         ],
-        "assert": [
-          {
-            "given": {
-              "moment": "enter"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "moment": "turnEnd"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "roll": "savedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0.5
-              }
-            }
-          },
-          {
-            "given": {},
-            "expect": {
-              "affects": "enemies"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 2
-          },
-          {
-            "unexpressed": "out-of-combat",
-            "count": 1
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-frhof-r12-04",
+          "at": "2026-12-13T17:16:38.052Z",
+          "leavesNote": "The save that makes a spell cast inside fizzle (slot kept) and the circle-casting option stay manual."
+        }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "frhof:spell:sylunes-viper",
@@ -11661,16 +11399,10 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-14",
-          "at": "2026-12-01T09:53:58.719Z",
-          "core": "0.297.1",
-          "rule": "829e55fe2cb1b41423649255c2fa3ad8e4eabab9b047fc6d0c87acc6f85bd36c"
-        },
         "gates": {
-          "at": "2026-12-12T10:55:13.648Z",
+          "at": "2026-12-13T17:16:52.692Z",
           "core": "0.303.0",
-          "rule": "829e55fe2cb1b41423649255c2fa3ad8e4eabab9b047fc6d0c87acc6f85bd36c",
+          "rule": "30566713bf31b76bd01693d877c431183525fdd422385aebfb6a15365528234f",
           "emits": "d97d797830a95b5584747a03417e21e252070ebde904930c25fe66df39ae015f",
           "passed": [
             "schema",
@@ -11681,64 +11413,49 @@
             "unique"
           ],
           "items": {
-            "official": "4fc4c1f7efb316d9d981c27f327affcb5985ee3ee8d008f7fd41080a4630e646",
-            "ddb-importer": "1b54b743eda2a1679d69aaa87f7b095913b7a5e45d7741a22c38a09798376d58"
+            "official": "4fc4c1f7efb316d9d981c27f327affcb5985ee3ee8d008f7fd41080a4630e646"
           }
+        },
+        "played": {
+          "at": "2026-12-13T17:38:59.054Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-spell-sylunes-viper",
+          "client": "gm",
+          "rule": "30566713bf31b76bd01693d877c431183525fdd422385aebfb6a15365528234f"
         }
       },
       "why": "Temp HP tied to spell duration ending at zero, climb speed, bite poisoning with linked incapacitated until next turn; data lacks the end-on-zero condition and timed linkage.",
       "hint": "beyond-engine",
       "rule": {
         "handledIn": "table",
-        "adds": "The bite's poison and incapacitation last until the caster's next turn begins.",
+        "adds": "The snake effect on the caster ends as soon as the caster's Temporary Hit Points run out, and the bite is refused once that effect is gone.",
         "entry": {
-          "effectEnds": {
-            "8OxRTR73JiXF80JO": "casterTurnStart",
-            "O5FVukEiJLrLGmy7": "casterTurnStart"
+          "endsWhen": {
+            "tempHpGone": true
+          },
+          "usageLimits": {
+            "f1nWOZVSG7Tv13yz": {
+              "whileEffect": "06YjZvu9VuRCT46b"
+            }
           }
         },
         "origins": [
-          "official",
-          "ddb-importer"
+          "official"
         ],
-        "assert": [
+        "uncovered": [
           {
-            "given": {
-              "roll": "hit"
-            },
-            "expect": {
-              "condition": {
-                "applied": "poisoned"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "hit"
-            },
-            "expect": {
-              "condition": {
-                "applied": "incapacitated"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "hit"
-            },
-            "expect": {
-              "ends": "casterTurnStart"
-            }
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
           }
         ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          }
-        ]
+        "engineered": {
+          "by": "engineer-opus-frhof-r12-04",
+          "at": "2026-12-13T17:16:41.624Z",
+          "leavesNote": "A creature carrying the bite's Venom that loses its own Temporary Hit Points would see that Venom end early; the GM puts it back if needed."
+        }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "frhof:spell:wardaway",
@@ -11843,16 +11560,10 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-14",
-          "at": "2026-12-01T09:53:58.719Z",
-          "core": "0.297.1",
-          "rule": "98c8198960093f667bb512714fa512d49f8d39601b0cbdae4b6c52d1804e6dbe"
-        },
         "gates": {
-          "at": "2026-12-12T10:55:13.649Z",
+          "at": "2026-12-13T17:17:34.266Z",
           "core": "0.303.0",
-          "rule": "98c8198960093f667bb512714fa512d49f8d39601b0cbdae4b6c52d1804e6dbe",
+          "rule": "4fc0c2b5c227a2a684cb3dbfcd31b817a584c9f801ad3b765f5f1443e89445ea",
           "emits": "8294e00d23956863107b3380ff87f7f68c1f01da7f6917dea981ddee14b9b4e1",
           "passed": [
             "schema",
@@ -11863,16 +11574,23 @@
             "unique"
           ],
           "items": {
-            "official": "954e7ce06f48b6b699cb8462d24006cf239ca98ac8ed414ff226b15292141d3a",
-            "ddb-importer": "91d122013858d07b5ba60c24458fa1218a0ff2dbc1dc780203024fdd9a9d3010"
+            "official": "954e7ce06f48b6b699cb8462d24006cf239ca98ac8ed414ff226b15292141d3a"
           }
+        },
+        "played": {
+          "at": "2026-12-13T17:38:59.649Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "frhof/frhof-spell-wardaway",
+          "client": "gm",
+          "rule": "4fc0c2b5c227a2a684cb3dbfcd31b817a584c9f801ad3b765f5f1443e89445ea"
         }
       },
       "why": "Save for half with halved speed; Constructs and Undead auto succeed and the target gets only action or bonus action next turn. Data lacks the type exemption and action limit.",
       "hint": "beyond-engine",
       "rule": {
         "handledIn": "table",
-        "adds": "Constructs and undead pass automatically; on a failure the target gets only an action or a bonus action.",
+        "adds": "Undead and construct targets pass the Constitution save without rolling; a creature carrying the spell's slowing effect is held to one action or one Bonus Action per turn.",
         "entry": {
           "saveAutoSuccess": {
             "types": [
@@ -11880,73 +11598,23 @@
               "undead"
             ]
           },
-          "actionOrBonus": [
-            "xqZ1J6Zs1UO98acX",
-            "jV2r831kQYO51yOH"
-          ],
-          "effectEnds": {
-            "xqZ1J6Zs1UO98acX": "casterTurnStart",
-            "jV2r831kQYO51yOH": "casterTurnStart"
-          }
+          "actionOrBonus": true
         },
         "origins": [
-          "official",
-          "ddb-importer"
+          "official"
         ],
-        "assert": [
+        "uncovered": [
           {
-            "given": {
-              "targetType": "construct"
-            },
-            "expect": {
-              "roll": {
-                "mode": "autoSuccess",
-                "on": "save",
-                "for": "target"
-              }
-            }
-          },
-          {
-            "given": {
-              "targetType": "undead"
-            },
-            "expect": {
-              "roll": {
-                "mode": "autoSuccess",
-                "on": "save",
-                "for": "target"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "denies": "actionAndBonus"
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "ends": "casterTurnStart"
-            }
-          },
-          {
-            "given": {
-              "roll": "savedSave"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 0.5
-              }
-            }
+            "origin": "ddb-importer",
+            "because": "engineered against the official item only (Ruling R43)"
           }
-        ]
+        ],
+        "engineered": {
+          "by": "engineer-opus-frhof-r12-05",
+          "at": "2026-12-13T17:17:24.664Z"
+        }
       },
-      "state": "gated"
+      "state": "played"
     }
   ]
 }

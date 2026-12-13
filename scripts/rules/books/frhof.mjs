@@ -399,6 +399,23 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "spellfire-adept",
+    "name": "Spellfire Adept",
+    "page": 41,
+    "kind": "feat",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Radiant damage the bearer deals through the engine bypasses the target's radiant resistance.",
+    "entry": {
+      "ignoresResistance": {
+        "types": [
+          "radiant"
+        ]
+      }
+    }
+  },
+
+  {
     "identifier": "spellfire-spark",
     "name": "Spellfire Spark",
     "page": 38,
@@ -695,6 +712,51 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "strike-fear",
+    "name": "Strike Fear",
+    "page": 23,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Scion of the Three 9",
+    "adds": "Terrify joins the Cunning Strike choices for one Sneak Attack die; the scared creature saves again after each of its turns, and the rogue attacks it with Advantage meanwhile.",
+    "entry": {
+      "cunningStrikes": {
+        "terrify": {
+          "cost": 1,
+          "activity": "p0Sf2KiK0hWXSc6x"
+        }
+      },
+      "triggers": [
+        {
+          "on": "endOfTurn",
+          "via": "effect",
+          "fromEffect": "QCrtOB3YmjifFdTO",
+          "do": [
+            {
+              "type": "resave"
+            }
+          ]
+        },
+        {
+          "on": "preAttackRoll",
+          "if": {
+            "target.hasEffectFrom": {
+              "item": "strike-fear",
+              "effect": "QCrtOB3YmjifFdTO"
+            }
+          },
+          "do": [
+            {
+              "type": "advantage"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "bladesong",
     "name": "Bladesong",
     "page": 26,
@@ -762,9 +824,9 @@ export const RULES = book(BOOK, [
     "name": "Doomtide",
     "page": 144,
     "kind": "spell",
-    "status": "validated",
+    "status": "played",
     "handledIn": "table",
-    "adds": "Creatures entering the fog or ending a turn in it save again; the save penalty ends after the target's next turn.",
+    "adds": "The fog stays as a lasting zone of magical darkness, replays the Wisdom save on creatures entering it or ending a turn inside, once per turn, and drifts 10 feet from the caster each caster turn.",
     "entry": {
       "selfZone": {
         "1IG4whzRRbDvWzxo": {
@@ -786,20 +848,25 @@ export const RULES = book(BOOK, [
           ]
         }
       ],
-      "effectEnds": {
-        "7Nj8ryyHdxKpoEQe": "bearerTurnEnd"
+      "casterPulse": {
+        "at": "turnStart",
+        "by": [],
+        "away": {
+          "distance": 10,
+          "units": "ft"
+        }
+      },
+      "light": {
+        "on": "area",
+        "darkness": true
       }
     },
     "uncovered": [
       {
         "origin": "ddb-importer",
-        "because": "the area and replay are set on the official activity only"
+        "because": "engineered against the official item only (Ruling R43)"
       }
-    ],
-    "partial": {
-      "no-key": 2,
-      "out-of-combat": 1
-    }
+    ]
   },
 
   {
@@ -860,6 +927,95 @@ export const RULES = book(BOOK, [
     "adds": "The flare's spell attack is judged with the target's half and three-quarters cover set aside; total cover still applies.",
     "entry": {
       "attackIgnoresCover": true
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "spellfire-storm",
+    "name": "Spellfire Storm",
+    "page": 146,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "A creature entering the storm or ending its turn in it repeats the radiant save once per turn, the caster's allies are spared by default, and the area sheds 20 feet of bright light.",
+    "entry": {
+      "triggers": [
+        {
+          "on": [
+            "enter",
+            "turnEnd"
+          ],
+          "do": [
+            {
+              "type": "replay"
+            }
+          ]
+        }
+      ],
+      "zoneAffects": "enemy",
+      "light": {
+        "on": "area",
+        "bright": 20,
+        "dim": 20,
+        "units": "ft"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "sylunes-viper",
+    "name": "Syluné's Viper",
+    "page": 147,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The snake effect on the caster ends as soon as the caster's Temporary Hit Points run out, and the bite is refused once that effect is gone.",
+    "entry": {
+      "endsWhen": {
+        "tempHpGone": true
+      },
+      "usageLimits": {
+        "f1nWOZVSG7Tv13yz": {
+          "whileEffect": "06YjZvu9VuRCT46b"
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
+    "identifier": "wardaway",
+    "name": "Wardaway",
+    "page": 147,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Undead and construct targets pass the Constitution save without rolling; a creature carrying the spell's slowing effect is held to one action or one Bonus Action per turn.",
+    "entry": {
+      "saveAutoSuccess": {
+        "types": [
+          "construct",
+          "undead"
+        ]
+      },
+      "actionOrBonus": true
     },
     "uncovered": [
       {
