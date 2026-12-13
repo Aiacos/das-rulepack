@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { inventory } from "../../tools/pipeline/inventory.mjs";
-import { emissionOf, ruleFromRecord } from "../../tools/pipeline/generate.mjs";
+import { compendiumOf, emissionOf, ruleFromRecord } from "../../tools/pipeline/generate.mjs";
 import { emittedFingerprint, loadBook, ruleFingerprint, saveBook, validateRecord } from "../../tools/pipeline/registry.mjs";
 import { ASSERT } from "./fixtures/assert.mjs";
 
@@ -86,6 +86,32 @@ describe("inventory of the other kinds", () => {
     expect(emissionOf(gated(31))).toEqual({ emitted: true, because: "reviewed" });
     expect(emissionOf(gated(null))).toEqual({ emitted: false, because: "no-page" });
     expect(ruleFromRecord(gated(null))).toBeNull();
+  });
+
+  it("cites a rule with no page by its compendium document when the record was read from an official package (R56)", () => {
+    const rule = { handledIn: "code", assert: ASSERT, adds: "x", origins: [] };
+    const official = { origin: "official", match: "matched", identifier: "moss-stride", docId: "pkgMossStride000" };
+    const gated = ({ page = null, source = "dnd-some-package", items = [official] } = {}) => {
+      const r = { ...run().records[0], page, verdict: "code", rule, identifier: "moss-stride", items,
+        text: { sha256: "0".repeat(64), source, chars: 10 } };
+      const passed = ["schema", "validator", "ids", "fixes", "text"];
+      const gates = { at: "t", core: "1", rule: ruleFingerprint(rule), emits: emittedFingerprint(r), passed };
+      return { ...r, evidence: { gates, reviewed: { by: "r", at: "t", agrees: true, rule: gates.rule, confidence: 0.9 } } };
+    };
+    const cited = { package: "dnd-some-package", id: "pkgMossStride000" };
+    expect(compendiumOf(gated())).toEqual(cited);
+    expect(emissionOf(gated())).toEqual({ emitted: true, because: "reviewed" });
+    expect(ruleFromRecord(gated())).toMatchObject({ page: null, compendium: cited });
+    // A page wins: the document is not cited beside it.
+    expect(compendiumOf(gated({ page: 31 }))).toBeNull();
+    expect(ruleFromRecord(gated({ page: 31 })).compendium).toBeUndefined();
+    // The dataset names no package, and an unmatched or id-less document cannot be cited: held for a person as before.
+    for (const held of [gated({ source: "5etools" }), gated({ items: [] }),
+      gated({ items: [{ ...official, match: "unmatched" }] }), gated({ items: [{ origin: "ddb-importer", match: "matched", docId: "x" }] })]) {
+      expect(compendiumOf(held)).toBeNull();
+      expect(emissionOf(held)).toEqual({ emitted: false, because: "no-page" });
+      expect(ruleFromRecord(held)).toBeNull();
+    }
   });
 
   it("skips a feature without an owner and counts it", () => {

@@ -2677,9 +2677,10 @@ Notes on what inventory does with each kind:
   feature, `owner` to that of a species trait; an item's `rarity` and a `copyOf` are recorded, never keyed. Two entries with
   one key are not merged: the second gets no record, both are listed under `collisions` and the command exits 1 unless
   `--allow-collisions` is given. A feature whose owner cannot be named is counted in `skipped`.
-- An entry with no page gets `page: null` and is listed under `noPage`; a rule of such a record that would otherwise be
-  emitted is held (`HELD_REASONS` `no-page`: "the source gives no page: a person supplies it"), listed in `docs/RULES.md`
-  like any held rule, and generation goes on.
+- An entry with no page gets `page: null` and is listed under `noPage`. A rule of such a record is cited by its compendium
+  document when it has one (Ruling R56, below); with neither a page nor a document it is held (`HELD_REASONS` `no-page`:
+  "the source gives no page and no compendium document to cite: a person supplies it"), listed in `docs/RULES.md` like any
+  held rule, and generation goes on.
   An entry with no text gets `text: null` and no cache file.
 - Matching looks at the Foundry document types of the kind (a species matches a `race` document, its traits `feat`
   documents). Names compare by slug (apostrophes alike, a leading "The" ignored); a trailing parenthesised group and a
@@ -2772,8 +2773,17 @@ keys, text cache, triage, batches and gates are the same:
   (a fallback copy of another book's creature). Folders, journals, tables, scenes, adventures, facilities, feats of other
   types (supernatural gifts, monster features outside an actor, an empty type), vehicles and groups are not read.
 - Limits: the text is the package's own item description, which may be shorter than the book's and is what readers and
-  gates quote; many documents carry no page (`noPage`), and a rule of a record with no page is held (`no-page`), never emitted
-  until a person sets one.
+  gates quote; many documents carry no page (`noPage`): their rules are cited by compendium document (Ruling R56).
+
+**Citing a rule that has no page (Ruling R56).** A rule is never published without its source. A record read from an
+official Foundry package (`text.source` is the package id, not `5etools`) that has no page and whose official document was
+matched is cited by that document: the emitted rule carries `page: null` and `compendium: { package, id }`, `id` being the
+document's id in the package's compendia (`actorId.itemId` for a creature's feature; `generate.mjs` `compendiumOf`).
+`docs/RULES.md` shows it in the Page column as ``compendium `<id>` ``. A page always wins: a record with a page is never
+cited by document. A record with neither (the dataset names no document; an unmatched official item) stays held as
+`no-page`. This follows the engine maintainer's answer on Darshyne/dnd5e-combat#357 (book and compendium id; never the
+book's text). Not done yet: naming the package's journal page when one links the document, which needs the journal pack
+read at inventory.
 
 ## 🧩 The Plutonium origin
 

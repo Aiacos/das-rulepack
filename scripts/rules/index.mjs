@@ -117,6 +117,7 @@ export const SOURCES = Object.freeze({
   "b4LzFKTzxRj3XmdG": "wow-thrall-spirit-wolf-strike",
   "b5zpTgAy7494LDeW": "efa-orien-enforcer-lightning-cage",
   "bIxmfk9arazeDGZb": "wow-black-dragonflight-dragon-pyroclastic-eruption",
+  "bcm4XbqtMZwDAhvb": "rhw-ebonbane-runic-flare",
   "c90Cl09SbCpES3bd": "rhw-viktra-mordenheim-syringe",
   "cWEx0aUNtgAiphWk": "xmm-warrior-commander-greatsword",
   "cfbTvFtHXkGWfIOb": "fraif-valindra-shadowmantle-disrupt-life",

@@ -166,6 +166,32 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-ebonbane-runic-flare",
+    "name": "Runic Flare",
+    "page": null,
+    "kind": "monster",
+    "status": "validated",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwEbonbane00000.bcm4XbqtMZwDAhvb"
+    },
+    "handledIn": "table",
+    "origin": "Ebonbane",
+    "adds": "Blindness from the flare lasts at most a minute; only foes picked by the user are caught.",
+    "entry": {
+      "effectDurations": {
+        "o7TSp4Z8qCfKSfGf": {
+          "seconds": 60
+        }
+      },
+      "zoneAffects": "enemy"
+    },
+    "partial": {
+      "use-limit": 1
+    }
+  },
+
+  {
     "identifier": "rhw-ez-davenir-bolster-allies",
     "name": "Bolster Allies",
     "page": 246,

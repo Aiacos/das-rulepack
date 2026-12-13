@@ -93,7 +93,7 @@ describe("emissionOf (Ruling R27): one function decides what is registered with 
   });
 
   it("names the reason a rule without a page is held (Ruling R51; the decision is tested in inventory-kinds.test.mjs)", () => {
-    expect(HELD_REASONS["no-page"]).toBe("the source gives no page: a person supplies it");
+    expect(HELD_REASONS["no-page"]).toBe("the source gives no page and no compendium document to cite: a person supplies it");
   });
 
   it("emits a rule whose current review agrees: an agent's, exact or tolerated, or an owner's review-accept", () => {

@@ -7,7 +7,9 @@
  * @property {string} identifier  dnd5e identifier of the item the rule acts on (lowercase, hyphens).
  * @property {string} name        English name, as printed.
  * @property {string} book        Book code (the key of the book in docs/books.json). Set by `book()`, not written by hand.
- * @property {number} page        Page in that book.
+ * @property {number|null} page   Page in that book; null when the book's official Foundry package gives none.
+ * @property {{package: string, id: string}} [compendium]  The citation of a rule with no page (Ruling R56): the official
+ *                                package and the id of the rule's document in its compendia. Never the book's text.
  * @property {string} kind        What the rule is about: one of KINDS.
  * @property {string} status      How far the rule was checked: one of STATUSES.
  * @property {string} handledIn   "table": the entry registered with DAS · Core is the whole rule. "code": a script does part or

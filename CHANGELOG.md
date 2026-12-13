@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- A rule of a book that exists only as an official Foundry package and gives no page is now cited by its compendium
+  document (package and document id) instead of being held for a person to supply a page (Ruling R56, after
+  Darshyne/dnd5e-combat#357). Rules already written and held only for that reason are emitted.
+
 ## 0.8.3 — 2026-12-13 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). 501 rules (441 played, 60 validated only). Released at the owner's

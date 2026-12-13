@@ -617,6 +617,7 @@ Published as an official Foundry VTT module (`dnd-ravenloft-horrors-within`).
 | Impossible Geometry (Cthulhu) | Monster feature | p.106 | A creature that starts its turn within the aura takes the item's damage. Partial: 1 expectation left to the table (no-key 1). | table, partial | Validated |
 | Overhanging Branches | Monster feature | p.243 | A creature standing inside the tree's own squares carries the item's Half Cover effect, removed as soon as it steps out. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Letting allies stop in the tree's space is the GM's call (movement may refuse it); a non-ally forced into the space also gets the cover, remove it by hand. | table | Played |
 | Headless Wail (Dullahan) | Monster feature | p.244 | Construct and Undead creatures are left out of the wail: no save, no psychic damage, no fright. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. | table | Played |
+| Runic Flare (Ebonbane) | Monster feature | compendium `rhwEbonbane00000.bcm4XbqtMZwDAhvb` | Blindness from the flare lasts at most a minute; only foes picked by the user are caught. Partial: 1 expectation left to the table (use-limit 1). | table, partial | Validated |
 | Bolster Allies | Monster feature | p.246 | The empty advantage effect now grants Advantage on the bearer's first attack roll and is spent by it; both options end when the bearer's following turn ends. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The engine asks one option for the whole use, not one per ally; whether each ally can hear Ez stays with the GM. | table | Played |
 | Curse of the All-Seeing Eye | Monster feature | p.246 | Using the curse activity again removes every curse it placed before, so only the newest target keeps its vulnerability. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Regaining the daily use when the cursed creature falls to 0 HP, and the sight requirement, stay with the GM. | table | Played |
 | Crushing Insult (Harkon Lukas) | Monster feature | p.124 | The insult spares his allies: only creatures he picks must save. Partial: 4 expectations left to the table (form-change 1, no-key 1, target-state 1, use-limit 1). | table, partial | Validated |
@@ -641,7 +642,6 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Forbidden Knowledge (Azalin Rex) | Monster feature | p.62 | Held: the engine already does it |
 | Transfer Harm (Bodytaker Plant) | Monster feature | p.237 | Held: changes the engine's reading: a person decides |
 | Flyby (Death’s Head) | Monster feature | p.242 | Held: the engine already does it |
-| Runic Flare (Ebonbane) | Monster feature | p.null | Held: the source gives no page: a person supplies it |
 | Regeneration (Harkon Lukas) | Monster feature | p.124 | Held: reviewer could not express it |
 | Death Curse (Mist Wanderer) | Monster feature | p.256 | Held: the engine already does it |
 | Flyby (Nightgaunt) | Monster feature | p.259 | Held: the engine already does it |
@@ -649,8 +649,8 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Protective Swarm (Strigoi) | Monster feature | p.270 | Held: review disagrees |
 | Swarm (Swarm of Infesting Insects) | Monster feature | p.271 | Held: the engine already does it |
 | Swarm (Swarm of Zombie Limbs) | Monster feature | p.282 | Held: the engine already does it |
-| Deathly Stench (Zombie Clot) | Monster feature | p.null | Held: the engine already does it |
-| Viral Aura (Zombie Plague Spreader) | Monster feature | p.null | Held: the engine already does it |
+| Deathly Stench (Zombie Clot) | Monster feature | compendium `rhwZombieClot000.nz066kOxstTlhYqe` | Held: the engine already does it |
+| Viral Aura (Zombie Plague Spreader) | Monster feature | compendium `rhwPlagueSpreade.GbjwSWAyF40wLx55` | Held: the engine already does it |
 
 ### WOW · Dungeons & Dragons: World of Warcraft (2026)
 
@@ -658,6 +658,8 @@ Published as an official Foundry VTT module (`dnd-world-warcraft`).
 
 | Rule | Kind | Page | What the module adds | Handled in | Status |
 |---|---|---|---|---|---|
+| Intoxicated Frenzy (Warrior of Mystic Brews 17) | Feature | compendium `wowmnkIntoxiFren` | A failed Dexterity save after one of the granted strikes leaves the creature prone. Partial: 2 expectations left to the table (follow-up-action 1, use-limit 1). | table, partial | Validated |
+| Crown of the Ogre King | Item | compendium `wowCrownOfTheOgr` | A failed Strength save shoves the creature 20 feet away and knocks it prone. Partial: 1 expectation left to the table (out-of-combat 1). | table, partial | Validated |
 | Caustic Bile | Monster feature | p.177 | A creature that fails the save carries an engine mark; when its following turn ends the item's own 1d8 acid activity hits it and the mark goes. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Nothing beyond the data: the first damage, half on a success and the recharge are the item's own. | table | Played |
 | Song of Ny’alotha | Monster feature | p.177 | The sleep the song places ends when its bearer takes damage, and a creature beside the sleeper can spend its action to wake it. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The once-per-turn limit and the sleep's one-turn length come from the item's data as it is; no extra check of them. | table | Played |
 | Void Stealth (Alleria Windrunner) | Monster feature | p.217 | The native teleport is refused when the start or the chosen square is brighter than dim light. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: If the jump is refused or abandoned, any Invisible the use already laid is the GM's to remove. | table | Played |
@@ -698,6 +700,7 @@ Published as an official Foundry VTT module (`dnd-world-warcraft`).
 | Screams of the Past | Monster feature | p.211 | Each creature that fails the specter's Constitution save has its Concentration ended by the engine, on top of the psychic damage the item already deals. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. | table | Played |
 | Veil of Darkness (Sylvanas Windrunner) | Monster feature | p.254 | A creature entering the dark sphere or starting its turn inside it makes the save again. Partial: 4 expectations left to the table (no-key 3, use-limit 1). | table, partial | Validated |
 | Spirit Wolf Strike (Thrall) | Monster feature | p.255 | A creature failing the save carries an engine mark of this feature; Thrall's attack rolls against a marked creature get Advantage, and the mark drops when his next turn ends. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The mark is read by name, not by who placed it: a second Thrall would share it. The mark has no localized label in the engine. Out of combat it lasts twelve seconds of world time. | table | Played |
+| Breath of Eons | Spell | compendium `wowsplBreathEons` | While the spell's flight effect is on the caster, its movement draws no opportunity attacks. Partial: 3 expectations left to the table (ongoing-effect 1, table-ruling 1, use-limit 1). | table, partial | Validated |
 | Dream Flight | Spell | p.31 | While the spell's flight effect is on the caster, its movement draws no opportunity attacks. Partial: 2 expectations left to the table (table-ruling 1, use-limit 1). | table, partial | Validated |
 | Eruption | Spell | p.32 | Places the 20-foot sphere and leaves its ground hard to cross until the end of the caster's next turn. | table | Validated |
 | Hand of Gul'dan | Spell | p.65 | Entering the sphere or ending a turn there forces the spirit save, once a turn. | table | Validated |
@@ -707,16 +710,14 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 
 | Held rule | Kind | Page | Status |
 |---|---|---|---|
-| Arathi Heritage | Feat | p.null | Held: reviewer could not express it |
-| Dispersion (Shadow Domain 6) | Feature | p.null | Held: review disagrees |
-| Intoxicated Frenzy (Warrior of Mystic Brews 17) | Feature | p.null | Held: the source gives no page: a person supplies it |
-| Ashbringer | Item | p.null | Held: review disagrees |
-| Crown of the Ogre King | Item | p.null | Held: the source gives no page: a person supplies it |
+| Arathi Heritage | Feat | compendium `wowftArathiHerit` | Held: reviewer could not express it |
+| Dispersion (Shadow Domain 6) | Feature | compendium `wowclcDispersion` | Held: review disagrees |
+| Ashbringer | Item | compendium `wowAshbringer000` | Held: review disagrees |
 | Twin Blades of Azzinoth | Item | p.113 | Held: review disagrees |
 | Reeking Corpse (Abomination) | Monster feature | p.216 | Held: review disagrees |
 | Whispers of the Void (Alleria Windrunner) | Monster feature | p.217 | Held: review disagrees |
 | Submerge (Anub’arak) | Monster feature | p.171 | Held: its identifier would drop engine behaviour |
-| Flyby (Cliffside Wylderdrake) | Monster feature | p.null | Held: the engine already does it |
+| Flyby (Cliffside Wylderdrake) | Monster feature | compendium `wowCliffsideWyld.LKzGQJUZOLDGB0Iz` | Held: the engine already does it |
 | Shadowstep (Edwin VanCleef) | Monster feature | p.183 | Held: review disagrees |
 | Fiendish Devotion (Felguard) | Monster feature | p.227 | Held: reviewer could not express it |
 | Shell Spin (Ghamoo-Ra) | Monster feature | p.175 | Held: review disagrees |
@@ -726,21 +727,20 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Ice Prison (Jaina Proudmoore) | Monster feature | p.234 | Held: review disagrees |
 | Barbarous Blade (King Gordok) | Monster feature | p.195 | Held: reviewer could not express it |
 | Cursed Bullet (Lord Godfrey) | Monster feature | p.213 | Held: its identifier would drop engine behaviour |
-| Alchemical Vials (Lord Walden) | Monster feature | p.null | Held: review disagrees |
+| Alchemical Vials (Lord Walden) | Monster feature | compendium `wowLordWaldenpZL.1HpweGHk8AJKPceL` | Held: review disagrees |
 | Fire Aura (Ragnaros) | Monster feature | p.249 | Held: changes the engine's reading: a person decides |
 | Reactive (Shivarra) | Monster feature | p.253 | Held: the engine already does it |
 | Windrunner’s Bow (Sylvanas Windrunner) | Monster feature | p.254 | Held: reviewer could not express it |
-| Mortal Strike | Option | p.null | Held: review disagrees |
-| Earthen Resilience (Earthen) | Species trait | p.null | Held: review disagrees |
-| Will of the Forsaken (Forsaken) | Species trait | p.null | Held: reviewer could not express it |
-| Mechanical Nature (Mechagnome) | Species trait | p.null | Held: review disagrees |
-| Breath of Eons | Spell | p.null | Held: the source gives no page: a person supplies it |
+| Mortal Strike | Option | compendium `wowmnvMortalStri` | Held: review disagrees |
+| Earthen Resilience (Earthen) | Species trait | compendium `wowsptEarthenRes` | Held: review disagrees |
+| Will of the Forsaken (Forsaken) | Species trait | compendium `wowsptWillForsak` | Held: reviewer could not express it |
+| Mechanical Nature (Mechagnome) | Species trait | compendium `wowsptMechaniNat` | Held: review disagrees |
 | Combustion | Spell | p.41 | Held: review disagrees |
 | Death and Decay | Spell | p.14 | Held: review disagrees |
 | Ebon Might | Spell | p.32 | Held: review disagrees |
 | Fel Rush | Spell | p.20 | Held: review disagrees |
 | Feral Prowl | Spell | p.26 | Held: review disagrees |
-| Fiery Brand | Spell | p.null | Held: review disagrees |
+| Fiery Brand | Spell | compendium `wowsplFieryBrand` | Held: review disagrees |
 | Infernal Strike | Spell | p.20 | Held: review disagrees |
 | Moonfire | Spell | p.26 | Held: review disagrees |
 | Psychic Horror | Spell | p.55 | Held: review disagrees |
@@ -892,7 +892,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-501 rules: 442 played, 59 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 62 of them partial (part of the entry left to the table). 394 of them engineered (Ruling R43): proven by a recorded play, not by a review. 217 more held for a person, not shipped (changes the engine's reading: a person decides 17, the engine already does it 90, its identifier would drop engine behaviour 8, not reviewed yet 2, review disagrees 66, reviewer unsure 4, reviewer could not express it 23, engineered (Ruling R43): no recorded play yet 3, the source gives no page: a person supplies it 4).
+505 rules: 442 played, 63 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 66 of them partial (part of the entry left to the table). 394 of them engineered (Ruling R43): proven by a recorded play, not by a review. 213 more held for a person, not shipped (changes the engine's reading: a person decides 17, the engine already does it 90, its identifier would drop engine behaviour 8, not reviewed yet 2, review disagrees 66, reviewer unsure 4, reviewer could not express it 23, engineered (Ruling R43): no recorded play yet 3).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

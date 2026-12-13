@@ -24,7 +24,13 @@ const isLegacyRule = rule => LEGACY.has(`${rule.book}|${rule.identifier}`);
 function expectShape(rule) {
   expect(rule.identifier).toMatch(/^[a-z0-9]+(-[a-z0-9]+)*$/);
   expect(rule.name, rule.identifier).toBeTruthy();
-  expect(Number.isInteger(rule.page) && (rule.page > 0), rule.identifier).toBe(true);
+  // Ruling R56: a rule has a page, or (a book whose official package gives none) the compendium document it is cited by.
+  if ( rule.page === null ) {
+    expect(rule.compendium, rule.identifier).toEqual({ package: expect.stringMatching(/^[a-z0-9-]+$/), id: expect.stringMatching(/^[A-Za-z0-9.]+$/) });
+  } else {
+    expect(Number.isInteger(rule.page) && (rule.page > 0), rule.identifier).toBe(true);
+    expect(rule.compendium, rule.identifier).toBeUndefined();
+  }
   expect(KINDS, rule.identifier).toContain(rule.kind);
   expect(STATUSES, rule.identifier).toContain(rule.status);
   expect(HANDLED_IN, rule.identifier).toContain(rule.handledIn);

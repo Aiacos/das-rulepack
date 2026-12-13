@@ -5,6 +5,74 @@ export const BOOK = "WOW";
 
 export const RULES = book(BOOK, [
   {
+    "identifier": "intoxicated-frenzy",
+    "name": "Intoxicated Frenzy",
+    "page": null,
+    "kind": "feature",
+    "status": "validated",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowmnkIntoxiFren"
+    },
+    "handledIn": "table",
+    "origin": "Warrior of Mystic Brews 17",
+    "adds": "A failed Dexterity save after one of the granted strikes leaves the creature prone.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "status",
+              "status": "prone"
+            }
+          ]
+        }
+      ]
+    },
+    "partial": {
+      "follow-up-action": 1,
+      "use-limit": 1
+    }
+  },
+
+  {
+    "identifier": "crown-of-the-ogre-king",
+    "name": "Crown of the Ogre King",
+    "page": null,
+    "kind": "item",
+    "status": "validated",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowCrownOfTheOgr"
+    },
+    "handledIn": "table",
+    "adds": "A failed Strength save shoves the creature 20 feet away and knocks it prone.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "move",
+              "mode": "push",
+              "distance": 20,
+              "units": "ft"
+            },
+            {
+              "type": "status",
+              "status": "prone"
+            }
+          ]
+        }
+      ]
+    },
+    "partial": {
+      "out-of-combat": 1
+    }
+  },
+
+  {
     "identifier": "wow-akumai-caustic-bile",
     "name": "Caustic Bile",
     "page": 177,
@@ -966,6 +1034,28 @@ export const RULES = book(BOOK, [
           ]
         }
       ]
+    }
+  },
+
+  {
+    "identifier": "breath-of-eons",
+    "name": "Breath of Eons",
+    "page": null,
+    "kind": "spell",
+    "status": "validated",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowsplBreathEons"
+    },
+    "handledIn": "table",
+    "adds": "While the spell's flight effect is on the caster, its movement draws no opportunity attacks.",
+    "entry": {
+      "noOpportunity": "whileEffect"
+    },
+    "partial": {
+      "ongoing-effect": 1,
+      "table-ruling": 1,
+      "use-limit": 1
     }
   },
 

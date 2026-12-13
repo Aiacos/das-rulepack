@@ -4,7 +4,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 const require = createRequire(import.meta.url);
-import { README, RULES_DOC, DOCS_URL, GENERATED, CATALOG, FOUNDRY, bar, readiness, readinessOf, readinessByBook, differences, figures, foundryPackage, parts, PARTS, renderBooks,
+import { citation, README, RULES_DOC, DOCS_URL, GENERATED, CATALOG, FOUNDRY, bar, readiness, readinessOf, readinessByBook, differences, figures, foundryPackage, parts, PARTS, renderBooks,
   renderRules, renderSummary, heldRules, kindLabel, catalogKind }
   from "../tools/books-progress.mjs";
 import { HELD_REASONS } from "../tools/pipeline/generate.mjs";
@@ -206,10 +206,19 @@ describe("progress by rulebook", () => {
     for ( const row of held ) sharing.set(shown(row), (sharing.get(shown(row)) ?? 0) + 1);
     for ( const rule of RULES ) expect(block.split(`| ${shown(rule)} |`).length - 1, rule.identifier).toBe(sharing.get(shown(rule)));
     for ( const row of held ) {
-      expect(block.split(`| ${shown(row)} | ${kindLabel(row.kind)} | p.${row.page} | Held: ${HELD_REASONS[row.because]} |`)
+      expect(block.split(`| ${shown(row)} | ${kindLabel(row.kind)} | ${citation(row)} | Held: ${HELD_REASONS[row.because]} |`)
         .length - 1, row.name).toBe(1);
     }
     expect(block.split("| Held: ").length - 1).toBe(held.length);
+  });
+
+  it("cites a rule by its page, or by its compendium document when it has none (Ruling R56)", () => {
+    expect(citation({ page: 12 })).toBe("p.12");
+    expect(citation({ page: 12, compendium: { package: "p", id: "x" } })).toBe("p.12");
+    expect(citation({ page: null, compendium: { package: "dnd-some-package", id: "actorId.itemId" } })).toBe("compendium `actorId.itemId`");
+    expect(citation({ page: null })).toBe("—");
+    // No shipped rule is left without a citation.
+    for ( const rule of RULES ) expect(citation(rule), rule.identifier).not.toBe("—");
   });
 
   it("README.md and docs/RULES.md are up to date (otherwise: npm run books)", () => {

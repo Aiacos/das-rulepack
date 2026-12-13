@@ -18,7 +18,7 @@ import { resolve } from "node:path";
 import { RULES } from "../scripts/rules/index.mjs";
 import { unaccountedOrigins } from "./pipeline/identifiers.mjs";
 import { NOT_BOOKS, loadLegacy, loadQueue } from "./pipeline/registry.mjs";
-import { HELD_REASONS, emissionOf } from "./pipeline/generate.mjs";
+import { HELD_REASONS, compendiumOf, emissionOf } from "./pipeline/generate.mjs";
 
 const ROOT = resolve(fileURLToPath(import.meta.url), "../..");
 const read = file => JSON.parse(readFileSync(resolve(ROOT, file), "utf8"));
@@ -396,11 +396,21 @@ export function heldRules(dir = resolve(ROOT, "registry")) {
       if ( !emission || emission.emitted ) continue;
       // A monster feature whose rule names no origin is shown with its creature: two "Flyby" of one page are two rows.
       const origin = r.rule.origin ?? (r.kind === "monster" ? r.owner : undefined);
+      const compendium = compendiumOf(r);
       out.push({ book: r.book, name: r.name, ...(origin ? { origin } : {}), kind: r.kind, page: r.page,
-        because: emission.because });
+        ...(compendium ? { compendium } : {}), because: emission.because });
     }
   }
   return out;
+}
+
+/**
+ * Where a rule is in its book: its page, or (Ruling R56) the id of its document in the official package's compendia when the
+ * package gives no page; a dash when it has neither (a held rule waiting for a person).
+ */
+export function citation({ page, compendium }) {
+  if ( page !== null && page !== undefined ) return `p.${page}`;
+  return compendium ? `compendium \`${compendium.id}\`` : "—";
 }
 
 /** The held rules of a book as rows of docs/RULES.md, after the table of the rules it ships; [] when it holds none. */
@@ -410,7 +420,7 @@ export function heldTable(rows) {
     "| Held rule | Kind | Page | Status |", "|---|---|---|---|"];
   for ( const row of rows ) {
     const name = row.origin ? `${row.name} (${row.origin})` : row.name;
-    out.push(`| ${name} | ${kindLabel(row.kind)} | p.${row.page} | Held: ${HELD_REASONS[row.because]} |`);
+    out.push(`| ${name} | ${kindLabel(row.kind)} | ${citation(row)} | Held: ${HELD_REASONS[row.because]} |`);
   }
   return [...out, ""];
 }
@@ -499,7 +509,7 @@ export function renderRules() {
     if ( shipped.length ) out.push(...head);
     for ( const rule of shipped ) {
       const name = rule.origin ? `${rule.name} (${rule.origin})` : rule.name;
-      const pages = [`p.${rule.page}`, ...(rule.alsoIn ?? []).map(other => `${other.book} p.${other.page}`)].join("; ");
+      const pages = [citation(rule), ...(rule.alsoIn ?? []).map(other => `${other.book} p.${other.page}`)].join("; ");
       // Ruling R25: a partial rule says so where it is handled, and what it leaves to the table beside what it adds.
       const partial = partialNote(rule);
       const where = `${(rule.handledIn === "code") ? `code${rule.entry ? " + table" : ""}` : "table"}${partial ? ", partial" : ""}`;

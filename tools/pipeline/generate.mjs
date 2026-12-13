@@ -13,6 +13,9 @@ import { identifierProblems, registeredKey } from "./identifiers.mjs";
 import { isPartial, leftCounts } from "./leaves.mjs";
 import { currentReading, deltaEntry } from "./engine-reading.mjs";
 
+// `text.source` of a record read from the 5etools dataset (inventory.mjs); any other value is an official Foundry package.
+const DATASET_SOURCE = "5etools";
+
 // legacy.json and the queues (registry.mjs NOT_BOOKS) sit beside the books and are not books.
 export { NOT_BOOKS };
 const GENERATED = /^\/\/ Generated (from registry\/|by npm run build:rules)/;
@@ -64,7 +67,7 @@ export const HELD_REASONS = Object.freeze({
   queued: "waits for a person",
   "not-played": "engineered (Ruling R43): no recorded play yet",
   "play-stale": "engineered (Ruling R43): its play is about an older rule",
-  "no-page": "the source gives no page: a person supplies it"
+  "no-page": "the source gives no page and no compendium document to cite: a person supplies it"
 });
 
 const isObject = (v) => v !== null && typeof v === "object" && !Array.isArray(v);
@@ -104,12 +107,26 @@ function comparisonHeld(entry) {
  */
 export function emissionOf(record, options = {}) {
   const emission = emissionBeforePage(record, options);
-  // Ruling R51: a book read from its Foundry package may give no page. A rule that would otherwise be emitted is held for a
-  // person to supply the page (a rule is never published without its source); every other outcome keeps its own reason.
-  if (emission?.emitted === true && (record.page === null || record.page === undefined)) {
+  // Ruling R51: a book read from its Foundry package may give no page. A rule is never published without its source: it is
+  // cited by its compendium document (compendiumOf, Ruling R56), and held for a person only when it has neither.
+  if (emission?.emitted === true && (record.page === null || record.page === undefined) && !compendiumOf(record)) {
     return { emitted: false, because: "no-page" };
   }
   return emission;
+}
+
+/**
+ * Ruling R56: the citation of a record that has no page, `{ package, id }`, or null. Only for a record read from an official
+ * Foundry package (`text.source` is the package, not the dataset) whose official document was matched: `id` is that
+ * document's id in the package's compendia (`actor.item` for a creature's feature). Identifiers only, never text.
+ */
+export function compendiumOf(record) {
+  if (!isObject(record) || (record.page !== null && record.page !== undefined)) return null;
+  const pkg = record.text?.source;
+  if (typeof pkg !== "string" || !pkg || pkg === DATASET_SOURCE) return null;
+  const official = (record.items ?? []).find((i) => i?.origin === "official" && i.match === "matched"
+    && typeof i.docId === "string" && i.docId);
+  return official ? { package: pkg, id: official.docId } : null;
 }
 
 function emissionBeforePage(record, { legacy, queue, monsterRules = false, unplayed = false } = {}) {
@@ -178,12 +195,14 @@ export function ruleFromRecord(record, { legacy, queue, monsterRules = false, un
     ? (isPlayed(record.evidence?.played) ? "played" : record.legacyStatus) : STATUS_OF_STATE[stateOf(record)];
   if (!status) return null;
   const { rule } = record;
-  if (record.page === null || record.page === undefined) {
-    throw new Error(`${record.key}: the record has no page, so its rule cannot be emitted`);
+  const compendium = compendiumOf(record);
+  if ((record.page === null || record.page === undefined) && !compendium) {
+    throw new Error(`${record.key}: the record has no page and no compendium document, so its rule cannot be emitted`);
   }
   // A rule for the items this one enchants is emitted under the key the engine reads there (identifiers.mjs registeredKey).
   const out = { identifier: registeredKey(rule, record.identifier), name: record.name, book: record.book, page: record.page,
     kind: record.kind, status };
+  if (compendium) out.compendium = compendium;
   out.handledIn = rule.handledIn;
   for (const f of ["origin"]) if (f in rule) out[f] = structuredClone(rule[f]);
   if (record.alsoIn) out.alsoIn = structuredClone(record.alsoIn);
