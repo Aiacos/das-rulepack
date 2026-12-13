@@ -44,6 +44,7 @@ excepted.
 | 2e | Cut reread batches | `npm run batch -- reread <BOOK> --out <dir> --structure <private dir> [--size 30] [--second \| --restate]` (see "Rereading monster features") | `DAS_CORE`, `RULEPACK_DUMPS` | a person |
 | 2f | Reread a batch | (no command: a reread agent reads files, blind to every earlier verdict) | `RULEPACK_TEXT` | the Claude Code session, via reread agents |
 | 2g | Ingest rereads | `npm run ingest -- <results-file> --reread [--second \| --restate] --batch <batch file>` (see "Ingesting rereads") | `RULEPACK_TEXT`, `DAS_CORE`, `RULEPACK_DUMPS` | the Claude Code session |
+| 2h | Reopen stale closed rereads | `npm run pipeline -- reopen-stale <BOOK>` (Ruling R57, see "Reopening a closed record whose reading is stale") | `DAS_CORE`, `RULEPACK_DUMPS`, `RULEPACK_ENGINE_VIEW` | the Claude Code session |
 | 3a | Cut draft batches | `npm run batch -- draft <BOOK> --out <dir> --structure <private dir> [--size 20] [--kind <kind>] [--redraft \| --reoffer]` | `DAS_CORE`, `RULEPACK_DUMPS`, `RULEPACK_TEXT` | a person |
 | 3b | Draft a batch | (no command: a drafter agent reads files) | `RULEPACK_TEXT` | the Claude Code session, via drafter agents |
 | 3c | Ingest drafts | `npm run ingest -- <results-file> --draft [--redraft \| --reoffer] --batch <batch file>` (see "Ingesting drafts") | `RULEPACK_TEXT`, `DAS_CORE` (`RULEPACK_DUMPS` for monster features) | the Claude Code session |
@@ -2116,8 +2117,17 @@ the fixed why, and is `provisional: true` exactly while there is no second; othe
 covered first reread has a second one. The local `npm run gates` (it needs the dumps) prints a note (`reread: stale, ...`,
 never a failure) for a record whose engine reading of today has another `sha` than the one a reread judged: a later engine
 that reads the feature differently makes the reread visibly stale. A stale `entry` is cut again by `batch reread`; a stale
-`core` is not (it is no
-`entry` any more): the note is there for a person.
+closed record (`core`, `data` or `none` by rule) is no `entry` any more, so it is reopened first (Ruling R57, below).
+
+**Reopening a closed record whose reading is stale (Ruling R57).** `npm run pipeline -- reopen-stale <BOOK>` (it needs
+`DAS_CORE`, `RULEPACK_DUMPS` and `RULEPACK_ENGINE_VIEW`; the Claude Code session runs it) takes every record of the book
+that an item reread closed, that has no rule, and whose reading the gates note as stale against a view of today, back to
+what it was before the reread: the verdict, the why and the triage kept in `evidence.triaged.was`; the stale reading is
+dropped (git keeps it). Nobody's judgement is replaced by this: the readers judged another view of the engine, so nothing
+was read against today's, and the record is offered by the next `batch reread --items` like any other. A record with no
+view of today is left alone (nothing to read it against), and so is one whose reading stands. It prints `{ reopened }`.
+This is what makes a richer view safe: when a sweep adds what the engine does for an item (the plan it reads for a
+Multiattack), the records closed on the poorer view are read again instead of staying closed on it.
 
 ### Ingesting item rereads (Ruling R42)
 

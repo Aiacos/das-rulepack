@@ -1624,14 +1624,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:loup-garou/action/bite-dire-wolf-or-hybrid-form-only",
-    "reason": "person",
-    "by": "drafter-w14-07",
-    "why": "the main effect is a curse that turns the target into a werewolf at 0 hp, humanoids only, with a day of immunity on a save: no key",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:loup-garou/legendary/surprise-bite",
     "reason": "person",
     "by": "drafter-rhw3-02",
@@ -1674,47 +1666,6 @@
     "by": "drafter-w14-08",
     "why": "a move followed by one weapon attack: a chained action, no drafter key",
     "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "rhw:monster:ramya-vasavadan/reaction/parry",
-    "reason": "low-confidence",
-    "by": "drafter-w14-08",
-    "why": "plus 5 AC against the triggering hit by reaction; the trigger wording is an unresolved lookup, so any melee or weapon limit is unseen",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Her reaction raises her AC by 5 against the attack that hit her.",
-      "entry": {
-        "triggers": [
-          {
-            "on": "isHit",
-            "do": [
-              {
-                "type": "use"
-              },
-              {
-                "type": "penalty",
-                "formula": "5"
-              }
-            ]
-          }
-        ]
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "moment": "isHit"
-          },
-          "expect": {
-            "acBonus": 5
-          }
-        }
-      ]
-    },
     "reoffered": true
   },
   {

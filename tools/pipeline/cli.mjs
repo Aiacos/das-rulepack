@@ -39,7 +39,8 @@ import { ingestReviews, queueHolds, secondReviewSkipReason } from "./review.mjs"
 import { againstReviewsSkipReason } from "./against.mjs";
 import { REREAD_BATCH_SIZE, cutRereadBatches, ingestRereads, readingFingerprint, rereadReport } from "./reread.mjs";
 import {
-  ITEM_REREAD_BATCH_SIZE, cutItemRereadBatches, ingestItemRereads, itemRereadReport, parseEngineView, viewFingerprint
+  ITEM_REREAD_BATCH_SIZE, cutItemRereadBatches, ingestItemRereads, itemRereadReport, parseEngineView, reopenStale,
+  viewFingerprint
 } from "./reread-items.mjs";
 import { isPlainLine } from "./assert.mjs";
 import { AGENT_HANDLE, isEngineered } from "./schema.mjs";
@@ -2049,6 +2050,32 @@ function uncoverCommand(args) {
   console.log(JSON.stringify({ uncovered: changed }, null, 2));
 }
 
+// `reopen-stale <BOOK>` (Ruling R57, reread-items.mjs reopenStale): the records of the book an item reread closed against
+// an engine view that is not today's go back to what they were, to be read again. Prints the keys.
+function reopenStaleCommand(args) {
+  if (args.length !== 1 || args[0].startsWith("--")) throw new UsageError("Usage: reopen-stale <BOOK>");
+  checkQueues(REGISTRY);
+  const found = loadBookOrFail(bookArg(args[0]));
+  const coreDir = need("DAS_CORE");
+  const dumpsDir = need("RULEPACK_DUMPS");
+  const viewOf = engineViewFromEnv({ required: true });
+  return loadCore(coreDir).then((core) => {
+    const documents = loadDocuments(dumpsDir, found.records);
+    const reopened = [];
+    const records = found.records.map((r) => {
+      const view = viewOf(r.key);
+      const item = (r.items ?? []).find((i) => i?.origin === "official" && i.match === "matched");
+      const doc = item ? documents.official?.[item.docId] : null;
+      const now = view ? viewFingerprint(view, core, doc ? structureOf(doc) : null) : null;
+      const out = reopenStale(r, now, { core, swept: viewOf.sweptCore });
+      if (out.next) reopened.push(r.key);
+      return out.next ?? r;
+    });
+    if (reopened.length) saveBook(REGISTRY, { book: found.book, note: found.note, records });
+    console.log(JSON.stringify({ reopened }, null, 2));
+  });
+}
+
 // `withdraw <key> --by engineer-<name> [--save <file outside the repository>]` (Ruling R53, withdraw.mjs): the drafted rule
 // of a record that waits in the review queue is taken away so the entry can be engineered; `--save` keeps the withdrawn
 // rule in a private file, as a lead for the engineer.
@@ -2083,7 +2110,7 @@ function withdrawCommand(args) {
 export const COMMANDS = {
   inventory: inventoryCommand, gates: gatesCommand, generate: generateCommand, triage: triageCommand, batch: batchCommand,
   ingest: ingestCommand, resolve: resolveCommand, "review-accept": reviewAcceptCommand, scenarios: scenariosCommand,
-  played: playedCommand, uncover: uncoverCommand, withdraw: withdrawCommand
+  played: playedCommand, uncover: uncoverCommand, withdraw: withdrawCommand, "reopen-stale": reopenStaleCommand
 };
 
 export async function main(argv) {

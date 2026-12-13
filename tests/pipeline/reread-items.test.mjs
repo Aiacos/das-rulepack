@@ -10,7 +10,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import {
   COVERED_BY_LEVELS, ENGINE_LEVELS, LEVEL_MEANINGS, NO_DEFINITION, cutItemRereadBatches, ingestItemRereads,
-  isOlderVersion, itemRereadReport, itemRereadSkipReason, itemRereadStaleNote, parseEngineView, sweptOn,
+  isOlderVersion, itemRereadReport, itemRereadSkipReason, itemRereadStaleNote, parseEngineView, reopenStale, sweptOn,
   ruleKeyMeaning, viewFingerprint
 } from "../../tools/pipeline/reread-items.mjs";
 import { COVERED_BY, COVERED_VERDICT, ITEM_REREAD_WHY } from "../../tools/pipeline/schema.mjs";
@@ -648,5 +648,38 @@ describe("batch reread --items and ingest --reread --items on the command line",
       const local = cli(["gates"]);
       expect(local.stdout).toMatch(/note xphb:feat:cinder-step: reread: stale/);
     });
+  });
+});
+
+describe("Ruling R57: a record closed by a reading of another engine view goes back to what it was", () => {
+  const was = { verdict: "entry", why: "needs a rule", triaged: { by: "triage-1", at: AT, confidence: 0.8 } };
+  const reading = { by: "rereader-1", at: AT, confidence: 0.9, view: FP, covered: true, coveredBy: "engine",
+    second: { by: "rereader-2", at: AT, confidence: 0.8, view: FP, covered: true, coveredBy: "engine" } };
+  const closed = (over = {}) => feature(1, { verdict: COVERED_VERDICT.engine, why: ITEM_REREAD_WHY.engine,
+    evidence: { triaged: { by: "rule", at: AT, was, reread: reading } }, ...over });
+  const other = viewFingerprint(AUTO_VIEW, core);
+
+  it("restores the verdict, the why and the triage of before, with no reading left, and stays a valid record", () => {
+    const { next } = reopenStale(closed(), other, { core });
+    expect(next.verdict).toBe("entry");
+    expect(next.why).toBe("needs a rule");
+    expect(next.evidence.triaged).toEqual(was.triaged);
+    expect(validateRecord(next)).toEqual([]);
+  });
+
+  it("leaves alone a reading that stands, a record with a rule, one not closed by a reading, and one with no view today", () => {
+    expect(reopenStale(closed(), FP, { core }).skip).toMatch(/stands/);
+    expect(reopenStale(closed({ rule: { entry: {} } }), other, { core }).skip).toMatch(/rule/);
+    expect(reopenStale(feature(2), other, { core }).skip).toMatch(/not an item reread/);
+    const beyond = feature(1, { evidence: { triaged: { reread: { by: "rereader-1", at: AT, confidence: 0.9, view: FP,
+      covered: false, beyond: [] } } } });
+    expect(reopenStale(beyond, other, { core }).skip).toMatch(/not closed/);
+    expect(reopenStale(closed(), null, { core }).skip).toMatch(/no engine view/);
+    expect(reopenStale(closed(), undefined, { core }).skip).toMatch(/no engine view/);
+  });
+
+  it("keeps the rule-based triage's hint and drops a reading's", () => {
+    expect(reopenStale(closed({ hint: "core-generic" }), other, { core }).next.hint).toBe("core-generic");
+    expect(Object.hasOwn(reopenStale(closed({ hint: "beyond-engine" }), other, { core }).next, "hint")).toBe(false);
   });
 });

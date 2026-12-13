@@ -800,6 +800,53 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-loup-garou-bite-dire-wolf-or-hybrid-form-only",
+    "name": "Bite (Dire Wolf or Hybrid Form Only)",
+    "page": 252,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Loup Garou",
+    "adds": "The Cursed effect of the bite's follow-up save lands only on a humanoid; a humanoid that saves is marked for a day, and while marked a failed save leaves it uncursed.",
+    "entry": {
+      "effectsIf": {
+        "target.creatureType": "humanoid",
+        "not": {
+          "target.hasMark": "immune:loup-garou-curse"
+        }
+      },
+      "triggers": [
+        {
+          "on": "savedSave",
+          "if": {
+            "target.creatureType": "humanoid"
+          },
+          "do": [
+            {
+              "type": "mark",
+              "mark": "immune:loup-garou-curse",
+              "label": "Marque.Immunite",
+              "seconds": 86400
+            }
+          ]
+        }
+      ]
+    },
+    "carries": {
+      "from": "bite",
+      "keys": [
+        "drain"
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "rhw-loup-garou-multiattack",
     "name": "Multiattack",
     "page": 252,
@@ -1273,6 +1320,53 @@ export const RULES = book(BOOK, [
           ]
         }
       ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "rhw-wereraven-multiattack",
+    "name": "Multiattack",
+    "page": 280,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Wereraven",
+    "adds": "Declares the Multiattack plan by the sheet's own items: a pair of claw or bow strikes mixed freely, one of which may be traded for the beak.",
+    "entry": {
+      "multiattackPlan": {
+        "options": [
+          [
+            {
+              "n": 2,
+              "refs": [
+                "id:tcbEFIdU16LqgcPa",
+                "identifier:scratch",
+                "name:scratch",
+                "id:f7u9YhzSWUjlUqp9",
+                "identifier:shortbow",
+                "name:shortbow (humanoid or hybrid form only)"
+              ]
+            }
+          ]
+        ],
+        "replace": [
+          {
+            "n": 1,
+            "refs": [
+              "id:ZNTd4mGBAzqn7jkw",
+              "identifier:beak",
+              "identifier:rhw-wereraven-beak-raven-or-hybrid-form-only",
+              "name:beak (raven or hybrid form only)"
+            ]
+          }
+        ]
+      }
     },
     "uncovered": [
       {

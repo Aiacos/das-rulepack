@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+## 0.8.8 — 2026-12-14 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). 528 rules (466 played, 62 validated only). Ravenloft: The Horrors
+Within is at 82%, not complete.
+
+- Ravenloft: The Horrors Within: the Multiattack of Wereraven and the Bite of Loup Garou (the curse a failed save gives a
+  Humanoid, marked so it is not given twice), both played on DAS · Core 0.303.0.
+- Ruling R57 (`npm run pipeline -- reopen-stale <BOOK>`): a record closed by a reading of an engine view that is no longer
+  today's goes back to what it was and is read again. Wereraven's Multiattack had been closed on a view that did not show
+  the plan the engine reads; with the plan in the view, a reader found the swap matches no item of the sheet. Vladeska
+  Drakov's Multiattack was read again too and closed again.
+- Ramya Vasavadan's Parry is closed (two blind readings): the view now gives the value of the term the engine's formula
+  uses for that creature.
 - Ravenloft: The Horrors Within: 65 entries a first reading had found incomplete were read again against the engine's
   source (Ruling R48, never run on this book before); ten are closed as done by the engine or by the item's data (two blind
   readings). The book is at 81%. No rule changes.

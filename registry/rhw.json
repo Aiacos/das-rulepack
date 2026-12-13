@@ -22200,7 +22200,7 @@
       "edition": "2024",
       "owner": "Loup Garou",
       "section": "action",
-      "identifier": "bite",
+      "identifier": "rhw-loup-garou-bite-dire-wolf-or-hybrid-form-only",
       "page": 252,
       "srd": false,
       "text": {
@@ -22274,11 +22274,100 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-13T22:58:40.280Z",
+          "core": "0.303.0",
+          "rule": "6ab7e0bee5867370c78081c761dbc33083798123e0251aa97b3825b4e3577413",
+          "item": "a9c07fd2d992853f75dccb26bd09152e9e7a557647918ed83651bf76c3040870",
+          "delta": [
+            "effectsIf",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "bite",
+          "carried": [
+            "drain"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T22:58:40.280Z",
+          "core": "0.303.0",
+          "rule": "6ab7e0bee5867370c78081c761dbc33083798123e0251aa97b3825b4e3577413",
+          "emits": "03b77cc9451038dbf3c3438358312bebae6c4f153c46dea91e95ebcde463b80b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "a9c07fd2d992853f75dccb26bd09152e9e7a557647918ed83651bf76c3040870"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T23:22:45.299Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-loup-garou-action-bite-dire-wolf-or-hybrid-form-only",
+          "client": "gm",
+          "rule": "6ab7e0bee5867370c78081c761dbc33083798123e0251aa97b3825b4e3577413"
         }
       },
       "why": "curse that turns the dead into a werewolf and persists until the monster dies, only humanoids",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "dWHvHc8hlpgJDz3f": "rhw-loup-garou-bite-dire-wolf-or-hybrid-form-only"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The Cursed effect of the bite's follow-up save lands only on a humanoid; a humanoid that saves is marked for a day, and while marked a failed save leaves it uncursed.",
+        "entry": {
+          "effectsIf": {
+            "target.creatureType": "humanoid",
+            "not": {
+              "target.hasMark": "immune:loup-garou-curse"
+            }
+          },
+          "triggers": [
+            {
+              "on": "savedSave",
+              "if": {
+                "target.creatureType": "humanoid"
+              },
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "immune:loup-garou-curse",
+                  "label": "Marque.Immunite",
+                  "seconds": 86400
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r18m-01",
+          "at": "2026-12-13T22:58:30.127Z",
+          "leavesNote": "A cursed creature dropping to 0 HP rising as a GM-run werewolf at 10 HP, and the curse lasting until the loup garou dies, stay with the GM."
+        },
+        "origin": "Loup Garou"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:loup-garou/action/longsword-humanoid-or-hybrid-form-only",
@@ -22415,6 +22504,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T22:27:09.339Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-loup-garou-action-multiattack",
+          "client": "gm",
+          "rule": "1e19fca6f0b1e2bfac6e6aafcb71058bbac13f71b1523fbd1b2bdec56b83af04"
+        },
         "reading": {
           "at": "2026-12-13T22:23:14.867Z",
           "core": "0.303.0",
@@ -22446,14 +22543,6 @@
           "items": {
             "official": "046d15758df7642c2bf3913450bc6210d67db70b48d23a8300f82e2c39ede0e4"
           }
-        },
-        "played": {
-          "at": "2026-12-13T22:27:09.339Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-loup-garou-action-multiattack",
-          "client": "gm",
-          "rule": "1e19fca6f0b1e2bfac6e6aafcb71058bbac13f71b1523fbd1b2bdec56b83af04"
         }
       },
       "why": "multiattack allowing an attack to be swapped for another one",
@@ -27836,19 +27925,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-13",
-          "at": "2026-12-01T10:51:49.112Z",
-          "confidence": 0.8,
-          "keys": [
-            "triggers"
-          ]
+          "by": "rule",
+          "at": "2026-12-13T22:54:38.605Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Reaction adding to AC against the triggering attack: changes a roll, the data is only a utility shell.",
+            "triaged": {
+              "by": "triage-w14-13",
+              "at": "2026-12-01T10:51:49.112Z",
+              "confidence": 0.8,
+              "keys": [
+                "triggers"
+              ]
+            }
+          },
+          "reread": {
+            "by": "reader-r18a1",
+            "at": "2026-12-13T22:54:38.605Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "dd565190ac9a8e958e908726423b0ee340ec95479bbf549fc347050cd47f5eb7"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r18b1",
+              "at": "2026-12-13T22:55:42.797Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.303.0",
+                "sha": "dd565190ac9a8e958e908726423b0ee340ec95479bbf549fc347050cd47f5eb7"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Reaction adding to AC against the triggering attack: changes a roll, the data is only a utility shell.",
       "state": "triaged"
     },
     {
@@ -35303,10 +35422,11 @@
         }
       ],
       "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
           "by": "rule",
-          "at": "2026-12-13T19:56:30.540Z",
+          "at": "2026-12-13T22:54:38.605Z",
           "was": {
             "verdict": "entry",
             "why": "Multiattack lets one attack be swapped for another attack",
@@ -35320,22 +35440,22 @@
             }
           },
           "reread": {
-            "by": "reader-r13a6",
-            "at": "2026-12-13T19:56:30.540Z",
-            "confidence": 0.7,
+            "by": "reader-r18a1",
+            "at": "2026-12-13T22:54:38.605Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
-              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              "sha": "eac19e5edd72775ec068b9bdcae68684c261772177a752629c23335bfbcde389"
             },
             "covered": true,
             "coveredBy": "engine",
             "second": {
-              "by": "reader-r13b2",
-              "at": "2026-12-13T19:58:34.971Z",
-              "confidence": 0.7,
+              "by": "reader-r18b1",
+              "at": "2026-12-13T22:55:42.797Z",
+              "confidence": 0.9,
               "view": {
                 "core": "0.303.0",
-                "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+                "sha": "eac19e5edd72775ec068b9bdcae68684c261772177a752629c23335bfbcde389"
               },
               "covered": true,
               "coveredBy": "engine"
@@ -35343,7 +35463,6 @@
           }
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
       "state": "triaged"
     },
@@ -36449,7 +36568,7 @@
       "edition": "2024",
       "owner": "Wereraven",
       "section": "action",
-      "identifier": "multiattack",
+      "identifier": "rhw-wereraven-multiattack",
       "page": 280,
       "srd": false,
       "text": {
@@ -36485,57 +36604,133 @@
           },
           "differences": [
             "book-unknown"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
           "match": "unchecked"
         }
       ],
-      "verdict": "core",
+      "verdict": "entry",
+      "why": "Multiattack lets one attack be swapped for another attack",
       "evidence": {
         "triaged": {
-          "by": "rule",
-          "at": "2026-12-13T19:56:30.540Z",
-          "was": {
-            "verdict": "entry",
-            "why": "Multiattack lets one attack be swapped for another attack",
-            "triaged": {
-              "by": "triage-w14-16",
-              "at": "2026-12-01T10:51:50.797Z",
-              "confidence": 0.8,
-              "keys": [
-                "triggers"
-              ]
-            }
-          },
+          "by": "triage-w14-16",
+          "at": "2026-12-01T10:51:50.797Z",
+          "confidence": 0.8,
+          "keys": [
+            "triggers"
+          ],
           "reread": {
-            "by": "reader-r13a6",
-            "at": "2026-12-13T19:56:30.540Z",
-            "confidence": 0.7,
+            "by": "reader-r18a1",
+            "at": "2026-12-13T22:54:38.605Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
-              "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
+              "sha": "9cabfd08745b04d7c5e2432b153c8a0df93a3491a59b1d2ab5bafb50e0a03d18"
             },
-            "covered": true,
-            "coveredBy": "engine",
-            "second": {
-              "by": "reader-r13b2",
-              "at": "2026-12-13T19:58:34.971Z",
-              "confidence": 0.7,
-              "view": {
-                "core": "0.303.0",
-                "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
-              },
-              "covered": true,
-              "coveredBy": "engine"
-            }
+            "covered": false,
+            "unexpressed": [
+              "no-key"
+            ]
           }
+        },
+        "reading": {
+          "at": "2026-12-13T22:58:12.410Z",
+          "core": "0.303.0",
+          "rule": "06190b43be4a676fbafa0d58cfd6792d5d392467e69bddc0d474562b968bf777",
+          "item": "2fb83e5d51dd976bc761be110e19ca82ed3b129867260f99eedd9435f28a2aa2",
+          "delta": [
+            "multiattackPlan"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "multiattack",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T22:58:12.410Z",
+          "core": "0.303.0",
+          "rule": "06190b43be4a676fbafa0d58cfd6792d5d392467e69bddc0d474562b968bf777",
+          "emits": "8dfea397f98c4ba0f70cf8cea1b5ebbab8753f5cf8cbc32828c2f4e39978eb28",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "2fb83e5d51dd976bc761be110e19ca82ed3b129867260f99eedd9435f28a2aa2"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T23:18:25.416Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-wereraven-action-multiattack",
+          "client": "gm",
+          "rule": "06190b43be4a676fbafa0d58cfd6792d5d392467e69bddc0d474562b968bf777"
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
-      "hint": "core-generic",
-      "state": "triaged"
+      "hint": "beyond-engine",
+      "sources": {
+        "JV3DiFVJj4ql67F9": "rhw-wereraven-multiattack"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Declares the Multiattack plan by the sheet's own items: a pair of claw or bow strikes mixed freely, one of which may be traded for the beak.",
+        "entry": {
+          "multiattackPlan": {
+            "options": [
+              [
+                {
+                  "n": 2,
+                  "refs": [
+                    "id:tcbEFIdU16LqgcPa",
+                    "identifier:scratch",
+                    "name:scratch",
+                    "id:f7u9YhzSWUjlUqp9",
+                    "identifier:shortbow",
+                    "name:shortbow (humanoid or hybrid form only)"
+                  ]
+                }
+              ]
+            ],
+            "replace": [
+              {
+                "n": 1,
+                "refs": [
+                  "id:ZNTd4mGBAzqn7jkw",
+                  "identifier:beak",
+                  "identifier:rhw-wereraven-beak-raven-or-hybrid-form-only",
+                  "name:beak (raven or hybrid form only)"
+                ]
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r19m-01",
+          "at": "2026-12-13T22:58:04.759Z",
+          "leavesNote": "Which form the wereraven is in when it strikes (bow and beak are form-limited) is not checked by the plan; the GM keeps that."
+        },
+        "origin": "Wereraven"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:wereraven/action/scratch",

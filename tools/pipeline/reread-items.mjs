@@ -484,6 +484,31 @@ export function ingestItemRereads(records, results, options = {}) {
 }
 
 /**
+ * Ruling R57: a record an item reread closed (a verdict by rule, what it was before kept in `was`) whose reading no longer
+ * stands for the engine view of today (itemRereadStaleNote) goes back to what it was, so the next `batch reread --items`
+ * offers it like any stale `entry`. Nobody's judgement is replaced: the reading that closed it judged another view, and a
+ * record with nothing read against today's view was never closed. Only a view of today reopens (`now` an object): without
+ * one there is nothing to read again against. Returns `{ next }`, or `{ skip }` with the reason nothing is done.
+ */
+export function reopenStale(record, now, { core, swept } = {}) {
+  if (!isItemReread(record)) return { skip: "not an item reread" };
+  const { triaged } = record.evidence;
+  const reread = rereadOf(record);
+  if (triaged.by !== "rule" || !isObject(triaged.was) || reread.covered !== true
+    || record.verdict !== COVERED_VERDICT[reread.coveredBy]) return { skip: "not closed by an item reread" };
+  if (record.rule) return { skip: "it has a rule" };
+  if (!isObject(now)) return { skip: "no engine view of today for the item" };
+  if (!itemRereadStaleNote(record, now, { core, swept })) return { skip: "the reread stands" };
+  const { why, evidence, hint, ...base } = record;
+  const { triaged: closed, ...others } = evidence;
+  const { was } = closed;
+  // The hint of the rule-based triage stays; a `beyond-engine` one was a reading's, and no reading is left.
+  const kept = hint === undefined || hint === "beyond-engine" ? {} : { hint };
+  return { next: { ...base, verdict: was.verdict, ...(was.why === undefined ? {} : { why: was.why }), ...kept,
+    evidence: { ...others, ...(isObject(was.triaged) ? { triaged: structuredClone(was.triaged) } : {}) } } };
+}
+
+/**
  * The local gate note for a record an item reread judged (never a failure; never under --ci, which needs no view): null
  * while every reading of the record judged the view of today (`now`: its viewFingerprint, null when the view has no level for
  * the item, undefined when no view file is given) with an engine no older than DAS_CORE's (`core`); otherwise one line,
