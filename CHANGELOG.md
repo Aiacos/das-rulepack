@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Ravenloft: The Horrors Within: Protective Swarm (Strigoi) written again as an engineered rule and played on DAS · Core
+  0.303.0: the cloud stays on the strigoi, and a creature it reaches, that walks in or that ends its turn inside makes the
+  save again, at most once a turn.
+- Runic Flare (Ebonbane), shipped validated in 0.8.4, is withdrawn: read again on 0.303.0, the item's data and the engine
+  already do all of it.
+- Twelve drafts of the book that waited in the review queue were withdrawn and read again on 0.303.0; six entries are
+  closed as done by the engine (two blind readings).
+
 ## 0.8.4 — 2026-12-13 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). 518 rules (455 played, 63 validated only). Released at the owner's

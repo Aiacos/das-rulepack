@@ -42,7 +42,7 @@ Install and enable DAS · Core (`dnd5e-combat`) first: the pack only adds rules 
 ## ✨ What it covers
 
 <!-- auto:summary -->
-**518 rules** from **15 rulebooks**: 455 played in a running world, 63 validated by the engine's
+**518 rules** from **15 rulebooks**: 456 played in a running world, 62 validated by the engine's
 validator but not played.
 The full list, book by book — what each rule adds, where it is handled, how far it was checked: **[docs/RULES.md](https://github.com/Aiacos/das-rulepack/blob/master/docs/RULES.md)**.
 <!-- /auto:summary -->
@@ -90,9 +90,9 @@ A book reaches 100% here when none of its records is open: each one is automated
 | FRHOF | Forgotten Realms: Heroes of Faerûn | 153 | 1 | 39 | 71 | 42 | `███████░░░` 73% |
 | XMM | Monster Manual (2025) | 2147 | 294 | 145 | 1389 | 319 | `█████████░` 85% |
 | AU | Arcana Unleashed | 369 | 40 | 3 | 194 | 132 | `██████░░░░` 64% |
-| RHW | Ravenloft: The Horrors Within | 599 | 50 | 34 | 363 | 152 | `███████░░░` 75% |
+| RHW | Ravenloft: The Horrors Within | 599 | 56 | 35 | 363 | 145 | `████████░░` 76% |
 | WOW | Dungeons & Dragons: World of Warcraft | 1028 | 2 | 34 | 621 | 371 | `██████░░░░` 64% |
-| **Total** | 10 books | **7499** | **1210** | **419** | **4228** | **1642** | `████████░░` 78% |
+| **Total** | 10 books | **7499** | **1216** | **420** | **4228** | **1635** | `████████░░` 78% |
 
 ### A. Published as an official Foundry VTT module
 

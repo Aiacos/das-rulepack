@@ -366,32 +366,6 @@ export const RULES = book(BOOK, [
   },
 
   {
-    "identifier": "rhw-ebonbane-runic-flare",
-    "name": "Runic Flare",
-    "page": null,
-    "kind": "monster",
-    "status": "validated",
-    "compendium": {
-      "package": "dnd-ravenloft-horrors-within",
-      "id": "rhwEbonbane00000.bcm4XbqtMZwDAhvb"
-    },
-    "handledIn": "table",
-    "origin": "Ebonbane",
-    "adds": "Blindness from the flare lasts at most a minute; only foes picked by the user are caught.",
-    "entry": {
-      "effectDurations": {
-        "o7TSp4Z8qCfKSfGf": {
-          "seconds": 60
-        }
-      },
-      "zoneAffects": "enemy"
-    },
-    "partial": {
-      "use-limit": 1
-    }
-  },
-
-  {
     "identifier": "rhw-ez-davenir-bolster-allies",
     "name": "Bolster Allies",
     "page": 246,
@@ -848,6 +822,38 @@ export const RULES = book(BOOK, [
         "wpXDGfPuQMjlX3nY": "bearerTurnEnd"
       }
     }
+  },
+
+  {
+    "identifier": "rhw-strigoi-protective-swarm",
+    "name": "Protective Swarm",
+    "page": 270,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Strigoi",
+    "adds": "The mosquito cloud stays as a zone on the strigoi: a creature it reaches, that walks in or that ends its turn inside rolls the Con save again, at most once a turn.",
+    "entry": {
+      "triggers": [
+        {
+          "on": [
+            "enter",
+            "turnEnd"
+          ],
+          "do": [
+            {
+              "type": "replay"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
   },
 
   {

@@ -2784,6 +2784,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T20:47:14.996Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-feature-sorcerer-shadow-sorcery-6-beasts-of-ill-omen",
+          "client": "gm",
+          "rule": "a6a7c2d2af331631489a0e63f3320b74652ac97a9f8ed95055e7430af630b819"
+        },
         "gates": {
           "at": "2026-12-13T20:05:06.083Z",
           "core": "0.303.0",
@@ -2800,14 +2808,6 @@
           "items": {
             "official": "ef2aff10fc179755757bb6cdc944d83e6a03203e713f4a8b12ca61128d72a85e"
           }
-        },
-        "played": {
-          "at": "2026-12-13T20:47:14.996Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-feature-sorcerer-shadow-sorcery-6-beasts-of-ill-omen",
-          "client": "gm",
-          "rule": "a6a7c2d2af331631489a0e63f3320b74652ac97a9f8ed95055e7430af630b819"
         }
       },
       "why": "Summon Beast cast with a points cost, optional no-concentration modification and disadvantage on saves near the creature.",
@@ -5246,15 +5246,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-05",
-          "at": "2026-12-01T10:51:44.598Z",
-          "confidence": 0.8
+          "by": "rule",
+          "at": "2026-12-13T21:04:29.575Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Heal activity exists, but the text also ends one chosen tracked condition on the target; no activity or effect does that.",
+            "triaged": {
+              "by": "triage-w14-05",
+              "at": "2026-12-01T10:51:44.598Z",
+              "confidence": 0.8
+            }
+          },
+          "reread": {
+            "by": "reader-r14a1",
+            "at": "2026-12-13T21:04:29.575Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "74caa58ddd60b852f941d6a68cbebdc9a52e73717438fd4a2e8bccbe08662e7b"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r14s1",
+              "at": "2026-12-13T21:05:22.439Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.303.0",
+                "sha": "74caa58ddd60b852f941d6a68cbebdc9a52e73717438fd4a2e8bccbe08662e7b"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
         }
       },
-      "why": "Heal activity exists, but the text also ends one chosen tracked condition on the target; no activity or effect does that.",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "sources": {
         "rhwCSPriestSpi36": "priest-spirit"
       },
@@ -6425,6 +6455,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T20:33:17.541Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-item-wayfarer-spirit",
+          "client": "gm",
+          "rule": "9d00d460d4917d96d80d80e1bef192ce0584849fa9ec5372c21907cc5b4940b9"
+        },
         "gates": {
           "at": "2026-12-13T20:05:06.086Z",
           "core": "0.303.0",
@@ -6441,14 +6479,6 @@
           "items": {
             "official": "4750d6650c201cc36e844b5c3944715c8d331244411a70de1afe77208c568234"
           }
-        },
-        "played": {
-          "at": "2026-12-13T20:33:17.541Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-item-wayfarer-spirit",
-          "client": "gm",
-          "rule": "9d00d460d4917d96d80d80e1bef192ce0584849fa9ec5372c21907cc5b4940b9"
         }
       },
       "why": "Temp HP heal exists, but the speed bonus must end when those temp HP are gone and the data has no such end event.",
@@ -6759,7 +6789,7 @@
       "edition": "2024",
       "owner": "Aberrant Death’s Head",
       "section": "trait",
-      "identifier": "rhw-aberrant-deaths-head-flyby",
+      "identifier": "flyby",
       "page": 243,
       "srd": false,
       "text": {
@@ -6791,94 +6821,54 @@
           },
           "differences": [
             "book-unknown"
-          ],
-          "identifierDiffers": true
+          ]
         },
         {
           "origin": "plutonium",
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-06",
-          "at": "2026-12-01T10:51:45.144Z",
-          "confidence": 0.7
-        },
-        "drafted": {
-          "by": "drafter-w14-05",
-          "at": "2026-12-01T11:00:17.847Z",
-          "core": "0.297.1",
-          "rule": "6462b57c50e5deeba6dea2ecacd32db3ddf80e50ec56f3b284b150c3d1915516",
-          "person": true,
-          "because": "noOpportunity"
-        },
-        "reading": {
-          "at": "2026-12-12T10:55:13.716Z",
-          "core": "0.303.0",
-          "rule": "6462b57c50e5deeba6dea2ecacd32db3ddf80e50ec56f3b284b150c3d1915516",
-          "item": "da5595a027de86c29d68e6a53c3c70efb113d7e4eb47b53448676ee66f93d293",
-          "delta": [],
-          "same": [
-            "noOpportunity"
-          ],
-          "changes": [],
-          "triggers": "none",
-          "original": "flyby",
-          "carried": [
-            "noOpportunity"
-          ],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-12T10:55:13.716Z",
-          "core": "0.303.0",
-          "rule": "6462b57c50e5deeba6dea2ecacd32db3ddf80e50ec56f3b284b150c3d1915516",
-          "emits": "3f7a8b30d46182f9f2457c4b6e8ad1133cbc2ff55d5cc38affbb0e3d9cb97f9e",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "da5595a027de86c29d68e6a53c3c70efb113d7e4eb47b53448676ee66f93d293"
+          "by": "rule",
+          "at": "2026-12-13T21:04:29.575Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Flyby: no opportunity attack when leaving reach; not carried by the data.",
+            "triaged": {
+              "by": "triage-w14-06",
+              "at": "2026-12-01T10:51:45.144Z",
+              "confidence": 0.7
+            }
+          },
+          "reread": {
+            "by": "reader-r14a1",
+            "at": "2026-12-13T21:04:29.575Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "1b00d73201b1a4fb1e3e4bdfdd55fef3a9a969338cacf87ca74e5ea725217a29"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r14s1",
+              "at": "2026-12-13T21:05:22.439Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.303.0",
+                "sha": "1b00d73201b1a4fb1e3e4bdfdd55fef3a9a969338cacf87ca74e5ea725217a29"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Flyby: no opportunity attack when leaving reach; not carried by the data.",
-      "sources": {
-        "PAgBHAQAC1n2YRI6": "rhw-aberrant-deaths-head-flyby"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "Flying away from enemies provokes no opportunity attacks.",
-        "entry": {
-          "noOpportunity": "flying"
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {},
-            "expect": {
-              "denies": "opportunityAttacks"
-            }
-          }
-        ],
-        "uncovered": [
-          {
-            "origin": "ddb-importer",
-            "because": "DDB Importer monster features: world ids and generic identifiers"
-          }
-        ]
-      },
-      "state": "gated"
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:ankhtepot/action/multiattack",
@@ -8132,7 +8122,7 @@
       "edition": "2024",
       "owner": "Azalin Rex",
       "section": "legendary",
-      "identifier": "rhw-azalin-rex-forbidden-knowledge",
+      "identifier": "forbidden-knowledge",
       "page": 62,
       "srd": false,
       "text": {
@@ -8173,8 +8163,7 @@
           "differences": [
             "statuses",
             "book-unknown"
-          ],
-          "identifierDiffers": true
+          ]
         },
         {
           "origin": "plutonium",
@@ -8186,100 +8175,25 @@
         "triaged": {
           "by": "triage-w14-06",
           "at": "2026-12-01T10:51:45.144Z",
-          "confidence": 0.75
-        },
-        "drafted": {
-          "by": "drafter-w14-05",
-          "at": "2026-12-01T11:00:17.847Z",
-          "core": "0.297.1",
-          "rule": "b4e167c23688a660c6746b9cd5ba8ad3fdae11af10972ee0e3bd6e77be9b74b6"
-        },
-        "reading": {
-          "at": "2026-12-12T10:55:13.720Z",
-          "core": "0.303.0",
-          "rule": "b4e167c23688a660c6746b9cd5ba8ad3fdae11af10972ee0e3bd6e77be9b74b6",
-          "item": "517a05c36c2850df39d491ec7bb4129ddcf2501f9488c141efc510c7625501d5",
-          "delta": [],
-          "same": [
-            "effectEnds"
-          ],
-          "changes": [],
-          "triggers": "none",
-          "original": "forbidden-knowledge",
-          "carried": [
-            "effectEnds"
-          ],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-12T10:55:13.720Z",
-          "core": "0.303.0",
-          "rule": "b4e167c23688a660c6746b9cd5ba8ad3fdae11af10972ee0e3bd6e77be9b74b6",
-          "emits": "912bdf797d4370d7a3eb0691d72d9fb1e8172701bf682440c38205e9ef9db417",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "517a05c36c2850df39d491ec7bb4129ddcf2501f9488c141efc510c7625501d5"
+          "confidence": 0.75,
+          "reread": {
+            "by": "reader-r14a1",
+            "at": "2026-12-13T21:04:29.575Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "53bebe1f95c75a52f0f852e831a42b499c4e23cd4007872f6854b8b2f68ab8cd"
+            },
+            "covered": false,
+            "unexpressed": [
+              "use-limit"
+            ]
           }
         }
       },
-      "hint": "core-generic",
       "why": "Save vs three targets, stun ending at end of its next turn, lockout; end event not read.",
-      "sources": {
-        "LiSuTNUXOCfaJeJN": "rhw-azalin-rex-forbidden-knowledge"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "The stun on a failed save lasts until the end of the user's next turn.",
-        "entry": {
-          "effectEnds": {
-            "uOo6EccSwmKB7CUp": "casterTurnEnd"
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "stunned"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "ends": "casterTurnEnd"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "use-limit",
-            "count": 1
-          }
-        ],
-        "uncovered": [
-          {
-            "origin": "ddb-importer",
-            "because": "DDB Importer monster features: world ids and generic identifiers"
-          }
-        ],
-        "origin": "Azalin Rex"
-      },
-      "state": "gated"
+      "hint": "beyond-engine",
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:azalin-rex/reaction/siphon-spell",
@@ -12673,7 +12587,7 @@
       "edition": "2024",
       "owner": "Death’s Head",
       "section": "trait",
-      "identifier": "rhw-deaths-head-flyby",
+      "identifier": "flyby",
       "page": 242,
       "srd": false,
       "text": {
@@ -12705,103 +12619,63 @@
           },
           "differences": [
             "book-unknown"
-          ],
-          "identifierDiffers": true
+          ]
         },
         {
           "origin": "plutonium",
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-03",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.62,
-          "first": {
-            "by": "triage-w14-07",
-            "confidence": 0.6
+          "by": "rule",
+          "at": "2026-12-13T21:04:29.575Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Leaving reach without provoking opportunity attacks changes whether a reaction can trigger; the data carries nothing.",
+            "triaged": {
+              "by": "triage-w14s-03",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.62,
+              "first": {
+                "by": "triage-w14-07",
+                "confidence": 0.6
+              },
+              "second": {
+                "by": "triage-w14s-03",
+                "confidence": 0.62
+              },
+              "via": "bulk-unsure"
+            }
           },
-          "second": {
-            "by": "triage-w14s-03",
-            "confidence": 0.62
-          },
-          "via": "bulk-unsure"
-        },
-        "drafted": {
-          "by": "drafter-rhw3-01",
-          "at": "2026-12-08T02:58:41.981Z",
-          "core": "0.301.0",
-          "rule": "53dbe7247e46619ee89699bf307713fccf26e943c0f57c9c2a9bca219b5067ca",
-          "person": true,
-          "because": "noOpportunity"
-        },
-        "reading": {
-          "at": "2026-12-12T10:55:13.728Z",
-          "core": "0.303.0",
-          "rule": "53dbe7247e46619ee89699bf307713fccf26e943c0f57c9c2a9bca219b5067ca",
-          "item": "b657752ebef521b538d782c97c723b1d5d6736e10745582b88a40ad658371b09",
-          "delta": [],
-          "same": [
-            "noOpportunity"
-          ],
-          "changes": [],
-          "triggers": "none",
-          "original": "flyby",
-          "carried": [
-            "noOpportunity"
-          ],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-12T10:55:13.728Z",
-          "core": "0.303.0",
-          "rule": "53dbe7247e46619ee89699bf307713fccf26e943c0f57c9c2a9bca219b5067ca",
-          "emits": "1175786ccc5864a0d6dbb937e746c7480fab1beb52d3d0ac9a2486bdadd5d63e",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "b657752ebef521b538d782c97c723b1d5d6736e10745582b88a40ad658371b09"
+          "reread": {
+            "by": "reader-r14a1",
+            "at": "2026-12-13T21:04:29.575Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "1b00d73201b1a4fb1e3e4bdfdd55fef3a9a969338cacf87ca74e5ea725217a29"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r14s1",
+              "at": "2026-12-13T21:05:22.439Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.303.0",
+                "sha": "1b00d73201b1a4fb1e3e4bdfdd55fef3a9a969338cacf87ca74e5ea725217a29"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Leaving reach without provoking opportunity attacks changes whether a reaction can trigger; the data carries nothing.",
-      "sources": {
-        "OEd7VcxqW6LNWXRc": "rhw-deaths-head-flyby"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "Its flying movement provokes no opportunity attacks.",
-        "entry": {
-          "noOpportunity": "flying"
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {},
-            "expect": {
-              "denies": "opportunityAttacks"
-            }
-          }
-        ],
-        "uncovered": [
-          {
-            "origin": "ddb-importer",
-            "because": "DDB Importer monster features: world ids and generic identifiers"
-          }
-        ]
-      },
-      "state": "gated"
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:dullahan/action/beheading-blade",
@@ -13598,7 +13472,7 @@
       "edition": "2024",
       "owner": "Ebonbane",
       "section": "legendary",
-      "identifier": "rhw-ebonbane-runic-flare",
+      "identifier": "runic-flare",
       "page": null,
       "srd": false,
       "text": {
@@ -13658,95 +13532,11 @@
               "use-limit"
             ]
           }
-        },
-        "drafted": {
-          "by": "drafter-rhw5-01",
-          "at": "2026-12-08T04:59:08.879Z",
-          "core": "0.301.0",
-          "rule": "593aab416110de6618118168d46b551fbbf67532273d8d6482c6296e01569262",
-          "person": true,
-          "because": "effectDurations"
-        },
-        "reading": {
-          "at": "2026-12-12T10:55:13.732Z",
-          "core": "0.303.0",
-          "rule": "593aab416110de6618118168d46b551fbbf67532273d8d6482c6296e01569262",
-          "item": "5619b7369b11db037e773a9b61a81c70f9741909034a896c69d60d56dd234ed3",
-          "delta": [
-            "effectDurations",
-            "zoneAffects"
-          ],
-          "same": [],
-          "changes": [],
-          "triggers": "none",
-          "original": "runic-flare",
-          "carried": [],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-12T10:55:13.732Z",
-          "core": "0.303.0",
-          "rule": "593aab416110de6618118168d46b551fbbf67532273d8d6482c6296e01569262",
-          "emits": "3e07ce6822f85a580d74a257d5e1eda26a1f992a2b90cfc92241b0d35412ef67",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "5619b7369b11db037e773a9b61a81c70f9741909034a896c69d60d56dd234ed3"
-          }
         }
       },
       "why": "Save, blind and end-of-turn resave are read; missing the auto success after 1 minute and the once-until-its-next-turn limit on the action.",
       "hint": "beyond-engine",
-      "sources": {
-        "bcm4XbqtMZwDAhvb": "rhw-ebonbane-runic-flare"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "Blindness from the flare lasts at most a minute; only foes picked by the user are caught.",
-        "entry": {
-          "effectDurations": {
-            "o7TSp4Z8qCfKSfGf": {
-              "seconds": 60
-            }
-          },
-          "zoneAffects": "enemy"
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {},
-            "expect": {
-              "affects": "enemies"
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "blinded"
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "use-limit",
-            "count": 1
-          }
-        ],
-        "origin": "Ebonbane"
-      },
-      "state": "gated"
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:ebonbane/reaction/parry",
@@ -16681,6 +16471,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T20:36:50.928Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-gug-action-chew",
+          "client": "gm",
+          "rule": "12f85857f1e9f4d3cc08af03be1094e35f9cd34bac61aedd783a8279f770761d"
+        },
         "reading": {
           "at": "2026-12-13T20:05:06.142Z",
           "core": "0.303.0",
@@ -16712,14 +16510,6 @@
           "items": {
             "official": "2a457c429c10eef7d104b78bdd1516232a28b8016b50d16b1c6351207a67d9fa"
           }
-        },
-        "played": {
-          "at": "2026-12-13T20:36:50.928Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-gug-action-chew",
-          "client": "gm",
-          "rule": "12f85857f1e9f4d3cc08af03be1094e35f9cd34bac61aedd783a8279f770761d"
         }
       },
       "why": "Engine-read start-of-turn damage covers part of it; the four-creature cap, escape and release on death are missing.",
@@ -17658,7 +17448,7 @@
       "edition": "2024",
       "owner": "Harkon Lukas",
       "section": "trait",
-      "identifier": "rhw-harkon-lukas-regeneration",
+      "identifier": "regeneration",
       "page": 124,
       "srd": false,
       "text": {
@@ -17685,91 +17475,47 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-09",
-          "at": "2026-12-01T10:51:46.864Z",
-          "confidence": 0.75
-        },
-        "drafted": {
-          "by": "drafter-p2r-03",
-          "at": "2026-12-03T10:54:32.634Z",
-          "core": "0.297.1",
-          "rule": "696bc242c9c86afd4a5853a61770f1d2e9faed6ca63ad92919ebc4dcf8c63493",
-          "person": true,
-          "because": "atTurnStart"
-        },
-        "reading": {
-          "at": "2026-12-12T10:55:13.740Z",
-          "core": "0.303.0",
-          "rule": "696bc242c9c86afd4a5853a61770f1d2e9faed6ca63ad92919ebc4dcf8c63493",
-          "item": "373b33623b69afefa0d35a6a66f9f7c22d709751bc97f33389f4a8eb6c1a621c",
-          "delta": [
-            "atTurnStart"
-          ],
-          "same": [],
-          "changes": [],
-          "triggers": "none",
-          "original": "regeneration",
-          "carried": [
-            "regeneration"
-          ],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-12T10:55:13.740Z",
-          "core": "0.303.0",
-          "rule": "696bc242c9c86afd4a5853a61770f1d2e9faed6ca63ad92919ebc4dcf8c63493",
-          "emits": "10e8d043b61ece2ee8b8f556a7ff4d7d1208752666921dfdc81b3d04652030ff",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "373b33623b69afefa0d35a6a66f9f7c22d709751bc97f33389f4a8eb6c1a621c"
+          "by": "rule",
+          "at": "2026-12-13T21:04:29.575Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Healing at each of his turn starts when above 0 hit points; the heal activity is not auto-fired at turn start.",
+            "triaged": {
+              "by": "triage-w14-09",
+              "at": "2026-12-01T10:51:46.864Z",
+              "confidence": 0.75
+            }
+          },
+          "reread": {
+            "by": "reader-r14a1",
+            "at": "2026-12-13T21:04:29.575Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "789e64fa53e1387cef6801f35543afa679aca5069096fb636eb1798cc7a5ba28"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r14s1",
+              "at": "2026-12-13T21:05:22.439Z",
+              "confidence": 0.8,
+              "view": {
+                "core": "0.303.0",
+                "sha": "789e64fa53e1387cef6801f35543afa679aca5069096fb636eb1798cc7a5ba28"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "Healing at each of his turn starts when above 0 hit points; the heal activity is not auto-fired at turn start.",
-      "sources": {
-        "gbS2gQliagtjCkRr": "rhw-harkon-lukas-regeneration"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "Its regeneration heal is used automatically when its turn begins.",
-        "entry": {
-          "atTurnStart": {
-            "activity": "5cGvjZJIJVicjJ3d"
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {
-              "moment": "startOfTurn"
-            },
-            "expect": {
-              "affects": "self"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "trigger-filter",
-            "count": 1
-          }
-        ],
-        "origin": "Harkon Lukas"
-      },
-      "state": "gated"
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:hazlik/action/arcane-burst",
@@ -24549,6 +24295,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T20:40:55.094Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-mordenheims-monster-bonus-violent-leap",
+          "client": "gm",
+          "rule": "dddb40bf01f42f7b986a1eb36e652ab1ea46ca5ce583d132a34baf11409b6c53"
+        },
         "reading": {
           "at": "2026-12-13T20:26:09.503Z",
           "core": "0.303.0",
@@ -24580,14 +24334,6 @@
           "items": {
             "official": "51922064405e2da0f1dd719d07a3a7850037e3f2a5d391fc7b1947180d30096a"
           }
-        },
-        "played": {
-          "at": "2026-12-13T20:40:55.094Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-mordenheims-monster-bonus-violent-leap",
-          "client": "gm",
-          "rule": "dddb40bf01f42f7b986a1eb36e652ab1ea46ca5ce583d132a34baf11409b6c53"
         }
       },
       "why": "Leap is tied to a save: targets are those in the landing space (no template), and every target is shoved to the nearest free space, which data lacks",
@@ -26033,7 +25779,7 @@
       "edition": "2024",
       "owner": "Nightgaunt",
       "section": "trait",
-      "identifier": "rhw-nightgaunt-flyby",
+      "identifier": "flyby",
       "page": 259,
       "srd": false,
       "text": {
@@ -26058,90 +25804,54 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-04",
-          "at": "2026-12-01T11:00:00.697Z",
-          "confidence": 0.7,
-          "keys": [
-            "triggers"
-          ],
-          "first": {
-            "by": "triage-w14-13",
-            "confidence": 0.6
-          }
-        },
-        "drafted": {
-          "by": "drafter-rhw3-02",
-          "at": "2026-12-08T02:58:44.179Z",
-          "core": "0.301.0",
-          "rule": "df5238125dffc4e7dd198fc1f1a983d4b62d0a6caea00a0e60261be853c57f9b",
-          "person": true,
-          "because": "noOpportunity"
-        },
-        "reading": {
-          "at": "2026-12-12T10:55:13.752Z",
-          "core": "0.303.0",
-          "rule": "df5238125dffc4e7dd198fc1f1a983d4b62d0a6caea00a0e60261be853c57f9b",
-          "item": "da5595a027de86c29d68e6a53c3c70efb113d7e4eb47b53448676ee66f93d293",
-          "delta": [],
-          "same": [
-            "noOpportunity"
-          ],
-          "changes": [],
-          "triggers": "none",
-          "original": "flyby",
-          "carried": [
-            "noOpportunity"
-          ],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-12T10:55:13.752Z",
-          "core": "0.303.0",
-          "rule": "df5238125dffc4e7dd198fc1f1a983d4b62d0a6caea00a0e60261be853c57f9b",
-          "emits": "304cedcab5cd04e0d068a7219f635f3576fadb2e53303cd7081b6f63e738b7f0",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "da5595a027de86c29d68e6a53c3c70efb113d7e4eb47b53448676ee66f93d293"
+          "by": "rule",
+          "at": "2026-12-13T21:04:29.575Z",
+          "was": {
+            "verdict": "entry",
+            "why": "No opportunity attack when flying away is a circumstance rule; generic Core entry, data carries nothing.",
+            "triaged": {
+              "by": "triage-w14s-04",
+              "at": "2026-12-01T11:00:00.697Z",
+              "confidence": 0.7,
+              "keys": [
+                "triggers"
+              ],
+              "first": {
+                "by": "triage-w14-13",
+                "confidence": 0.6
+              }
+            }
+          },
+          "reread": {
+            "by": "reader-r14a1",
+            "at": "2026-12-13T21:04:29.575Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "1b00d73201b1a4fb1e3e4bdfdd55fef3a9a969338cacf87ca74e5ea725217a29"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r14s1",
+              "at": "2026-12-13T21:05:22.439Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.303.0",
+                "sha": "1b00d73201b1a4fb1e3e4bdfdd55fef3a9a969338cacf87ca74e5ea725217a29"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "No opportunity attack when flying away is a circumstance rule; generic Core entry, data carries nothing.",
-      "sources": {
-        "1Gdrsqp6fRZOuEFg": "rhw-nightgaunt-flyby"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "Flying away from a foe does not draw opportunity attacks.",
-        "entry": {
-          "noOpportunity": "flying"
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {
-              "free": "only when the move away is made in flight"
-            },
-            "expect": {
-              "denies": "opportunityAttacks"
-            }
-          }
-        ],
-        "origin": "Nightgaunt"
-      },
-      "state": "gated"
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:petrifying-deaths-head/action/petrifying-bite",
@@ -26202,7 +25912,7 @@
       "edition": "2024",
       "owner": "Petrifying Death’s Head",
       "section": "trait",
-      "identifier": "rhw-petrifying-deaths-head-flyby",
+      "identifier": "flyby",
       "page": 243,
       "srd": false,
       "text": {
@@ -26227,89 +25937,54 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-04",
-          "at": "2026-12-01T11:00:00.697Z",
-          "confidence": 0.7,
-          "keys": [
-            "triggers"
-          ],
-          "first": {
-            "by": "triage-w14-13",
-            "confidence": 0.6
-          }
-        },
-        "drafted": {
-          "by": "drafter-rhw3-02",
-          "at": "2026-12-08T02:58:44.179Z",
-          "core": "0.301.0",
-          "rule": "bf46686914c3333b110e1e09f65151148620dc6cd1a60a9e3e1274659ae4f841",
-          "person": true,
-          "because": "noOpportunity"
-        },
-        "reading": {
-          "at": "2026-12-12T10:55:13.753Z",
-          "core": "0.303.0",
-          "rule": "bf46686914c3333b110e1e09f65151148620dc6cd1a60a9e3e1274659ae4f841",
-          "item": "da5595a027de86c29d68e6a53c3c70efb113d7e4eb47b53448676ee66f93d293",
-          "delta": [],
-          "same": [
-            "noOpportunity"
-          ],
-          "changes": [],
-          "triggers": "none",
-          "original": "flyby",
-          "carried": [
-            "noOpportunity"
-          ],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-12T10:55:13.753Z",
-          "core": "0.303.0",
-          "rule": "bf46686914c3333b110e1e09f65151148620dc6cd1a60a9e3e1274659ae4f841",
-          "emits": "ac740e2f9b7c4ab8cd0e2f0f28cabbe1fa850472c9b36708eca4760d4e9d12ff",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "da5595a027de86c29d68e6a53c3c70efb113d7e4eb47b53448676ee66f93d293"
+          "by": "rule",
+          "at": "2026-12-13T21:04:29.575Z",
+          "was": {
+            "verdict": "entry",
+            "why": "No opportunity attack when flying away is a circumstance rule; generic Core entry, data carries nothing.",
+            "triaged": {
+              "by": "triage-w14s-04",
+              "at": "2026-12-01T11:00:00.697Z",
+              "confidence": 0.7,
+              "keys": [
+                "triggers"
+              ],
+              "first": {
+                "by": "triage-w14-13",
+                "confidence": 0.6
+              }
+            }
+          },
+          "reread": {
+            "by": "reader-r14a1",
+            "at": "2026-12-13T21:04:29.575Z",
+            "confidence": 0.85,
+            "view": {
+              "core": "0.303.0",
+              "sha": "1b00d73201b1a4fb1e3e4bdfdd55fef3a9a969338cacf87ca74e5ea725217a29"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reader-r14s1",
+              "at": "2026-12-13T21:05:22.439Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.303.0",
+                "sha": "1b00d73201b1a4fb1e3e4bdfdd55fef3a9a969338cacf87ca74e5ea725217a29"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "why": "No opportunity attack when flying away is a circumstance rule; generic Core entry, data carries nothing.",
-      "sources": {
-        "u0I0Kdy81pjPqUsN": "rhw-petrifying-deaths-head-flyby"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "Flying away from a foe does not draw opportunity attacks.",
-        "entry": {
-          "noOpportunity": "flying"
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {
-              "free": "only when the move away is made in flight"
-            },
-            "expect": {
-              "denies": "opportunityAttacks"
-            }
-          }
-        ]
-      },
-      "state": "gated"
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:priest-of-osybus/action/multiattack",
@@ -26663,6 +26338,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T20:45:26.929Z",
+          "core": "0.301.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-priest-of-osybus-bonus-soul-tattoo",
+          "client": "gm",
+          "rule": "5df24a47066912a34c08573e57afe35a3e7478d84f06b2e91d207d660b2e2f52"
+        },
         "reading": {
           "at": "2026-12-13T20:05:06.180Z",
           "core": "0.303.0",
@@ -26694,14 +26377,6 @@
           "items": {
             "official": "7298bd91d0b552352045cc4714a39240e22ed3d7534c3d5ef2293612c477325a"
           }
-        },
-        "played": {
-          "at": "2026-12-13T20:45:26.929Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-priest-of-osybus-bonus-soul-tattoo",
-          "client": "gm",
-          "rule": "5df24a47066912a34c08573e57afe35a3e7478d84f06b2e91d207d660b2e2f52"
         }
       },
       "why": "Summon with end conditions (distance, caster death, re-use) and command economy; data has only a plain summon.",
@@ -28212,11 +27887,25 @@
           "confidence": 0.8,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reader-r14a1",
+            "at": "2026-12-13T21:04:29.575Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "789e64fa53e1387cef6801f35543afa679aca5069096fb636eb1798cc7a5ba28"
+            },
+            "covered": false,
+            "unexpressed": [
+              "no-key",
+              "death-trigger"
+            ]
+          }
         }
       },
-      "hint": "core-generic",
       "why": "Start-of-turn healing with an exception after radiant or critical damage and a death rule: conditions the data lacks.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -31720,16 +31409,10 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-rhw3-02",
-          "at": "2026-12-08T02:58:44.179Z",
-          "core": "0.301.0",
-          "rule": "754b59a98210f23524986b340cb4e9601bed5c9df155ba16040fb85635a40b99"
-        },
         "reading": {
-          "at": "2026-12-12T10:55:13.764Z",
+          "at": "2026-12-13T21:08:27.964Z",
           "core": "0.303.0",
-          "rule": "754b59a98210f23524986b340cb4e9601bed5c9df155ba16040fb85635a40b99",
+          "rule": "efb75afff8948d267fdfbcaaf09119f302c64ff81c3691813085f68b3b425bb3",
           "item": "98514125c5cdfb74d15542913c5b3f54e7984079e437b224977db5f8b25b0e8a",
           "delta": [
             "triggers"
@@ -31742,9 +31425,9 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-12T10:55:13.764Z",
+          "at": "2026-12-13T21:08:27.964Z",
           "core": "0.303.0",
-          "rule": "754b59a98210f23524986b340cb4e9601bed5c9df155ba16040fb85635a40b99",
+          "rule": "efb75afff8948d267fdfbcaaf09119f302c64ff81c3691813085f68b3b425bb3",
           "emits": "7fe0463170a2c7c1b6b3e53744c10a3bd235e708fd6ee549c3ce0e2bd1703a46",
           "passed": [
             "schema",
@@ -31757,6 +31440,14 @@
           "items": {
             "official": "98514125c5cdfb74d15542913c5b3f54e7984079e437b224977db5f8b25b0e8a"
           }
+        },
+        "played": {
+          "at": "2026-12-13T21:24:38.525Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-strigoi-bonus-protective-swarm",
+          "client": "gm",
+          "rule": "efb75afff8948d267fdfbcaaf09119f302c64ff81c3691813085f68b3b425bb3"
         }
       },
       "why": "Aura-like swarm with a once-per-turn save on entering or ending turn, concentration and timed poison; needs a rule.",
@@ -31766,7 +31457,7 @@
       },
       "rule": {
         "handledIn": "table",
-        "adds": "A creature the swarm reaches, or that ends its turn in it, makes the save again, once a turn.",
+        "adds": "The mosquito cloud stays as a zone on the strigoi: a creature it reaches, that walks in or that ends its turn inside rolls the Con save again, at most once a turn.",
         "entry": {
           "triggers": [
             {
@@ -31785,49 +31476,20 @@
         "origins": [
           "official"
         ],
-        "assert": [
-          {
-            "given": {
-              "moment": "enter"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "moment": "turnEnd"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "poisoned"
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "trigger-filter",
-            "count": 1
-          }
-        ],
         "uncovered": [
           {
             "origin": "ddb-importer",
             "because": "DDB Importer monster features: world ids and generic identifiers"
           }
         ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r14b-01",
+          "at": "2026-12-13T21:08:17.793Z",
+          "leavesNote": "Other strigoi and stirges inside the cloud are not exempted by the engine: the GM skips their saves by hand."
+        },
         "origin": "Strigoi"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "rhw:monster:strigoi/trait/stirge-telepathy",
@@ -31995,7 +31657,7 @@
       "edition": "2024",
       "owner": "Swarm of Infesting Insects",
       "section": "trait",
-      "identifier": "rhw-swarm-of-infesting-insects-swarm",
+      "identifier": "swarm",
       "page": 271,
       "srd": false,
       "text": {
@@ -32027,8 +31689,7 @@
           },
           "differences": [
             "book-unknown"
-          ],
-          "identifierDiffers": true
+          ]
         },
         {
           "origin": "plutonium",
@@ -32041,97 +31702,11 @@
           "by": "triage-w14-15",
           "at": "2026-12-01T10:51:50.238Z",
           "confidence": 0.7
-        },
-        "drafted": {
-          "by": "drafter-w14-09",
-          "at": "2026-12-01T11:00:22.724Z",
-          "core": "0.297.1",
-          "rule": "9a2d2c326477e292e3c3e05a7d1dffff5d5e12df618b85f92cde85d16842a614",
-          "person": true,
-          "because": "blocksTempHp"
-        },
-        "reading": {
-          "at": "2026-12-12T10:55:13.765Z",
-          "core": "0.303.0",
-          "rule": "9a2d2c326477e292e3c3e05a7d1dffff5d5e12df618b85f92cde85d16842a614",
-          "item": "cb902583f061241e47349c20997b8e6613011cbcd66b34ebc9c470597f52171d",
-          "delta": [],
-          "same": [
-            "blocksHealing",
-            "blocksTempHp"
-          ],
-          "changes": [],
-          "triggers": "none",
-          "original": "swarm",
-          "carried": [
-            "blocksHealing",
-            "blocksTempHp",
-            "sharesSpace"
-          ],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-12T10:55:13.765Z",
-          "core": "0.303.0",
-          "rule": "9a2d2c326477e292e3c3e05a7d1dffff5d5e12df618b85f92cde85d16842a614",
-          "emits": "153e86754fcbb6bce03fc906811b1c332d1b98c056eddbd6aa63e038d847a531",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "cb902583f061241e47349c20997b8e6613011cbcd66b34ebc9c470597f52171d"
-          }
         }
       },
       "hint": "core-generic",
       "why": "Restriction on regaining HP and temp HP; no effect or engine key in the data.",
-      "sources": {
-        "NJBlYiLFZKqdL3C4": "rhw-swarm-of-infesting-insects-swarm"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "The swarm regains no hit points and gains no temporary hit points.",
-        "entry": {
-          "blocksHealing": true,
-          "blocksTempHp": true
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {},
-            "expect": {
-              "denies": "healing"
-            }
-          },
-          {
-            "given": {},
-            "expect": {
-              "denies": "tempHp"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          }
-        ],
-        "uncovered": [
-          {
-            "origin": "ddb-importer",
-            "because": "DDB Importer monster features: world ids and generic identifiers"
-          }
-        ],
-        "origin": "Swarm of Infesting Insects"
-      },
-      "state": "gated"
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:swarm-of-zombie-limbs/action/rotten-flesh",
@@ -32209,7 +31784,7 @@
       "edition": "2024",
       "owner": "Swarm of Zombie Limbs",
       "section": "trait",
-      "identifier": "rhw-swarm-of-zombie-limbs-swarm",
+      "identifier": "swarm",
       "page": 282,
       "srd": false,
       "text": {
@@ -32241,8 +31816,7 @@
           },
           "differences": [
             "book-unknown"
-          ],
-          "identifierDiffers": true
+          ]
         },
         {
           "origin": "plutonium",
@@ -32255,97 +31829,11 @@
           "by": "triage-w14-15",
           "at": "2026-12-01T10:51:50.238Z",
           "confidence": 0.7
-        },
-        "drafted": {
-          "by": "drafter-w14-09",
-          "at": "2026-12-01T11:00:22.724Z",
-          "core": "0.297.1",
-          "rule": "272cd49e4aa0e1de9d0a7a5abeccb95ba519aff1e0d2900049db6e44dcb8003d",
-          "person": true,
-          "because": "blocksTempHp"
-        },
-        "reading": {
-          "at": "2026-12-12T10:55:13.766Z",
-          "core": "0.303.0",
-          "rule": "272cd49e4aa0e1de9d0a7a5abeccb95ba519aff1e0d2900049db6e44dcb8003d",
-          "item": "c320592d49aecaf7e4c908f4fdf747469e2b6b6a71b63885c93087d6daf19c21",
-          "delta": [],
-          "same": [
-            "blocksHealing",
-            "blocksTempHp"
-          ],
-          "changes": [],
-          "triggers": "none",
-          "original": "swarm",
-          "carried": [
-            "blocksHealing",
-            "blocksTempHp",
-            "sharesSpace"
-          ],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-12T10:55:13.766Z",
-          "core": "0.303.0",
-          "rule": "272cd49e4aa0e1de9d0a7a5abeccb95ba519aff1e0d2900049db6e44dcb8003d",
-          "emits": "895bb81f36e6a77388294321826ed7787a36e3d957cc3a8f3db0fc385e055693",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "c320592d49aecaf7e4c908f4fdf747469e2b6b6a71b63885c93087d6daf19c21"
-          }
         }
       },
       "hint": "core-generic",
       "why": "Restriction on regaining HP and temp HP; no effect or engine key in the data.",
-      "sources": {
-        "pgsZ0zrcXpqnRHI2": "rhw-swarm-of-zombie-limbs-swarm"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "The swarm regains no hit points and gains no temporary hit points.",
-        "entry": {
-          "blocksHealing": true,
-          "blocksTempHp": true
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {},
-            "expect": {
-              "denies": "healing"
-            }
-          },
-          {
-            "given": {},
-            "expect": {
-              "denies": "tempHp"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          }
-        ],
-        "uncovered": [
-          {
-            "origin": "ddb-importer",
-            "because": "DDB Importer monster features: world ids and generic identifiers"
-          }
-        ],
-        "origin": "Swarm of Zombie Limbs"
-      },
-      "state": "gated"
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:unspeakable-horror/action/multiattack",
@@ -37451,7 +36939,7 @@
       "edition": "2024",
       "owner": "Zombie Clot",
       "section": "trait",
-      "identifier": "rhw-zombie-clot-deathly-stench",
+      "identifier": "deathly-stench",
       "page": null,
       "srd": false,
       "text": {
@@ -37493,8 +36981,7 @@
           "differences": [
             "activityTypes",
             "book-unknown"
-          ],
-          "identifierDiffers": true
+          ]
         },
         {
           "origin": "plutonium",
@@ -37527,93 +37014,11 @@
               }
             ]
           }
-        },
-        "drafted": {
-          "by": "drafter-rhw3-03",
-          "at": "2026-12-08T02:58:46.490Z",
-          "core": "0.301.0",
-          "rule": "73a2d571fe47861f8d98aae2ff78de9615891d9b70f7f4e025d1461dba0abfb5"
-        },
-        "reading": {
-          "at": "2026-12-12T10:55:13.780Z",
-          "core": "0.303.0",
-          "rule": "73a2d571fe47861f8d98aae2ff78de9615891d9b70f7f4e025d1461dba0abfb5",
-          "item": "5c0d56358bd425d4c574c9da30687119baeed1ff20a53cc1887fbfad5e88b19c",
-          "delta": [],
-          "same": [
-            "emanation"
-          ],
-          "changes": [],
-          "triggers": "none",
-          "original": "deathly-stench",
-          "carried": [
-            "emanation"
-          ],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-12T10:55:13.780Z",
-          "core": "0.303.0",
-          "rule": "73a2d571fe47861f8d98aae2ff78de9615891d9b70f7f4e025d1461dba0abfb5",
-          "emits": "824aa40d2371086c3e73232ae5c4c0b937b505036e9c1e31f3703d095819e6f1",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "5c0d56358bd425d4c574c9da30687119baeed1ff20a53cc1887fbfad5e88b19c"
-          }
         }
       },
       "why": "Aura damaging creatures starting their turn in the emanation; only the effect end is read, not the aura trigger.",
       "hint": "beyond-engine",
-      "sources": {
-        "nz066kOxstTlhYqe": "rhw-zombie-clot-deathly-stench"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "Each creature starting its turn near the zombie saves against its stench.",
-        "entry": {
-          "emanation": {
-            "on": "turnStart"
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {
-              "moment": "turnStart"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "poisoned"
-              }
-            }
-          }
-        ],
-        "uncovered": [
-          {
-            "origin": "ddb-importer",
-            "because": "DDB Importer monster features: world ids and generic identifiers"
-          }
-        ],
-        "origin": "Zombie Clot"
-      },
-      "state": "gated"
+      "state": "triaged"
     },
     {
       "key": "rhw:monster:zombie-clot/trait/undead-fortitude",
@@ -37928,7 +37333,7 @@
       "edition": "2024",
       "owner": "Zombie Plague Spreader",
       "section": "trait",
-      "identifier": "rhw-zombie-plague-spreader-viral-aura",
+      "identifier": "viral-aura",
       "page": null,
       "srd": false,
       "text": {
@@ -37986,101 +37391,11 @@
               "immunity-after-save"
             ]
           }
-        },
-        "drafted": {
-          "by": "drafter-rhw3-03",
-          "at": "2026-12-08T02:58:46.490Z",
-          "core": "0.301.0",
-          "rule": "4024344c12b74fd25237c386fdb8442bcff84f0418337c80cf7cf665ecc3250f"
-        },
-        "reading": {
-          "at": "2026-12-12T10:55:13.782Z",
-          "core": "0.303.0",
-          "rule": "4024344c12b74fd25237c386fdb8442bcff84f0418337c80cf7cf665ecc3250f",
-          "item": "8eceec18fd3cd70fc86b639138e93f64693160e5d35fb625b4052332ba0df2bb",
-          "delta": [],
-          "same": [
-            "emanation"
-          ],
-          "changes": [],
-          "triggers": "none",
-          "original": "viral-aura",
-          "carried": [
-            "emanation"
-          ],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-12T10:55:13.782Z",
-          "core": "0.303.0",
-          "rule": "4024344c12b74fd25237c386fdb8442bcff84f0418337c80cf7cf665ecc3250f",
-          "emits": "9566ebc7b8949cfae28e12211c303a908eae846d1fd32bb79f15c8c1b29f3ece",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "8eceec18fd3cd70fc86b639138e93f64693160e5d35fb625b4052332ba0df2bb"
-          }
         }
       },
       "why": "Aura at start of turn with a 24-hour immunity on success; healing block is read but the aura and immunity are not.",
       "hint": "beyond-engine",
-      "sources": {
-        "GbjwSWAyF40wLx55": "rhw-zombie-plague-spreader-viral-aura"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "Each creature starting its turn near the spreader saves or is poisoned and cannot heal.",
-        "entry": {
-          "emanation": {
-            "on": "turnStart"
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {
-              "moment": "turnStart"
-            },
-            "expect": {
-              "subjected": "activity"
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "poisoned"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "denies": "healing"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "immunity-after-save",
-            "count": 1
-          }
-        ],
-        "origin": "Zombie Plague Spreader"
-      },
-      "state": "gated"
+      "state": "triaged"
     },
     {
       "key": "rhw:species:dhampir/spider-climb-improvement",
