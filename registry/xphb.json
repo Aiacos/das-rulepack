@@ -2932,29 +2932,14 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
-            "confidence": 0.85,
+            "by": "reader-x12s1",
+            "at": "2026-12-12T12:04:07.389Z",
+            "confidence": 0.8,
             "view": {
               "core": "0.303.0",
               "sha": "0c66ca732e2af03c6b09072184424d01de7c1ffde44510e5500e7c7d5dbdd68e"
             },
             "covered": false,
-            "beyond": [
-              {
-                "given": {
-                  "moment": "preAttackRoll",
-                  "targetWithin": 5
-                },
-                "expect": {
-                  "roll": {
-                    "mode": "advantage",
-                    "on": "attack",
-                    "for": "self"
-                  }
-                }
-              }
-            ],
             "unexpressed": [
               "target-size",
               "no-key"
@@ -4576,31 +4561,38 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-003",
-          "at": "2026-11-21T19:50:45.335Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-12T12:04:07.389Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Adds Brutal Strike options with timed riders (next save disadvantage, no opportunity attacks, one-time +5 to hit); data has empty effects.",
+            "triaged": {
+              "by": "reader-xphb-003",
+              "at": "2026-11-21T19:50:45.335Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
-            "confidence": 0.7,
+            "by": "reader-x12s1",
+            "at": "2026-12-12T12:04:07.389Z",
+            "confidence": 0.72,
             "view": {
               "core": "0.303.0",
               "sha": "d0b5bf68cdf766820bb7ac58ebc033b3f445297881d652230706716fa97c0c94"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "content/barbarian.mjs",
+            "provisional": true
           }
         }
       },
-      "why": "Adds Brutal Strike options with timed riders (next save disadvantage, no opportunity attacks, one-time +5 to hit); data has empty effects.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -4925,8 +4917,8 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
+            "by": "reader-x12s1",
+            "at": "2026-12-12T12:04:07.389Z",
             "confidence": 0.7,
             "view": {
               "core": "0.303.0",
@@ -6115,18 +6107,17 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
-            "confidence": 0.85,
+            "by": "reader-x12s1",
+            "at": "2026-12-12T12:04:07.389Z",
+            "confidence": 0.8,
             "view": {
               "core": "0.303.0",
               "sha": "6114552cdae051b9914fd62d9f39cd267f0a3b2f60bf6352e1950597b9ed6d05"
             },
             "covered": false,
             "unexpressed": [
-              "trigger-filter",
-              "use-time-choice",
-              "no-key"
+              "no-key",
+              "trigger-filter"
             ]
           }
         }
@@ -6309,8 +6300,8 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
+            "by": "reader-x12s1",
+            "at": "2026-12-12T12:04:07.389Z",
             "confidence": 0.8,
             "view": {
               "core": "0.303.0",
@@ -6320,18 +6311,11 @@
             "beyond": [
               {
                 "given": {
-                  "moment": "turnStart"
+                  "moment": "turnStart",
+                  "targetWithin": 30
                 },
                 "expect": {
                   "subjected": "activity"
-                }
-              },
-              {
-                "given": {
-                  "roll": "failedSave"
-                },
-                "expect": {
-                  "ends": "currentTurnEnd"
                 }
               }
             ],
@@ -7184,8 +7168,8 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
+            "by": "reader-x12s1",
+            "at": "2026-12-12T12:04:07.389Z",
             "confidence": 0.7,
             "view": {
               "core": "0.303.0",
@@ -7193,7 +7177,7 @@
             },
             "covered": false,
             "unexpressed": [
-              "no-key"
+              "use-time-choice"
             ]
           }
         }
@@ -7600,9 +7584,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
-            "confidence": 0.7,
+            "by": "reader-x12s1",
+            "at": "2026-12-12T12:04:07.389Z",
+            "confidence": 0.75,
             "view": {
               "core": "0.303.0",
               "sha": "4998b8719b52595f4a75b34f3139984664c49ca2db4dd29aa1015a016a5cfa81"
@@ -8393,16 +8377,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
-            "confidence": 0.8,
+            "by": "reader-x12s1",
+            "at": "2026-12-12T12:04:07.389Z",
+            "confidence": 0.75,
             "view": {
               "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "unexpressed": [
-              "no-key"
+              "follow-up-action"
             ]
           }
         }
@@ -8459,8 +8443,8 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
+            "by": "reader-x12s1",
+            "at": "2026-12-12T12:04:07.389Z",
             "confidence": 0.8,
             "view": {
               "core": "0.303.0",
@@ -10479,9 +10463,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
-            "confidence": 0.85,
+            "by": "reader-x12s1",
+            "at": "2026-12-12T12:04:07.389Z",
+            "confidence": 0.8,
             "view": {
               "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
@@ -11276,8 +11260,8 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
+            "by": "reader-x12s2",
+            "at": "2026-12-12T12:04:08.163Z",
             "confidence": 0.85,
             "view": {
               "core": "0.303.0",
@@ -11465,17 +11449,26 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
-            "confidence": 0.75,
+            "by": "reader-x12s2",
+            "at": "2026-12-12T12:04:08.163Z",
+            "confidence": 0.7,
             "view": {
               "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "selfStatus": "incapacitated"
+                },
+                "expect": {
+                  "ends": "gainsCondition"
+                }
+              }
+            ],
             "unexpressed": [
-              "no-key",
-              "death-trigger"
+              "no-key"
             ]
           }
         }
@@ -12581,30 +12574,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
-            "confidence": 0.8,
+            "by": "reader-x12s2",
+            "at": "2026-12-12T12:04:08.163Z",
+            "confidence": 0.75,
             "view": {
               "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
-            "beyond": [
-              {
-                "given": {
-                  "moment": "attackHits",
-                  "activity": "weapon",
-                  "onOwnTurn": true
-                },
-                "expect": {
-                  "damage": {
-                    "fraction": 1
-                  }
-                }
-              }
-            ],
             "unexpressed": [
-              "use-limit"
+              "use-time-choice"
             ]
           }
         }
@@ -13594,8 +13573,8 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
+            "by": "reader-x12s2",
+            "at": "2026-12-12T12:04:08.163Z",
             "confidence": 0.7,
             "view": {
               "core": "0.303.0",
@@ -13603,8 +13582,7 @@
             },
             "covered": false,
             "unexpressed": [
-              "use-time-choice",
-              "no-key"
+              "use-time-choice"
             ]
           }
         }
@@ -14069,9 +14047,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
-            "confidence": 0.75,
+            "by": "reader-x12s2",
+            "at": "2026-12-12T12:04:08.163Z",
+            "confidence": 0.7,
             "view": {
               "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
@@ -15765,8 +15743,8 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
+            "by": "reader-x12s2",
+            "at": "2026-12-12T12:04:08.163Z",
             "confidence": 0.85,
             "view": {
               "core": "0.303.0",
@@ -15774,7 +15752,6 @@
             },
             "covered": false,
             "unexpressed": [
-              "use-limit",
               "no-key"
             ]
           }
@@ -16940,9 +16917,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
-            "confidence": 0.85,
+            "by": "reader-x12s2",
+            "at": "2026-12-12T12:04:08.163Z",
+            "confidence": 0.8,
             "view": {
               "core": "0.303.0",
               "sha": "48190ec357d6c09659021d52ea46cc231cee03153fa4fa6fa1917b75dd6ed8ad"
@@ -16951,7 +16928,7 @@
             "beyond": [
               {
                 "given": {
-                  "moment": "startOfTurn",
+                  "moment": "ownTurnStart",
                   "selfStatus": "charmed"
                 },
                 "expect": {
@@ -16962,7 +16939,7 @@
               },
               {
                 "given": {
-                  "moment": "startOfTurn",
+                  "moment": "ownTurnStart",
                   "selfStatus": "frightened"
                 },
                 "expect": {
@@ -17132,9 +17109,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
-            "confidence": 0.8,
+            "by": "reader-x12s2",
+            "at": "2026-12-12T12:04:08.163Z",
+            "confidence": 0.75,
             "view": {
               "core": "0.303.0",
               "sha": "bbb22a6b129ba5dc2afc04469e3202369ff1c7de8cca3c7c206039f42166d678"
@@ -17202,9 +17179,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12b",
-            "at": "2026-12-12T12:00:30.441Z",
-            "confidence": 0.7,
+            "by": "reader-x12s2",
+            "at": "2026-12-12T12:04:08.163Z",
+            "confidence": 0.75,
             "view": {
               "core": "0.303.0",
               "sha": "7de784851ceb08fb3a2c7ece503d546436efabed9791c5d158619869f3a89682"
@@ -17361,32 +17338,38 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-007",
-          "at": "2026-11-21T19:50:46.560Z",
-          "confidence": 0.75,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-12T12:04:08.163Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Once per turn rider after a weapon hit spending a die for force damage; no item data.",
+            "triaged": {
+              "by": "reader-xphb-007",
+              "at": "2026-11-21T19:50:46.560Z",
+              "confidence": 0.75,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-w003",
-            "at": "2026-11-23T08:41:41.178Z",
-            "confidence": 0.72,
+            "by": "reader-x12s2",
+            "at": "2026-12-12T12:04:08.163Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.291.0",
+              "core": "0.303.0",
               "sha": "7de784851ceb08fb3a2c7ece503d546436efabed9791c5d158619869f3a89682"
             },
-            "covered": false,
-            "unexpressed": [
-              "trigger-filter",
-              "use-limit"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "adapter/characters/smite.mjs",
+            "provisional": true
           }
         }
       },
-      "why": "Once per turn rider after a weapon hit spending a die for force damage; no item data.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -19508,11 +19491,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-s005",
-            "at": "2026-11-23T06:53:25.048Z",
-            "confidence": 0.75,
+            "by": "reader-x12s3",
+            "at": "2026-12-12T12:04:08.916Z",
+            "confidence": 0.72,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -19804,8 +19787,8 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
+            "by": "reader-x12s3",
+            "at": "2026-12-12T12:04:08.916Z",
             "confidence": 0.8,
             "view": {
               "core": "0.303.0",
@@ -20424,8 +20407,8 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
+            "by": "reader-x12s3",
+            "at": "2026-12-12T12:04:08.916Z",
             "confidence": 0.8,
             "view": {
               "core": "0.303.0",
@@ -22887,8 +22870,8 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
+            "by": "reader-x12s3",
+            "at": "2026-12-12T12:04:08.916Z",
             "confidence": 0.8,
             "view": {
               "core": "0.303.0",
@@ -24706,8 +24689,8 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
+            "by": "reader-x12s3",
+            "at": "2026-12-12T12:04:08.916Z",
             "confidence": 0.8,
             "view": {
               "core": "0.303.0",
@@ -24716,8 +24699,8 @@
             "covered": false,
             "unexpressed": [
               "follow-up-action",
-              "target-state",
-              "use-limit"
+              "use-limit",
+              "target-state"
             ]
           }
         }
@@ -24768,9 +24751,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
-            "confidence": 0.75,
+            "by": "reader-x12s3",
+            "at": "2026-12-12T12:04:08.916Z",
+            "confidence": 0.72,
             "view": {
               "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
@@ -24926,11 +24909,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-s005",
-            "at": "2026-11-23T06:53:25.048Z",
+            "by": "reader-x12s3",
+            "at": "2026-12-12T12:04:08.916Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -25379,9 +25362,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
-            "confidence": 0.85,
+            "by": "reader-x12s3",
+            "at": "2026-12-12T12:04:08.916Z",
+            "confidence": 0.8,
             "view": {
               "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
@@ -25395,14 +25378,7 @@
                 "expect": {
                   "condition": {
                     "applied": "frightened"
-                  }
-                }
-              },
-              {
-                "given": {
-                  "roll": "failedSave"
-                },
-                "expect": {
+                  },
                   "ends": "casterTurnStart"
                 }
               }
@@ -27751,8 +27727,8 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
+            "by": "reader-x12s3",
+            "at": "2026-12-12T12:04:08.916Z",
             "confidence": 0.8,
             "view": {
               "core": "0.303.0",
@@ -28278,9 +28254,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
-            "confidence": 0.75,
+            "by": "reader-x12s3",
+            "at": "2026-12-12T12:04:08.916Z",
+            "confidence": 0.8,
             "view": {
               "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
@@ -28529,9 +28505,9 @@
           },
           "via": "bulk-unsure",
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
-            "confidence": 0.7,
+            "by": "reader-x12s3",
+            "at": "2026-12-12T12:04:08.916Z",
+            "confidence": 0.75,
             "view": {
               "core": "0.303.0",
               "sha": "8713677867287e94504feca18b407045a88a8d24201e692ff81786b4a8f7df99"
@@ -28956,9 +28932,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
-            "confidence": 0.8,
+            "by": "reader-x12s4",
+            "at": "2026-12-12T12:04:09.667Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
@@ -29024,9 +29000,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
-            "confidence": 0.7,
+            "by": "reader-x12s4",
+            "at": "2026-12-12T12:04:09.667Z",
+            "confidence": 0.72,
             "view": {
               "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
@@ -30657,9 +30633,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
-            "confidence": 0.7,
+            "by": "reader-x12s4",
+            "at": "2026-12-12T12:04:09.667Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
@@ -30765,9 +30741,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
-            "confidence": 0.75,
+            "by": "reader-x12s4",
+            "at": "2026-12-12T12:04:09.667Z",
+            "confidence": 0.8,
             "view": {
               "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
@@ -30954,8 +30930,8 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
+            "by": "reader-x12s4",
+            "at": "2026-12-12T12:04:09.667Z",
             "confidence": 0.85,
             "view": {
               "core": "0.303.0",
@@ -31370,9 +31346,9 @@
           },
           "via": "bulk-unsure",
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
-            "confidence": 0.7,
+            "by": "reader-x12s4",
+            "at": "2026-12-12T12:04:09.667Z",
+            "confidence": 0.8,
             "view": {
               "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
@@ -31434,9 +31410,9 @@
             "confidence": 0.65
           },
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
-            "confidence": 0.75,
+            "by": "reader-x12s4",
+            "at": "2026-12-12T12:04:09.667Z",
+            "confidence": 0.8,
             "view": {
               "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
@@ -31444,7 +31420,7 @@
             "covered": false,
             "unexpressed": [
               "use-time-choice",
-              "use-limit"
+              "no-key"
             ]
           }
         }
@@ -31668,9 +31644,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
-            "confidence": 0.8,
+            "by": "reader-x12s4",
+            "at": "2026-12-12T12:04:09.667Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
@@ -32801,9 +32777,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
-            "confidence": 0.8,
+            "by": "reader-x12s4",
+            "at": "2026-12-12T12:04:09.667Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
@@ -33784,8 +33760,8 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
+            "by": "reader-x12s4",
+            "at": "2026-12-12T12:04:09.667Z",
             "confidence": 0.75,
             "view": {
               "core": "0.303.0",
@@ -48082,31 +48058,38 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-018",
-          "at": "2026-11-21T19:50:49.918Z",
-          "confidence": 0.75,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-12T12:04:10.448Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
+            "triaged": {
+              "by": "reader-xphb-018",
+              "at": "2026-11-21T19:50:49.918Z",
+              "confidence": 0.75,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reader-x12c",
-            "at": "2026-12-12T12:00:31.227Z",
-            "confidence": 0.7,
+            "by": "reader-x12s5",
+            "at": "2026-12-12T12:04:10.448Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "provisional": true
           }
         }
       },
-      "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -48682,9 +48665,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.75,
+            "by": "reader-x12s5",
+            "at": "2026-12-12T12:04:10.448Z",
+            "confidence": 0.78,
             "view": {
               "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
@@ -48839,9 +48822,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.75,
+            "by": "reader-x12s5",
+            "at": "2026-12-12T12:04:10.448Z",
+            "confidence": 0.78,
             "view": {
               "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
@@ -49024,9 +49007,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.75,
+            "by": "reader-x12s5",
+            "at": "2026-12-12T12:04:10.448Z",
+            "confidence": 0.78,
             "view": {
               "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
@@ -49093,31 +49076,38 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-018",
-          "at": "2026-11-21T19:50:49.918Z",
-          "confidence": 0.75,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-12T12:04:10.448Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
+            "triaged": {
+              "by": "reader-xphb-018",
+              "at": "2026-11-21T19:50:49.918Z",
+              "confidence": 0.75,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.7,
+            "by": "reader-x12s5",
+            "at": "2026-12-12T12:04:10.448Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "provisional": true
           }
         }
       },
-      "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -49530,31 +49520,38 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-018",
-          "at": "2026-11-21T19:50:49.918Z",
-          "confidence": 0.75,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-12T12:04:10.448Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
+            "triaged": {
+              "by": "reader-xphb-018",
+              "at": "2026-11-21T19:50:49.918Z",
+              "confidence": 0.75,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.7,
+            "by": "reader-x12s5",
+            "at": "2026-12-12T12:04:10.448Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "provisional": true
           }
         }
       },
-      "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -49762,31 +49759,38 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-018",
-          "at": "2026-11-21T19:50:49.918Z",
-          "confidence": 0.75,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-12T12:04:10.448Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
+            "triaged": {
+              "by": "reader-xphb-018",
+              "at": "2026-11-21T19:50:49.918Z",
+              "confidence": 0.75,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.7,
+            "by": "reader-x12s5",
+            "at": "2026-12-12T12:04:10.448Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "provisional": true
           }
         }
       },
-      "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -50424,31 +50428,38 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-018",
-          "at": "2026-11-21T19:50:49.918Z",
-          "confidence": 0.75,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-12T12:04:10.448Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count scales with the spell level and it also uses the breath weapon; a utility activity cannot express this.",
+            "triaged": {
+              "by": "reader-xphb-018",
+              "at": "2026-11-21T19:50:49.918Z",
+              "confidence": 0.75,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.7,
+            "by": "reader-x12s5",
+            "at": "2026-12-12T12:04:10.448Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "provisional": true
           }
         }
       },
-      "why": "Attack count scales with the spell level and it also uses the breath weapon; a utility activity cannot express this.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -50640,31 +50651,38 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-018",
-          "at": "2026-11-21T19:50:49.918Z",
-          "confidence": 0.75,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-12T12:04:10.448Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
+            "triaged": {
+              "by": "reader-xphb-018",
+              "at": "2026-11-21T19:50:49.918Z",
+              "confidence": 0.75,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.7,
+            "by": "reader-x12s5",
+            "at": "2026-12-12T12:04:10.448Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "provisional": true
           }
         }
       },
-      "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -50909,31 +50927,38 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-018",
-          "at": "2026-11-21T19:50:49.918Z",
-          "confidence": 0.75,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-12T12:04:10.448Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
+            "triaged": {
+              "by": "reader-xphb-018",
+              "at": "2026-11-21T19:50:49.918Z",
+              "confidence": 0.75,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.7,
+            "by": "reader-x12s5",
+            "at": "2026-12-12T12:04:10.448Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "provisional": true
           }
         }
       },
-      "why": "Attack count scales with the spell level chosen at summon; a plain utility activity cannot express it.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -51340,31 +51365,38 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-019",
-          "at": "2026-11-21T19:50:50.217Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-12T12:04:10.448Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count scales with spell level; only a generic utility activity exists, so a rule is needed.",
+            "triaged": {
+              "by": "reader-xphb-019",
+              "at": "2026-11-21T19:50:50.217Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.7,
+            "by": "reader-x12s5",
+            "at": "2026-12-12T12:04:10.448Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "core/monsters/multiattack.mjs",
+            "provisional": true
           }
         }
       },
-      "why": "Attack count scales with spell level; only a generic utility activity exists, so a rule is needed.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -51429,16 +51461,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.7,
+            "by": "reader-x12s6",
+            "at": "2026-12-12T12:04:11.267Z",
+            "confidence": 0.75,
             "view": {
               "core": "0.303.0",
               "sha": "1efd219d23076a46768f91a278621a0cf98677eaeb89cb77ae83f213029c454e"
             },
             "covered": false,
             "unexpressed": [
-              "no-key"
+              "table-ruling"
             ]
           }
         }
@@ -51666,31 +51698,38 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-019",
-          "at": "2026-11-21T19:50:50.217Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-12T12:04:11.267Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count scales with spell level; only a generic utility activity exists, so a rule is needed.",
+            "triaged": {
+              "by": "reader-xphb-019",
+              "at": "2026-11-21T19:50:50.217Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.7,
+            "by": "reader-x12s6",
+            "at": "2026-12-12T12:04:11.267Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "adapter/monsters/multiattack.mjs",
+            "provisional": true
           }
         }
       },
-      "why": "Attack count scales with spell level; only a generic utility activity exists, so a rule is needed.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -52215,9 +52254,9 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.8,
+            "by": "reader-x12s6",
+            "at": "2026-12-12T12:04:11.267Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
@@ -52418,31 +52457,38 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-019",
-          "at": "2026-11-21T19:50:50.217Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-12T12:04:11.267Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack count scales with spell level; only a generic utility activity exists, so a rule is needed.",
+            "triaged": {
+              "by": "reader-xphb-019",
+              "at": "2026-11-21T19:50:50.217Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.7,
+            "by": "reader-x12s6",
+            "at": "2026-12-12T12:04:11.267Z",
+            "confidence": 0.85,
             "view": {
               "core": "0.303.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "adapter/monsters/multiattack.mjs",
+            "provisional": true
           }
         }
       },
-      "why": "Attack count scales with spell level; only a generic utility activity exists, so a rule is needed.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -53944,8 +53990,8 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
+            "by": "reader-x12s6",
+            "at": "2026-12-12T12:04:11.267Z",
             "confidence": 0.85,
             "view": {
               "core": "0.303.0",
@@ -53953,8 +53999,7 @@
             },
             "covered": false,
             "unexpressed": [
-              "death-trigger",
-              "use-limit"
+              "death-trigger"
             ]
           }
         }
@@ -68296,9 +68341,9 @@
           },
           "via": "third-reading",
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.75,
+            "by": "reader-x12s6",
+            "at": "2026-12-12T12:04:11.267Z",
+            "confidence": 0.8,
             "view": {
               "core": "0.303.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
@@ -79882,16 +79927,17 @@
           },
           "via": "third-reading",
           "reread": {
-            "by": "reader-x12d",
-            "at": "2026-12-12T12:00:32.006Z",
-            "confidence": 0.7,
+            "by": "reader-x12s6",
+            "at": "2026-12-12T12:04:11.267Z",
+            "confidence": 0.75,
             "view": {
               "core": "0.303.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "unexpressed": [
-              "form-change"
+              "form-change",
+              "use-time-choice"
             ]
           }
         }
