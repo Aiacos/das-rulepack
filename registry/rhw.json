@@ -5825,6 +5825,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T01:19:17.636Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-item-soul-trinkets",
+          "client": "gm",
+          "rule": "443795026591b744baa625c7118e0c129635028dde10cc3444e8b1daf0970356"
+        },
         "gates": {
           "at": "2026-12-14T00:52:23.895Z",
           "core": "0.303.0",
@@ -5841,14 +5849,6 @@
           "items": {
             "official": "f93e6b8bbe1f0f28990731cf5606b36bd9d45ee38ef386c3cfd52eb6740b22aa"
           }
-        },
-        "played": {
-          "at": "2026-12-14T01:19:17.636Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-item-soul-trinkets",
-          "client": "gm",
-          "rule": "443795026591b744baa625c7118e0c129635028dde10cc3444e8b1daf0970356"
         }
       },
       "why": "Advantage on death and Con saves holds only while trinkets remain, and the sneak-attack-triggered free feature use is not in the data; needs conditions.",
@@ -8642,6 +8642,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T01:01:20.324Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-bodytaker-plant-action-entrapping-pod",
+          "client": "gm",
+          "rule": "33855cb0411af11865b7b55aaeb15842efd26b3d178aa5b73fe86b24f5c7e9d3"
+        },
         "reading": {
           "at": "2026-12-14T00:51:46.630Z",
           "core": "0.303.0",
@@ -8674,14 +8682,6 @@
           "items": {
             "official": "b2d1c1b99d6e467f5777b0cab40d060814cbb0e88166e678f9a5970bf9008eb2"
           }
-        },
-        "played": {
-          "at": "2026-12-14T01:01:20.324Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-bodytaker-plant-action-entrapping-pod",
-          "client": "gm",
-          "rule": "33855cb0411af11865b7b55aaeb15842efd26b3d178aa5b73fe86b24f5c7e9d3"
         }
       },
       "why": "Pod trap: conditions, total cover, timed death, release check, release on plant death; data lacks these.",
@@ -13790,6 +13790,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T01:02:52.974Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-ebonbane-action-possess-dead",
+          "client": "gm",
+          "rule": "cefc26c08e7d85d3d9b7e74b4e077f86a21ec23a46ef6e3e557644ff7d7c48e0"
+        },
         "reading": {
           "at": "2026-12-14T00:51:46.668Z",
           "core": "0.303.0",
@@ -13821,14 +13829,6 @@
           "items": {
             "official": "bb6dc04f3e423bbc6e68f5464b6a4e69ea9dc355ccc3753c044440e0c6110a2a"
           }
-        },
-        "played": {
-          "at": "2026-12-14T01:02:52.974Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-ebonbane-action-possess-dead",
-          "client": "gm",
-          "rule": "cefc26c08e7d85d3d9b7e74b4e077f86a21ec23a46ef6e3e557644ff7d7c48e0"
         }
       },
       "why": "Possession with speed change, end on 0 HP or bonus action, no repeat on the same corpse; data lacks the end events and restriction.",
@@ -17271,6 +17271,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T01:12:40.587Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-harkon-lukas-action-bite-dire-wolf-or-hybrid-form-only",
+          "client": "gm",
+          "rule": "81bb3ec2ab527aa23269c2a89ea3e605d6ce7490fe4ab48ef81ec6fbbda7e1e4"
+        },
         "reading": {
           "at": "2026-12-14T00:51:46.695Z",
           "core": "0.303.0",
@@ -17305,14 +17313,6 @@
           "items": {
             "official": "c10c280b968f3d2c1bcee8e62d40a14bc309898eeaee80686e0936e2cb4b3ba3"
           }
-        },
-        "played": {
-          "at": "2026-12-14T01:12:40.587Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-harkon-lukas-action-bite-dire-wolf-or-hybrid-form-only",
-          "client": "gm",
-          "rule": "81bb3ec2ab527aa23269c2a89ea3e605d6ce7490fe4ab48ef81ec6fbbda7e1e4"
         }
       },
       "why": "Curse save exists, but the werewolf outcome at 0 hit points, curse persistence and 24 hour immunity are not encoded.",
@@ -28463,6 +28463,14 @@
           },
           "via": "bulk-unsure"
         },
+        "played": {
+          "at": "2026-12-14T01:14:32.783Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-reanimated-companion-action-dreadful-swipe",
+          "client": "gm",
+          "rule": "3f4d8caf34b9654fc3de742fe1f152e9442198b089d88a1699c4c6a093a524b1"
+        },
         "reading": {
           "at": "2026-12-14T00:52:07.770Z",
           "core": "0.303.0",
@@ -28494,14 +28502,6 @@
           "items": {
             "official": "b458789996001d69608788a085a7023cde3a8dac76c850dc4c394f13c2aa3182"
           }
-        },
-        "played": {
-          "at": "2026-12-14T01:14:32.783Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-reanimated-companion-action-dreadful-swipe",
-          "client": "gm",
-          "rule": "3f4d8caf34b9654fc3de742fe1f152e9442198b089d88a1699c4c6a093a524b1"
         }
       },
       "why": "Attack rider denies opportunity attacks (engine reads); damage type list is empty in data, so a data fix is needed.",
@@ -34306,7 +34306,7 @@
           }
         },
         "reading": {
-          "at": "2026-12-13T20:26:09.541Z",
+          "at": "2026-12-14T01:32:23.029Z",
           "core": "0.303.0",
           "rule": "085bdc8c8f76ef981ed3e3052aa0b04c66cf8300a7ae682b877758466bd7c312",
           "item": "657fb1af1132e0c642cc1465ec82876d3c486864189e3ef5f8441f5f4bb90afd",
@@ -34318,9 +34318,7 @@
           "triggers": "superset",
           "original": "sunlight-hypersensitivity",
           "carried": [],
-          "dropped": [
-            "triggers"
-          ]
+          "dropped": []
         },
         "gates": {
           "at": "2026-12-13T20:26:09.541Z",
@@ -34338,6 +34336,14 @@
           "items": {
             "official": "657fb1af1132e0c642cc1465ec82876d3c486864189e3ef5f8441f5f4bb90afd"
           }
+        },
+        "played": {
+          "at": "2026-12-14T01:42:43.360Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-vampire-mind-flayer-trait-sunlight-hypersensitivity",
+          "client": "gm",
+          "rule": "085bdc8c8f76ef981ed3e3052aa0b04c66cf8300a7ae682b877758466bd7c312"
         }
       },
       "why": "Start-of-turn sunlight damage is not carried by engine reading nor data amount; disadvantage already read.",
@@ -34392,7 +34398,7 @@
         },
         "origin": "Vampire Mind Flayer"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "rhw:monster:vampire-nosferatu/action/bite",
@@ -34872,7 +34878,7 @@
           }
         },
         "reading": {
-          "at": "2026-12-13T20:05:06.207Z",
+          "at": "2026-12-14T01:32:23.032Z",
           "core": "0.303.0",
           "rule": "fc5ed62151deeff3e1c0af258696348303e4d108a95341fd70df67a92e3131ed",
           "item": "d9855eb680fe1dcef0509f0e4f6a019795e9006ce884a301f174ed539c038e18",
@@ -34884,9 +34890,7 @@
           "triggers": "superset",
           "original": "sunlight-hypersensitivity",
           "carried": [],
-          "dropped": [
-            "triggers"
-          ]
+          "dropped": []
         },
         "gates": {
           "at": "2026-12-13T20:05:06.207Z",
@@ -34904,6 +34908,14 @@
           "items": {
             "official": "d9855eb680fe1dcef0509f0e4f6a019795e9006ce884a301f174ed539c038e18"
           }
+        },
+        "played": {
+          "at": "2026-12-14T01:46:10.614Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-vampire-nosferatu-trait-sunlight-hypersensitivity",
+          "client": "gm",
+          "rule": "fc5ed62151deeff3e1c0af258696348303e4d108a95341fd70df67a92e3131ed"
         }
       },
       "why": "Engine reads the disadvantage parts; start-of-turn damage only when in sunlight is not carried",
@@ -34952,7 +34964,7 @@
         },
         "origin": "Vampire Nosferatu"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "rhw:monster:viktra-mordenheim/action/lightning-rod",
@@ -35524,6 +35536,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T01:16:02.802Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-viktra-mordenheim-trait-bolster-inventions",
+          "client": "gm",
+          "rule": "9eaf34cfba6c4ca72d6b394a657330abc7061c5586f6e20952a33d99079d6ec2"
+        },
         "reading": {
           "at": "2026-12-14T00:52:07.807Z",
           "core": "0.303.0",
@@ -35556,14 +35576,6 @@
           "items": {
             "official": "7bbc53180b698894e2127923753d52bcfafbcce10d8a480e1373514f7536bc64"
           }
-        },
-        "played": {
-          "at": "2026-12-14T01:16:02.802Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-viktra-mordenheim-trait-bolster-inventions",
-          "client": "gm",
-          "rule": "9eaf34cfba6c4ca72d6b394a657330abc7061c5586f6e20952a33d99079d6ec2"
         }
       },
       "why": "Temp hit points to allies of one creature type at turn end, off while incapacitated; data lacks the type and condition limits",
@@ -36049,6 +36061,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T01:09:04.779Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-vladeska-drakov-legendary-dreadful-impaling",
+          "client": "gm",
+          "rule": "4f5ce8d5512bc1b3cfd921b638ae357246cb42cb6cd0a760aa33ce45848b8a35"
+        },
         "reading": {
           "at": "2026-12-14T00:52:07.809Z",
           "core": "0.303.0",
@@ -36080,14 +36100,6 @@
           "items": {
             "official": "d1f24fc714dba7b54e0b0722f90b9036a75298802f9215e45de4621efcdb864a"
           }
-        },
-        "played": {
-          "at": "2026-12-14T01:09:04.779Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-vladeska-drakov-legendary-dreadful-impaling",
-          "client": "gm",
-          "rule": "4f5ce8d5512bc1b3cfd921b638ae357246cb42cb6cd0a760aa33ce45848b8a35"
         }
       },
       "why": "Attack followed by saves for the target's allies, with repeat restriction; no attack activity chains to the save",

@@ -229,7 +229,15 @@ export function engineComparison(item, record, core, { actorId, actorType = "npc
   const code = handled(core.runtimeIdentifiers) || handled(core.systemHandled);
   const textAfter = (swallow) => engineReading(item, core, { identifier: target, actorType, swallow });
   const same = (a, b) => canonical(renamed(a, target, original)) === canonical(b);
-  const lostIn = (after) => Object.keys(before ?? {}).filter((k) => !same(after?.[k], before[k])).sort();
+  // `triggers` is a list the engine replaces whole: it is kept when every trigger of `before` is still in the list (the
+  // rule's own triggers beside them lose nothing; the same test as compareWithReading's "superset"). A trigger is found
+  // under either identifier: the text layer writes the new one, a rule may still name the original.
+  const keptTriggers = (after) => {
+    const theirs = listOf(after).flatMap((t) => [canonical(t), canonical(renamed(t, target, original))]);
+    return listOf(before.triggers).every((t) => theirs.includes(canonical(t)));
+  };
+  const lostIn = (after) => Object.keys(before ?? {})
+    .filter((k) => !(k === "triggers" ? keptTriggers(after?.triggers) : same(after?.[k], before[k]))).sort();
   const lost = lostIn(merge([textAfter(!!delta.swallow), delta]));
   const carried = lost.filter((k) => shipped && Object.hasOwn(shipped, k) && !names(shipped[k], original));
   const module = { ...delta, ...Object.fromEntries(carried.map((k) => [k, structuredClone(shipped[k])])) };

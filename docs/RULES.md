@@ -240,7 +240,7 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 
 | Held rule | Kind | Page | Status |
 |---|---|---|---|
-| Smackback (Daask Bruiser) | Monster feature | p.58 | Held: its identifier would drop engine behaviour |
+| Smackback (Daask Bruiser) | Monster feature | p.58 | Held: engineered (Ruling R43): no recorded play yet |
 
 ### FRAIF · Forgotten Realms: Adventures in Faerûn (2025)
 
@@ -294,7 +294,7 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Legendary Resistance (Karas Chembryl) | Monster feature | p.263 | Held: reviewer could not express it |
 | Legendary Resistance (Sammaster (Dracolich Form)) | Monster feature | p.275 | Held: reviewer could not express it |
 | Legendary Resistance (Sammaster (Lich Form)) | Monster feature | p.276 | Held: reviewer could not express it |
-| Consume (Spore of Moander) | Monster feature | p.280 | Held: its identifier would drop engine behaviour |
+| Consume (Spore of Moander) | Monster feature | p.280 | Held: review disagrees |
 | Flyby (Swan Form Only) (Swanmay) | Monster feature | p.281 | Held: reviewer could not express it |
 | Legendary Resistance (Valindra Shadowmantle) | Monster feature | p.283 | Held: reviewer could not express it |
 | Aura of Dread (Zhentilar Paladin of Bane) | Monster feature | p.285 | Held: reviewer unsure |
@@ -470,7 +470,7 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 
 | Held rule | Kind | Page | Status |
 |---|---|---|---|
-| Dominate Mind (Aboleth) | Monster feature | p.12 | Held: its identifier would drop engine behaviour |
+| Dominate Mind (Aboleth) | Monster feature | p.12 | Held: review disagrees |
 | Cloud of Insects (Adult Black Dragon) | Monster feature | p.39 | Held: the engine already does it |
 | Sleep Breath (Adult Brass Dragon) | Monster feature | p.55 | Held: reviewer unsure |
 | Scorching Sands (Adult Brass Dragon) | Monster feature | p.55 | Held: the engine already does it |
@@ -518,7 +518,7 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Stench (Ghast) | Monster feature | p.130 | Held: the engine already does it |
 | Horrific Visage (Ghost) | Monster feature | p.131 | Held: the engine already does it |
 | Claw (Ghoul) | Monster feature | p.132 | Held: review disagrees |
-| Tentacle (Giant Squid) | Monster feature | p.360 | Held: its identifier would drop engine behaviour |
+| Tentacle (Giant Squid) | Monster feature | p.360 | Held: review disagrees |
 | Draconic Strike (Githyanki Dracomancer) | Monster feature | p.135 | Held: review disagrees |
 | Psychic Warp (Githzerai Psion) | Monster feature | p.137 | Held: review disagrees |
 | Redirect Attack (Goblin Boss) | Monster feature | p.143 | Held: review disagrees |
@@ -573,7 +573,7 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Swarm (Swarm of Ravens) | Monster feature | p.371 | Held: the engine already does it |
 | Swarm (Swarm of Stirges) | Monster feature | p.299 | Held: the engine already does it |
 | Swarm (Swarm of Venomous Snakes) | Monster feature | p.371 | Held: the engine already does it |
-| Grasping Root (Tree Blight) | Monster feature | p.44 | Held: its identifier would drop engine behaviour |
+| Grasping Root (Tree Blight) | Monster feature | p.44 | Held: review disagrees |
 | Stench (Troglodyte) | Monster feature | p.309 | Held: changes the engine's reading: a person decides |
 | Sunlight Sensitivity (Troglodyte) | Monster feature | p.309 | Held: the engine already does it |
 | Charging Horn (Unicorn) | Monster feature | p.313 | Held: the engine already does it |
@@ -657,6 +657,8 @@ Published as an official Foundry VTT module (`dnd-ravenloft-horrors-within`).
 | Suction Burst (Shoggoth) | Monster feature | p.266 | Holds the stun and deafness effect on the target through its own next turn, ending it when that turn is over. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Grapple release relies on the engine's own reach check after the push; if the push is cut short within reach, the GM removes the Grappled condition. | table | Played |
 | Multiattack (Strahd von Zarovich) | Monster feature | p.42 | Declares the Multiattack plan: two Death Strikes, one of which may be traded for his bite or a Fireball cast, all inside the same action. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Whether the bite is allowed in his current form and whether a Fireball casting is still available stay with the GM. | table | Played |
 | Protective Swarm (Strigoi) | Monster feature | p.270 | The mosquito cloud stays as a zone on the strigoi: a creature it reaches, that walks in or that ends its turn inside rolls the Con save again, at most once a turn. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Other strigoi and stirges inside the cloud are not exempted by the engine: the GM skips their saves by hand. | table | Played |
+| Sunlight Hypersensitivity (Vampire Mind Flayer) | Monster feature | p.276 | When its turn begins while standing in sunlight, the creature is hit by the trait's own radiant damage activity. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Sunlight is what the engine reads as sunlight (bright global light, Daylight, Sunbeam); other sunlight sources in a scene are for the GM to judge. | table | Played |
+| Sunlight Hypersensitivity (Vampire Nosferatu) | Monster feature | p.275 | When its turn begins while standing in sunlight, the creature is hit by the trait's own radiant damage activity. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Sunlight is what the engine reads as sunlight (bright global light, Daylight, Sunbeam); other sources of sunlight in a scene are for the GM to judge. | table | Played |
 | Syringe (Viktra Mordenheim) | Monster feature | p.132 | The necrotic serum's effect, empty in the item data, now stops its bearer from regaining hit points. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Choosing the serum and replaying its damage activity at each start of the poisoned creature's turn stay manual, as does removing the serum effect once the poisoning ends. | table | Played |
 | Bolster Inventions (Viktra Mordenheim) | Monster feature | p.132 | When Viktra's turn ends, her heal activity grants its temporary hit points to friendly Constructs within its 5-foot radius; other creatures and every creature while she is incapacitated get none. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. | table | Played |
 | Dreadful Impaling (Vladeska Drakov) | Monster feature | p.80 | The Wisdom save area of the legendary action spares Vladeska and creatures on her side; hostile creatures in it are offered, checked in advance. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The GM lays the area on the creature hit, only after the spear attack hits, and unchecks that creature itself; the save is not chained to the hit. | table | Played |
@@ -672,8 +674,6 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Transfer Harm (Bodytaker Plant) | Monster feature | p.237 | Held: changes the engine's reading: a person decides |
 | Death Curse (Mist Wanderer) | Monster feature | p.256 | Held: the engine already does it |
 | Blood Puppeteering (Necrichor) | Monster feature | compendium `rhwNecrichor0000.fiw80gvKH0lptwqZ` | Held: changes the engine's reading: a person decides |
-| Sunlight Hypersensitivity (Vampire Mind Flayer) | Monster feature | p.276 | Held: its identifier would drop engine behaviour |
-| Sunlight Hypersensitivity (Vampire Nosferatu) | Monster feature | p.275 | Held: its identifier would drop engine behaviour |
 
 ### WOW · Dungeons & Dragons: World of Warcraft (2026)
 
@@ -746,19 +746,19 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Twin Blades of Azzinoth | Item | p.113 | Held: review disagrees |
 | Reeking Corpse (Abomination) | Monster feature | p.216 | Held: review disagrees |
 | Whispers of the Void (Alleria Windrunner) | Monster feature | p.217 | Held: review disagrees |
-| Submerge (Anub’arak) | Monster feature | p.171 | Held: its identifier would drop engine behaviour |
+| Submerge (Anub’arak) | Monster feature | p.171 | Held: engineered (Ruling R43): no recorded play yet |
 | Flyby (Cliffside Wylderdrake) | Monster feature | compendium `wowCliffsideWyld.LKzGQJUZOLDGB0Iz` | Held: the engine already does it |
 | Shadowstep (Edwin VanCleef) | Monster feature | p.183 | Held: review disagrees |
 | Fiendish Devotion (Felguard) | Monster feature | p.227 | Held: reviewer could not express it |
 | Shell Spin (Ghamoo-Ra) | Monster feature | p.175 | Held: review disagrees |
-| Leech Poison (Hadronox) | Monster feature | p.170 | Held: its identifier would drop engine behaviour |
+| Leech Poison (Hadronox) | Monster feature | p.170 | Held: engineered (Ruling R43): no recorded play yet |
 | Spirit Guardians (High Inquisitor Sally Whitemane) | Monster feature | p.205 | Held: review disagrees |
 | Aura of Dread (Illidan Stormrage) | Monster feature | p.232 | Held: review disagrees |
 | Ice Prison (Jaina Proudmoore) | Monster feature | p.234 | Held: review disagrees |
 | Barbarous Blade (King Gordok) | Monster feature | p.195 | Held: reviewer could not express it |
-| Cursed Bullet (Lord Godfrey) | Monster feature | p.213 | Held: its identifier would drop engine behaviour |
+| Cursed Bullet (Lord Godfrey) | Monster feature | p.213 | Held: review disagrees |
 | Alchemical Vials (Lord Walden) | Monster feature | compendium `wowLordWaldenpZL.1HpweGHk8AJKPceL` | Held: review disagrees |
-| Submerge (Ragnaros) | Monster feature | p.249 | Held: its identifier would drop engine behaviour |
+| Submerge (Ragnaros) | Monster feature | p.249 | Held: engineered (Ruling R43): no recorded play yet |
 | Fire Aura (Ragnaros) | Monster feature | p.249 | Held: changes the engine's reading: a person decides |
 | Reactive (Shivarra) | Monster feature | p.253 | Held: the engine already does it |
 | Windrunner’s Bow (Sylvanas Windrunner) | Monster feature | p.254 | Held: reviewer could not express it |
@@ -923,7 +923,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-543 rules: 481 played, 62 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 65 of them partial (part of the entry left to the table). 433 of them engineered (Ruling R43): proven by a recorded play, not by a review. 206 more held for a person, not shipped (changes the engine's reading: a person decides 18, the engine already does it 81, its identifier would drop engine behaviour 11, not reviewed yet 2, review disagrees 65, reviewer unsure 4, reviewer could not express it 22, engineered (Ruling R43): no recorded play yet 3).
+545 rules: 483 played, 62 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 65 of them partial (part of the entry left to the table). 435 of them engineered (Ruling R43): proven by a recorded play, not by a review. 204 more held for a person, not shipped (changes the engine's reading: a person decides 18, the engine already does it 81, not reviewed yet 2, review disagrees 70, reviewer unsure 4, reviewer could not express it 22, engineered (Ruling R43): no recorded play yet 7).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

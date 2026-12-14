@@ -428,6 +428,18 @@ describe("engineComparison: before (original identifier, shipped entry) and afte
     expect(c.comparison.delta).toEqual([]);
   });
 
+  it("a rule whose triggers contain every trigger the engine reads, plus its own, drops nothing by rebinding", () => {
+    const extra = { on: "startOfTurn", if: { "self.inSunlight": true }, do: [{ type: "damage", to: "self" }] };
+    const superset = engineComparison(doc(), rec({ triggers: [...own("gust-slam"), extra] }), core());
+    expect(superset.comparison.triggers).toBe("superset");
+    expect(superset.dropped).toEqual([]);
+    expect(superset.after.triggers).toHaveLength(2);
+    // A list that leaves one of the engine's triggers out is not registered at all: the comparison holds it as a change.
+    const fewer = engineComparison(doc(), rec({ triggers: [extra] }), core());
+    expect(fewer.comparison.triggers).toBe("drops");
+    expect(fewer.comparison.held).toEqual(["triggers"]);
+  });
+
   it("drops (cannot carry) a shipped key whose value names the original identifier, or an identifier handled in code", () => {
     const named = core({ "gust-slam": { effectChanges: { "source.hasFeature": "gust-slam" } } });
     expect(engineComparison(doc(), rec(), named).dropped).toEqual(["effectChanges"]);

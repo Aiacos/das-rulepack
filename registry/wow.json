@@ -335,6 +335,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T23:59:53.990Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feat-fingers-of-frost",
+          "client": "gm",
+          "rule": "5a3881a8c719f34e05a2d391f511ac1eced299e3cc9de4b2861d2cbdb0be7d86"
+        },
         "gates": {
           "at": "2026-12-13T23:49:51.406Z",
           "core": "0.303.0",
@@ -351,14 +359,6 @@
           "items": {
             "official": "48c17e4434564613435afa49be54a4d8f104e4809812672c4be34e80584cc434"
           }
-        },
-        "played": {
-          "at": "2026-12-13T23:59:53.990Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-feat-fingers-of-frost",
-          "client": "gm",
-          "rule": "5a3881a8c719f34e05a2d391f511ac1eced299e3cc9de4b2861d2cbdb0be7d86"
         }
       },
       "why": "Spells ignore resistance to one damage type; the effect only touches a damage key and expresses no resistance bypass.",
@@ -500,6 +500,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T00:01:36.170Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feat-hot-streak",
+          "client": "gm",
+          "rule": "d0d6d306e70f0c02123d59137b50b89f2a1605a21f2c9617614fe2ba761e8026"
+        },
         "gates": {
           "at": "2026-12-13T23:49:51.407Z",
           "core": "0.303.0",
@@ -516,14 +524,6 @@
           "items": {
             "official": "afe8d63045095952e45bd899607bdf7a10c8340a28403261ffe0f81fa550eca5"
           }
-        },
-        "played": {
-          "at": "2026-12-14T00:01:36.170Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-feat-hot-streak",
-          "client": "gm",
-          "rule": "d0d6d306e70f0c02123d59137b50b89f2a1605a21f2c9617614fe2ba761e8026"
         }
       },
       "why": "Spells ignore resistance to one damage type; the effect only touches a damage key and expresses no resistance bypass.",
@@ -1200,6 +1200,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T00:28:27.717Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feature-cleric-discipline-domain-3-atonement",
+          "client": "gm",
+          "rule": "ccf7fe71d8bb5d58c44432dcc9e8ae229032907b9b5bc6207ab72d2dd735001a"
+        },
         "gates": {
           "at": "2026-12-13T23:49:51.407Z",
           "core": "0.303.0",
@@ -1216,14 +1224,6 @@
           "items": {
             "official": "edc6acfad139a109f16016fbd8f53c32ed19471f56a0ceff8f95a0427709f9c2"
           }
-        },
-        "played": {
-          "at": "2026-12-14T00:28:27.717Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-feature-cleric-discipline-domain-3-atonement",
-          "client": "gm",
-          "rule": "ccf7fe71d8bb5d58c44432dcc9e8ae229032907b9b5bc6207ab72d2dd735001a"
         }
       },
       "why": "Blessing on healed creatures with extra healing scaling by spell slot level on damaging casts; needs trigger rule.",
@@ -1519,6 +1519,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T00:20:41.967Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feature-cleric-shadow-domain-3-devouring-plague",
+          "client": "gm",
+          "rule": "908a22300d856172aca6d0ac4d5402f2d061245d7af1e152db18d6c6a9fda37b"
+        },
         "gates": {
           "at": "2026-12-13T23:49:51.408Z",
           "core": "0.303.0",
@@ -1535,14 +1543,6 @@
           "items": {
             "official": "e79052a6219770038de434e6620cefc491038e300e77062dfecf9f3a4ee01495"
           }
-        },
-        "played": {
-          "at": "2026-12-14T00:20:41.967Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-feature-cleric-shadow-domain-3-devouring-plague",
-          "client": "gm",
-          "rule": "908a22300d856172aca6d0ac4d5402f2d061245d7af1e152db18d6c6a9fda37b"
         }
       },
       "why": "Triggered on an enemy failing a save; damage activity exists but the self-heal equal to damage is missing.",
@@ -1671,6 +1671,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T00:38:28.519Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feature-cleric-shadow-domain-3-shadowform",
+          "client": "gm",
+          "rule": "433a5af953ab32d310b4b96d016d2c787417767fa555f5948c27ee9d313ab1c1"
+        },
         "gates": {
           "at": "2026-12-13T23:49:51.408Z",
           "core": "0.303.0",
@@ -1687,14 +1695,6 @@
           "items": {
             "official": "e164aad1c9c923ace8a70a04395c56b60fb151f94af7f078347ecb5d7f7646e4"
           }
-        },
-        "played": {
-          "at": "2026-12-14T00:38:28.519Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-feature-cleric-shadow-domain-3-shadowform",
-          "client": "gm",
-          "rule": "433a5af953ab32d310b4b96d016d2c787417767fa555f5948c27ee9d313ab1c1"
         }
       },
       "why": "Form with ending conditions (dismiss, incapacitated, radiant spell damage) and benefits; effect has no changes.",
@@ -2135,6 +2135,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T00:07:38.651Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feature-monk-warrior-of-mystic-brews-3-drunken-technique",
+          "client": "gm",
+          "rule": "05ff0712b7d99cfdc365d36b2b76b73b1234c485cd398f5e8d12a1d1ff01d779"
+        },
         "gates": {
           "at": "2026-12-13T23:49:51.410Z",
           "core": "0.303.0",
@@ -2151,14 +2159,6 @@
           "items": {
             "official": "36fb98682a416819149da285ab4de26f8a4d994b1d7a23a02d40537c6bb6ebce"
           }
-        },
-        "played": {
-          "at": "2026-12-14T00:07:38.651Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-feature-monk-warrior-of-mystic-brews-3-drunken-technique",
-          "client": "gm",
-          "rule": "05ff0712b7d99cfdc365d36b2b76b73b1234c485cd398f5e8d12a1d1ff01d779"
         }
       },
       "why": "Speed bonus and free unarmed strike tied to spending focus on Patient Defense; item effect has no such trigger link.",
@@ -11316,6 +11316,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T00:11:38.485Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-alzzin-the-wildshaper-action-multiattack",
+          "client": "gm",
+          "rule": "1d4320386e9c2cf9e904537f7bb50aeb50a95879ceeac9402810a5bbea792098"
+        },
         "reading": {
           "at": "2026-12-13T23:55:22.278Z",
           "core": "0.303.0",
@@ -11347,14 +11355,6 @@
           "items": {
             "official": "b13badd20019616112db5c43eb2a09fde7752c08ad097426c2afd1d081f50062"
           }
-        },
-        "played": {
-          "at": "2026-12-14T00:11:38.485Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-alzzin-the-wildshaper-action-multiattack",
-          "client": "gm",
-          "rule": "1d4320386e9c2cf9e904537f7bb50aeb50a95879ceeac9402810a5bbea792098"
         }
       },
       "why": "Two attacks where either may be swapped for other actions; swap not in data.",
@@ -13099,7 +13099,7 @@
           }
         },
         "reading": {
-          "at": "2026-12-12T10:55:13.871Z",
+          "at": "2026-12-14T01:32:23.187Z",
           "core": "0.303.0",
           "rule": "83f233c9838339596da157483b664ae47330817a5fbd0602195c2fa38792bca0",
           "item": "3c9ab4107cec6c9173c01d3572bdf91dd6820f0bd29149f0ff7490dc06ab7e52",
@@ -13111,9 +13111,7 @@
           "triggers": "superset",
           "original": "submerge",
           "carried": [],
-          "dropped": [
-            "triggers"
-          ]
+          "dropped": []
         },
         "gates": {
           "at": "2026-12-12T10:55:13.871Z",
@@ -26498,7 +26496,7 @@
           }
         },
         "reading": {
-          "at": "2026-12-12T10:55:13.908Z",
+          "at": "2026-12-14T01:32:23.253Z",
           "core": "0.303.0",
           "rule": "8f494d3f7c4125266f6413e2975972aa4db9e841763809bfac9c00bd051f234f",
           "item": "8c9a8c5a65933c3ca3151e0018e986843fdc8e4f3ac3d05fc811289c2b495a9d",
@@ -26510,9 +26508,7 @@
           "triggers": "superset",
           "original": "leech-poison",
           "carried": [],
-          "dropped": [
-            "triggers"
-          ]
+          "dropped": []
         },
         "gates": {
           "at": "2026-12-12T10:55:13.908Z",
@@ -34164,7 +34160,7 @@
           "because": "triggers"
         },
         "reading": {
-          "at": "2026-12-12T10:55:13.926Z",
+          "at": "2026-12-14T01:32:23.286Z",
           "core": "0.303.0",
           "rule": "23f27fd1b484bc67077dcdd4ff4ec9d3276faea4aa820f792d51f3185d8bc895",
           "item": "200e81970b244e48bb6cce8b2115c21ca286931772fa19457bdd15df28ae71a1",
@@ -34176,9 +34172,7 @@
           "triggers": "superset",
           "original": "cursed-bullet",
           "carried": [],
-          "dropped": [
-            "triggers"
-          ]
+          "dropped": []
         },
         "gates": {
           "at": "2026-12-12T10:55:13.926Z",
@@ -42619,7 +42613,7 @@
           }
         },
         "reading": {
-          "at": "2026-12-13T23:55:22.419Z",
+          "at": "2026-12-14T01:32:23.317Z",
           "core": "0.303.0",
           "rule": "7eab2818c20e925c0c200a828b671ebadf251fb1bd93e701cbf761eb5573ba47",
           "item": "20a01b46af4ebce3cda6660c983b44aa8c1429f721500147f26e10a130a2e374",
@@ -42631,9 +42625,7 @@
           "triggers": "superset",
           "original": "submerge",
           "carried": [],
-          "dropped": [
-            "triggers"
-          ]
+          "dropped": []
         },
         "gates": {
           "at": "2026-12-13T23:55:22.419Z",

@@ -2,6 +2,22 @@
 
 ## Unreleased
 
+## 0.8.11 — 2026-12-14 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). 545 rules (483 played, 62 validated only). Ravenloft: The Horrors
+Within is at 83%, not complete.
+
+- Fix in the pack's own check: a monster rule whose `triggers` keep every trigger the engine reads and add their own was
+  held as "its identifier would drop engine behaviour", because the list after the rebinding was compared for equality
+  with the engine's. It is now compared as everywhere else: nothing is dropped when every trigger of the engine is still
+  there. Eleven rules were held by this alone, in five books.
+- Ravenloft: The Horrors Within: Sunlight Hypersensitivity of Vampire Nosferatu and of Vampire Mind Flayer (the damage at
+  the start of a turn in sunlight, beside what the engine already reads), both freed by the fix and played on DAS · Core
+  0.303.0. The four rules that were held and the two entries that need a whole table were given to an engineer again: the
+  two others stay held (their entry changes what the engine reads: a person decides), the two tables were declined.
+- The nine other rules the fix frees (Forgotten Realms, the 2025 Monster Manual, Eberron, World of Warcraft) are not played
+  yet: they ship once played.
+
 ## 0.8.10 — 2026-12-14 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). 543 rules (481 played, 62 validated only). Ravenloft: The Horrors

@@ -2377,6 +2377,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T21:40:32.629Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feat-mark-of-sentinel",
+          "client": "gm",
+          "rule": "bfb429a289e68ffabf5f816e90ec3736608184b450eeec2662d6021c1dbcfb6e"
+        },
         "gates": {
           "at": "2026-12-13T18:59:29.306Z",
           "core": "0.303.0",
@@ -2393,14 +2401,6 @@
           "items": {
             "official": "c1592926505d2e67101fb73669205b372d9a38dfa21246f7af0254dff3dd8ea0"
           }
-        },
-        "played": {
-          "at": "2026-12-13T21:40:32.629Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "efa/efa-feat-mark-of-sentinel",
-          "client": "gm",
-          "rule": "bfb429a289e68ffabf5f816e90ec3736608184b450eeec2662d6021c1dbcfb6e"
         }
       },
       "why": "Reaction to swap places and take the hit instead has no effect in data; the check bonus part is carried by effect.",
@@ -5452,6 +5452,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T21:40:32.629Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-battle-smith-15-improved-defender",
+          "client": "gm",
+          "rule": "c11a22f3ac9edb5e8418776408fa1092d2fd9ac47855579589207e1dab94b1eb"
+        },
         "gates": {
           "at": "2026-12-13T18:59:29.315Z",
           "core": "0.303.0",
@@ -5468,14 +5476,6 @@
           "items": {
             "official": "5b2cece7801c847105aac2f5e4c8adbc4a8874ec24d4bd11a59a792cd6828714"
           }
-        },
-        "played": {
-          "at": "2026-12-13T21:40:32.629Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "efa/efa-feature-artificer-battle-smith-15-improved-defender",
-          "client": "gm",
-          "rule": "c11a22f3ac9edb5e8418776408fa1092d2fd9ac47855579589207e1dab94b1eb"
         }
       },
       "why": "Upgrades to extra damage and healing dice and a retaliation damage on deflect; data has only a damage stub.",
@@ -6593,6 +6593,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T21:40:32.629Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-cartographer-9-ingenious-movement",
+          "client": "gm",
+          "rule": "a0e5e7dde2dcf9fbf289b000c17735b9e39e04f362b86360dab28dbfde7fcd58"
+        },
         "gates": {
           "at": "2026-12-13T18:59:29.319Z",
           "core": "0.303.0",
@@ -6609,14 +6617,6 @@
           "items": {
             "official": "3ef72135bea9df7fcf8e311223abab0e846ece3f398b26174d983e11de7e4d78"
           }
-        },
-        "played": {
-          "at": "2026-12-13T21:40:32.629Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "efa/efa-feature-artificer-cartographer-9-ingenious-movement",
-          "client": "gm",
-          "rule": "a0e5e7dde2dcf9fbf289b000c17735b9e39e04f362b86360dab28dbfde7fcd58"
         }
       },
       "why": "Rider on Flash of Genius reaction letting a creature teleport a short distance; data lacks the rider.",
@@ -8345,7 +8345,7 @@
           }
         },
         "reading": {
-          "at": "2026-12-13T18:59:07.809Z",
+          "at": "2026-12-14T01:32:22.554Z",
           "core": "0.303.0",
           "rule": "413da3fe4514f7d24bf0826bc2ec0981560ef6247d2efcf6330bafd212816817",
           "item": "775cfa8426283287783805b1343cdd049bef8512afbe2a3f2dfbc2e58ce70ca5",
@@ -8357,9 +8357,7 @@
           "triggers": "superset",
           "original": "smackback",
           "carried": [],
-          "dropped": [
-            "triggers"
-          ]
+          "dropped": []
         },
         "gates": {
           "at": "2026-12-13T18:59:07.809Z",
@@ -9170,6 +9168,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T21:40:32.629Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-dreaming-dark-mindkiller-action-primal-fear",
+          "client": "gm",
+          "rule": "4d00771ca23ade8b90009fd1025e2b5805c631ae8dabfd3c74e2b08f349cf103"
+        },
         "reading": {
           "at": "2026-12-13T18:59:07.826Z",
           "core": "0.303.0",
@@ -9201,14 +9207,6 @@
           "items": {
             "official": "dcfa1939f63785070b69e543a2609ce70280fa72811d72d25e1cd1f081a826dc"
           }
-        },
-        "played": {
-          "at": "2026-12-13T21:40:32.629Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-dreaming-dark-mindkiller-action-primal-fear",
-          "client": "gm",
-          "rule": "4d00771ca23ade8b90009fd1025e2b5805c631ae8dabfd3c74e2b08f349cf103"
         }
       },
       "why": "Frightened plus a restriction to one of move/action/bonus action per turn; the data effect has no keys for the restriction.",
@@ -13269,6 +13267,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T21:40:32.629Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-sivis-scribe-trait-words-of-reason",
+          "client": "gm",
+          "rule": "cff0a2a57ee59e8b9c923ad05ca6f648d2cdcd21099aef4e4c383864a235f7d9"
+        },
         "reading": {
           "at": "2026-12-13T18:59:07.864Z",
           "core": "0.303.0",
@@ -13300,14 +13306,6 @@
           "items": {
             "official": "90387ae5bd6d19a7a8f81cce5348ad5fb077a95f61da853777a396f0d0735f0a"
           }
-        },
-        "played": {
-          "at": "2026-12-13T21:40:32.629Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-sivis-scribe-trait-words-of-reason",
-          "client": "gm",
-          "rule": "cff0a2a57ee59e8b9c923ad05ca6f648d2cdcd21099aef4e4c383864a235f7d9"
         }
       },
       "why": "Emanation aura giving allies advantage on saves vs charmed/frightened, off when incapacitated; data has only an empty utility template.",
@@ -13722,6 +13720,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T21:40:32.629Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-tarkanan-marauder-action-aberrant-strike",
+          "client": "gm",
+          "rule": "566d6e6eaf27695732f9a4a79c9e15a9184d02e0f140dd99568cc4fb967a27fb"
+        },
         "reading": {
           "at": "2026-12-13T18:59:07.868Z",
           "core": "0.303.0",
@@ -13753,14 +13759,6 @@
           "items": {
             "official": "02b7c5fa498d7c05d6568f6019ec31c7b92725baaf2a37cbdd8447e1756cf39d"
           }
-        },
-        "played": {
-          "at": "2026-12-13T21:40:32.629Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "efa/efa-monster-tarkanan-marauder-action-aberrant-strike",
-          "client": "gm",
-          "rule": "566d6e6eaf27695732f9a4a79c9e15a9184d02e0f140dd99568cc4fb967a27fb"
         }
       },
       "why": "Extra force damage only when the attack had advantage; data splits it into a separate damage activity with no condition.",
@@ -16675,6 +16673,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T21:40:32.629Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "efa/efa-species-khoravar-lethargy-resilience",
+          "client": "gm",
+          "rule": "a0c98843792fff5f5e5350761e1db1c1f5257cb38e253c3494516c2c0b511d07"
+        },
         "gates": {
           "at": "2026-12-13T18:59:29.398Z",
           "core": "0.303.0",
@@ -16691,14 +16697,6 @@
           "items": {
             "official": "048283b8a5d0beb6312a65c34af038269d88f6164b8234170c5493c1d089b8e7"
           }
-        },
-        "played": {
-          "at": "2026-12-13T21:40:32.629Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "efa/efa-species-khoravar-lethargy-resilience",
-          "client": "gm",
-          "rule": "a0c98843792fff5f5e5350761e1db1c1f5257cb38e253c3494516c2c0b511d07"
         }
       },
       "why": "Reaction-like choice to turn a failed save versus Unconscious into success, with limited uses; data has only a use counter, no trigger.",

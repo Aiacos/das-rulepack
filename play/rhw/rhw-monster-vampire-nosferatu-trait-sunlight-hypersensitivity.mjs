@@ -63,5 +63,7 @@ export default handWritten(json, async (h) => {
   await h.pause(3000);
   const shade = await h.hp(nosferatu);
   h.log(`after the turn start without sunlight: ${sunny.nosferatu} -> ${shade}`);
-  h.expect(shade === sunny.nosferatu, "check 4: out of sunlight its turn start costs it nothing");
+  // The nosferatu regenerates at its turn start (its own Regeneration, played by the engine): out of sunlight it may gain
+  // hit points, it must not lose any.
+  h.expect(shade >= sunny.nosferatu, "check 4: out of sunlight its turn start costs it nothing");
 });

@@ -1343,6 +1343,90 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-vampire-mind-flayer-sunlight-hypersensitivity",
+    "name": "Sunlight Hypersensitivity",
+    "page": 276,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Vampire Mind Flayer",
+    "adds": "When its turn begins while standing in sunlight, the creature is hit by the trait's own radiant damage activity.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "if": {
+            "source.inSunlight": true
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            }
+          ]
+        },
+        {
+          "on": "startOfTurn",
+          "if": {
+            "self.inSunlight": true
+          },
+          "do": [
+            {
+              "type": "damage",
+              "to": "self",
+              "activity": "rufjkuIgCP6hfvX5"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "rhw-vampire-nosferatu-sunlight-hypersensitivity",
+    "name": "Sunlight Hypersensitivity",
+    "page": 275,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Vampire Nosferatu",
+    "adds": "When its turn begins while standing in sunlight, the creature is hit by the trait's own radiant damage activity.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "if": {
+            "source.inSunlight": true
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            }
+          ]
+        },
+        {
+          "on": "startOfTurn",
+          "if": {
+            "self.inSunlight": true
+          },
+          "do": [
+            {
+              "type": "damage",
+              "to": "self",
+              "activity": "rufjkuIgCP6hfvX5"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "rhw-viktra-mordenheim-syringe",
     "name": "Syringe",
     "page": 132,
