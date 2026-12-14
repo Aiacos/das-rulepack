@@ -390,6 +390,40 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-anubarak-submerge",
+    "name": "Submerge",
+    "page": 171,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "While Anub'arak carries the Total Cover effect of his reaction, the engine plays the item's 30-point heal on him whenever his turn begins.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isDamaged",
+          "do": [
+            {
+              "type": "use",
+              "activity": "wtlL54hPDGsFzI2S"
+            }
+          ]
+        },
+        {
+          "on": "startOfTurn",
+          "via": "effect",
+          "do": [
+            {
+              "type": "damage",
+              "to": "bearer",
+              "activity": "jPGrNy2Z2aiV2prc"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "wow-anubarak-swarm-aura",
     "name": "Swarm Aura",
     "page": 171,
@@ -784,6 +818,50 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-hadronox-leech-poison",
+    "name": "Leech Poison",
+    "page": 170,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Hadronox",
+    "adds": "A creature left Poisoned by this action takes the item's own 4d6 poison activity at the start of each of its turns while it stays Poisoned.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "endOfTurn",
+          "via": "effect",
+          "do": [
+            {
+              "type": "resave"
+            }
+          ]
+        },
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "status",
+              "status": "poisoned"
+            }
+          ]
+        },
+        {
+          "on": "startOfTurn",
+          "via": "effect",
+          "do": [
+            {
+              "type": "damage",
+              "to": "bearer",
+              "activity": "8kKpAlNdLARdSlVo"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "wow-houndmaster-loksey-aura-of-loyalty",
     "name": "Aura of Loyalty",
     "page": 202,
@@ -1058,6 +1136,41 @@ export const RULES = book(BOOK, [
             {
               "type": "status",
               "status": "burning"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "wow-ragnaros-submerge",
+    "name": "Submerge",
+    "page": 249,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Ragnaros",
+    "adds": "While Ragnaros carries the Submerged effect of his reaction, the engine plays the item's fixed 30-point heal on him each time his turn begins.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isDamaged",
+          "do": [
+            {
+              "type": "use",
+              "activity": "oFAuuaf4LbvUTQv2"
+            }
+          ]
+        },
+        {
+          "on": "startOfTurn",
+          "via": "effect",
+          "do": [
+            {
+              "type": "damage",
+              "to": "bearer",
+              "activity": "fC6U99U5hu4JBeZt"
             }
           ]
         }

@@ -606,6 +606,46 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "efa-daask-bruiser-smackback",
+    "name": "Smackback",
+    "page": 58,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Daask Bruiser",
+    "adds": "Hurt by an adjacent creature, the bruiser may spend its Reaction on a melee strike with its own attack against that attacker.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isDamaged",
+          "if": {
+            "target.within": {
+              "distance": 5,
+              "units": "ft"
+            }
+          },
+          "do": [
+            {
+              "type": "use",
+              "target": "source",
+              "weapon": true
+            }
+          ]
+        },
+        {
+          "on": "isDamaged",
+          "do": [
+            {
+              "type": "use",
+              "activity": "j3fUGsDS8HiP3s8O"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "efa-dreaming-dark-infiltrator-mind-curse",
     "name": "Mind Curse",
     "page": 59,

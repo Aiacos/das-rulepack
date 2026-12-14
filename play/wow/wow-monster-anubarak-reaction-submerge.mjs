@@ -31,7 +31,7 @@ export default handWritten(json, async (h) => {
   await h.pause(800);
 
   // His reaction used during the other creature's turn (no use of the item spent): the cover effect is placed on him.
-  const used = await ctx.use({ tokenId: anub.id, itemId: ITEM, activityId: SUBMERGE, targetTokenIds: [], consume: false });
+  const used = await ctx.use({ tokenId: anub.id, itemId: ITEM, activityId: SUBMERGE, targetTokenIds: [anub.id], consume: false });
   if (used?.usageMessageId) await ctx.settle(used.usageMessageId).catch(() => null);
   const covered = await h.until(async () => h.hasStatus(anub, "coverTotal"), 16);
   h.log(`submerged: use ${used?.used !== false}, total cover ${covered}, hp ${await h.hp(anub)}`);

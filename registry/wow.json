@@ -13129,6 +13129,14 @@
           "items": {
             "official": "3c9ab4107cec6c9173c01d3572bdf91dd6820f0bd29149f0ff7490dc06ab7e52"
           }
+        },
+        "played": {
+          "at": "2026-12-14T02:00:35.653Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-anubarak-reaction-submerge",
+          "client": "gm",
+          "rule": "83f233c9838339596da157483b664ae47330817a5fbd0602195c2fa38792bca0"
         }
       },
       "why": "Reaction on bloodied or damaged: needs bloodied trigger, turn-start healing and an emerge-ending event; engine reads only is-damaged.",
@@ -13172,7 +13180,7 @@
           "leavesNote": "The reaction is still offered on any damage, not only when Bloodied; burrowing movement, cover from outside the earth, and emerging at full HP or when allies die stay with the GM."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "wow:monster:anubarak/trait/legendary-resistance",
@@ -26526,6 +26534,14 @@
           "items": {
             "official": "8c9a8c5a65933c3ca3151e0018e986843fdc8e4f3ac3d05fc811289c2b495a9d"
           }
+        },
+        "played": {
+          "at": "2026-12-14T01:56:53.568Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-hadronox-action-leech-poison",
+          "client": "gm",
+          "rule": "8f494d3f7c4125266f6413e2975972aa4db9e841763809bfac9c00bd051f234f"
         }
       },
       "why": "Start-of-turn poison damage with matching healing for Hadronox, and automatic success after a minute, are not carried by data.",
@@ -26579,7 +26595,7 @@
         },
         "origin": "Hadronox"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "wow:monster:hadronox/action/multiattack",
@@ -42643,6 +42659,14 @@
           "items": {
             "official": "20a01b46af4ebce3cda6660c983b44aa8c1429f721500147f26e10a130a2e374"
           }
+        },
+        "played": {
+          "at": "2026-12-14T01:58:58.060Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-ragnaros-reaction-submerge",
+          "client": "gm",
+          "rule": "7eab2818c20e925c0c200a828b671ebadf251fb1bd93e701cbf761eb5573ba47"
         }
       },
       "why": "Cover while submerged, per-turn healing amount and the emerge conditions are not in the data; only the trigger is read.",
@@ -42687,7 +42711,7 @@
         },
         "origin": "Ragnaros"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "wow:monster:ragnaros/trait/empowered-burning",

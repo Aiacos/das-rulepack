@@ -45,6 +45,7 @@ export const TABLE = Object.freeze(Object.fromEntries(RULES.filter(rule => rule.
 
 /** Document id → identifier, for the items of the rules above whose own identifier is not theirs; passed as `sources`. */
 export const SOURCES = Object.freeze({
+  "0IQFCyAZus7Tf5lM": "wow-anubarak-submerge",
   "0cJitouE00FEAWbI": "rhw-strahd-von-zarovich-multiattack",
   "0lF8tksd8h6IQUZF": "rhw-azalin-rex-paralyzing-touch",
   "0vCSZRMl5ChbM0mF": "wow-foreman-rhahkzor-whirlwind-maul",
@@ -105,6 +106,8 @@ export const SOURCES = Object.freeze({
   "NougO4ghmlVxJCDo": "rhw-relentless-nightmare-multiattack",
   "ObipnuT0vRiBo1lM": "rhw-greater-star-spawn-emissary-unearthly-bile",
   "Ok0SNjp30aj3jYkx": "rhw-saidra-dhonaire-multiattack",
+  "P8qnWxCkYvJuGtZC": "wow-ragnaros-submerge",
+  "QbuFJE5X9P7Z5n4Y": "wow-hadronox-leech-poison",
   "R20IM40W2viZ3oRo": "wow-ragnaros-master-of-flames",
   "RanU7yDrlCTfn6Go": "rhw-inquisitor-of-the-sword-metabolic-control",
   "Rha7Aaoc8aTqUXEX": "efa-lyrandar-scion-thunderbolt",
@@ -158,6 +161,7 @@ export const SOURCES = Object.freeze({
   "jb0lrORzTp8wh9SQ": "tce-dancing-item-irrepressible-dance",
   "jr6TkHSsoKgb5G31": "efa-cannith-artificer-battering-mace",
   "jxgxAAZwilJRNWrA": "rhw-vampire-mind-flayer-sunlight-hypersensitivity",
+  "kejJnh4eA9NUFFVd": "efa-daask-bruiser-smackback",
   "lQejcNiAniKkjxS1": "rhw-ez-davenir-curse-of-the-all-seeing-eye",
   "lqG4KueiyzdOy01v": "xmm-treant-animate-trees",
   "lsj5VcvkX5og6qge": "wow-baron-silverlaine-odos-blinding-shadows",

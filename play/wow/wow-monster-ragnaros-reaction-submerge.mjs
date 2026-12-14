@@ -32,10 +32,14 @@ export default handWritten(json, async (h) => {
 
   // His reaction used during the other creature's turn, aimed at himself (no use of the item spent): its effect lands on him.
   const fresh = await h.fresh(rag);
+  // The effect is known by the name the item gives it: an effect placed by the engine carries its origin in its system data,
+  // which the listing of a token's effects does not always give back.
+  const effectName = await h.script(`return ${h.actorOf(rag)}?.items.get(${JSON.stringify(ITEM)})?.effects.contents[0]?.name ?? null;`);
   const used = await ctx.use({ tokenId: rag.id, itemId: ITEM, activityId: SUBMERGE, targetTokenIds: [rag.id], consume: false });
   if (used?.usageMessageId) await ctx.settle(used.usageMessageId).catch(() => null);
   let placed = [];
-  await h.until(async () => (placed = (await fresh()).filter((e) => String(e?.origin ?? "").includes(`Item.${ITEM}`))).length > 0, 16);
+  await h.until(async () => (placed = (await fresh()).filter((e) => (!!effectName && e?.name === effectName)
+    || String(e?.origin ?? "").includes(`Item.${ITEM}`))).length > 0, 16);
   h.log(`submerged: use ${used?.used !== false}, effects ${placed.map((e) => e?._id ?? e?.id).join(",") || "none"}, hp ${await h.hp(rag)}`);
   h.expect(placed.length === 1, "check 1: the reaction places its Submerged effect on Ragnaros");
 

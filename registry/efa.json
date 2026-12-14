@@ -8375,6 +8375,14 @@
           "items": {
             "official": "775cfa8426283287783805b1343cdd049bef8512afbe2a3f2dfbc2e58ce70ca5"
           }
+        },
+        "played": {
+          "at": "2026-12-14T01:53:05.067Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "efa/efa-monster-daask-bruiser-reaction-smackback",
+          "client": "gm",
+          "rule": "413da3fe4514f7d24bf0826bc2ec0981560ef6247d2efcf6330bafd212816817"
         }
       },
       "why": "Reaction triggered by taking damage from a creature within 5 ft, making a free attack at the triggerer; data has an empty utility.",
@@ -8424,7 +8432,7 @@
         },
         "origin": "Daask Bruiser"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "efa:monster:daask-bruiser/trait/blood-frenzy",
