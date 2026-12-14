@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Monster Manual (2024): 38 played rules replayed and recorded on DAS · Core 0.304.0 (the 35 whose reading of the
+  engine dated from 0.290.0, and three of the 0.8.18 round); all held.
+- Adventures in Faerûn: the text of two monster features corrected by the tag fix of 0.8.18 (dated as changed).
+
 ## 0.8.18 — 2026-12-14 (beta)
 
 Released at the owner's request for the Monster Manual (2024) round, although the book is not complete (principle 19):
