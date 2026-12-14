@@ -1061,6 +1061,29 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-necrichor-blood-puppeteering",
+    "name": "Blood Puppeteering",
+    "page": null,
+    "kind": "monster",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwNecrichor0000.fiw80gvKH0lptwqZ"
+    },
+    "handledIn": "table",
+    "origin": "Necrichor",
+    "adds": "The possession only takes hold of a creature at half its hit points or fewer, and it ends as soon as the possessed creature drops to 0 hit points.",
+    "entry": {
+      "effectsIf": {
+        "target.bloodied": true
+      },
+      "endsWhen": {
+        "zeroHp": "bearer"
+      }
+    }
+  },
+
+  {
     "identifier": "rhw-priest-of-osybus-soul-tattoo",
     "name": "Soul Tattoo",
     "page": null,

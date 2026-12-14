@@ -26167,24 +26167,25 @@
           }
         },
         "reading": {
-          "at": "2026-12-13T20:05:06.176Z",
+          "at": "2026-12-14T03:01:00.473Z",
           "core": "0.303.0",
-          "rule": "2651f1b8ed88fddecd47bc8cb6be1d707bf4bcd12cb4769c476265adb872b9c0",
+          "rule": "d52c835ef4441de2b1d47829f809c16d0c34b4e56555f07a6f6ba7994d491da7",
           "item": "05247800dc78213b0e273a219c016e21abf9de58747eb045c419b16966e11b47",
-          "delta": [],
-          "same": [],
-          "changes": [
-            "targets"
+          "delta": [
+            "effectsIf",
+            "endsWhen"
           ],
+          "same": [],
+          "changes": [],
           "triggers": "none",
           "original": "blood-puppeteering",
           "carried": [],
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-13T20:05:06.176Z",
+          "at": "2026-12-14T03:01:00.473Z",
           "core": "0.303.0",
-          "rule": "2651f1b8ed88fddecd47bc8cb6be1d707bf4bcd12cb4769c476265adb872b9c0",
+          "rule": "d52c835ef4441de2b1d47829f809c16d0c34b4e56555f07a6f6ba7994d491da7",
           "emits": "96f75417fa9897fb0953713aea30cb92bc7248222a5e9eceb86bf1bf11e3a09c",
           "passed": [
             "schema",
@@ -26197,6 +26198,14 @@
           "items": {
             "official": "05247800dc78213b0e273a219c016e21abf9de58747eb045c419b16966e11b47"
           }
+        },
+        "played": {
+          "at": "2026-12-14T03:07:12.992Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-necrichor-action-blood-puppeteering",
+          "client": "gm",
+          "rule": "d52c835ef4441de2b1d47829f809c16d0c34b4e56555f07a6f6ba7994d491da7"
         }
       },
       "why": "Possession on failed save with end conditions and control of the body; engine reads immunity marks but not the possession lifecycle.",
@@ -26206,42 +26215,26 @@
       },
       "rule": {
         "handledIn": "table",
-        "adds": "Only a creature at half its hit points or fewer can be taken over; anyone above that is left out with no save and no effect.",
+        "adds": "The possession only takes hold of a creature at half its hit points or fewer, and it ends as soon as the possessed creature drops to 0 hit points.",
         "entry": {
-          "targets": {
-            "unaffectedIf": {
-              "any": [
-                {
-                  "any": [
-                    {
-                      "target.creatureType": "construct"
-                    },
-                    {
-                      "target.creatureType": "undead"
-                    }
-                  ]
-                },
-                {
-                  "target.hasMark": "immune:blood-puppeteering"
-                },
-                {
-                  "target.bloodied": false
-                }
-              ]
-            }
+          "effectsIf": {
+            "target.bloodied": true
+          },
+          "endsWhen": {
+            "zeroHp": "bearer"
           }
         },
         "origins": [
           "official"
         ],
         "engineered": {
-          "by": "engineer-opus-rhw-r5-02",
-          "at": "2026-12-13T20:04:43.261Z",
-          "leavesNote": "The necrichor vanishing and reappearing, control of the body, its untargetability, borrowed scores, the ending at 0 HP or by its choice, and immunity after a possession stay manual."
+          "by": "engineer-opus-rhw-r22-01",
+          "at": "2026-12-14T03:00:50.438Z",
+          "leavesNote": "Picking only a Bloodied target, the necrichor vanishing and reappearing, body control, untargetability, borrowed scores, leaving by bonus action, and immunity after possession stay manual."
         },
         "origin": "Necrichor"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "rhw:monster:necrichor/action/multiattack",
@@ -34305,6 +34298,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T01:42:43.360Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-vampire-mind-flayer-trait-sunlight-hypersensitivity",
+          "client": "gm",
+          "rule": "085bdc8c8f76ef981ed3e3052aa0b04c66cf8300a7ae682b877758466bd7c312"
+        },
         "reading": {
           "at": "2026-12-14T01:32:23.029Z",
           "core": "0.303.0",
@@ -34336,14 +34337,6 @@
           "items": {
             "official": "657fb1af1132e0c642cc1465ec82876d3c486864189e3ef5f8441f5f4bb90afd"
           }
-        },
-        "played": {
-          "at": "2026-12-14T01:42:43.360Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-vampire-mind-flayer-trait-sunlight-hypersensitivity",
-          "client": "gm",
-          "rule": "085bdc8c8f76ef981ed3e3052aa0b04c66cf8300a7ae682b877758466bd7c312"
         }
       },
       "why": "Start-of-turn sunlight damage is not carried by engine reading nor data amount; disadvantage already read.",
@@ -34877,6 +34870,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T01:46:10.614Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-vampire-nosferatu-trait-sunlight-hypersensitivity",
+          "client": "gm",
+          "rule": "fc5ed62151deeff3e1c0af258696348303e4d108a95341fd70df67a92e3131ed"
+        },
         "reading": {
           "at": "2026-12-14T01:32:23.032Z",
           "core": "0.303.0",
@@ -34908,14 +34909,6 @@
           "items": {
             "official": "d9855eb680fe1dcef0509f0e4f6a019795e9006ce884a301f174ed539c038e18"
           }
-        },
-        "played": {
-          "at": "2026-12-14T01:46:10.614Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-vampire-nosferatu-trait-sunlight-hypersensitivity",
-          "client": "gm",
-          "rule": "fc5ed62151deeff3e1c0af258696348303e4d108a95341fd70df67a92e3131ed"
         }
       },
       "why": "Engine reads the disadvantage parts; start-of-turn damage only when in sunlight is not carried",

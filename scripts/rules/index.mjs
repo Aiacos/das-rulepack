@@ -153,6 +153,7 @@ export const SOURCES = Object.freeze({
   "esYBaygflUwoZ438": "rhw-reanimated-companion-dreadful-swipe",
   "fcPBMuApJiupWczg": "rhw-ramya-vasavadan-words-of-silence",
   "fhCQRM6BzKY0CRdG": "fraif-spirit-dragon-wyrmling-time-warping-breath",
+  "fiw80gvKH0lptwqZ": "rhw-necrichor-blood-puppeteering",
   "gWAPuZ57SvaiSNck": "wow-blue-dragonflight-whelp-spellfreeze-breath",
   "ga8EjLxOh3HQeKuj": "xmm-octopus-ink-cloud",
   "gfaFpB35VhOCHPHh": "wow-pandarian-dragon-turtle-bite",

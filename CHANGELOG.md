@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## 0.8.13 — 2026-12-14 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). 550 rules (488 played, 62 validated only).
+
+- Ravenloft: The Horrors Within: Blood Puppeteering (Necrichor). The earlier rule changed what the engine reads and was
+  held; with the owner's go-ahead it is replaced by one that only adds: the possession takes only a Bloodied creature and
+  ends when that creature drops to 0 hit points. Played on DAS · Core 0.303.0 (two of its three checks fail without it).
+
 ## 0.8.12 — 2026-12-14 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). 549 rules (487 played, 62 validated only).
