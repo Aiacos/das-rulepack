@@ -29,8 +29,12 @@ export default handWritten(json, async (h) => {
     for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
       const to = { x: from.x + dx * n * g, y: from.y + dy * n * g };
       if (!inside(to)) continue;
-      if (rest.some((o) => o._source.x < to.x + w * g && to.x < o._source.x + (o.width ?? 1) * g
-        && o._source.y < to.y + w * g && to.y < o._source.y + (o.height ?? 1) * g)) continue;
+      // No token on any square of the way either: Foundry cuts the move at a creature's space (seen 2026-12-14).
+      const hit = (p) => rest.some((o) => o._source.x < p.x + w * g && p.x < o._source.x + (o.width ?? 1) * g
+        && o._source.y < p.y + w * g && p.y < o._source.y + (o.height ?? 1) * g);
+      let blocked = false;
+      for (let i = 1; i <= n; i++) if (hit({ x: from.x + dx * i * g, y: from.y + dy * i * g })) { blocked = true; break; }
+      if (blocked) continue;
       if (CONFIG.Canvas.polygonBackends.move.testCollision(mid(from), mid(to), { type: "move", mode: "any" })) continue;
       // The engine takes the square under a large token's middle: one square in for a token three squares wide.
       const k = Math.floor((w - 1) / 2) * g;

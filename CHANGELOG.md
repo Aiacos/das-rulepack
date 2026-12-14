@@ -2,9 +2,15 @@
 
 ## Unreleased
 
+## 0.8.16 — 2026-12-14 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). 604 rules (544 played, 60 validated only).
+
 - World of Warcraft: three rules written for 0.8.15 and held back there are now played and emitted: Touch of the Grave
   (Forsaken), Entropic Embrace, and the Heroic Leap of Scarlet Champion Herod. The first two were stopped only by a sound a
   third-party animation module could not load; the leap's scenario jumped through another creature's space.
+- The five Monster Manual Leap rules (Bulette, Bulette Pup, Bullywug Bog Sage, Bullywug Warrior, Giant Ape), last played
+  on DAS · Core 0.290.0, are played again on 0.303.0. Their scenarios now look for a landing lane with no creature on it.
 
 ## 0.8.15 — 2026-12-14 (beta)
 
