@@ -2621,13 +2621,6 @@
     "confidence": 0.8
   },
   {
-    "key": "wow:monster:abomination/action/crush",
-    "reason": "person",
-    "by": "drafter-w14-27",
-    "why": "the item's effect grapples any size; limiting it to Large or smaller needs unlinking it, which no key does on a monster",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:monster:alzzin-the-wildshaper/mythic/wrath-of-mardum",
     "reason": "person",
     "by": "drafter-wow5-06",
@@ -2639,13 +2632,6 @@
     "reason": "person",
     "by": "drafter-w14-27",
     "why": "a summoned object with its own statistics and an action ban around it: no drafter key",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:bear-form/action/mangle",
-    "reason": "person",
-    "by": "drafter-w14-27",
-    "why": "the attack lacks its damage dice and scaling; a data fix is not allowed on a monster feature",
     "confidence": 0.85
   },
   {
@@ -2870,13 +2856,6 @@
     "reason": "person",
     "by": "drafter-wow5-08",
     "why": "cutting the hit's damage by a flat amount has no drafter key (reduce is not admitted); the splash is the engine's reading",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:undead-steed/action/otherworldly-slam",
-    "reason": "person",
-    "by": "drafter-wow5-08",
-    "why": "the damage adds the summoning spell's level: a data matter, and no key adds a bonus to the attack's damage",
     "confidence": 0.85
   },
   {

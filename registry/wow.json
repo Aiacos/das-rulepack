@@ -583,9 +583,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14b",
+          "at": "2026-12-14T09:25:20.262Z",
+          "confidence": 0.8,
+          "first": {
+            "by": "triage-w14-32",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-12",
+            "confidence": 0.75
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Ability bump and granted spells cast once per long rest are character building; the granted spells resolve through their own items, nothing else acts in combat.",
+      "state": "triaged"
     },
     {
       "key": "wow:feat:stagger-and-sway",
@@ -720,9 +736,73 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14b",
+          "at": "2026-12-14T09:25:21.463Z",
+          "confidence": 0.7,
+          "keys": [
+            "triggers"
+          ],
+          "first": {
+            "by": "triage-w14-33",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-13",
+            "confidence": 0.65
+          },
+          "via": "third-reading"
+        },
+        "played": {
+          "at": "2026-12-14T09:42:45.049Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feature-barbarian-path-of-the-elements-10-primordial-bond",
+          "client": "gm",
+          "rule": "a34f201dccf82a9f53cc25bea1316cfb72abe18258a594292a564278a8094ebe"
+        },
+        "gates": {
+          "at": "2026-12-14T09:27:45.153Z",
+          "core": "0.303.0",
+          "rule": "a34f201dccf82a9f53cc25bea1316cfb72abe18258a594292a564278a8094ebe",
+          "emits": "5e484a0929d5ea24dac7898924ae001f701bfaa86e261743e241e6684861de54",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "7fc0e0601905f910376622f1936f56db68803ed8b15f53f17e9a795c0cef400a"
+          }
+        }
+      },
+      "why": "Official effect gives the three resistances but is a manual non-transfer effect; nothing ties it to Rage or ends it when Rage ends.",
+      "rule": {
+        "handledIn": "table",
+        "adds": "The item's three elemental resistances are placed on the barbarian when Rage starts and removed when it ends.",
+        "entry": {
+          "duringRage": {
+            "post": [
+              "8BrCWtH3kYbkESmD"
+            ],
+            "copiesEnd": true
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r14o-01",
+          "at": "2026-12-14T09:27:34.039Z"
+        },
+        "origin": "Path of the Elements 10"
+      },
+      "state": "played"
     },
     {
       "key": "wow:feature:barbarian/path-of-the-elements/14/elemental-overload",
@@ -2631,6 +2711,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T07:08:55.056Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feature-paladin-oath-of-the-ebon-blade-7-aura-of-deathly-endurance",
+          "client": "gm",
+          "rule": "b86171aa111fc9f8a17378330fcba2373d3d40894ec05307d553800fe54f2272"
+        },
         "gates": {
           "at": "2026-12-14T03:58:51.857Z",
           "core": "0.303.0",
@@ -2647,14 +2735,6 @@
           "items": {
             "official": "c4ff8f2c094c6e1f71a6fcd0e3555a49d0bfeb70dcb40495a792a222fbbf00e7"
           }
-        },
-        "played": {
-          "at": "2026-12-14T07:08:55.056Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-feature-paladin-oath-of-the-ebon-blade-7-aura-of-deathly-endurance",
-          "client": "gm",
-          "rule": "b86171aa111fc9f8a17378330fcba2373d3d40894ec05307d553800fe54f2272"
         }
       },
       "why": "Aura grants resistance to allies while in the aura; the data only places a template.",
@@ -3013,6 +3093,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T07:10:18.202Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feature-paladin-oath-of-the-holy-7-lightbringers-aura",
+          "client": "gm",
+          "rule": "3d61d2e3ccacc6ad96fe04b3908782d6ce0d08f8fb34effc8b29d0d5d476974b"
+        },
         "gates": {
           "at": "2026-12-14T03:58:51.857Z",
           "core": "0.303.0",
@@ -3029,14 +3117,6 @@
           "items": {
             "official": "89a4261f5caeff2d03e0016d7260d7281dc9346a4f5f07d76f48752a571d8b62"
           }
-        },
-        "played": {
-          "at": "2026-12-14T07:10:18.202Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-feature-paladin-oath-of-the-holy-7-lightbringers-aura",
-          "client": "gm",
-          "rule": "3d61d2e3ccacc6ad96fe04b3908782d6ce0d08f8fb34effc8b29d0d5d476974b"
         }
       },
       "why": "Extra healing only for bloodied creatures in the aura on healing spells; data heal is unconditional.",
@@ -3155,6 +3235,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:03:55.453Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feature-ranger-demon-hunter-15-soul-shatter",
+          "client": "gm",
+          "rule": "060755cd355b28beb1e403fcf624c13d5ee47b7232aee13ffdee75315da45dfb"
+        },
         "gates": {
           "at": "2026-12-14T03:58:51.858Z",
           "core": "0.303.0",
@@ -3171,14 +3259,6 @@
           "items": {
             "official": "675d6279c5b6cc68e689abd73ce2ef69083600ba7d91b995024249c8bac5dfec"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:03:55.453Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-feature-ranger-demon-hunter-15-soul-shatter",
-          "client": "gm",
-          "rule": "060755cd355b28beb1e403fcf624c13d5ee47b7232aee13ffdee75315da45dfb"
         }
       },
       "why": "Raises Soul Cleave damage and regains a fragment on initiative if empty; only the regain is modelled.",
@@ -3316,6 +3396,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:05:34.647Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feature-ranger-demon-hunter-3-soul-fragments",
+          "client": "gm",
+          "rule": "8bb863dcba3e372a70528b476a41b04fe02b6769f45a3913c02c9f1a623fadaf"
+        },
         "gates": {
           "at": "2026-12-14T03:58:51.859Z",
           "core": "0.303.0",
@@ -3332,14 +3420,6 @@
           "items": {
             "official": "65a221d7849a13b6428b33b88bf58119f6d278d6cfa37206d37842a4a0a05470"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:05:34.647Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-feature-ranger-demon-hunter-3-soul-fragments",
-          "client": "gm",
-          "rule": "8bb863dcba3e372a70528b476a41b04fe02b6769f45a3913c02c9f1a623fadaf"
         }
       },
       "why": "Activities cover casts, cleave save and regain, but once-per-turn limit, fragment count per rest and scaling, and the teleport-back rule are not carried.",
@@ -4431,6 +4511,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:07:33.847Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-item-cinnamon-dragon",
+          "client": "gm",
+          "rule": "94d8705d1cf9738076c1ed02ad145f2fd093ff01988a3868eebc7d43457f3fe2"
+        },
         "gates": {
           "at": "2026-12-14T03:58:51.862Z",
           "core": "0.303.0",
@@ -4447,14 +4535,6 @@
           "items": {
             "official": "3b67169601f31b8d98d3f3e7a7b716ca95760da7fc64a058565299932d2570ff"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:07:33.847Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-item-cinnamon-dragon",
-          "client": "gm",
-          "rule": "94d8705d1cf9738076c1ed02ad145f2fd093ff01988a3868eebc7d43457f3fe2"
         }
       },
       "why": "Cone save exists but the damage amount (martial-arts die formula) is empty and the poisoned-until-next-turn effect is not carried; data fix.",
@@ -4855,6 +4935,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:08:46.602Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-item-doomhammer",
+          "client": "gm",
+          "rule": "8cb00078450d515ca7e239d37b2562cd19a8d9965ecba5d6028b306c1f7cc8a4"
+        },
         "gates": {
           "at": "2026-12-14T03:58:51.864Z",
           "core": "0.303.0",
@@ -4871,14 +4959,6 @@
           "items": {
             "official": "d869ee2ff96097543631643da9bf6db23cf71d07a85024bd7395099c31dfdf75"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:08:46.602Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-item-doomhammer",
-          "client": "gm",
-          "rule": "8cb00078450d515ca7e239d37b2562cd19a8d9965ecba5d6028b306c1f7cc8a4"
         }
       },
       "why": "Rage-linked doubled speed and extra Attack action, plus Reaction negating lightning damage to others, are not fully expressed by data.",
@@ -5045,6 +5125,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:09:52.379Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-item-drunkards-luck",
+          "client": "gm",
+          "rule": "cd88503518fc7dceab2046a63fd31aa13cd4e729fef3cc8e78b3004b19f501e5"
+        },
         "gates": {
           "at": "2026-12-14T03:58:51.864Z",
           "core": "0.303.0",
@@ -5061,14 +5149,6 @@
           "items": {
             "official": "7002b1b9853d35fd9cce88e6891aed132aaa3b4b2141809ec756499256d4a343"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:09:52.379Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-item-drunkards-luck",
-          "client": "gm",
-          "rule": "cd88503518fc7dceab2046a63fd31aa13cd4e729fef3cc8e78b3004b19f501e5"
         }
       },
       "why": "Grants inspiration and lets the bearer self-award it on a roll; the drink activities carry no effect for either.",
@@ -5323,9 +5403,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14b",
+          "at": "2026-12-14T09:25:22.645Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-35",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-14",
+            "confidence": 0.6
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Official gives a 60 ft fly speed effect from a magic action with a use and a restore activity standing in for the lockout; the rest is movement handled by hand.",
+      "state": "triaged"
     },
     {
       "key": "wow:item:figurine-of-wondrous-power-jeweled-panther",
@@ -5443,9 +5539,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14b",
+          "at": "2026-12-14T09:25:22.645Z",
+          "confidence": 0.85,
+          "first": {
+            "by": "triage-w14-35",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-14",
+            "confidence": 0.7
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Official summon activity with a fly speed enhancement and uses that model the two-day wait; nothing in the text needs more. ddb-importer has no panther match.",
+      "state": "triaged"
     },
     {
       "key": "wow:item:fishing-resource-endgame-common",
@@ -5884,6 +5996,14 @@
             }
           }
         },
+        "played": {
+          "at": "2026-12-14T05:11:05.735Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-item-flask-of-the-titans",
+          "client": "gm",
+          "rule": "50acb5a3585cc73cd89493acbbc6ce7a302ce64a5a4fc0cd46d5c90fb873ce0a"
+        },
         "gates": {
           "at": "2026-12-14T03:58:51.865Z",
           "core": "0.303.0",
@@ -5900,14 +6020,6 @@
           "items": {
             "official": "7c9cb7055dfb71aad0618a68fc8fefcf5efa4c81d1fb6db068ec15521b88da63"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:11:05.735Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-item-flask-of-the-titans",
-          "client": "gm",
-          "rule": "50acb5a3585cc73cd89493acbbc6ce7a302ce64a5a4fc0cd46d5c90fb873ce0a"
         }
       },
       "rule": {
@@ -6064,6 +6176,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:41:49.513Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-item-frostmourne",
+          "client": "gm",
+          "rule": "5b59001f3057dff77a57f9ce014ee6be97365f8c8f2ea6e2e05f507a8f5825af"
+        },
         "gates": {
           "at": "2026-12-14T03:58:51.866Z",
           "core": "0.303.0",
@@ -6080,14 +6200,6 @@
           "items": {
             "official": "0e9412f26a43ddcdf20fab2837ecf0c3fb8c7486bd78e09301f8a1b28988b490"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:41:49.513Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-item-frostmourne",
-          "client": "gm",
-          "rule": "5b59001f3057dff77a57f9ce014ee6be97365f8c8f2ea6e2e05f507a8f5825af"
         }
       },
       "why": "Aura benefits for undead allies and cold immunity, extra cold damage and kill rider need declarative rules beyond the data.",
@@ -6298,9 +6410,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14b",
+          "at": "2026-12-14T09:25:22.645Z",
+          "confidence": 0.8,
+          "first": {
+            "by": "triage-w14-35",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-14",
+            "confidence": 0.65
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Official has the attunement save with psychic damage, Truesight and alignment as transfer effect, the dawn command check and charge-costed casts; the rest is DM narrative.",
+      "state": "triaged"
     },
     {
       "key": "wow:item:herbalism-resource-endgame-common",
@@ -6875,6 +7003,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:13:55.093Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-item-judgment-armor",
+          "client": "gm",
+          "rule": "02675779e2614bcd3ccdbe2aec08dd9b57712e060d6373e8b8bce73582a32366"
+        },
         "gates": {
           "at": "2026-12-14T03:58:51.867Z",
           "core": "0.303.0",
@@ -6891,14 +7027,6 @@
           "items": {
             "official": "747d2a099b95a15c1183ed3b752d514d49f6e61b68ef488436ad9a88a48da046"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:13:55.093Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-item-judgment-armor",
-          "client": "gm",
-          "rule": "02675779e2614bcd3ccdbe2aec08dd9b57712e060d6373e8b8bce73582a32366"
         }
       },
       "why": "Item has no activities or effects; the two spell-like protections and the Paladin aura extension are missing.",
@@ -8274,10 +8402,24 @@
           "confidence": 0.8,
           "keys": [
             "triggers"
-          ]
+          ],
+          "reread": {
+            "by": "reread-i14c",
+            "at": "2026-12-14T09:46:25.799Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "unexpressed": [
+              "table-ruling"
+            ]
+          }
         }
       },
       "why": "Die pool sized by Wisdom and Monk level, spent as a bonus on each healing event; data heal has no amount and no pool.",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -8484,6 +8626,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:15:11.763Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-item-rod-of-the-sleepwalker",
+          "client": "gm",
+          "rule": "a62a57999cbbc7700e9ad901f6065f1b76090de9c6af88297d501104567e1219"
+        },
         "gates": {
           "at": "2026-12-14T03:58:51.868Z",
           "core": "0.303.0",
@@ -8500,14 +8650,6 @@
           "items": {
             "official": "237e6b1d8340083d02999d4fb32e14783200f734a98f5c21e47fecd2d4c2791d"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:15:11.763Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-item-rod-of-the-sleepwalker",
-          "client": "gm",
-          "rule": "a62a57999cbbc7700e9ad901f6065f1b76090de9c6af88297d501104567e1219"
         }
       },
       "why": "Modified Dominate Monster: concentration duration, auto-success for non-sleepers or exhaustion-immune, memory loss; cast activity alone omits them.",
@@ -10076,15 +10218,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "data",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-37",
-          "at": "2026-12-01T10:51:55.285Z",
-          "confidence": 0.7
+          "by": "rule",
+          "at": "2026-12-14T09:46:25.799Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Grapple/restrain is applied by the effect but nothing limits it to Large or smaller targets; escape check present.",
+            "triaged": {
+              "by": "triage-w14-37",
+              "at": "2026-12-01T10:51:55.285Z",
+              "confidence": 0.7
+            }
+          },
+          "reread": {
+            "by": "reread-i14c",
+            "at": "2026-12-14T09:46:25.799Z",
+            "confidence": 0.72,
+            "view": {
+              "core": "0.303.0",
+              "sha": "5b70a40c126d5f520fe2b5a12406ba399c0f3ecebf593468cccc9b954f14bc59"
+            },
+            "covered": true,
+            "coveredBy": "data",
+            "second": {
+              "by": "reread-w14d",
+              "at": "2026-12-14T09:50:42.250Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "5b70a40c126d5f520fe2b5a12406ba399c0f3ecebf593468cccc9b954f14bc59"
+              },
+              "covered": true,
+              "coveredBy": "data"
+            }
+          }
         }
       },
-      "why": "Grapple/restrain is applied by the effect but nothing limits it to Large or smaller targets; escape check present.",
+      "why": "DAS · Core plays this item's own activities and effects and a reader found they do all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -10622,6 +10794,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:21:17.225Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-akumai-action-multiattack",
+          "client": "gm",
+          "rule": "60f325b4d79f677f1c6680d14bd02857bfe0577a15ab91030d892f3a8715716d"
+        },
         "reading": {
           "at": "2026-12-14T04:25:20.741Z",
           "core": "0.303.0",
@@ -10653,14 +10833,6 @@
           "items": {
             "official": "019c483b6dc93167071e856ca72bf0d71e831841bcb287f7fd63e1dbed695d64"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:21:17.225Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-akumai-action-multiattack",
-          "client": "gm",
-          "rule": "60f325b4d79f677f1c6680d14bd02857bfe0577a15ab91030d892f3a8715716d"
         }
       },
       "why": "Number of attacks varies with the count of heads, so a variable multiattack.",
@@ -13572,9 +13744,57 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "why": "Speed effect exists but no duration in the data; it should end at the start of the caster's next turn (effectEnds casterTurnStart).",
+      "hint": "beyond-engine",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14a",
+          "at": "2026-12-14T09:24:54.607Z",
+          "confidence": 0.75,
+          "first": {
+            "by": "triage-w14-38",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-15",
+            "confidence": 0.6
+          },
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-i14c",
+            "at": "2026-12-14T09:46:25.799Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": true,
+            "coveredBy": "data",
+            "second": {
+              "by": "reread-w14d",
+              "at": "2026-12-14T09:50:42.250Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              },
+              "covered": false,
+              "beyond": [
+                {
+                  "given": {
+                    "roll": "hit"
+                  },
+                  "expect": {
+                    "ends": "casterTurnStart"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "state": "triaged"
     },
     {
       "key": "wow:monster:anubarak/action/icy-claw",
@@ -14511,6 +14731,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:15:42.574Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-arcanist-doan-trait-arcane-bubble",
+          "client": "gm",
+          "rule": "6f23fd0bf46d5f8c59f1faefab49aeec9411ee76c93f6a0900316d4011aa97e2"
+        },
         "reading": {
           "at": "2026-12-14T04:12:49.673Z",
           "core": "0.303.0",
@@ -14543,14 +14771,6 @@
           "items": {
             "official": "6655f205b161cf03edb02c5b623c4311cf6f41c16f0303148210f10b3af0a3b5"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:15:42.574Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-arcanist-doan-trait-arcane-bubble",
-          "client": "gm",
-          "rule": "6f23fd0bf46d5f8c59f1faefab49aeec9411ee76c93f6a0900316d4011aa97e2"
         }
       },
       "why": "Zero-HP replacement with HP reset, damage immunity until next turn and one-hour unlock; needs a trigger and ending event.",
@@ -14986,6 +15206,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T07:30:27.512Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-baron-ashbury-trait-dark-archangel-form",
+          "client": "gm",
+          "rule": "a817547e83b2a10aed3438056bfe9533589d147702c42ebc49269cb26f868c8f"
+        },
         "reading": {
           "at": "2026-12-14T04:12:49.676Z",
           "core": "0.303.0",
@@ -15018,14 +15246,6 @@
           "items": {
             "official": "22706bb302e96ef53f8bb66b43db5ce79ab7690ee1a55280b41d0b00d0d1b525"
           }
-        },
-        "played": {
-          "at": "2026-12-14T07:30:27.512Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-baron-ashbury-trait-dark-archangel-form",
-          "client": "gm",
-          "rule": "a817547e83b2a10aed3438056bfe9533589d147702c42ebc49269cb26f868c8f"
         }
       },
       "why": "Zero-HP replacement with HP reset, fly speed and a one-hour unlock of another action; trigger and expiry missing.",
@@ -15087,9 +15307,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14a",
+          "at": "2026-12-14T09:24:54.607Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-38",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-15",
+            "confidence": 0.7
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Availability gate for a mythic option based on an earlier form change; no roll or effect, left to the GM.",
+      "state": "triaged"
     },
     {
       "key": "wow:monster:baron-silverlaine/action/multiattack",
@@ -15607,15 +15843,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "data",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-39",
-          "at": "2026-12-01T10:51:56.422Z",
-          "confidence": 0.78
+          "by": "rule",
+          "at": "2026-12-14T09:26:48.708Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack damage has no dice or ability and level scaling in the data; a data fix is needed",
+            "triaged": {
+              "by": "triage-w14-39",
+              "at": "2026-12-01T10:51:56.422Z",
+              "confidence": 0.78
+            }
+          },
+          "reread": {
+            "by": "reread-i14a",
+            "at": "2026-12-14T09:26:48.708Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": true,
+            "coveredBy": "data",
+            "second": {
+              "by": "reread-i14b",
+              "at": "2026-12-14T09:27:55.101Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              },
+              "covered": true,
+              "coveredBy": "data"
+            }
+          }
         }
       },
-      "why": "Attack damage has no dice or ability and level scaling in the data; a data fix is needed",
+      "why": "DAS · Core plays this item's own activities and effects and a reader found they do all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -15700,9 +15966,46 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "why": "Heal activity has a temp HP part with no amount; it needs five per slot level spent (data fix).",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14a",
+          "at": "2026-12-14T09:24:54.607Z",
+          "confidence": 0.75,
+          "first": {
+            "by": "triage-w14-39",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-15",
+            "confidence": 0.65
+          },
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-i14c",
+            "at": "2026-12-14T09:46:25.799Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": true,
+            "coveredBy": "data",
+            "second": {
+              "by": "reread-w14d",
+              "at": "2026-12-14T09:50:42.250Z",
+              "confidence": 0.6,
+              "view": {
+                "core": "0.303.0",
+                "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              },
+              "outcome": "second-unsure"
+            }
+          }
+        }
+      },
+      "state": "triaged"
     },
     {
       "key": "wow:monster:bear-form/reaction/growl",
@@ -19390,10 +19693,26 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "none",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14a",
+          "at": "2026-12-14T09:24:54.607Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-40",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-15",
+            "confidence": 0.65
+          },
+          "via": "third-reading"
+        }
+      },
       "hint": "core-generic",
-      "state": "inventoried"
+      "why": "Engine reads no opportunity attacks for the user; the allies' reaction is movement only, with no roll or effect.",
+      "state": "triaged"
     },
     {
       "key": "wow:monster:captain-kromcrush/trait/bloodied-frenzy",
@@ -19546,6 +19865,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:25:09.858Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-cat-form-action-pounce",
+          "client": "gm",
+          "rule": "1f1b732ce0b6af1512e313c246f9e6bddd9842c6b315ddfa7f1ebf2d828f1ef2"
+        },
         "reading": {
           "at": "2026-12-14T04:25:20.802Z",
           "core": "0.303.0",
@@ -19577,14 +19904,6 @@
           "items": {
             "official": "82c7f1bc8261000f04201b8654b110e0d611a6c768bb7aa85198991060c8c21b"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:25:09.858Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-cat-form-action-pounce",
-          "client": "gm",
-          "rule": "1f1b732ce0b6af1512e313c246f9e6bddd9842c6b315ddfa7f1ebf2d828f1ef2"
         }
       },
       "why": "Extra damage and prone depend on having had advantage and target size; scaling by druid level; data lacks the conditions.",
@@ -21079,6 +21398,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:26:44.058Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-crimson-proto-whelp-action-sting",
+          "client": "gm",
+          "rule": "0c2d7c56389c51fd79d9d1890dbd9fd7e570ac76d5dbe17bc16d2bb24e09c5b1"
+        },
         "reading": {
           "at": "2026-12-14T04:25:20.808Z",
           "core": "0.303.0",
@@ -21112,14 +21439,6 @@
           "items": {
             "official": "b21ecc2763dc65762e8d5f32fdb79cf94ee07abf4471d788dc522563dba3e0d0"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:26:44.058Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-crimson-proto-whelp-action-sting",
-          "client": "gm",
-          "rule": "0c2d7c56389c51fd79d9d1890dbd9fd7e570ac76d5dbe17bc16d2bb24e09c5b1"
         }
       },
       "why": "data poisons only; the added unconscious state and its early ending are missing",
@@ -22798,10 +23117,56 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
+      "verdict": "core",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-14T09:46:25.799Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Prone effect on hit exists but is not limited to Medium or smaller targets.",
+            "triaged": {
+              "by": "third-wow-14a",
+              "at": "2026-12-14T09:24:54.607Z",
+              "confidence": 0.85,
+              "first": {
+                "by": "triage-w14-42",
+                "confidence": 0.6
+              },
+              "second": {
+                "by": "triage-w14s-16",
+                "confidence": 0.6
+              },
+              "via": "third-reading"
+            }
+          },
+          "reread": {
+            "by": "reread-i14c",
+            "at": "2026-12-14T09:46:25.799Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "310e68a99518127b79a25c970bcf04edf62e7cce255ffb5c80cd83ba50731b54"
+            },
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "reread-w14d",
+              "at": "2026-12-14T09:50:42.250Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.303.0",
+                "sha": "310e68a99518127b79a25c970bcf04edf62e7cce255ffb5c80cd83ba50731b54"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
+          }
+        }
+      },
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
-      "state": "inventoried"
+      "state": "triaged"
     },
     {
       "key": "wow:monster:felhound/action/grappling-tentacles",
@@ -22841,9 +23206,55 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-14T09:46:25.799Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Grappled effect on hit exists but lacks the Medium-or-smaller size limit.",
+            "triaged": {
+              "by": "third-wow-14a",
+              "at": "2026-12-14T09:24:54.607Z",
+              "confidence": 0.8,
+              "first": {
+                "by": "triage-w14-42",
+                "confidence": 0.6
+              },
+              "second": {
+                "by": "triage-w14s-16",
+                "confidence": 0.62
+              },
+              "via": "third-reading"
+            }
+          },
+          "reread": {
+            "by": "reread-i14c",
+            "at": "2026-12-14T09:46:25.799Z",
+            "confidence": 0.72,
+            "view": {
+              "core": "0.303.0",
+              "sha": "5057f121b71d9a6b15e9005d79d2ef907655e131e40ebb2d190632a755c56c37"
+            },
+            "covered": true,
+            "coveredBy": "data",
+            "second": {
+              "by": "reread-w14d",
+              "at": "2026-12-14T09:50:42.250Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "5057f121b71d9a6b15e9005d79d2ef907655e131e40ebb2d190632a755c56c37"
+              },
+              "covered": true,
+              "coveredBy": "data"
+            }
+          }
+        }
+      },
+      "why": "DAS · Core plays this item's own activities and effects and a reader found they do all the text asks in combat",
+      "state": "triaged"
     },
     {
       "key": "wow:monster:felhound/action/multiattack",
@@ -23684,9 +24095,45 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-14T09:50:40.787Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Grapple on hit needs the Medium-or-smaller limit; the referenced effect is not even among the item's effects.",
+            "triaged": {
+              "by": "third-wow-14a",
+              "at": "2026-12-14T09:24:54.607Z",
+              "confidence": 0.75,
+              "first": {
+                "by": "triage-w14-42",
+                "confidence": 0.6
+              },
+              "second": {
+                "by": "triage-w14s-16",
+                "confidence": 0.6
+              },
+              "via": "third-reading"
+            }
+          },
+          "reread": {
+            "by": "reread-w14d",
+            "at": "2026-12-14T09:50:40.787Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "5057f121b71d9a6b15e9005d79d2ef907655e131e40ebb2d190632a755c56c37"
+            },
+            "covered": true,
+            "coveredBy": "data",
+            "provisional": true
+          }
+        }
+      },
+      "why": "DAS · Core plays this item's own activities and effects and a reader found they do all the text asks in combat",
+      "state": "triaged"
     },
     {
       "key": "wow:monster:foreman-rhahkzor/action/hurl-foe",
@@ -24508,6 +24955,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:37:22.059Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-gelihast-action-multiattack",
+          "client": "gm",
+          "rule": "68f3ea2144ea2cc30f2d34c45336fba0590c9ca655e2be09a8fe19bd6bccd5d3"
+        },
         "reading": {
           "at": "2026-12-14T03:58:07.283Z",
           "core": "0.303.0",
@@ -24539,14 +24994,6 @@
           "items": {
             "official": "1b7b8abf7044c5861aa266892dd211a0c3270cc687f7f4dd4d63a2c256953c57"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:37:22.059Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-gelihast-action-multiattack",
-          "client": "gm",
-          "rule": "68f3ea2144ea2cc30f2d34c45336fba0590c9ca655e2be09a8fe19bd6bccd5d3"
         }
       },
       "why": "Multiattack lets two attacks be swapped for another action.",
@@ -25076,10 +25523,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "hint": "core-generic",
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14a",
+          "at": "2026-12-14T09:24:54.607Z",
+          "confidence": 0.75,
+          "first": {
+            "by": "triage-w14-42",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-16",
+            "confidence": 0.6
+          },
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-i14c",
+            "at": "2026-12-14T09:46:25.799Z",
+            "confidence": 0.7,
+            "view": {
+              "core": "0.303.0",
+              "sha": "c83f8b9554ef853e28f6c0b6e987423a9355f2d42cf2691a916de5f2db8e5e18"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "hit",
+                  "targetSizeAtMost": "med"
+                },
+                "expect": {
+                  "condition": {
+                    "applied": "grappled"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "why": "No grapple effect among the item's effects and no Medium-or-smaller limit; the hit should apply grappled to small targets.",
+      "hint": "beyond-engine",
+      "state": "triaged"
     },
     {
       "key": "wow:monster:ghamoo-ra/action/claw",
@@ -25688,7 +26174,7 @@
       "edition": "2024",
       "owner": "Gilnid",
       "section": "bonus",
-      "identifier": "repair-prototype",
+      "identifier": "wow-gilnid-repair-prototype",
       "page": 182,
       "srd": false,
       "text": {
@@ -25715,9 +26201,87 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14a",
+          "at": "2026-12-14T09:24:54.607Z",
+          "confidence": 0.75,
+          "first": {
+            "by": "triage-w14-43",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-16",
+            "confidence": 0.75
+          },
+          "via": "third-reading"
+        },
+        "played": {
+          "at": "2026-12-14T09:44:05.501Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-gilnid-bonus-repair-prototype",
+          "client": "gm",
+          "rule": "7523e421a7e3f567ca4039ee6a9f6f8b613dd5166224d121d7f4043239e83631"
+        },
+        "reading": {
+          "at": "2026-12-14T09:30:54.141Z",
+          "core": "0.303.0",
+          "rule": "7523e421a7e3f567ca4039ee6a9f6f8b613dd5166224d121d7f4043239e83631",
+          "item": "4dfe40f0313562f31c4e2a8434797a34453f0bea0599027321e6968435fb7426",
+          "delta": [
+            "targets"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "repair-prototype",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-14T09:30:54.141Z",
+          "core": "0.303.0",
+          "rule": "7523e421a7e3f567ca4039ee6a9f6f8b613dd5166224d121d7f4043239e83631",
+          "emits": "b4516cc7309767f8c8b818d5b7743279657669abc2c38926a896597204a078a3",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "4dfe40f0313562f31c4e2a8434797a34453f0bea0599027321e6968435fb7426"
+          }
+        }
+      },
+      "why": "Healing activity is fine but must be limited to Construct targets (creature type restriction).",
+      "sources": {
+        "lxwG5mnvoIcqhJVg": "wow-gilnid-repair-prototype"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The repair heals only a Construct: any other creature targeted is left unaffected and regains nothing.",
+        "entry": {
+          "targets": {
+            "types": [
+              "construct"
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r14m-02",
+          "at": "2026-12-14T09:30:43.594Z"
+        },
+        "origin": "Gilnid"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:gilnid/reaction/redirect-attack",
@@ -28861,6 +29425,41 @@
           "core": "0.297.1",
           "rule": "cc907b2a5c0e31dea428715fa15c41f43803b1f50546f043f80a152168c6c475"
         },
+        "reviewed": {
+          "by": "reviewer-wow-14b",
+          "at": "2026-12-14T09:50:07.087Z",
+          "agrees": true,
+          "rule": "cc907b2a5c0e31dea428715fa15c41f43803b1f50546f043f80a152168c6c475",
+          "confidence": 0.8,
+          "tolerated": {
+            "baseline": [],
+            "detail": [
+              [
+                "expect.damage.fraction=0.5;given.roll=savedSave",
+                "expect.damage.fraction=0.5;expect.damage.type=radiant;given.roll=savedSave"
+              ]
+            ]
+          },
+          "via": "second-review",
+          "first": {
+            "by": "reviewer-w14-13",
+            "confidence": 0.8,
+            "reason": "disagreement",
+            "assert": [
+              "expect.affects=enemies",
+              "expect.damage.fraction=0.5;given.roll=savedSave",
+              "expect.damage.fraction=1;given.roll=failedSave",
+              "expect.subjected=activity;given.moment=turnStart"
+            ],
+            "onlyDraft": [
+              "expect.affects=enemies;given.moment=turnStart"
+            ],
+            "onlyReview": [
+              "expect.affects=enemies",
+              "expect.damage.fraction=1;given.roll=failedSave"
+            ]
+          }
+        },
         "reading": {
           "at": "2026-12-12T10:55:13.910Z",
           "core": "0.303.0",
@@ -28881,10 +29480,10 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-12T10:55:13.910Z",
+          "at": "2026-12-14T09:51:01.852Z",
           "core": "0.303.0",
           "rule": "cc907b2a5c0e31dea428715fa15c41f43803b1f50546f043f80a152168c6c475",
-          "emits": "1e1d77871b93180927317ed585394fe14ab8cbea156369c33ee3ef6e3c6621b3",
+          "emits": "e0c817d6034756af0d6430d3d50160bb7227a9118a9a4b3431f157b993b7fdba",
           "passed": [
             "schema",
             "validator",
@@ -28943,7 +29542,7 @@
         ],
         "origin": "High Inquisitor Sally Whitemane"
       },
-      "state": "gated"
+      "state": "reviewed"
     },
     {
       "key": "wow:monster:houndmaster-loksey/action/handaxe",
@@ -29382,6 +29981,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:28:15.705Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-illidan-stormrage-action-multiattack",
+          "client": "gm",
+          "rule": "cb5a45f2292f37cda812fc6e37618fdb53736e6fe8441bbc9021461cdb37b08a"
+        },
         "reading": {
           "at": "2026-12-14T04:25:20.850Z",
           "core": "0.303.0",
@@ -29413,14 +30020,6 @@
           "items": {
             "official": "c4fad610e6454b59d75ed7cd8d6446c9cec6604183d7c3317848b7f2905ff5fa"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:28:15.705Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-illidan-stormrage-action-multiattack",
-          "client": "gm",
-          "rule": "cb5a45f2292f37cda812fc6e37618fdb53736e6fe8441bbc9021461cdb37b08a"
         }
       },
       "why": "Attack count with one attack swappable for Shadow Blast in a form: a variable swap.",
@@ -30423,9 +31022,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14a",
+          "at": "2026-12-14T09:24:54.607Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-45",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-16",
+            "confidence": 0.6
+          },
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-i14c",
+            "at": "2026-12-14T09:46:25.799Z",
+            "confidence": 0.8,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "enter"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              }
+            ],
+            "unexpressed": [
+              "use-limit"
+            ]
+          }
+        }
+      },
+      "why": "Explosion fires when a creature comes near the trap, which lasts to her next turn end: an area-entry trigger the data lacks.",
+      "hint": "beyond-engine",
+      "state": "triaged"
     },
     {
       "key": "wow:monster:illyanna-ravenoak/legendary/strike",
@@ -33392,6 +34031,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:29:45.492Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-krikthir-the-gatewatcher-action-multiattack",
+          "client": "gm",
+          "rule": "dca65cc5b741f1200209b4792cc9043c8be92d77afb81043e49b892258278b2b"
+        },
         "reading": {
           "at": "2026-12-14T04:25:20.865Z",
           "core": "0.303.0",
@@ -33423,14 +34070,6 @@
           "items": {
             "official": "1c29a2b843fd636cabceb6dd80a83c24bb1248edfc6a8694d5b89cf5e0c969b9"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:29:45.492Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-krikthir-the-gatewatcher-action-multiattack",
-          "client": "gm",
-          "rule": "dca65cc5b741f1200209b4792cc9043c8be92d77afb81043e49b892258278b2b"
         }
       },
       "why": "Multiattack lets a claw attack be replaced by another ability: a swap, so a declarative rule is needed.",
@@ -38700,6 +39339,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:32:08.627Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-nerubian-warrior-action-multiattack",
+          "client": "gm",
+          "rule": "05ec4d7f864cf50843044256abb222d871cd192cc9d96de1b6985f9669a95b15"
+        },
         "reading": {
           "at": "2026-12-14T04:25:42.094Z",
           "core": "0.303.0",
@@ -38731,14 +39378,6 @@
           "items": {
             "official": "3597ab0ab3433a673adc5778710c62e58778250ff3b78900e8b9d00a8763682b"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:32:08.627Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-nerubian-warrior-action-multiattack",
-          "client": "gm",
-          "rule": "05ec4d7f864cf50843044256abb222d871cd192cc9d96de1b6985f9669a95b15"
         }
       },
       "why": "Multiattack lets one claw attack be swapped for another action.",
@@ -41499,10 +42138,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "hint": "core-generic",
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14a",
+          "at": "2026-12-14T09:24:54.607Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-49",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-17",
+            "confidence": 0.6
+          },
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-w14d",
+            "at": "2026-12-14T09:50:39.321Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.303.0",
+              "sha": "4a9ff65902988d5016f463a7226b74db5b54347e6379295fd1400d95fa444240"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "turnStart"
+                },
+                "expect": {
+                  "subjected": "activity"
+                }
+              }
+            ],
+            "unexpressed": [
+              "trigger-filter"
+            ]
+          }
+        }
+      },
+      "why": "Engine reads the immunity mark and end; the turn-start aura trigger for enemies and the not-incapacitated gate are beyond it.",
+      "hint": "beyond-engine",
+      "state": "triaged"
     },
     {
       "key": "wow:monster:pit-lord/action/fel-warglaive",
@@ -42483,6 +43161,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:18:18.652Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-prince-tortheldrin-trait-fel-metamorphosis",
+          "client": "gm",
+          "rule": "2f9b69a671c804e44e929eb648b537992450956c529cd7bdab18b8c5b40621ad"
+        },
         "reading": {
           "at": "2026-12-14T04:13:08.747Z",
           "core": "0.303.0",
@@ -42514,14 +43200,6 @@
           "items": {
             "official": "30864d174283804ff6a34a722130f8d8fb68d1b950075f1cd227a11be1d66178"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:18:18.652Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-prince-tortheldrin-trait-fel-metamorphosis",
-          "client": "gm",
-          "rule": "2f9b69a671c804e44e929eb648b537992450956c529cd7bdab18b8c5b40621ad"
         }
       },
       "why": "Triggered on dropping to 0 HP: reset HP, restore resistance uses, form change; only a transform and effect exist.",
@@ -44595,9 +45273,52 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14a",
+          "at": "2026-12-14T09:24:54.607Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-51",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-17",
+            "confidence": 0.75
+          },
+          "via": "third-reading",
+          "reread": {
+            "by": "reread-w14d",
+            "at": "2026-12-14T09:50:39.321Z",
+            "confidence": 0.8,
+            "reading": {
+              "core": "0.303.0",
+              "sha": "7db2a555d9200c77aee748872333e39a2ef7bb7cc5a74bd97387a19635415048"
+            },
+            "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "roll": "hit",
+                  "targetSizeAtMost": "lg"
+                },
+                "expect": {
+                  "condition": {
+                    "applied": "prone"
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "follow-up-action"
+            ]
+          }
+        }
+      },
+      "why": "Engine reads the 30 ft charge gate for prone; the Large-or-smaller limit and the follow-up bite are beyond it.",
+      "hint": "beyond-engine",
+      "state": "triaged"
     },
     {
       "key": "wow:monster:red-dragonflight-dragon/action/multiattack",
@@ -44996,6 +45717,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:19:44.432Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-red-dragonflight-dragon-legendary-renewing-flame",
+          "client": "gm",
+          "rule": "f78d3c4709c078f5fbe6cf764f6a50751ca8b37bd1d981727a73e1c75242d894"
+        },
         "reading": {
           "at": "2026-12-14T04:13:08.761Z",
           "core": "0.303.0",
@@ -45027,14 +45756,6 @@
           "items": {
             "official": "5b4ed751dde172a71557d430b2906d4cb45302a2a6e6be785ee661eca7890f8e"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:19:44.432Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-red-dragonflight-dragon-legendary-renewing-flame",
-          "client": "gm",
-          "rule": "f78d3c4709c078f5fbe6cf764f6a50751ca8b37bd1d981727a73e1c75242d894"
         }
       },
       "why": "Ends one chosen condition from a list on targets; data only has temp HP healing.",
@@ -45615,6 +46336,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T08:11:15.517Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-scarlet-champion-herod-bonus-heroic-leap",
+          "client": "gm",
+          "rule": "acdc8a37a461377a45d3bd900677d6b28177aba893e3b87f934d872c81ee62e9"
+        },
         "reading": {
           "at": "2026-12-14T04:25:42.123Z",
           "core": "0.303.0",
@@ -45648,14 +46377,6 @@
           "items": {
             "official": "1fb09041bb6c11b580c9f6d89b6850d90d0de66198c46e39bbe9ac2019c8cb1d"
           }
-        },
-        "played": {
-          "at": "2026-12-14T08:11:15.517Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-scarlet-champion-herod-bonus-heroic-leap",
-          "client": "gm",
-          "rule": "acdc8a37a461377a45d3bd900677d6b28177aba893e3b87f934d872c81ee62e9"
         }
       },
       "why": "Jump costs movement, then advantage on the next attack roll this turn; a stated-circumstance advantage.",
@@ -49487,9 +50208,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14b",
+          "at": "2026-12-14T09:25:23.922Z",
+          "confidence": 0.75,
+          "first": {
+            "by": "triage-w14-53",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-17",
+            "confidence": 0.5
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Official attack has the slashing part and the elemental part with the three types to choose from at the roll; the type choice is made by hand.",
+      "state": "triaged"
     },
     {
       "key": "wow:monster:thrall/action/lava-burst",
@@ -50746,24 +51483,54 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "data",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-17",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.65,
-          "first": {
-            "by": "triage-w14-53",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-14T09:26:48.708Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Attack damage lacks the spell level bonus; only the base die is present.",
+            "triaged": {
+              "by": "triage-w14s-17",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.65,
+              "first": {
+                "by": "triage-w14-53",
+                "confidence": 0.65
+              },
+              "second": {
+                "by": "triage-w14s-17",
+                "confidence": 0.65
+              },
+              "via": "bulk-unsure"
+            }
           },
-          "second": {
-            "by": "triage-w14s-17",
-            "confidence": 0.65
-          },
-          "via": "bulk-unsure"
+          "reread": {
+            "by": "reread-i14a",
+            "at": "2026-12-14T09:26:48.708Z",
+            "confidence": 0.75,
+            "view": {
+              "core": "0.303.0",
+              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+            },
+            "covered": true,
+            "coveredBy": "data",
+            "second": {
+              "by": "reread-i14b",
+              "at": "2026-12-14T09:27:55.101Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.303.0",
+                "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              },
+              "covered": true,
+              "coveredBy": "data"
+            }
+          }
         }
       },
-      "why": "Attack damage lacks the spell level bonus; only the base die is present.",
+      "why": "DAS · Core plays this item's own activities and effects and a reader found they do all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -51967,6 +52734,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:18:17.284Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-option-expendable-minions",
+          "client": "gm",
+          "rule": "e8f4c6157d318bfaadf1e3314af750bbfa1ef388e217dbb2288dee9f43ccc24a"
+        },
         "gates": {
           "at": "2026-12-14T04:01:32.855Z",
           "core": "0.303.0",
@@ -51983,14 +52758,6 @@
           "items": {
             "official": "3f8fc0576297f06696a09d22e9c871fccf44811ba740e2f644f7cb72fb7739bf"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:18:17.284Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-option-expendable-minions",
-          "client": "gm",
-          "rule": "e8f4c6157d318bfaadf1e3314af750bbfa1ef388e217dbb2288dee9f43ccc24a"
         }
       },
       "why": "Heal triggered when a familiar or summon dies; the heal activity has no death trigger or amount.",
@@ -52436,6 +53203,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:19:30.581Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-option-pact-of-the-legion",
+          "client": "gm",
+          "rule": "14b242e585e70d551ca3e22eedfeda235a410bdb07549e0aa4e0baf764d85408"
+        },
         "gates": {
           "at": "2026-12-14T04:01:32.856Z",
           "core": "0.303.0",
@@ -52452,14 +53227,6 @@
           "items": {
             "official": "a44362d35070fc29de3c4a7a9afd1e6c54a5bd9949152a12bd449b1106688827"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:19:30.581Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-option-pact-of-the-legion",
-          "client": "gm",
-          "rule": "14b242e585e70d551ca3e22eedfeda235a410bdb07549e0aa4e0baf764d85408"
         }
       },
       "why": "Forgo an own attack so the familiar attacks with its reaction; summon activity lacks that exchange.",
@@ -52643,6 +53410,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T07:12:17.238Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-option-warding-maneuver",
+          "client": "gm",
+          "rule": "a60d2b1b21696e6af5b162a12eeb7c2e725b7c4abb712d6e388df3cc38f0ca0e"
+        },
         "gates": {
           "at": "2026-12-14T04:01:32.857Z",
           "core": "0.303.0",
@@ -52659,14 +53434,6 @@
           "items": {
             "official": "038a6625110fa9e00caa8df23758b8be091aeb5fc2b7d49ab906b0cf0cf69aaf"
           }
-        },
-        "played": {
-          "at": "2026-12-14T07:12:17.238Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-option-warding-maneuver",
-          "client": "gm",
-          "rule": "a60d2b1b21696e6af5b162a12eeb7c2e725b7c4abb712d6e388df3cc38f0ca0e"
         }
       },
       "why": "Reaction adds the die to a target AC against the triggering attack and grants resistance if it still hits; the activity lacks both.",
@@ -53772,6 +54539,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T08:01:14.548Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-species-forsaken-touch-of-the-grave",
+          "client": "gm",
+          "rule": "79277d94b5ae8685773740978450d10010b147681cc26d91fde8dc5cf2d7cf9b"
+        },
         "gates": {
           "at": "2026-12-14T04:01:32.859Z",
           "core": "0.303.0",
@@ -53788,14 +54563,6 @@
           "items": {
             "official": "3f5697fc16da6102648012b0ad3ab0b6e04db5d89f9ede77c8fe09109b02b37c"
           }
-        },
-        "played": {
-          "at": "2026-12-14T08:01:14.548Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-species-forsaken-touch-of-the-grave",
-          "client": "gm",
-          "rule": "79277d94b5ae8685773740978450d10010b147681cc26d91fde8dc5cf2d7cf9b"
         }
       },
       "why": "Damage activity and uses exist, but the healing equal to the extra damage and the on-damage trigger are missing.",
@@ -54113,6 +54880,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:43:34.248Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-species-goblin-fury-of-the-small",
+          "client": "gm",
+          "rule": "611bb0ed36837496fa9e74254ce7e16c30b184018cfd1c26759308b66d1860eb"
+        },
         "gates": {
           "at": "2026-12-14T04:01:32.861Z",
           "core": "0.303.0",
@@ -54129,14 +54904,6 @@
           "items": {
             "official": "2eb0f513b80e134ad5f25effb542ad24150b1ed3480f76928df92a4662c11c27"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:43:34.248Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-species-goblin-fury-of-the-small",
-          "client": "gm",
-          "rule": "611bb0ed36837496fa9e74254ce7e16c30b184018cfd1c26759308b66d1860eb"
         }
       },
       "why": "Extra damage only against larger targets, once per turn, same type as the triggering damage; the activity lacks the restriction and rider logic.",
@@ -54465,6 +55232,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:39:54.493Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-species-mechagnome-built-for-success",
+          "client": "gm",
+          "rule": "c8408922f9c8752b730728870a72a35a13e88233a0a190ef348acfa52deb01e2"
+        },
         "gates": {
           "at": "2026-12-14T04:01:32.862Z",
           "core": "0.303.0",
@@ -54481,14 +55256,6 @@
           "items": {
             "official": "37019b60f696a74dc6863ffed34dff283eac77e2df2f4246298163a41016ae54"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:39:54.493Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-species-mechagnome-built-for-success",
-          "client": "gm",
-          "rule": "c8408922f9c8752b730728870a72a35a13e88233a0a190ef348acfa52deb01e2"
         }
       },
       "why": "A d4 added to a d20 test after the roll changes a roll, and the utility activity carries no roll part.",
@@ -55095,9 +55862,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14b",
+          "at": "2026-12-14T09:25:25.015Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-56",
+            "confidence": 0.65
+          },
+          "second": {
+            "by": "triage-w14s-19",
+            "confidence": 0.7
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Official bonus-action Shove save activity with Str-based DC; the push of 10 ft is movement and the after-hit timing is the player's choice.",
+      "state": "triaged"
     },
     {
       "key": "wow:species:tauren/highmountain-tauren",
@@ -55162,6 +55945,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T07:35:10.618Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-species-tauren-highmountain-tauren",
+          "client": "gm",
+          "rule": "d63161b5bc72e076009b654df32bdea5a4cc1716ff428f3b577eef7501394c3e"
+        },
         "gates": {
           "at": "2026-12-14T04:01:32.863Z",
           "core": "0.303.0",
@@ -55178,14 +55969,6 @@
           "items": {
             "official": "3cee3a042bcec85e86fbfc7e1bf9cdafc5d30b03cc14850276c6b4db05ac0127"
           }
-        },
-        "played": {
-          "at": "2026-12-14T07:35:10.618Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-species-tauren-highmountain-tauren",
-          "client": "gm",
-          "rule": "d63161b5bc72e076009b654df32bdea5a4cc1716ff428f3b577eef7501394c3e"
         }
       },
       "why": "Save activity has no damage amount (prof plus Str), no once-per-turn limit and no move without opportunity attacks; prone is only on a remote effect.",
@@ -55572,6 +56355,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:42:34.958Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-species-troll-bloodied-frenzy",
+          "client": "gm",
+          "rule": "dbed1fd6169f81f82bf69dec61fd63d63acc95b51244646bd69f0932b6b1ad3b"
+        },
         "gates": {
           "at": "2026-12-14T04:00:58.131Z",
           "core": "0.303.0",
@@ -55588,14 +56379,6 @@
           "items": {
             "official": "cf6f1487ff5967324dcb306f65ebe125c0a5ab6a403dfcfcaffaadf0c6345267"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:42:34.958Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-species-troll-bloodied-frenzy",
-          "client": "gm",
-          "rule": "dbed1fd6169f81f82bf69dec61fd63d63acc95b51244646bd69f0932b6b1ad3b"
         }
       },
       "why": "Advantage on attacks while bloodied: a conditional advantage, and the transferred effect has no bloodied condition.",
@@ -56462,6 +57245,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:44:30.005Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-blistering-scales",
+          "client": "gm",
+          "rule": "48569e4f55b541008e3c6cac301153d6231c94284087ac4d23c94ae4c8b68832"
+        },
         "gates": {
           "at": "2026-12-14T04:00:58.132Z",
           "core": "0.303.0",
@@ -56478,14 +57269,6 @@
           "items": {
             "official": "9afad553e50538d3f58281b70dd604f0a515afd9432860049814b23bc2131d62"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:44:30.005Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-blistering-scales",
-          "client": "gm",
-          "rule": "48569e4f55b541008e3c6cac301153d6231c94284087ac4d23c94ae4c8b68832"
         }
       },
       "why": "AC bonus exists, but retaliation when hit in melee, a scale counter and ending when scales run out are missing.",
@@ -56993,6 +57776,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T07:16:37.447Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-consecration",
+          "client": "gm",
+          "rule": "5e1511af4c56d628d9e2318676ad21967e7333d1421291bc49b1ac8371b09b11"
+        },
         "gates": {
           "at": "2026-12-14T04:00:58.134Z",
           "core": "0.303.0",
@@ -57009,14 +57800,6 @@
           "items": {
             "official": "ca59153011078c69c2db0b95ac26261afcaf04f2ff4816cf8695dfb65ba692d7"
           }
-        },
-        "played": {
-          "at": "2026-12-14T07:16:37.447Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-consecration",
-          "client": "gm",
-          "rule": "5e1511af4c56d628d9e2318676ad21967e7333d1421291bc49b1ac8371b09b11"
         }
       },
       "why": "Damage when a creature starts its turn in the area, and difficult terrain only for fiends and undead, need rules.",
@@ -57173,6 +57956,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:47:21.186Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-curse-of-agony",
+          "client": "gm",
+          "rule": "c33a6bf7dbba57115d540d3275a8b212817fefd86707e7e15d78909de0786c50"
+        },
         "gates": {
           "at": "2026-12-14T04:00:58.135Z",
           "core": "0.303.0",
@@ -57189,14 +57980,6 @@
           "items": {
             "official": "3e8088a1b783df2db93200b065b4f5ecbc5fac370752720b8f3c4fd75d7e7694"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:47:21.186Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-curse-of-agony",
-          "client": "gm",
-          "rule": "c33a6bf7dbba57115d540d3275a8b212817fefd86707e7e15d78909de0786c50"
         }
       },
       "why": "Repeated save at end of each turn, damage die stepping up on failure and ending on success need a rule.",
@@ -57360,9 +58143,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14b",
+          "at": "2026-12-14T09:25:26.141Z",
+          "confidence": 0.7,
+          "first": {
+            "by": "triage-w14-58",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-20",
+            "confidence": 0.65
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Official Str save activity plus a Pull Target teleport activity used on a failure; the destination is picked by hand as the item note says.",
+      "state": "triaged"
     },
     {
       "key": "wow:spell:demon-spikes",
@@ -57428,6 +58227,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T07:19:16.292Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-demon-spikes",
+          "client": "gm",
+          "rule": "90585dd865016e646b082090972743ea91fdd099c923ed8066a270940b0d6461"
+        },
         "gates": {
           "at": "2026-12-14T04:00:58.136Z",
           "core": "0.303.0",
@@ -57444,14 +58251,6 @@
           "items": {
             "official": "3d560bd520dd098daf7727a54de5b35f957532ff764182f2d27d667c7209eb00"
           }
-        },
-        "played": {
-          "at": "2026-12-14T07:19:16.292Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-demon-spikes",
-          "client": "gm",
-          "rule": "90585dd865016e646b082090972743ea91fdd099c923ed8066a270940b0d6461"
         }
       },
       "why": "AC bonus present, but retaliation damage lacks its number and the on-melee-hit trigger within 5 feet is absent.",
@@ -57549,6 +58348,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:50:54.536Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-divine-shield",
+          "client": "gm",
+          "rule": "f4d115c096ba3d7956039e285d2884097daf43893ba6304b64cd9d93dd4a438e"
+        },
         "gates": {
           "at": "2026-12-14T04:00:58.136Z",
           "core": "0.303.0",
@@ -57565,14 +58372,6 @@
           "items": {
             "official": "39fd796ea1b1af15a29c6ae7568cc76665b7ce9a7ad8a1fc6e0aabd578220c82"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:50:54.536Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-divine-shield",
-          "client": "gm",
-          "rule": "f4d115c096ba3d7956039e285d2884097daf43893ba6304b64cd9d93dd4a438e"
         }
       },
       "why": "Damage immunity effect exists; speed cannot be reduced, forced-movement immunity and retroactive reaction timing are missing.",
@@ -57964,6 +58763,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:52:15.696Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-emerald-blossom",
+          "client": "gm",
+          "rule": "22b113cecea8084479fe37aa98b245dd4084895e5157c380649ae691e1c485a9"
+        },
         "gates": {
           "at": "2026-12-14T04:00:58.138Z",
           "core": "0.303.0",
@@ -57980,14 +58787,6 @@
           "items": {
             "official": "e13152841ec16c5983b22dd623a51b30abd1b5583aadd98f565451210553dfe6"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:52:15.696Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-emerald-blossom",
-          "client": "gm",
-          "rule": "22b113cecea8084479fe37aa98b245dd4084895e5157c380649ae691e1c485a9"
         }
       },
       "why": "Pulse healing has no amount, needs end-of-turn trigger, allies filter and a total cap of healing before vanishing.",
@@ -58083,6 +58882,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T08:03:00.828Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-entropic-embrace",
+          "client": "gm",
+          "rule": "bec7ddc945f1bf5932fa06004c6befdffeb1770c44705a8d79edcf51d9af397d"
+        },
         "gates": {
           "at": "2026-12-14T04:00:58.139Z",
           "core": "0.303.0",
@@ -58099,14 +58906,6 @@
           "items": {
             "official": "3c0a5d775b9072a438c04e48762ef0bb3898d1d3e106638bc5989802895926cd"
           }
-        },
-        "played": {
-          "at": "2026-12-14T08:03:00.828Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-entropic-embrace",
-          "client": "gm",
-          "rule": "bec7ddc945f1bf5932fa06004c6befdffeb1770c44705a8d79edcf51d9af397d"
         }
       },
       "why": "Once-per-turn extra damage or healing, automatic concentration success and obscured space are not carried by effects.",
@@ -58864,6 +59663,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T05:56:30.544Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-flurry",
+          "client": "gm",
+          "rule": "3f8ea5c25185ed24157dce9c06bf16b57b2a79f02844bba3c9274d81cf8b599b"
+        },
         "gates": {
           "at": "2026-12-14T04:00:58.142Z",
           "core": "0.303.0",
@@ -58880,14 +59687,6 @@
           "items": {
             "official": "d1de4ace68578c3c1533e0d841e3c76c40d3a4bea2bc1b38006442d3e775a274"
           }
-        },
-        "played": {
-          "at": "2026-12-14T05:56:30.544Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-flurry",
-          "client": "gm",
-          "rule": "3f8ea5c25185ed24157dce9c06bf16b57b2a79f02844bba3c9274d81cf8b599b"
         }
       },
       "why": "Restrained should apply only on a critical hit, but the attack effect applies on any hit; shard count also scales.",
@@ -58986,6 +59785,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T07:40:19.432Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-freezing-trap",
+          "client": "gm",
+          "rule": "44e0c4668b8082b768f7c4247804cc9a119ddab510e76369f6e6b2009fc69486"
+        },
         "gates": {
           "at": "2026-12-14T04:00:58.143Z",
           "core": "0.303.0",
@@ -59002,14 +59809,6 @@
           "items": {
             "official": "cb75f44ddfec9f4dbf530aab8031d19e97df4fa1df6ac3540156d75809fa634b"
           }
-        },
-        "played": {
-          "at": "2026-12-14T07:40:19.432Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-freezing-trap",
-          "client": "gm",
-          "rule": "44e0c4668b8082b768f7c4247804cc9a119ddab510e76369f6e6b2009fc69486"
         }
       },
       "why": "Trap trigger, restrained for a minute on failed save and ending when the target takes damage need rules.",
@@ -59190,6 +59989,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T07:23:58.082Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-guided-prayer",
+          "client": "gm",
+          "rule": "90383b05fe8f866ba3d489fdaf5d4b1f22c151411b3aca807192056d45368c79"
+        },
         "gates": {
           "at": "2026-12-14T04:00:58.143Z",
           "core": "0.303.0",
@@ -59206,14 +60013,6 @@
           "items": {
             "official": "314307f05bc638fbb75fcd16ed839c3c7abd5512b3bc5ec856e81ecf9b5c6386"
           }
-        },
-        "played": {
-          "at": "2026-12-14T07:23:58.082Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-guided-prayer",
-          "client": "gm",
-          "rule": "90383b05fe8f866ba3d489fdaf5d4b1f22c151411b3aca807192056d45368c79"
         }
       },
       "why": "Healing lacks the casting modifier and the advantage on the next attack roll is not carried.",
@@ -59641,9 +60440,25 @@
           "match": "unchecked"
         }
       ],
-      "verdict": null,
-      "evidence": {},
-      "state": "inventoried"
+      "verdict": "data",
+      "evidence": {
+        "triaged": {
+          "by": "third-wow-14b",
+          "at": "2026-12-14T09:25:26.141Z",
+          "confidence": 0.75,
+          "first": {
+            "by": "triage-w14-59",
+            "confidence": 0.6
+          },
+          "second": {
+            "by": "triage-w14s-20",
+            "confidence": 0.65
+          },
+          "via": "third-reading"
+        }
+      },
+      "why": "Official Dex save, 12d6 fire, half on success, and a self teleport activity for the move to the end of the Line; the line template comes from the spell.",
+      "state": "triaged"
     },
     {
       "key": "wow:spell:leeching-strike",
@@ -59804,6 +60619,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T07:25:12.505Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-mass-polymorph",
+          "client": "gm",
+          "rule": "910d850cdd242eab1719dcf30e25df5a4ed9369c282512740622dfabeebeaa73"
+        },
         "gates": {
           "at": "2026-12-14T04:00:58.148Z",
           "core": "0.303.0",
@@ -59820,14 +60643,6 @@
           "items": {
             "official": "17324a918d626eeaf3754eefbdb7c9611ac600204cea8574a1ab360538ffa1b5"
           }
-        },
-        "played": {
-          "at": "2026-12-14T07:25:12.505Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-mass-polymorph",
-          "client": "gm",
-          "rule": "910d850cdd242eab1719dcf30e25df5a4ed9369c282512740622dfabeebeaa73"
         }
       },
       "why": "Transform activity exists but the early end when the temporary hit points run out is not carried; no effect on the item.",
@@ -59939,6 +60754,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:02:57.247Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-metamorphosis",
+          "client": "gm",
+          "rule": "42f560f94a5a5f4eac5b18b8363b7b717f343e6663f23490e1a77fd70b7e71f3"
+        },
         "gates": {
           "at": "2026-12-14T04:00:58.149Z",
           "core": "0.303.0",
@@ -59955,14 +60778,6 @@
           "items": {
             "official": "7f9fcc498d7090de4d79714e33a956e17067b1b813032e83cba50b734fc38bff"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:02:57.247Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-metamorphosis",
-          "client": "gm",
-          "rule": "42f560f94a5a5f4eac5b18b8363b7b717f343e6663f23490e1a77fd70b7e71f3"
         }
       },
       "why": "Havoc and Devourer effects are empty: extra fire on melee hits and damage-die floor are riders the data lacks.",
@@ -60540,6 +61355,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:47:00.763Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-regrowth",
+          "client": "gm",
+          "rule": "ba5c20f4cd79d18b1c6ade1a185c48add1b6fee29f3ee5cfec87365b5ac867ec"
+        },
         "gates": {
           "at": "2026-12-14T04:00:58.152Z",
           "core": "0.303.0",
@@ -60556,14 +61379,6 @@
           "items": {
             "official": "f2801fcfcc050b2b6348561527ec7b03dcb2fd428b0dc58f4fe0e73308f88055"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:47:00.763Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-regrowth",
-          "client": "gm",
-          "rule": "ba5c20f4cd79d18b1c6ade1a185c48add1b6fee29f3ee5cfec87365b5ac867ec"
         }
       },
       "why": "Official has the initial heal and a turnStart heal activity, but the per-turn heal needs a trigger and the early end after 24 HP restored is in no data; plutonium unchecked.",
@@ -60661,6 +61476,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T07:26:48.838Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-remorseless-winter",
+          "client": "gm",
+          "rule": "39e50d4609143c4c1899d60be823d41d5db0c1879f7eb5b5004b03bc8b03a0d3"
+        },
         "gates": {
           "at": "2026-12-14T04:00:58.153Z",
           "core": "0.303.0",
@@ -60677,14 +61500,6 @@
           "items": {
             "official": "7c4ac273fb48edd9822050472aaf902c26a38ae69606dcf5d0bfe05b9c34d3c2"
           }
-        },
-        "played": {
-          "at": "2026-12-14T07:26:48.838Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-remorseless-winter",
-          "client": "gm",
-          "rule": "39e50d4609143c4c1899d60be823d41d5db0c1879f7eb5b5004b03bc8b03a0d3"
         }
       },
       "why": "Speed drops to 10 for everyone in the emanation until end of next turn; effect changes walk speed but has no end and no template.",
@@ -61407,6 +62222,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T07:28:04.966Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-sigil-of-chains",
+          "client": "gm",
+          "rule": "202bad29be227bf3ee08b9007a7e71c4a86f9e338699bf6e48c0ae09be772a96"
+        },
         "gates": {
           "at": "2026-12-14T03:59:48.802Z",
           "core": "0.303.0",
@@ -61423,14 +62246,6 @@
           "items": {
             "official": "46cf1fcd94d1b48e3d9249b200379c5fe59a67751e47de0e28a1358a14f4fd63"
           }
-        },
-        "played": {
-          "at": "2026-12-14T07:28:04.966Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-sigil-of-chains",
-          "client": "gm",
-          "rule": "202bad29be227bf3ee08b9007a7e71c4a86f9e338699bf6e48c0ae09be772a96"
         }
       },
       "why": "Pull on failed save, restrained and speed reduction until end of next turn; effects lack that end event and the sphere template.",
@@ -61534,6 +62349,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:08:32.856Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-sigil-of-flame",
+          "client": "gm",
+          "rule": "79a908b5dcd2f66ec447764b39a30dbafeca162e69e3f848d361b05f0f983d7f"
+        },
         "gates": {
           "at": "2026-12-14T03:59:48.803Z",
           "core": "0.303.0",
@@ -61550,14 +62373,6 @@
           "items": {
             "official": "04f07aff5f8aa2abb131bba1fce46e82f4738b3d9808b09497262fde2a6d4f12"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:08:32.856Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-sigil-of-flame",
-          "client": "gm",
-          "rule": "79a908b5dcd2f66ec447764b39a30dbafeca162e69e3f848d361b05f0f983d7f"
         }
       },
       "why": "Official covers the initial save and a manual burst activity; the delayed start-of-next-turn save on the target and its 10 ft emanation, and the marker's end, need a trigger; plutonium unchecked.",
@@ -61653,6 +62468,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T07:29:12.823Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-soul-reap",
+          "client": "gm",
+          "rule": "2f51ef25cdbabd638ffdc4818e6b051904d97bd2f98c34848f2c3584b3c8c345"
+        },
         "gates": {
           "at": "2026-12-14T03:59:48.804Z",
           "core": "0.303.0",
@@ -61669,14 +62492,6 @@
           "items": {
             "official": "3233b4e3c94876deb276d8ef7ffd06192d7c0dd35d0ebff772c14f1fdbb48b9f"
           }
-        },
-        "played": {
-          "at": "2026-12-14T07:29:12.823Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-soul-reap",
-          "client": "gm",
-          "rule": "2f51ef25cdbabd638ffdc4818e6b051904d97bd2f98c34848f2c3584b3c8c345"
         }
       },
       "why": "Attack ignores half and three-quarters cover, and extra d6 on sixes capped by casting modifier; data holds only the base damage.",
@@ -61767,6 +62582,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:48:29.309Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-starfall",
+          "client": "gm",
+          "rule": "fc1ba41631c8316e8d16965f790b824cfec74a50ea2915d9a36226cb00de7bef"
+        },
         "gates": {
           "at": "2026-12-14T03:59:48.805Z",
           "core": "0.303.0",
@@ -61783,14 +62606,6 @@
           "items": {
             "official": "bb1378a35b8707983a3cf5f0483c059233e4c996f8a01fcef74404f62455d2eb"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:48:29.309Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-starfall",
-          "client": "gm",
-          "rule": "fc1ba41631c8316e8d16965f790b824cfec74a50ea2915d9a36226cb00de7bef"
         }
       },
       "why": "Damage when entering the area or ending a turn there, once per turn, equal to a class level; damage part is empty and no template.",
@@ -62140,6 +62955,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:12:58.564Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-tree-of-life",
+          "client": "gm",
+          "rule": "8b8dc5a7386f2722d8b6b4877128c30974b9ad7657fc77d8b7008dfabd690796"
+        },
         "gates": {
           "at": "2026-12-14T03:59:48.807Z",
           "core": "0.303.0",
@@ -62156,14 +62979,6 @@
           "items": {
             "official": "a0564ee0ab8afc4687d110b038770aef55cd5cafba46349c2664a5c74001a393"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:12:58.564Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-tree-of-life",
-          "client": "gm",
-          "rule": "8b8dc5a7386f2722d8b6b4877128c30974b9ad7657fc77d8b7008dfabd690796"
         }
       },
       "why": "Bark skin temp HP value is missing, plus extra healing, DC increase and advantage on druid spells are not carried.",
@@ -62260,6 +63075,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T06:14:26.940Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-upheaval",
+          "client": "gm",
+          "rule": "df6ada41d57f47dc898bdc31b022532ae9dd9743681b068f3fc935257c4cf317"
+        },
         "gates": {
           "at": "2026-12-14T03:59:48.808Z",
           "core": "0.303.0",
@@ -62276,14 +63099,6 @@
           "items": {
             "official": "cc99cc7991534bb0e5d1eaed679e8877ecc475f3fbf2fe09217d56907718e98b"
           }
-        },
-        "played": {
-          "at": "2026-12-14T06:14:26.940Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-spell-upheaval",
-          "client": "gm",
-          "rule": "df6ada41d57f47dc898bdc31b022532ae9dd9743681b068f3fc935257c4cf317"
         }
       },
       "why": "Cylinder template missing, no vertical push and no difficult terrain until end of next turn; only the save damage is present.",

@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.8.17 — 2026-12-14 (beta)
+
+Released at the owner's request for the Dungeon Master's Guide (2024) round, although the book is not complete (principle
+19): every stage an agent can run on it was run and cuts nothing more; what is left needs a person or the engine.
+
 - Dungeon Master's Guide (2024): one new rule, written by hand from the official item and played on DAS · Core 0.303.0
   after a control run that failed without it: a creature that fails the Constitution save of the Thunderous Greatclub's
   Earthquake loses its concentration. The other 37 open entries of the book were read by an engineer on 0.303.0 and
@@ -11,6 +16,11 @@
   Mastery, of Reserve) are now matched to that document.
 - Pipeline: `batch triage <BOOK> --disagreed` cuts the third reading of the entries two readers disagreed on, with
   structures computed on the current engine.
+- World of Warcraft: a blind third reading of the 66 entries two readers had disagreed on settled 21 of them. Two became
+  rules, written by hand and played on DAS · Core 0.303.0 after a control run that failed without them: the Path of the
+  Elements' Primordial Bond gives its three resistances for as long as the Rage lasts, and Gilnid's Repair Prototype mends
+  Constructs only.
+- World of Warcraft: a blind second review confirmed one more held rule (Whitemane's Spirit Guardians).
 
 ## 0.8.16 — 2026-12-14 (beta)
 

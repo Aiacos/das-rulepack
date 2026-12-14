@@ -53,6 +53,29 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "primordial-bond",
+    "name": "Primordial Bond",
+    "page": null,
+    "kind": "feature",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowbrbPrimorBond"
+    },
+    "handledIn": "table",
+    "origin": "Path of the Elements 10",
+    "adds": "The item's three elemental resistances are placed on the barbarian when Rage starts and removed when it ends.",
+    "entry": {
+      "duringRage": {
+        "post": [
+          "8BrCWtH3kYbkESmD"
+        ],
+        "copiesEnd": true
+      }
+    }
+  },
+
+  {
     "identifier": "atonement",
     "name": "Atonement",
     "page": null,
@@ -1278,6 +1301,24 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-gilnid-repair-prototype",
+    "name": "Repair Prototype",
+    "page": 182,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Gilnid",
+    "adds": "The repair heals only a Construct: any other creature targeted is left unaffected and regains nothing.",
+    "entry": {
+      "targets": {
+        "types": [
+          "construct"
+        ]
+      }
+    }
+  },
+
+  {
     "identifier": "wow-green-dragonflight-dragon-dream-banishment",
     "name": "Dream Banishment",
     "page": 231,
@@ -1334,6 +1375,34 @@ export const RULES = book(BOOK, [
           ]
         }
       ]
+    }
+  },
+
+  {
+    "identifier": "wow-high-inquisitor-sally-whitemane-spirit-guardians",
+    "name": "Spirit Guardians",
+    "page": 205,
+    "kind": "monster",
+    "status": "validated",
+    "handledIn": "table",
+    "origin": "High Inquisitor Sally Whitemane",
+    "adds": "Each enemy that begins its turn near her is subjected to the radiant save of the aura.",
+    "entry": {
+      "emanation": {
+        "on": "turnStart",
+        "affects": "enemy"
+      }
+    },
+    "carries": {
+      "from": "spirit-guardians",
+      "keys": [
+        "quietPose",
+        "triggers",
+        "zoneBound"
+      ]
+    },
+    "partial": {
+      "no-key": 2
     }
   },
 

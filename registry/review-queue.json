@@ -2414,6 +2414,48 @@
       ],
       "baseline": [],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-wow-14a",
+      "at": "2026-12-14T09:50:52.036Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.7,
+      "assert": [
+        {
+          "given": {
+            "moment": "isHit"
+          },
+          "expect": {
+            "denies": "reactions"
+          }
+        },
+        {
+          "given": {
+            "moment": "isHit"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "uses": {
+              "spent": 1
+            }
+          }
+        }
+      ],
+      "onlyDraft": [
+        "expect.denies=reactions",
+        "expect.ends=casterTurnEnd"
+      ],
+      "onlyReview": [
+        "expect.denies=reactions;given.moment=isHit",
+        "expect.ends=casterTurnEnd;given.moment=isHit",
+        "expect.uses.spent=1"
+      ]
     }
   },
   {
@@ -2520,6 +2562,43 @@
         "expect.damage.fraction=1;expect.damage.type=fire;given.roll=hit"
       ],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-wow-14a",
+      "at": "2026-12-14T09:50:50.714Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.7,
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "affects": "enemies"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "blinded"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "bearerTurnEnd"
+          }
+        }
+      ],
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.affects=enemies"
+      ]
     }
   },
   {
@@ -2690,6 +2769,28 @@
           "review": "expect.damage.fraction=1;given.roll=failedSave"
         }
       ]
+    },
+    "second": {
+      "by": "reviewer-wow-14b",
+      "at": "2026-12-14T09:50:07.087Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.8,
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        }
+      ],
+      "onlyDraft": [
+        "expect.damage.fraction=0;given.roll=savedSave",
+        "expect.damage.fraction=1;expect.damage.type=poison;given.roll=failedSave"
+      ],
+      "onlyReview": []
     }
   },
   {
@@ -2777,6 +2878,46 @@
       "onlyReview": [],
       "baseline": [],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-wow-14b",
+      "at": "2026-12-14T09:50:07.087Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.75,
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "affects": "enemies"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "frightened"
+            }
+          }
+        }
+      ],
+      "onlyDraft": [
+        "expect.ends=bearerTurnStart;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "withFirst": true
     }
   },
   {
@@ -3029,96 +3170,48 @@
         "expect.damage.fraction=1;given.roll=failedSave"
       ],
       "detail": []
-    }
-  },
-  {
-    "key": "wow:monster:high-inquisitor-sally-whitemane/trait/spirit-guardians",
-    "reason": "disagreement",
-    "by": "reviewer-w14-13",
-    "why": "Aura on enemies starting turn inside; save for half damage.",
-    "confidence": 0.8,
-    "draft": {
-      "by": "drafter-w14-30",
-      "rule": "cc907b2a5c0e31dea428715fa15c41f43803b1f50546f043f80a152168c6c475",
+    },
+    "second": {
+      "by": "reviewer-wow-14b",
+      "at": "2026-12-14T09:50:07.087Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.6,
       "assert": [
-        {
-          "given": {
-            "moment": "turnStart"
-          },
-          "expect": {
-            "subjected": "activity"
-          }
-        },
         {
           "given": {
             "roll": "savedSave"
           },
           "expect": {
             "damage": {
-              "fraction": 0.5
+              "fraction": 0.5,
+              "type": "bludgeoning"
             }
           }
-        }
-      ],
-      "implied": [
-        "expect.affects=enemies;given.moment=turnStart",
-        "expect.subjected=activity;given.moment=turnStart"
-      ],
-      "leaves": [
-        {
-          "unexpressed": "no-key",
-          "count": 2
-        }
-      ]
-    },
-    "review": {
-      "rule": "cc907b2a5c0e31dea428715fa15c41f43803b1f50546f043f80a152168c6c475",
-      "assert": [
+        },
         {
           "given": {
-            "moment": "turnStart"
+            "targetStatus": "grappled"
           },
           "expect": {
-            "subjected": "activity"
+            "condition": {
+              "ended": "grappled",
+              "applied": "prone"
+            }
           }
         },
         {
           "given": {},
           "expect": {
-            "affects": "enemies"
-          }
-        },
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "damage": {
-              "fraction": 1
-            }
-          }
-        },
-        {
-          "given": {
-            "roll": "savedSave"
-          },
-          "expect": {
-            "damage": {
-              "fraction": 0.5
-            }
+            "ends": "casterTurnEnd"
           }
         }
       ],
-      "agrees": false,
-      "onlyDraft": [
-        "expect.affects=enemies;given.moment=turnStart"
-      ],
+      "onlyDraft": [],
       "onlyReview": [
-        "expect.affects=enemies",
-        "expect.damage.fraction=1;given.roll=failedSave"
-      ],
-      "baseline": [],
-      "detail": []
+        "expect.condition.applied=prone;expect.condition.ended=grappled;given.targetStatus=grappled",
+        "expect.damage.fraction=0.5;expect.damage.type=bludgeoning;given.roll=savedSave"
+      ]
     }
   },
   {
@@ -3180,6 +3273,29 @@
       "onlyReview": [],
       "baseline": [],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-wow-14b",
+      "at": "2026-12-14T09:50:07.087Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.75,
+      "assert": [
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        }
+      ],
+      "onlyDraft": [
+        "expect.denies=healing;given.roll=failedSave",
+        "expect.ends=bearerTurnEnd;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "withFirst": true
     }
   },
   {
@@ -3273,6 +3389,59 @@
       ],
       "baseline": [],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-wow-14b",
+      "at": "2026-12-14T09:50:07.087Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.6,
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "petrified"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "damageType": "fire"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0,
+              "type": "fire"
+            }
+          }
+        },
+        {
+          "given": {
+            "damageType": "fire"
+          },
+          "expect": {
+            "condition": {
+              "ended": "petrified"
+            }
+          }
+        }
+      ],
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.condition.ended=petrified;given.damageType=fire",
+        "expect.damage.fraction=0;expect.damage.type=fire;given.damageType=fire"
+      ]
     }
   },
   {
@@ -3440,6 +3609,57 @@
           "review": "expect.subjected=activity;given.moment=turnStart"
         }
       ]
+    },
+    "second": {
+      "by": "reviewer-wow-14b",
+      "at": "2026-12-14T09:50:07.087Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.55,
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5
+            }
+          }
+        },
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "moment": "turnStart"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        }
+      ],
+      "onlyDraft": [
+        "expect.ends=bearerTurnEnd;given.roll=failedSave"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;given.roll=savedSave"
+      ]
     }
   },
   {
@@ -3544,6 +3764,48 @@
       ],
       "baseline": [],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-wow-14a",
+      "at": "2026-12-14T09:50:49.430Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.75,
+      "assert": [
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "denies": "healing"
+          }
+        },
+        {
+          "given": {
+            "roll": "hit"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "uses": {
+              "spent": 1
+            }
+          }
+        }
+      ],
+      "onlyDraft": [
+        "expect.denies=healing",
+        "expect.ends=casterTurnEnd"
+      ],
+      "onlyReview": [
+        "expect.denies=healing;given.roll=hit",
+        "expect.ends=casterTurnEnd;given.roll=hit",
+        "expect.uses.spent=1"
+      ]
     }
   },
   {
@@ -3823,6 +4085,49 @@
         "expect.damage.fraction=1;expect.damage.type=necrotic;given.roll=failedSave"
       ],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-wow-14a",
+      "at": "2026-12-14T09:50:48.006Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.8,
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "necrotic"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "necrotic"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        }
+      ],
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;expect.damage.type=necrotic;given.roll=savedSave"
+      ]
     }
   },
   {
@@ -3871,6 +4176,31 @@
       ],
       "baseline": [],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-wow-14a",
+      "at": "2026-12-14T09:50:48.006Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.7,
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "affects": "allies"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "casterTurnEnd"
+          }
+        }
+      ],
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.affects=allies"
+      ]
     }
   },
   {
@@ -4017,6 +4347,62 @@
         "expect.damage.fraction=1;expect.damage.type=fire;given.roll=failedSave"
       ],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-wow-14a",
+      "at": "2026-12-14T09:50:48.006Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.65,
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "denies": "opportunityAttacks"
+          }
+        },
+        {
+          "given": {},
+          "expect": {
+            "ends": "currentTurnEnd"
+          }
+        },
+        {
+          "given": {
+            "moment": "enter"
+          },
+          "expect": {
+            "subjected": "activity"
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "fire"
+            }
+          }
+        }
+      ],
+      "onlyDraft": [],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;expect.damage.type=fire;given.roll=savedSave",
+        "expect.subjected=activity;given.moment=enter"
+      ]
     }
   },
   {
@@ -4140,6 +4526,45 @@
         "expect.damage.fraction=1;expect.damage.type=fire;given.roll=failedSave"
       ],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-wow-14a",
+      "at": "2026-12-14T09:50:48.006Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.8,
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "fire"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "fire"
+            }
+          }
+        }
+      ],
+      "onlyDraft": [
+        "expect.ends=savedSave;given.moment=endOfTurn",
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "onlyReview": [
+        "expect.damage.fraction=0.5;expect.damage.type=fire;given.roll=savedSave"
+      ],
+      "withFirst": true
     }
   },
   {
@@ -4454,6 +4879,63 @@
           "review": "expect.damage.fraction=0.5;expect.damage.type=psychic;given.roll=savedSave"
         }
       ]
+    },
+    "second": {
+      "by": "reviewer-wow-14a",
+      "at": "2026-12-14T09:50:48.006Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.75,
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "psychic"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "frightened"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "stunned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "psychic"
+            }
+          }
+        }
+      ],
+      "onlyDraft": [
+        "expect.ends=casterTurnEnd;given.roll=failedSave",
+        "expect.ends=endOfTurn;given.roll=failedSave",
+        "expect.ends=savedSave"
+      ],
+      "onlyReview": []
     }
   },
   {
@@ -4570,6 +5052,30 @@
       ],
       "baseline": [],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-wow-14a",
+      "at": "2026-12-14T09:50:48.006Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.8,
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        }
+      ],
+      "onlyDraft": [
+        "expect.ends=endOfTurn;given.roll=failedSave",
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "onlyReview": []
     }
   },
   {
@@ -4635,6 +5141,63 @@
       ],
       "baseline": [],
       "detail": []
+    },
+    "second": {
+      "by": "reviewer-wow-14a",
+      "at": "2026-12-14T09:50:48.006Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.7,
+      "assert": [
+        {
+          "given": {},
+          "expect": {
+            "condition": {
+              "applied": "poisoned"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "poison"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "condition": {
+              "ended": "poisoned"
+            }
+          }
+        }
+      ],
+      "onlyDraft": [
+        "expect.ends=endOfTurn",
+        "expect.ends=savedSave"
+      ],
+      "onlyReview": [
+        "expect.condition.applied=poisoned",
+        "expect.condition.ended=poisoned;given.roll=savedSave",
+        "expect.damage.fraction=0;given.roll=savedSave"
+      ]
     }
   },
   {
@@ -4717,6 +5280,43 @@
           "review": "expect.damage.fraction=0.5;expect.damage.type=psychic;given.roll=savedSave"
         }
       ]
+    },
+    "second": {
+      "by": "reviewer-wow-14a",
+      "at": "2026-12-14T09:50:48.006Z",
+      "agrees": false,
+      "result": "read",
+      "confidence": 0.8,
+      "assert": [
+        {
+          "given": {
+            "roll": "failedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 1,
+              "type": "psychic"
+            }
+          }
+        },
+        {
+          "given": {
+            "roll": "savedSave"
+          },
+          "expect": {
+            "damage": {
+              "fraction": 0.5,
+              "type": "psychic"
+            }
+          }
+        }
+      ],
+      "onlyDraft": [
+        "expect.ends=endOfTurn;given.roll=failedSave",
+        "expect.ends=savedSave;given.roll=failedSave"
+      ],
+      "onlyReview": [],
+      "withFirst": true
     }
   },
   {
