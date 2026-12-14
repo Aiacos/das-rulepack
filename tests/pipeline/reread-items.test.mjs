@@ -94,6 +94,11 @@ describe("the engine view: a closed shape, a fingerprint, the vocabulary of its 
     for (const level of ENGINE_LEVELS) expect(LEVEL_MEANINGS[level]).toMatch(/\w/);
     expect(ruleKeyMeaning("globe")).not.toBe(NO_DEFINITION);
     expect(ruleKeyMeaning("usageLimits")).toBe("an engine rule of that name, not described here");
+    // Keys the engine alone writes for a monster's attack: a reader who cannot tell what they do can only be unsure.
+    for (const key of ["attackVariants", "effectsIf", "stableAtZero", "drain", "grapples"]) {
+      expect(ruleKeyMeaning(key), key).not.toBe(NO_DEFINITION);
+    }
+    expect(ruleKeyMeaning("attackVariants")).toMatch(/charge/i);
     expect(COVERED_BY_LEVELS).toEqual({ engine: ["rule"], data: ["rule", "auto", "passive"],
       nothing: ["rule", "auto", "passive", "manual", "none"] });
     const v = itemRereadVocabulary({ ...core, stepTypes: [], abilities: [], shipped: {} });

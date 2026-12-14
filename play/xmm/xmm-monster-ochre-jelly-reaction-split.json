@@ -1,0 +1,8 @@
+{
+  "scenario": "xmm/xmm-monster-ochre-jelly-reaction-split",
+  "key": "xmm:monster:ochre-jelly/reaction/split",
+  "rule": "ca7a01d7ca51a4c73af20fd30a4f5ff339d476c5718b4c2036ed146144023c9d",
+  "handWritten": true,
+  "checks": 2,
+  "covers": "a typeless hit point drop to half the maximum opens the jelly's own reaction window; a further drop while already Bloodied opens none"
+}

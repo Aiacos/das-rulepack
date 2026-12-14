@@ -4001,13 +4001,6 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:aarakocra-skirmisher/action/talons",
-    "reason": "person",
-    "by": "drafter-w13-39",
-    "why": "the item already holds a separate charging attack with the larger damage; the straight-line charge is no admitted fact",
-    "confidence": 0.8
-  },
-  {
     "key": "xmm:monster:aboleth/legendary/psychic-drain",
     "reason": "person",
     "by": "drafter-q001",
@@ -4020,182 +4013,208 @@
     "reason": "person",
     "by": "drafter-w13-39",
     "why": "beyond the engine only the cold-immunity exception to the paralysis remains, and no admitted fact or key filters the item's effect by it",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:adult-blue-dragon/legendary/cloaked-flight",
     "reason": "person",
     "by": "drafter-w13-39",
     "why": "self invisibility comes from a spell cast via spellcasting with no effect on the item, plus a half-speed flight and a reuse limit: no key fits",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:adult-copper-dragon/action/acid-breath",
     "reason": "person",
     "by": "drafter-w13-39",
     "why": "the line's length in the data disagrees with the text; data fixes are refused on monster features, the rest is the item's data",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:adult-gold-dragon/action/weakening-breath",
     "reason": "person",
     "by": "drafter-w13-39",
     "why": "disadvantage limited to Strength-based tests and a penalty on damage rolls: no key says either; not re-targeting affected creatures has no word",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:adult-green-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-39",
     "why": "a move followed by another attack of the creature: no key chains them, and the spend-use activity carries nothing to bind",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:adult-red-dragon/legendary/commanding-presence",
     "reason": "person",
     "by": "drafter-w13-39",
     "why": "the effect is the spell cast from the creature's spellcasting; the no-repeat-before-its-next-turn limit has no word",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:adult-red-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-39",
     "why": "a move followed by another attack of the creature: no key chains them, and the spend-use activity carries nothing to bind",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:adult-silver-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-39",
     "why": "a move followed by another attack of the creature: no key chains them, and the spend-use activity carries nothing to bind",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:adult-white-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-39",
     "why": "a move followed by another attack of the creature: no key chains them, and the spend-use activity carries nothing to bind",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:adult-white-dragon/trait/frightful-presence",
     "reason": "person",
     "by": "drafter-w13-39",
     "why": "the effect is the spell cast from the creature's spellcasting; the no-repeat-before-its-next-turn limit has no word",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:allosaurus/action/claws",
     "reason": "person",
     "by": "drafter-w13-39",
     "why": "the size limit must join the engine's charge condition on the item's prone effect, which no drafter key can change; the extra bite is a follow-up",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-black-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-39",
     "why": "a move followed by another attack of the creature: no key chains them, and the spend-use activity carries nothing to bind",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-blue-dragon/legendary/cloaked-flight",
     "reason": "person",
     "by": "drafter-w13-39",
     "why": "self invisibility from a spell cast via spellcasting, a half-speed flight and a reuse limit: no key fits",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-blue-dragon/legendary/sonic-boom",
     "reason": "person",
     "by": "drafter-w13-39",
     "why": "the effect is the spell cast from the creature's spellcasting; the no-repeat-before-its-next-turn limit has no word",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-brass-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-39",
     "why": "a move followed by another attack of the creature: no key chains them, and the spend-use activity carries nothing to bind",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-bronze-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-40",
     "why": "a move followed by one named attack: a chained action no drafter key says",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-copper-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-40",
     "why": "a move followed by one named attack: a chained action no drafter key says",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-gold-dragon/action/weakening-breath",
     "reason": "person",
     "by": "drafter-w13-40",
     "why": "the main effect, disadvantage on Strength rolls only and a damage-roll penalty, has no key; the engine already reads the resave",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-gold-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-40",
     "why": "a move followed by one named attack: a chained action no drafter key says",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-green-dragon/action/poison-breath",
     "reason": "person",
     "by": "drafter-w13-40",
     "why": "the cone size in the data is wrong and a monster feature takes no data fix; nothing else is missing",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-green-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-40",
     "why": "a move followed by one named attack: a chained action no drafter key says",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-red-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-40",
     "why": "a move followed by one named attack: a chained action no drafter key says",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-silver-dragon/legendary/cold-gale",
     "reason": "person",
     "by": "drafter-w13-40",
     "why": "the engine already reads it; only the once-until-its-next-turn lockout remains, which no key says",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-silver-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-40",
     "why": "a move followed by one named attack: a chained action no drafter key says",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-white-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-40",
     "why": "a move followed by one named attack: a chained action no drafter key says",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:ankheg/action/bite",
     "reason": "person",
     "by": "drafter-w13-40",
     "why": "data damage type differs from the text and the size-limited grapple would need the item's own effect restricted; no data fix on a monster feature",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:arch-hag/legendary/malicious-magic",
@@ -4206,41 +4225,18 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:arch-hag/trait/spiteful-escape",
-    "reason": "person",
-    "by": "drafter-q001",
-    "why": "triggered at zero hit points with a distance condition, survival, teleport and a lasting curse: needs code",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xmm:monster:balor/action/flame-whip",
     "reason": "person",
     "by": "drafter-r001",
     "why": "engine reads the size-limited pull; the prone rides the item's effect with no size bound, which no monster key may narrow (data problem)",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:bandit-captain/reaction/parry",
     "reason": "person",
     "by": "drafter-q001",
     "why": "engine reads the reaction and its AC bonus; the melee-only and weapon-held limits would change its trigger",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:bandit-crime-lord/bonus/deadly-aim",
-    "reason": "person",
-    "by": "drafter-q002",
-    "why": "self advantage on one later attack plus bonus poison only if it lands: no key carries either",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:banshee/action/deathly-wail",
-    "reason": "person",
-    "by": "drafter-q001",
-    "why": "engine already reads the HP threshold and type exclusion; the sunlight and hearing limits have no key",
     "confidence": 0.85,
     "reoffered": true
   },
@@ -4257,14 +4253,7 @@
     "reason": "person",
     "by": "drafter-w13-40",
     "why": "data damage type differs from the text and the grapple size limit would need the item's own effect restricted; no data fix on a monster feature",
-    "confidence": 0.75
-  },
-  {
-    "key": "xmm:monster:bearded-devil/action/infernal-glaive",
-    "reason": "person",
-    "by": "drafter-q002",
-    "why": "the wound is ongoing state with several ways to close and the item has no effect to carry it",
-    "confidence": 0.8,
+    "confidence": 0.75,
     "reoffered": true
   },
   {
@@ -4272,14 +4261,16 @@
     "reason": "person",
     "by": "drafter-w13-40",
     "why": "the damage die in the data is smaller than the text and a monster feature takes no data fix",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:beholder/bonus/antimagic-cone",
     "reason": "person",
     "by": "drafter-w13-40",
     "why": "an antimagic area until its next turn: no drafter key for suppressing magic in a zone",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:berserker-commander/action/greataxe",
@@ -4294,21 +4285,16 @@
     "reason": "person",
     "by": "drafter-q002",
     "why": "main effect is allies moving by reaction without provoking; only the user's own safe move has a key",
-    "confidence": 0.75
-  },
-  {
-    "key": "xmm:monster:black-pudding/reaction/split",
-    "reason": "person",
-    "by": "drafter-w13-40",
-    "why": "the split into two smaller creatures is a form change; the bloodied trigger and the size and hit point gates have no key",
-    "confidence": 0.85
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:blob-of-annihilation/action/engulf",
     "reason": "person",
     "by": "drafter-w13-40",
     "why": "the force damage at each engulfed creature's turn start needs an effect-carried damage step no drafter shape allows; the move-through engulf has no key",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:blob-of-annihilation/trait/astral-implosion",
@@ -4319,25 +4305,20 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:boar/action/gore",
-    "reason": "person",
-    "by": "drafter-w13-41",
-    "why": "prone and extra damage need a straight charge before the hit; no condition fact says it, and the prone is the main effect",
-    "confidence": 0.75
-  },
-  {
     "key": "xmm:monster:clay-golem/action/multiattack",
     "reason": "person",
     "by": "drafter-w13-41",
     "why": "the number of attacks hangs on another feature used this turn; no drafter key counts attacks",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:clay-golem/trait/berserk",
     "reason": "code",
     "by": "drafter-w13-41",
     "why": "a d6 at turn start while bloodied and a lasting compelled behaviour: state across turns",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:cloaker/trait/phantasms",
@@ -4352,14 +4333,16 @@
     "reason": "engine",
     "by": "drafter-w13-41",
     "why": "double damage against objects and structures: no engine key",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:crocodile/action/bite",
     "reason": "person",
     "by": "drafter-w13-41",
     "why": "the size limit gates the item's own grapple effect, which its attack links unconditionally; no key gates it",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:cyclops-sentry/reaction/limited-foresight",
@@ -4414,7 +4397,8 @@
     "reason": "person",
     "by": "drafter-w13-41",
     "why": "the size limit gates the item's own prone effect, which its attack links unconditionally; no key gates it",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:dracolich/legendary/pounce",
@@ -4429,14 +4413,7 @@
     "reason": "person",
     "by": "drafter-w13-41",
     "why": "a lockout until its next turn starts: no usage limit word says once per round",
-    "confidence": 0.8
-  },
-  {
-    "key": "xmm:monster:dracolich/trait/life-suppression",
-    "reason": "person",
-    "by": "drafter-v003",
-    "why": "an aura that blocks healing is the whole effect and no key says it",
-    "confidence": 0.85,
+    "confidence": 0.8,
     "reoffered": true
   },
   {
@@ -4452,21 +4429,16 @@
     "reason": "person",
     "by": "drafter-w13-41",
     "why": "the engine gates prone on the charge; adding the size limit to that gate has no drafter key",
-    "confidence": 0.75
-  },
-  {
-    "key": "xmm:monster:elk/action/ram",
-    "reason": "person",
-    "by": "drafter-w13-41",
-    "why": "prone and extra damage need a straight charge before the hit; no condition fact says it, and the prone is the main effect",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:empyrean-iota/trait/incorporeal-movement",
     "reason": "person",
     "by": "drafter-w13-41",
     "why": "damage for ending a turn inside an object, with no activity: no moment or key says it",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:erinyes/reaction/parry",
@@ -4481,21 +4453,24 @@
     "reason": "person",
     "by": "drafter-w13-41",
     "why": "a pull on the use of a utility with no roll: no moment fires on such a use",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:faerie-dragon-adult/action/euphoria-breath",
     "reason": "person",
     "by": "drafter-w13-41",
     "why": "the engine reads the save and repeats; the random wander on each turn while affected has no key",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:fire-elemental/trait/fire-form",
     "reason": "person",
     "by": "drafter-w13-41",
     "why": "damage the first time on a turn it moves into a creature's space: no moment for it",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:fire-elemental/trait/water-susceptibility",
@@ -4510,14 +4485,7 @@
     "reason": "code",
     "by": "drafter-w13-41",
     "why": "a d6 at turn start while bloodied, a lasting compelled behaviour and a calming check: state across turns",
-    "confidence": 0.85
-  },
-  {
-    "key": "xmm:monster:flumph/trait/prone-deficiency",
-    "reason": "person",
-    "by": "drafter-v004",
-    "why": "the main effect, a die roll on becoming prone that may incapacitate, has no drafter key",
-    "confidence": 0.8,
+    "confidence": 0.85,
     "reoffered": true
   },
   {
@@ -4583,7 +4551,8 @@
           "count": 2
         }
       ]
-    }
+    },
+    "reoffered": true
   },
   {
     "key": "xmm:monster:gelatinous-cube/trait/ooze-cube",
@@ -4622,56 +4591,32 @@
     "reason": "person",
     "by": "drafter-w13-42",
     "why": "the attack deals slashing where the text says piercing; no drafter key retypes damage on a monster feature",
-    "confidence": 0.8
-  },
-  {
-    "key": "xmm:monster:giant-boar/action/gore",
-    "reason": "person",
-    "by": "drafter-w13-42",
-    "why": "the charge is its own activity picked by the user; its size limit cannot be scoped to that activity alone",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:giant-crab/action/claw",
     "reason": "person",
     "by": "drafter-w13-42",
     "why": "the attack deals slashing where the text says bludgeoning; no drafter key retypes damage on a monster feature",
-    "confidence": 0.8
-  },
-  {
-    "key": "xmm:monster:giant-elk/action/ram",
-    "reason": "person",
-    "by": "drafter-w13-42",
-    "why": "the charge is its own activity picked by the user; its size limit cannot be scoped to that activity alone",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:giant-frog/action/swallow",
     "reason": "code",
     "by": "drafter-w13-42",
     "why": "one delayed acid tick then release, and release on death, need state across turns",
-    "confidence": 0.75
-  },
-  {
-    "key": "xmm:monster:giant-goat/action/ram",
-    "reason": "person",
-    "by": "drafter-w13-42",
-    "why": "the charge is its own activity picked by the user; its size limit cannot be scoped to that activity alone",
-    "confidence": 0.8
-  },
-  {
-    "key": "xmm:monster:giant-octopus/reaction/ink-cloud",
-    "reason": "person",
-    "by": "drafter-w13-42",
-    "why": "an obscuring cube kept a minute, a self move and an underwater limit: no drafter key or fact",
-    "confidence": 0.8
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:giant-rat/trait/pack-tactics",
     "reason": "person",
     "by": "drafter-w13-42",
     "why": "needs an ally of the user next to the target, a fact not admitted to drafters",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:giant-spider/action/web",
@@ -4682,18 +4627,28 @@
     "reoffered": true
   },
   {
+    "key": "xmm:monster:giant-squid/action/tentacle",
+    "reason": "person",
+    "by": "drafter-xmm-14a",
+    "why": "grappled already comes from the attack's own effect on any hit; limiting it to Huge or smaller has no drafter key, and the pull is read by the engine",
+    "confidence": 0.75,
+    "reoffered": true
+  },
+  {
     "key": "xmm:monster:giant-squid/reaction/ink-cloud",
     "reason": "person",
     "by": "drafter-w13-42",
     "why": "an obscuring cube kept a minute around a utility activity, a self move, an underwater limit: no fitting key",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:giant-vulture/trait/pack-tactics",
     "reason": "person",
     "by": "drafter-w13-42",
     "why": "needs an ally of the user next to the target, a fact not admitted to drafters",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:gibbering-mouther/trait/gibbering",
@@ -4708,21 +4663,24 @@
     "reason": "person",
     "by": "drafter-w13-42",
     "why": "casts one of two spells as a reaction; the AC spell lasts past the attack and the fall has no moment",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:githzerai-psion/trait/psionic-defense",
     "reason": "person",
     "by": "drafter-w13-42",
     "why": "casts one of two spells as a reaction; the AC spell lasts past the attack and the fall has no moment",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:githzerai-zerth/trait/psionic-defense",
     "reason": "person",
     "by": "drafter-w13-42",
     "why": "casts one of two spells as a reaction; the AC spell lasts past the attack and the fall has no moment",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:gladiator/reaction/parry",
@@ -4733,20 +4691,6 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:gnoll-demoniac/bonus/rampage",
-    "reason": "person",
-    "by": "drafter-w13-43",
-    "why": "a chained move and extra attack after damaging a bloodied foe: no drafter key for a follow-up action",
-    "confidence": 0.85
-  },
-  {
-    "key": "xmm:monster:gnoll-fang-of-yeenoghu/bonus/rampage",
-    "reason": "person",
-    "by": "drafter-w13-43",
-    "why": "a chained move and extra attack after damaging a bloodied foe: no drafter key for a follow-up action",
-    "confidence": 0.85
-  },
-  {
     "key": "xmm:monster:gnoll-warrior/bonus/rampage",
     "reason": "code",
     "by": "drafter-v005",
@@ -4755,61 +4699,19 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:goblin-boss/action/scimitar",
-    "reason": "code",
-    "by": "drafter-w13-43",
-    "why": "extra die only when the attack roll had advantage: no fact for the roll mode; data offers it as a separate activity",
-    "confidence": 0.75
-  },
-  {
-    "key": "xmm:monster:goblin-boss/action/shortbow",
-    "reason": "code",
-    "by": "drafter-w13-43",
-    "why": "extra die only when the attack roll had advantage: no fact for the roll mode; data offers it as a separate activity",
-    "confidence": 0.75
-  },
-  {
-    "key": "xmm:monster:goblin-hexer/reaction/jinx",
-    "reason": "person",
-    "by": "drafter-v006",
-    "why": "turning the hit into a miss on a failed save: no drafter step",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:goblin-warrior/action/scimitar",
-    "reason": "code",
-    "by": "drafter-w13-43",
-    "why": "extra die only when the attack roll had advantage: no fact for the roll mode; data offers it as a separate activity",
-    "confidence": 0.75
-  },
-  {
-    "key": "xmm:monster:goblin-warrior/action/shortbow",
-    "reason": "code",
-    "by": "drafter-w13-43",
-    "why": "extra die only when the attack roll had advantage: no fact for the roll mode; data offers it as a separate activity",
-    "confidence": 0.75
-  },
-  {
     "key": "xmm:monster:gold-dragon-wyrmling/action/weakening-breath",
     "reason": "person",
     "by": "drafter-w13-43",
     "why": "disadvantage on one ability's rolls and a damage-roll penalty on the target: no drafter key; the resave is read already",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:gorgon/action/gore",
     "reason": "person",
     "by": "drafter-w13-43",
     "why": "the size limit must join the engine's charge condition on the prone effect; no drafter key extends it, a trigger would drop the charge",
-    "confidence": 0.85
-  },
-  {
-    "key": "xmm:monster:gorgon/action/petrifying-breath",
-    "reason": "person",
-    "by": "drafter-v006",
-    "why": "outcome depends on the margin of failure and the resave happens once: no key",
-    "confidence": 0.8,
+    "confidence": 0.85,
     "reoffered": true
   },
   {
@@ -4817,35 +4719,31 @@
     "reason": "person",
     "by": "drafter-r001",
     "why": "engine reads the size-limited push; the prone rides the item's effect with no size bound, which no monster key may narrow (data problem)",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:goristro/trait/siege-monster",
     "reason": "engine",
     "by": "drafter-w13-43",
     "why": "damage doubled against objects and structures: no engine key",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:gray-ooze/action/pseudopod",
     "reason": "code",
     "by": "drafter-w13-43",
     "why": "a cumulative armor penalty kept across hits, with destruction at a threshold: state no key holds",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:gray-ooze/trait/corrosive-form",
     "reason": "code",
     "by": "drafter-w13-43",
     "why": "cumulative penalty and destruction of the attacker's weapon or ammunition: state no key holds",
-    "confidence": 0.8
-  },
-  {
-    "key": "xmm:monster:haunting-revenant/trait/haunted-zone",
-    "reason": "person",
-    "by": "drafter-v006",
-    "why": "a save that makes a spell fail when cast in the space: no drafter step",
-    "confidence": 0.85,
+    "confidence": 0.8,
     "reoffered": true
   },
   {
@@ -4853,7 +4751,8 @@
     "reason": "person",
     "by": "drafter-w13-43",
     "why": "advantage when an ally stands next to the target: the ally-near-target fact is not offered to drafters",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:helmed-horror/trait/spell-immunity",
@@ -4876,21 +4775,15 @@
     "reason": "person",
     "by": "drafter-w13-43",
     "why": "advantage when an ally stands next to the target: the ally-near-target fact is not offered to drafters",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:homunculus/action/bite",
     "reason": "person",
     "by": "drafter-w13-43",
     "why": "a tier on failing by 5 and an unconscious state ended by damage: no drafter key; the data applies both effects on any failure",
-    "confidence": 0.85
-  },
-  {
-    "key": "xmm:monster:horned-devil/action/infernal-tail",
-    "reason": "person",
-    "by": "drafter-v007",
-    "why": "a lasting wound with per-turn hit point loss and several closing events needs tracked state",
-    "confidence": 0.9,
+    "confidence": 0.85,
     "reoffered": true
   },
   {
@@ -4898,7 +4791,8 @@
     "reason": "code",
     "by": "drafter-w13-43",
     "why": "the number of attacks follows the hydra's current heads: a tally no key keeps",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:hydra/trait/multiple-heads",
@@ -4913,21 +4807,24 @@
     "reason": "person",
     "by": "drafter-w13-43",
     "why": "advantage when an ally stands next to the target: the ally-near-target fact is not offered to drafters",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:invisible-stalker/trait/invisibility",
     "reason": "person",
     "by": "drafter-w13-43",
     "why": "a permanent condition on itself with no effect in the item to carry it, and no fix may create one",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:jackalwere/trait/pack-tactics",
     "reason": "person",
     "by": "drafter-w13-43",
     "why": "advantage when an ally stands next to the target: the ally-near-target fact is not offered to drafters",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:knight/reaction/parry",
@@ -4942,7 +4839,8 @@
     "reason": "person",
     "by": "drafter-w13-44",
     "why": "advantage when an ally stands next to the target: that fact is not offered and no drafter step grants advantage",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:kuo-toa-whip/action/pincer-staff",
@@ -4973,28 +4871,32 @@
     "reason": "person",
     "by": "drafter-w13-44",
     "why": "advantage when an ally stands next to the target: that fact is not offered and no drafter step grants advantage",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:lizardfolk-sovereign/action/bite",
     "reason": "engine",
     "by": "drafter-w13-44",
     "why": "the user gains temp HP matching the bite's damage, limited by creature type: no key gives the user temp HP from a hit",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:mammoth/action/gore",
     "reason": "person",
     "by": "drafter-w13-44",
     "why": "the size cap must join the engine's charge condition on the prone effect; no offered fact or key combines them",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:marid/action/water-jet",
     "reason": "person",
     "by": "drafter-r001",
     "why": "engine reads the size-limited push; the prone rides the item's effect with no size bound, which no monster key may narrow (data problem)",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:marilith/reaction/parry",
@@ -5009,28 +4911,23 @@
     "reason": "person",
     "by": "drafter-w13-44",
     "why": "outcome set by how much the save fails, and the self-save on seeing its reflection: no key for either",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:merfolk-wavebender/reaction/watery-rebuke",
     "reason": "person",
     "by": "drafter-r001",
     "why": "the engine already reads it: the save and damage are data, the size-limited shove is in the reading; the reaction cue is the table's",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:mimic/action/bite",
     "reason": "person",
     "by": "drafter-w13-44",
     "why": "plain bite lacks the acid die and the grappling variant's acid die differs; a hit trigger would double acid and monster data fixes are barred",
-    "confidence": 0.75
-  },
-  {
-    "key": "xmm:monster:mimic/trait/adhesive-object-form-only",
-    "reason": "person",
-    "by": "drafter-v008",
-    "why": "a passive grapple on contact with escape at disadvantage; no roll of the item to hang it on",
-    "confidence": 0.85,
+    "confidence": 0.75,
     "reoffered": true
   },
   {
@@ -5044,23 +4941,18 @@
   {
     "key": "xmm:monster:minotaur-of-baphomet/action/gore",
     "reason": "person",
-    "by": "drafter-w13-44",
-    "why": "size cap on the moving variant's own prone effect and extra damage: no key restricts the item's own effect; data also shows a recharge",
-    "confidence": 0.75
-  },
-  {
-    "key": "xmm:monster:minotaur-skeleton/action/gore",
-    "reason": "person",
-    "by": "drafter-w13-44",
-    "why": "size cap on the moving variant's own prone effect and extra damage: no key restricts the item's own effect by size",
-    "confidence": 0.8
+    "by": "drafter-xmm-14a",
+    "why": "the 10-foot straight charge before the hit has no drafter fact; the Moving Attack activity already holds the extra damage and prone, and their size limit has no key",
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:mud-mephit/trait/death-burst",
     "reason": "person",
     "by": "drafter-w13-44",
     "why": "the burst fires on the creature's death, which no moment names; the engine already ends the restraint",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:mummy-lord/legendary/glare",
@@ -5111,13 +5003,6 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:ochre-jelly/reaction/split",
-    "reason": "person",
-    "by": "drafter-w13-44",
-    "why": "splitting into two smaller creatures sharing hit points is a form change and summon beyond the engine's trigger: no key",
-    "confidence": 0.85
-  },
-  {
     "key": "xmm:monster:performer-legend/reaction/warding-charm",
     "reason": "engine",
     "by": "drafter-v009",
@@ -5146,7 +5031,8 @@
     "reason": "person",
     "by": "drafter-w13-44",
     "why": "moving through creatures and objects, and damage for ending a turn inside an object: no key",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:primeval-owlbear/action/ravage",
@@ -5155,13 +5041,6 @@
     "why": "the data offers a separate charging attack with the extra damage and prone; size and straight-line charge are the user's choice; its base dice look off versus the text",
     "confidence": 0.7,
     "reoffered": true
-  },
-  {
-    "key": "xmm:monster:pseudodragon/action/sting",
-    "reason": "person",
-    "by": "drafter-w13-44",
-    "why": "the unconsciousness must end on damage or a waking action while the poison stays: no key ends one status apart",
-    "confidence": 0.8
   },
   {
     "key": "xmm:monster:psychic-gray-ooze/reaction/mind-corrosion",
@@ -5176,21 +5055,24 @@
     "reason": "person",
     "by": "drafter-w13-44",
     "why": "the item's effect carries the charmed and frightened statuses themselves, so an aura copying it would inflict them; monster data fixes are barred",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:reef-shark/trait/pack-tactics",
     "reason": "person",
     "by": "drafter-w13-44",
     "why": "advantage when an ally stands next to the target: that fact is not offered and no drafter step grants advantage",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:roper/action/reel",
     "reason": "person",
     "by": "drafter-w13-44",
     "why": "a pull of every creature the roper grapples on a utility use: no roll moment carries a move and no fact says grappled by the user",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:rust-monster/action/antennae",
@@ -5213,14 +5095,16 @@
     "reason": "code",
     "by": "drafter-w13-45",
     "why": "needs a fact for ending a turn inside an object, and the item has no damage activity",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:shadow-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-45",
     "why": "a move then a chained attack with another feature: no drafter key for either",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:shield-guardian/trait/bound",
@@ -5243,7 +5127,8 @@
     "reason": "person",
     "by": "drafter-w13-45",
     "why": "it fires when the creature dies, a death trigger no moment names",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:solar/legendary/blinding-gaze",
@@ -5290,49 +5175,47 @@
     "reason": "code",
     "by": "drafter-w13-45",
     "why": "needs a fact for ending a turn inside an object, and the item has no damage activity",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:sphinx-of-lore/legendary/arcane-prowl",
     "reason": "person",
     "by": "drafter-w13-45",
     "why": "the engine reads the teleport; the chained claw attack has no drafter key",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:sphinx-of-lore/legendary/weight-of-years",
     "reason": "person",
     "by": "drafter-w13-45",
     "why": "exhaustion is the item's own effect; the lockout until its next turn has no drafter key",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:sphinx-of-valor/action/roar",
     "reason": "person",
     "by": "drafter-w13-45",
     "why": "the ordered roar sequence reset by a rest has no key; the rest is data plus the engine's resave",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:sphinx-of-valor/legendary/arcane-prowl",
     "reason": "person",
     "by": "drafter-w13-45",
     "why": "the engine reads the teleport; the chained claw attack has no drafter key",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:sphinx-of-valor/legendary/weight-of-years",
     "reason": "person",
     "by": "drafter-w13-45",
     "why": "exhaustion is the item's own effect; the lockout until its next turn has no drafter key",
-    "confidence": 0.8
-  },
-  {
-    "key": "xmm:monster:sphinx-of-wonder/reaction/burst-of-ingenuity",
-    "reason": "person",
-    "by": "drafter-v011",
-    "why": "a reaction adding a flat bonus to another creature's roll: no drafter key sets it",
-    "confidence": 0.75,
+    "confidence": 0.8,
     "reoffered": true
   },
   {
@@ -5340,7 +5223,8 @@
     "reason": "code",
     "by": "drafter-w13-45",
     "why": "attachment is a state kept across turns with detach actions and an attack lockout",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:stone-giant/reaction/deflect-missile",
@@ -5351,25 +5235,20 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:swarm-of-crawling-claws/action/swarm-of-grasping-hands",
-    "reason": "person",
-    "by": "drafter-w13-45",
-    "why": "the linked prone effect hits any size; limiting it needs a data change refused on monster features",
-    "confidence": 0.8
-  },
-  {
     "key": "xmm:monster:swarm-of-insects/action/bites",
     "reason": "person",
     "by": "drafter-w13-45",
     "why": "data deals the wrong damage type; no drafter key retypes damage and a data fix is refused here",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:tarrasque/bonus/swallow",
     "reason": "code",
     "by": "drafter-w13-45",
     "why": "swallowed state, damage threshold regurgitation and release on death need state across turns",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:tarrasque/legendary/onslaught",
@@ -5380,27 +5259,12 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:tarrasque/legendary/world-shaking-movement",
-    "reason": "person",
-    "by": "drafter-v011",
-    "why": "lost concentration and size-limited prone after a move, with a reuse lockout: no drafter key",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "xmm:monster:tarrasque/trait/reflective-carapace",
     "reason": "code",
     "by": "drafter-v012",
     "why": "a d6 roll on being targeted by some spells, with a chance to send the spell back: no drafter key",
     "confidence": 0.85,
     "reoffered": true
-  },
-  {
-    "key": "xmm:monster:triceratops/action/gore",
-    "reason": "person",
-    "by": "drafter-w13-45",
-    "why": "the straight-line charge condition is not an offered fact; data keeps a separate moving attack",
-    "confidence": 0.8
   },
   {
     "key": "xmm:monster:troll/trait/loathsome-limbs",
@@ -5419,26 +5283,11 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:umber-hulk/bonus/confusing-gaze",
-    "reason": "person",
-    "by": "drafter-q001",
-    "why": "engine reads the lost reactions and their end; the random d8 behaviour has no key",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xmm:monster:vampire-nightbringer/action/bite",
     "reason": "person",
     "by": "drafter-w13-45",
     "why": "the engine already reads it (drain); the rest has no assertion word",
-    "confidence": 0.75
-  },
-  {
-    "key": "xmm:monster:vampire-nightbringer/trait/sunlight-hypersensitivity",
-    "reason": "person",
-    "by": "drafter-v012",
-    "why": "radiant damage at turn start and disadvantage both depend on standing in sunlight; drafter keys take no such condition",
-    "confidence": 0.8,
+    "confidence": 0.75,
     "reoffered": true
   },
   {
@@ -5446,7 +5295,8 @@
     "reason": "person",
     "by": "drafter-w13-45",
     "why": "turn damage depends on sunlight or running water, facts a drafter may not write as a condition",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:vampire-umbral-lord/legendary/umbral-strike",
@@ -5469,14 +5319,24 @@
     "reason": "person",
     "by": "drafter-w13-45",
     "why": "turn damage depends on sunlight or running water, facts a drafter may not write as a condition",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
+  },
+  {
+    "key": "xmm:monster:vampire/action/grave-strike-vampire-form-only",
+    "reason": "person",
+    "by": "drafter-xmm-14f",
+    "why": "item data already does damage and links a grappled effect to the attack; no key limits that effect to Large or smaller, and the one-of-two-hands limit has none either",
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:vampire/bonus/shape-shift",
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "a change of form with movement and action limits per form: no drafter key",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:vampire/legendary/deathless-strike",
@@ -5491,7 +5351,8 @@
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "a spell cast with a day-long duration and a willing-bite rider: nothing a drafter key says",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:vampire/trait/misty-escape",
@@ -5506,7 +5367,8 @@
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "the acid and radiant damage hang on being in running water or sunlight, facts not offered to drafters",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:vine-blight/action/constricting-vine",
@@ -5521,21 +5383,16 @@
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "the condition needs an ally beside the target, a fact not offered to drafters",
-    "confidence": 0.9
-  },
-  {
-    "key": "xmm:monster:warhorse/action/hooves",
-    "reason": "person",
-    "by": "drafter-w13-46",
-    "why": "the extra damage and fall need a straight 20-foot charge, a fact not offered; the data already splits a charging attack",
-    "confidence": 0.8
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:warrior-infantry/trait/pack-tactics",
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "the condition needs an ally beside the target, a fact not offered to drafters",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:warrior-veteran/reaction/parry",
@@ -5558,21 +5415,24 @@
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "the curse is for humanoids only and turns the victim at 0 hit points; a day of immunity after a save: no key or fact a drafter may write",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:werebear/bonus/shape-shift",
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "a change of form with movement and action limits per form: no drafter key",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:wereboar/action/gore-boar-or-hybrid-form-only",
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "the curse is for humanoids only and turns the victim at 0 hit points; a day of immunity after a save: no key or fact a drafter may write",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:wereboar/action/tusk-boar-or-hybrid-form-only",
@@ -5587,28 +5447,32 @@
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "the curse is for humanoids only and turns the victim at 0 hit points; a day of immunity after a save: no key or fact a drafter may write",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:weretiger/action/bite-tiger-or-hybrid-form-only",
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "the curse is for humanoids only and turns the victim at 0 hit points; a day of immunity after a save: no key or fact a drafter may write",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:werewolf/action/bite-wolf-or-hybrid-form-only",
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "the curse is for humanoids only and turns the victim at 0 hit points; a day of immunity after a save: no key or fact a drafter may write",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:werewolf/trait/pack-tactics",
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "the condition needs an ally beside the target, a fact not offered to drafters",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:will-o-wisp/bonus/consume-life",
@@ -5619,60 +5483,60 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:will-o-wisp/bonus/vanish",
-    "reason": "person",
-    "by": "drafter-w13-46",
-    "why": "the engine reads the attack break; adding the Consume Life break would change its breaksOn, and concentration has no key",
-    "confidence": 0.75
-  },
-  {
     "key": "xmm:monster:will-o-wisp/trait/incorporeal-movement",
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "damage on ending a turn inside an object and passing through creatures: no moment, fact or key says either",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:winged-kobold/trait/pack-tactics",
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "the condition needs an ally beside the target, a fact not offered to drafters",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:winter-wolf/trait/pack-tactics",
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "the condition needs an ally beside the target, a fact not offered to drafters",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:wolf/trait/pack-tactics",
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "the condition needs an ally beside the target, a fact not offered to drafters",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:wraith/trait/incorporeal-movement",
     "reason": "person",
     "by": "drafter-w13-46",
     "why": "damage on ending a turn inside an object and passing through creatures: no moment, fact or key says either",
-    "confidence": 0.9
+    "confidence": 0.9,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:yeti/action/chilling-gaze",
     "reason": "person",
     "by": "drafter-w13-47",
     "why": "the engine already reads the paralysis end and the hour-long immunity; only the cold-immune exemption is left, and no offered fact or key says it",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:young-gold-dragon/action/weakening-breath",
     "reason": "person",
     "by": "drafter-w13-47",
     "why": "the main effect, disadvantage on Strength rolls and a damage penalty on the target, has no drafter key, and monster features take no data fix",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xphb:feat:mounted-combatant",

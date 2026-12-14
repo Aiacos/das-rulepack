@@ -530,6 +530,89 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-arch-hag-spiteful-escape",
+    "name": "Spiteful Escape",
+    "page": 21,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Arch-hag",
+    "adds": "The curse the escape leaves behind now imposes Disadvantage on every ability check and saving throw of each creature it lands on.",
+    "entry": {
+      "effectChanges": {
+        "WP7LXEByRHwDlUE8": [
+          {
+            "key": "system.abilities.str.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.str.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.dex.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.dex.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.con.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.con.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.int.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.int.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.wis.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.wis.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.cha.check.roll.mode",
+            "type": "add",
+            "value": "-1"
+          },
+          {
+            "key": "system.abilities.cha.save.roll.mode",
+            "type": "add",
+            "value": "-1"
+          }
+        ]
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-arch-hag-tongue-twister",
     "name": "Tongue Twister",
     "page": 21,
@@ -592,6 +675,64 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-bandit-crime-lord-deadly-aim",
+    "name": "Deadly Aim",
+    "page": 28,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Bandit Crime Lord",
+    "adds": "Using the bonus action leaves a mark on the crime lord that gives Advantage to its first attack roll, spent by that roll and gone at the end of the turn.",
+    "entry": {
+      "trace": {
+        "activity": "oI8gFVB2khxtZ9Mg",
+        "show": true
+      },
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "if": {
+            "any": [
+              {
+                "source.hasEffect": "deadly-aim"
+              },
+              {
+                "source.hasEffect": "xmm-bandit-crime-lord-deadly-aim"
+              }
+            ]
+          },
+          "do": [
+            {
+              "type": "advantage"
+            },
+            {
+              "type": "consume",
+              "side": "source"
+            }
+          ]
+        },
+        {
+          "on": "endOfTurn",
+          "via": "effect",
+          "do": [
+            {
+              "type": "remove",
+              "currentTurn": true
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-black-pudding-dissolving-pseudopod",
     "name": "Dissolving Pseudopod",
     "page": 42,
@@ -604,6 +745,51 @@ export const RULES = book(BOOK, [
       "effectsIf": {
         "target.wearsArmor": true
       }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "xmm-black-pudding-split",
+    "name": "Split",
+    "page": 42,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Black Pudding",
+    "adds": "Offers the Split reaction also the moment the pudding drops to half its hit points, beside the damage-type window the engine reads from the text.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isDamaged",
+          "if": {
+            "damage.hasType": [
+              "lightning",
+              "slashing"
+            ]
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "zoXFSgzmWq8frUjI"
+            }
+          ]
+        },
+        {
+          "on": "becomesBloodied",
+          "do": [
+            {
+              "type": "use",
+              "activity": "zoXFSgzmWq8frUjI"
+            }
+          ]
+        }
+      ]
     },
     "uncovered": [
       {
@@ -1031,6 +1217,37 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-dracolich-life-suppression",
+    "name": "Life Suppression",
+    "page": 102,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Dracolich",
+    "adds": "Every other creature within the item's 60-foot template of the dracolich carries a marker copy and cannot regain hit points while it stays there.",
+    "entry": {
+      "aura": {
+        "affects": "any",
+        "includeSelf": false,
+        "changes": [
+          {
+            "key": "flags.das-rulepack.lifeSuppression",
+            "value": "1",
+            "type": "override"
+          }
+        ]
+      },
+      "blocksHealing": true
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-elemental-cataclysm-cataclysmic-event",
     "name": "Cataclysmic Event",
     "page": 111,
@@ -1237,6 +1454,37 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-flumph-prone-deficiency",
+    "name": "Prone Deficiency",
+    "page": 122,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Flumph",
+    "adds": "While the trait's Incapacitated effect is on the flumph, it repeats the item's Dexterity save at each of its turn ends; a success removes the effect.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "endOfTurn",
+          "via": "effect",
+          "fromEffect": "SUf1iDoWmclRnYZf",
+          "do": [
+            {
+              "type": "resave"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-frost-giant-war-cry",
     "name": "War Cry",
     "page": 124,
@@ -1429,6 +1677,29 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-giant-octopus-ink-cloud",
+    "name": "Ink Cloud",
+    "page": 358,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Giant Octopus",
+    "adds": "The ink zone laid by the reaction blocks sight through it and is removed after one minute of world time.",
+    "entry": {
+      "obscures": true,
+      "zoneLasts": {
+        "seconds": 60
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-gibbering-mouther-bite",
     "name": "Bite",
     "page": 133,
@@ -1525,6 +1796,74 @@ export const RULES = book(BOOK, [
     },
     "partial": {
       "no-key": 2
+    }
+  },
+
+  {
+    "identifier": "xmm-gnoll-demoniac-rampage",
+    "name": "Rampage",
+    "page": 141,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Gnoll Demoniac",
+    "adds": "When the gnoll demoniac hurts a foe that carries Bloodied, it is offered the feature on its Bonus Action; taking it spends one daily use and grants half its Speed as extra movement.",
+    "entry": {
+      "movesAfter": {
+        "item": "xmm-gnoll-demoniac-rampage",
+        "disengage": false
+      },
+      "triggers": [
+        {
+          "on": "dealsDamage",
+          "free": true,
+          "if": {
+            "source.hasStatus": "bloodied"
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "BnHr5C9OxhQv8tBC",
+              "target": "self",
+              "cost": "bonus"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "xmm-gnoll-fang-of-yeenoghu-rampage",
+    "name": "Rampage",
+    "page": 141,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Gnoll Fang of Yeenoghu",
+    "adds": "When the gnoll fang hurts a foe that carries Bloodied, it is offered the feature on its Bonus Action; taking it spends one daily use and grants half its Speed as extra movement.",
+    "entry": {
+      "movesAfter": {
+        "item": "xmm-gnoll-fang-of-yeenoghu-rampage",
+        "disengage": false
+      },
+      "triggers": [
+        {
+          "on": "dealsDamage",
+          "free": true,
+          "if": {
+            "source.hasStatus": "bloodied"
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "BnHr5C9OxhQv8tBC",
+              "target": "self",
+              "cost": "bonus"
+            }
+          ]
+        }
+      ]
     }
   },
 
@@ -2070,6 +2409,32 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-marilith-constrict",
+    "name": "Constrict",
+    "page": 204,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Marilith",
+    "adds": "A creature bigger than Medium cannot be taken by the tail at all: no save, no damage and no grapple.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "not": {
+            "target.sizeAtMost": "med"
+          }
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-mimic-pseudopod",
     "name": "Pseudopod",
     "page": 212,
@@ -2080,6 +2445,32 @@ export const RULES = book(BOOK, [
     "adds": "Ability checks made to escape the mimic's grapple are rolled with Disadvantage.",
     "entry": {
       "inescapable": true
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "xmm-mimic-adhesive-object-form-only",
+    "name": "Adhesive (Object Form Only)",
+    "page": 212,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Mimic",
+    "adds": "A Gargantuan creature is left out when the mimic's adhesion places its Grappled effect; Huge or smaller ones are held.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "not": {
+            "target.sizeAtMost": "huge"
+          }
+        }
+      }
     },
     "uncovered": [
       {
@@ -2192,6 +2583,51 @@ export const RULES = book(BOOK, [
         }
       ]
     }
+  },
+
+  {
+    "identifier": "xmm-ochre-jelly-split",
+    "name": "Split",
+    "page": 230,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Ochre Jelly",
+    "adds": "Offers the jelly's Split reaction also when its hit points first fall to half or less, next to the damage-type window the engine already reads from the text.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isDamaged",
+          "if": {
+            "damage.hasType": [
+              "lightning",
+              "slashing"
+            ]
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "zoXFSgzmWq8frUjI"
+            }
+          ]
+        },
+        {
+          "on": "becomesBloodied",
+          "do": [
+            {
+              "type": "use",
+              "activity": "zoXFSgzmWq8frUjI"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
   },
 
   {
@@ -2656,6 +3092,37 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-sphinx-of-wonder-burst-of-ingenuity",
+    "name": "Burst of Ingenuity",
+    "page": 291,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Sphinx of Wonder",
+    "adds": "The sphinx is offered a flat +2 for its own checks and failed saves, and for a failed save or check of any creature it sees within 30 ft; its Reaction and a daily use are spent.",
+    "entry": {
+      "rollBonus": {
+        "activity": "AyYipNx3cFaXA0LU",
+        "on": [
+          "save",
+          "check"
+        ],
+        "formula": "2",
+        "others": {
+          "range": 30,
+          "units": "ft"
+        }
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-sprite-heart-sight",
     "name": "Heart Sight",
     "page": 298,
@@ -2705,6 +3172,26 @@ export const RULES = book(BOOK, [
         "because": "DDB Importer monster features: world ids and generic identifiers"
       }
     ]
+  },
+
+  {
+    "identifier": "xmm-tarrasque-world-shaking-movement",
+    "name": "World-Shaking Movement",
+    "page": 305,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Tarrasque",
+    "adds": "The shock wave knocks Prone only creatures of Medium size or below; Large and bigger ones in the emanation keep standing.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "not": {
+            "target.sizeAtMost": "med"
+          }
+        }
+      }
+    }
   },
 
   {
@@ -2778,6 +3265,48 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-triceratops-gore",
+    "name": "Gore",
+    "page": 372,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Triceratops",
+    "adds": "After a straight run of 20 ft or more at a Large or Huge target, a gore hit adds 2d8 piercing and knocks it Prone.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "hit",
+          "if": {
+            "source.chargedFeet": 20,
+            "target.sizeAtMost": "huge",
+            "not": {
+              "target.sizeAtMost": "med"
+            }
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "2d8",
+              "damageType": "piercing"
+            },
+            {
+              "type": "status",
+              "status": "prone"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-ultroloth-hypnotic-gaze",
     "name": "Hypnotic Gaze",
     "page": 311,
@@ -2794,6 +3323,65 @@ export const RULES = book(BOOK, [
     "partial": {
       "immunity-after-save": 1
     }
+  },
+
+  {
+    "identifier": "xmm-umber-hulk-confusing-gaze",
+    "name": "Confusing Gaze",
+    "page": 312,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Umber Hulk",
+    "adds": "A creature carrying the gaze's effect has no Bonus Action in its turn budget while the effect lasts.",
+    "entry": {
+      "noBonus": "gzHNXahLJHrxZ6Wd"
+    }
+  },
+
+  {
+    "identifier": "xmm-vampire-nightbringer-sunlight-hypersensitivity",
+    "name": "Sunlight Hypersensitivity",
+    "page": 316,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Vampire Nightbringer",
+    "adds": "When its turn begins while standing in sunlight, the vampire is hit by the trait's own radiant damage activity.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "if": {
+            "source.inSunlight": true
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            }
+          ]
+        },
+        {
+          "on": "startOfTurn",
+          "if": {
+            "self.inSunlight": true
+          },
+          "do": [
+            {
+              "type": "damage",
+              "to": "self",
+              "activity": "rufjkuIgCP6hfvX5"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
   },
 
   {

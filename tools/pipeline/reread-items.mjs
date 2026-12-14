@@ -103,6 +103,23 @@ const READ_ONLY_KEYS = Object.freeze({
     + " (default: the item's first healing one) plays; `whileEffect`: only while that effect is on.",
   weaponDamage: "The named activity's damage roll adds the damage of an equipped weapon (one that fires ammunition, with"
     + " `ammunition`): a save that stands in for the attack roll.",
+  attackVariants: "The item has a second attack activity named after a condition (a moving or charging attack, a bloodied"
+    + " attack, an attack with Advantage, an attack while grappling the target). The engine picks the right activity"
+    + " itself: at use for a charge (it measures the straight move toward the target, the feet and any size limit the"
+    + " item states), for Bloodied and for a grappled target; at the damage roll when the attack roll had Advantage. An"
+    + " effect the base attack shares with its charge variant passes only after the charge (engine"
+    + " core/monsters/variants.mjs).",
+  effectsIf: "The attack's effects pass only if the condition holds for the target, judged after the damage"
+    + " (`target.sizeAtMost`: the target is at most that size; `target.atZero`: the attack dropped it to 0 hit points;"
+    + " `source.chargedFeet`: the attacker moved at least that many feet straight toward it).",
+  stableAtZero: "A target the attack drops to 0 hit points is Stable: no death saving throw and no death, even for a"
+    + " creature that is not a player character.",
+  drain: "The attack lowers the target's hit point maximum by the damage taken (or by a formula on a failed save), as"
+    + " the item's English text says; a creature whose text says so regains what it drains (engine"
+    + " core/monsters/drain.mjs).",
+  grapples: "With `one`, the item's effects hold a single grappled creature at a time: a new grapple releases the earlier"
+    + " one. With `by: \"summon\"`, the grapple is held by the grappler's summoned creature for as long as it is on the"
+    + " scene.",
   multiattack: "The engine reads the Multiattack's text into a plan (how many uses, of which items, with which"
     + " alternatives, swaps and extra uses) and lets exactly those uses pass within the one action. When the reading"
     + " shows `entry.multiattackPlan`, that is the plan read for this actor; a group whose `items` is empty fits nothing"

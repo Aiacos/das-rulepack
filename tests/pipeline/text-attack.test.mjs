@@ -32,6 +32,11 @@ describe("plainText renders attack and save tags", () => {
     expect(plainText(["{@actTrigger} a {@actResponse} b"])).toBe("Trigger: a Response: b");
   });
 
+  it("renders {@actSaveFail N} as the Nth failure of a repeated save, never as a margin", () => {
+    expect(plainText(["{@actSaveFail 1} x {@actSaveFail 2} y"])).toBe("First Failure: x Second Failure: y");
+    expect(plainText(["{@actSaveFail} x"])).toBe("Failure: x");
+  });
+
   it("renders {@actSaveFailBy N} and guards empty or odd arguments", () => {
     expect(plainText(["{@actSaveFailBy 5} x"])).toBe("Failure by 5 or More: x");
     expect(plainText(["{@recharge oops}"])).toBe("(Recharge)");

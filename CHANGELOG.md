@@ -2,6 +2,36 @@
 
 ## Unreleased
 
+## 0.8.18 — 2026-12-14 (beta)
+
+Released at the owner's request for the Monster Manual (2024) round, although the book is not complete (principle 19):
+every stage an agent can run on it was run and cuts nothing more; what is left needs a person or the engine.
+
+- Monster Manual (2024): 16 new rules, written by hand from the official items and each played on DAS · Core 0.303.0
+  after a control run that failed without it: the Arch-hag's Spiteful Escape curse, the Bandit Crime Lord's Deadly Aim,
+  the Split of the Black Pudding and the Ochre Jelly at half hit points, the Dracolich's Life Suppression, the Flumph's
+  repeated save while on its back, the Giant Octopus's Ink Cloud, the Rampage of the Gnoll Demoniac and the Gnoll Fang of
+  Yeenoghu, the Mimic's Adhesive size limit, the Sphinx of Wonder's Burst of Ingenuity, the Tarrasque's World-Shaking
+  Movement size limit, the Umber Hulk's Confusing Gaze, the Vampire Nightbringer's Sunlight Hypersensitivity, and two
+  where the official item's size limit differs from the book: the Marilith's Constrict takes Medium or smaller creatures
+  only, and the Triceratops's Gore adds its charge damage and Prone against Large and Huge targets too.
+- Monster Manual (2024): 127 open features were read by an engineer on 0.303.0. 40 turned out to be covered by the engine
+  or the item's data, 64 need something the engine does not have (DAS · Core issue 442), and 9 more rules were written
+  but are held: not played, or waiting for the owner because they change what the engine reads.
+- Monster Manual (2024): the features whose reading of the engine dated from 0.290.0 were reread against what the engine
+  does on 0.303.0 (most of them Legendary Resistance and charge, Bloodied or Advantage attack variants); two blind
+  readers agreed that 65 of them are covered by the engine or the item's data. 17 monster features that cast one named
+  spell, whose match with the official item was ambiguous, are now matched to the stat-block feature; a third blind
+  reading settled 16 of them as needing no rule.
+- Fixed, text cache: the tag for the Nth failure of a repeated save ("First Failure", "Second Failure") was written as a
+  failure margin ("Failure by 1 or More"). 16 Monster Manual features had the wrong text (dragon breaths, petrifying
+  gazes and bites, eye rays); their text is corrected and dated as changed. One rule written today on the wrong text
+  (Gorgon, Petrifying Breath) is held and not shipped; its removal is the owner's. Two features of Adventures in
+  Faerûn have the same wrong text and are not yet re-inventoried.
+- Pipeline: the item rereader's vocabulary now describes five keys the engine sets by itself on monster attacks
+  (`attackVariants`, `effectsIf`, `stableAtZero`, `drain`, `grapples`). Without a description a rereader could not judge a
+  charge, Bloodied or Advantage variant and answered "unsure" (15 of 30 on one Monster Manual batch).
+
 ## 0.8.17 — 2026-12-14 (beta)
 
 Released at the owner's request for the Dungeon Master's Guide (2024) round, although the book is not complete (principle

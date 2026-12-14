@@ -2932,140 +2932,24 @@
     }
   },
   {
-    "key": "xmm:monster:archmage/trait/misty-step",
-    "verdict": "entry",
-    "why": "Self-cast teleport spell with no item data; judged on text alone.",
-    "confidence": 0.65,
-    "by": "reader-xmm-005",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xmm:monster:azer-pyromancer/trait/hellish-rebuke",
-    "verdict": "entry",
-    "why": "Reaction cast tied to a spell trigger; no item data, judged on text alone.",
-    "confidence": 0.65,
-    "by": "reader-xmm-005",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xmm:monster:cloud-giant/trait/misty-step",
-    "verdict": "entry",
-    "why": "No item data; spell cast as a trait using spellcasting ability, would need a cast rule.",
-    "confidence": 0.6,
-    "by": "reader-xmm-008",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xmm:monster:cultist-fanatic/trait/spiritual-weapon",
-    "verdict": "entry",
-    "why": "No item data; casts a spell as a trait using the spellcasting ability, would need a cast rule.",
-    "confidence": 0.6,
-    "by": "reader-xmm-008",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xmm:monster:dust-mephit/trait/sleep",
-    "verdict": "entry",
-    "why": "No item data; casts a sleep spell in combat, needs a rule to cast it.",
-    "confidence": 0.65,
-    "by": "reader-xmm-010",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xmm:monster:empyrean-iota/trait/healing-word",
-    "verdict": "none",
-    "why": "No item data; the text just casts a spell at will with the listed ability, nothing beyond a cast.",
-    "confidence": 0.6,
-    "by": "reader-xmm-011",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xmm:monster:ghost/trait/etherealness",
-    "verdict": "entry",
-    "why": "No item data; casting a plane-shift style spell with mutual intangibility may need a rule, unclear.",
-    "confidence": 0.6,
-    "by": "reader-xmm-012",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xmm:monster:ice-mephit/trait/fog-cloud",
-    "verdict": "entry",
-    "why": "No item data; innate casting of a spell as an action, may need a cast rule.",
-    "confidence": 0.6,
-    "by": "reader-xmm-016",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xmm:monster:imp/trait/invisibility",
-    "verdict": "entry",
-    "why": "No item data; casts a spell on itself, a cast rule would be needed.",
-    "confidence": 0.6,
-    "by": "reader-xmm-016",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xmm:monster:kuo-toa-archpriest/trait/shield-of-faith",
-    "verdict": "entry",
-    "why": "No item data; casts a defensive spell on itself, a cast rule would be needed.",
-    "confidence": 0.6,
-    "by": "reader-xmm-016",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xmm:monster:kuo-toa-whip/trait/shield-of-faith",
-    "verdict": "entry",
-    "why": "No item data; self-cast spell needing its own setup and concentration handling.",
-    "confidence": 0.6,
-    "by": "reader-xmm-017",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xmm:monster:mage/trait/misty-step",
-    "verdict": "entry",
-    "why": "No item data; spell cast with no activity available, would need a rule or data fix.",
-    "confidence": 0.6,
-    "by": "reader-xmm-017",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xmm:monster:oni/trait/invisibility",
-    "verdict": "none",
-    "why": "Casts a spell on itself; the spell carries the effect; no item data, judged from text",
-    "confidence": 0.65,
-    "by": "reader-xmm-019",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xmm:monster:quasit/trait/invisibility",
-    "verdict": "entry",
-    "why": "no item data; self-cast of a spell with no components; probably a cast on self but unverified.",
-    "confidence": 0.6,
-    "by": "reader-xmm-021",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xmm:monster:sprite/trait/invisibility",
-    "verdict": "entry",
-    "why": "no item data; self-cast of a spell as an action, would need a cast rule",
-    "confidence": 0.6,
-    "by": "reader-xmm-024",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xmm:monster:stone-golem/trait/slow",
-    "verdict": "entry",
-    "why": "no item data; casts a spell as an action with a fixed DC, would need a cast rule",
-    "confidence": 0.6,
-    "by": "reader-xmm-024",
-    "reason": "low-confidence"
-  },
-  {
     "key": "xmm:monster:vampire-umbral-lord/trait/hunger-of-hadar",
     "verdict": "entry",
     "why": "Spell cast with no component use and level override; no item data, judged from text alone.",
     "confidence": 0.6,
     "by": "reader-xmm-026",
-    "reason": "low-confidence"
+    "reason": "disagreement",
+    "second": {
+      "verdict": "data",
+      "why": "Cast activity on recharge; text fixes a level-5 casting, which the structure does not show; upcast level is a casting choice, spell item does the rest.",
+      "confidence": 0.72,
+      "by": "reader-xmm-s14a"
+    },
+    "third": {
+      "verdict": "data",
+      "why": "Cast activity with recharge uses exists, but text fixes a higher spell level and a DC; structure does not show the cast level, so a data fix may be needed.",
+      "confidence": 0.6,
+      "by": "third-xmm-14a"
+    }
   },
   {
     "key": "xphb:feature:fighter/psi-warrior/3/telekinetic-movement",

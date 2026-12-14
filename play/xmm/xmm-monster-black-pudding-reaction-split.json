@@ -1,0 +1,8 @@
+{
+  "scenario": "xmm/xmm-monster-black-pudding-reaction-split",
+  "key": "xmm:monster:black-pudding/reaction/split",
+  "rule": "e460793e788e8135d686bc9834f1df479c2f42b47f2486a6562e426e6b35717d",
+  "handWritten": true,
+  "checks": 2,
+  "covers": "a plain hit point loss to half the maximum opens the pudding's own reaction window; a further loss while Bloodied opens none"
+}

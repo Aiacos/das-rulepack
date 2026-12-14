@@ -975,7 +975,9 @@ current view`; the report also counts the entries cut per engine level (`byLevel
 (`key`, `name`, `kind`, `edition`, `textSha`, `owner`, `level`, `section`, `rarity`, `page`, `srd` where the record has them,
 `items` without their data) **without the hint**, plus `engineView: { level, rules }`, `engineWords` (the definition of the
 level, and of each rule key named: the short definition of a drafter key where one exists, `zones.mjs` / `wards.mjs` /
-`reactions.mjs`, otherwise "an engine rule of that name, not described here") and `view: { core, sha }`, the view's
+`reactions.mjs`, a read-only key the engine sets by itself on monster attacks (`attackVariants`, `effectsIf`,
+`stableAtZero`, `drain`, `grapples`: described in `READ_ONLY_KEYS` of `reread-items.mjs`), otherwise "an engine rule of
+that name, not described here") and `view: { core, sha }`, the view's
 fingerprint (the engine version of `DAS_CORE` and the SHA-256 of the level and the rules; `layers`, `identifier` and `pack`
 never go in). `<private dir>/<id>.structure.json` holds the item structures as for triage (premium-derived: never commit
 it); `<dir>/reread-items-vocabulary.json` is the monster rereader's vocabulary plus `engineLevels`, `coveredBy` and

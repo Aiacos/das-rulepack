@@ -5,6 +5,7 @@ import { join } from "node:path";
 
 const INNERMOST_TAG = /\{@(\w+)\s*([^{}]*)\}/g;
 
+const ORDINAL = { 1: "First", 2: "Second", 3: "Third", 4: "Fourth", 5: "Fifth" };
 const ABILITY = { str: "Strength", dex: "Dexterity", con: "Constitution", int: "Intelligence", wis: "Wisdom", cha: "Charisma" };
 const REACH = { m: "Melee", r: "Ranged" };
 const ATTACK_KIND = { w: " Weapon Attack", s: " Spell Attack" };
@@ -40,7 +41,14 @@ export const TAG_RENDER = {
     const ability = ABILITY[first(a).trim().toLowerCase().slice(0, 3)];
     return ability ? `${ability} Saving Throw:` : null;
   },
-  actSaveFail: (a) => { const n = first(a).trim(); return n ? `Failure by ${n} or More:` : "Failure:"; },
+  // {@actSaveFail 2} is the SECOND failed save of a repeated one ("Second Failure:"), not a margin: the margin is
+  // {@actSaveFailBy N}. Rendering both alike made a reader see "fails by 2 or more" where the book has a second failure.
+  actSaveFail: (a) => {
+    const n = first(a).trim();
+    if (!n) return "Failure:";
+    const ordinal = ORDINAL[Number(n)];
+    return ordinal ? `${ordinal} Failure:` : null;
+  },
   actSaveFailBy: (a) => { const n = first(a).trim(); return n ? `Failure by ${n} or More:` : "Failure:"; },
   actSaveSuccess: () => "Success:",
   actSaveSuccessOrFail: () => "Failure or Success:",
