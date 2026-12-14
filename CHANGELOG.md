@@ -22,7 +22,8 @@ every stage an agent can run on it was run and cuts nothing more; what is left n
   does on 0.303.0 (most of them Legendary Resistance and charge, Bloodied or Advantage attack variants); two blind
   readers agreed that 65 of them are covered by the engine or the item's data. 17 monster features that cast one named
   spell, whose match with the official item was ambiguous, are now matched to the stat-block feature; a third blind
-  reading settled 16 of them as needing no rule.
+  reading settled 16 of them as needing no rule. Six more were matched the same way afterwards; a drafter found that
+  the item's own cast activity already does them and declined, twice.
 - Fixed, text cache: the tag for the Nth failure of a repeated save ("First Failure", "Second Failure") was written as a
   failure margin ("Failure by 1 or More"). 16 Monster Manual features had the wrong text (dragon breaths, petrifying
   gazes and bites, eye rays); their text is corrected and dated as changed. One rule written today on the wrong text
