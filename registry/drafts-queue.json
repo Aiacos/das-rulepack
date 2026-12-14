@@ -1004,27 +1004,11 @@
     "confidence": 0.75
   },
   {
-    "key": "rhw:item:soul-trinkets",
-    "reason": "person",
-    "by": "drafter-p1-10",
-    "why": "the advantage depends on trinkets left, the free use rides on another feature, and the query is out of combat: no key",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:azalin-rex/legendary/eldritch-teleport",
     "reason": "person",
     "by": "drafter-rhw5-01",
     "why": "the engine reads the teleport; the chained attack belongs to other features of the creature, which no key can name",
     "confidence": 0.85
-  },
-  {
-    "key": "rhw:monster:bodytaker-plant/action/entrapping-pod",
-    "reason": "person",
-    "by": "drafter-w14-05",
-    "why": "pod trap: pull into its space, total cover, timed death, release on the plant's death; no keys, conditions already in data",
-    "confidence": 0.85,
-    "reoffered": true
   },
   {
     "key": "rhw:monster:carrionette/action/silver-needle",
@@ -1081,14 +1065,6 @@
     "reoffered": true
   },
   {
-    "key": "rhw:monster:ebonbane/action/possess-dead",
-    "reason": "person",
-    "by": "drafter-w14-06",
-    "why": "raising and riding a corpse is a form change with its own end events: no drafter key",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:ebonbane/legendary/retaliate",
     "reason": "person",
     "by": "drafter-w14-06",
@@ -1132,14 +1108,6 @@
     "by": "drafter-rhw3-01",
     "why": "a lair region a mile wide giving chosen creatures disadvantage on fear saves: no key for it",
     "confidence": 0.85
-  },
-  {
-    "key": "rhw:monster:harkon-lukas/action/bite-dire-wolf-or-hybrid-form-only",
-    "reason": "person",
-    "by": "drafter-w14-06",
-    "why": "the curse save applies to humanoids only (onHit takes no condition); werewolf at 0 HP and the day of immunity have no key",
-    "confidence": 0.75,
-    "reoffered": true
   },
   {
     "key": "rhw:monster:harkon-lukas/legendary/pounce",
@@ -1389,27 +1357,12 @@
     "confidence": 0.75
   },
   {
-    "key": "rhw:monster:viktra-mordenheim/trait/bolster-inventions",
-    "reason": "person",
-    "by": "drafter-w14-09",
-    "why": "an emanation for allies of one creature type, off while incapacitated: emanation offers no ally or type filter",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "rhw:monster:vladeska-drakov/legendary/advance",
     "reason": "person",
     "by": "drafter-w14-09",
     "why": "a move of half its speed followed by an attack of another feature: no drafter key says it",
     "confidence": 0.85,
     "reoffered": true
-  },
-  {
-    "key": "rhw:monster:vladeska-drakov/legendary/dreadful-impaling",
-    "reason": "person",
-    "by": "drafter-rhw3-03",
-    "why": "the save on the target's allies follows a hit by another item's attack; no key chains that hit to this save, nor the once-per-turn lock",
-    "confidence": 0.85
   },
   {
     "key": "rhw:monster:vladeska-drakov/reaction/redirect-attack",

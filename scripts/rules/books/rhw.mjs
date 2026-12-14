@@ -76,6 +76,27 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "soul-trinkets",
+    "name": "Soul Trinkets",
+    "page": null,
+    "kind": "item",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwPRSoulTrinkg0"
+    },
+    "handledIn": "table",
+    "adds": "Right after Sneak Attack damage on the rogue's turn, offers the trinket's necrotic activity against a second creature within 30 ft of the first, spending one trinket.",
+    "entry": {
+      "afterSneak": {
+        "activity": "mikmeE5kQxnQ9IcN",
+        "radius": 30,
+        "units": "ft"
+      }
+    }
+  },
+
+  {
     "identifier": "wayfarer-spirit",
     "name": "Wayfarer Spirit",
     "page": null,
@@ -132,6 +153,42 @@ export const RULES = book(BOOK, [
     "entry": {
       "effectEnds": {
         "iJxItmUMR6CXmeJJ": "casterTurnStart"
+      }
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "rhw-bodytaker-plant-entrapping-pod",
+    "name": "Entrapping Pod",
+    "page": 237,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Bodytaker Plant",
+    "adds": "The pod reaches only a Large or smaller creature the plant holds, and its conditions end when the plant falls to 0 HP.",
+    "entry": {
+      "endsWhen": {
+        "zeroHp": "caster"
+      },
+      "targets": {
+        "unaffectedIf": {
+          "any": [
+            {
+              "target.grappledBySource": false
+            },
+            {
+              "not": {
+                "target.sizeAtMost": "lg"
+              }
+            }
+          ]
+        }
       }
     },
     "uncovered": [
@@ -447,6 +504,26 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-ebonbane-possess-dead",
+    "name": "Possess Dead",
+    "page": null,
+    "kind": "monster",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwEbonbane00000.A21ssYMMajuZx0yn"
+    },
+    "handledIn": "table",
+    "origin": "Ebonbane",
+    "adds": "The speed boost the possession places on the sword is removed by the engine as soon as the sword itself falls to 0 Hit Points.",
+    "entry": {
+      "endsWhen": {
+        "zeroHp": "bearer"
+      }
+    }
+  },
+
+  {
     "identifier": "rhw-ez-davenir-bolster-allies",
     "name": "Bolster Allies",
     "page": 246,
@@ -576,6 +653,47 @@ export const RULES = book(BOOK, [
       "endsWhen": {
         "zeroHp": "caster"
       }
+    }
+  },
+
+  {
+    "identifier": "rhw-harkon-lukas-bite-dire-wolf-or-hybrid-form-only",
+    "name": "Bite (Dire Wolf or Hybrid Form Only)",
+    "page": 124,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Harkon Lukas",
+    "adds": "The Cursed effect of the bite's follow-up save lands only on a humanoid; a humanoid that saves is marked for a day, and while marked a failed save leaves it uncursed.",
+    "entry": {
+      "effectsIf": {
+        "target.creatureType": "humanoid",
+        "not": {
+          "target.hasMark": "immune:harkon-lukas-curse"
+        }
+      },
+      "triggers": [
+        {
+          "on": "savedSave",
+          "if": {
+            "target.creatureType": "humanoid"
+          },
+          "do": [
+            {
+              "type": "mark",
+              "mark": "immune:harkon-lukas-curse",
+              "label": "Marque.Immunite",
+              "seconds": 86400
+            }
+          ]
+        }
+      ]
+    },
+    "carries": {
+      "from": "bite",
+      "keys": [
+        "drain"
+      ]
     }
   },
 
@@ -1038,6 +1156,24 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-reanimated-companion-dreadful-swipe",
+    "name": "Dreadful Swipe",
+    "page": null,
+    "kind": "monster",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-ravenloft-horrors-within",
+      "id": "rhwReanimatedCom.esYBaygflUwoZ438"
+    },
+    "handledIn": "table",
+    "origin": "Reanimated Companion",
+    "adds": "The swipe's damage, which the official item leaves without a type, is rolled as necrotic so resistances and immunities apply.",
+    "entry": {
+      "untypedDamage": "necrotic"
+    }
+  },
+
+  {
     "identifier": "rhw-relentless-nightmare-multiattack",
     "name": "Multiattack",
     "page": 263,
@@ -1219,6 +1355,58 @@ export const RULES = book(BOOK, [
       "blocksHealing": [
         "Ozopxf6OO4DyLdBk"
       ]
+    }
+  },
+
+  {
+    "identifier": "rhw-viktra-mordenheim-bolster-inventions",
+    "name": "Bolster Inventions",
+    "page": 132,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Viktra Mordenheim",
+    "adds": "When Viktra's turn ends, her heal activity grants its temporary hit points to friendly Constructs within its 5-foot radius; other creatures and every creature while she is incapacitated get none.",
+    "entry": {
+      "emanation": {
+        "on": "ownTurnEnd",
+        "activity": "mDsy1WKnpta30Zzg"
+      },
+      "targets": {
+        "types": [
+          "construct"
+        ],
+        "unaffectedIf": {
+          "any": [
+            {
+              "target.allied": false
+            },
+            {
+              "source.hasStatus": [
+                "incapacitated",
+                "paralyzed",
+                "petrified",
+                "stunned",
+                "unconscious"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "rhw-vladeska-drakov-dreadful-impaling",
+    "name": "Dreadful Impaling",
+    "page": 80,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Vladeska Drakov",
+    "adds": "The Wisdom save area of the legendary action spares Vladeska and creatures on her side; hostile creatures in it are offered, checked in advance.",
+    "entry": {
+      "zoneAffects": "enemy"
     }
   },
 

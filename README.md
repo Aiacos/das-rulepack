@@ -42,7 +42,7 @@ Install and enable DAS · Core (`dnd5e-combat`) first: the pack only adds rules 
 ## ✨ What it covers
 
 <!-- auto:summary -->
-**536 rules** from **15 rulebooks**: 474 played in a running world, 62 validated by the engine's
+**543 rules** from **15 rulebooks**: 481 played in a running world, 62 validated by the engine's
 validator but not played.
 The full list, book by book — what each rule adds, where it is handled, how far it was checked: **[docs/RULES.md](https://github.com/Aiacos/das-rulepack/blob/master/docs/RULES.md)**.
 <!-- /auto:summary -->
@@ -70,8 +70,8 @@ The counts and their methods are in `docs/books.json`; the "This pack" column is
 
 | | Books | Entries | DAS · Core | This pack | Core + pack | Monsters resolved |
 |---|---:|---:|---:|---:|---|---:|
-| **All rulebooks** | **43** | **8022** | **2465** | **529 (+4)** | `███████░░░░░░░░░░░░░` 37% | **1232 / 2620** |
-| A. Official Foundry module | 10 | 3754 | 1266 | 434 (+3) | `█████████░░░░░░░░░░░` 45% | 546 / 841 |
+| **All rulebooks** | **43** | **8022** | **2465** | **536 (+4)** | `███████░░░░░░░░░░░░░` 37% | **1232 / 2620** |
+| A. Official Foundry module | 10 | 3754 | 1266 | 441 (+3) | `█████████░░░░░░░░░░░` 45% | 546 / 841 |
 | B. Not on Foundry | 33 | 4268 | 1199 | 95 (+1) | `██████░░░░░░░░░░░░░░` 30% | 686 / 1779 |
 
 Entries are spells, class and subclass features, feats, species traits, options, items and monsters. A monster is one entry, counted under DAS · Core when it is fully resolved (no feature of its stat block left open); the last column repeats that share, which is already in the totals and the bars.
@@ -90,9 +90,9 @@ A book reaches 100% here when none of its records is open: each one is automated
 | FRHOF | Forgotten Realms: Heroes of Faerûn | 153 | 1 | 39 | 71 | 42 | `███████░░░` 73% |
 | XMM | Monster Manual (2025) | 2147 | 294 | 145 | 1389 | 319 | `█████████░` 85% |
 | AU | Arcana Unleashed | 369 | 89 | 4 | 196 | 80 | `████████░░` 78% |
-| RHW | Ravenloft: The Horrors Within | 599 | 80 | 45 | 364 | 110 | `████████░░` 82% |
+| RHW | Ravenloft: The Horrors Within | 599 | 80 | 52 | 364 | 103 | `████████░░` 83% |
 | WOW | Dungeons & Dragons: World of Warcraft | 1028 | 70 | 41 | 626 | 291 | `███████░░░` 72% |
-| **Total** | 10 books | **7499** | **1357** | **438** | **4236** | **1468** | `████████░░` 80% |
+| **Total** | 10 books | **7499** | **1357** | **445** | **4236** | **1461** | `████████░░` 81% |
 
 ### A. Published as an official Foundry VTT module
 
@@ -108,9 +108,9 @@ DAS · Core itself automates the official modules it was written against (see th
 | FRHOF | Forgotten Realms: Heroes of Faerûn | 2025 | setting | `dnd-heroes-faerun` | 133 | 0 | 42 | `███░░░░░░░` 32% | — |
 | XMM | Monster Manual (2025) | 2025 | core | `dnd-monster-manual` | 504 | 369 | 104 | `█████████░` 94% | 369 / 503 |
 | AU | Arcana Unleashed | 2026 | — | `dnd-arcana-unleashed` | 238 | 20 | 4 | `█░░░░░░░░░` 10% | 20 / 38 |
-| RHW | Ravenloft: The Horrors Within | 2026 | — | `dnd-ravenloft-horrors-within` | 132 | 71 | 46 | `█████████░` 89% | 37 / 69 |
+| RHW | Ravenloft: The Horrors Within | 2026 | — | `dnd-ravenloft-horrors-within` | 132 | 71 | 53 | `█████████░` 94% | 37 / 69 |
 | WOW | Dungeons & Dragons: World of Warcraft | 2026 | — | `dnd-world-warcraft` | 405 | 73 | 54 | `███░░░░░░░` 31% | 69 / 125 |
-| **Total** | 10 books |  |  |  | **3754** | **1266** | **434 (+3)** | `█████░░░░░` 45% | **546 / 841** |
+| **Total** | 10 books |  |  |  | **3754** | **1266** | **441 (+3)** | `█████░░░░░` 45% | **546 / 841** |
 
 Not in the rulebook catalogue, measured from the module itself and counted like any other book: Ravenloft: The Horrors Within (RHW; version 2.0.0, the module's own compendia, read from the test world, 2026-11-20); Arcana Unleashed (AU; version 1.0.2, the module's own compendia, read from the files of the installed package, 2026-11-20); Dungeons & Dragons: World of Warcraft (WOW; version 1.1.0, the module's own compendia, read from the files of the installed package, 2026-11-20).
 
@@ -268,7 +268,7 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 </details>
 
 <details>
-<summary><b>RHW</b> · Ravenloft: The Horrors Within — <code>█████████░</code> 89%</summary>
+<summary><b>RHW</b> · Ravenloft: The Horrors Within — <code>█████████░</code> 94%</summary>
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
@@ -276,8 +276,8 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 | Class and subclass features | 37 | 16 | 2 | `█████░░░░░` 49% |
 | Feats | 16 | 12 | 0 | `████████░░` 75% |
 | Species traits | 6 | 3 | 0 | `█████░░░░░` 50% |
-| Items | 3 | 2 | 1 | `██████████` 100% |
-| Monsters (fully resolved) | 69 | 37 | 43 | `██████████` 100% |
+| Items | 3 | 2 | 2 | `██████████` 100% |
+| Monsters (fully resolved) | 69 | 37 | 49 | `██████████` 100% |
 | ↳ their features | 467 | 403 | — | `█████████░` 86% |
 
 </details>

@@ -5824,11 +5824,55 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-14T00:52:23.895Z",
+          "core": "0.303.0",
+          "rule": "443795026591b744baa625c7118e0c129635028dde10cc3444e8b1daf0970356",
+          "emits": "6cdb4804242d2b9dffaa194653a5a70f83bf3e36ce32a493489a184d4ee0e51c",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "f93e6b8bbe1f0f28990731cf5606b36bd9d45ee38ef386c3cfd52eb6740b22aa"
+          }
+        },
+        "played": {
+          "at": "2026-12-14T01:19:17.636Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-item-soul-trinkets",
+          "client": "gm",
+          "rule": "443795026591b744baa625c7118e0c129635028dde10cc3444e8b1daf0970356"
         }
       },
       "why": "Advantage on death and Con saves holds only while trinkets remain, and the sneak-attack-triggered free feature use is not in the data; needs conditions.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Right after Sneak Attack damage on the rogue's turn, offers the trinket's necrotic activity against a second creature within 30 ft of the first, spending one trinket.",
+        "entry": {
+          "afterSneak": {
+            "activity": "mikmeE5kQxnQ9IcN",
+            "radius": 30,
+            "units": "ft"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r20o-05",
+          "at": "2026-12-14T00:52:13.762Z",
+          "leavesNote": "Life Essence stays on while no trinket is left (unequip the item); the Spirit Query cast, its components and Con modifier rest on the item data; choosing between Wails and a trinket."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "rhw:item:spell-scroll-protection-from-evil-and-good",
@@ -8500,7 +8544,7 @@
       "edition": "2024",
       "owner": "Bodytaker Plant",
       "section": "action",
-      "identifier": "entrapping-pod",
+      "identifier": "rhw-bodytaker-plant-entrapping-pod",
       "page": 237,
       "srd": false,
       "text": {
@@ -8545,7 +8589,8 @@
             "activityTypes",
             "statuses",
             "book-unknown"
-          ]
+          ],
+          "identifierDiffers": true
         },
         {
           "origin": "plutonium",
@@ -8596,11 +8641,93 @@
               "death-trigger"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-14T00:51:46.630Z",
+          "core": "0.303.0",
+          "rule": "33855cb0411af11865b7b55aaeb15842efd26b3d178aa5b73fe86b24f5c7e9d3",
+          "item": "b2d1c1b99d6e467f5777b0cab40d060814cbb0e88166e678f9a5970bf9008eb2",
+          "delta": [
+            "endsWhen",
+            "targets"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "entrapping-pod",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-14T00:51:46.630Z",
+          "core": "0.303.0",
+          "rule": "33855cb0411af11865b7b55aaeb15842efd26b3d178aa5b73fe86b24f5c7e9d3",
+          "emits": "31c331594e30e32fde9e0d37bcbd51c2c4bde299b180cc2575c0f1653e00fe63",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b2d1c1b99d6e467f5777b0cab40d060814cbb0e88166e678f9a5970bf9008eb2"
+          }
+        },
+        "played": {
+          "at": "2026-12-14T01:01:20.324Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-bodytaker-plant-action-entrapping-pod",
+          "client": "gm",
+          "rule": "33855cb0411af11865b7b55aaeb15842efd26b3d178aa5b73fe86b24f5c7e9d3"
         }
       },
       "why": "Pod trap: conditions, total cover, timed death, release check, release on plant death; data lacks these.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "27YXQMHnCqs0hdlo": "rhw-bodytaker-plant-entrapping-pod"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The pod reaches only a Large or smaller creature the plant holds, and its conditions end when the plant falls to 0 HP.",
+        "entry": {
+          "targets": {
+            "unaffectedIf": {
+              "any": [
+                {
+                  "target.grappledBySource": false
+                },
+                {
+                  "not": {
+                    "target.sizeAtMost": "lg"
+                  }
+                }
+              ]
+            }
+          },
+          "endsWhen": {
+            "zeroHp": "caster"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "uncovered": [
+          {
+            "origin": "ddb-importer",
+            "because": "DDB Importer monster features: world ids and generic identifiers"
+          }
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r20a-01",
+          "at": "2026-12-14T00:51:31.675Z",
+          "leavesNote": "Pulling the victim into the plant and ending its grapple, total cover inside the pod, the death and podling after hours, and freeing by an outside check stay with the GM."
+        },
+        "origin": "Bodytaker Plant"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:bodytaker-plant/action/multiattack",
@@ -13611,7 +13738,7 @@
       "edition": "2024",
       "owner": "Ebonbane",
       "section": "action",
-      "identifier": "possess-dead",
+      "identifier": "rhw-ebonbane-possess-dead",
       "page": null,
       "srd": false,
       "text": {
@@ -13662,11 +13789,72 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-14T00:51:46.668Z",
+          "core": "0.303.0",
+          "rule": "cefc26c08e7d85d3d9b7e74b4e077f86a21ec23a46ef6e3e557644ff7d7c48e0",
+          "item": "bb6dc04f3e423bbc6e68f5464b6a4e69ea9dc355ccc3753c044440e0c6110a2a",
+          "delta": [
+            "endsWhen"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "possess-dead",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-14T00:51:46.668Z",
+          "core": "0.303.0",
+          "rule": "cefc26c08e7d85d3d9b7e74b4e077f86a21ec23a46ef6e3e557644ff7d7c48e0",
+          "emits": "ffe60c1df04fc390a7a392bc387cc92f6c19486b5c3609f6b6021bf6e2ea06a1",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "bb6dc04f3e423bbc6e68f5464b6a4e69ea9dc355ccc3753c044440e0c6110a2a"
+          }
+        },
+        "played": {
+          "at": "2026-12-14T01:02:52.974Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-ebonbane-action-possess-dead",
+          "client": "gm",
+          "rule": "cefc26c08e7d85d3d9b7e74b4e077f86a21ec23a46ef6e3e557644ff7d7c48e0"
         }
       },
       "why": "Possession with speed change, end on 0 HP or bonus action, no repeat on the same corpse; data lacks the end events and restriction.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "A21ssYMMajuZx0yn": "rhw-ebonbane-possess-dead"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The speed boost the possession places on the sword is removed by the engine as soon as the sword itself falls to 0 Hit Points.",
+        "entry": {
+          "endsWhen": {
+            "zeroHp": "bearer"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r20a-04",
+          "at": "2026-12-14T00:51:34.048Z",
+          "leavesNote": "Ending the possession early as a Bonus Action (remove the effect by hand), the corpse choice, the ban on reusing one corpse and its later crumbling stay with the GM."
+        },
+        "origin": "Ebonbane"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:ebonbane/action/worthy-wielder",
@@ -17029,7 +17217,7 @@
       "edition": "2024",
       "owner": "Harkon Lukas",
       "section": "action",
-      "identifier": "bite",
+      "identifier": "rhw-harkon-lukas-bite-dire-wolf-or-hybrid-form-only",
       "page": 124,
       "srd": false,
       "text": {
@@ -17082,11 +17270,94 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-14T00:51:46.695Z",
+          "core": "0.303.0",
+          "rule": "81bb3ec2ab527aa23269c2a89ea3e605d6ce7490fe4ab48ef81ec6fbbda7e1e4",
+          "item": "c10c280b968f3d2c1bcee8e62d40a14bc309898eeaee80686e0936e2cb4b3ba3",
+          "delta": [
+            "effectsIf",
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "bite",
+          "carried": [
+            "drain"
+          ],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-14T00:51:46.695Z",
+          "core": "0.303.0",
+          "rule": "81bb3ec2ab527aa23269c2a89ea3e605d6ce7490fe4ab48ef81ec6fbbda7e1e4",
+          "emits": "b89f1550c25777aa3ca0464dd1f7f8fb855d1b9aaddc143e1f98a96042837e6d",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "c10c280b968f3d2c1bcee8e62d40a14bc309898eeaee80686e0936e2cb4b3ba3"
+          }
+        },
+        "played": {
+          "at": "2026-12-14T01:12:40.587Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-harkon-lukas-action-bite-dire-wolf-or-hybrid-form-only",
+          "client": "gm",
+          "rule": "81bb3ec2ab527aa23269c2a89ea3e605d6ce7490fe4ab48ef81ec6fbbda7e1e4"
         }
       },
       "why": "Curse save exists, but the werewolf outcome at 0 hit points, curse persistence and 24 hour immunity are not encoded.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "bkbAP80CotZv5I6H": "rhw-harkon-lukas-bite-dire-wolf-or-hybrid-form-only"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The Cursed effect of the bite's follow-up save lands only on a humanoid; a humanoid that saves is marked for a day, and while marked a failed save leaves it uncursed.",
+        "entry": {
+          "effectsIf": {
+            "target.creatureType": "humanoid",
+            "not": {
+              "target.hasMark": "immune:harkon-lukas-curse"
+            }
+          },
+          "triggers": [
+            {
+              "on": "savedSave",
+              "if": {
+                "target.creatureType": "humanoid"
+              },
+              "do": [
+                {
+                  "type": "mark",
+                  "mark": "immune:harkon-lukas-curse",
+                  "label": "Marque.Immunite",
+                  "seconds": 86400
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r20a-09",
+          "at": "2026-12-14T00:51:36.352Z",
+          "leavesNote": "A cursed creature dropping to 0 HP rising as a GM-run werewolf with 50 HP, and the curse lasting until Harkon dies, stay with the GM."
+        },
+        "origin": "Harkon Lukas"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:harkon-lukas/action/enthralling-performance-humanoid-form-only",
@@ -22275,6 +22546,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T23:22:45.299Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-loup-garou-action-bite-dire-wolf-or-hybrid-form-only",
+          "client": "gm",
+          "rule": "6ab7e0bee5867370c78081c761dbc33083798123e0251aa97b3825b4e3577413"
+        },
         "reading": {
           "at": "2026-12-13T22:58:40.280Z",
           "core": "0.303.0",
@@ -22309,14 +22588,6 @@
           "items": {
             "official": "a9c07fd2d992853f75dccb26bd09152e9e7a557647918ed83651bf76c3040870"
           }
-        },
-        "played": {
-          "at": "2026-12-13T23:22:45.299Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-loup-garou-action-bite-dire-wolf-or-hybrid-form-only",
-          "client": "gm",
-          "rule": "6ab7e0bee5867370c78081c761dbc33083798123e0251aa97b3825b4e3577413"
         }
       },
       "why": "curse that turns the dead into a werewolf and persists until the monster dies, only humanoids",
@@ -28146,7 +28417,7 @@
       "edition": "2024",
       "owner": "Reanimated Companion",
       "section": "action",
-      "identifier": "dreadful-swipe",
+      "identifier": "rhw-reanimated-companion-dreadful-swipe",
       "page": null,
       "srd": false,
       "text": {
@@ -28191,10 +28462,69 @@
             "confidence": 0.65
           },
           "via": "bulk-unsure"
+        },
+        "reading": {
+          "at": "2026-12-14T00:52:07.770Z",
+          "core": "0.303.0",
+          "rule": "3f4d8caf34b9654fc3de742fe1f152e9442198b089d88a1699c4c6a093a524b1",
+          "item": "b458789996001d69608788a085a7023cde3a8dac76c850dc4c394f13c2aa3182",
+          "delta": [
+            "untypedDamage"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "dreadful-swipe",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-14T00:52:07.770Z",
+          "core": "0.303.0",
+          "rule": "3f4d8caf34b9654fc3de742fe1f152e9442198b089d88a1699c4c6a093a524b1",
+          "emits": "02af19914f918b3c5e1f352b1d9b504cd8b6e63adffaeeb96a4e8b9d03867f4d",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b458789996001d69608788a085a7023cde3a8dac76c850dc4c394f13c2aa3182"
+          }
+        },
+        "played": {
+          "at": "2026-12-14T01:14:32.783Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-reanimated-companion-action-dreadful-swipe",
+          "client": "gm",
+          "rule": "3f4d8caf34b9654fc3de742fe1f152e9442198b089d88a1699c4c6a093a524b1"
         }
       },
       "why": "Attack rider denies opportunity attacks (engine reads); damage type list is empty in data, so a data fix is needed.",
-      "state": "triaged"
+      "sources": {
+        "esYBaygflUwoZ438": "rhw-reanimated-companion-dreadful-swipe"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The swipe's damage, which the official item leaves without a type, is rolled as necrotic so resistances and immunities apply.",
+        "entry": {
+          "untypedDamage": "necrotic"
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r20b-02",
+          "at": "2026-12-14T00:51:52.617Z",
+          "leavesNote": "Attack bonus and damage amount stay as the item's data computes them; the no-opportunity-attack rider is already read by the engine from the text."
+        },
+        "origin": "Reanimated Companion"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:reanimated-companion/trait/death-burst",
@@ -35133,7 +35463,7 @@
       "edition": "2024",
       "owner": "Viktra Mordenheim",
       "section": "trait",
-      "identifier": "bolster-inventions",
+      "identifier": "rhw-viktra-mordenheim-bolster-inventions",
       "page": 132,
       "srd": false,
       "text": {
@@ -35193,11 +35523,94 @@
               "trigger-filter"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-14T00:52:07.807Z",
+          "core": "0.303.0",
+          "rule": "9eaf34cfba6c4ca72d6b394a657330abc7061c5586f6e20952a33d99079d6ec2",
+          "item": "7bbc53180b698894e2127923753d52bcfafbcce10d8a480e1373514f7536bc64",
+          "delta": [
+            "emanation",
+            "targets"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "bolster-inventions",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-14T00:52:07.807Z",
+          "core": "0.303.0",
+          "rule": "9eaf34cfba6c4ca72d6b394a657330abc7061c5586f6e20952a33d99079d6ec2",
+          "emits": "544b52e4530bc5bba8523a737081a844a9e7839a220e072ee328b617c4f342dc",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "7bbc53180b698894e2127923753d52bcfafbcce10d8a480e1373514f7536bc64"
+          }
+        },
+        "played": {
+          "at": "2026-12-14T01:16:02.802Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-viktra-mordenheim-trait-bolster-inventions",
+          "client": "gm",
+          "rule": "9eaf34cfba6c4ca72d6b394a657330abc7061c5586f6e20952a33d99079d6ec2"
         }
       },
       "why": "Temp hit points to allies of one creature type at turn end, off while incapacitated; data lacks the type and condition limits",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "7yX4JhsnwQj8nz3s": "rhw-viktra-mordenheim-bolster-inventions"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "When Viktra's turn ends, her heal activity grants its temporary hit points to friendly Constructs within its 5-foot radius; other creatures and every creature while she is incapacitated get none.",
+        "entry": {
+          "emanation": {
+            "on": "ownTurnEnd",
+            "activity": "mDsy1WKnpta30Zzg"
+          },
+          "targets": {
+            "types": [
+              "construct"
+            ],
+            "unaffectedIf": {
+              "any": [
+                {
+                  "target.allied": false
+                },
+                {
+                  "source.hasStatus": [
+                    "incapacitated",
+                    "paralyzed",
+                    "petrified",
+                    "stunned",
+                    "unconscious"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r20b-07",
+          "at": "2026-12-14T00:51:55.306Z"
+        },
+        "origin": "Viktra Mordenheim"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:viktra-mordenheim/trait/darklord-restoration",
@@ -35583,7 +35996,7 @@
       "edition": "2024",
       "owner": "Vladeska Drakov",
       "section": "legendary",
-      "identifier": "dreadful-impaling",
+      "identifier": "rhw-vladeska-drakov-dreadful-impaling",
       "page": 80,
       "srd": false,
       "text": {
@@ -35635,11 +36048,70 @@
               "use-limit"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-14T00:52:07.809Z",
+          "core": "0.303.0",
+          "rule": "4f5ce8d5512bc1b3cfd921b638ae357246cb42cb6cd0a760aa33ce45848b8a35",
+          "item": "d1f24fc714dba7b54e0b0722f90b9036a75298802f9215e45de4621efcdb864a",
+          "delta": [
+            "zoneAffects"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "dreadful-impaling",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-14T00:52:07.809Z",
+          "core": "0.303.0",
+          "rule": "4f5ce8d5512bc1b3cfd921b638ae357246cb42cb6cd0a760aa33ce45848b8a35",
+          "emits": "f07cef8fe2b83744882ffe616359e67a8089a34e72d254c3bfec3ce89f5bb58a",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "d1f24fc714dba7b54e0b0722f90b9036a75298802f9215e45de4621efcdb864a"
+          }
+        },
+        "played": {
+          "at": "2026-12-14T01:09:04.779Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-vladeska-drakov-legendary-dreadful-impaling",
+          "client": "gm",
+          "rule": "4f5ce8d5512bc1b3cfd921b638ae357246cb42cb6cd0a760aa33ce45848b8a35"
         }
       },
       "why": "Attack followed by saves for the target's allies, with repeat restriction; no attack activity chains to the save",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "JWanKcqy1P7GWNKU": "rhw-vladeska-drakov-dreadful-impaling"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The Wisdom save area of the legendary action spares Vladeska and creatures on her side; hostile creatures in it are offered, checked in advance.",
+        "entry": {
+          "zoneAffects": "enemy"
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-rhw-r20b-08",
+          "at": "2026-12-14T00:51:57.523Z",
+          "leavesNote": "The GM lays the area on the creature hit, only after the spear attack hits, and unchecks that creature itself; the save is not chained to the hit."
+        },
+        "origin": "Vladeska Drakov"
+      },
+      "state": "played"
     },
     {
       "key": "rhw:monster:vladeska-drakov/legendary/order-ballista",
@@ -36636,6 +37108,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-13T23:18:25.416Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-wereraven-action-multiattack",
+          "client": "gm",
+          "rule": "06190b43be4a676fbafa0d58cfd6792d5d392467e69bddc0d474562b968bf777"
+        },
         "reading": {
           "at": "2026-12-13T22:58:12.410Z",
           "core": "0.303.0",
@@ -36667,14 +37147,6 @@
           "items": {
             "official": "2fb83e5d51dd976bc761be110e19ca82ed3b129867260f99eedd9435f28a2aa2"
           }
-        },
-        "played": {
-          "at": "2026-12-13T23:18:25.416Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "rhw/rhw-monster-wereraven-action-multiattack",
-          "client": "gm",
-          "rule": "06190b43be4a676fbafa0d58cfd6792d5d392467e69bddc0d474562b968bf777"
         }
       },
       "hint": "beyond-engine",

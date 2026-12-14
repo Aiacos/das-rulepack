@@ -2,6 +2,21 @@
 
 ## Unreleased
 
+## 0.8.10 — 2026-12-14 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). 543 rules (481 played, 62 validated only). Ravenloft: The Horrors
+Within is at 83%, not complete.
+
+- Ravenloft: The Horrors Within: every entry still open with no rule (68) was given again to an engineer on DAS · Core
+  0.303.0 — most had last been answered on 0.301.0. Seven rules, all played: Entrapping Pod (only a creature the plant
+  grapples, of the right size, is affected; the conditions end when the plant drops to 0 hit points), Possess Dead (the
+  speed effect ends at 0 hit points), Harkon Lukas's Bite (the curse only on a Humanoid, not given twice), Dreadful Swipe
+  (its damage rolled as necrotic), Bolster Inventions (temporary hit points to friendly Constructs beside her at the end
+  of her turn), Soul Trinkets (offered against a second creature after Sneak Attack), Dreadful Impaling (only her enemies
+  in the area save). The other 61 were declined again, each with the missing engine key named or the engine's own entry.
+- Scenarios: a creature's question is answered with the token's name on the scene; a damage card is found by its message
+  type; a placed copy whose official effect names an image of another game system gets a loadable one for the run.
+
 ## 0.8.9 — 2026-12-14 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). 536 rules (474 played, 62 validated only). World of Warcraft is at
