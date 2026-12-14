@@ -8,7 +8,7 @@ Checked against DAS · Core 0.303.0 (suite and gates). 601 rules (541 played, 60
 
 - World of Warcraft: 48 new rules, each written by hand from the official item and played on DAS · Core 0.303.0 after a
   control run that failed without the rule. They cover class and subclass features, species traits, items, spells,
-  options and monster features, among them the Multiattack of Akumai, Gelihast, Illidan Stormrage, Krik'thir the
+  options and monster features, among them the Multiattack of Aku'mai, Gelihast, Illidan Stormrage, Krik'thir the
   Gatewatcher and the Nerubian Warrior, whose swaps the engine's reader does not get.
 - Two rules that waited for a play are played: Intoxicated Frenzy and Crown of the Ogre King.
 - Four more rules were written and are not shipped: Touch of the Grave and Entropic Embrace (their checks hold, the run
