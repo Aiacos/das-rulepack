@@ -117,6 +117,7 @@ export const EXCLUDED_REACTION = Object.freeze({
   "triggers.reaction.by": "only damage from some creatures: for an effect's isDamaged, not a reaction",
   "triggers.reaction.oncePerTurn": "bonus damage once a turn: for preDamageRoll only",
   "triggers.reaction.ask": "bonus damage the user may add: for preDamageRoll only",
+  "triggers.reaction.oneTarget": "bonus damage asked for one target only (engine 0.304.0): for preDamageRoll with ask, not a reaction",
   "triggers.reaction.free": "a reaction that costs no reaction (a riposte inside a parry): which reaction it belongs to has no"
     + " word, and alone it would fire on every miss",
   "triggers.reaction.defends": "a preAttackRoll declaration of the target's item: not a hit or a miss",

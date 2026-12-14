@@ -4001,6 +4001,20 @@
     "reoffered": true
   },
   {
+    "key": "xmm:monster:aarakocra-aeromancer/trait/feather-fall",
+    "reason": "person",
+    "by": "drafter-xmm-14h",
+    "why": "the item's cast activity casts the spell as a reaction; the spell's own data and rule do the rest, nothing beyond to add",
+    "confidence": 0.85
+  },
+  {
+    "key": "xmm:monster:aberrant-cultist/trait/counterspell",
+    "reason": "person",
+    "by": "drafter-xmm-14h",
+    "why": "the item's cast activity casts the spell as a reaction; the spell's own data and rule do the rest, nothing beyond to add",
+    "confidence": 0.85
+  },
+  {
     "key": "xmm:monster:aboleth/legendary/psychic-drain",
     "reason": "person",
     "by": "drafter-q001",
@@ -4215,6 +4229,13 @@
     "why": "data damage type differs from the text and the size-limited grapple would need the item's own effect restricted; no data fix on a monster feature",
     "confidence": 0.75,
     "reoffered": true
+  },
+  {
+    "key": "xmm:monster:arcanaloth/trait/counterspell",
+    "reason": "person",
+    "by": "drafter-xmm-14h",
+    "why": "the item's cast activity casts the spell as a reaction; the spell's own data and rule do the rest, nothing beyond to add",
+    "confidence": 0.85
   },
   {
     "key": "xmm:monster:arch-hag/legendary/malicious-magic",
@@ -4463,6 +4484,13 @@
     "why": "the engine reads the save and repeats; the random wander on each turn while affected has no key",
     "confidence": 0.75,
     "reoffered": true
+  },
+  {
+    "key": "xmm:monster:fiend-cultist/trait/hellish-rebuke",
+    "reason": "person",
+    "by": "drafter-xmm-14h",
+    "why": "the item's cast activity casts the spell as a reaction; the spell's own data and rule do the rest, nothing beyond to add",
+    "confidence": 0.85
   },
   {
     "key": "xmm:monster:fire-elemental/trait/fire-form",
@@ -4939,6 +4967,13 @@
     "reoffered": true
   },
   {
+    "key": "xmm:monster:mind-flayer-arcanist/trait/shield",
+    "reason": "person",
+    "by": "drafter-xmm-14h",
+    "why": "only casts the spell, which its own data does; note the official cast activity is activated as an action, not a reaction: a data fix a person must make",
+    "confidence": 0.8
+  },
+  {
     "key": "xmm:monster:minotaur-of-baphomet/action/gore",
     "reason": "person",
     "by": "drafter-xmm-14a",
@@ -4985,6 +5020,13 @@
     "why": "the resistance goes to whoever rides the mount, only while mounted: needs a rider relation the keys lack",
     "confidence": 0.8,
     "reoffered": true
+  },
+  {
+    "key": "xmm:monster:noble-prodigy/trait/shield",
+    "reason": "person",
+    "by": "drafter-xmm-14h",
+    "why": "the item's cast activity casts the spell as a reaction; the spell's own data and rule do the rest, nothing beyond to add",
+    "confidence": 0.85
   },
   {
     "key": "xmm:monster:noble/reaction/parry",
