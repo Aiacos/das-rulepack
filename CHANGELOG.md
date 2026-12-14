@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- World of Warcraft: three rules written for 0.8.15 and held back there are now played and emitted: Touch of the Grave
+  (Forsaken), Entropic Embrace, and the Heroic Leap of Scarlet Champion Herod. The first two were stopped only by a sound a
+  third-party animation module could not load; the leap's scenario jumped through another creature's space.
+
 ## 0.8.15 — 2026-12-14 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). 601 rules (541 played, 60 validated only).

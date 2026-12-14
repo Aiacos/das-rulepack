@@ -1903,6 +1903,58 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-scarlet-champion-herod-heroic-leap",
+    "name": "Heroic Leap",
+    "page": 204,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Scarlet Champion Herod",
+    "adds": "The bonus action leaves a mark on Herod: while it lasts his jump reaches 30 feet for 10 feet of movement, and his first attack roll gains Advantage and spends it; it ends with his turn.",
+    "entry": {
+      "jump": {
+        "fixed": {
+          "distance": 30,
+          "cost": 10,
+          "from": "effect"
+        }
+      },
+      "trace": {
+        "activity": "Ryw1bHmI3613xJDe",
+        "show": true
+      },
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "if": {
+            "source.hasEffect": "wow-scarlet-champion-herod-heroic-leap"
+          },
+          "do": [
+            {
+              "type": "advantage"
+            },
+            {
+              "type": "consume",
+              "side": "source"
+            }
+          ]
+        },
+        {
+          "on": "endOfTurn",
+          "via": "effect",
+          "do": [
+            {
+              "type": "remove",
+              "currentTurn": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "wow-scarlet-commander-mograine-consecrated-aura",
     "name": "Consecrated Aura",
     "page": 205,
@@ -2133,6 +2185,45 @@ export const RULES = book(BOOK, [
           ]
         }
       ]
+    }
+  },
+
+  {
+    "identifier": "touch-of-the-grave",
+    "name": "Touch of the Grave",
+    "page": null,
+    "kind": "species",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowsptTouchGrave"
+    },
+    "handledIn": "table",
+    "origin": "Forsaken",
+    "adds": "After the bearer deals damage with an engine-resolved activity, the item's Necrotic activity is offered on that creature at no action cost, and the bearer regains the Necrotic hit points it deals.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "dealsDamage",
+          "free": true,
+          "if": {
+            "not": {
+              "activity.id": "H8XsRGtdupPpVDjS"
+            }
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "H8XsRGtdupPpVDjS",
+              "target": "source",
+              "free": true
+            }
+          ]
+        }
+      ],
+      "lifesteal": {
+        "damageType": "necrotic"
+      }
     }
   },
 
@@ -2505,6 +2596,48 @@ export const RULES = book(BOOK, [
           }
         ]
       }
+    }
+  },
+
+  {
+    "identifier": "entropic-embrace",
+    "name": "Entropic Embrace",
+    "page": null,
+    "kind": "spell",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowsplEntropEmbr"
+    },
+    "handledIn": "table",
+    "adds": "Casting leaves a trace of the spell on the caster; while it lasts, damage the caster deals offers Touch Damage on the creature hurt, paid by the item's per-turn use.",
+    "entry": {
+      "trace": {
+        "activity": "WQ9inkHmgdVqJ2rW"
+      },
+      "triggers": [
+        {
+          "on": "dealsDamage",
+          "free": true,
+          "if": {
+            "self.hasEffect": "entropic-embrace",
+            "not": {
+              "activity.id": [
+                "I3SOH0EKoV8W5AHr",
+                "BzToNaX8EKUQw3av"
+              ]
+            }
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "I3SOH0EKoV8W5AHr",
+              "target": "source",
+              "free": true
+            }
+          ]
+        }
+      ]
     }
   },
 

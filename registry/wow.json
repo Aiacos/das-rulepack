@@ -45648,6 +45648,14 @@
           "items": {
             "official": "1fb09041bb6c11b580c9f6d89b6850d90d0de66198c46e39bbe9ac2019c8cb1d"
           }
+        },
+        "played": {
+          "at": "2026-12-14T08:11:15.517Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-scarlet-champion-herod-bonus-heroic-leap",
+          "client": "gm",
+          "rule": "acdc8a37a461377a45d3bd900677d6b28177aba893e3b87f934d872c81ee62e9"
         }
       },
       "why": "Jump costs movement, then advantage on the next attack roll this turn; a stated-circumstance advantage.",
@@ -45709,7 +45717,7 @@
         },
         "origin": "Scarlet Champion Herod"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "wow:monster:scarlet-champion-herod/legendary/frenzied-strike",
@@ -53780,6 +53788,14 @@
           "items": {
             "official": "3f5697fc16da6102648012b0ad3ab0b6e04db5d89f9ede77c8fe09109b02b37c"
           }
+        },
+        "played": {
+          "at": "2026-12-14T08:01:14.548Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-species-forsaken-touch-of-the-grave",
+          "client": "gm",
+          "rule": "79277d94b5ae8685773740978450d10010b147681cc26d91fde8dc5cf2d7cf9b"
         }
       },
       "why": "Damage activity and uses exist, but the healing equal to the extra damage and the on-damage trigger are missing.",
@@ -53821,7 +53837,7 @@
         },
         "origin": "Forsaken"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "wow:species:forsaken/will-of-the-forsaken",
@@ -58083,6 +58099,14 @@
           "items": {
             "official": "3c0a5d775b9072a438c04e48762ef0bb3898d1d3e106638bc5989802895926cd"
           }
+        },
+        "played": {
+          "at": "2026-12-14T08:03:00.828Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-spell-entropic-embrace",
+          "client": "gm",
+          "rule": "bec7ddc945f1bf5932fa06004c6befdffeb1770c44705a8d79edcf51d9af397d"
         }
       },
       "why": "Once-per-turn extra damage or healing, automatic concentration success and obscured space are not carried by effects.",
@@ -58127,7 +58151,7 @@
           "leavesNote": "Auto-success on Concentration saves, the Lightly Obscured space, the healing branch, the off-turn limit and the extra d4 per slot level above 1 stay with the table."
         }
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "wow:spell:eruption",

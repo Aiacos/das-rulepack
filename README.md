@@ -42,7 +42,7 @@ Install and enable DAS · Core (`dnd5e-combat`) first: the pack only adds rules 
 ## ✨ What it covers
 
 <!-- auto:summary -->
-**601 rules** from **15 rulebooks**: 541 played in a running world, 60 validated by the engine's
+**604 rules** from **15 rulebooks**: 544 played in a running world, 60 validated by the engine's
 validator but not played.
 The full list, book by book — what each rule adds, where it is handled, how far it was checked: **[docs/RULES.md](https://github.com/Aiacos/das-rulepack/blob/master/docs/RULES.md)**.
 <!-- /auto:summary -->
@@ -70,8 +70,8 @@ The counts and their methods are in `docs/books.json`; the "This pack" column is
 
 | | Books | Entries | DAS · Core | This pack | Core + pack | Monsters resolved |
 |---|---:|---:|---:|---:|---|---:|
-| **All rulebooks** | **43** | **8022** | **2465** | **594 (+4)** | `████████░░░░░░░░░░░░` 38% | **1232 / 2620** |
-| A. Official Foundry module | 10 | 3754 | 1266 | 499 (+3) | `█████████░░░░░░░░░░░` 47% | 546 / 841 |
+| **All rulebooks** | **43** | **8022** | **2465** | **597 (+4)** | `████████░░░░░░░░░░░░` 38% | **1232 / 2620** |
+| A. Official Foundry module | 10 | 3754 | 1266 | 502 (+3) | `█████████░░░░░░░░░░░` 47% | 546 / 841 |
 | B. Not on Foundry | 33 | 4268 | 1199 | 95 (+1) | `██████░░░░░░░░░░░░░░` 30% | 686 / 1779 |
 
 Entries are spells, class and subclass features, feats, species traits, options, items and monsters. A monster is one entry, counted under DAS · Core when it is fully resolved (no feature of its stat block left open); the last column repeats that share, which is already in the totals and the bars.
@@ -91,8 +91,8 @@ A book reaches 100% here when none of its records is open: each one is automated
 | XMM | Monster Manual (2025) | 2147 | 294 | 146 | 1389 | 318 | `█████████░` 85% |
 | AU | Arcana Unleashed | 369 | 89 | 4 | 196 | 80 | `████████░░` 78% |
 | RHW | Ravenloft: The Horrors Within | 599 | 80 | 55 | 364 | 100 | `████████░░` 83% |
-| WOW | Dungeons & Dragons: World of Warcraft | 1028 | 70 | 95 | 626 | 237 | `████████░░` 77% |
-| **Total** | 10 books | **7499** | **1357** | **505** | **4236** | **1401** | `████████░░` 81% |
+| WOW | Dungeons & Dragons: World of Warcraft | 1028 | 70 | 98 | 626 | 234 | `████████░░` 77% |
+| **Total** | 10 books | **7499** | **1357** | **508** | **4236** | **1398** | `████████░░` 81% |
 
 ### A. Published as an official Foundry VTT module
 
@@ -109,8 +109,8 @@ DAS · Core itself automates the official modules it was written against (see th
 | XMM | Monster Manual (2025) | 2025 | core | `dnd-monster-manual` | 504 | 369 | 105 | `█████████░` 94% | 369 / 503 |
 | AU | Arcana Unleashed | 2026 | — | `dnd-arcana-unleashed` | 238 | 20 | 4 | `█░░░░░░░░░` 10% | 20 / 38 |
 | RHW | Ravenloft: The Horrors Within | 2026 | — | `dnd-ravenloft-horrors-within` | 132 | 71 | 56 | `██████████` 96% | 37 / 69 |
-| WOW | Dungeons & Dragons: World of Warcraft | 2026 | — | `dnd-world-warcraft` | 405 | 73 | 106 | `████░░░░░░` 44% | 69 / 125 |
-| **Total** | 10 books |  |  |  | **3754** | **1266** | **499 (+3)** | `█████░░░░░` 47% | **546 / 841** |
+| WOW | Dungeons & Dragons: World of Warcraft | 2026 | — | `dnd-world-warcraft` | 405 | 73 | 109 | `████░░░░░░` 45% | 69 / 125 |
+| **Total** | 10 books |  |  |  | **3754** | **1266** | **502 (+3)** | `█████░░░░░` 47% | **546 / 841** |
 
 Not in the rulebook catalogue, measured from the module itself and counted like any other book: Ravenloft: The Horrors Within (RHW; version 2.0.0, the module's own compendia, read from the test world, 2026-11-20); Arcana Unleashed (AU; version 1.0.2, the module's own compendia, read from the files of the installed package, 2026-11-20); Dungeons & Dragons: World of Warcraft (WOW; version 1.1.0, the module's own compendia, read from the files of the installed package, 2026-11-20).
 
@@ -283,17 +283,17 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 </details>
 
 <details>
-<summary><b>WOW</b> · Dungeons & Dragons: World of Warcraft — <code>████░░░░░░</code> 44%</summary>
+<summary><b>WOW</b> · Dungeons & Dragons: World of Warcraft — <code>████░░░░░░</code> 45%</summary>
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
-| Spells | 70 | 1 | 24 | `████░░░░░░` 36% |
+| Spells | 70 | 1 | 25 | `████░░░░░░` 37% |
 | Class and subclass features | 62 | 0 | 9 | `█░░░░░░░░░` 15% |
 | Feats | 39 | 0 | 2 | `█░░░░░░░░░` 5% |
-| Species traits | 53 | 3 | 4 | `█░░░░░░░░░` 13% |
+| Species traits | 53 | 3 | 5 | `██░░░░░░░░` 15% |
 | Options (invocations, metamagic, manoeuvres…) | 16 | 0 | 3 | `██░░░░░░░░` 19% |
 | Items | 40 | 0 | 8 | `██░░░░░░░░` 20% |
-| Monsters (fully resolved) | 125 | 69 | 56 | `██████████` 100% |
+| Monsters (fully resolved) | 125 | 69 | 57 | `██████████` 100% |
 | ↳ their features | 696 | 609 | — | `█████████░` 88% |
 
 </details>

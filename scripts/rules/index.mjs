@@ -94,6 +94,7 @@ export const SOURCES = Object.freeze({
   "JWanKcqy1P7GWNKU": "rhw-vladeska-drakov-dreadful-impaling",
   "Jgxb6hmQ9fLQGVkm": "fraif-queen-forfallen-inspiring-presence",
   "KKQ4hk8IPs4riPb0": "rhw-priest-of-osybus-soul-tattoo",
+  "LOH0kafXpDFegmgX": "wow-scarlet-champion-herod-heroic-leap",
   "LcP8nktwp4EpulIE": "rhw-harkon-lukas-multiattack",
   "LuIttybjU4f7tGCs": "xmm-revenant-vow-of-revenge",
   "Lvm4rOAMHMogiXSG": "rhw-ankhtepot-hand-of-fate",

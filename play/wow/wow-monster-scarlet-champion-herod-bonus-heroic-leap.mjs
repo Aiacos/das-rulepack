@@ -40,7 +40,9 @@ export default handWritten(json, async (h) => {
   const { ctx } = h;
   const cast = await h.cast({ herod: CREATURE }, { near: "Lanceur", disposition: -1 });
   const herod = cast?.herod;
-  const second = herod ? await h.cast({ foe: FOE }, { near: "Cible", disposition: 1 }) : null;
+  // The foe is on Herod's side: a hostile one beside him is offered an Opportunity Attack before the jump, the move is cut
+  // and Foundry's token animation throws on a path of intermediate waypoints only (seen 2026-12-14).
+  const second = herod ? await h.cast({ foe: FOE }, { near: "Cible", disposition: -1 }) : null;
   const foe = second?.foe;
   if (!herod || !foe) { h.expect(false, "the creatures could not be placed"); return; }
   await h.pause(1000);
@@ -51,7 +53,7 @@ export default handWritten(json, async (h) => {
     }
     return null;`);
   if (!weapon) { h.expect(false, "Herod has no melee attack"); return; }
-  // A landing square FAR feet away in a straight line: no wall on the way, no token where Herod lands.
+  // A landing square FAR feet away in a straight line: no wall and no token on the way.
   const land = await h.script(`const t = canvas.scene.tokens.get(${JSON.stringify(herod.id)}); const grid = canvas.scene.grid;
     const g = grid.size; const n = Math.round(${FAR} / grid.distance); const w = t.width ?? 1;
     const from = { x: t._source.x, y: t._source.y };
@@ -63,8 +65,13 @@ export default handWritten(json, async (h) => {
     for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
       const to = { x: from.x + dx * n * g, y: from.y + dy * n * g };
       if (!inside(to)) continue;
-      if (rest.some((o) => o._source.x < to.x + w * g && to.x < o._source.x + (o.width ?? 1) * g
-        && o._source.y < to.y + w * g && to.y < o._source.y + (o.height ?? 1) * g)) continue;
+      // No token on any square of the way either: Foundry cuts the move at a creature's space, and its animation then throws
+      // on the cut path ("Cannot set properties of undefined (setting 'last')", seen 2026-12-14).
+      const hit = (p) => rest.some((o) => o._source.x < p.x + w * g && p.x < o._source.x + (o.width ?? 1) * g
+        && o._source.y < p.y + w * g && p.y < o._source.y + (o.height ?? 1) * g);
+      let blocked = false;
+      for (let i = 1; i <= n; i++) if (hit({ x: from.x + dx * i * g, y: from.y + dy * i * g })) { blocked = true; break; }
+      if (blocked) continue;
       if (CONFIG.Canvas.polygonBackends.move.testCollision(mid(from), mid(to), { type: "move", mode: "any" })) continue;
       const k = Math.floor((w - 1) / 2) * g;
       return { cell: grid.getOffset({ x: to.x + k, y: to.y + k }), x: to.x, y: to.y, units: grid.units };
@@ -111,10 +118,17 @@ export default handWritten(json, async (h) => {
       effects: (a?.effects ?? []).map((e) => ({ name: e.name, origin: e.origin, showIcon: e.showIcon, flags: Object.keys(e.flags ?? {}) })),
       sequencer: seq ? seq.map((s) => s.data?.name ?? s.data?.file ?? "?") : null };`);
   h.log(`before the jump: ${JSON.stringify(state)}`);
-  const probe = await h.script(`try {
+  const probe = await h.script(`const seen = [];
+    const pick = (m) => ({ id: m?.id, method: m?.method, chain: m?.chain?.length ?? null, constrained: m?.constrained ?? null,
+      passed: (m?.passed?.waypoints ?? []).map((w) => [w.x, w.y, w.action, !!w.intermediate, !!w.checkpoint]),
+      pending: (m?.pending?.waypoints ?? []).map((w) => [w.x, w.y, w.action, !!w.intermediate, !!w.checkpoint]) });
+    const h1 = Hooks.on("preMoveToken", (d, m) => { seen.push(["pre", pick(m)]); });
+    const h2 = Hooks.on("moveToken", (d, m) => { seen.push(["move", pick(m)]); });
+    try {
       const r = await game.modules.get("dnd5e-combat").api.mcp.jump({ tokenId: ${JSON.stringify(herod.id)}, cell: ${JSON.stringify(land.cell)} });
-      return { ok: true, r };
-    } catch (err) { return { ok: false, message: err?.message ?? String(err), stack: String(err?.stack ?? "").split("\\n").slice(0, 12) }; }`, 40000);
+      return { ok: true, r, seen };
+    } catch (err) { return { ok: false, seen, message: err?.message ?? String(err), stack: String(err?.stack ?? "").split("\\n").slice(0, 3) }; }
+    finally { Hooks.off("preMoveToken", h1); Hooks.off("moveToken", h2); }`, 40000);
   h.log(`jump on the page: ${JSON.stringify(probe).slice(0, 2400)}`);
   if (!probe?.ok) { h.expect(false, "check 2: marked, Herod lands 30 feet away for 10 feet of movement (the jump threw)"); return; }
   const r = probe.r;
