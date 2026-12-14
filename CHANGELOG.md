@@ -2,7 +2,9 @@
 
 ## Unreleased
 
-- Monster Manual (2024): all 162 played rules replayed and recorded on DAS · Core 0.304.0; every one held. 16 hand-written
+- Monster Manual (2024): all 162 played rules replayed and recorded on DAS · Core 0.304.0; every one held. For 32 of
+  them the engine now does by itself what the rule added (the build does not emit them: the play proves the engine);
+  three older rules still emitted were also played without the rule, and fail without it. 16 hand-written
   scenarios (11 of this book, 5 of four others) imported engine modules by paths the engine moved into domain folders and
   are corrected; the Ettercap scenario now tries every square beside the creature for a Huge token, and the Shadow Dragon
   one rigs both dice of a Stealth check made with Disadvantage and counts the hidden effect as it is created.
