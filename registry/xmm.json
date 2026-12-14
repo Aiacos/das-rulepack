@@ -1345,11 +1345,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x001",
-            "at": "2026-11-23T04:08:37.393Z",
-            "confidence": 0.75,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -3290,11 +3290,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-s001",
-            "at": "2026-11-23T06:53:21.491Z",
-            "confidence": 0.75,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -3308,6 +3308,9 @@
                   "affects": "self"
                 }
               }
+            ],
+            "unexpressed": [
+              "follow-up-action"
             ]
           }
         }
@@ -5265,11 +5268,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x001",
-            "at": "2026-11-23T04:08:37.393Z",
-            "confidence": 0.7,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -7745,31 +7748,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xmm-003",
-          "at": "2026-11-21T19:58:33.883Z",
-          "confidence": 0.75,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-14T19:44:01.068Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Cast action that cannot be repeated until the dragon next turn; usage limit not in data.",
+            "triaged": {
+              "by": "reader-xmm-003",
+              "at": "2026-11-21T19:58:33.883Z",
+              "confidence": 0.75,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-w12-18",
-            "at": "2026-12-01T09:24:50.769Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
-            "covered": false,
-            "unexpressed": [
-              "use-limit"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "runtime/turn/turn.mjs",
+            "second": {
+              "by": "second-xmm-14k",
+              "at": "2026-12-14T19:47:27.296Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.304.0",
+                "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              },
+              "covered": true,
+              "coveredBy": "engine",
+              "mechanism": "runtime/turn/turn.mjs"
+            }
           }
         }
       },
-      "why": "Cast action that cannot be repeated until the dragon next turn; usage limit not in data.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -9352,31 +9373,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xmm-003",
-          "at": "2026-11-21T19:58:33.883Z",
-          "confidence": 0.7,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-14T19:44:01.068Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Casts Fear as a legendary-style action that cannot repeat until its next turn; the usage limit is not in data.",
+            "triaged": {
+              "by": "reader-xmm-003",
+              "at": "2026-11-21T19:58:33.883Z",
+              "confidence": 0.7,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-x001",
-            "at": "2026-11-23T04:08:37.393Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
-            "covered": false,
-            "unexpressed": [
-              "use-limit"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "runtime/turn/turn.mjs",
+            "second": {
+              "by": "second-xmm-14k",
+              "at": "2026-12-14T19:47:27.296Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.304.0",
+                "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              },
+              "covered": true,
+              "coveredBy": "engine",
+              "mechanism": "runtime/turn/turn.mjs"
+            }
           }
         }
       },
-      "why": "Casts Fear as a legendary-style action that cannot repeat until its next turn; the usage limit is not in data.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -11205,31 +11244,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xmm-003",
-          "at": "2026-11-21T19:58:33.883Z",
-          "confidence": 0.75,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-14T19:44:01.068Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Cast action that cannot be repeated until the dragon next turn; usage limit not in data.",
+            "triaged": {
+              "by": "reader-xmm-003",
+              "at": "2026-11-21T19:58:33.883Z",
+              "confidence": 0.75,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-x002",
-            "at": "2026-11-23T04:08:38.262Z",
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
-            "covered": false,
-            "unexpressed": [
-              "use-limit"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "runtime/turn/turn.mjs",
+            "second": {
+              "by": "second-xmm-14k",
+              "at": "2026-12-14T19:47:27.296Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.304.0",
+                "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              },
+              "covered": true,
+              "coveredBy": "engine",
+              "mechanism": "runtime/turn/turn.mjs"
+            }
           }
         }
       },
-      "why": "Cast action that cannot be repeated until the dragon next turn; usage limit not in data.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -13633,6 +13690,8 @@
         }
       ],
       "verdict": "entry",
+      "why": "entry: movement tied to an attack (move half Speed then Rend attack as a legendary action); data has only a bare utility",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
           "by": "third-t6",
@@ -13650,22 +13709,32 @@
           },
           "via": "third-reading",
           "reread": {
-            "by": "reread-x002",
-            "at": "2026-11-23T04:08:38.262Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
-            "covered": false,
-            "unexpressed": [
-              "follow-up-action"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "runtime/turn/turn.mjs",
+            "second": {
+              "by": "second-xmm-14k",
+              "at": "2026-12-14T19:47:27.296Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.304.0",
+                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              },
+              "covered": false,
+              "unexpressed": [
+                "no-key"
+              ]
+            }
           }
         }
       },
-      "why": "entry: movement tied to an attack (move half Speed then Rend attack as a legendary action); data has only a bare utility",
-      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -14389,6 +14458,8 @@
         }
       ],
       "verdict": "entry",
+      "why": "entry: movement tied to an attack (move half Speed then Rend attack as a legendary action); data has only a bare utility",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
           "by": "third-t6",
@@ -14406,22 +14477,32 @@
           },
           "via": "third-reading",
           "reread": {
-            "by": "reread-x002",
-            "at": "2026-11-23T04:08:38.262Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
-            "covered": false,
-            "unexpressed": [
-              "follow-up-action"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "runtime/turn/turn.mjs",
+            "second": {
+              "by": "second-xmm-14k",
+              "at": "2026-12-14T19:47:27.296Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.304.0",
+                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              },
+              "covered": false,
+              "unexpressed": [
+                "no-key"
+              ]
+            }
           }
         }
       },
-      "why": "entry: movement tied to an attack (move half Speed then Rend attack as a legendary action); data has only a bare utility",
-      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -14762,11 +14843,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-s002",
-            "at": "2026-11-23T06:53:22.409Z",
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
             "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -15017,6 +15098,8 @@
         }
       ],
       "verdict": "entry",
+      "why": "entry: movement tied to an attack (move half Speed then Rend attack as a legendary action); data has only a bare utility",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
           "by": "third-t6",
@@ -15034,22 +15117,32 @@
           },
           "via": "third-reading",
           "reread": {
-            "by": "reread-x002",
-            "at": "2026-11-23T04:08:38.262Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
-            "covered": false,
-            "unexpressed": [
-              "follow-up-action"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "runtime/turn/turn.mjs",
+            "second": {
+              "by": "second-xmm-14k",
+              "at": "2026-12-14T19:47:27.296Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.304.0",
+                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              },
+              "covered": false,
+              "unexpressed": [
+                "no-key"
+              ]
+            }
           }
         }
       },
-      "why": "entry: movement tied to an attack (move half Speed then Rend attack as a legendary action); data has only a bare utility",
-      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -15623,6 +15716,8 @@
         }
       ],
       "verdict": "entry",
+      "why": "entry: movement tied to an attack (move half Speed then Rend attack as a legendary action); data has only a bare utility",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
           "by": "third-t6",
@@ -15640,22 +15735,32 @@
           },
           "via": "third-reading",
           "reread": {
-            "by": "reread-x002",
-            "at": "2026-11-23T04:08:38.262Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
-            "covered": false,
-            "unexpressed": [
-              "follow-up-action"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "runtime/turn/turn.mjs",
+            "second": {
+              "by": "second-xmm-14k",
+              "at": "2026-12-14T19:47:27.296Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.304.0",
+                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              },
+              "covered": false,
+              "unexpressed": [
+                "no-key"
+              ]
+            }
           }
         }
       },
-      "why": "entry: movement tied to an attack (move half Speed then Rend attack as a legendary action); data has only a bare utility",
-      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -16290,6 +16395,8 @@
         }
       ],
       "verdict": "entry",
+      "why": "entry: movement tied to an attack (move half Speed then Rend attack as a legendary action); data has only a bare utility",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
           "by": "third-t6",
@@ -16307,22 +16414,32 @@
           },
           "via": "third-reading",
           "reread": {
-            "by": "reread-x002",
-            "at": "2026-11-23T04:08:38.262Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
-            "covered": false,
-            "unexpressed": [
-              "follow-up-action"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "runtime/turn/turn.mjs",
+            "second": {
+              "by": "second-xmm-14k",
+              "at": "2026-12-14T19:47:27.296Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.304.0",
+                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              },
+              "covered": false,
+              "unexpressed": [
+                "no-key"
+              ]
+            }
           }
         }
       },
-      "why": "entry: movement tied to an attack (move half Speed then Rend attack as a legendary action); data has only a bare utility",
-      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -16789,6 +16906,8 @@
         }
       ],
       "verdict": "entry",
+      "why": "entry: movement tied to an attack (move half Speed then Rend attack as a legendary action); data has only a bare utility",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
           "by": "third-t6",
@@ -16806,22 +16925,32 @@
           },
           "via": "third-reading",
           "reread": {
-            "by": "reread-x002",
-            "at": "2026-11-23T04:08:38.262Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
-            "covered": false,
-            "unexpressed": [
-              "follow-up-action"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "runtime/turn/turn.mjs",
+            "second": {
+              "by": "second-xmm-14k",
+              "at": "2026-12-14T19:47:27.296Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.304.0",
+                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              },
+              "covered": false,
+              "unexpressed": [
+                "no-key"
+              ]
+            }
           }
         }
       },
-      "why": "entry: movement tied to an attack (move half Speed then Rend attack as a legendary action); data has only a bare utility",
-      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -20622,35 +20751,53 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "second-s42",
-          "at": "2026-11-21T21:54:58.756Z",
-          "confidence": 0.7,
-          "keys": [],
-          "similar": [],
-          "first": {
-            "by": "reader-xmm-005",
-            "confidence": 0.65
+          "by": "rule",
+          "at": "2026-12-14T19:44:01.068Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Casts two spells via cast activities but the lockout until next turn is not expressed in data.",
+            "triaged": {
+              "by": "second-s42",
+              "at": "2026-11-21T21:54:58.756Z",
+              "confidence": 0.7,
+              "keys": [],
+              "similar": [],
+              "first": {
+                "by": "reader-xmm-005",
+                "confidence": 0.65
+              }
+            }
           },
           "reread": {
-            "by": "reread-x003",
-            "at": "2026-11-23T04:08:39.156Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
-            "covered": false,
-            "unexpressed": [
-              "use-limit"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "runtime/turn/turn.mjs",
+            "second": {
+              "by": "second-xmm-14k",
+              "at": "2026-12-14T19:47:27.296Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.304.0",
+                "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              },
+              "covered": true,
+              "coveredBy": "engine",
+              "mechanism": "runtime/turn/turn.mjs"
+            }
           }
         }
       },
-      "why": "Casts two spells via cast activities but the lockout until next turn is not expressed in data.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -26234,11 +26381,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x003",
-            "at": "2026-11-23T04:08:39.156Z",
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -26315,16 +26462,26 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-s002",
-            "at": "2026-11-23T06:53:22.409Z",
-            "confidence": 0.7,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "5b70a40c126d5f520fe2b5a12406ba399c0f3ecebf593468cccc9b954f14bc59"
             },
             "covered": false,
-            "unexpressed": [
-              "no-key"
+            "beyond": [
+              {
+                "given": {
+                  "roll": "hit"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 1,
+                    "type": "piercing"
+                  }
+                }
+              }
             ]
           }
         }
@@ -28099,11 +28256,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-s002",
-            "at": "2026-11-23T06:53:22.409Z",
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
             "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -29537,11 +29694,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x004",
-            "at": "2026-11-23T04:08:40.085Z",
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
             "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -31745,17 +31902,16 @@
           },
           "via": "bulk-unsure",
           "reread": {
-            "by": "reread-w001",
-            "at": "2026-11-23T08:41:39.511Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.291.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
-              "death-trigger",
-              "no-key"
+              "death-trigger"
             ]
           }
         }
@@ -40585,11 +40741,11 @@
           },
           "via": "bulk-unsure",
           "reread": {
-            "by": "reread-x005",
-            "at": "2026-11-23T04:08:40.967Z",
-            "confidence": 0.7,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
             "covered": false,
@@ -40992,11 +41148,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x005",
-            "at": "2026-11-23T04:08:40.967Z",
-            "confidence": 0.85,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -41676,11 +41832,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x005",
-            "at": "2026-11-23T04:08:40.967Z",
-            "confidence": 0.75,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -43459,31 +43615,47 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "none",
       "evidence": {
         "triaged": {
-          "by": "reader-xmm-008",
-          "at": "2026-11-21T19:58:35.465Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-14T19:44:01.068Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Double damage against objects and structures; a target-limited modifier absent from data.",
+            "triaged": {
+              "by": "reader-xmm-008",
+              "at": "2026-11-21T19:58:35.465Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-x005",
-            "at": "2026-11-23T04:08:40.967Z",
-            "confidence": 0.75,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
+            "covered": true,
+            "coveredBy": "nothing",
+            "second": {
+              "by": "second-xmm-14k",
+              "at": "2026-12-14T19:47:27.296Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.304.0",
+                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              },
+              "covered": true,
+              "coveredBy": "nothing"
+            }
           }
         }
       },
-      "why": "Double damage against objects and structures; a target-limited modifier absent from data.",
-      "hint": "beyond-engine",
+      "why": "A reader of DAS · Core's view of this item found its text asks nothing to automate in combat",
       "state": "triaged"
     },
     {
@@ -49828,11 +50000,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x005",
-            "at": "2026-11-23T04:08:40.967Z",
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "da2889e0afdfaba93c759ddc7307f9c43d049376e94788dc9643d987b6a07b5e"
             },
             "covered": false,
@@ -49840,13 +50012,15 @@
               {
                 "given": {},
                 "expect": {
-                  "denies": "healing",
+                  "denies": "healing"
+                }
+              },
+              {
+                "given": {},
+                "expect": {
                   "ends": "casterTurnStart"
                 }
               }
-            ],
-            "unexpressed": [
-              "no-key"
             ]
           }
         }
@@ -53673,6 +53847,8 @@
         }
       ],
       "verdict": "entry",
+      "why": "Legendary move tied to a Rend attack; data has only a use-expending utility; entry (movement tied to attack).",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
           "by": "third-t7",
@@ -53690,22 +53866,32 @@
           },
           "via": "third-reading",
           "reread": {
-            "by": "reread-x006",
-            "at": "2026-11-23T04:08:41.867Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
-            "covered": false,
-            "unexpressed": [
-              "follow-up-action"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "runtime/turn/turn.mjs",
+            "second": {
+              "by": "second-xmm-14k",
+              "at": "2026-12-14T19:47:27.296Z",
+              "confidence": 0.72,
+              "view": {
+                "core": "0.304.0",
+                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              },
+              "covered": false,
+              "unexpressed": [
+                "no-key"
+              ]
+            }
           }
         }
       },
-      "why": "Legendary move tied to a Rend attack; data has only a use-expending utility; entry (movement tied to attack).",
-      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -59410,17 +59596,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x007",
-            "at": "2026-11-23T04:08:42.775Z",
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
-              "no-key",
-              "table-ruling"
+              "no-key"
             ]
           }
         }
@@ -61246,11 +61431,11 @@
           },
           "via": "bulk-unsure",
           "reread": {
-            "by": "reread-x007",
-            "at": "2026-11-23T04:08:42.775Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -63153,16 +63338,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w001",
-            "at": "2026-11-23T08:41:39.511Z",
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.291.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "unexpressed": [
-              "table-ruling"
+              "no-key"
             ]
           }
         }
@@ -64467,11 +64652,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x007",
-            "at": "2026-11-23T04:08:42.775Z",
-            "confidence": 0.75,
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -66866,17 +67051,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x007",
-            "at": "2026-11-23T04:08:42.775Z",
+            "by": "again-xmm-14a",
+            "at": "2026-12-14T19:44:01.068Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "unexpressed": [
-              "no-key",
-              "target-state"
+              "no-key"
             ]
           }
         }
@@ -68458,17 +68642,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x007",
-            "at": "2026-11-23T04:08:42.775Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
-              "no-key",
-              "table-ruling"
+              "no-key"
             ]
           }
         }
@@ -69272,17 +69455,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x007",
-            "at": "2026-11-23T04:08:42.775Z",
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "unexpressed": [
-              "use-time-choice",
-              "follow-up-action"
+              "use-time-choice"
             ]
           }
         }
@@ -69352,11 +69534,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-z002",
-            "at": "2026-11-23T04:28:08.996Z",
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
             "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "5b70a40c126d5f520fe2b5a12406ba399c0f3ecebf593468cccc9b954f14bc59"
             },
             "covered": false,
@@ -70055,11 +70237,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-z002",
-            "at": "2026-11-23T04:28:08.996Z",
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
             "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "5057f121b71d9a6b15e9005d79d2ef907655e131e40ebb2d190632a755c56c37"
             },
             "covered": false,
@@ -71052,6 +71234,8 @@
         }
       ],
       "verdict": "entry",
+      "why": "Swallow: grappled target, blinded and restrained, cover, damage at turn end, release on death; beyond the data.",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
           "by": "reader-xmm-012",
@@ -71060,22 +71244,31 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-s003",
-            "at": "2026-11-23T06:53:23.332Z",
-            "confidence": 0.7,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "463f53d86555b7b4a478d2145d23d7a70c1640914c7399208252e914682d6d53"
             },
-            "covered": false,
-            "unexpressed": [
-              "target-size"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "second-xmm-14k",
+              "at": "2026-12-14T19:47:27.296Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.304.0",
+                "sha": "463f53d86555b7b4a478d2145d23d7a70c1640914c7399208252e914682d6d53"
+              },
+              "covered": false,
+              "unexpressed": [
+                "target-size"
+              ]
+            }
           }
         }
       },
-      "why": "Swallow: grappled target, blinded and restrained, cover, damage at turn end, release on death; beyond the data.",
-      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -73139,11 +73332,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x008",
-            "at": "2026-11-23T04:08:43.720Z",
-            "confidence": 0.7,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -74922,22 +75115,14 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x008",
-            "at": "2026-11-23T04:08:43.720Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "1fd5035056a9c3f4f774f5d93bff51c18cff11916e22a360601c786e43da48b7"
             },
             "covered": false,
-            "beyond": [
-              {
-                "given": {},
-                "expect": {
-                  "chooses": "effectByRoll"
-                }
-              }
-            ],
             "unexpressed": [
               "no-key"
             ]
@@ -78678,11 +78863,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x009",
-            "at": "2026-11-23T04:08:44.664Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -81568,17 +81753,17 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x009",
-            "at": "2026-11-23T04:08:44.664Z",
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "unexpressed": [
-              "ongoing-effect",
-              "no-key"
+              "no-key",
+              "ongoing-effect"
             ]
           }
         }
@@ -81699,17 +81884,17 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x009",
-            "at": "2026-11-23T04:08:44.664Z",
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "30ac31f56ae58a3a2a05ed2a2345d41d2964745fc05031cc8126d92783860031"
             },
             "covered": false,
             "unexpressed": [
-              "ongoing-effect",
-              "no-key"
+              "no-key",
+              "ongoing-effect"
             ]
           }
         }
@@ -87364,11 +87549,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x010",
-            "at": "2026-11-23T04:08:45.593Z",
-            "confidence": 0.75,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -90507,11 +90692,11 @@
           },
           "via": "bulk-unsure",
           "reread": {
-            "by": "reread-x010",
-            "at": "2026-11-23T04:08:45.593Z",
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
             "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "de80b86026df48b668f4149c65bbd7358b0d86246f0e585d3568025a8e2e74b0"
             },
             "covered": false,
@@ -90647,17 +90832,16 @@
             "confidence": 0.6
           },
           "reread": {
-            "by": "reread-x010",
-            "at": "2026-11-23T04:08:45.593Z",
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
             "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
               "ongoing-effect",
-              "self-healing",
               "no-key"
             ]
           }
@@ -93329,11 +93513,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-s003",
-            "at": "2026-11-23T06:53:23.332Z",
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "8ce8925c6c7d2c16c1f009e4f83277546f97d28096b7054b1fa331c834a4f8f2"
             },
             "covered": false,
@@ -97658,11 +97842,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-z003",
-            "at": "2026-11-23T04:28:09.909Z",
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "5057f121b71d9a6b15e9005d79d2ef907655e131e40ebb2d190632a755c56c37"
             },
             "covered": false,
@@ -101125,17 +101309,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12b-04",
-            "at": "2026-12-01T09:29:07.666Z",
-            "confidence": 0.7,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
+              "core": "0.304.0",
               "sha": "c83f8b9554ef853e28f6c0b6e987423a9355f2d42cf2691a916de5f2db8e5e18"
             },
             "covered": false,
             "unexpressed": [
-              "self-healing",
-              "trigger-filter"
+              "self-healing"
             ]
           }
         }
@@ -109573,17 +109756,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x011",
-            "at": "2026-11-23T04:08:46.415Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
-              "follow-up-action",
-              "use-limit"
+              "follow-up-action"
             ]
           }
         }
@@ -109640,32 +109822,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xmm-019",
-          "at": "2026-11-21T19:58:38.968Z",
-          "confidence": 0.7,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-14T19:44:02.154Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Choice between two attack options at use time; data only expends a use and lacks the attack",
+            "triaged": {
+              "by": "reader-xmm-019",
+              "at": "2026-11-21T19:58:38.968Z",
+              "confidence": 0.7,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-x011",
-            "at": "2026-11-23T04:08:46.415Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
-            "covered": false,
-            "unexpressed": [
-              "follow-up-action",
-              "use-time-choice"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "mechanism": "runtime/turn/turn.mjs",
+            "second": {
+              "by": "second-xmm-14k",
+              "at": "2026-12-14T19:47:27.296Z",
+              "confidence": 0.7,
+              "view": {
+                "core": "0.304.0",
+                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              },
+              "covered": true,
+              "coveredBy": "engine",
+              "mechanism": "runtime/turn/turn.mjs"
+            }
           }
         }
       },
-      "why": "Choice between two attack options at use time; data only expends a use and lacks the attack",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -112911,11 +113110,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x012",
-            "at": "2026-11-23T04:08:47.295Z",
-            "confidence": 0.75,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -119109,11 +119308,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x012",
-            "at": "2026-11-23T04:08:47.295Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -122177,16 +122376,15 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x012",
-            "at": "2026-11-23T04:08:47.295Z",
-            "confidence": 0.75,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
-              "trigger-filter",
               "no-key"
             ]
           }
@@ -122949,11 +123147,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x14e",
-            "at": "2026-12-14T11:48:42.803Z",
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.303.0",
+              "core": "0.304.0",
               "sha": "3b084d137c2e8f0e1346e863d7a59f6ddd2337901934e9b19fe6c967ea45b2cb"
             },
             "covered": false,
@@ -123805,16 +124003,17 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x012",
-            "at": "2026-11-23T04:08:47.295Z",
-            "confidence": 0.7,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "da2889e0afdfaba93c759ddc7307f9c43d049376e94788dc9643d987b6a07b5e"
             },
             "covered": false,
             "unexpressed": [
-              "table-ruling"
+              "table-ruling",
+              "no-key"
             ]
           }
         }
@@ -128822,17 +129021,19 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x013",
-            "at": "2026-11-23T04:08:48.236Z",
-            "confidence": 0.75,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "beyond": [
               {
-                "given": {},
+                "given": {
+                  "targetStatus": "grappled"
+                },
                 "expect": {
                   "move": {
                     "mode": "pull",
@@ -128840,9 +129041,6 @@
                   }
                 }
               }
-            ],
-            "unexpressed": [
-              "target-state"
             ]
           }
         }
@@ -129175,17 +129373,17 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x013",
-            "at": "2026-11-23T04:08:48.236Z",
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "unexpressed": [
-              "ongoing-effect",
-              "no-key"
+              "no-key",
+              "ongoing-effect"
             ]
           }
         }
@@ -134286,11 +134484,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x013",
-            "at": "2026-11-23T04:08:48.236Z",
-            "confidence": 0.75,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -136195,11 +136393,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x014",
-            "at": "2026-11-23T04:08:49.192Z",
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
             "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -136369,11 +136567,11 @@
           },
           "via": "third-reading",
           "reread": {
-            "by": "reread-w001",
-            "at": "2026-11-23T08:41:39.511Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.291.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -138835,11 +139033,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x014",
-            "at": "2026-11-23T04:08:49.192Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14b",
+            "at": "2026-12-14T19:44:02.154Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -145692,11 +145890,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x14c",
-            "at": "2026-12-14T11:42:33.465Z",
-            "confidence": 0.75,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.303.0",
+              "core": "0.304.0",
               "sha": "7184cc2310eb8c5a614032238feca0c297a12b230391fed7cb40f2643d98303c"
             },
             "covered": false,
@@ -148266,30 +148464,15 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-z004",
-            "at": "2026-11-23T04:28:10.839Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "66eb5b43e9d98d9b044c7f7d8a288025b35d27f469b804927b76c1714a62857b"
             },
             "covered": false,
-            "beyond": [
-              {
-                "given": {
-                  "roll": "failedSave"
-                },
-                "expect": {
-                  "condition": {
-                    "ended": "grappled"
-                  }
-                }
-              }
-            ],
             "unexpressed": [
-              "target-state",
-              "ongoing-effect",
-              "death-trigger",
               "no-key"
             ]
           }
@@ -148364,11 +148547,11 @@
             "confidence": 0.6
           },
           "reread": {
-            "by": "reread-x015",
-            "at": "2026-11-23T04:08:50.101Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -148791,16 +148974,15 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x015",
-            "at": "2026-11-23T04:08:50.101Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "unexpressed": [
-              "trigger-filter",
               "no-key"
             ]
           }
@@ -151765,17 +151947,17 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x015",
-            "at": "2026-11-23T04:08:50.101Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "unexpressed": [
-              "ongoing-effect",
-              "no-key"
+              "trigger-filter",
+              "ongoing-effect"
             ]
           }
         }
@@ -152451,16 +152633,17 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x015",
-            "at": "2026-11-23T04:08:50.101Z",
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
             "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
             "unexpressed": [
-              "no-key"
+              "no-key",
+              "use-time-choice"
             ]
           }
         }
@@ -155644,11 +155827,11 @@
           },
           "via": "third-reading",
           "reread": {
-            "by": "reread-x016",
-            "at": "2026-11-23T04:08:51.008Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -155939,11 +156122,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x016",
-            "at": "2026-11-23T04:08:51.008Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -156427,16 +156610,17 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x016",
-            "at": "2026-11-23T04:08:51.008Z",
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
             "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "da2889e0afdfaba93c759ddc7307f9c43d049376e94788dc9643d987b6a07b5e"
             },
             "covered": false,
             "unexpressed": [
-              "form-change"
+              "form-change",
+              "use-time-choice"
             ]
           }
         }
@@ -156511,11 +156695,11 @@
           },
           "via": "third-reading",
           "reread": {
-            "by": "reread-x016",
-            "at": "2026-11-23T04:08:51.008Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
@@ -156647,11 +156831,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-z004",
-            "at": "2026-11-23T04:28:10.839Z",
-            "confidence": 0.7,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -156821,11 +157005,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x016",
-            "at": "2026-11-23T04:08:51.008Z",
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
             "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
             },
             "covered": false,
@@ -160435,16 +160619,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x016",
-            "at": "2026-11-23T04:08:51.008Z",
-            "confidence": 0.75,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
-              "table-ruling"
+              "no-key"
             ]
           }
         }
@@ -160646,11 +160830,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-18",
-            "at": "2026-12-01T09:24:50.769Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.297.1",
+              "core": "0.304.0",
               "sha": "f5d9967040dd0beb7bfb90f954b74d901570be62294e3b628918fb3f9f609d9b"
             },
             "covered": false,
@@ -161013,11 +161197,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-18",
-            "at": "2026-12-01T09:24:50.769Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.297.1",
+              "core": "0.304.0",
               "sha": "78b9b8ee48ede2cc7080640cc3d566794d08ca85cc7174ea317a024544fc86d1"
             },
             "covered": false,
@@ -161211,6 +161395,7 @@
         }
       ],
       "verdict": "entry",
+      "why": "Extra damage and prone only if target is small enough and monster moved 20 ft straight first; data lacks the movement and size condition",
       "evidence": {
         "triaged": {
           "by": "reader-xmm-027",
@@ -161219,23 +161404,28 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x14c",
-            "at": "2026-12-14T11:42:33.465Z",
-            "confidence": 0.7,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.303.0",
+              "core": "0.304.0",
               "sha": "1a3c0d90fd8d7b9b612790cd10212878653d2a12f380b068ede4ed21d000770a"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key",
-              "target-size"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "second-xmm-14k",
+              "at": "2026-12-14T19:47:27.296Z",
+              "confidence": 0.62,
+              "view": {
+                "core": "0.304.0",
+                "sha": "1a3c0d90fd8d7b9b612790cd10212878653d2a12f380b068ede4ed21d000770a"
+              },
+              "outcome": "second-unsure"
+            }
           }
         }
       },
-      "why": "Extra damage and prone only if target is small enough and monster moved 20 ft straight first; data lacks the movement and size condition",
-      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -161377,11 +161567,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-18",
-            "at": "2026-12-01T09:24:50.769Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.297.1",
+              "core": "0.304.0",
               "sha": "5259682ee68f1c94e8e8f0d87a9e1c83c829de330f3f5acf5ce3a4cc3304e3f1"
             },
             "covered": false,
@@ -161717,11 +161907,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-18",
-            "at": "2026-12-01T09:24:50.769Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.297.1",
+              "core": "0.304.0",
               "sha": "c3afd0872f7c510ceaa80248204cf94b50c67a10a0e91673df090aa9842eac72"
             },
             "covered": false,
@@ -162207,11 +162397,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-18",
-            "at": "2026-12-01T09:24:50.769Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.297.1",
+              "core": "0.304.0",
               "sha": "883a81d3e8d7a566198d82fb5f593bd30324f9e153cf7d07f978352c147b0bb8"
             },
             "covered": false,
@@ -163366,11 +163556,11 @@
           },
           "via": "third-reading",
           "reread": {
-            "by": "reread-x016",
-            "at": "2026-11-23T04:08:51.008Z",
-            "confidence": 0.75,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "dbaad2ed69af8ce7ba3f60809a175fe345d147a75441a27a7b334e2ddbce6c40"
             },
             "covered": false,
@@ -163700,17 +163890,16 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x016",
-            "at": "2026-11-23T04:08:51.008Z",
-            "confidence": 0.75,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,
             "unexpressed": [
-              "no-key",
-              "table-ruling"
+              "no-key"
             ]
           }
         }
@@ -164941,11 +165130,11 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-x017",
-            "at": "2026-11-23T04:08:51.923Z",
-            "confidence": 0.8,
+            "by": "again-xmm-14c",
+            "at": "2026-12-14T19:44:03.164Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
+              "core": "0.304.0",
               "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
             },
             "covered": false,

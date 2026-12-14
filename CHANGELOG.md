@@ -6,6 +6,9 @@
   scenarios (11 of this book, 5 of four others) imported engine modules by paths the engine moved into domain folders and
   are corrected; the Ettercap scenario now tries every square beside the creature for a Huge token, and the Shadow Dragon
   one rigs both dice of a Stealth check made with Disadvantage and counts the hidden effect as it is created.
+- Monster Manual (2024): 82 features an earlier reading found beyond the engine were read once more against the engine's
+  source (0.304.0); two blind readers agreed that 6 are covered (legendary uses the engine already limits and follows
+  with a free attack), 76 stay open. The 9 where the readers disagreed were offered to two drafters and declined.
 - Adventures in Faerûn: the text of two monster features corrected by the tag fix of 0.8.18 (dated as changed).
 
 ## 0.8.18 — 2026-12-14 (beta)

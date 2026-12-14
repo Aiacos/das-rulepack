@@ -4065,14 +4065,6 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:adult-red-dragon/legendary/commanding-presence",
-    "reason": "person",
-    "by": "drafter-w13-39",
-    "why": "the effect is the spell cast from the creature's spellcasting; the no-repeat-before-its-next-turn limit has no word",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "xmm:monster:adult-red-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-39",
@@ -4094,14 +4086,6 @@
     "by": "drafter-w13-39",
     "why": "a move followed by another attack of the creature: no key chains them, and the spend-use activity carries nothing to bind",
     "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:adult-white-dragon/trait/frightful-presence",
-    "reason": "person",
-    "by": "drafter-w13-39",
-    "why": "the effect is the spell cast from the creature's spellcasting; the no-repeat-before-its-next-turn limit has no word",
-    "confidence": 0.8,
     "reoffered": true
   },
   {
@@ -4129,14 +4113,6 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:ancient-blue-dragon/legendary/sonic-boom",
-    "reason": "person",
-    "by": "drafter-w13-39",
-    "why": "the effect is the spell cast from the creature's spellcasting; the no-repeat-before-its-next-turn limit has no word",
-    "confidence": 0.8,
-    "reoffered": true
-  },
-  {
     "key": "xmm:monster:ancient-brass-dragon/legendary/pounce",
     "reason": "person",
     "by": "drafter-w13-39",
@@ -4155,9 +4131,9 @@
   {
     "key": "xmm:monster:ancient-copper-dragon/legendary/pounce",
     "reason": "person",
-    "by": "drafter-w13-40",
-    "why": "a move followed by one named attack: a chained action no drafter key says",
-    "confidence": 0.9,
+    "by": "drafter-xmm-14j",
+    "why": "a self-move of up to half Speed then one attack with another item (Rend): no drafter key moves the user or uses another item",
+    "confidence": 0.85,
     "reoffered": true
   },
   {
@@ -4171,9 +4147,9 @@
   {
     "key": "xmm:monster:ancient-gold-dragon/legendary/pounce",
     "reason": "person",
-    "by": "drafter-w13-40",
-    "why": "a move followed by one named attack: a chained action no drafter key says",
-    "confidence": 0.9,
+    "by": "drafter-xmm-14j",
+    "why": "a self-move of up to half Speed then one attack with another item (Rend): no drafter key moves the user or uses another item",
+    "confidence": 0.85,
     "reoffered": true
   },
   {
@@ -4187,17 +4163,17 @@
   {
     "key": "xmm:monster:ancient-green-dragon/legendary/pounce",
     "reason": "person",
-    "by": "drafter-w13-40",
-    "why": "a move followed by one named attack: a chained action no drafter key says",
-    "confidence": 0.9,
+    "by": "drafter-xmm-14j",
+    "why": "a self-move of up to half Speed then one attack with another item (Rend): no drafter key moves the user or uses another item",
+    "confidence": 0.85,
     "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-red-dragon/legendary/pounce",
     "reason": "person",
-    "by": "drafter-w13-40",
-    "why": "a move followed by one named attack: a chained action no drafter key says",
-    "confidence": 0.9,
+    "by": "drafter-xmm-14j",
+    "why": "a self-move of up to half Speed then one attack with another item (Rend): no drafter key moves the user or uses another item",
+    "confidence": 0.85,
     "reoffered": true
   },
   {
@@ -4211,17 +4187,17 @@
   {
     "key": "xmm:monster:ancient-silver-dragon/legendary/pounce",
     "reason": "person",
-    "by": "drafter-w13-40",
-    "why": "a move followed by one named attack: a chained action no drafter key says",
-    "confidence": 0.9,
+    "by": "drafter-xmm-14j",
+    "why": "a self-move of up to half Speed then one attack with another item (Rend): no drafter key moves the user or uses another item",
+    "confidence": 0.85,
     "reoffered": true
   },
   {
     "key": "xmm:monster:ancient-white-dragon/legendary/pounce",
     "reason": "person",
-    "by": "drafter-w13-40",
-    "why": "a move followed by one named attack: a chained action no drafter key says",
-    "confidence": 0.9,
+    "by": "drafter-xmm-14j",
+    "why": "a self-move of up to half Speed then one attack with another item (Rend): no drafter key moves the user or uses another item",
+    "confidence": 0.85,
     "reoffered": true
   },
   {
@@ -4238,14 +4214,6 @@
     "by": "drafter-xmm-14h",
     "why": "the item's cast activity casts the spell as a reaction; the spell's own data and rule do the rest, nothing beyond to add",
     "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:arch-hag/legendary/malicious-magic",
-    "reason": "person",
-    "by": "drafter-q001",
-    "why": "lockout until the start of the hag's next turn is cross-turn state, not a per-turn limit key",
-    "confidence": 0.8,
     "reoffered": true
   },
   {
@@ -4353,14 +4321,6 @@
     "reoffered": true
   },
   {
-    "key": "xmm:monster:colossus/trait/siege-monster",
-    "reason": "engine",
-    "by": "drafter-w13-41",
-    "why": "double damage against objects and structures: no engine key",
-    "confidence": 0.85,
-    "reoffered": true
-  },
-  {
     "key": "xmm:monster:crocodile/action/bite",
     "reason": "person",
     "by": "drafter-w13-41",
@@ -4427,9 +4387,9 @@
   {
     "key": "xmm:monster:dracolich/legendary/pounce",
     "reason": "person",
-    "by": "drafter-v003",
-    "why": "a half-speed move then another attack of the creature: no key chains them",
-    "confidence": 0.8,
+    "by": "drafter-xmm-14j",
+    "why": "a self-move of up to half Speed then one attack with another item (Rend): no drafter key moves the user or uses another item",
+    "confidence": 0.85,
     "reoffered": true
   },
   {
@@ -4637,9 +4597,9 @@
   {
     "key": "xmm:monster:giant-frog/action/swallow",
     "reason": "code",
-    "by": "drafter-w13-42",
-    "why": "one delayed acid tick then release, and release on death, need state across turns",
-    "confidence": 0.75,
+    "by": "drafter-xmm-14j",
+    "why": "blinded, restrained and cover are the item effect; the swallow state (no grapple, no Bite, release on death, disgorge after the damage) needs state across turns",
+    "confidence": 0.8,
     "reoffered": true
   },
   {
@@ -5000,14 +4960,6 @@
     "by": "drafter-v008",
     "why": "main effect runs another feature of the creature, plus a lockout until its turn begins; no key",
     "confidence": 0.85,
-    "reoffered": true
-  },
-  {
-    "key": "xmm:monster:mummy-lord/legendary/necrotic-strike",
-    "reason": "person",
-    "by": "drafter-v008",
-    "why": "a choice between two other attacks of the creature; the item only spends a use",
-    "confidence": 0.9,
     "reoffered": true
   },
   {
@@ -5485,9 +5437,9 @@
   {
     "key": "xmm:monster:wereboar/action/tusk-boar-or-hybrid-form-only",
     "reason": "person",
-    "by": "drafter-v013",
-    "why": "the extra damage and prone hang on target size and a straight charge: no drafter key can gate them",
-    "confidence": 0.85,
+    "by": "drafter-xmm-14j",
+    "why": "the extra damage and prone hinge on a 20-foot straight charge, which no fact says; the item already splits a Moving Attack with both",
+    "confidence": 0.8,
     "reoffered": true
   },
   {
