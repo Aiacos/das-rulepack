@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+## 0.8.12 — 2026-12-14 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). 549 rules (487 played, 62 validated only).
+
+- Four rules freed by the 0.8.11 fix, played on DAS · Core 0.303.0: Smackback (Daask Bruiser, Eberron), Leech Poison
+  (Hadronox) and Submerge of Anub'arak and of Ragnaros (World of Warcraft).
+- The five other rules the fix frees stay out: each waits for a person in the review queue. Engineers who read them
+  against the engine's source report that three add nothing the engine does not already do.
+
 ## 0.8.11 — 2026-12-14 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). 545 rules (483 played, 62 validated only). Ravenloft: The Horrors
