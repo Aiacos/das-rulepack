@@ -120,7 +120,7 @@ export const RULES = book(BOOK, [
     "name": "Intoxicated Frenzy",
     "page": null,
     "kind": "feature",
-    "status": "validated",
+    "status": "played",
     "compendium": {
       "package": "dnd-world-warcraft",
       "id": "wowmnkIntoxiFren"
@@ -168,11 +168,183 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "aura-of-deathly-endurance",
+    "name": "Aura of Deathly Endurance",
+    "page": null,
+    "kind": "feature",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowpdnAuraDeathl"
+    },
+    "handledIn": "table",
+    "origin": "Oath of the Ebon Blade 7",
+    "adds": "The paladin and allies inside the paladin's aura radius gain cold, necrotic and psychic Resistance, kept up as they move in and out.",
+    "entry": {
+      "aura": {
+        "includeSelf": true,
+        "affects": "ally",
+        "radiusFormula": "@scale.paladin.aura",
+        "radius": 10,
+        "units": "ft",
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "value": "cold",
+            "type": "add"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "necrotic",
+            "type": "add"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "value": "psychic",
+            "type": "add"
+          }
+        ]
+      }
+    }
+  },
+
+  {
+    "identifier": "lightbringers-aura",
+    "name": "Lightbringer's Aura",
+    "page": null,
+    "kind": "feature",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowpdnLightbAura"
+    },
+    "handledIn": "table",
+    "origin": "Oath of the Holy 7",
+    "adds": "After the paladin casts any spell that restores hit points, the feature's own d6 heal is offered on one of that spell's targets.",
+    "entry": {
+      "afterCast": {
+        "activity": "E4ZbFUrCN4oEHVvR",
+        "does": "heal",
+        "target": "spellTarget"
+      }
+    }
+  },
+
+  {
+    "identifier": "soul-shatter",
+    "name": "Soul Shatter",
+    "page": null,
+    "kind": "feature",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowrngSoulShatte"
+    },
+    "handledIn": "table",
+    "origin": "Demon Hunter 15",
+    "adds": "At the bearer's first Initiative of a combat, Soul Fragments with no use left gets one use back; with one or more left, nothing.",
+    "entry": {
+      "regainOnInitiative": {
+        "item": "soul-fragments",
+        "upTo": 1
+      }
+    }
+  },
+
+  {
+    "identifier": "soul-fragments",
+    "name": "Soul Fragments",
+    "page": null,
+    "kind": "feature",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowrngSoulFragme"
+    },
+    "handledIn": "table",
+    "origin": "Demon Hunter 3",
+    "adds": "A hostile creature the bearer sees drop to 0 HP within 30 ft offers the item's regain activity as a Reaction; the extra +1 fragment the data gave back at every Initiative is removed.",
+    "entry": {
+      "dataFixes": [
+        {
+          "path": "system.uses.recovery",
+          "from": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            },
+            {
+              "period": "initiative",
+              "type": "formula",
+              "formula": "1"
+            }
+          ],
+          "value": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ]
+        }
+      ],
+      "triggers": [
+        {
+          "on": "seesDrop",
+          "if": {
+            "target.allied": false,
+            "source.nearSelf": {
+              "distance": 30,
+              "units": "ft"
+            }
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "DQB8FITq9o0UjzBh",
+              "target": "self"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "cinnamon-dragon",
+    "name": "Cinnamon Dragon",
+    "page": null,
+    "kind": "item",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowmnkCinnamDrag"
+    },
+    "handledIn": "table",
+    "adds": "A creature failing the save against the fiery exhalation becomes Poisoned, and the condition drops when its following turn ends.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "status",
+              "status": "poisoned"
+            }
+          ]
+        }
+      ],
+      "effectEnds": {
+        "status:poisoned": "bearerTurnEnd"
+      }
+    }
+  },
+
+  {
     "identifier": "crown-of-the-ogre-king",
     "name": "Crown of the Ogre King",
     "page": null,
     "kind": "item",
-    "status": "validated",
+    "status": "played",
     "compendium": {
       "package": "dnd-world-warcraft",
       "id": "wowCrownOfTheOgr"
@@ -200,6 +372,151 @@ export const RULES = book(BOOK, [
     },
     "partial": {
       "out-of-combat": 1
+    }
+  },
+
+  {
+    "identifier": "doomhammer",
+    "name": "Doomhammer",
+    "page": null,
+    "kind": "item",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowDoomhammer000"
+    },
+    "handledIn": "table",
+    "adds": "The doubled-speed effect is put on the bearer when a Rage starts and removed when it ends; copies placed outside Rage are cleared.",
+    "entry": {
+      "duringRage": {
+        "post": [
+          "ebxMhGm0o3Iai3kk"
+        ],
+        "disable": [
+          "ebxMhGm0o3Iai3kk"
+        ],
+        "copiesEnd": true
+      }
+    }
+  },
+
+  {
+    "identifier": "drunkards-luck",
+    "name": "Drunkard's Luck",
+    "page": null,
+    "kind": "item",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowmnkDrunkaLuck"
+    },
+    "handledIn": "table",
+    "adds": "Using the plain Drink activity gives the drinker Heroic Inspiration when it has none.",
+    "entry": {
+      "givesInspiration": {
+        "activity": "R2iRjI8MfcNTCMeO",
+        "self": true
+      }
+    }
+  },
+
+  {
+    "identifier": "flask-of-the-titans",
+    "name": "Flask of the Titans",
+    "page": null,
+    "kind": "item",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowFlaskOfTheTit"
+    },
+    "handledIn": "table",
+    "adds": "The drink's raised maximum lands before its fixed healing, so a drinker already at full health still gains the 30 points.",
+    "entry": {
+      "effectsFirst": true
+    }
+  },
+
+  {
+    "identifier": "frostmourne",
+    "name": "Frostmourne",
+    "page": 109,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "A creature the blade drops to 0 hit points is dead at once; a paladin wielder's allies within the paladin aura radius carry the cold immunity copy.",
+    "entry": {
+      "killsAtZero": true,
+      "aura": {
+        "affects": "ally",
+        "includeSelf": false,
+        "effect": "crqMpilHQ6BfNjqx",
+        "radiusFormula": "@scale.paladin.aura",
+        "units": "ft"
+      }
+    }
+  },
+
+  {
+    "identifier": "judgment-armor",
+    "name": "Judgment Armor",
+    "page": 110,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "While the armor is worn, attacks against its wearer by aberrations, celestials, elementals, fey, fiends and undead have Disadvantage.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "defends": true,
+          "if": {
+            "source.creatureType": [
+              "aberration",
+              "celestial",
+              "elemental",
+              "fey",
+              "fiend",
+              "undead"
+            ]
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "rod-of-the-sleepwalker",
+    "name": "Rod of the Sleepwalker",
+    "page": null,
+    "kind": "item",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowRodoftheSlem1"
+    },
+    "handledIn": "table",
+    "adds": "The rod's domination casting has no hold on a creature immune to Exhaustion or one that trances instead of sleeping (elves).",
+    "entry": {
+      "spellTargets": {
+        "ZcPOgZzdlv1FXyvX": {
+          "unaffectedIf": {
+            "any": [
+              {
+                "target.immuneTo": "exhaustion"
+              },
+              {
+                "target.hasFeature": "trance"
+              }
+            ]
+          }
+        }
+      }
     }
   },
 
@@ -240,6 +557,31 @@ export const RULES = book(BOOK, [
           ]
         }
       ]
+    }
+  },
+
+  {
+    "identifier": "wow-akumai-multiattack",
+    "name": "Multiattack",
+    "page": 177,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Declares the Multiattack plan as three Bite strikes, the head count the stat block gives, instead of the open-ended count the engine reads.",
+    "entry": {
+      "multiattackPlan": {
+        "options": [
+          [
+            {
+              "n": 3,
+              "refs": [
+                "name:bite",
+                "identifier:bite"
+              ]
+            }
+          ]
+        ]
+      }
     }
   },
 
@@ -442,6 +784,40 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-arcanist-doan-arcane-bubble",
+    "name": "Arcane Bubble",
+    "page": 203,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Arcanist Doan",
+    "adds": "At 0 Hit Points the engine holds the mage up and asks; yes plays the trait's activity on him (use spent, Legendary Resistance refilled, both effects placed) and sets him to his Hit Point maximum.",
+    "entry": {
+      "atZero": {
+        "activity": "r6KfwuuzKhKVxKC5"
+      },
+      "revivesFull": true
+    }
+  },
+
+  {
+    "identifier": "wow-baron-ashbury-dark-archangel-form",
+    "name": "Dark Archangel Form",
+    "page": 209,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Baron Ashbury",
+    "adds": "At 0 Hit Points the engine holds the baron up and asks; yes spends the trait's use and sets him back to his Hit Point maximum instead of dying.",
+    "entry": {
+      "atZero": {
+        "activity": "t3j5f74M3jRJvPvc"
+      },
+      "revivesFull": true
+    }
+  },
+
+  {
     "identifier": "wow-baron-silverlaine-odos-blinding-shadows",
     "name": "Odo’s Blinding Shadows",
     "page": 210,
@@ -614,6 +990,24 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-cat-form-pounce",
+    "name": "Pounce",
+    "page": 24,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Cat Form",
+    "adds": "On a hit with this attack the engine's on-hit window offers Pounce; taken, a Large or smaller target is knocked Prone.",
+    "entry": {
+      "hitRider": {
+        "status": "prone",
+        "sizeAtMost": "lg",
+        "item": "wow-cat-form-pounce"
+      }
+    }
+  },
+
+  {
     "identifier": "wow-commander-springvale-aura-of-desecration",
     "name": "Aura of Desecration",
     "page": 211,
@@ -659,6 +1053,46 @@ export const RULES = book(BOOK, [
               "type": "damage",
               "to": "bearer",
               "activity": "2BEeN2QsgwF176Uj"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "wow-crimson-proto-whelp-sting",
+    "name": "Sting",
+    "page": null,
+    "kind": "monster",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowCrimsonProtow.mmSting000000000"
+    },
+    "handledIn": "table",
+    "origin": "Crimson Proto-Whelp",
+    "adds": "The poison effect of a failed save also knocks the target out; damage to it, or a neighbour spending its action, ends the effect.",
+    "entry": {
+      "actionEnds": {
+        "q8stMoNP0ENULsOn": {
+          "by": "other",
+          "verb": "wake"
+        }
+      },
+      "effectStatuses": {
+        "q8stMoNP0ENULsOn": [
+          "unconscious"
+        ]
+      },
+      "triggers": [
+        {
+          "on": "isDamaged",
+          "via": "effect",
+          "fromEffect": "q8stMoNP0ENULsOn",
+          "do": [
+            {
+              "type": "remove"
             }
           ]
         }
@@ -764,6 +1198,48 @@ export const RULES = book(BOOK, [
           ]
         }
       ]
+    }
+  },
+
+  {
+    "identifier": "wow-gelihast-multiattack",
+    "name": "Multiattack",
+    "page": 176,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Gelihast",
+    "adds": "Declares the Multiattack plan: four blade strikes, or two strikes plus one net, so the net fits the same action in place of two strikes.",
+    "entry": {
+      "multiattackPlan": {
+        "options": [
+          [
+            {
+              "n": 4,
+              "refs": [
+                "name:scimitar",
+                "identifier:scimitar"
+              ]
+            }
+          ],
+          [
+            {
+              "n": 2,
+              "refs": [
+                "name:scimitar",
+                "identifier:scimitar"
+              ]
+            },
+            {
+              "n": 1,
+              "refs": [
+                "name:sticky net",
+                "identifier:sticky-net"
+              ]
+            }
+          ]
+        ]
+      }
     }
   },
 
@@ -909,6 +1385,52 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-illidan-stormrage-multiattack",
+    "name": "Multiattack",
+    "page": 232,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Illidan Stormrage",
+    "adds": "Declares the Multiattack plan: one Flame Crash and two Warglaive strikes, where Shadow Blast may take the Flame Crash slot only.",
+    "entry": {
+      "multiattackPlan": {
+        "options": [
+          [
+            {
+              "n": 1,
+              "refs": [
+                "name:flame crash",
+                "identifier:flame-crash"
+              ]
+            },
+            {
+              "n": 2,
+              "refs": [
+                "name:warglaive",
+                "identifier:warglaive"
+              ]
+            }
+          ]
+        ],
+        "replace": [
+          {
+            "n": 1,
+            "refs": [
+              "name:shadow blast",
+              "identifier:shadow-blast"
+            ],
+            "of": [
+              "name:flame crash",
+              "identifier:flame-crash"
+            ]
+          }
+        ]
+      }
+    }
+  },
+
+  {
     "identifier": "wow-illidan-stormrage-agile-movement",
     "name": "Agile Movement",
     "page": 232,
@@ -948,6 +1470,51 @@ export const RULES = book(BOOK, [
             "wow-jaina-proudmoore-frost-nova"
           ]
         }
+      }
+    }
+  },
+
+  {
+    "identifier": "wow-krikthir-the-gatewatcher-multiattack",
+    "name": "Multiattack",
+    "page": 169,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Declares the Multiattack plan: one Bite and two Claw strikes, where Mind Web may take one Claw slot.",
+    "entry": {
+      "multiattackPlan": {
+        "options": [
+          [
+            {
+              "n": 1,
+              "refs": [
+                "name:bite",
+                "identifier:bite"
+              ]
+            },
+            {
+              "n": 2,
+              "refs": [
+                "name:claw",
+                "identifier:claw"
+              ]
+            }
+          ]
+        ],
+        "replace": [
+          {
+            "n": 1,
+            "refs": [
+              "name:mind web",
+              "identifier:mind-web"
+            ],
+            "of": [
+              "name:claw",
+              "identifier:claw"
+            ]
+          }
+        ]
       }
     }
   },
@@ -1031,6 +1598,52 @@ export const RULES = book(BOOK, [
           ]
         }
       ]
+    }
+  },
+
+  {
+    "identifier": "wow-nerubian-warrior-multiattack",
+    "name": "Multiattack",
+    "page": 242,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Nerubian Warrior",
+    "adds": "Declares the Multiattack plan: a bite and two claw strikes in one action, where Web Strand may take the place of one claw strike.",
+    "entry": {
+      "multiattackPlan": {
+        "options": [
+          [
+            {
+              "n": 1,
+              "refs": [
+                "name:bite",
+                "identifier:bite"
+              ]
+            },
+            {
+              "n": 2,
+              "refs": [
+                "name:claw",
+                "identifier:claw"
+              ]
+            }
+          ]
+        ],
+        "replace": [
+          {
+            "n": 1,
+            "refs": [
+              "name:web strand",
+              "identifier:web-strand"
+            ],
+            "of": [
+              "name:claw",
+              "identifier:claw"
+            ]
+          }
+        ]
+      }
     }
   },
 
@@ -1132,6 +1745,22 @@ export const RULES = book(BOOK, [
     },
     "partial": {
       "no-key": 1
+    }
+  },
+
+  {
+    "identifier": "wow-prince-tortheldrin-fel-metamorphosis",
+    "name": "Fel Metamorphosis",
+    "page": 193,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Prince Tortheldrin",
+    "adds": "When damage would drop the prince to 0 HP he stays up at 1 HP instead, spends the trait's once-per-rest use and gains the item's Fel Form effect (Large fiend, fly speed).",
+    "entry": {
+      "endurance": {
+        "effect": "TiXcs0qXSTpBQNoM"
+      }
     }
   },
 
@@ -1255,6 +1884,25 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-red-dragonflight-dragon-renewing-flame",
+    "name": "Renewing Flame",
+    "page": 251,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Red Dragonflight Dragon",
+    "adds": "After the legendary heal, one listed condition present on the targeted creature is removed, the dragon's owner picking it when several apply.",
+    "entry": {
+      "cures": [
+        "blinded",
+        "deafened",
+        "paralyzed",
+        "poisoned"
+      ]
+    }
+  },
+
+  {
     "identifier": "wow-scarlet-commander-mograine-consecrated-aura",
     "name": "Consecrated Aura",
     "page": 205,
@@ -1368,6 +2016,328 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "expendable-minions",
+    "name": "Expendable Minions",
+    "page": null,
+    "kind": "option",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowinvExpendMini"
+    },
+    "handledIn": "table",
+    "adds": "When a creature the warlock summoned drops to 0 HP, a free prompt offers the item's heal, aimed at the warlock",
+    "entry": {
+      "triggers": [
+        {
+          "on": "seesDrop",
+          "free": true,
+          "if": {
+            "source.summonedByTarget": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "target": "self",
+              "activity": "3JAVMSE6NX9YDzuO",
+              "free": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "pact-of-the-legion",
+    "name": "Pact of the Legion",
+    "page": null,
+    "kind": "option",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowinvPactLegion"
+    },
+    "handledIn": "table",
+    "adds": "The pact's Fel Imp is a familiar to the engine: it joins the running combat on its own Initiative, gets no attacking basic actions, sees, and can go to and come back from its pocket.",
+    "entry": {
+      "summon": {
+        "initiative": "own",
+        "familiar": true
+      }
+    }
+  },
+
+  {
+    "identifier": "wow-warding-maneuver",
+    "name": "Warding Maneuver",
+    "page": null,
+    "kind": "option",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowmnvWardinMane"
+    },
+    "handledIn": "table",
+    "adds": "Reaction window when the bearer, or a seen creature beside it, is hit: one Superiority Die spent, a d8 raised on the AC against that blow, and half damage if it still lands.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "do": [
+            {
+              "type": "use",
+              "activity": "aYHl0JEVE8QADein",
+              "target": "self"
+            },
+            {
+              "type": "penalty",
+              "formula": "1d8"
+            },
+            {
+              "type": "halve"
+            }
+          ]
+        },
+        {
+          "on": "allyIsHit",
+          "if": {
+            "target.nearSelf": {
+              "distance": 5,
+              "units": "ft"
+            },
+            "target.isSelf": false,
+            "self.seesTarget": true,
+            "any": [
+              {
+                "self.hasShield": true
+              },
+              {
+                "self.wieldsWeapon": true
+              }
+            ]
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "aYHl0JEVE8QADein",
+              "target": "target"
+            },
+            {
+              "type": "penalty",
+              "formula": "1d8"
+            },
+            {
+              "type": "halve"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "fury-of-the-small",
+    "name": "Fury of the Small",
+    "page": null,
+    "kind": "species",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowsptFurySmall0"
+    },
+    "handledIn": "table",
+    "origin": "Goblin",
+    "adds": "On an attack or spell attack that hits a creature bigger than the goblin, the engine offers the Proficiency Bonus as extra damage of the hit's own type, once per turn, spending the activity's use.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "oncePerTurn": true,
+          "ask": {
+            "uses": "6YtFBetbUYWlL1Ud"
+          },
+          "if": {
+            "all": [
+              {
+                "any": [
+                  {
+                    "activity.isAttack": true
+                  },
+                  {
+                    "activity.isSpell": true
+                  }
+                ]
+              },
+              {
+                "not": {
+                  "target.sizeAtMost": "source"
+                }
+              }
+            ]
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "@prof",
+              "damageType": "weapon"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "built-for-success",
+    "name": "Built for Success",
+    "page": null,
+    "kind": "species",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowsptBuiltSucce"
+    },
+    "handledIn": "table",
+    "origin": "Mechagnome",
+    "adds": "After a failed attack or save, any ability check, or initiative, the bearer is offered a d4 added to the total; the trait's utility activity pays one use.",
+    "entry": {
+      "rollBonus": {
+        "activity": "zaqNXlt4BWVqagDV",
+        "on": [
+          "attack",
+          "save",
+          "check",
+          "initiative"
+        ],
+        "formula": "1d4"
+      }
+    }
+  },
+
+  {
+    "identifier": "highmountain-tauren-lineage",
+    "name": "Highmountain Tauren",
+    "page": null,
+    "kind": "species",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowsptHighmouTau"
+    },
+    "handledIn": "table",
+    "origin": "Tauren",
+    "adds": "The trample action's save now deals proficiency plus Strength bludgeoning on a failure and nothing on a success, knocks Prone, and frees the turn from Opportunity Attacks.",
+    "entry": {
+      "noOpportunity": "afterUse",
+      "saveDamage": {
+        "P4phBA7a93gt7XKG": "none"
+      },
+      "triggers": [
+        {
+          "on": "failedSave",
+          "if": {
+            "activity.id": "P4phBA7a93gt7XKG"
+          },
+          "do": [
+            {
+              "type": "status",
+              "status": "prone"
+            }
+          ]
+        }
+      ],
+      "dataFixes": [
+        {
+          "path": "system.activities.P4phBA7a93gt7XKG.damage.parts",
+          "from": [
+            {
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ],
+          "value": [
+            {
+              "bonus": "@prof+@abilities.str.mod",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "bloodied-frenzy",
+    "name": "Bloodied Frenzy",
+    "page": null,
+    "kind": "species",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowsptBloodieFre"
+    },
+    "handledIn": "table",
+    "origin": "Troll",
+    "adds": "The troll's attack rolls get Advantage only while it carries the Bloodied status; the always-on effect of the item is switched off.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "if": {
+            "source.hasStatus": "bloodied"
+          },
+          "do": [
+            {
+              "type": "advantage"
+            }
+          ]
+        }
+      ],
+      "dataFixes": [
+        {
+          "effect": "QtlWSr21GxUoat4k",
+          "path": "disabled",
+          "from": false,
+          "value": true
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "blistering-scales",
+    "name": "Blistering Scales",
+    "page": 31,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The bearer of the scales effect, hit by a melee attack, sends the item's 1d8 fire damage activity back at the attacker.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "via": "effect",
+          "fromEffect": "wlql2Mgtg11yXIUe",
+          "if": {
+            "activity.isMelee": true
+          },
+          "do": [
+            {
+              "type": "damage",
+              "to": "source",
+              "activity": "EY7MEHArgBcyHrrL"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "breath-of-eons",
     "name": "Breath of Eons",
     "page": null,
@@ -1390,6 +2360,108 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "consecration",
+    "name": "Consecration",
+    "page": 49,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The cast places a 15 ft zone on the caster, and each enemy that begins its turn inside is hit by the item's radiant damage activity.",
+    "entry": {
+      "selfZone": {
+        "Ej7hAqis4LkQMmUk": {
+          "type": "radius",
+          "size": 15,
+          "units": "ft"
+        }
+      },
+      "zoneAffects": "enemy",
+      "triggers": [
+        {
+          "on": "turnStart",
+          "do": [
+            {
+              "type": "replay",
+              "activity": "9lOyuFmsKH1AUpgl"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "curse-of-agony",
+    "name": "Curse of Agony",
+    "page": 64,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The cursed creature rolls the Constitution save again when each of its turns ends, and the Cursed effect is removed when it succeeds.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "endOfTurn",
+          "via": "effect",
+          "fromEffect": "pmIT8UTOgSb3kLf7",
+          "do": [
+            {
+              "type": "resave"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "demon-spikes",
+    "name": "Demon Spikes",
+    "page": 19,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "While the spell's armor effect is on the caster, an adjacent attacker landing a melee hit on it takes a flat 10 piercing back.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "via": "effect",
+          "fromEffect": "A90ayf5vMs0Dbg78",
+          "if": {
+            "activity.isMelee": true,
+            "target.within": {
+              "distance": 5,
+              "units": "ft"
+            }
+          },
+          "do": [
+            {
+              "type": "damage",
+              "to": "source",
+              "formula": "10",
+              "damageType": "piercing"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "divine-shield",
+    "name": "Divine Shield",
+    "page": 49,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "While the shield's effect is on the caster, a magical effect placed on it afterwards arrives without its Speed reductions.",
+    "entry": {
+      "keepsSpeed": true
+    }
+  },
+
+  {
     "identifier": "dream-flight",
     "name": "Dream Flight",
     "page": 31,
@@ -1403,6 +2475,36 @@ export const RULES = book(BOOK, [
     "partial": {
       "table-ruling": 1,
       "use-limit": 1
+    }
+  },
+
+  {
+    "identifier": "emerald-blossom",
+    "name": "Emerald Blossom",
+    "page": 32,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Conjure Bulb lays a lasting 10-foot area at a chosen point; each time the caster's turn ends, Healing Pulse heals the caster's allies standing in it.",
+    "entry": {
+      "selfZone": {
+        "4dEvWEKyxOB2L6ED": {
+          "type": "radius",
+          "size": 10,
+          "units": "ft"
+        }
+      },
+      "zoneAffects": "ally",
+      "casterPulse": {
+        "at": "turnEnd",
+        "by": [
+          {
+            "from": 1,
+            "to": 600,
+            "activity": "XwmhknjrVSQqqHFs"
+          }
+        ]
+      }
     }
   },
 
@@ -1429,6 +2531,92 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "flurry",
+    "name": "Flurry",
+    "page": 41,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "One cast fires as many ice shards as the slot level (three at 3rd), each its own spell attack chained by the engine; the item's Restrained lands only on a shard that scores a critical hit.",
+    "entry": {
+      "projectiles": {
+        "count": "@item.level",
+        "attack": true
+      },
+      "effectsIf": {
+        "hit.critical": true
+      }
+    }
+  },
+
+  {
+    "identifier": "freezing-trap",
+    "name": "Freezing Trap",
+    "page": 37,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Using Detonate ends the caster's concentration on the trap, and the Restrained it places drops as soon as its bearer loses hit points from any source.",
+    "entry": {
+      "endsOnUse": [
+        "qjNZXNuEYVm0x6nP"
+      ],
+      "triggers": [
+        {
+          "on": "isDamaged",
+          "via": "effect",
+          "fromEffect": "9CWmqCXmVgGyxwcm",
+          "do": [
+            {
+              "type": "remove"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "guided-prayer",
+    "name": "Guided Prayer",
+    "page": 49,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The cast leaves a mark on the caster that gives Advantage to its first attack roll and is spent by it; unused, the mark goes when the caster's following turn ends.",
+    "entry": {
+      "trace": true,
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "if": {
+            "source.hasEffect": "guided-prayer"
+          },
+          "do": [
+            {
+              "type": "advantage"
+            },
+            {
+              "type": "consume",
+              "side": "source"
+            }
+          ]
+        },
+        {
+          "on": "endOfTurn",
+          "via": "effect",
+          "do": [
+            {
+              "type": "remove"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "hand-of-guldan",
     "name": "Hand of Gul'dan",
     "page": 65,
@@ -1447,6 +2635,65 @@ export const RULES = book(BOOK, [
             {
               "type": "replay",
               "activity": "OViUGo29ghlddB21"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "wow-mass-polymorph",
+    "name": "Mass Polymorph",
+    "page": 41,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Targets whose creature type is outside Beast, Giant, Humanoid and Monstrosity pass the Wisdom save at once, with no roll.",
+    "entry": {
+      "saveAutoSuccess": {
+        "types": [
+          "aberration",
+          "celestial",
+          "construct",
+          "dragon",
+          "elemental",
+          "fey",
+          "fiend",
+          "ooze",
+          "plant",
+          "undead"
+        ]
+      }
+    }
+  },
+
+  {
+    "identifier": "metamorphosis",
+    "name": "Metamorphosis",
+    "page": 20,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "While the Havoc effect is on the caster, each hit with a melee weapon attack adds 1d6 fire to the damage roll by itself.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preDamageRoll",
+          "via": "effect",
+          "fromEffect": "brX1xoLYHNZ10oXV",
+          "if": {
+            "activity.isAttack": true,
+            "activity.weaponKind": [
+              "simpleM",
+              "martialM"
+            ]
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "1d6",
+              "damageType": "fire"
             }
           ]
         }
@@ -1480,6 +2727,233 @@ export const RULES = book(BOOK, [
     },
     "partial": {
       "no-key": 2
+    }
+  },
+
+  {
+    "identifier": "regrowth",
+    "name": "Regrowth",
+    "page": 26,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "At the start of each caster turn while concentration on the spell holds, the engine opens targeting for the item's own ongoing 1d8 heal activity.",
+    "entry": {
+      "atTurnStart": {
+        "activity": "bVxDp4OaKrp2pj4z"
+      }
+    }
+  },
+
+  {
+    "identifier": "remorseless-winter",
+    "name": "Remorseless Winter",
+    "page": 15,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The 10-foot speed effect is applied to every creature caught, on a success as well as on a failure; the item's own expiry ends it after the bearer's next turn.",
+    "entry": {
+      "dataFixes": [
+        {
+          "path": "system.activities.5sfrMohdMMW3ExmV.effects",
+          "from": [
+            {
+              "_id": "sIPukNxn5pV3VEFE",
+              "onSave": false
+            }
+          ],
+          "value": [
+            {
+              "_id": "sIPukNxn5pV3VEFE",
+              "onSave": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "sigil-of-chains",
+    "name": "Sigil of Chains",
+    "page": 20,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "Each creature that fails the Dexterity save is dragged 10 ft in a line toward the centre of the sigil's area.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "move",
+              "mode": "pull",
+              "distance": 10,
+              "units": "ft",
+              "toward": "area"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "sigil-of-flame",
+    "name": "Sigil of Flame",
+    "page": 21,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "When the marked creature starts its next turn it makes the Constitution save again and, if it fails, takes the Heat Burst fire damage at the cast level.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "startOfTurn",
+          "via": "effect",
+          "fromEffect": "iWJiRAhKJhfLVKwX",
+          "do": [
+            {
+              "type": "resave",
+              "keep": true
+            },
+            {
+              "type": "damage",
+              "to": "bearer",
+              "activity": "LRqDj37P38hcltvF"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "soul-reap",
+    "name": "Soul Reap",
+    "page": 21,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The spell's ranged attack is judged as if the target had no Half or Three-Quarters Cover; Total Cover still blocks it.",
+    "entry": {
+      "attackIgnoresCover": true
+    }
+  },
+
+  {
+    "identifier": "starfall",
+    "name": "Starfall",
+    "page": 26,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "The field lasts a round: whoever walks in or finishes a turn inside is struck once per turn for radiant damage matching the caster's Druid level.",
+    "entry": {
+      "triggers": [
+        {
+          "on": [
+            "enter",
+            "turnEnd"
+          ],
+          "do": [
+            {
+              "type": "replay",
+              "activity": "0eslIFVTQGNcpHrT"
+            }
+          ]
+        },
+        {
+          "on": "preDamageRoll",
+          "if": {
+            "activity.id": "0eslIFVTQGNcpHrT"
+          },
+          "do": [
+            {
+              "type": "damage",
+              "formula": "@classes.druid.levels",
+              "damageType": "radiant"
+            }
+          ]
+        }
+      ],
+      "zoneLasts": {
+        "seconds": 6
+      },
+      "dataFixes": [
+        {
+          "path": "system.activities.0eslIFVTQGNcpHrT.damage.parts",
+          "from": [
+            {
+              "types": [
+                "radiant"
+              ]
+            }
+          ],
+          "value": [
+            {
+              "bonus": "0",
+              "types": [
+                "radiant"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "tree-of-life",
+    "name": "Tree of Life",
+    "page": 27,
+    "kind": "spell",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "While the caster carries an effect of this spell, its attack rolls with Druid spells are made with Advantage.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "if": {
+            "source.hasEffect": "tree-of-life",
+            "activity.classSpell": "druid"
+          },
+          "do": [
+            {
+              "type": "advantage"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "upheaval",
+    "name": "Upheaval",
+    "page": null,
+    "kind": "spell",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowsplUpheaval00"
+    },
+    "handledIn": "table",
+    "adds": "Supplies a 20-foot ground circle when the item has no area of its own, and leaves that ground as difficult terrain until the caster's following turn is over.",
+    "entry": {
+      "selfZone": {
+        "5AGOMBNKfYf0moKp": {
+          "type": "circle",
+          "size": 20,
+          "units": "ft"
+        }
+      },
+      "difficultTerrain": {
+        "lingers": "casterNextTurnEnd"
+      }
     }
   }
 ]);

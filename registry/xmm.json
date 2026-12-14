@@ -60817,7 +60817,7 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-12T10:55:14.193Z",
+          "at": "2026-12-14T04:26:36.916Z",
           "core": "0.303.0",
           "rule": "8d093f89b2a86599b7e1e8d3f83d8c4e5f4f75c7012a967201a2731752b8a5e8",
           "emits": "4ff18ec91c4383c39a2ee846706d3fe577cdde29e5504f97e3a5fc8caf985b97",
@@ -148345,6 +148345,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-14T03:45:23.446Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-tree-blight-action-grasping-root",
+          "client": "gm",
+          "rule": "8da60bc7295c4ce16f09d8d86285c3b911db9c520a113f908dc10ff823c8c103"
+        },
         "reading": {
           "at": "2026-12-14T03:35:50.463Z",
           "core": "0.303.0",
@@ -148376,14 +148384,6 @@
           "items": {
             "official": "268b521fc5a619d98d6585359cf9df05c04a1f63e9852c69396da987232c0978"
           }
-        },
-        "played": {
-          "at": "2026-12-14T03:45:23.446Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "xmm/xmm-monster-tree-blight-action-grasping-root",
-          "client": "gm",
-          "rule": "8da60bc7295c4ce16f09d8d86285c3b911db9c520a113f908dc10ff823c8c103"
         }
       },
       "why": "Pull toward the monster, grapple, damage at start of the held target's turns; data lacks pull and timing.",

@@ -209,7 +209,10 @@ const GEOMETRY = "const s = canvas.scene; const g = s.grid; const r = s.dimensio
   + "return { size: g.size, distance: g.distance, square: !!g.isSquare, rect: { x: r.x, y: r.y, width: r.width,"
   + " height: r.height }, tokens: s.tokens.contents.map((t) => ({ id: t.id, x: t._source.x, y: t._source.y, w: t.width,"
   + " h: t.height, level: t.level ?? null })) };";
-const DIRS = Object.freeze([["east", 1, 0], ["south", 0, 1], ["west", -1, 0], ["north", 0, -1]]);
+// The four sides first; the diagonals after them, for a scene whose fixed tokens leave no straight lane beside the caster (a
+// forced move runs straight away from, or toward, the caster on a diagonal as on a side).
+const DIRS = Object.freeze([["east", 1, 0], ["south", 0, 1], ["west", -1, 0], ["north", 0, -1],
+  ["north-east", 1, -1], ["south-east", 1, 1], ["south-west", -1, 1], ["north-west", -1, -1]]);
 const sizeOf = (t) => ({ w: Math.max(1, Math.round(Number(t?.w) || 1)), h: Math.max(1, Math.round(Number(t?.h) || 1)) });
 const cellOf = (geo, t) => ({ col: Math.round((t.x - geo.rect.x) / geo.size), row: Math.round((t.y - geo.rect.y) / geo.size),
   ...sizeOf(t) });

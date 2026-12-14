@@ -205,7 +205,8 @@ describe("placementOf: where the target goes", () => {
   });
 
   it("moves a caster it may move when no side has room, and gives up when none can", () => {
-    const g = geo([tok("C", 0, 0), tok("T", 11, 5), tok("X", 1, 0), tok("Y", 0, 1)], { cols: 12, rows: 6 });
+    // The corner caster is shut in on its two sides and on its one diagonal (lanes are tried on the diagonals too).
+    const g = geo([tok("C", 0, 0), tok("T", 11, 5), tok("X", 1, 0), tok("Y", 0, 1), tok("Z", 1, 1)], { cols: 12, rows: 6 });
     expect(placementOf(g, { casterId: "C", targetId: "T", gap: 1, lane: 3, mode: "push" })).toBeNull();
     const moved = placementOf(g, { casterId: "C", targetId: "T", gap: 1, lane: 3, mode: "push", moveCaster: true });
     expect(moved.caster).not.toBeNull();

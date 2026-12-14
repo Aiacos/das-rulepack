@@ -2474,13 +2474,6 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:feature:paladin/oath-of-the-ebon-blade/7/aura-of-deathly-endurance",
-    "reason": "person",
-    "by": "drafter-w14-25",
-    "why": "the item has no effect for an aura to carry, and resistance has no assertion word",
-    "confidence": 0.75
-  },
-  {
     "key": "wow:feature:paladin/oath-of-the-ebon-blade/faithful-steed",
     "reason": "person",
     "by": "drafter-w14-25",
@@ -2500,27 +2493,6 @@
     "by": "drafter-w14-25",
     "why": "mirrors half of other healing onto the marked ally: needs healing events across items",
     "confidence": 0.85
-  },
-  {
-    "key": "wow:feature:paladin/oath-of-the-holy/7/lightbringers-aura",
-    "reason": "engine",
-    "by": "drafter-w14-25",
-    "why": "bonus healing to a bloodied creature when healed in the aura: no moment for receiving healing",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:feature:ranger/demon-hunter/15/soul-shatter",
-    "reason": "person",
-    "by": "drafter-w14-25",
-    "why": "changes another feature's cleave damage and a conditional regain at initiative: no key here",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:feature:ranger/demon-hunter/3/soul-fragments",
-    "reason": "person",
-    "by": "drafter-w14-25",
-    "why": "data already does casts, cleave save and heal; what is left is fragment upkeep and a per-turn cap",
-    "confidence": 0.75
   },
   {
     "key": "wow:feature:ranger/demon-hunter/7/torment",
@@ -2565,45 +2537,10 @@
     "confidence": 0.8
   },
   {
-    "key": "wow:item:cinnamon-dragon",
-    "reason": "person",
-    "by": "drafter-w14-24",
-    "why": "the fire damage is a class-scale die formula no typed fix holds, and the poisoned effect is missing from the item",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:item:defias-leather",
     "reason": "person",
     "by": "drafter-wow5-04",
     "why": "situational stealth advantage near masonry has no key; the cast activity and its dawn recharge are already in the data",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:item:doomhammer",
-    "reason": "person",
-    "by": "drafter-w14-24",
-    "why": "rage-tied speed and extra attack, and a reaction zeroing lightning damage to another creature: no drafter key",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:item:drunkards-luck",
-    "reason": "code",
-    "by": "drafter-wow5-04",
-    "why": "granting Heroic Inspiration and letting the bearer award it to itself on a roll needs a resource and a player prompt",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:item:frostmourne",
-    "reason": "person",
-    "by": "drafter-w14-24",
-    "why": "two paladin auras sized by Aura of Protection (a class-scale radius) for one aura slot, plus a kill rider",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:item:judgment-armor",
-    "reason": "person",
-    "by": "drafter-w14-24",
-    "why": "the item has no activity or effect for a ward to ride on, and a drafter may not create one",
     "confidence": 0.85
   },
   {
@@ -2625,13 +2562,6 @@
     "reason": "code",
     "by": "drafter-w14-24",
     "why": "a die pool sized by class level and spent whenever healing happens needs state and a prompt",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:item:rod-of-the-sleepwalker",
-    "reason": "person",
-    "by": "drafter-w14-24",
-    "why": "auto-success for creatures that never sleep or resist exhaustion has no fact, and the duration change sits on a cast activity",
     "confidence": 0.8
   },
   {
@@ -2698,20 +2628,6 @@
     "confidence": 0.8
   },
   {
-    "key": "wow:monster:akumai/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-27",
-    "why": "attack count depends on the number of heads: no drafter key says it",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:alleria-windrunner/reaction/spatial-rift",
-    "reason": "person",
-    "by": "drafter-wow5-06",
-    "why": "engine reads the reaction and the teleport; halving the hit by a reaction is not admitted for drafters",
-    "confidence": 0.85
-  },
-  {
     "key": "wow:monster:alzzin-the-wildshaper/mythic/wrath-of-mardum",
     "reason": "person",
     "by": "drafter-wow5-06",
@@ -2723,20 +2639,6 @@
     "reason": "person",
     "by": "drafter-w14-27",
     "why": "a summoned object with its own statistics and an action ban around it: no drafter key",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:arcanist-doan/trait/arcane-bubble",
-    "reason": "person",
-    "by": "drafter-w14-27",
-    "why": "a reset of hit points instead of dropping to 0, then unlocked actions: no drafter key",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:baron-ashbury/trait/dark-archangel-form",
-    "reason": "person",
-    "by": "drafter-w14-27",
-    "why": "a hit point reset at 0 and an hour of new options: no drafter key",
     "confidence": 0.85
   },
   {
@@ -2775,13 +2677,6 @@
     "confidence": 0.9
   },
   {
-    "key": "wow:monster:cat-form/action/pounce",
-    "reason": "person",
-    "by": "drafter-w14-28",
-    "why": "the extra damage and prone hinge on having rolled with advantage: no fact for it; the rest is the item's",
-    "confidence": 0.85
-  },
-  {
     "key": "wow:monster:cliffside-wylderdrake/trait/life-bond",
     "reason": "person",
     "by": "drafter-w14-28",
@@ -2794,69 +2689,6 @@
     "by": "drafter-w14-28",
     "why": "a conditional summon of two forms: summons have no drafter key",
     "confidence": 0.9
-  },
-  {
-    "key": "wow:monster:crimson-proto-whelp/action/sting",
-    "reason": "low-confidence",
-    "by": "drafter-w14-28",
-    "why": "the poison effect also carries unconscious and another creature can wake the target; ending on damage is left out",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "The poisoned target also falls unconscious until someone wakes it.",
-      "entry": {
-        "effectStatuses": {
-          "q8stMoNP0ENULsOn": [
-            "poisoned",
-            "unconscious"
-          ]
-        },
-        "actionEnds": {
-          "q8stMoNP0ENULsOn": {
-            "by": "other",
-            "verb": "wake"
-          }
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "condition": {
-              "applied": "poisoned"
-            }
-          }
-        },
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "condition": {
-              "applied": "unconscious"
-            }
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "given": {
-            "moment": "isDamaged"
-          },
-          "expect": {
-            "condition": {
-              "ended": "unconscious"
-            }
-          },
-          "because": "no-key"
-        }
-      ]
-    }
   },
   {
     "key": "wow:monster:foreman-rhahkzor/reaction/no-sell",
@@ -2878,13 +2710,6 @@
     "by": "drafter-w14-29",
     "why": "a totem object attacking each turn until destroyed or its maker dies needs state and a summon",
     "confidence": 0.8
-  },
-  {
-    "key": "wow:monster:gelihast/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-29",
-    "why": "multiattack and its swap of attacks: no drafter key, core handles multiattack",
-    "confidence": 0.85
   },
   {
     "key": "wow:monster:ghamoo-ra/legendary/pursue",
@@ -2943,13 +2768,6 @@
     "confidence": 0.8
   },
   {
-    "key": "wow:monster:illidan-stormrage/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-30",
-    "why": "an attack sequence with a form-dependent swap: no drafter key expresses a multiattack",
-    "confidence": 0.85
-  },
-  {
     "key": "wow:monster:illidan-stormrage/bonus/demon-form",
     "reason": "person",
     "by": "drafter-w14-30",
@@ -2978,13 +2796,6 @@
     "confidence": 0.8
   },
   {
-    "key": "wow:monster:krikthir-the-gatewatcher/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-30",
-    "why": "a bite and two claws with one claw swappable: no drafter key expresses a multiattack",
-    "confidence": 0.85
-  },
-  {
     "key": "wow:monster:krikthir-the-gatewatcher/action/sacrifice",
     "reason": "person",
     "by": "drafter-w14-30",
@@ -3003,13 +2814,6 @@
     "reason": "person",
     "by": "drafter-wow5-07",
     "why": "the engine reads the splash; cutting the hit's damage by 10 is a reduction no drafter key says",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:nerubian-warrior/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-31",
-    "why": "an attack sequence with alternatives or a swap for another use: no drafter key",
     "confidence": 0.85
   },
   {
@@ -3034,13 +2838,6 @@
     "confidence": 0.8
   },
   {
-    "key": "wow:monster:prince-tortheldrin/trait/fel-metamorphosis",
-    "reason": "person",
-    "by": "drafter-w14-32",
-    "why": "set off by dropping to 0 hit points and changes his form, hit points and resources: no drafter key",
-    "confidence": 0.9
-  },
-  {
     "key": "wow:monster:ragnaros/legendary/wrath-of-ragnaros",
     "reason": "person",
     "by": "drafter-w14-32",
@@ -3053,20 +2850,6 @@
     "by": "drafter-w14-32",
     "why": "replaces the burning damage of creatures his abilities set alight: needs to know who placed the burning, a fact the engine lacks",
     "confidence": 0.8
-  },
-  {
-    "key": "wow:monster:red-dragonflight-dragon/legendary/renewing-flame",
-    "reason": "person",
-    "by": "drafter-w14-32",
-    "why": "ending one condition of the user's choice from a list has no drafter key; the temporary hit points are the item's data",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:scarlet-champion-herod/bonus/heroic-leap",
-    "reason": "person",
-    "by": "drafter-w14-33",
-    "why": "a jump and the user's own advantage on its next attack this turn: no drafter key says either",
-    "confidence": 0.85
   },
   {
     "key": "wow:monster:scarlet-champion-herod/trait/bloodied-defiance",
@@ -3088,13 +2871,6 @@
     "by": "drafter-wow5-08",
     "why": "cutting the hit's damage by a flat amount has no drafter key (reduce is not admitted); the splash is the engine's reading",
     "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:two-headed-ogre/action/morningstar",
-    "reason": "person",
-    "by": "drafter-w14-33",
-    "why": "disadvantage on the target's next attack is the main effect and no drafter key applies it",
-    "confidence": 0.8
   },
   {
     "key": "wow:monster:undead-steed/action/otherworldly-slam",
@@ -3125,13 +2901,6 @@
     "confidence": 0.8
   },
   {
-    "key": "wow:option:blood-rune",
-    "reason": "engine",
-    "by": "drafter-w14-22",
-    "why": "temporary hit points when the wielder drops a foe to 0 needs a moment for reducing a creature to 0, which no word names",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:option:curse-of-corruption",
     "reason": "person",
     "by": "drafter-w14-22",
@@ -3143,13 +2912,6 @@
     "reason": "code",
     "by": "drafter-w14-22",
     "why": "a damage penalty held by each enemy for its next melee hit against someone else: per-creature state, no drafter key",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:option:expendable-minions",
-    "reason": "engine",
-    "by": "drafter-w14-22",
-    "why": "healing set off by the death of a familiar or summon: no moment names a death",
     "confidence": 0.8
   },
   {
@@ -3167,25 +2929,11 @@
     "confidence": 0.75
   },
   {
-    "key": "wow:option:pact-of-the-legion",
-    "reason": "code",
-    "by": "drafter-w14-22",
-    "why": "trading one of the user's attacks for a familiar's reaction attack: no drafter key; the summon itself is the item's data",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:option:unholy-rune",
     "reason": "person",
     "by": "drafter-w14-22",
     "why": "the resistance bypass spans other items' damage while wielding, and the heavy-weapon once-per-turn rider has no fact",
     "confidence": 0.65
-  },
-  {
-    "key": "wow:option:warding-maneuver",
-    "reason": "person",
-    "by": "drafter-w14-22",
-    "why": "an AC bonus of a die for a nearby ally plus resistance if still hit: neither the die, the ally nor resistance has a shape",
-    "confidence": 0.85
   },
   {
     "key": "wow:species:draenei/heroic-presence",
@@ -3195,120 +2943,11 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:species:forsaken/touch-of-the-grave",
-    "reason": "code",
-    "by": "drafter-w14-23",
-    "why": "an optional once-per-rest rider on any damage dealt, spending the use, plus drain healing: no key says it",
-    "confidence": 0.75
-  },
-  {
-    "key": "wow:species:goblin/fury-of-the-small",
-    "reason": "person",
-    "by": "drafter-w14-23",
-    "why": "the main limit is a target bigger than the user, a relative size no fact says; damage type copies the hit",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:species:mechagnome/built-for-success",
-    "reason": "person",
-    "by": "drafter-w14-23",
-    "why": "the d4 sits in no roll part of the utility activity, no fix path adds one, and a post-roll bonus has no assertion",
-    "confidence": 0.7
-  },
-  {
     "key": "wow:species:pandaren/quaking-palm",
     "reason": "person",
     "by": "drafter-w14-23",
     "why": "no opportunity attacks from one struck creature only, for the rest of the turn: no key targets a single creature",
     "confidence": 0.8
-  },
-  {
-    "key": "wow:species:tauren/highmountain-tauren",
-    "reason": "low-confidence",
-    "by": "drafter-w14-23",
-    "why": "move without provoking; size-limited prone and damage on a failed save; passing through creatures and the per-turn cap stay manual",
-    "confidence": 0.6,
-    "draft": {
-      "handledIn": "table",
-      "adds": "The charge provokes no opportunity attacks; a Medium or smaller creature failing the save takes bludgeoning damage and falls prone.",
-      "entry": {
-        "noOpportunity": "afterUse",
-        "triggers": [
-          {
-            "on": "failedSave",
-            "if": {
-              "target.sizeAtMost": "med"
-            },
-            "do": [
-              {
-                "type": "damage",
-                "formula": "@prof + @abilities.str.mod",
-                "damageType": "bludgeoning"
-              },
-              {
-                "type": "status",
-                "status": "prone"
-              }
-            ]
-          }
-        ]
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {},
-          "expect": {
-            "denies": "opportunityAttacks"
-          }
-        },
-        {
-          "given": {
-            "roll": "failedSave",
-            "targetSizeAtMost": "med"
-          },
-          "expect": {
-            "damage": {
-              "fraction": 1,
-              "type": "bludgeoning"
-            }
-          }
-        },
-        {
-          "given": {
-            "roll": "failedSave",
-            "targetSizeAtMost": "med"
-          },
-          "expect": {
-            "condition": {
-              "applied": "prone"
-            }
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "unexpressed": "no-key",
-          "count": 1
-        },
-        {
-          "unexpressed": "table-ruling",
-          "count": 1
-        },
-        {
-          "unexpressed": "use-limit",
-          "count": 1
-        }
-      ]
-    }
-  },
-  {
-    "key": "wow:species:troll/bloodied-frenzy",
-    "reason": "person",
-    "by": "drafter-wow5-02",
-    "why": "advantage only while the user itself is bloodied: no drafter step grants advantage and no fact reads the user's own hit points",
-    "confidence": 0.85
   },
   {
     "key": "wow:species:troll/zandalari-troll",
@@ -3339,45 +2978,10 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:spell:blistering-scales",
-    "reason": "person",
-    "by": "drafter-w14-19",
-    "why": "the burst on a melee hit belongs to the warded creature's effect, not the caster; a retaliation tied to an effect, a scale tally and the early end have no key",
-    "confidence": 0.75
-  },
-  {
-    "key": "wow:spell:consecration",
-    "reason": "person",
-    "by": "drafter-w14-19",
-    "why": "an emanation must follow the caster only while the spell lasts, but the item has no effect on the caster for whileActive to hang on; terrain for two creature types has no key",
-    "confidence": 0.75
-  },
-  {
     "key": "wow:spell:consume-soul",
     "reason": "person",
     "by": "drafter-w14-19",
     "why": "save and half damage are the item's data; temporary hit points from half the damage dealt have no key",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:spell:curse-of-agony",
-    "reason": "code",
-    "by": "drafter-w14-19",
-    "why": "each repeat save deals damage with a die that grows on every failure: a tally kept across turns",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:spell:demon-spikes",
-    "reason": "person",
-    "by": "drafter-w14-19",
-    "why": "the spike damage on a melee hit must hold only while the spell's effect is on; no declaration is tied to that effect, and the retaliation activity has no damage amount",
-    "confidence": 0.75
-  },
-  {
-    "key": "wow:spell:divine-shield",
-    "reason": "person",
-    "by": "drafter-w14-19",
-    "why": "the immunity is the item's effect; a speed that cannot drop and no forced movement have no key",
     "confidence": 0.85
   },
   {
@@ -3388,59 +2992,10 @@
     "confidence": 0.8
   },
   {
-    "key": "wow:spell:emerald-blossom",
-    "reason": "code",
-    "by": "drafter-w14-19",
-    "why": "a bulb pulsing at each caster turn end with a running healing total is state across turns; the pulse also lacks an amount",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:spell:entropic-embrace",
-    "reason": "person",
-    "by": "drafter-w14-19",
-    "why": "automatic concentration saves, an obscured space and a once-a-turn rider on any damage or healing have no drafter key",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:spell:explosive-trap",
     "reason": "person",
     "by": "drafter-wow5-01",
     "why": "a hidden trap set off by proximity that ends the spell, and a push away from the trap rather than the caster: no drafter key",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:spell:flurry",
-    "reason": "person",
-    "by": "drafter-w14-19",
-    "why": "restraint must follow a critical hit only, and no trigger or fact for a critical hit is admitted",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:spell:freezing-trap",
-    "reason": "person",
-    "by": "drafter-w14-19",
-    "why": "a hidden trap set off by proximity, and restraint that ends when the target is damaged, have no drafter key",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:spell:guided-prayer",
-    "reason": "person",
-    "by": "drafter-w14-19",
-    "why": "advantage on the next attack has no key; the heal also lacks the ability modifier, whose current value the structure does not show",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:spell:mass-polymorph",
-    "reason": "person",
-    "by": "drafter-w14-20",
-    "why": "a change of form with temporary hit points from the new form and an early end: no drafter key",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:spell:metamorphosis",
-    "reason": "person",
-    "by": "drafter-w14-20",
-    "why": "riders on the caster's later melee hits and force damage dice, plus a current hit point bump: no drafter key",
     "confidence": 0.85
   },
   {
@@ -3451,179 +3006,11 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:spell:regrowth",
-    "reason": "code",
-    "by": "drafter-w27a",
-    "why": "early end after a running total of healing needs a tally across turns; the per-turn heal itself has no assertion word",
-    "confidence": 0.75
-  },
-  {
-    "key": "wow:spell:remorseless-winter",
-    "reason": "low-confidence",
-    "by": "drafter-wow5-01",
-    "why": "30-foot self area on chosen foes; the slow lands on success too and ends after each target's next turn; savedEffects meaning not confirmed",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Chilling area around the caster on chosen foes; every one caught is slowed until its next turn ends, saved or not.",
-      "entry": {
-        "selfZone": {
-          "5sfrMohdMMW3ExmV": {
-            "type": "radius",
-            "size": 30,
-            "units": "ft"
-          }
-        },
-        "zoneAffects": "enemy",
-        "savedEffects": [
-          "sIPukNxn5pV3VEFE"
-        ],
-        "effectEnds": {
-          "sIPukNxn5pV3VEFE": "bearerTurnEnd"
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "roll": "savedSave"
-          },
-          "expect": {
-            "damage": {
-              "fraction": 0.5
-            }
-          }
-        },
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "ends": "bearerTurnEnd"
-          }
-        },
-        {
-          "given": {
-            "roll": "savedSave"
-          },
-          "expect": {
-            "ends": "bearerTurnEnd"
-          }
-        }
-      ]
-    }
-  },
-  {
     "key": "wow:spell:roar-of-ursoc",
     "reason": "person",
     "by": "drafter-w14-20",
     "why": "a free wild shape plus an attack penalty for creatures starting near the caster against others: no drafter key",
     "confidence": 0.85
-  },
-  {
-    "key": "wow:spell:sigil-of-chains",
-    "reason": "low-confidence",
-    "by": "drafter-wow5-01",
-    "why": "restraint on a failure and the slow on a success both end after the caster's next turn; the pull toward the sigil is left out",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Places the sphere; a failure restrains and a success slows, each until the caster's next turn ends.",
-      "entry": {
-        "selfZone": {
-          "kvUu0hrAYk4VJIOD": {
-            "type": "sphere",
-            "size": 20,
-            "units": "ft"
-          }
-        },
-        "savedEffects": [
-          "Kpc71L4ZVz9DIq5R"
-        ],
-        "effectEnds": {
-          "3wAk6Q41FeMlauv1": "casterTurnEnd",
-          "Kpc71L4ZVz9DIq5R": "casterTurnEnd"
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "condition": {
-              "applied": "restrained"
-            }
-          }
-        },
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "ends": "casterTurnEnd"
-          }
-        },
-        {
-          "given": {
-            "roll": "savedSave"
-          },
-          "expect": {
-            "damage": {
-              "fraction": 0.5
-            }
-          }
-        },
-        {
-          "given": {
-            "roll": "savedSave"
-          },
-          "expect": {
-            "ends": "casterTurnEnd"
-          }
-        }
-      ],
-      "leaves": [
-        {
-          "given": {
-            "roll": "failedSave"
-          },
-          "expect": {
-            "move": {
-              "mode": "pull",
-              "distance": 10
-            }
-          },
-          "because": "no-key"
-        }
-      ]
-    }
-  },
-  {
-    "key": "wow:spell:sigil-of-flame",
-    "reason": "person",
-    "by": "drafter-w27a",
-    "why": "the delayed burst around the marked creature at its next turn start needs an effect-borne area use no drafter shape allows",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:spell:soul-reap",
-    "reason": "person",
-    "by": "drafter-wow5-01",
-    "why": "ignoring partial cover and capped exploding damage dice have no drafter key",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:spell:starfall",
-    "reason": "person",
-    "by": "drafter-w14-20",
-    "why": "lingering damage equal to a class level: the replay activity has no damage and no fix can hold that formula",
-    "confidence": 0.8
   },
   {
     "key": "wow:spell:time-dilation",
@@ -3633,31 +3020,10 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:spell:tree-of-life",
-    "reason": "person",
-    "by": "drafter-w14-20",
-    "why": "a form with riders on other spells (extra healing, advantage, DC) and a temp hit point amount the data lacks: no drafter key",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:spell:upheaval",
-    "reason": "person",
-    "by": "drafter-wow5-01",
-    "why": "the lift to the top of the cylinder and the fall are part of the failed save and have no key; only terrain would remain",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:spell:vampiric-blood",
     "reason": "engine",
     "by": "drafter-w14-20",
     "why": "extra healing each time the bearer regains hit points: the engine has no key for a healing rider",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:spell:void-eruption",
-    "reason": "person",
-    "by": "drafter-w14-20",
-    "why": "invisible only while in dim light or darkness: no drafter key (the bolt's data cost also reads action, not bonus)",
     "confidence": 0.8
   },
   {

@@ -2,6 +2,28 @@
 
 ## Unreleased
 
+## 0.8.15 — 2026-12-14 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). 601 rules (541 played, 60 validated only).
+
+- World of Warcraft: 48 new rules, each written by hand from the official item and played on DAS · Core 0.303.0 after a
+  control run that failed without the rule. They cover class and subclass features, species traits, items, spells,
+  options and monster features, among them the Multiattack of Akumai, Gelihast, Illidan Stormrage, Krik'thir the
+  Gatewatcher and the Nerubian Warrior, whose swaps the engine's reader does not get.
+- Two rules that waited for a play are played: Intoxicated Frenzy and Crown of the Ogre King.
+- Four more rules were written and are not shipped: Touch of the Grave and Entropic Embrace (their checks hold, the run
+  is refused for a sound file a third-party module fails to load), Heroic Leap of Scarlet Champion Herod (the jump
+  fails in the test world, cause not found yet) and Spatial Rift of Alleria Windrunner (it changes what the engine
+  reads: a person decides).
+- Three rules the engineers wrote were taken back before shipping: Void Eruption (the item already charges a Bonus
+  Action, shown by the control run), Blood Rune (the heal is a rider activity dnd5e refuses to use) and the Morningstar
+  of the Two-Headed Ogre (its item is the Ettin's, which already has a played rule).
+- Gelihast's play showed an engine fault, reported as DAS · Core issue 439: with two Multiattack options of different
+  lengths, an attack outside both is still let through. The rule's third check waits on it.
+- The World of Warcraft entries that need an engine capability no content key gives are listed in DAS · Core issue 438.
+- Scenario tooling: a forced-move lane is also looked for on the four diagonals.
+- README progress: the 16 options of World of Warcraft have their own row (they were counted with the class features).
+
 ## 0.8.14 — 2026-12-14 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). 553 rules (491 played, 62 validated only).
