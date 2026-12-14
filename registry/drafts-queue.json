@@ -3031,21 +3031,24 @@
     "reason": "person",
     "by": "drafter-y001",
     "why": "a piloted vehicle run by a lever table: no drafter key says levers, the vehicle or its pressure damage",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:bag-of-devouring",
     "reason": "person",
     "by": "drafter-y001",
     "why": "no activity; being drawn in and destroyed is a chance roll and a death at turn start: no key",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:clockwork-amulet",
     "reason": "person",
     "by": "drafter-y001",
     "why": "replacing the attack d20 by a fixed 10 at the roller's choice has no key",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:figurine-of-wondrous-power-ivory-goats",
@@ -3066,63 +3069,72 @@
     "reason": "code",
     "by": "drafter-y001",
     "why": "slot spend, a check by spell level, a rest limit and a random failure table: needs a script",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:hat-of-wizardry",
     "reason": "code",
     "by": "drafter-y001",
     "why": "the cantrip is cast only after a passed check: a chained check then cast needs a script",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:instrument-of-the-bards-anstruth-harp",
     "reason": "person",
     "by": "drafter-y001",
     "why": "spells are the item's cast activities with their own uses; harm to a player who is not attuned needs an attunement fact, no key",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:instrument-of-the-bards-canaith-mandolin",
     "reason": "person",
     "by": "drafter-y001",
     "why": "spells are the item's cast activities with their own uses; harm to a player who is not attuned needs an attunement fact, no key",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:instrument-of-the-bards-cli-lyre",
     "reason": "person",
     "by": "drafter-y001",
     "why": "spells are the item's cast activities with their own uses; harm to a player who is not attuned needs an attunement fact, no key",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:instrument-of-the-bards-doss-lute",
     "reason": "person",
     "by": "drafter-y001",
     "why": "spells are the item's cast activities with their own uses; harm to a player who is not attuned needs an attunement fact, no key",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:instrument-of-the-bards-fochlucan-bandore",
     "reason": "person",
     "by": "drafter-y001",
     "why": "spells are the item's cast activities with their own uses; harm to a player who is not attuned needs an attunement fact, no key",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:instrument-of-the-bards-mac-fuirmidh-cittern",
     "reason": "person",
     "by": "drafter-y001",
     "why": "spells are the item's cast activities with their own uses; harm to a player who is not attuned needs an attunement fact, no key",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:instrument-of-the-bards-ollamh-harp",
     "reason": "person",
     "by": "drafter-y001",
     "why": "spells are the item's cast activities with their own uses; harm to a player who is not attuned needs an attunement fact, no key",
-    "confidence": 0.75
+    "confidence": 0.75,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:natures-mantle",
@@ -3136,7 +3148,8 @@
     "reason": "person",
     "by": "drafter-y002",
     "why": "throwing several beads at once to raise the fireball dice is a use-time count with no key or fixable path",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:ring-of-shooting-stars",
@@ -3150,42 +3163,48 @@
     "reason": "person",
     "by": "drafter-y002",
     "why": "storing and casting spells with the original caster's numbers has no drafter key; no activity to bind",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:saddle-of-the-cavalier",
     "reason": "person",
     "by": "drafter-y002",
     "why": "disadvantage on attacks against the mount and no forced dismount have no drafter key",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:staff-of-the-adder",
     "reason": "person",
     "by": "drafter-y002",
     "why": "the snake head's own hit points, wisdom attack and destruction have no drafter key or fix path",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xdmg:item:wind-fan",
     "reason": "code",
     "by": "drafter-y003",
     "why": "a failure chance that grows with each use before dawn and destroys the fan needs state across uses",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xdmg:monster:avatar-of-death/action/multiattack",
     "reason": "engine",
     "by": "drafter-y005",
     "why": "no key sets how many scythe swings one action grants, least of all a count derived from the summoner's proficiency",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xdmg:monster:avatar-of-death/trait/incorporeal-movement",
     "reason": "person",
     "by": "drafter-y005",
     "why": "the self force damage hinges on stopping within an object, a state no condition fact names; passing through bodies has no key either",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xge:feat:elven-accuracy",
