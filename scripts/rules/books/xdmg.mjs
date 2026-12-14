@@ -256,6 +256,37 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "thunderous-greatclub",
+    "name": "Thunderous Greatclub",
+    "page": 316,
+    "kind": "item",
+    "status": "played",
+    "handledIn": "table",
+    "adds": "A creature that fails the Earthquake Constitution save loses the concentration it was holding.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "failedSave",
+          "if": {
+            "activity.id": "yLcHX3mcjhGVnbPj"
+          },
+          "do": [
+            {
+              "type": "breakConcentration"
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "engineered against the official item only (Ruling R43)"
+      }
+    ]
+  },
+
+  {
     "identifier": "tome-of-the-stilled-tongue",
     "name": "Tome of the Stilled Tongue",
     "page": 208,

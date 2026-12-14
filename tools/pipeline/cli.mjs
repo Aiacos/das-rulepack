@@ -712,7 +712,7 @@ function queueEntries(dir) {
 
 async function batchCommand([stage, book, ...rest]) {
   const usage = "Usage: batch triage <BOOK> --out <dir> [--structure <private dir>] [--size <n>] [--kind <kind>] "
-    + "[--without-items] [--queued]\n       batch draft <BOOK> --out <dir> --structure <private dir> [--size <n>] [--kind <kind>]"
+    + "[--without-items] [--queued | --disagreed]\n       batch draft <BOOK> --out <dir> --structure <private dir> [--size <n>] [--kind <kind>]"
     + " [--redraft [--against-reviews] | --reoffer]"
     + " (needs DAS_CORE, RULEPACK_DUMPS and RULEPACK_TEXT: monster features are checked against the actors of the book's package)"
     + "\n       batch review <BOOK> --out <dir> --structure <private dir> [--size <n>] [--kind <kind>] [--second]"
@@ -724,6 +724,10 @@ async function batchCommand([stage, book, ...rest]) {
   const opts = {};
   const withoutItems = rest.includes("--without-items");
   const second = rest.includes("--queued");
+  // The third reading (section "Third reading and the bulk rule"): `--disagreed` cuts the queue entries two readers disagreed
+  // on that nobody has read a third time.
+  const third = rest.includes("--disagreed");
+  if (second && third) throw new UsageError(`--queued and --disagreed cannot be used together\n${usage}`);
   // Ruling R32: `--redraft` cuts, once, the monster rules held because they change the engine's reading (batch.mjs).
   const redraft = rest.includes("--redraft");
   // Ruling R39: `--reoffer` cuts, once, the drafts-queue entries a drafter declined whose record is still an unruled entry.
@@ -731,7 +735,7 @@ async function batchCommand([stage, book, ...rest]) {
   // Ruling R41: `--redraft --against-reviews` cuts, once, the review-queue entries two blind reviews read alike against the
   // draft (against.mjs).
   const against = rest.includes("--against-reviews");
-  if ((draft || review) && (withoutItems || second)) throw new UsageError(usage);
+  if ((draft || review) && (withoutItems || second || third)) throw new UsageError(usage);
   // Ruling R40: `--second` cuts, once, the review-queue entries a blind second review may settle (review.mjs).
   const secondReview = rest.includes("--second");
   if (secondReview && !review) throw new UsageError(`--second goes with batch review only\n${usage}`);
@@ -741,8 +745,8 @@ async function batchCommand([stage, book, ...rest]) {
   if (against && !(draft && redraft)) {
     throw new UsageError(`--against-reviews goes with batch draft --redraft only\n${usage}`);
   }
-  rest = rest.filter((a) => !["--without-items", "--queued", "--redraft", "--reoffer", "--second", "--against-reviews"]
-    .includes(a));
+  rest = rest.filter((a) => !["--without-items", "--queued", "--disagreed", "--redraft", "--reoffer", "--second",
+    "--against-reviews"].includes(a));
   for (let i = 0; i < rest.length; i += 2) {
     if (!["--out", "--size", "--structure", "--kind"].includes(rest[i]) || rest[i + 1] === undefined) throw new UsageError(usage);
     opts[rest[i].slice(2)] = rest[i + 1];
@@ -762,7 +766,7 @@ async function batchCommand([stage, book, ...rest]) {
     checkStructureDir(opts.structure, opts.out);
     if (!existsSync(dumpsDir)) throw new UsageError(`RULEPACK_DUMPS points at a folder that does not exist: ${dumpsDir}`);
   }
-  const series = draft ? "draft" : review ? (secondReview ? "review-second" : "review") : second ? "second" : "triage";
+  const series = draft ? "draft" : review ? (secondReview ? "review-second" : "review") : second ? "second" : third ? "third" : "triage";
   const after = existsSync(opts.out) ? highestBatches(readdirSync(opts.out), series) : {};
   let batches;
   let core = null;
@@ -848,6 +852,8 @@ async function batchCommand([stage, book, ...rest]) {
     // A second reading is cut from the queue entries that have no second reading yet; a normal batch leaves the whole queue out.
     const cutOptions = second
       ? { only: new Set(queueEntries(REGISTRY).filter((q) => !q.second).map((q) => q.key)), series }
+      : third ? { only: new Set(queueEntries(REGISTRY).filter((q) => q.reason === "disagreement" && q.second && !q.third)
+        .map((q) => q.key)), series }
       : { queued: queuedKeys(REGISTRY) };
     batches = cutBatches(found.records, { size, kind: opts.kind, after, withoutItems, ...cutOptions });
   }

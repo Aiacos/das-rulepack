@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Dungeon Master's Guide (2024): one new rule, written by hand from the official item and played on DAS · Core 0.303.0
+  after a control run that failed without it: a creature that fails the Constitution save of the Thunderous Greatclub's
+  Earthquake loses its concentration. The other 37 open entries of the book were read by an engineer on 0.303.0 and
+  need something the engine does not have (DAS · Core issue 440).
+- Dungeon Master's Guide (2024): 43 rows of the book that the official module keeps as one family document (Ring of
+  Resistance, Dragon Scale Mail, Scroll of Protection, Scroll of Titan Summoning) or names in another order (Ioun Stone of
+  Mastery, of Reserve) are now matched to that document.
+- Pipeline: `batch triage <BOOK> --disagreed` cuts the third reading of the entries two readers disagreed on, with
+  structures computed on the current engine.
+
 ## 0.8.16 — 2026-12-14 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). 604 rules (544 played, 60 validated only).

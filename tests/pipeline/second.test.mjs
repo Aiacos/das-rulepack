@@ -256,6 +256,27 @@ describe("second reading on the command line", () => {
     expect(normal.entries.map((e) => e.key)).toEqual(["tst:spell:s4"]);
   });
 
+  it("batch --disagreed cuts only the disagreements read twice and not yet a third time, blind", () => {
+    const out = join(tmp, "out");
+    const r = run(["batch", "triage", "TST", "--out", out, "--disagreed"]);
+    expect(r.status, r.stderr).toBe(0);
+    expect(readdirSync(out)).toEqual(["tst-third-001.json"]);
+    const b = JSON.parse(readFileSync(join(out, "tst-third-001.json"), "utf8"));
+    expect(b.stage).toBe("triage");
+    expect(b.entries.map((e) => e.key)).toEqual(["tst:spell:s3"]);
+    for (const e of b.entries) for (const k of ["verdict", "why", "confidence", "by", "second"]) expect(e).not.toHaveProperty(k);
+    // Once a third reading is stored the entry is final for agents: nothing is cut again.
+    const queue = JSON.parse(readFileSync(queueFile(), "utf8"));
+    queue[2].third = { verdict: "entry", why: "w", confidence: 0.5, by: "third-1" };
+    writeFileSync(queueFile(), JSON.stringify(queue));
+    expect(run(["batch", "triage", "TST", "--out", join(tmp, "o3"), "--disagreed"]).stdout).toMatch(/^0 batches/);
+  });
+
+  it("batch --disagreed with --queued is a usage error, and it goes with triage only", () => {
+    expect(run(["batch", "triage", "TST", "--out", join(tmp, "o4"), "--disagreed", "--queued"]).status).toBe(2);
+    expect(run(["batch", "review", "TST", "--out", join(tmp, "o4"), "--structure", join(tmp, "s4"), "--disagreed"]).status).toBe(2);
+  });
+
   const withCore = it.skipIf(!process.env.DAS_CORE);
   withCore("ingest --second applies agreements, queues disagreements and prints the counts", () => {
     const f = resultsFile("r.json", "reader-2", [

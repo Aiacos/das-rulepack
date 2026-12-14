@@ -2636,36 +2636,24 @@
     }
   },
   {
-    "key": "xdmg:item:gold-dragon-scale-mail",
-    "verdict": "entry",
-    "why": "no item data: the text is only a cross-reference stub, so the item cannot be judged and a person should check the full entry",
-    "confidence": 0.4,
-    "by": "reader-xdmg-002",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xdmg:item:green-dragon-scale-mail",
-    "verdict": "entry",
-    "why": "no item data: the text is only a cross-reference stub, so the item cannot be judged and a person should check the full entry",
-    "confidence": 0.4,
-    "by": "reader-xdmg-002",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xdmg:item:ioun-stone-mastery",
-    "verdict": "entry",
-    "why": "no item data; proficiency bonus raised by 1 while worn, needs a passive effect",
-    "confidence": 0.65,
-    "by": "reader-xdmg-003",
-    "reason": "low-confidence"
-  },
-  {
     "key": "xdmg:item:ioun-stone-reserve",
     "verdict": "entry",
     "why": "no item data; stores spells cast into it and lets the wearer cast them later with the original caster's DC; unclear table need",
     "confidence": 0.6,
     "by": "reader-xdmg-003",
-    "reason": "low-confidence"
+    "reason": "disagreement",
+    "second": {
+      "verdict": "code",
+      "why": "Stores arbitrary spells cast into it and recasts them with the original caster's DC, attack bonus and ability; official data only tracks 4 levels via a utility use counter.",
+      "confidence": 0.6,
+      "by": "reader-xdmg-s14a"
+    },
+    "third": {
+      "verdict": "code",
+      "why": "Stores arbitrary spells and casts them with the original caster's DC, attack bonus and slot; official has only a utility with 4 uses, no cast. Needs per-spell storage, beyond a declarative rule.",
+      "confidence": 0.6,
+      "by": "third-xdmg-14a"
+    }
   },
   {
     "key": "xdmg:item:scroll-of-titan-summoning-animal-lord",
@@ -2673,7 +2661,19 @@
     "why": "No item data; a hostile titan appears via the scroll, which is the DM placing a monster, so no rule to automate.",
     "confidence": 0.65,
     "by": "reader-xdmg-004",
-    "reason": "low-confidence"
+    "reason": "disagreement",
+    "second": {
+      "verdict": "data",
+      "why": "One-use summon activity exists in the official family doc; titan is hostile to all and vanishes at 0 HP, nothing for the engine beyond the summon. Profile/disposition not visible.",
+      "confidence": 0.65,
+      "by": "reader-xdmg-s14a"
+    },
+    "third": {
+      "verdict": "entry",
+      "why": "Official has a summon activity consuming the scroll, but the creature is hostile to everyone (not the reader's ally) and vanishes at 0 HP: a summon with end condition and disposition the data lacks.",
+      "confidence": 0.65,
+      "by": "third-xdmg-14a"
+    }
   },
   {
     "key": "xdmg:item:scroll-of-titan-summoning-blob-of-annihilation",
@@ -2681,7 +2681,19 @@
     "why": "No item data; a hostile titan appears via the scroll, which is the DM placing a monster, so no rule to automate.",
     "confidence": 0.65,
     "by": "reader-xdmg-004",
-    "reason": "low-confidence"
+    "reason": "disagreement",
+    "second": {
+      "verdict": "data",
+      "why": "Official doc has a summon activity consuming its single use; hostile summon that leaves at 0 HP adds no combat rule. Summon profile and disposition not visible.",
+      "confidence": 0.65,
+      "by": "reader-xdmg-s14a"
+    },
+    "third": {
+      "verdict": "entry",
+      "why": "Official has a summon activity consuming the scroll, but the creature is hostile to everyone (not the reader's ally) and vanishes at 0 HP: a summon with end condition and disposition the data lacks.",
+      "confidence": 0.65,
+      "by": "third-xdmg-14a"
+    }
   },
   {
     "key": "xdmg:item:scroll-of-titan-summoning-colossus",
@@ -2689,7 +2701,19 @@
     "why": "No item data; a hostile titan appears via the scroll, which is the DM placing a monster, so no rule to automate.",
     "confidence": 0.65,
     "by": "reader-xdmg-004",
-    "reason": "low-confidence"
+    "reason": "disagreement",
+    "second": {
+      "verdict": "data",
+      "why": "Same family doc: one-use summon activity covers it; hostile creature removed at 0 HP and space check are table placement. Profile/disposition not visible.",
+      "confidence": 0.65,
+      "by": "reader-xdmg-s14a"
+    },
+    "third": {
+      "verdict": "entry",
+      "why": "Official has a summon activity consuming the scroll, but the creature is hostile to everyone (not the reader's ally) and vanishes at 0 HP: a summon with end condition and disposition the data lacks.",
+      "confidence": 0.65,
+      "by": "third-xdmg-14a"
+    }
   },
   {
     "key": "xdmg:item:scroll-of-titan-summoning-elemental-cataclysm",
@@ -2697,7 +2721,19 @@
     "why": "No item data; a hostile titan appears via the scroll, which is the DM placing a monster, so no rule to automate.",
     "confidence": 0.65,
     "by": "reader-xdmg-004",
-    "reason": "low-confidence"
+    "reason": "disagreement",
+    "second": {
+      "verdict": "data",
+      "why": "Family summon activity with 1 use resolves the read; the titan is hostile to all and gone at 0 HP, no extra combat rule. Profile/disposition not visible.",
+      "confidence": 0.65,
+      "by": "reader-xdmg-s14a"
+    },
+    "third": {
+      "verdict": "entry",
+      "why": "Official has a summon activity consuming the scroll, but the creature is hostile to everyone (not the reader's ally) and vanishes at 0 HP: a summon with end condition and disposition the data lacks.",
+      "confidence": 0.65,
+      "by": "third-xdmg-14a"
+    }
   },
   {
     "key": "xdmg:item:scroll-of-titan-summoning-empyrean",
@@ -2705,7 +2741,19 @@
     "why": "No item data; a hostile titan appears via the scroll, which is the DM placing a monster, so no rule to automate.",
     "confidence": 0.65,
     "by": "reader-xdmg-004",
-    "reason": "low-confidence"
+    "reason": "disagreement",
+    "second": {
+      "verdict": "data",
+      "why": "Family summon activity with 1 use resolves it; hostile titan vanishing at 0 HP adds no rule for the engine. Summon profile/disposition not visible.",
+      "confidence": 0.65,
+      "by": "reader-xdmg-s14a"
+    },
+    "third": {
+      "verdict": "entry",
+      "why": "Official has a summon activity consuming the scroll, but the creature is hostile to everyone (not the reader's ally) and vanishes at 0 HP: a summon with end condition and disposition the data lacks.",
+      "confidence": 0.65,
+      "by": "third-xdmg-14a"
+    }
   },
   {
     "key": "xdmg:item:scroll-of-titan-summoning-kraken",
@@ -2713,7 +2761,19 @@
     "why": "No item data; a hostile titan appears via the scroll, which is the DM placing a monster, so no rule to automate.",
     "confidence": 0.65,
     "by": "reader-xdmg-004",
-    "reason": "low-confidence"
+    "reason": "disagreement",
+    "second": {
+      "verdict": "data",
+      "why": "Family summon activity with 1 use; extra water-only placement is a table check, hostile and gone at 0 HP adds no combat rule. Profile/disposition not visible.",
+      "confidence": 0.65,
+      "by": "reader-xdmg-s14a"
+    },
+    "third": {
+      "verdict": "entry",
+      "why": "Official summon consumes the scroll; the Kraken is hostile to all and vanishes at 0 HP, plus a water-only placement: summon end condition and disposition missing from the data.",
+      "confidence": 0.65,
+      "by": "third-xdmg-14a"
+    }
   },
   {
     "key": "xdmg:item:scroll-of-titan-summoning-tarrasque",
@@ -2721,15 +2781,19 @@
     "why": "No item data; a hostile titan appears via the scroll, which is the DM placing a monster, so no rule to automate.",
     "confidence": 0.65,
     "by": "reader-xdmg-004",
-    "reason": "low-confidence"
-  },
-  {
-    "key": "xdmg:item:white-dragon-scale-mail",
-    "verdict": "none",
-    "why": "No item data; text is only a cross reference stub, so nothing to judge.",
-    "confidence": 0.5,
-    "by": "reader-xdmg-005",
-    "reason": "low-confidence"
+    "reason": "disagreement",
+    "second": {
+      "verdict": "data",
+      "why": "Official family doc has a one-use summon activity; hostile to everyone and removed at 0 HP, no further rule. Summon profile and disposition not visible.",
+      "confidence": 0.65,
+      "by": "reader-xdmg-s14a"
+    },
+    "third": {
+      "verdict": "entry",
+      "why": "Official has a summon activity consuming the scroll, but the creature is hostile to everyone (not the reader's ally) and vanishes at 0 HP: a summon with end condition and disposition the data lacks.",
+      "confidence": 0.65,
+      "by": "third-xdmg-14a"
+    }
   },
   {
     "key": "xge:feature:bard/swords/6/extra-attack",

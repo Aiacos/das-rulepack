@@ -38,7 +38,7 @@ excepted.
 | 1b | Settle a match | `npm run resolve -- <key> <origin> --doc <docId> --because "<one line>"` (see "Settling matches") | `RULEPACK_DUMPS` (`--doc`) | a person |
 | 2a | Triage by rule | `npm run triage -- <BOOK> [--redo-rule \| --no-text \| --core-prepass [--report <file>]]` | `DAS_CORE`, `RULEPACK_TEXT` (`RULEPACK_DUMPS`: a feature's options) | a person |
 | 2a' | Engine reading | `npm run triage -- <BOOK> --engine-reading [--report <file>]` | `DAS_CORE`, `RULEPACK_DUMPS` | a person |
-| 2b | Cut batches | `npm run batch -- triage <BOOK> --out <dir> [--structure <private dir>] [--size 40] [--kind <kind>] [--without-items]` | nothing (`--structure`: `RULEPACK_DUMPS`, and `DAS_CORE` for monster features) | a person |
+| 2b | Cut batches | `npm run batch -- triage <BOOK> --out <dir> [--structure <private dir>] [--size 40] [--kind <kind>] [--without-items] [--queued \| --disagreed]` | nothing (`--structure`: `RULEPACK_DUMPS`, and `DAS_CORE` for monster features) | a person |
 | 2c | Read a batch | (no command: a reader agent reads files) | `RULEPACK_TEXT` | the Claude Code session, via reader agents |
 | 2d | Ingest results | `npm run ingest -- <results-file> [--overwrite \| --second \| --third]`, or `npm run ingest -- --settle-unsure [--min <n>]` | `RULEPACK_TEXT`, `DAS_CORE` | the Claude Code session |
 | 2e | Cut reread batches | `npm run batch -- reread <BOOK> --out <dir> --structure <private dir> [--size 30] [--second \| --restate]` (see "Rereading monster features") | `DAS_CORE`, `RULEPACK_DUMPS` | a person |
@@ -2016,6 +2016,12 @@ The project owner approved written criteria for the hard cases (section "Written
 two bulk rules. Both are options of `ingest`; `--third`, `--second`, `--overwrite` and `--settle-unsure` exclude one another
 (a usage error, exit code 2, nothing written).
 
+- `batch triage <BOOK> --out <dir> [--structure <dir>] [--size <n>] [--kind <kind>] [--without-items] --disagreed` cuts the
+  batches of the third reading: only the records of the book whose queue entry has `reason: "disagreement"`, a `second` and
+  no `third` yet (and, as for any batch, no verdict, a text and a matched item unless `--without-items`). Ids are
+  `<book>-third-<NNN>`, on their own count; `stage` stays `"triage"`. The entries carry nothing of the two readings, and the
+  structure files are computed anew (a monster feature's `engineReads` is the current engine's, not the one the earlier
+  readers saw). `--disagreed` with `--queued` is a usage error.
 - `ingest <results-file> --third` reads a blind third reading, made with the written criteria, of the queue entries with
   `reason: "disagreement"` and a `second`, and no `third` yet. Every check of `ingest` applies (`core` is refused, no
   overwrite) and `engine` never settles. A result is rejected, and nothing of it applied, when its key is not such an entry
