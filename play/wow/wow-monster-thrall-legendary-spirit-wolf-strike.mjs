@@ -31,7 +31,7 @@ export default handWritten(json, async (h) => {
   const marks = async (token) => Number(await h.script(`return (${h.actorOf(token)}?.effects ?? [])
     .filter((e) => !e.disabled && e.getFlag("dnd5e-combat", "mark") === ${JSON.stringify(MARK)}).length;`)) || 0;
   // The engine's declared Advantage reasons for an attack of Thrall against a foe: true when the feature gives one.
-  const advantage = (token) => h.script(`const T = await import("${ENGINE}/adapter/triggers.mjs");
+  const advantage = (token) => h.script(`const T = await import("${ENGINE}/adapter/engine/triggers.mjs");
     const k = canvas.scene.tokens.get(${JSON.stringify(thrall.id)}); const v = canvas.scene.tokens.get(${JSON.stringify(token.id)});
     const feature = k?.actor?.items.get(${JSON.stringify(ITEM)});
     const act = (k?.actor?.items.contents ?? []).flatMap((i) => [...(i.system.activities?.values?.() ?? [])])

@@ -49,7 +49,7 @@ export default handWritten(json, async (h) => {
   }
 
   // Which creatures the engine holds as grappled by the rug.
-  const held = () => h.script(`const G = await import("${ENGINE}/adapter/grapple.mjs");
+  const held = () => h.script(`const G = await import("${ENGINE}/adapter/attack/grapple.mjs");
     const token = canvas.scene.tokens.get(${JSON.stringify(creature.id)});
     return G.victimsOf(token).map((v) => v.id);`, 15000);
   // The attack is used on a victim until the engine holds it (a miss is tried again).

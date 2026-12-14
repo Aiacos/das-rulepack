@@ -1,0 +1,68 @@
+{
+  "scenario": "wow/wow-monster-high-inquisitor-sally-whitemane-trait-spirit-guardians",
+  "key": "wow:monster:high-inquisitor-sally-whitemane/trait/spirit-guardians",
+  "rule": "cc907b2a5c0e31dea428715fa15c41f43803b1f50546f043f80a152168c6c475",
+  "origin": "official",
+  "client": "gm",
+  "manual": true,
+  "manualBecause": [
+    "advance",
+    "expect.affects",
+    "expect.subjected",
+    "given.moment.turnStart"
+  ],
+  "checks": 1,
+  "setup": {
+    "scene": "Arène des sorts",
+    "caster": null,
+    "near": "Cible",
+    "item": {
+      "origin": "official",
+      "docId": "wowHighInquisibi.YoG0MueogfIV7Wxn",
+      "uuid": null,
+      "kind": "monster",
+      "actor": "wowHighInquisibi",
+      "id": "YoG0MueogfIV7Wxn",
+      "actorUuid": "Compendium.dnd-world-warcraft.actors.Actor.wowHighInquisibi"
+    },
+    "target": {
+      "actor": "mmBanditCaptain0",
+      "type": "humanoid"
+    },
+    "reach": {
+      "TsLQz7Od89smlNKO": null
+    },
+    "area": [
+      "TsLQz7Od89smlNKO"
+    ]
+  },
+  "steps": [
+    {
+      "use": "TsLQz7Od89smlNKO"
+    },
+    {
+      "advance": "turnStart"
+    },
+    {
+      "check": "expect.affects=enemies;given.moment=turnStart"
+    },
+    {
+      "use": "TsLQz7Od89smlNKO"
+    },
+    {
+      "force": "savedSave"
+    },
+    {
+      "check": "expect.damage.fraction=0.5;given.roll=savedSave"
+    },
+    {
+      "use": "TsLQz7Od89smlNKO"
+    },
+    {
+      "advance": "turnStart"
+    },
+    {
+      "check": "expect.subjected=activity;given.moment=turnStart"
+    }
+  ]
+}

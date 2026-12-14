@@ -57,7 +57,7 @@ export default handWritten(json, async (h) => {
   h.expect(held, "check 1: the victim that failed the save is grappled and restrained");
 
   // What another creature may end on the victim by an action, as the engine reads it.
-  const offered = await h.script(`const A = await import("${ENGINE}/runtime/action-end.mjs");
+  const offered = await h.script(`const A = await import("${ENGINE}/runtime/effects/action-end.mjs");
     const target = canvas.scene.tokens.get(${JSON.stringify(victim.id)});
     return A.endingsOn(target).map((e) => ({ item: e.item?.id ?? null, statuses: [...(e.effect?.statuses ?? [])], check: e.check }));`,
   15000);
@@ -69,7 +69,7 @@ export default handWritten(json, async (h) => {
   // The friend takes the action until its check succeeds (out of combat: no action budget to spend).
   let freed = false;
   for (let n = 0; n < 20 && pull && !freed; n++) {
-    freed = (await h.script(`const A = await import("${ENGINE}/runtime/action-end.mjs");
+    freed = (await h.script(`const A = await import("${ENGINE}/runtime/effects/action-end.mjs");
       const token = canvas.scene.tokens.get(${JSON.stringify(friend.id)});
       const target = canvas.scene.tokens.get(${JSON.stringify(victim.id)});
       const ending = A.endingsOn(target).find((e) => e.item?.id === ${JSON.stringify(ITEM)});

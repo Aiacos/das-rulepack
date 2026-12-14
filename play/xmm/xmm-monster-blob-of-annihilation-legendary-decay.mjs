@@ -48,8 +48,8 @@ export default handWritten(json, async (h) => {
   await h.pause(800);
 
   // The other foe is engulfed: the blob's own swallow item and effect, as the engine finds them, placed by the engine.
-  const engulfed = await h.script(`const S = await import("${ENGINE}/adapter/swallow.mjs");
-    const E = await import("${ENGINE}/adapter/effects.mjs");
+  const engulfed = await h.script(`const S = await import("${ENGINE}/adapter/monsters/swallow.mjs");
+    const E = await import("${ENGINE}/adapter/effects/effects.mjs");
     const blob = canvas.scene.tokens.get(${JSON.stringify(creature.id)});
     const rule = S.swallowItemOf(blob.actor);
     if (!rule) return { error: "no swallow item on the blob" };
@@ -57,7 +57,7 @@ export default handWritten(json, async (h) => {
     const placed = await E.placeItemEffect(rule.item, rule.effectId, victim.actor);
     return { identifier: rule.item.identifier ?? rule.item.system?.identifier ?? null, placed: !!placed };`, 15000);
   h.log(`engulfing: ${JSON.stringify(engulfed)}`);
-  const held = () => h.script(`const S = await import("${ENGINE}/adapter/swallow.mjs");
+  const held = () => h.script(`const S = await import("${ENGINE}/adapter/monsters/swallow.mjs");
     const v = canvas.scene.tokens.get(${JSON.stringify(inside.id)});
     const o = canvas.scene.tokens.get(${JSON.stringify(outside.id)});
     return { inside: S.swallowerOf(v)?.token?.id ?? null, outside: S.swallowerOf(o)?.token?.id ?? null };`);
@@ -69,7 +69,7 @@ export default handWritten(json, async (h) => {
   await h.pause(1500);
 
   // 1. The engine's own reading of who the feature can reach: the engulfed foe yes, the foe beside the blob no.
-  const reach = await h.script(`const El = await import("${ENGINE}/adapter/eligibility.mjs");
+  const reach = await h.script(`const El = await import("${ENGINE}/adapter/engine/eligibility.mjs");
     const blob = canvas.scene.tokens.get(${JSON.stringify(creature.id)});
     const activity = blob.actor.items.get(${JSON.stringify(ITEM)})?.system.activities.get(${JSON.stringify(ACTIVITY)});
     if (!activity) return null;

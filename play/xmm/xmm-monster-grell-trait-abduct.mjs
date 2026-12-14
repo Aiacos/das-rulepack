@@ -41,8 +41,8 @@ export default handWritten(json, async (h) => {
 
   // What the engine lets the creature move this turn, and what dragging would cost it with and without the trait.
   const reading = () => h.script(`const token = canvas.scene.tokens.get(${JSON.stringify(creature.id)});
-    const A = await import("${ENGINE}/runtime/actions.mjs"); const G = await import("${ENGINE}/adapter/grapple.mjs");
-    const R = await import("${ENGINE}/adapter/grapple-rules.mjs"); const M = await import("${ENGINE}/core/movement.mjs");
+    const A = await import("${ENGINE}/runtime/engine/actions.mjs"); const G = await import("${ENGINE}/adapter/attack/grapple.mjs");
+    const R = await import("${ENGINE}/adapter/attack/grapple-rules.mjs"); const M = await import("${ENGINE}/core/movement/movement.mjs");
     const victims = G.victimsOf(token); const rules = R.grappleRulesOf(token.actor);
     const ranks = victims.map((v) => G.sizeRankOf(v.actor)); const own = G.sizeRankOf(token.actor);
     return { cap: A.movementCap(token), victims: victims.map((v) => v.id), dragFree: rules.dragFree,

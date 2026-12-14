@@ -22,7 +22,7 @@ export default handWritten(json, async (h) => {
   await h.pause(1000);
 
   // The engine's own judgement of the target requirement of one activity for the foe (true: the requirement is missed).
-  const misses = (activityId) => h.script(`const E = await import("${ENGINE}/adapter/eligibility.mjs");
+  const misses = (activityId) => h.script(`const E = await import("${ENGINE}/adapter/engine/eligibility.mjs");
     const k = canvas.scene.tokens.get(${JSON.stringify(creature.id)}); const v = canvas.scene.tokens.get(${JSON.stringify(foe.id)});
     const act = k?.actor?.items.get(${JSON.stringify(ITEM)})?.system.activities.get(${JSON.stringify(activityId)});
     return act ? E.missesTargetRequirement(act, v, k) : null;`, 15000);

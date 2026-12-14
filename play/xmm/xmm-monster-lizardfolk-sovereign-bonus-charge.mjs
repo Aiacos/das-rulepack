@@ -19,7 +19,7 @@ export default handWritten(json, async (h) => {
   await h.combat(creature, other);
   await h.pause(800);
   const reading = () => h.script(`const token = canvas.scene.tokens.get(${JSON.stringify(creature.id)});
-    const A = await import("${ENGINE}/runtime/actions.mjs");
+    const A = await import("${ENGINE}/runtime/engine/actions.mjs");
     const walk = token.actor.system.attributes.movement.walk;
     return { cap: A.movementCap(token), walk, units: canvas.scene.grid.units };`, 15000);
   // The feature used as its bearer would use it (a utility activity: nothing to resolve).

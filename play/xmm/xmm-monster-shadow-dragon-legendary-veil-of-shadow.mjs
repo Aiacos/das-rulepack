@@ -53,11 +53,19 @@ export default handWritten(json, async (h) => {
   const before = await hidden();
   h.expect(before === 0, "check 1: before the use the dragon is not hidden");
 
-  // One use against the foe; the next d20 (the Stealth check of the Hide action) is forced to 20.
-  await ctx.engine("rigD20", { face: 20, count: 1 });
+  // One use against the foe; the Stealth check of the Hide action is forced to 20. Two d20s: on a sunlit scene the dragon's own
+  // Sunlight Sensitivity (a rule of this pack) gives the check Disadvantage, and a single rigged die left the other to chance.
+  await ctx.engine("rigD20", { face: 20, count: 2 });
+  // The hidden effect is also counted as it is created: from 0.304.0 a creature whose passive Perception beats the check finds
+  // the dragon at once (the scene's own tokens stand close), and the effect is gone before it can be read on the actor.
+  await h.script(`globalThis.__veilMade = 0; globalThis.__veilHook = Hooks.on("createActiveEffect", (e) => {
+    if (e.getFlag("dnd5e-combat", "hidden")) globalThis.__veilMade += 1; }); return true;`);
+  ctx.restore(() => h.script(`Hooks.off("createActiveEffect", globalThis.__veilHook); delete globalThis.__veilHook;
+    delete globalThis.__veilMade; return true;`));
+  const made = async () => Number(await h.script("return globalThis.__veilMade ?? 0;")) || 0;
   await h.setHp(foe, 60);
   await h.use({ caster: creature, itemId: ITEM, activityId: ACTIVITY, targets: [foe], consume: false, rollDamage: true });
-  const now = await h.until(async () => (await hidden()) > 0, 16);
-  h.log(`hidden effects on the dragon: before ${before}, after ${await hidden()}`);
+  const now = await h.until(async () => (await hidden()) > 0 || (await made()) > 0, 16);
+  h.log(`hidden effects on the dragon: before ${before}, after ${await hidden()}, created during the use ${await made()}`);
   h.expect(now, "check 2: the use also takes the Hide action, and the dragon is hidden");
 });

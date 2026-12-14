@@ -39,7 +39,7 @@ export default handWritten(json, async (h) => {
     await ctx.call("move-token", { tokenId: victim.id, x: spot.x, y: spot.y, elevation: at.elevation ?? 0 });
     await h.pause(800);
     // The attack is used until the engine itself holds the victim as grappled by the creature.
-    const holds = () => h.script(`const G = await import("${ENGINE}/adapter/grapple.mjs");
+    const holds = () => h.script(`const G = await import("${ENGINE}/adapter/attack/grapple.mjs");
       const token = canvas.scene.tokens.get(${JSON.stringify(creature.id)});
       return G.victimsOf(token).some((v) => v.id === ${JSON.stringify(victim.id)});`, 15000);
     let held = false;

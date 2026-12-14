@@ -46,12 +46,12 @@ export default handWritten(json, async (h) => {
 
   const spellId = await h.give(victim, FIRE_BOLT, { spell: true });
   // The engine's own verdict on a verbal spell of the victim (adapter/conditions.mjs verbalBlockOf): null when it may cast it.
-  const blocked = () => h.script(`const C = await import("${ENGINE}/adapter/conditions.mjs");
+  const blocked = () => h.script(`const C = await import("${ENGINE}/adapter/effects/conditions.mjs");
     const item = ${h.actorOf(victim)}?.items.get(${JSON.stringify(spellId)});
     const activity = item?.system.activities.contents[0];
     return activity ? (C.verbalBlockOf(activity) ?? "free") : "no spell";`, 15000);
   // Which creatures the engine holds as grappled by the stalker.
-  const held = () => h.script(`const G = await import("${ENGINE}/adapter/grapple.mjs");
+  const held = () => h.script(`const G = await import("${ENGINE}/adapter/attack/grapple.mjs");
     const token = canvas.scene.tokens.get(${JSON.stringify(creature.id)});
     return G.victimsOf(token).map((v) => v.id);`, 15000);
   const hpOf = async () => { const v = await h.hp(victim); return typeof v === "number" ? v : Number(v?.value); };

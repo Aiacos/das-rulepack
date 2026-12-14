@@ -23,10 +23,12 @@ export default handWritten(json, async (h) => {
   const beside = (token) => h.script(`const g = canvas.scene.grid.size; const at = { x: ${Number(at.x)}, y: ${Number(at.y)} };
     const rest = canvas.scene.tokens.contents.filter((t) => t.id !== ${JSON.stringify(token.id)});
     const centre = (p) => ({ x: p.x + g / 2, y: p.y + g / 2 });
-    const steps = [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, -1], [1, -1], [-1, 1], [2, 0], [-2, 0], [0, 2], [0, -2]];
+    // Every placement of a w-square token that touches the creature's own square (a Huge one has sixteen, not eight).
+    const w = canvas.scene.tokens.get(${JSON.stringify(token.id)}).width ?? 1;
+    const steps = [];
+    for (let dx = -w; dx <= 1; dx++) for (let dy = -w; dy <= 1; dy++) if (dx === -w || dx === 1 || dy === -w || dy === 1) steps.push([dx, dy]);
     for (const [dx, dy] of steps) {
       const c = { x: at.x + dx * g, y: at.y + dy * g };
-      const w = canvas.scene.tokens.get(${JSON.stringify(token.id)}).width ?? 1;
       if (rest.some((o) => o._source.x < c.x + w * g && c.x < o._source.x + (o.width ?? 1) * g
         && o._source.y < c.y + w * g && c.y < o._source.y + (o.height ?? 1) * g)) continue;
       if (["move", "sight"].some((type) => CONFIG.Canvas.polygonBackends[type]

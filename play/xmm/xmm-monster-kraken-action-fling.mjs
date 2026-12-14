@@ -40,7 +40,7 @@ export default handWritten(json, async (h) => {
   await h.pause(800);
 
   // The engine's own judgement of Fling's target requirement for the victim (true: the requirement is missed).
-  const misses = () => h.script(`const E = await import("${ENGINE}/adapter/eligibility.mjs");
+  const misses = () => h.script(`const E = await import("${ENGINE}/adapter/engine/eligibility.mjs");
     const k = canvas.scene.tokens.get(${JSON.stringify(creature.id)}); const v = canvas.scene.tokens.get(${JSON.stringify(victim.id)});
     const act = k?.actor?.items.get(${JSON.stringify(ITEM)})?.system.activities.get(${JSON.stringify(ACTIVITY)});
     return act ? E.missesTargetRequirement(act, v, k) : null;`, 15000);
@@ -58,7 +58,7 @@ export default handWritten(json, async (h) => {
     }
     return null;`);
   if (!grab) { h.expect(false, "the kraken has no grappling attack"); return; }
-  const held = () => h.script(`const G = await import("${ENGINE}/adapter/grapple.mjs");
+  const held = () => h.script(`const G = await import("${ENGINE}/adapter/attack/grapple.mjs");
     return G.victimsOf(canvas.scene.tokens.get(${JSON.stringify(creature.id)})).map((v) => v.id);`, 15000);
   let grappled = false;
   for (let n = 0; n < 20 && !grappled; n++) {

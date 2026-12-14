@@ -28,14 +28,14 @@ export default handWritten(json, async (h) => {
   const marks = (token) => h.script(`const a = ${h.actorOf(token)};
     return (a?.effects?.contents ?? []).filter((e) => !e.disabled && e.statuses?.has("marked")).map((e) => e.id);`);
   // The engine's declared Advantage reasons for the staff's plain attack of the inquisitive against a foe.
-  const advantage = (token) => h.script(`const T = await import("${ENGINE}/adapter/triggers.mjs");
+  const advantage = (token) => h.script(`const T = await import("${ENGINE}/adapter/engine/triggers.mjs");
     const k = canvas.scene.tokens.get(${JSON.stringify(creature.id)}); const v = canvas.scene.tokens.get(${JSON.stringify(token.id)});
     const act = k?.actor?.items.get(${JSON.stringify(STAFF)})?.system.activities.get(${JSON.stringify(STAFF_ATTACK)});
     const eye = k?.actor?.items.get(${JSON.stringify(ITEM)});
     if (!act || !eye) return null;
     return T.declaredAttackModifiers(k, v, act).advantage.includes(eye.name);`, 15000);
   // The engine's judgement of whether a foe is known to the inquisitive (no hiding, no Invisible benefit against it).
-  const known = (token) => h.script(`const F = await import("${ENGINE}/adapter/facts.mjs");
+  const known = (token) => h.script(`const F = await import("${ENGINE}/adapter/engine/facts.mjs");
     const k = canvas.scene.tokens.get(${JSON.stringify(creature.id)}); const v = canvas.scene.tokens.get(${JSON.stringify(token.id)});
     return F.knownTo(v?.actor, k?.actor);`, 15000);
   const use = (token) => ({ caster: creature, itemId: ITEM, activityId: SAVE, targets: [token], consume: false });

@@ -50,7 +50,7 @@ export default handWritten(json, async (h) => {
   const move = (token, p, action) => h.script(`await canvas.scene.tokens.get(${JSON.stringify(token.id)})
     .move([{ x: ${Number(p.x)}, y: ${Number(p.y)}, action: ${JSON.stringify(action)} }], { "dnd5e-combat": { cleared: true } });
     return true;`, 15000);
-  const charged = () => h.script(`const V = await import("${ENGINE}/adapter/variants.mjs");
+  const charged = () => h.script(`const V = await import("${ENGINE}/adapter/monsters/variants.mjs");
     return V.chargedFeet(canvas.scene.tokens.get(${JSON.stringify(steed.id)}), canvas.scene.tokens.get(${JSON.stringify(foe.id)}));`, 15000);
   const standUp = () => h.script(`await ${h.actorOf(foe)}?.toggleStatusEffect("prone", { active: false }); return true;`);
   ctx.restore(() => standUp().catch(() => {}));
