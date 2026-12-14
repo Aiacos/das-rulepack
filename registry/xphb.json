@@ -784,10 +784,11 @@
         }
       ],
       "verdict": "none",
+      "why": "A reader of DAS · Core's view of this item found its text asks nothing to automate in combat",
       "evidence": {
         "triaged": {
           "by": "rule",
-          "at": "2026-11-22T23:41:41.043Z",
+          "at": "2026-12-14T20:06:16.168Z",
           "was": {
             "verdict": "entry",
             "why": "Advantage on checks only while disguised as someone; circumstance the data cannot express. Mimicry check activity exists but not the conditional advantage.",
@@ -800,22 +801,22 @@
             }
           },
           "reread": {
-            "by": "reread-i001",
-            "at": "2026-11-22T23:41:41.043Z",
-            "confidence": 0.8,
+            "by": "items-0304-c",
+            "at": "2026-12-14T20:06:16.168Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              "core": "0.304.0",
+              "sha": "f768ba3f4c9a1e30cb6e9789591f41856292ce92d10a02377f3bb869b71f5526"
             },
             "covered": true,
             "coveredBy": "nothing",
             "second": {
-              "by": "reread-j001",
-              "at": "2026-11-22T23:43:51.681Z",
+              "by": "second-0304-xphb",
+              "at": "2026-12-14T20:09:24.253Z",
               "confidence": 0.85,
               "view": {
-                "core": "0.290.0",
-                "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                "core": "0.304.0",
+                "sha": "f768ba3f4c9a1e30cb6e9789591f41856292ce92d10a02377f3bb869b71f5526"
               },
               "covered": true,
               "coveredBy": "nothing"
@@ -823,7 +824,6 @@
           }
         }
       },
-      "why": "A reader of DAS · Core's view of this item found its text asks nothing to automate in combat",
       "state": "triaged"
     },
     {
@@ -12866,10 +12866,11 @@
         }
       ],
       "verdict": "data",
+      "why": "DAS · Core plays this item's own activities and effects and a reader found they do all the text asks in combat",
       "evidence": {
         "triaged": {
           "by": "rule",
-          "at": "2026-11-22T23:41:41.043Z",
+          "at": "2026-12-14T20:06:16.168Z",
           "was": {
             "verdict": "entry",
             "why": "Save activity has zero dice and heal has no formula; data lacks the scaling dice and one-target heal choice.",
@@ -12882,22 +12883,22 @@
             }
           },
           "reread": {
-            "by": "reread-i001",
-            "at": "2026-11-22T23:41:41.043Z",
+            "by": "items-0304-c",
+            "at": "2026-12-14T20:06:16.168Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              "core": "0.304.0",
+              "sha": "e418ea9b5547e8b5bfffd4b1b0508531a0e0f5a606bf1d82c94bd1dcb376ee0e"
             },
             "covered": true,
             "coveredBy": "data",
             "second": {
-              "by": "reread-j001",
-              "at": "2026-11-22T23:43:51.681Z",
+              "by": "second-0304-xphb",
+              "at": "2026-12-14T20:09:24.253Z",
               "confidence": 0.7,
               "view": {
-                "core": "0.290.0",
-                "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                "core": "0.304.0",
+                "sha": "e418ea9b5547e8b5bfffd4b1b0508531a0e0f5a606bf1d82c94bd1dcb376ee0e"
               },
               "covered": true,
               "coveredBy": "data"
@@ -12905,7 +12906,6 @@
           }
         }
       },
-      "why": "DAS · Core plays this item's own activities and effects and a reader found they do all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -14475,10 +14475,11 @@
         }
       ],
       "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
           "by": "rule",
-          "at": "2026-11-22T23:41:41.780Z",
+          "at": "2026-12-14T20:06:16.168Z",
           "was": {
             "verdict": "entry",
             "why": "Reroll of a failed save with a level bonus, once per use, chosen after the roll; utility activity does not express the reroll.",
@@ -14491,22 +14492,22 @@
             }
           },
           "reread": {
-            "by": "reread-i002",
-            "at": "2026-11-22T23:41:41.780Z",
-            "confidence": 0.75,
+            "by": "items-0304-c",
+            "at": "2026-12-14T20:06:16.168Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
-              "sha": "52d478c98f12f19400cdf965ab346bfaf497220b4a5bcb194fd90b083a02c4f6"
+              "core": "0.304.0",
+              "sha": "027725579e8dbd6dd20fc1867b1094391cce2f480acef2cca4af7afe2aeaec99"
             },
             "covered": true,
             "coveredBy": "engine",
             "second": {
-              "by": "reread-j001",
-              "at": "2026-11-22T23:43:51.681Z",
-              "confidence": 0.78,
+              "by": "second-0304-xphb",
+              "at": "2026-12-14T20:09:24.253Z",
+              "confidence": 0.85,
               "view": {
-                "core": "0.290.0",
-                "sha": "52d478c98f12f19400cdf965ab346bfaf497220b4a5bcb194fd90b083a02c4f6"
+                "core": "0.304.0",
+                "sha": "027725579e8dbd6dd20fc1867b1094391cce2f480acef2cca4af7afe2aeaec99"
               },
               "covered": true,
               "coveredBy": "engine"
@@ -14514,7 +14515,6 @@
           }
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
       "state": "triaged"
     },
@@ -14798,10 +14798,11 @@
         }
       ],
       "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
           "by": "rule",
-          "at": "2026-11-22T23:41:41.780Z",
+          "at": "2026-12-14T20:06:16.168Z",
           "was": {
             "verdict": "entry",
             "why": "Reroll of a failed save with a level bonus, once per use, chosen after the roll; utility activity does not express the reroll.",
@@ -14814,22 +14815,22 @@
             }
           },
           "reread": {
-            "by": "reread-i002",
-            "at": "2026-11-22T23:41:41.780Z",
-            "confidence": 0.75,
+            "by": "items-0304-c",
+            "at": "2026-12-14T20:06:16.168Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
-              "sha": "52d478c98f12f19400cdf965ab346bfaf497220b4a5bcb194fd90b083a02c4f6"
+              "core": "0.304.0",
+              "sha": "027725579e8dbd6dd20fc1867b1094391cce2f480acef2cca4af7afe2aeaec99"
             },
             "covered": true,
             "coveredBy": "engine",
             "second": {
-              "by": "reread-j001",
-              "at": "2026-11-22T23:43:51.681Z",
-              "confidence": 0.78,
+              "by": "second-0304-xphb",
+              "at": "2026-12-14T20:09:24.253Z",
+              "confidence": 0.85,
               "view": {
-                "core": "0.290.0",
-                "sha": "52d478c98f12f19400cdf965ab346bfaf497220b4a5bcb194fd90b083a02c4f6"
+                "core": "0.304.0",
+                "sha": "027725579e8dbd6dd20fc1867b1094391cce2f480acef2cca4af7afe2aeaec99"
               },
               "covered": true,
               "coveredBy": "engine"
@@ -14837,7 +14838,6 @@
           }
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
       "state": "triaged"
     },
@@ -15264,10 +15264,11 @@
         }
       ],
       "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
           "by": "rule",
-          "at": "2026-11-23T06:53:25.048Z",
+          "at": "2026-12-14T20:06:16.168Z",
           "was": {
             "verdict": "entry",
             "why": "Two attacks per Attack action; data lacks any effect, attack count needs a rule.",
@@ -15284,32 +15285,29 @@
             }
           },
           "reread": {
-            "by": "reread-s005",
-            "at": "2026-11-23T06:53:25.048Z",
-            "confidence": 0.8,
+            "by": "items-0304-c",
+            "at": "2026-12-14T20:06:16.168Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              "core": "0.304.0",
+              "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
             },
             "covered": true,
             "coveredBy": "engine",
-            "mechanism": "adapter/turn.mjs",
             "second": {
-              "by": "reread-t004",
-              "at": "2026-11-23T06:57:51.435Z",
-              "confidence": 0.8,
+              "by": "second-0304-xphb",
+              "at": "2026-12-14T20:09:24.253Z",
+              "confidence": 0.85,
               "view": {
-                "core": "0.290.0",
-                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+                "core": "0.304.0",
+                "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
               },
               "covered": true,
-              "coveredBy": "engine",
-              "mechanism": "adapter/turn.mjs"
+              "coveredBy": "engine"
             }
           }
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -15522,10 +15520,11 @@
         }
       ],
       "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
           "by": "rule",
-          "at": "2026-11-22T23:41:41.780Z",
+          "at": "2026-12-14T20:06:16.168Z",
           "was": {
             "verdict": "entry",
             "why": "Reroll of a failed save with a level bonus, once per use, chosen after the roll; utility activity does not express the reroll.",
@@ -15538,22 +15537,22 @@
             }
           },
           "reread": {
-            "by": "reread-i002",
-            "at": "2026-11-22T23:41:41.780Z",
-            "confidence": 0.75,
+            "by": "items-0304-c",
+            "at": "2026-12-14T20:06:16.168Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.290.0",
-              "sha": "52d478c98f12f19400cdf965ab346bfaf497220b4a5bcb194fd90b083a02c4f6"
+              "core": "0.304.0",
+              "sha": "027725579e8dbd6dd20fc1867b1094391cce2f480acef2cca4af7afe2aeaec99"
             },
             "covered": true,
             "coveredBy": "engine",
             "second": {
-              "by": "reread-j001",
-              "at": "2026-11-22T23:43:51.681Z",
-              "confidence": 0.78,
+              "by": "second-0304-xphb",
+              "at": "2026-12-14T20:09:24.253Z",
+              "confidence": 0.85,
               "view": {
-                "core": "0.290.0",
-                "sha": "52d478c98f12f19400cdf965ab346bfaf497220b4a5bcb194fd90b083a02c4f6"
+                "core": "0.304.0",
+                "sha": "027725579e8dbd6dd20fc1867b1094391cce2f480acef2cca4af7afe2aeaec99"
               },
               "covered": true,
               "coveredBy": "engine"
@@ -15561,7 +15560,6 @@
           }
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
       "state": "triaged"
     },
@@ -19105,10 +19103,11 @@
         }
       ],
       "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
           "by": "rule",
-          "at": "2026-11-23T06:53:25.048Z",
+          "at": "2026-12-14T20:06:16.168Z",
           "was": {
             "verdict": "entry",
             "why": "Two attacks per Attack action; data lacks any effect, attack count needs a rule.",
@@ -19125,32 +19124,29 @@
             }
           },
           "reread": {
-            "by": "reread-s005",
-            "at": "2026-11-23T06:53:25.048Z",
-            "confidence": 0.8,
+            "by": "items-0304-c",
+            "at": "2026-12-14T20:06:16.168Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              "core": "0.304.0",
+              "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
             },
             "covered": true,
             "coveredBy": "engine",
-            "mechanism": "adapter/turn.mjs",
             "second": {
-              "by": "reread-t004",
-              "at": "2026-11-23T06:57:51.435Z",
-              "confidence": 0.8,
+              "by": "second-0304-xphb",
+              "at": "2026-12-14T20:09:24.253Z",
+              "confidence": 0.85,
               "view": {
-                "core": "0.290.0",
-                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+                "core": "0.304.0",
+                "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
               },
               "covered": true,
-              "coveredBy": "engine",
-              "mechanism": "adapter/turn.mjs"
+              "coveredBy": "engine"
             }
           }
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -21786,10 +21782,11 @@
         }
       ],
       "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
           "by": "rule",
-          "at": "2026-11-23T06:53:25.048Z",
+          "at": "2026-12-14T20:06:16.168Z",
           "was": {
             "verdict": "entry",
             "why": "Two attacks per Attack action; data lacks any effect, attack count needs a rule.",
@@ -21806,32 +21803,29 @@
             }
           },
           "reread": {
-            "by": "reread-s005",
-            "at": "2026-11-23T06:53:25.048Z",
-            "confidence": 0.8,
+            "by": "items-0304-c",
+            "at": "2026-12-14T20:06:16.168Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              "core": "0.304.0",
+              "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
             },
             "covered": true,
             "coveredBy": "engine",
-            "mechanism": "adapter/turn.mjs",
             "second": {
-              "by": "reread-t004",
-              "at": "2026-11-23T06:57:51.435Z",
-              "confidence": 0.8,
+              "by": "second-0304-xphb",
+              "at": "2026-12-14T20:09:24.253Z",
+              "confidence": 0.85,
               "view": {
-                "core": "0.290.0",
-                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+                "core": "0.304.0",
+                "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
               },
               "covered": true,
-              "coveredBy": "engine",
-              "mechanism": "adapter/turn.mjs"
+              "coveredBy": "engine"
             }
           }
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -22941,48 +22935,18 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "core",
+      "verdict": "entry",
+      "why": "Triggered right after Divine Smite, spends a Channel Divinity use and splits temp HP among chosen creatures; a choice at use time.",
+      "hint": "core-generic",
       "evidence": {
         "triaged": {
-          "by": "rule",
-          "at": "2026-11-22T23:41:42.670Z",
-          "was": {
-            "verdict": "entry",
-            "why": "Triggered right after Divine Smite, spends a Channel Divinity use and splits temp HP among chosen creatures; a choice at use time.",
-            "triaged": {
-              "by": "reader-xphb-009",
-              "at": "2026-11-21T19:50:47.166Z",
-              "confidence": 0.8,
-              "keys": [],
-              "similar": []
-            }
-          },
-          "reread": {
-            "by": "reread-i003",
-            "at": "2026-11-22T23:41:42.670Z",
-            "confidence": 0.7,
-            "view": {
-              "core": "0.290.0",
-              "sha": "d76b8f500487a031667f6ecbc425a387b5078c4640093aa66dfad3a67d6477f6"
-            },
-            "covered": true,
-            "coveredBy": "engine",
-            "second": {
-              "by": "reread-j001",
-              "at": "2026-11-22T23:43:51.681Z",
-              "confidence": 0.72,
-              "view": {
-                "core": "0.290.0",
-                "sha": "d76b8f500487a031667f6ecbc425a387b5078c4640093aa66dfad3a67d6477f6"
-              },
-              "covered": true,
-              "coveredBy": "engine"
-            }
-          }
+          "by": "reader-xphb-009",
+          "at": "2026-11-21T19:50:47.166Z",
+          "confidence": 0.8,
+          "keys": [],
+          "similar": []
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
-      "hint": "core-generic",
       "state": "triaged"
     },
     {
@@ -24421,10 +24385,11 @@
         }
       ],
       "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
           "by": "rule",
-          "at": "2026-11-23T06:53:25.048Z",
+          "at": "2026-12-14T20:06:16.168Z",
           "was": {
             "verdict": "entry",
             "why": "Two attacks per Attack action; data lacks any effect, attack count needs a rule.",
@@ -24441,32 +24406,29 @@
             }
           },
           "reread": {
-            "by": "reread-s005",
-            "at": "2026-11-23T06:53:25.048Z",
-            "confidence": 0.8,
+            "by": "items-0304-c",
+            "at": "2026-12-14T20:06:16.168Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.290.0",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              "core": "0.304.0",
+              "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
             },
             "covered": true,
             "coveredBy": "engine",
-            "mechanism": "adapter/turn.mjs",
             "second": {
-              "by": "reread-t004",
-              "at": "2026-11-23T06:57:51.435Z",
-              "confidence": 0.8,
+              "by": "second-0304-xphb",
+              "at": "2026-12-14T20:09:24.253Z",
+              "confidence": 0.85,
               "view": {
-                "core": "0.290.0",
-                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+                "core": "0.304.0",
+                "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
               },
               "covered": true,
-              "coveredBy": "engine",
-              "mechanism": "adapter/turn.mjs"
+              "coveredBy": "engine"
             }
           }
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -28578,48 +28540,18 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "core",
+      "verdict": "entry",
+      "why": "Invisible status exists in data, but it must end after dealing damage or forcing a save; data lacks the end trigger",
+      "hint": "core-generic",
       "evidence": {
         "triaged": {
-          "by": "rule",
-          "at": "2026-11-22T23:41:42.670Z",
-          "was": {
-            "verdict": "entry",
-            "why": "Invisible status exists in data, but it must end after dealing damage or forcing a save; data lacks the end trigger",
-            "triaged": {
-              "by": "reader-xphb-011",
-              "at": "2026-11-21T19:50:47.770Z",
-              "confidence": 0.8,
-              "keys": [],
-              "similar": []
-            }
-          },
-          "reread": {
-            "by": "reread-i003",
-            "at": "2026-11-22T23:41:42.670Z",
-            "confidence": 0.8,
-            "view": {
-              "core": "0.290.0",
-              "sha": "48d4f9c59bb33402bf1c2f3b7d0ea9bfad87d6e91260f8b17474d96655b4a33c"
-            },
-            "covered": true,
-            "coveredBy": "engine",
-            "second": {
-              "by": "reread-j001",
-              "at": "2026-11-22T23:43:51.681Z",
-              "confidence": 0.78,
-              "view": {
-                "core": "0.290.0",
-                "sha": "48d4f9c59bb33402bf1c2f3b7d0ea9bfad87d6e91260f8b17474d96655b4a33c"
-              },
-              "covered": true,
-              "coveredBy": "engine"
-            }
-          }
+          "by": "reader-xphb-011",
+          "at": "2026-11-21T19:50:47.770Z",
+          "confidence": 0.8,
+          "keys": [],
+          "similar": []
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
-      "hint": "core-generic",
       "state": "triaged"
     },
     {
@@ -32013,47 +31945,38 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "none",
+      "verdict": "entry",
+      "why": "Free once-per-rest casts of a high-level spell; data lacks uses and cast activity",
       "evidence": {
         "triaged": {
-          "by": "rule",
-          "at": "2026-11-22T23:41:43.472Z",
-          "was": {
-            "verdict": "entry",
-            "why": "Free once-per-rest casts of a high-level spell; data lacks uses and cast activity",
-            "triaged": {
-              "by": "reader-xphb-012",
-              "at": "2026-11-21T19:50:48.071Z",
-              "confidence": 0.7,
-              "keys": [],
-              "similar": []
-            }
-          },
+          "by": "reader-xphb-012",
+          "at": "2026-11-21T19:50:48.071Z",
+          "confidence": 0.7,
+          "keys": [],
+          "similar": [],
           "reread": {
-            "by": "reread-i004",
-            "at": "2026-11-22T23:41:43.472Z",
-            "confidence": 0.7,
+            "by": "items-0304-c",
+            "at": "2026-12-14T20:06:16.168Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              "core": "0.304.0",
+              "sha": "2871d9651a4981cb980585bc8850c77d1fc44694dc595a2179b6b01cdf855565"
             },
             "covered": true,
             "coveredBy": "nothing",
             "second": {
-              "by": "reread-j001",
-              "at": "2026-11-22T23:43:51.681Z",
-              "confidence": 0.72,
+              "by": "second-0304-xphb",
+              "at": "2026-12-14T20:09:24.253Z",
+              "confidence": 0.65,
               "view": {
-                "core": "0.290.0",
-                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+                "core": "0.304.0",
+                "sha": "2871d9651a4981cb980585bc8850c77d1fc44694dc595a2179b6b01cdf855565"
               },
-              "covered": true,
-              "coveredBy": "nothing"
+              "outcome": "second-unsure"
             }
           }
         }
       },
-      "why": "A reader of DAS · Core's view of this item found its text asks nothing to automate in combat",
       "state": "triaged"
     },
     {
@@ -52691,18 +52614,19 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-t007",
-            "at": "2026-11-22T07:08:44.868Z",
-            "confidence": 0.7,
+            "by": "reread-0304-f",
+            "at": "2026-12-14T20:06:18.832Z",
+            "confidence": 0.75,
             "reading": {
-              "core": "0.290.0",
-              "sha": "7ebcedc7dfe3e429a33d67ca3bbf874345c01dcf995f7013a4e314b6b56a70f8"
+              "core": "0.304.0",
+              "sha": "63da067974ef8468f40eb536b3276e6c06ce2ca88ff32c9a978e9fe7836625a3"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
-                  "roll": "hit"
+                  "roll": "hit",
+                  "targetStatus": "poisoned"
                 },
                 "expect": {
                   "ends": "bearerTurnEnd"

@@ -82,17 +82,17 @@ A book reaches 100% here when none of its records is open: each one is automated
 
 | Code | Title | Records | DAS · Core | Pack rule played | No work needed | Open | Ready |
 |---|---|---:|---:|---:|---:|---:|---|
-| TCE | Tasha's Cauldron of Everything | 608 | 13 | 75 | 232 | 288 | `█████░░░░░` 53% |
+| TCE | Tasha's Cauldron of Everything | 608 | 10 | 75 | 232 | 291 | `█████░░░░░` 52% |
 | XDMG | Dungeon Master's Guide (2024) | 596 | 170 | 11 | 329 | 86 | `█████████░` 86% |
-| XPHB | Player's Handbook (2024) | 1464 | 600 | 25 | 714 | 125 | `█████████░` 91% |
+| XPHB | Player's Handbook (2024) | 1464 | 598 | 25 | 713 | 128 | `█████████░` 91% |
 | EFA | Eberron: Forge of the Artificer | 258 | 13 | 42 | 154 | 49 | `████████░░` 81% |
-| FRAIF | Forgotten Realms: Adventures in Faerûn | 277 | 27 | 14 | 162 | 74 | `███████░░░` 73% |
+| FRAIF | Forgotten Realms: Adventures in Faerûn | 277 | 28 | 14 | 162 | 73 | `███████░░░` 74% |
 | FRHOF | Forgotten Realms: Heroes of Faerûn | 153 | 1 | 39 | 71 | 42 | `███████░░░` 73% |
 | XMM | Monster Manual (2025) | 2147 | 314 | 162 | 1402 | 269 | `█████████░` 87% |
 | AU | Arcana Unleashed | 369 | 89 | 4 | 196 | 80 | `████████░░` 78% |
 | RHW | Ravenloft: The Horrors Within | 599 | 80 | 55 | 364 | 100 | `████████░░` 83% |
 | WOW | Dungeons & Dragons: World of Warcraft | 1028 | 71 | 100 | 641 | 216 | `████████░░` 79% |
-| **Total** | 10 books | **7499** | **1378** | **527** | **4265** | **1329** | `████████░░` 82% |
+| **Total** | 10 books | **7499** | **1374** | **527** | **4264** | **1334** | `████████░░` 82% |
 
 ### A. Published as an official Foundry VTT module
 

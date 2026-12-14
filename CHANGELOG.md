@@ -11,6 +11,10 @@
 - Monster Manual (2024): 82 features an earlier reading found beyond the engine were read once more against the engine's
   source (0.304.0); two blind readers agreed that 6 are covered (legendary uses the engine already limits and follows
   with a free attack), 76 stay open. The 9 where the readers disagreed were offered to two drafters and declined.
+- Other books on DAS · Core 0.304.0: the closed readings the new engine view made stale were reopened (Tasha's Cauldron
+  of Everything, Player's Handbook 2024, Forge of the Artificer) and read again, with the two monster features of
+  Adventures in Faerûn and the Player's Handbook whose reading had changed: 52 entries, 15 closed by two agreeing
+  readers (the engine or the data covers them), the others open again for the drafter.
 - Adventures in Faerûn: the text of two monster features corrected by the tag fix of 0.8.18 (dated as changed).
 
 ## 0.8.18 — 2026-12-14 (beta)

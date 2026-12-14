@@ -4755,10 +4755,11 @@
         }
       ],
       "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
           "by": "rule",
-          "at": "2026-11-23T06:53:27.326Z",
+          "at": "2026-12-14T20:06:17.944Z",
           "was": {
             "verdict": "entry",
             "why": "Data has no activity or effect; the extra attack on the Attack action is a combat effect the data lacks.",
@@ -4775,32 +4776,29 @@
             }
           },
           "reread": {
-            "by": "reread-s008",
-            "at": "2026-11-23T06:53:27.326Z",
-            "confidence": 0.85,
+            "by": "items-0304-e",
+            "at": "2026-12-14T20:06:17.944Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.290.0",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              "core": "0.304.0",
+              "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
             },
             "covered": true,
             "coveredBy": "engine",
-            "mechanism": "adapter/turn.mjs",
             "second": {
-              "by": "reread-t006",
-              "at": "2026-11-23T06:57:52.787Z",
+              "by": "second-0304-fe",
+              "at": "2026-12-14T20:09:26.136Z",
               "confidence": 0.85,
               "view": {
-                "core": "0.290.0",
-                "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+                "core": "0.304.0",
+                "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
               },
               "covered": true,
-              "coveredBy": "engine",
-              "mechanism": "adapter/turn.mjs"
+              "coveredBy": "engine"
             }
           }
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {

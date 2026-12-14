@@ -14410,12 +14410,12 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-21",
-            "at": "2026-12-01T09:24:52.098Z",
+            "by": "reread-0304-g",
+            "at": "2026-12-14T20:06:19.777Z",
             "confidence": 0.8,
             "reading": {
-              "core": "0.297.1",
-              "sha": "d20f10290975e807c541f1d446bd8ee72d0307df68fab5fe48ae8db0d45b8d67"
+              "core": "0.304.0",
+              "sha": "ec6d359293282f53851cb97ae23ff595a47927c5a6567dda3b4b544fe4396292"
             },
             "covered": false,
             "beyond": [
@@ -14431,16 +14431,12 @@
                   }
                 }
               }
-            ],
-            "unexpressed": [
-              "save-margin"
             ]
           }
         }
       },
       "why": "Save with disadvantage when poisoned, repeat save each turn, and a worse outcome on a bigger failure: needs a rule beyond data.",
       "hint": "beyond-engine",
-      "textChangedAt": "2026-12-14",
       "state": "triaged"
     },
     {
@@ -15305,45 +15301,47 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-fraif-004",
-          "at": "2026-11-21T19:58:32.671Z",
-          "confidence": 0.9,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-14T20:06:17.239Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Choice at the moment of a failed save to succeed instead; needs a prompt rule and a usage limit.",
+            "triaged": {
+              "by": "reader-fraif-004",
+              "at": "2026-11-21T19:58:32.671Z",
+              "confidence": 0.9,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-w12-11",
-            "at": "2026-12-01T09:24:41.073Z",
-            "confidence": 0.8,
+            "by": "items-0304-d",
+            "at": "2026-12-14T20:06:17.239Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.297.1",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              "core": "0.304.0",
+              "sha": "ebb509f57c22ff962594c633f83466b8c780b321e70f30d66b29685f868ac66f"
             },
-            "covered": false,
-            "beyond": [
-              {
-                "given": {
-                  "roll": "failedSave"
-                },
-                "expect": {
-                  "roll": {
-                    "mode": "autoSuccess",
-                    "on": "save",
-                    "for": "self"
-                  }
-                }
-              }
-            ],
-            "unexpressed": [
-              "use-time-choice"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "second-0304-fe",
+              "at": "2026-12-14T20:09:25.325Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.304.0",
+                "sha": "ebb509f57c22ff962594c633f83466b8c780b321e70f30d66b29685f868ac66f"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Choice at the moment of a failed save to succeed instead; needs a prompt rule and a usage limit.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {

@@ -3162,31 +3162,47 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-tce-002",
-          "at": "2026-11-21T20:21:40.141Z",
-          "confidence": 0.7,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-14T20:06:14.445Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Two attacks per Attack action; data lacks any effect or activity.",
+            "triaged": {
+              "by": "reader-tce-002",
+              "at": "2026-11-21T20:21:40.141Z",
+              "confidence": 0.7,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-w12-01",
-            "at": "2026-12-01T09:24:44.467Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.75,
             "view": {
-              "core": "0.297.1",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              "core": "0.304.0",
+              "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
             },
-            "covered": false,
-            "unexpressed": [
-              "follow-up-action"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "second-0304-tce",
+              "at": "2026-12-14T20:09:23.441Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.304.0",
+                "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Two attacks per Attack action; data lacks any effect or activity.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -4199,31 +4215,47 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-tce-002",
-          "at": "2026-11-21T20:21:40.141Z",
-          "confidence": 0.7,
-          "keys": [],
-          "similar": [],
+          "by": "rule",
+          "at": "2026-12-14T20:06:14.445Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Two attacks per Attack action; data lacks any effect or activity.",
+            "triaged": {
+              "by": "reader-tce-002",
+              "at": "2026-11-21T20:21:40.141Z",
+              "confidence": 0.7,
+              "keys": [],
+              "similar": []
+            }
+          },
           "reread": {
-            "by": "reread-w12-01",
-            "at": "2026-12-01T09:24:44.467Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.75,
             "view": {
-              "core": "0.297.1",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              "core": "0.304.0",
+              "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
             },
-            "covered": false,
-            "unexpressed": [
-              "follow-up-action"
-            ]
+            "covered": true,
+            "coveredBy": "engine",
+            "second": {
+              "by": "second-0304-tce",
+              "at": "2026-12-14T20:09:23.441Z",
+              "confidence": 0.85,
+              "view": {
+                "core": "0.304.0",
+                "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
+              },
+              "covered": true,
+              "coveredBy": "engine"
+            }
           }
         }
       },
-      "why": "Two attacks per Attack action; data lacks any effect or activity.",
-      "hint": "beyond-engine",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -6312,17 +6344,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-02",
-            "at": "2026-12-01T09:24:45.047Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
+                  "moment": "dealsDamage",
                   "activity": "spell"
                 },
                 "expect": {
@@ -6334,7 +6367,8 @@
               }
             ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -6387,17 +6421,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-02",
-            "at": "2026-12-01T09:24:45.047Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
+                  "moment": "dealsDamage",
                   "activity": "spell"
                 },
                 "expect": {
@@ -6409,7 +6444,8 @@
               }
             ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -6462,17 +6498,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-02",
-            "at": "2026-12-01T09:24:45.047Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
+                  "moment": "dealsDamage",
                   "activity": "spell"
                 },
                 "expect": {
@@ -6484,7 +6521,8 @@
               }
             ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -6537,17 +6575,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-02",
-            "at": "2026-12-01T09:24:45.047Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
+                  "moment": "dealsDamage",
                   "activity": "spell"
                 },
                 "expect": {
@@ -6559,7 +6598,8 @@
               }
             ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -6612,17 +6652,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-02",
-            "at": "2026-12-01T09:24:45.047Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
+                  "moment": "dealsDamage",
                   "activity": "spell"
                 },
                 "expect": {
@@ -6634,7 +6675,8 @@
               }
             ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -6687,17 +6729,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-02",
-            "at": "2026-12-01T09:24:45.047Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
+                  "moment": "dealsDamage",
                   "activity": "spell"
                 },
                 "expect": {
@@ -6709,7 +6752,8 @@
               }
             ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -6762,17 +6806,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-02",
-            "at": "2026-12-01T09:24:45.047Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
+                  "moment": "dealsDamage",
                   "activity": "spell"
                 },
                 "expect": {
@@ -6784,7 +6829,8 @@
               }
             ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -6837,17 +6883,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-02",
-            "at": "2026-12-01T09:24:45.047Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
+                  "moment": "dealsDamage",
                   "activity": "spell"
                 },
                 "expect": {
@@ -6859,7 +6906,8 @@
               }
             ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -6912,17 +6960,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-02",
-            "at": "2026-12-01T09:24:45.047Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
+                  "moment": "dealsDamage",
                   "activity": "spell"
                 },
                 "expect": {
@@ -6934,7 +6983,8 @@
               }
             ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -7566,17 +7616,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-02",
-            "at": "2026-12-01T09:24:45.047Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
+                  "moment": "dealsDamage",
                   "activity": "spell"
                 },
                 "expect": {
@@ -7588,7 +7639,8 @@
               }
             ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -8250,17 +8302,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-02",
-            "at": "2026-12-01T09:24:45.047Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
+                  "moment": "dealsDamage",
                   "activity": "spell"
                 },
                 "expect": {
@@ -8272,7 +8325,8 @@
               }
             ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -8407,16 +8461,31 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12b-01",
-            "at": "2026-12-01T09:29:05.636Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "dealsDamage",
+                  "activity": "spell"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 1,
+                    "type": "radiant"
+                  }
+                }
+              }
+            ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -8469,16 +8538,31 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12b-01",
-            "at": "2026-12-01T09:29:05.636Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "dealsDamage",
+                  "activity": "spell"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 1,
+                    "type": "radiant"
+                  }
+                }
+              }
+            ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -8531,16 +8615,31 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12b-01",
-            "at": "2026-12-01T09:29:05.636Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "dealsDamage",
+                  "activity": "spell"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 1,
+                    "type": "radiant"
+                  }
+                }
+              }
+            ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -8593,16 +8692,31 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12b-01",
-            "at": "2026-12-01T09:29:05.636Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "dealsDamage",
+                  "activity": "spell"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 1,
+                    "type": "radiant"
+                  }
+                }
+              }
+            ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -9224,16 +9338,31 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12b-01",
-            "at": "2026-12-01T09:29:05.636Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "dealsDamage",
+                  "activity": "spell"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 1,
+                    "type": "radiant"
+                  }
+                }
+              }
+            ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -9369,16 +9498,31 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12b-01",
-            "at": "2026-12-01T09:29:05.636Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "dealsDamage",
+                  "activity": "spell"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 1,
+                    "type": "radiant"
+                  }
+                }
+              }
+            ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -9431,16 +9575,31 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12b-01",
-            "at": "2026-12-01T09:29:05.636Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "fa3fb0e554eecb29dd1706ff65a3009c84f4de217c20ee22f4dd89b4ea5cb87d"
+              "core": "0.304.0",
+              "sha": "bdebdcb9d2eb3be0873f24adc3b00b25591e41a70afab9e9acc4c5515414ab03"
             },
             "covered": false,
+            "beyond": [
+              {
+                "given": {
+                  "moment": "dealsDamage",
+                  "activity": "spell"
+                },
+                "expect": {
+                  "damage": {
+                    "fraction": 1,
+                    "type": "radiant"
+                  }
+                }
+              }
+            ],
             "unexpressed": [
-              "trigger-filter"
+              "trigger-filter",
+              "use-limit"
             ]
           }
         }
@@ -14958,12 +15117,12 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-04",
-            "at": "2026-12-01T09:24:46.257Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
-              "sha": "274c5e99eef1224cf1f2d30e7eca7a29a64e432c02e39a3c961582c8d134ac80"
+              "core": "0.304.0",
+              "sha": "5b4e02983eb6484450e6944da3439c800ed4197c141d3d9145388e2f27af8d7a"
             },
             "covered": false,
             "unexpressed": [
@@ -14973,10 +15132,10 @@
         }
       },
       "why": "Data has a 4d10 heal but not the Wis bonus, the corpse restriction, 24 hour limit or condition removal.",
-      "hint": "beyond-engine",
       "sources": {
         "tcoemerUltimateM": "hand-of-ultimate-mercy"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -18183,10 +18342,11 @@
         }
       ],
       "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
           "by": "rule",
-          "at": "2026-12-01T09:24:46.856Z",
+          "at": "2026-12-14T20:06:14.445Z",
           "was": {
             "verdict": "entry",
             "why": "Bonus action for advantage on next attack, only if not moved, then speed 0 this turn; the data effect only touches speed.",
@@ -18199,22 +18359,22 @@
             }
           },
           "reread": {
-            "by": "reread-w12-05",
-            "at": "2026-12-01T09:24:46.856Z",
-            "confidence": 0.85,
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "0e893b70691d35106a47a5f4358a935201b19a6de24d74092c9bda94049f15c3"
+              "core": "0.304.0",
+              "sha": "c3dea9fcd38cac8f49a96d63f5107289a18d145907e8b94f27c2a8fb60d076a3"
             },
             "covered": true,
             "coveredBy": "engine",
             "second": {
-              "by": "reread-w12s-01",
-              "at": "2026-12-01T09:29:06.263Z",
-              "confidence": 0.8,
+              "by": "second-0304-tce",
+              "at": "2026-12-14T20:09:23.441Z",
+              "confidence": 0.85,
               "view": {
-                "core": "0.297.1",
-                "sha": "0e893b70691d35106a47a5f4358a935201b19a6de24d74092c9bda94049f15c3"
+                "core": "0.304.0",
+                "sha": "c3dea9fcd38cac8f49a96d63f5107289a18d145907e8b94f27c2a8fb60d076a3"
               },
               "covered": true,
               "coveredBy": "engine"
@@ -18222,7 +18382,6 @@
           }
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "hint": "core-generic",
       "state": "triaged"
     },
@@ -18272,26 +18431,25 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-05",
-            "at": "2026-12-01T09:24:46.856Z",
-            "confidence": 0.8,
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.297.1",
-              "sha": "8220de38705ceb94d68db62d0e170fe2fd16349a25aa2da1c3270b13d2f2ed5e"
+              "core": "0.304.0",
+              "sha": "4423d5d5907cc78f83627528b202d2c2b049dd783274784076ecceee9cc26bfa"
             },
             "covered": false,
             "unexpressed": [
-              "trigger-filter",
               "no-key"
             ]
           }
         }
       },
       "why": "Form grants fly and attacker disadvantage, creature pass-through and end-of-turn force damage; data only carries speed keys.",
-      "hint": "beyond-engine",
       "sources": {
         "tcoephaGhostWalk": "ghost-walk"
       },
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -20475,17 +20633,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-05",
-            "at": "2026-12-01T09:24:46.856Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.85,
             "view": {
-              "core": "0.297.1",
-              "sha": "858b7b5ca6e2a01c1eda572d8609a4d747d90622c39f30c2f1788f2f4c6216d7"
+              "core": "0.304.0",
+              "sha": "6dfa64b55faf9d99f85d9eac84eb9695f8f2f420870202832294cf040a842e8e"
             },
             "covered": false,
             "unexpressed": [
+              "no-key",
               "use-time-choice",
-              "no-key"
+              "ongoing-effect"
             ]
           }
         }
@@ -23770,16 +23929,15 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-06",
-            "at": "2026-12-01T09:24:47.517Z",
-            "confidence": 0.85,
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              "core": "0.304.0",
+              "sha": "4b258d58cedfac1c3de2258fd3c4d6dd069fd69e2b3dccec7af5ded342be2787"
             },
             "covered": false,
             "unexpressed": [
-              "follow-up-action",
               "use-time-choice"
             ]
           }
@@ -26591,6 +26749,8 @@
         }
       ],
       "verdict": "entry",
+      "why": "Extra force damage per charge spent chosen on a melee hit; choice at use time beyond data",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
           "by": "reader-tce-007",
@@ -26599,23 +26759,45 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-07",
-            "at": "2026-12-01T09:24:48.171Z",
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
             "confidence": 0.75,
             "view": {
-              "core": "0.297.1",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              "core": "0.304.0",
+              "sha": "5b6f1380710dbabf68ee69ee1cf0a47664f4b34bd84a58e9a82b6740434975bb"
             },
-            "covered": false,
-            "unexpressed": [
-              "no-key",
-              "use-time-choice"
-            ]
+            "covered": true,
+            "coveredBy": "data",
+            "second": {
+              "by": "second-0304-tce",
+              "at": "2026-12-14T20:09:23.441Z",
+              "confidence": 0.75,
+              "view": {
+                "core": "0.304.0",
+                "sha": "5b6f1380710dbabf68ee69ee1cf0a47664f4b34bd84a58e9a82b6740434975bb"
+              },
+              "covered": false,
+              "beyond": [
+                {
+                  "given": {
+                    "roll": "hit",
+                    "activity": "melee"
+                  },
+                  "expect": {
+                    "damage": {
+                      "fraction": 1,
+                      "type": "force"
+                    }
+                  }
+                }
+              ],
+              "unexpressed": [
+                "use-time-choice"
+              ]
+            }
           }
         }
       },
-      "why": "Extra force damage per charge spent chosen on a melee hit; choice at use time beyond data",
-      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -27107,18 +27289,19 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-07",
-            "at": "2026-12-01T09:24:48.171Z",
-            "confidence": 0.75,
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "2b90bb6dffe964e763c20d829ca2be1c37f517a993e0cb6c107f90b8d44a421e"
+              "core": "0.304.0",
+              "sha": "d58e7098bb455cda9f1199b7845742b21beea15851bb94a0d4725d1a88bcd338"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
-                  "targetType": "fiend"
+                  "targetType": "fiend",
+                  "activity": "spell"
                 },
                 "expect": {
                   "roll": {
@@ -27130,7 +27313,8 @@
               }
             ],
             "unexpressed": [
-              "no-key"
+              "no-key",
+              "target-state"
             ]
           }
         }
@@ -27282,24 +27466,25 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-07",
-            "at": "2026-12-01T09:24:48.171Z",
-            "confidence": 0.75,
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+              "core": "0.304.0",
+              "sha": "e28ce7507d2000ef2d4fb887422260092ded38afa64cfdd02c9b84b7295793fc"
             },
             "covered": false,
             "beyond": [
               {
                 "given": {
+                  "moment": "enemySaves",
                   "activity": "spell"
                 },
                 "expect": {
                   "roll": {
                     "mode": "disadvantage",
                     "on": "save",
-                    "for": "target"
+                    "for": "enemy"
                   }
                 }
               }
@@ -30201,18 +30386,18 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-07",
-            "at": "2026-12-01T09:24:48.171Z",
-            "confidence": 0.8,
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
+            "confidence": 0.85,
             "view": {
-              "core": "0.297.1",
-              "sha": "4bfdb123dfb439cccd0eb9837aba9f205719034d6287f2248741f5501c5fdce4"
+              "core": "0.304.0",
+              "sha": "e28ce7507d2000ef2d4fb887422260092ded38afa64cfdd02c9b84b7295793fc"
             },
             "covered": false,
             "unexpressed": [
-              "table-ruling",
+              "no-key",
               "use-time-choice",
-              "no-key"
+              "table-ruling"
             ]
           }
         }
@@ -35036,48 +35221,42 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "core",
+      "verdict": "entry",
+      "why": "Adds a spent die to a stealth check or initiative roll at the moment of use; data has a bonus effect and a use but no roll-time choice.",
+      "hint": "beyond-engine",
       "evidence": {
         "triaged": {
-          "by": "rule",
-          "at": "2026-12-01T09:24:48.805Z",
-          "was": {
-            "verdict": "entry",
-            "why": "Adds a spent die to a stealth check or initiative roll at the moment of use; data has a bonus effect and a use but no roll-time choice.",
-            "triaged": {
-              "by": "reader-tce-010",
-              "at": "2026-11-21T20:21:43.680Z",
-              "confidence": 0.75,
-              "keys": [],
-              "similar": []
-            }
-          },
+          "by": "reader-tce-010",
+          "at": "2026-11-21T20:21:43.680Z",
+          "confidence": 0.75,
+          "keys": [],
+          "similar": [],
           "reread": {
-            "by": "reread-w12-08",
-            "at": "2026-12-01T09:24:48.805Z",
-            "confidence": 0.75,
+            "by": "items-0304-a",
+            "at": "2026-12-14T20:06:14.445Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
-              "sha": "d457a29ee6e64f1e6c2ec409fdb917e96b4e13896677f56251f09a2b58d7006d"
+              "core": "0.304.0",
+              "sha": "a1460380ea91d5c908faa70edf5d766f5d0597700a42d6565cc7bc257a6222c9"
             },
             "covered": true,
             "coveredBy": "engine",
             "second": {
-              "by": "reread-w12s-01",
-              "at": "2026-12-01T09:29:06.263Z",
-              "confidence": 0.75,
+              "by": "second-0304-tce",
+              "at": "2026-12-14T20:09:23.441Z",
+              "confidence": 0.7,
               "view": {
-                "core": "0.297.1",
-                "sha": "d457a29ee6e64f1e6c2ec409fdb917e96b4e13896677f56251f09a2b58d7006d"
+                "core": "0.304.0",
+                "sha": "a1460380ea91d5c908faa70edf5d766f5d0597700a42d6565cc7bc257a6222c9"
               },
-              "covered": true,
-              "coveredBy": "engine"
+              "covered": false,
+              "unexpressed": [
+                "no-key"
+              ]
             }
           }
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
-      "hint": "core-generic",
       "state": "triaged"
     },
     {
@@ -35297,48 +35476,41 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "core",
+      "verdict": "entry",
+      "why": "Swap places with a willing creature without opportunity attacks, then a die-sized AC bonus chosen for self or ally until next turn; data has fixed AC effects only.",
       "evidence": {
         "triaged": {
-          "by": "rule",
-          "at": "2026-12-01T09:24:48.805Z",
-          "was": {
-            "verdict": "entry",
-            "why": "Swap places with a willing creature without opportunity attacks, then a die-sized AC bonus chosen for self or ally until next turn; data has fixed AC effects only.",
-            "triaged": {
-              "by": "reader-tce-010",
-              "at": "2026-11-21T20:21:43.680Z",
-              "confidence": 0.8,
-              "keys": [],
-              "similar": []
-            }
-          },
+          "by": "reader-tce-010",
+          "at": "2026-11-21T20:21:43.680Z",
+          "confidence": 0.8,
+          "keys": [],
+          "similar": [],
           "reread": {
-            "by": "reread-w12-08",
-            "at": "2026-12-01T09:24:48.805Z",
+            "by": "items-0304-b",
+            "at": "2026-12-14T20:06:15.387Z",
             "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
-              "sha": "53f5140abd81467b36b40eac57fcaa3c4db05951d0f164f1d95be2ab7fa47855"
+              "core": "0.304.0",
+              "sha": "8e96ec565110ee5406113eb42d6b654520a02bd6e4d6392d4dd12811a6dc5ec4"
             },
-            "covered": true,
-            "coveredBy": "engine",
-            "second": {
-              "by": "reread-w12s-01",
-              "at": "2026-12-01T09:29:06.263Z",
-              "confidence": 0.7,
-              "view": {
-                "core": "0.297.1",
-                "sha": "53f5140abd81467b36b40eac57fcaa3c4db05951d0f164f1d95be2ab7fa47855"
-              },
-              "covered": true,
-              "coveredBy": "engine"
-            }
+            "covered": false,
+            "beyond": [
+              {
+                "given": {},
+                "expect": {
+                  "uses": {
+                    "spent": 1
+                  }
+                }
+              }
+            ],
+            "unexpressed": [
+              "no-key"
+            ]
           }
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
-      "hint": "core-generic",
+      "hint": "beyond-engine",
       "state": "triaged"
     },
     {
@@ -35751,39 +35923,33 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "core",
+      "verdict": "entry",
+      "why": "Spend a die to add to certain Charisma checks at use time; data has only a bare use.",
+      "hint": "core-generic",
       "evidence": {
         "triaged": {
-          "by": "rule",
-          "at": "2026-12-01T09:24:48.805Z",
-          "was": {
-            "verdict": "entry",
-            "why": "Spend a die to add to certain Charisma checks at use time; data has only a bare use.",
-            "triaged": {
-              "by": "reader-tce-010",
-              "at": "2026-11-21T20:21:43.680Z",
-              "confidence": 0.75,
-              "keys": [],
-              "similar": []
-            }
-          },
+          "by": "reader-tce-010",
+          "at": "2026-11-21T20:21:43.680Z",
+          "confidence": 0.75,
+          "keys": [],
+          "similar": [],
           "reread": {
-            "by": "reread-w12-08",
-            "at": "2026-12-01T09:24:48.805Z",
-            "confidence": 0.8,
+            "by": "items-0304-b",
+            "at": "2026-12-14T20:06:15.387Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.297.1",
-              "sha": "e8752761e5e99bf75539b4d7ad43890ccc03b71cccbecd7b09c3d41f875cc670"
+              "core": "0.304.0",
+              "sha": "df3a523b85ab4234139e66d5b0fe09ee5301353b209f9590b031928b59718e78"
             },
             "covered": true,
-            "coveredBy": "engine",
+            "coveredBy": "nothing",
             "second": {
-              "by": "reread-w12s-01",
-              "at": "2026-12-01T09:29:06.263Z",
-              "confidence": 0.8,
+              "by": "second-0304-tce",
+              "at": "2026-12-14T20:09:23.441Z",
+              "confidence": 0.75,
               "view": {
-                "core": "0.297.1",
-                "sha": "e8752761e5e99bf75539b4d7ad43890ccc03b71cccbecd7b09c3d41f875cc670"
+                "core": "0.304.0",
+                "sha": "df3a523b85ab4234139e66d5b0fe09ee5301353b209f9590b031928b59718e78"
               },
               "covered": true,
               "coveredBy": "engine"
@@ -35791,8 +35957,6 @@
           }
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
-      "hint": "core-generic",
       "state": "triaged"
     },
     {
@@ -37929,48 +38093,18 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "core",
+      "verdict": "entry",
+      "why": "Reroll a missed spell attack for 2 sorcery points; data has only a cost-bearing utility.",
+      "hint": "core-generic",
       "evidence": {
         "triaged": {
-          "by": "rule",
-          "at": "2026-12-01T09:24:48.805Z",
-          "was": {
-            "verdict": "entry",
-            "why": "Reroll a missed spell attack for 2 sorcery points; data has only a cost-bearing utility.",
-            "triaged": {
-              "by": "reader-tce-010",
-              "at": "2026-11-21T20:21:43.680Z",
-              "confidence": 0.8,
-              "keys": [],
-              "similar": []
-            }
-          },
-          "reread": {
-            "by": "reread-w12-08",
-            "at": "2026-12-01T09:24:48.805Z",
-            "confidence": 0.8,
-            "view": {
-              "core": "0.297.1",
-              "sha": "a7ece407f73239fcfbdc5a5fe93ce5449460e3f2f152e7f7fcfe1a2e0b494687"
-            },
-            "covered": true,
-            "coveredBy": "engine",
-            "second": {
-              "by": "reread-w12s-01",
-              "at": "2026-12-01T09:29:06.263Z",
-              "confidence": 0.75,
-              "view": {
-                "core": "0.297.1",
-                "sha": "a7ece407f73239fcfbdc5a5fe93ce5449460e3f2f152e7f7fcfe1a2e0b494687"
-              },
-              "covered": true,
-              "coveredBy": "engine"
-            }
-          }
+          "by": "reader-tce-010",
+          "at": "2026-11-21T20:21:43.680Z",
+          "confidence": 0.8,
+          "keys": [],
+          "similar": []
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
-      "hint": "core-generic",
       "state": "triaged"
     },
     {
@@ -38303,39 +38437,33 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "core",
+      "verdict": "entry",
+      "why": "Spend a superiority die to add to certain Int/Wis checks at use time; data has a bare use.",
+      "hint": "core-generic",
       "evidence": {
         "triaged": {
-          "by": "rule",
-          "at": "2026-12-01T09:24:48.805Z",
-          "was": {
-            "verdict": "entry",
-            "why": "Spend a superiority die to add to certain Int/Wis checks at use time; data has a bare use.",
-            "triaged": {
-              "by": "reader-tce-010",
-              "at": "2026-11-21T20:21:43.680Z",
-              "confidence": 0.75,
-              "keys": [],
-              "similar": []
-            }
-          },
+          "by": "reader-tce-010",
+          "at": "2026-11-21T20:21:43.680Z",
+          "confidence": 0.75,
+          "keys": [],
+          "similar": [],
           "reread": {
-            "by": "reread-w12-08",
-            "at": "2026-12-01T09:24:48.805Z",
-            "confidence": 0.8,
+            "by": "items-0304-b",
+            "at": "2026-12-14T20:06:15.387Z",
+            "confidence": 0.75,
             "view": {
-              "core": "0.297.1",
-              "sha": "08733f27341ad757b8759861f88130f88769dece9d33018ae1df5eef356a0f5f"
+              "core": "0.304.0",
+              "sha": "cdb6c464239a98e452c75890373d1e999fd42c1a097cf606e320df4e0e33a128"
             },
             "covered": true,
-            "coveredBy": "engine",
+            "coveredBy": "nothing",
             "second": {
-              "by": "reread-w12s-01",
-              "at": "2026-12-01T09:29:06.263Z",
-              "confidence": 0.8,
+              "by": "second-0304-tce",
+              "at": "2026-12-14T20:09:23.441Z",
+              "confidence": 0.75,
               "view": {
-                "core": "0.297.1",
-                "sha": "08733f27341ad757b8759861f88130f88769dece9d33018ae1df5eef356a0f5f"
+                "core": "0.304.0",
+                "sha": "cdb6c464239a98e452c75890373d1e999fd42c1a097cf606e320df4e0e33a128"
               },
               "covered": true,
               "coveredBy": "engine"
@@ -38343,8 +38471,6 @@
           }
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
-      "hint": "core-generic",
       "state": "triaged"
     },
     {
@@ -38427,10 +38553,11 @@
         }
       ],
       "verdict": "core",
+      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "evidence": {
         "triaged": {
           "by": "rule",
-          "at": "2026-12-01T09:24:49.415Z",
+          "at": "2026-12-14T20:06:15.387Z",
           "was": {
             "verdict": "entry",
             "why": "Spend a sorcery point to change spell damage type at cast time among listed types; data has a bare cost utility.",
@@ -38443,22 +38570,22 @@
             }
           },
           "reread": {
-            "by": "reread-w12-09",
-            "at": "2026-12-01T09:24:49.415Z",
-            "confidence": 0.8,
+            "by": "items-0304-b",
+            "at": "2026-12-14T20:06:15.387Z",
+            "confidence": 0.7,
             "view": {
-              "core": "0.297.1",
-              "sha": "6f4f4f61d3f91bf04d7e4f846b8fa905f0e1d578574bdf2d66e0ef83ccd8cf19"
+              "core": "0.304.0",
+              "sha": "634027293b24053f494e439720f900ccdfd4d4e213c4f6bc7c3cc1357e8e5e5e"
             },
             "covered": true,
             "coveredBy": "engine",
             "second": {
-              "by": "reread-w12s-01",
-              "at": "2026-12-01T09:29:06.263Z",
-              "confidence": 0.8,
+              "by": "second-0304-tce",
+              "at": "2026-12-14T20:09:23.441Z",
+              "confidence": 0.75,
               "view": {
-                "core": "0.297.1",
-                "sha": "6f4f4f61d3f91bf04d7e4f846b8fa905f0e1d578574bdf2d66e0ef83ccd8cf19"
+                "core": "0.304.0",
+                "sha": "634027293b24053f494e439720f900ccdfd4d4e213c4f6bc7c3cc1357e8e5e5e"
               },
               "covered": true,
               "coveredBy": "engine"
@@ -38466,7 +38593,6 @@
           }
         }
       },
-      "why": "DAS · Core has its own rule for this item and a reader found it does all the text asks in combat",
       "state": "triaged"
     },
     {
@@ -38965,19 +39091,23 @@
           "keys": [],
           "similar": [],
           "reread": {
-            "by": "reread-w12-09",
-            "at": "2026-12-01T09:24:49.415Z",
-            "confidence": 0.75,
+            "by": "items-0304-b",
+            "at": "2026-12-14T20:06:15.387Z",
+            "confidence": 0.8,
             "view": {
-              "core": "0.297.1",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+              "core": "0.304.0",
+              "sha": "f2bd267cc39954d367729cfff307145f9dc7763bc63ca61efc2672d57361830f"
             },
             "covered": false,
             "beyond": [
               {
-                "given": {},
+                "given": {
+                  "moment": "isDamaged"
+                },
                 "expect": {
-                  "ends": "isDamaged"
+                  "condition": {
+                    "ended": "unconscious"
+                  }
                 }
               }
             ],
