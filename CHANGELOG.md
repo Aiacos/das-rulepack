@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+## 0.8.14 — 2026-12-14 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). 553 rules (491 played, 62 validated only).
+
+- Three drafts that waited in the review queue are withdrawn and written again as engineered rules, each played on
+  DAS · Core 0.303.0: Cursed Bullet (Lord Godfrey, World of Warcraft), Grasping Root (Tree Blight, 2025 Monster Manual),
+  both unchanged, and Consume (Spore of Moander, Forgotten Realms), now the free drag of a Large captive: its earlier
+  triggers repeated the engine or moved nothing.
+- Two drafts are withdrawn and not replaced, the engine already does what they said: Dominate Mind (Aboleth) and Tentacle
+  (Giant Squid).
+
 ## 0.8.13 — 2026-12-14 (beta)
 
 Checked against DAS · Core 0.303.0 (suite and gates). 550 rules (488 played, 62 validated only).

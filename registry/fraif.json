@@ -17273,34 +17273,26 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-w13-23",
-          "at": "2026-12-01T09:53:56.679Z",
-          "core": "0.297.1",
-          "rule": "83b3e6083951926b3760b6df01179423f9cb45f568711e4db27d5bc0a389a562",
-          "person": true,
-          "because": "triggers"
-        },
         "reading": {
-          "at": "2026-12-14T01:32:22.721Z",
+          "at": "2026-12-14T03:36:05.659Z",
           "core": "0.303.0",
-          "rule": "83b3e6083951926b3760b6df01179423f9cb45f568711e4db27d5bc0a389a562",
+          "rule": "0f1d6ec66f9eb83dca2e8453665b4604c5ee0abc7834fc3b0dfb7400f7e48d3b",
           "item": "5796a24a8acbb974c7537bfc0112be904c66d2dac454069bf2248257818a94f2",
           "delta": [
-            "triggers"
+            "grappleSize"
           ],
           "same": [],
           "changes": [],
-          "triggers": "superset",
+          "triggers": "none",
           "original": "consume",
           "carried": [],
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-12T10:55:13.615Z",
+          "at": "2026-12-14T03:36:05.659Z",
           "core": "0.303.0",
-          "rule": "83b3e6083951926b3760b6df01179423f9cb45f568711e4db27d5bc0a389a562",
-          "emits": "e10de9768083f33a65c3bbe86f56b44d3bebaa55ab24321f251ad075965ace72",
+          "rule": "0f1d6ec66f9eb83dca2e8453665b4604c5ee0abc7834fc3b0dfb7400f7e48d3b",
+          "emits": "6a0e13d8c82b396ec10536bcc75b52c3c9c5af86bd31d1120ff378d45fcdbf7b",
           "passed": [
             "schema",
             "validator",
@@ -17312,6 +17304,14 @@
           "items": {
             "official": "5796a24a8acbb974c7537bfc0112be904c66d2dac454069bf2248257818a94f2"
           }
+        },
+        "played": {
+          "at": "2026-12-14T03:41:45.167Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "fraif/fraif-monster-spore-of-moander-action-consume",
+          "client": "gm",
+          "rule": "0f1d6ec66f9eb83dca2e8453665b4604c5ee0abc7834fc3b0dfb7400f7e48d3b"
         }
       },
       "why": "Grapple with escape DC, start-of-turn damage, creature capacity limit, moving captives along.",
@@ -17321,107 +17321,23 @@
       },
       "rule": {
         "handledIn": "table",
-        "adds": "A failed save drags a Large or smaller target 5 feet into the spore.",
+        "adds": "The spore drags a creature it holds, a Large one included, at no extra cost of movement.",
         "entry": {
-          "triggers": [
-            {
-              "on": "originTurnStart",
-              "via": "effect",
-              "do": [
-                {
-                  "type": "damage",
-                  "to": "bearer",
-                  "activity": "Kbt2ns83MHggllvg"
-                }
-              ]
-            },
-            {
-              "on": "failedSave",
-              "if": {
-                "target.sizeAtMost": "lg"
-              },
-              "do": [
-                {
-                  "type": "move",
-                  "mode": "pull",
-                  "distance": 5,
-                  "units": "ft"
-                }
-              ]
-            }
-          ]
+          "grappleSize": {
+            "dragFree": 5
+          }
         },
         "origins": [
           "official"
         ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave",
-              "targetSizeAtMost": "lg"
-            },
-            "expect": {
-              "move": {
-                "mode": "pull",
-                "distance": 5
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "grappled"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "blinded"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "restrained"
-              }
-            }
-          },
-          {
-            "given": {
-              "moment": "originTurnStart"
-            },
-            "expect": {
-              "damage": {
-                "fraction": 1,
-                "type": "acid"
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 2
-          },
-          {
-            "unexpressed": "use-limit",
-            "count": 1
-          }
-        ],
+        "engineered": {
+          "by": "engineer-opus-fraif-rb1-01",
+          "at": "2026-12-14T03:35:55.915Z",
+          "leavesNote": "Moving the victim into the spore's own space, the cap of one Large or nine Medium held at once, and refusing a target above Large stay with the GM."
+        },
         "origin": "Spore of Moander"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "fraif:monster:spore-of-moander/action/multiattack",

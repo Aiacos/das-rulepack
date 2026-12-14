@@ -863,7 +863,7 @@
       "edition": "2024",
       "owner": "Aboleth",
       "section": "action",
-      "identifier": "xmm-aboleth-dominate-mind",
+      "identifier": "dominate-mind",
       "page": 12,
       "srd": true,
       "text": {
@@ -900,8 +900,7 @@
           ],
           "data": {
             "sha256": "16ba15ecacad0952eac7142cc88fd7f035969e1e41065c10539ce0b74227535a"
-          },
-          "identifierDiffers": true
+          }
         },
         {
           "origin": "plutonium",
@@ -938,117 +937,11 @@
               }
             ]
           }
-        },
-        "drafted": {
-          "by": "drafter-k001",
-          "at": "2026-11-22T22:21:10.880Z",
-          "core": "0.290.0",
-          "rule": "07d0ae021deaad2a8222f9962cde847eeafcceeab686f860678c831f61c3ccc1",
-          "redrafted": true
-        },
-        "reading": {
-          "at": "2026-12-14T01:32:23.440Z",
-          "core": "0.303.0",
-          "rule": "07d0ae021deaad2a8222f9962cde847eeafcceeab686f860678c831f61c3ccc1",
-          "item": "130f98a4adc959db1b714b3af0df861f42511104896d78b1c7107e2b93887a75",
-          "delta": [
-            "triggers"
-          ],
-          "same": [],
-          "changes": [],
-          "triggers": "superset",
-          "original": "dominate-mind",
-          "carried": [
-            "choice"
-          ],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-12T10:55:14.028Z",
-          "core": "0.303.0",
-          "rule": "07d0ae021deaad2a8222f9962cde847eeafcceeab686f860678c831f61c3ccc1",
-          "emits": "91692169b991b74e815d378cf50512037dd31bc3cbdc155bbf0e58ef7b0af369",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "130f98a4adc959db1b714b3af0df861f42511104896d78b1c7107e2b93887a75"
-          }
         }
       },
       "why": "Charm with repeated save whenever damaged and after distance and time; control and range-based conditions exceed the data",
       "hint": "beyond-engine",
-      "sources": {
-        "yiiKNaJ2svcUWqLi": "xmm-aboleth-dominate-mind"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "A failed save leaves the target charmed; it saves again each time it is damaged.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "isDamaged",
-              "via": "effect",
-              "do": [
-                {
-                  "type": "resave"
-                }
-              ]
-            },
-            {
-              "on": "failedSave",
-              "do": [
-                {
-                  "type": "status",
-                  "status": "charmed"
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "condition": {
-                "applied": "charmed"
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          },
-          {
-            "unexpressed": "death-trigger",
-            "count": 1
-          },
-          {
-            "unexpressed": "out-of-combat",
-            "count": 2
-          }
-        ],
-        "uncovered": [
-          {
-            "origin": "ddb-importer",
-            "because": "DDB Importer monster features: world ids and generic identifiers"
-          }
-        ],
-        "origin": "Aboleth"
-      },
-      "state": "gated"
+      "state": "triaged"
     },
     {
       "key": "xmm:monster:aboleth/action/multiattack",
@@ -72487,7 +72380,7 @@
       "edition": "2024",
       "owner": "Giant Squid",
       "section": "action",
-      "identifier": "xmm-giant-squid-tentacle",
+      "identifier": "tentacle",
       "page": 360,
       "srd": false,
       "text": {
@@ -72510,8 +72403,7 @@
           ],
           "data": {
             "sha256": "9a4816b2fb94ba5406a448f18f840ed580ef1c99b577b33c705c8d31b07439ff"
-          },
-          "embeddedShared": true
+          }
         },
         {
           "origin": "plutonium",
@@ -72550,131 +72442,11 @@
             ],
             "restated": true
           }
-        },
-        "drafted": {
-          "by": "drafter-w13-42",
-          "at": "2026-12-01T09:56:16.444Z",
-          "core": "0.297.1",
-          "rule": "968fede48c4ae35fce2982f715afb327d3b811d99df2429aa90d0581a8abd0df",
-          "person": true,
-          "because": "actionEnds"
-        },
-        "reading": {
-          "at": "2026-12-14T01:32:23.729Z",
-          "core": "0.303.0",
-          "rule": "968fede48c4ae35fce2982f715afb327d3b811d99df2429aa90d0581a8abd0df",
-          "item": "9a4816b2fb94ba5406a448f18f840ed580ef1c99b577b33c705c8d31b07439ff",
-          "delta": [
-            "actionEnds",
-            "triggers"
-          ],
-          "same": [],
-          "changes": [],
-          "triggers": "superset",
-          "original": "tentacle",
-          "carried": [],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-12T10:55:14.217Z",
-          "core": "0.303.0",
-          "rule": "968fede48c4ae35fce2982f715afb327d3b811d99df2429aa90d0581a8abd0df",
-          "emits": "4c75c889c3649f4fa3c79055d08712678f06a5ff387eaa5728afdd0ae2f56ac0",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "9a4816b2fb94ba5406a448f18f840ed580ef1c99b577b33c705c8d31b07439ff"
-          }
         }
       },
       "why": "Grapple limited by size with escape DC, plus a pull of 10 feet; data has only plain grappled effect.",
       "hint": "beyond-engine",
-      "sources": {
-        "mmGiantSquid0000.mmTentacle000000": "xmm-giant-squid-tentacle"
-      },
-      "rule": {
-        "handledIn": "table",
-        "adds": "A hit grapples a Huge or smaller target, which can break free with a check.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "hit",
-              "if": {
-                "target.sizeAtMost": "huge"
-              },
-              "do": [
-                {
-                  "type": "move",
-                  "mode": "pull",
-                  "distance": 10,
-                  "units": "ft",
-                  "upTo": true
-                }
-              ]
-            },
-            {
-              "on": "hit",
-              "if": {
-                "target.sizeAtMost": "huge"
-              },
-              "do": [
-                {
-                  "type": "status",
-                  "status": "grappled"
-                }
-              ]
-            }
-          ],
-          "actionEnds": {
-            "KxcWsIHohpNmagLJ": {
-              "by": "bearer",
-              "roll": "check"
-            }
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "assert": [
-          {
-            "given": {
-              "roll": "hit",
-              "targetSizeAtMost": "huge"
-            },
-            "expect": {
-              "condition": {
-                "applied": "grappled"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "hit",
-              "targetSizeAtMost": "huge"
-            },
-            "expect": {
-              "move": {
-                "mode": "pull",
-                "distance": 10
-              }
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          }
-        ],
-        "origin": "Giant Squid"
-      },
-      "state": "gated"
+      "state": "triaged"
     },
     {
       "key": "xmm:monster:giant-squid/reaction/ink-cloud",
@@ -148573,19 +148345,10 @@
           "keys": [],
           "similar": []
         },
-        "drafted": {
-          "by": "drafter-r001",
-          "at": "2026-11-22T08:48:03.266Z",
-          "core": "0.290.0",
-          "rule": "e9315bb58511848cbda5f2a47e645a8565309d17fc163e940c8a65caee2b71f4",
-          "person": true,
-          "because": "triggers",
-          "redrafted": true
-        },
         "reading": {
-          "at": "2026-12-14T01:32:23.996Z",
+          "at": "2026-12-14T03:35:50.463Z",
           "core": "0.303.0",
-          "rule": "e9315bb58511848cbda5f2a47e645a8565309d17fc163e940c8a65caee2b71f4",
+          "rule": "8da60bc7295c4ce16f09d8d86285c3b911db9c520a113f908dc10ff823c8c103",
           "item": "268b521fc5a619d98d6585359cf9df05c04a1f63e9852c69396da987232c0978",
           "delta": [
             "triggers"
@@ -148598,10 +148361,10 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-12T10:55:14.374Z",
+          "at": "2026-12-14T03:35:50.463Z",
           "core": "0.303.0",
-          "rule": "e9315bb58511848cbda5f2a47e645a8565309d17fc163e940c8a65caee2b71f4",
-          "emits": "4cc2ddf95559a5834a02c43fd08f52287e47debb335fb5da5a1cf186f247d76e",
+          "rule": "8da60bc7295c4ce16f09d8d86285c3b911db9c520a113f908dc10ff823c8c103",
+          "emits": "2f9a225596220db08411dd555383658246f695f7d2d1b6597036e7b9cc0f5c05",
           "passed": [
             "schema",
             "validator",
@@ -148613,6 +148376,14 @@
           "items": {
             "official": "268b521fc5a619d98d6585359cf9df05c04a1f63e9852c69396da987232c0978"
           }
+        },
+        "played": {
+          "at": "2026-12-14T03:45:23.446Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-tree-blight-action-grasping-root",
+          "client": "gm",
+          "rule": "8da60bc7295c4ce16f09d8d86285c3b911db9c520a113f908dc10ff823c8c103"
         }
       },
       "why": "Pull toward the monster, grapple, damage at start of the held target's turns; data lacks pull and timing.",
@@ -148621,7 +148392,7 @@
       },
       "rule": {
         "handledIn": "table",
-        "adds": "A failed save drags the target 10 feet toward the blight, besides the grapple and its per-turn damage.",
+        "adds": "On a failed save the victim is dragged two squares toward the blight, and while held it takes the root damage as each of its turns begins.",
         "entry": {
           "triggers": [
             {
@@ -148651,22 +148422,14 @@
         "origins": [
           "official"
         ],
-        "assert": [
-          {
-            "given": {
-              "roll": "failedSave"
-            },
-            "expect": {
-              "move": {
-                "mode": "pull",
-                "distance": 10
-              }
-            }
-          }
-        ],
+        "engineered": {
+          "by": "engineer-opus-xmm-rb1-01",
+          "at": "2026-12-14T03:35:39.490Z",
+          "leavesNote": "The GM may choose a shorter drag than the full two squares; the limit of six held creatures and the need to see the victim stay with the table."
+        },
         "origin": "Tree Blight"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xmm:monster:tree-blight/action/multiattack",

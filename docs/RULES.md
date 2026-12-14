@@ -262,6 +262,7 @@ Published as an official Foundry VTT module (`dnd-adventures-faerun`).
 | Inspiring Presence (Queen Forfallen) | Monster feature | p.271 | Allies within 30 feet of the queen, not the queen herself, carry an aura copy giving Advantage on attack rolls; it is off while she is Incapacitated. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Her choice is read as all her allies: a GM who wants to leave an ally out, or to include a non-allied creature, does so by hand. | table | Played |
 | Deathly Teleport (Sammaster (Lich Form)) | Monster feature | p.276 | Using the action teleports him up to 60 feet to a space he picks. Partial: 1 expectation left to the table (no-key 1). Carries over 1 engine key (magical). | table, partial | Validated |
 | Time-Warping Breath (Spirit Dragon Wyrmling) | Monster feature | p.277 | A creature still slowed by an earlier exhalation of the same wyrmling is left out of a new one: no save is rolled and nothing new lands on it. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. | table | Played |
+| Consume (Spore of Moander) | Monster feature | p.280 | The spore drags a creature it holds, a Large one included, at no extra cost of movement. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Moving the victim into the spore's own space, the cap of one Large or nine Medium held at once, and refusing a target above Large stay with the GM. | table | Played |
 | Disrupt Life (Valindra Shadowmantle) | Monster feature | p.283 | Undead creatures caught in the necrotic emanation are left out entirely: they roll no save and take no damage. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. | table | Played |
 | Stinger (Wyvern or Hybrid Form Only) (Werewyvern) | Monster feature | p.284 | Only a humanoid that fails the follow-up save is cursed; a humanoid that saves is marked immune for a day and later failures leave it uncursed. The sting's poison still lands on anyone. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: A cursed target that drops to 0 HP turning into a werewyvern with 20 HP is done by the GM; the immunity mark covers every werewyvern, not only the one that stung. | table | Played |
 | Stoke Paranoia (Zlan) | Monster feature | p.287 | The charm this legendary action places ends on every bearer as soon as Zlan drops to 0 HP, not only after its minute. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Disadvantage on the save for a target holding or wearing chardalyn, the charmed target treating no one as an ally, and the lockout until Zlan's next turn are left to the GM. | table | Played |
@@ -289,7 +290,6 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Legendary Resistance (Karas Chembryl) | Monster feature | p.263 | Held: reviewer could not express it |
 | Legendary Resistance (Sammaster (Dracolich Form)) | Monster feature | p.275 | Held: reviewer could not express it |
 | Legendary Resistance (Sammaster (Lich Form)) | Monster feature | p.276 | Held: reviewer could not express it |
-| Consume (Spore of Moander) | Monster feature | p.280 | Held: review disagrees |
 | Flyby (Swan Form Only) (Swanmay) | Monster feature | p.281 | Held: reviewer could not express it |
 | Legendary Resistance (Valindra Shadowmantle) | Monster feature | p.283 | Held: reviewer could not express it |
 | Aura of Dread (Zhentilar Paladin of Bane) | Monster feature | p.285 | Held: reviewer unsure |
@@ -449,6 +449,7 @@ Published as an official Foundry VTT module (`dnd-monster-manual`).
 | Heart Sight (Sprite) | Monster feature | p.298 | Celestial, fiend and undead targets fail the save outright. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Partial: 1 expectation left to the table (out-of-combat 1). | table, partial | Validated |
 | Swarm of Proboscises (Swarm of Stirges) | Monster feature | p.299 | The hit grapples only a Medium or smaller target that stands in the swarm's own space. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The damage while grappled and the escape are the engine's and the item's. | table | Played |
 | Animate Trees (Treant) | Monster feature | p.308 | An animated tree acts right after the treant in combat, and stops being animate when the treant dies or after a day. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Carries over 1 engine key (magical). Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The 120-foot limit, the tree's lack of this action and its taking root are left to the GM. | table | Played |
+| Grasping Root (Tree Blight) | Monster feature | p.44 | On a failed save the victim is dragged two squares toward the blight, and while held it takes the root damage as each of its turns begins. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The GM may choose a shorter drag than the full two squares; the limit of six held creatures and the need to see the victim stay with the table. | table | Played |
 | Hypnotic Gaze (Ultroloth) | Monster feature | p.311 | The stun lasts until the ultroloth begins its next turn; a successful save takes no damage. Partial: 1 expectation left to the table (immunity-after-save 1). | table, partial | Played |
 | Bite (Vampire Spawn) | Monster feature | p.315 | A creature that is not Grappled, Incapacitated or Restrained is left unaffected by the bite: no save, no damage, no drain. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: A willing creature with none of those conditions is left unaffected too: the GM applies the bite by hand in that case. The drain itself is the engine's. | table | Played |
 | Bite (Bat or Vampire Form Only) (Vampire) | Monster feature | p.317 | The bite's save activity leaves a creature that is not Grappled, Incapacitated or Restrained unaffected: no save, no damage, no drain. Not covered on ddb-importer: DDB Importer monster features: world ids and generic identifiers. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: A willing target without those conditions is refused too: the GM forces the use. Using it only in bat or vampire form and the spawn rising later stay manual; the drain is the engine's. | table | Played |
@@ -465,7 +466,6 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 
 | Held rule | Kind | Page | Status |
 |---|---|---|---|
-| Dominate Mind (Aboleth) | Monster feature | p.12 | Held: review disagrees |
 | Cloud of Insects (Adult Black Dragon) | Monster feature | p.39 | Held: the engine already does it |
 | Sleep Breath (Adult Brass Dragon) | Monster feature | p.55 | Held: reviewer unsure |
 | Scorching Sands (Adult Brass Dragon) | Monster feature | p.55 | Held: the engine already does it |
@@ -513,7 +513,6 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Stench (Ghast) | Monster feature | p.130 | Held: the engine already does it |
 | Horrific Visage (Ghost) | Monster feature | p.131 | Held: the engine already does it |
 | Claw (Ghoul) | Monster feature | p.132 | Held: review disagrees |
-| Tentacle (Giant Squid) | Monster feature | p.360 | Held: review disagrees |
 | Draconic Strike (Githyanki Dracomancer) | Monster feature | p.135 | Held: review disagrees |
 | Psychic Warp (Githzerai Psion) | Monster feature | p.137 | Held: review disagrees |
 | Redirect Attack (Goblin Boss) | Monster feature | p.143 | Held: review disagrees |
@@ -568,7 +567,6 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Swarm (Swarm of Ravens) | Monster feature | p.371 | Held: the engine already does it |
 | Swarm (Swarm of Stirges) | Monster feature | p.299 | Held: the engine already does it |
 | Swarm (Swarm of Venomous Snakes) | Monster feature | p.371 | Held: the engine already does it |
-| Grasping Root (Tree Blight) | Monster feature | p.44 | Held: review disagrees |
 | Stench (Troglodyte) | Monster feature | p.309 | Held: changes the engine's reading: a person decides |
 | Sunlight Sensitivity (Troglodyte) | Monster feature | p.309 | Held: the engine already does it |
 | Charging Horn (Unicorn) | Monster feature | p.313 | Held: the engine already does it |
@@ -715,6 +713,7 @@ Published as an official Foundry VTT module (`dnd-world-warcraft`).
 | Master of Frost (Jaina Proudmoore) | Monster feature | p.234 | Cold damage from her staff, Ice Shard, Shattering Lance and Frost Nova is applied in full to a creature that resists cold. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. | table | Played |
 | Curse of Fatigue | Monster feature | p.169 | The curse this legendary action places ends on every bearer as soon as Krik'thir drops to 0 HP, instead of lasting with no end. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. | table | Played |
 | Defile (Lich King Arthas) | Monster feature | p.235 | The curse is removed at the close of the bearer's following turn, and its removal fires the burst activity at every creature within 10 feet of the bearer. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Placing the curse after a failed save against the counterspell is by hand, and the cursed creature itself takes the burst by hand: the engine's end activity skips the bearer. | table | Played |
+| Cursed Bullet (Lord Godfrey) | Monster feature | p.213 | A hit poisons the target, who saves again at the end of each turn to shake it off. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The one-minute limit is not tracked: the Poisoned condition the engine places has no duration, so the table ends it after ten rounds if no save has. | table | Played |
 | Dream Banishment (Nightmare-Corrupted Green Dragon) | Monster feature | p.231 | A creature that fails the save vanishes from the battlefield (token and combatant hidden) and comes back on its square when the effect ends at the dragon's next turn. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: If its square is taken it is put in the nearest free one by the engine; anything about the dream plane beyond being out of play stays with the GM. | table | Played |
 | Draining Whispers | Monster feature | p.245 | Only creatures that are currently Stunned are touched by the area; any other creature in it makes no save and gains nothing. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The once-per-round limit on reusing this legendary option is tracked by the GM. | table | Played |
 | Nature’s Fury (Old Ironbark) | Monster feature | p.189 | The blinding and deafening from a failed save end as the user's next turn begins. | table | Played |
@@ -752,7 +751,6 @@ Held for a person (Ruling R27): gated, not registered with DAS · Core until a p
 | Aura of Dread (Illidan Stormrage) | Monster feature | p.232 | Held: review disagrees |
 | Ice Prison (Jaina Proudmoore) | Monster feature | p.234 | Held: review disagrees |
 | Barbarous Blade (King Gordok) | Monster feature | p.195 | Held: reviewer could not express it |
-| Cursed Bullet (Lord Godfrey) | Monster feature | p.213 | Held: review disagrees |
 | Alchemical Vials (Lord Walden) | Monster feature | compendium `wowLordWaldenpZL.1HpweGHk8AJKPceL` | Held: review disagrees |
 | Fire Aura (Ragnaros) | Monster feature | p.249 | Held: changes the engine's reading: a person decides |
 | Reactive (Shivarra) | Monster feature | p.253 | Held: the engine already does it |
@@ -918,7 +916,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-550 rules: 488 played, 62 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 65 of them partial (part of the entry left to the table). 440 of them engineered (Ruling R43): proven by a recorded play, not by a review. 199 more held for a person, not shipped (changes the engine's reading: a person decides 17, the engine already does it 81, not reviewed yet 2, review disagrees 70, reviewer unsure 4, reviewer could not express it 22, engineered (Ruling R43): no recorded play yet 3).
+553 rules: 491 played, 62 validated. 18 of them reviewed with Ruling R24 tolerances (not an exact agreement). 2 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 65 of them partial (part of the entry left to the table). 443 of them engineered (Ruling R43): proven by a recorded play, not by a review. 194 more held for a person, not shipped (changes the engine's reading: a person decides 17, the engine already does it 81, not reviewed yet 2, review disagrees 65, reviewer unsure 4, reviewer could not express it 22, engineered (Ruling R43): no recorded play yet 3).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell

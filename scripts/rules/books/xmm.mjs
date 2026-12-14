@@ -2741,6 +2741,43 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-tree-blight-grasping-root",
+    "name": "Grasping Root",
+    "page": 44,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Tree Blight",
+    "adds": "On a failed save the victim is dragged two squares toward the blight, and while held it takes the root damage as each of its turns begins.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "startOfTurn",
+          "via": "effect",
+          "do": [
+            {
+              "type": "damage",
+              "to": "bearer",
+              "activity": "ZfTdvK7PuLzxKtZw"
+            }
+          ]
+        },
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "move",
+              "mode": "pull",
+              "distance": 10,
+              "units": "ft"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "xmm-ultroloth-hypnotic-gaze",
     "name": "Hypnotic Gaze",
     "page": 311,

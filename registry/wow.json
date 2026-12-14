@@ -13098,6 +13098,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T02:00:35.653Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-anubarak-reaction-submerge",
+          "client": "gm",
+          "rule": "83f233c9838339596da157483b664ae47330817a5fbd0602195c2fa38792bca0"
+        },
         "reading": {
           "at": "2026-12-14T01:32:23.187Z",
           "core": "0.303.0",
@@ -13129,14 +13137,6 @@
           "items": {
             "official": "3c9ab4107cec6c9173c01d3572bdf91dd6820f0bd29149f0ff7490dc06ab7e52"
           }
-        },
-        "played": {
-          "at": "2026-12-14T02:00:35.653Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-anubarak-reaction-submerge",
-          "client": "gm",
-          "rule": "83f233c9838339596da157483b664ae47330817a5fbd0602195c2fa38792bca0"
         }
       },
       "why": "Reaction on bloodied or damaged: needs bloodied trigger, turn-start healing and an emerge-ending event; engine reads only is-damaged.",
@@ -26503,6 +26503,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T01:56:53.568Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-hadronox-action-leech-poison",
+          "client": "gm",
+          "rule": "8f494d3f7c4125266f6413e2975972aa4db9e841763809bfac9c00bd051f234f"
+        },
         "reading": {
           "at": "2026-12-14T01:32:23.253Z",
           "core": "0.303.0",
@@ -26534,14 +26542,6 @@
           "items": {
             "official": "8c9a8c5a65933c3ca3151e0018e986843fdc8e4f3ac3d05fc811289c2b495a9d"
           }
-        },
-        "played": {
-          "at": "2026-12-14T01:56:53.568Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-hadronox-action-leech-poison",
-          "client": "gm",
-          "rule": "8f494d3f7c4125266f6413e2975972aa4db9e841763809bfac9c00bd051f234f"
         }
       },
       "why": "Start-of-turn poison damage with matching healing for Hadronox, and automatic success after a minute, are not carried by data.",
@@ -34167,18 +34167,10 @@
             ]
           }
         },
-        "drafted": {
-          "by": "drafter-wow5-07",
-          "at": "2026-12-08T07:28:37.007Z",
-          "core": "0.301.0",
-          "rule": "23f27fd1b484bc67077dcdd4ff4ec9d3276faea4aa820f792d51f3185d8bc895",
-          "person": true,
-          "because": "triggers"
-        },
         "reading": {
-          "at": "2026-12-14T01:32:23.286Z",
+          "at": "2026-12-14T03:35:33.238Z",
           "core": "0.303.0",
-          "rule": "23f27fd1b484bc67077dcdd4ff4ec9d3276faea4aa820f792d51f3185d8bc895",
+          "rule": "f7c7e2f15e65545eda84d62e3f4c15056ba03dd24fe27f6ae2e95e968c2c2ac4",
           "item": "200e81970b244e48bb6cce8b2115c21ca286931772fa19457bdd15df28ae71a1",
           "delta": [
             "triggers"
@@ -34191,10 +34183,10 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-12T10:55:13.926Z",
+          "at": "2026-12-14T03:35:33.238Z",
           "core": "0.303.0",
-          "rule": "23f27fd1b484bc67077dcdd4ff4ec9d3276faea4aa820f792d51f3185d8bc895",
-          "emits": "cd3469122007f1f82319d915a9ca5a053c10e4e9211836895d1622a58c0b9c6b",
+          "rule": "f7c7e2f15e65545eda84d62e3f4c15056ba03dd24fe27f6ae2e95e968c2c2ac4",
+          "emits": "c7de9450d7786fb3f4ccd7bb6151603ae67c0bd97080e182f81af96b49d97283",
           "passed": [
             "schema",
             "validator",
@@ -34206,6 +34198,14 @@
           "items": {
             "official": "200e81970b244e48bb6cce8b2115c21ca286931772fa19457bdd15df28ae71a1"
           }
+        },
+        "played": {
+          "at": "2026-12-14T03:43:58.701Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-lord-godfrey-action-cursed-bullet",
+          "client": "gm",
+          "rule": "f7c7e2f15e65545eda84d62e3f4c15056ba03dd24fe27f6ae2e95e968c2c2ac4"
         }
       },
       "why": "Engine reads the start-of-turn damage, but the end-of-turn repeat save that ends the poison and the one-minute cap are not read.",
@@ -34252,35 +34252,14 @@
         "origins": [
           "official"
         ],
-        "assert": [
-          {
-            "given": {
-              "roll": "hit"
-            },
-            "expect": {
-              "condition": {
-                "applied": "poisoned"
-              }
-            }
-          },
-          {
-            "given": {
-              "roll": "hit"
-            },
-            "expect": {
-              "ends": "savedSave"
-            }
-          }
-        ],
-        "leaves": [
-          {
-            "unexpressed": "no-key",
-            "count": 1
-          }
-        ],
+        "engineered": {
+          "by": "engineer-opus-wow-rb1-01",
+          "at": "2026-12-14T03:35:23.073Z",
+          "leavesNote": "The one-minute limit is not tracked: the Poisoned condition the engine places has no duration, so the table ends it after ten rounds if no save has."
+        },
         "origin": "Lord Godfrey"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "wow:monster:lord-godfrey/action/multiattack",
@@ -42628,6 +42607,14 @@
             ]
           }
         },
+        "played": {
+          "at": "2026-12-14T01:58:58.060Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-ragnaros-reaction-submerge",
+          "client": "gm",
+          "rule": "7eab2818c20e925c0c200a828b671ebadf251fb1bd93e701cbf761eb5573ba47"
+        },
         "reading": {
           "at": "2026-12-14T01:32:23.317Z",
           "core": "0.303.0",
@@ -42659,14 +42646,6 @@
           "items": {
             "official": "20a01b46af4ebce3cda6660c983b44aa8c1429f721500147f26e10a130a2e374"
           }
-        },
-        "played": {
-          "at": "2026-12-14T01:58:58.060Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "wow/wow-monster-ragnaros-reaction-submerge",
-          "client": "gm",
-          "rule": "7eab2818c20e925c0c200a828b671ebadf251fb1bd93e701cbf761eb5573ba47"
         }
       },
       "why": "Cover while submerged, per-turn healing amount and the emerge conditions are not in the data; only the trigger is read.",

@@ -566,6 +566,22 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "fraif-spore-of-moander-consume",
+    "name": "Consume",
+    "page": 280,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Spore of Moander",
+    "adds": "The spore drags a creature it holds, a Large one included, at no extra cost of movement.",
+    "entry": {
+      "grappleSize": {
+        "dragFree": 5
+      }
+    }
+  },
+
+  {
     "identifier": "fraif-valindra-shadowmantle-disrupt-life",
     "name": "Disrupt Life",
     "page": 283,

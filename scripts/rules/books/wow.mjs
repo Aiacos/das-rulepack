@@ -991,6 +991,50 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-lord-godfrey-cursed-bullet",
+    "name": "Cursed Bullet",
+    "page": 213,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Lord Godfrey",
+    "adds": "A hit poisons the target, who saves again at the end of each turn to shake it off.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "startOfTurn",
+          "via": "effect",
+          "do": [
+            {
+              "type": "damage",
+              "to": "bearer",
+              "activity": "1jZ4cXUPX4ECYjJP"
+            }
+          ]
+        },
+        {
+          "on": "hit",
+          "do": [
+            {
+              "type": "status",
+              "status": "poisoned"
+            }
+          ]
+        },
+        {
+          "on": "endOfTurn",
+          "via": "effect",
+          "do": [
+            {
+              "type": "resave"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
     "identifier": "wow-nightmare-corrupted-green-dragon-dream-banishment",
     "name": "Dream Banishment",
     "page": 231,
