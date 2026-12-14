@@ -4005,14 +4005,16 @@
     "reason": "person",
     "by": "drafter-xmm-14h",
     "why": "the item's cast activity casts the spell as a reaction; the spell's own data and rule do the rest, nothing beyond to add",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:aberrant-cultist/trait/counterspell",
     "reason": "person",
     "by": "drafter-xmm-14h",
     "why": "the item's cast activity casts the spell as a reaction; the spell's own data and rule do the rest, nothing beyond to add",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:aboleth/legendary/psychic-drain",
@@ -4235,7 +4237,8 @@
     "reason": "person",
     "by": "drafter-xmm-14h",
     "why": "the item's cast activity casts the spell as a reaction; the spell's own data and rule do the rest, nothing beyond to add",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:arch-hag/legendary/malicious-magic",
@@ -4490,7 +4493,8 @@
     "reason": "person",
     "by": "drafter-xmm-14h",
     "why": "the item's cast activity casts the spell as a reaction; the spell's own data and rule do the rest, nothing beyond to add",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:fire-elemental/trait/fire-form",
@@ -4971,7 +4975,8 @@
     "reason": "person",
     "by": "drafter-xmm-14h",
     "why": "only casts the spell, which its own data does; note the official cast activity is activated as an action, not a reaction: a data fix a person must make",
-    "confidence": 0.8
+    "confidence": 0.8,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:minotaur-of-baphomet/action/gore",
@@ -5026,7 +5031,8 @@
     "reason": "person",
     "by": "drafter-xmm-14h",
     "why": "the item's cast activity casts the spell as a reaction; the spell's own data and rule do the rest, nothing beyond to add",
-    "confidence": 0.85
+    "confidence": 0.85,
+    "reoffered": true
   },
   {
     "key": "xmm:monster:noble/reaction/parry",

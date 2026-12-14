@@ -28,9 +28,11 @@ every stage an agent can run on it was run and cuts nothing more; what is left n
   gazes and bites, eye rays); their text is corrected and dated as changed. One rule written today on the wrong text
   (Gorgon, Petrifying Breath) is held and not shipped; its removal is the owner's. Two features of Adventures in
   Faerûn have the same wrong text and are not yet re-inventoried.
-- DAS · Core 0.304.0 (released during this round): its new declaration field `oneTarget` (bonus damage asked for one
-  target) is classified as not a reaction's; the pack's checks pass against 0.304.0. The rules of this release were played
-  on 0.303.0.
+- Realigned with DAS · Core 0.304.0, released during this round: its new declaration field `oneTarget` (bonus damage
+  asked for one target) is classified as not a reaction's, and the pack's checks pass against 0.304.0. The engine view
+  was swept again on 0.304.0: 18 of 3,400 entries changed, all of them Blessed Strikes of Tasha's Cauldron of Everything
+  (the attacker now chooses the damage type); none in the Monster Manual. The 16 rules of this release were played on
+  0.303.0; three of them were replayed on 0.304.0.
 - Pipeline: the item rereader's vocabulary now describes five keys the engine sets by itself on monster attacks
   (`attackVariants`, `effectsIf`, `stableAtZero`, `drain`, `grapples`). Without a description a rereader could not judge a
   charge, Bloodied or Advantage variant and answered "unsure" (15 of 30 on one Monster Manual batch).
