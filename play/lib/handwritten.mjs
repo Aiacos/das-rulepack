@@ -89,7 +89,8 @@ const ANSWER = (option) => `const b = document.querySelector('[data-action="pick
 // The engine asks with one button per option, or with a list and a submit button when the options are many (nine creatures
 // in range): the option is found by its label in either.
 const ANSWER_LABEL = (label) => `const want = ${JSON.stringify(String(label))};
-  const b = [...document.querySelectorAll('[data-action^="pick"]')].find((x) => x.innerText.trim() === want);
+  // textContent, not innerText: the buttons are shown in capitals by the style sheet, and innerText gives the shown text.
+  const b = [...document.querySelectorAll('[data-action^="pick"]')].find((x) => x.textContent.trim() === want);
   if (b) { b.click(); return true; }
   const list = document.querySelector('select.dnd5e-combat-choice-list');
   const o = list ? [...list.options].find((x) => x.textContent.trim() === want) : null;

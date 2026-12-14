@@ -334,11 +334,58 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-13T23:49:51.406Z",
+          "core": "0.303.0",
+          "rule": "5a3881a8c719f34e05a2d391f511ac1eced299e3cc9de4b2861d2cbdb0be7d86",
+          "emits": "3a67da7ebe030caf9504f8047df5bd9568d9602b556d7692878772966b226cbb",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "48c17e4434564613435afa49be54a4d8f104e4809812672c4be34e80584cc434"
+          }
+        },
+        "played": {
+          "at": "2026-12-13T23:59:53.990Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feat-fingers-of-frost",
+          "client": "gm",
+          "rule": "5a3881a8c719f34e05a2d391f511ac1eced299e3cc9de4b2861d2cbdb0be7d86"
         }
       },
       "why": "Spells ignore resistance to one damage type; the effect only touches a damage key and expresses no resistance bypass.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Cold damage from the bearer's spells is applied by the engine with the target's cold resistance set aside.",
+        "entry": {
+          "ignoresResistance": {
+            "types": [
+              "cold"
+            ],
+            "if": {
+              "activity.isSpell": true
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r6o-01",
+          "at": "2026-12-13T23:49:37.089Z",
+          "leavesNote": "The ability score increase is the item's own advancement. Cold damage a person applies by hand from a chat card, outside the engine's resolution, keeps resistance."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "wow:feat:fists-of-fury",
@@ -452,11 +499,58 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-13T23:49:51.407Z",
+          "core": "0.303.0",
+          "rule": "d0d6d306e70f0c02123d59137b50b89f2a1605a21f2c9617614fe2ba761e8026",
+          "emits": "2214d400b358022c97e58c7dd9de9af60b17d328840c24846a32af55f242534d",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "afe8d63045095952e45bd899607bdf7a10c8340a28403261ffe0f81fa550eca5"
+          }
+        },
+        "played": {
+          "at": "2026-12-14T00:01:36.170Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feat-hot-streak",
+          "client": "gm",
+          "rule": "d0d6d306e70f0c02123d59137b50b89f2a1605a21f2c9617614fe2ba761e8026"
         }
       },
       "why": "Spells ignore resistance to one damage type; the effect only touches a damage key and expresses no resistance bypass.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Fire damage from any spell the bearer casts is applied in full to a creature that resists fire.",
+        "entry": {
+          "ignoresResistance": {
+            "types": [
+              "fire"
+            ],
+            "if": {
+              "activity.isSpell": true
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r6o-02",
+          "at": "2026-12-13T23:49:39.061Z",
+          "leavesNote": "Fire damage the engine does not apply itself (a card applied by hand) is left to the table."
+        }
+      },
+      "state": "played"
     },
     {
       "key": "wow:feat:inscription-adept",
@@ -1105,11 +1199,57 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-13T23:49:51.407Z",
+          "core": "0.303.0",
+          "rule": "ccf7fe71d8bb5d58c44432dcc9e8ae229032907b9b5bc6207ab72d2dd735001a",
+          "emits": "d102539a5376e4da3317a58ab890c8becc39a0e99c3741e3457f044a73ec35c5",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "edc6acfad139a109f16016fbd8f53c32ed19471f56a0ceff8f95a0427709f9c2"
+          }
+        },
+        "played": {
+          "at": "2026-12-14T00:28:27.717Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feature-cleric-discipline-domain-3-atonement",
+          "client": "gm",
+          "rule": "ccf7fe71d8bb5d58c44432dcc9e8ae229032907b9b5bc6207ab72d2dd735001a"
         }
       },
       "why": "Blessing on healed creatures with extra healing scaling by spell slot level on damaging casts; needs trigger rule.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Right after the cleric casts a healing spell of level 1 or higher, the engine offers the feature's blessing activity on one of that spell's targets.",
+        "entry": {
+          "afterCast": {
+            "activity": "xM7giGeGAAUktZYS",
+            "target": "spellTarget",
+            "does": "heal",
+            "minLevel": 1
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r6o-03",
+          "at": "2026-12-13T23:49:31.561Z",
+          "leavesNote": "Only one target per cast is offered: other healed creatures get it by hand. The bonus healing of blessed creatures after a damaging slot spell stays manual."
+        },
+        "origin": "Discipline Domain 3"
+      },
+      "state": "played"
     },
     {
       "key": "wow:feature:cleric/discipline-domain/3/discipline-spells",
@@ -1378,11 +1518,54 @@
               "self-healing"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-13T23:49:51.408Z",
+          "core": "0.303.0",
+          "rule": "908a22300d856172aca6d0ac4d5402f2d061245d7af1e152db18d6c6a9fda37b",
+          "emits": "46b5b69c130ccf611d81912a8adfa6b7dff171b0312f66d741d5ca171cb04b70",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "e79052a6219770038de434e6620cefc491038e300e77062dfecf9f3a4ee01495"
+          }
+        },
+        "played": {
+          "at": "2026-12-14T00:20:41.967Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feature-cleric-shadow-domain-3-devouring-plague",
+          "client": "gm",
+          "rule": "908a22300d856172aca6d0ac4d5402f2d061245d7af1e152db18d6c6a9fda37b"
         }
       },
       "why": "Triggered on an enemy failing a save; damage activity exists but the self-heal equal to damage is missing.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The cleric heals by the full Necrotic damage the feature's 1d10 actually deals to its target, resistances counted.",
+        "entry": {
+          "lifesteal": {
+            "damageType": "necrotic"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r6o-04",
+          "at": "2026-12-13T23:49:33.364Z",
+          "leavesNote": "The player still spots the failed save of a seen creature within 30 ft and uses the activity by hand; the engine has no window after a third party fails a save."
+        },
+        "origin": "Shadow Domain 3"
+      },
+      "state": "played"
     },
     {
       "key": "wow:feature:cleric/shadow-domain/3/shadow-spells",
@@ -1487,11 +1670,54 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-13T23:49:51.408Z",
+          "core": "0.303.0",
+          "rule": "433a5af953ab32d310b4b96d016d2c787417767fa555f5948c27ee9d313ab1c1",
+          "emits": "e734385700bc10da1a403b0da05ef655ba685f048b4407506fd9a5c8683b900d",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "e164aad1c9c923ace8a70a04395c56b60fb151f94af7f078347ecb5d7f7646e4"
+          }
+        },
+        "played": {
+          "at": "2026-12-14T00:38:28.519Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feature-cleric-shadow-domain-3-shadowform",
+          "client": "gm",
+          "rule": "433a5af953ab32d310b4b96d016d2c787417767fa555f5948c27ee9d313ab1c1"
         }
       },
       "why": "Form with ending conditions (dismiss, incapacitated, radiant spell damage) and benefits; effect has no changes.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "The shadowy form the feature switches on for itself is switched off as soon as its cleric becomes Incapacitated.",
+        "entry": {
+          "endsWhen": {
+            "incapacitated": "bearer"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r6o-05",
+          "at": "2026-12-13T23:49:40.966Z",
+          "leavesNote": "Dismissing the form, and its end when the cleric deals Radiant damage with a spell, stay with the table; the form's benefits are the item's own activities."
+        },
+        "origin": "Shadow Domain 3"
+      },
+      "state": "played"
     },
     {
       "key": "wow:feature:cleric/shadow-domain/6/dispersion",
@@ -1850,7 +2076,7 @@
       "edition": "2024",
       "owner": "Monk/Warrior of Mystic Brews",
       "level": 3,
-      "identifier": "drunken-technique",
+      "identifier": "wow-drunken-technique",
       "page": null,
       "srd": false,
       "text": {
@@ -1908,11 +2134,57 @@
               "table-ruling"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-13T23:49:51.410Z",
+          "core": "0.303.0",
+          "rule": "05ff0712b7d99cfdc365d36b2b76b73b1234c485cd398f5e8d12a1d1ff01d779",
+          "emits": "3e50d662fa654631d19204ec263e1c210fa2d9b9b4a012accee04653dc5fdf28",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "36fb98682a416819149da285ab4de26f8a4d994b1d7a23a02d40537c6bb6ebce"
+          }
+        },
+        "played": {
+          "at": "2026-12-14T00:07:38.651Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-feature-monk-warrior-of-mystic-brews-3-drunken-technique",
+          "client": "gm",
+          "rule": "05ff0712b7d99cfdc365d36b2b76b73b1234c485cd398f5e8d12a1d1ff01d779"
         }
       },
       "why": "Speed bonus and free unarmed strike tied to spending focus on Patient Defense; item effect has no such trigger link.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "wowmnkDrunkeTech": "wow-drunken-technique"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "The extra 10 feet of Speed the technique places on the monk is removed when the turn it was placed in ends.",
+        "entry": {
+          "effectEnds": {
+            "pUNElObXZsCxFNdS": "currentTurnEnd"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r6o-05",
+          "at": "2026-12-13T23:49:35.222Z",
+          "leavesNote": "Using the technique right after Patient Defense paid with Focus, and the one free Unarmed Strike it opens, stay with the player and the table."
+        },
+        "origin": "Warrior of Mystic Brews 3"
+      },
+      "state": "played"
     },
     {
       "key": "wow:feature:monk/warrior-of-mystic-brews/6/mystic-brew",
@@ -10997,7 +11269,7 @@
       "edition": "2024",
       "owner": "Alzzin the Wildshaper",
       "section": "action",
-      "identifier": "multiattack",
+      "identifier": "wow-alzzin-the-wildshaper-multiattack",
       "page": 190,
       "srd": false,
       "text": {
@@ -11043,11 +11315,98 @@
               "no-key"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-13T23:55:22.278Z",
+          "core": "0.303.0",
+          "rule": "1d4320386e9c2cf9e904537f7bb50aeb50a95879ceeac9402810a5bbea792098",
+          "item": "b13badd20019616112db5c43eb2a09fde7752c08ad097426c2afd1d081f50062",
+          "delta": [
+            "multiattackPlan"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "none",
+          "original": "multiattack",
+          "carried": [],
+          "dropped": []
+        },
+        "gates": {
+          "at": "2026-12-13T23:55:22.278Z",
+          "core": "0.303.0",
+          "rule": "1d4320386e9c2cf9e904537f7bb50aeb50a95879ceeac9402810a5bbea792098",
+          "emits": "3bcd3755b323d16e3a7c8f110fbd3b7c4d6a3963ee25d9069a9e1b90920cde77",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "b13badd20019616112db5c43eb2a09fde7752c08ad097426c2afd1d081f50062"
+          }
+        },
+        "played": {
+          "at": "2026-12-14T00:11:38.485Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-alzzin-the-wildshaper-action-multiattack",
+          "client": "gm",
+          "rule": "1d4320386e9c2cf9e904537f7bb50aeb50a95879ceeac9402810a5bbea792098"
         }
       },
       "why": "Two attacks where either may be swapped for other actions; swap not in data.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "yxkVwRA8RCbuxQPR": "wow-alzzin-the-wildshaper-multiattack"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "Declares the Multiattack plan: two Fel Claw strikes, where one slot may go to Enervation and the other to Wither, both inside one action.",
+        "entry": {
+          "multiattackPlan": {
+            "options": [
+              [
+                {
+                  "n": 2,
+                  "refs": [
+                    "name:fel claw",
+                    "identifier:fel-claw"
+                  ]
+                }
+              ]
+            ],
+            "replace": [
+              {
+                "n": 1,
+                "refs": [
+                  "name:enervation",
+                  "identifier:enervation"
+                ]
+              },
+              {
+                "n": 1,
+                "refs": [
+                  "name:wither",
+                  "identifier:wither"
+                ]
+              }
+            ]
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r6-01",
+          "at": "2026-12-13T23:55:09.598Z",
+          "leavesNote": "Whether Enervation or Wither is still available that turn (a recharge or a limited use) stays with the GM."
+        },
+        "origin": "Alzzin the Wildshaper"
+      },
+      "state": "played"
     },
     {
       "key": "wow:monster:alzzin-the-wildshaper/action/wither",
@@ -42208,7 +42567,7 @@
       "edition": "2024",
       "owner": "Ragnaros",
       "section": "reaction",
-      "identifier": "submerge",
+      "identifier": "wow-ragnaros-submerge",
       "page": 249,
       "srd": false,
       "text": {
@@ -42258,11 +42617,85 @@
               "self-healing"
             ]
           }
+        },
+        "reading": {
+          "at": "2026-12-13T23:55:22.419Z",
+          "core": "0.303.0",
+          "rule": "7eab2818c20e925c0c200a828b671ebadf251fb1bd93e701cbf761eb5573ba47",
+          "item": "20a01b46af4ebce3cda6660c983b44aa8c1429f721500147f26e10a130a2e374",
+          "delta": [
+            "triggers"
+          ],
+          "same": [],
+          "changes": [],
+          "triggers": "superset",
+          "original": "submerge",
+          "carried": [],
+          "dropped": [
+            "triggers"
+          ]
+        },
+        "gates": {
+          "at": "2026-12-13T23:55:22.419Z",
+          "core": "0.303.0",
+          "rule": "7eab2818c20e925c0c200a828b671ebadf251fb1bd93e701cbf761eb5573ba47",
+          "emits": "f2b9759013a8e85a828217c4ab2a3bb2c2d998b3b0d6b20b1e6e92bcdfd224d8",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "20a01b46af4ebce3cda6660c983b44aa8c1429f721500147f26e10a130a2e374"
+          }
         }
       },
       "why": "Cover while submerged, per-turn healing amount and the emerge conditions are not in the data; only the trigger is read.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "P8qnWxCkYvJuGtZC": "wow-ragnaros-submerge"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "While Ragnaros carries the Submerged effect of his reaction, the engine plays the item's fixed 30-point heal on him each time his turn begins.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "isDamaged",
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "oFAuuaf4LbvUTQv2"
+                }
+              ]
+            },
+            {
+              "on": "startOfTurn",
+              "via": "effect",
+              "do": [
+                {
+                  "type": "damage",
+                  "to": "bearer",
+                  "activity": "fC6U99U5hu4JBeZt"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-wow-r6-01",
+          "at": "2026-12-13T23:55:11.830Z",
+          "leavesNote": "The reaction is still offered on any damage, not only when Bloodied; cover from outside the lava, and emerging at full HP or once his allies nearby are dead, stay with the GM."
+        },
+        "origin": "Ragnaros"
+      },
+      "state": "gated"
     },
     {
       "key": "wow:monster:ragnaros/trait/empowered-burning",

@@ -21,13 +21,6 @@
     "confidence": 0.75
   },
   {
-    "key": "au:feature:wizard/transmuter/14/master-transmuter",
-    "reason": "person",
-    "by": "drafter-w14-16",
-    "why": "healing of half the target's maximum and ending poisoned or petrified have no drafter shape; other options are out of combat",
-    "confidence": 0.85
-  },
-  {
     "key": "au:item:dream-weaver",
     "reason": "code",
     "by": "drafter-w14-15",
@@ -2465,83 +2458,11 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:feat:fingers-of-frost",
-    "reason": "low-confidence",
-    "by": "drafter-w14-21",
-    "why": "cold resistance is bypassed, but the key cannot limit the bypass to spells the bearer casts: a person checks the scope",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Cold damage from the bearer's spells is not reduced by resistance.",
-      "entry": {
-        "ignoresResistance": {
-          "types": [
-            "cold"
-          ]
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "activity": "spell",
-            "damageType": "cold",
-            "free": "target resists cold"
-          },
-          "expect": {
-            "damage": {
-              "fraction": 1,
-              "type": "cold"
-            }
-          }
-        }
-      ]
-    }
-  },
-  {
     "key": "wow:feat:fists-of-fury",
     "reason": "engine",
     "by": "drafter-w14-21",
     "why": "main benefit is a damage-die floor on unarmed or light-weapon hits, which no key sets; the per-turn hit tally would also need state",
     "confidence": 0.85
-  },
-  {
-    "key": "wow:feat:hot-streak",
-    "reason": "low-confidence",
-    "by": "drafter-w14-21",
-    "why": "fire resistance is bypassed, but the key cannot limit the bypass to spells the bearer casts: a person checks the scope",
-    "confidence": 0.65,
-    "draft": {
-      "handledIn": "table",
-      "adds": "Fire damage from the bearer's spells is not reduced by resistance.",
-      "entry": {
-        "ignoresResistance": {
-          "types": [
-            "fire"
-          ]
-        }
-      },
-      "origins": [
-        "official"
-      ],
-      "assert": [
-        {
-          "given": {
-            "activity": "spell",
-            "damageType": "fire",
-            "free": "target resists fire"
-          },
-          "expect": {
-            "damage": {
-              "fraction": 1,
-              "type": "fire"
-            }
-          }
-        }
-      ]
-    }
   },
   {
     "key": "wow:feat:will-to-survive",
@@ -2572,13 +2493,6 @@
     "confidence": 0.85
   },
   {
-    "key": "wow:feature:cleric/discipline-domain/3/atonement",
-    "reason": "code",
-    "by": "drafter-w14-25",
-    "why": "healing for blessed creatures set off by other damaging spells and the slot level: cross-item state",
-    "confidence": 0.8
-  },
-  {
     "key": "wow:feature:cleric/discipline-domain/6/luminous-barrier",
     "reason": "person",
     "by": "drafter-w14-25",
@@ -2591,20 +2505,6 @@
     "by": "drafter-w14-25",
     "why": "healing equal to dice rolled by another spell while a form is on: no data, needs roll tracking",
     "confidence": 0.85
-  },
-  {
-    "key": "wow:feature:cleric/shadow-domain/3/devouring-plague",
-    "reason": "engine",
-    "by": "drafter-w14-25",
-    "why": "set off when a nearby creature fails any save, with a heal equal to the damage: no moment or key",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:feature:cleric/shadow-domain/3/shadowform",
-    "reason": "person",
-    "by": "drafter-w14-25",
-    "why": "the text lists no benefits and the end on incapacitation or radiant spell damage has no key",
-    "confidence": 0.8
   },
   {
     "key": "wow:feature:paladin/oath-of-the-ebon-blade/20/aspect-of-the-horsemen",
@@ -2856,13 +2756,6 @@
     "reason": "person",
     "by": "drafter-wow5-06",
     "why": "engine reads the reaction and the teleport; halving the hit by a reaction is not admitted for drafters",
-    "confidence": 0.85
-  },
-  {
-    "key": "wow:monster:alzzin-the-wildshaper/action/multiattack",
-    "reason": "person",
-    "by": "drafter-w14-27",
-    "why": "a multiattack sequence with attack swaps: no drafter key says it",
     "confidence": 0.85
   },
   {
@@ -3199,13 +3092,6 @@
     "reason": "person",
     "by": "drafter-w14-32",
     "why": "the push goes away from the sphere's centre, not the user, and the reuse limit has no word; the rest is the item's data",
-    "confidence": 0.8
-  },
-  {
-    "key": "wow:monster:ragnaros/reaction/submerge",
-    "reason": "person",
-    "by": "drafter-wow5-08",
-    "why": "full cover while in lava, regaining hit points only while submerged and the two ways out have no drafter key",
     "confidence": 0.8
   },
   {

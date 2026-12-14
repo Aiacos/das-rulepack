@@ -4419,11 +4419,56 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-13T23:49:25.683Z",
+          "core": "0.303.0",
+          "rule": "b4e7c8ca16eb1b65830da5a4246fcd466c005abcff8096f72a17c08bc5492d9d",
+          "emits": "f75fd90a9726f9bd555ab56875ffa7510e28b800330a77fbcbc9c2e497e10f8e",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "9c9172c38aafda0175cd3b90455f57ef5828380b8a3ad53db33ff681fb296036"
+          }
+        },
+        "played": {
+          "at": "2026-12-14T00:16:25.398Z",
+          "core": "0.303.0",
+          "world": "das-test",
+          "scenario": "au/au-feature-wizard-transmuter-14-master-transmuter",
+          "client": "gm",
+          "rule": "b4e7c8ca16eb1b65830da5a4246fcd466c005abcff8096f72a17c08bc5492d9d"
         }
       },
       "why": "Panacea heal part has no value and does not end Poisoned or Petrified; Restore Youth exhaustion reset and stone-crumbling condition have no activity.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "Using Panacea removes Poisoned or Petrified from the creature touched; the item's other activities remove nothing.",
+        "entry": {
+          "cures": [
+            "poisoned",
+            "petrified"
+          ],
+          "curesOn": "Rjy8ZFJwwAu7F7LO"
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-opus-au-r5o-02",
+          "at": "2026-12-13T23:49:15.932Z",
+          "leavesNote": "Half-maximum healing (typed as Scaling), curses, contagions, a target with both conditions (one ends per use), the stone crumbling, Major Transformation and Restore Youth stay manual."
+        },
+        "origin": "Transmuter 14"
+      },
+      "state": "played"
     },
     {
       "key": "au:feature:wizard/transmuter/3/transmutation-savant",

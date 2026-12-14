@@ -2,6 +2,21 @@
 
 ## Unreleased
 
+## 0.8.9 — 2026-12-14 (beta)
+
+Checked against DAS · Core 0.303.0 (suite and gates). 536 rules (474 played, 62 validated only). World of Warcraft is at
+72%, Arcana Unleashed at 78%: neither is complete.
+
+- World of Warcraft, first hand-written rules after the readings (26 entries offered to an engineer, 17 declined with the
+  missing engine key named), eight played on DAS · Core 0.303.0: Fingers of Frost and Hot Streak (a spell's cold or fire
+  damage sets resistance aside), Atonement (the blessing offered to the creature a slot's healing spell restores), Devouring
+  Plague (the cleric regains what the necrotic roll takes), Shadowform (the form ends when the cleric is Incapacitated),
+  Drunken Technique, the Multiattack of Alzzin the Wildshaper (two separate swap slots). Arcana Unleashed: Master
+  Transmuter (Panacea ends Poisoned or Petrified). One more rule, Submerge of Ragnaros, is written and held by the pack's
+  own check (it rebinds a reaction the engine reads): it is not loaded.
+- Play harness: a question answered by its label compares the button's own text, not the text as shown (the style sheet
+  shows the buttons in capitals, and a label with a lower-case letter was never found).
+
 - World of Warcraft and Arcana Unleashed: the entries a first reading found incomplete were read again against the
   engine's source (Ruling R48, 199 entries); 31 more are closed (two blind readings). What a reader is told about the
   engine now describes eight more of its keys (Legendary Resistance, Undead Fortitude, Evasion, Regeneration, the two

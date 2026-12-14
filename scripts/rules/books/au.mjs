@@ -5,6 +5,28 @@ export const BOOK = "AU";
 
 export const RULES = book(BOOK, [
   {
+    "identifier": "master-transmuter",
+    "name": "Master Transmuter",
+    "page": null,
+    "kind": "feature",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-arcana-unleashed",
+      "id": "aunMasterTransmu"
+    },
+    "handledIn": "table",
+    "origin": "Transmuter 14",
+    "adds": "Using Panacea removes Poisoned or Petrified from the creature touched; the item's other activities remove nothing.",
+    "entry": {
+      "cures": [
+        "poisoned",
+        "petrified"
+      ],
+      "curesOn": "Rjy8ZFJwwAu7F7LO"
+    }
+  },
+
+  {
     "identifier": "mages-manacle",
     "name": "Mage's Manacle",
     "page": 120,

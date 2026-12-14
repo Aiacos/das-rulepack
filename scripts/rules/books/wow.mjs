@@ -5,6 +5,117 @@ export const BOOK = "WOW";
 
 export const RULES = book(BOOK, [
   {
+    "identifier": "fingers-of-frost",
+    "name": "Fingers of Frost",
+    "page": null,
+    "kind": "feat",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowftFingersFros"
+    },
+    "handledIn": "table",
+    "adds": "Cold damage from the bearer's spells is applied by the engine with the target's cold resistance set aside.",
+    "entry": {
+      "ignoresResistance": {
+        "types": [
+          "cold"
+        ],
+        "if": {
+          "activity.isSpell": true
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "hot-streak",
+    "name": "Hot Streak",
+    "page": null,
+    "kind": "feat",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowftHotStreak00"
+    },
+    "handledIn": "table",
+    "adds": "Fire damage from any spell the bearer casts is applied in full to a creature that resists fire.",
+    "entry": {
+      "ignoresResistance": {
+        "types": [
+          "fire"
+        ],
+        "if": {
+          "activity.isSpell": true
+        }
+      }
+    }
+  },
+
+  {
+    "identifier": "atonement",
+    "name": "Atonement",
+    "page": null,
+    "kind": "feature",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowclcAtonement0"
+    },
+    "handledIn": "table",
+    "origin": "Discipline Domain 3",
+    "adds": "Right after the cleric casts a healing spell of level 1 or higher, the engine offers the feature's blessing activity on one of that spell's targets.",
+    "entry": {
+      "afterCast": {
+        "activity": "xM7giGeGAAUktZYS",
+        "target": "spellTarget",
+        "does": "heal",
+        "minLevel": 1
+      }
+    }
+  },
+
+  {
+    "identifier": "devouring-plague",
+    "name": "Devouring Plague",
+    "page": null,
+    "kind": "feature",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowclcDevourPlag"
+    },
+    "handledIn": "table",
+    "origin": "Shadow Domain 3",
+    "adds": "The cleric heals by the full Necrotic damage the feature's 1d10 actually deals to its target, resistances counted.",
+    "entry": {
+      "lifesteal": {
+        "damageType": "necrotic"
+      }
+    }
+  },
+
+  {
+    "identifier": "shadowform",
+    "name": "Shadowform",
+    "page": null,
+    "kind": "feature",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowclcShadowform"
+    },
+    "handledIn": "table",
+    "origin": "Shadow Domain 3",
+    "adds": "The shadowy form the feature switches on for itself is switched off as soon as its cleric becomes Incapacitated.",
+    "entry": {
+      "endsWhen": {
+        "incapacitated": "bearer"
+      }
+    }
+  },
+
+  {
     "identifier": "intoxicated-frenzy",
     "name": "Intoxicated Frenzy",
     "page": null,
@@ -33,6 +144,26 @@ export const RULES = book(BOOK, [
     "partial": {
       "follow-up-action": 1,
       "use-limit": 1
+    }
+  },
+
+  {
+    "identifier": "wow-drunken-technique",
+    "name": "Drunken Technique",
+    "page": null,
+    "kind": "feature",
+    "status": "played",
+    "compendium": {
+      "package": "dnd-world-warcraft",
+      "id": "wowmnkDrunkeTech"
+    },
+    "handledIn": "table",
+    "origin": "Warrior of Mystic Brews 3",
+    "adds": "The extra 10 feet of Speed the technique places on the monk is removed when the turn it was placed in ends.",
+    "entry": {
+      "effectEnds": {
+        "pUNElObXZsCxFNdS": "currentTurnEnd"
+      }
     }
   },
 
@@ -154,6 +285,48 @@ export const RULES = book(BOOK, [
       "teleport": {
         "activity": "auHpV3odJmCfUhjB",
         "maxLight": "dim"
+      }
+    }
+  },
+
+  {
+    "identifier": "wow-alzzin-the-wildshaper-multiattack",
+    "name": "Multiattack",
+    "page": 190,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Alzzin the Wildshaper",
+    "adds": "Declares the Multiattack plan: two Fel Claw strikes, where one slot may go to Enervation and the other to Wither, both inside one action.",
+    "entry": {
+      "multiattackPlan": {
+        "options": [
+          [
+            {
+              "n": 2,
+              "refs": [
+                "name:fel claw",
+                "identifier:fel-claw"
+              ]
+            }
+          ]
+        ],
+        "replace": [
+          {
+            "n": 1,
+            "refs": [
+              "name:enervation",
+              "identifier:enervation"
+            ]
+          },
+          {
+            "n": 1,
+            "refs": [
+              "name:wither",
+              "identifier:wither"
+            ]
+          }
+        ]
       }
     }
   },

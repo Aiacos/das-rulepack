@@ -291,11 +291,13 @@ export const SOURCES = Object.freeze({
   "wowDragonGreentj.xN5dSw3vx1VdDt85": "wow-green-dragonflight-dragon-dream-banishment",
   "wowDragonNightbH.xN5dSw3vx1VdDt85": "wow-nightmare-corrupted-green-dragon-dream-banishment",
   "wowOldIronbarkFP.kwigRFC6PMQmwLTt": "wow-old-ironbark-natures-fury",
+  "wowmnkDrunkeTech": "wow-drunken-technique",
   "xR40nLg2AqiCMkI1": "wow-pustulant-monstrosity-pestilent-pustules",
   "yDu5v2Fj4bPhdXgS": "xmm-death-slaad-chaos-blade",
   "yFf6sf5BtD1RlIxV": "rhw-strigoi-protective-swarm",
   "yO5Jxg4POQGRLlXI": "xmm-flumph-stench-spray",
   "yhXgNlztQVHgH9eR": "wow-nraqi-faceless-general-draining-whispers",
+  "yxkVwRA8RCbuxQPR": "wow-alzzin-the-wildshaper-multiattack",
   "zHTQR15cpzEbf7Ep": "wow-jaina-proudmoore-master-of-frost",
   "zdZZLWIhuMX5bYvn": "rhw-madam-eva-radiant-flame"
 });
