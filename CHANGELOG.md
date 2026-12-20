@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Haunting Revenant Haunted Zone (Monster Manual) is played on DAS · Core 0.306.0 and shipped: the engine release
+  fixed what kept its save from being rolled (Darshyne/dnd5e-combat#443); it fails without the rule. Air Elemental
+  Whirlwind, whose engine reading changed with 0.306.0, was played again and holds.
 - DAS · Core 0.306.0: gate evidence and engine readings refreshed on the new release (engine view swept again: 84 of
   3,400 entries changed, most of them data fixes the engine now ships for monster bites and readings of features of
   the Monster Manual, World of Warcraft and Ravenloft). 624 rules are emitted, as before; rules whose item the engine

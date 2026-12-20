@@ -2221,6 +2221,42 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-haunting-revenant-haunted-zone",
+    "name": "Haunted Zone",
+    "page": 260,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Haunting Revenant",
+    "adds": "When a hostile caster stands in the revenant's own squares, the spell gate offers the trait's Constitution save against that caster, at no Reaction cost; a failed save wastes the spell.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "castsSpell",
+          "if": {
+            "target.sharesSpaceWithSource": true
+          },
+          "free": true,
+          "do": [
+            {
+              "type": "use",
+              "activity": "xmF8v1o2HyVyepb6",
+              "target": "source",
+              "free": true
+            }
+          ]
+        }
+      ]
+    },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-hook-horror-hook",
     "name": "Hook",
     "page": 173,

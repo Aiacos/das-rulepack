@@ -9813,8 +9813,8 @@
           }
         },
         "played": {
-          "at": "2026-12-14T19:10:59.550Z",
-          "core": "0.304.0",
+          "at": "2026-12-20T20:24:50.493Z",
+          "core": "0.306.0",
           "world": "das-test",
           "scenario": "xmm/xmm-monster-air-elemental-action-whirlwind",
           "client": "gm",
@@ -86749,6 +86749,14 @@
           "items": {
             "official": "2655cb89a2497d6e08b8fe0803e893b3d3938861ea7431a63ed0a564c07564e4"
           }
+        },
+        "played": {
+          "at": "2026-12-20T20:24:50.493Z",
+          "core": "0.306.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-haunting-revenant-trait-haunted-zone",
+          "client": "gm",
+          "rule": "20b40d6e09f786cf0e886decd46d5da6e7f090c8d59c11b755684359c1db0c9a"
         }
       },
       "why": "Spell cast inside the space triggers a save and spell failure; a reaction to a trigger.",
@@ -86794,7 +86802,7 @@
         },
         "origin": "Haunting Revenant"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xmm:monster:haunting-revenant/trait/undead-restoration",

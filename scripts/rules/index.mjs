@@ -236,6 +236,7 @@ export const SOURCES = Object.freeze({
   "mmGraspingRoot00": "xmm-tree-blight-grasping-root",
   "mmGrell000000000.mmAbduct00000000": "xmm-grell-abduct",
   "mmHasten00000000": "xmm-clay-golem-hasten",
+  "mmHauntedZone000": "xmm-haunting-revenant-haunted-zone",
   "mmHauntingRevena.mmObjectSlam0000": "xmm-haunting-revenant-object-slam",
   "mmHeartSight0000": "xmm-sprite-heart-sight",
   "mmHook0000000000": "xmm-hook-horror-hook",
