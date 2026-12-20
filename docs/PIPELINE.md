@@ -310,10 +310,21 @@ The numbers 1, 2, 4, 7 are the stage numbers of the design
    `build:rules -- --check`). A held rule still owns its identifier (the `unique` gate and `batch draft` count every record
    that has a rule).
    **Monster rules** (Rulings R28, R29): emitted only through a current `evidence.reading` (none, or a stale one, holds the
-   rule: "the engine already reads this feature's text: to be compared first"); a rule with a key in `changes` is held
-   ("changes the engine's reading: a person decides"), one whose `delta` is empty is held ("the engine already does it":
-   a candidate for the verdict `core`), and what remains goes through the R27 decision above. The module entry of a
-   shipped monster rule is its **delta** (`generate.mjs` `ruleFromRecord`, which `build:rules`, `tests/derived.mjs` and
+   rule: "the engine already reads this feature's text: to be compared first"); one with nothing in `delta` nor in
+   `changes` is held ("the engine already does it": a candidate for the verdict `core`), and what remains goes through
+   the R27 decision above.
+   **A rule that changes the engine's reading (Ruling R58).** The engine's maintainer settled it (Darshyne/dnd5e-combat
+   #447, 2026-12-18): where the engine misreads or only partly reads an official feature, the pack may ship its own rule
+   over that reading, and drops it once the engine reads the feature in full; the pack keeps saying, rule by rule, what
+   the engine misses. Such a rule (a key in `changes`) goes through the same decision as any other (reviewed, or played
+   when engineered) and is then still held, "changes the engine's reading (Ruling R58): shipped once a play is
+   recorded", until `npm run played` has recorded a play about the rule as it is: replacing a reading is never shipped
+   on gates or a review alone. A play build (`generate --play-build`) registers it, so that it can be played. Once
+   shipped, its module rule names the replaced keys (`replaces`), and its row of `docs/RULES.md` says "Replaces the
+   engine's own reading of N keys (…)" after the rule's own `adds`, which says what the engine misses. A key the pack
+   calls a change may be one the engine would call redundant (the engine merges some keys field by field,
+   `tests/pipeline/verdict-agreement.test.mjs`): harmless, the merged entry is the same. The module entry of a
+   shipped monster rule is its **delta**, with the keys of `changes` beside it (`generate.mjs` `ruleFromRecord`, which `build:rules`, `tests/derived.mjs` and
    `docs/RULES.md` share): a `same` key is redundant and is left out, so the engine ends with the same merged entry as with
    the whole rule. `emissionOf` reads only the stored evidence: CI, which has no dumps, decides from the registry alone.
    **Rebinding** (R29, fix round 1): a monster rule's `sources` bind the item to the rule's own identifier, so the engine
@@ -1131,8 +1142,9 @@ The numbering continues after the highest `<book>-draft-<NNN>` among the batch f
 
 `--redraft` (Ruling R32) drafts again, once, the monster rules that change the engine's reading: drafted before the drafter
 saw `engineReads` or could write trigger conditions, they drop or alter what the engine reads (a merged `triggers` replaces
-the engine's whole), and `emissionOf` holds them `engine-changes`. Only `redraftable` records are cut (`batch.mjs`: a
-monster feature, not legacy, with a rule held `engine-changes` under the reading computed now from `DAS_CORE` and the dumps,
+the engine's whole), and were held for it (since Ruling R58 they may ship once played, but an old draft that drops a
+reading by accident is still better drafted again). Only `redraftable` records are cut (`batch.mjs`: a monster feature,
+not legacy, with a rule whose reading, computed now from `DAS_CORE` and the dumps, has a key in `changes`,
 as `npm run gates` computes it; in neither `drafts-queue.json` nor `review-queue.json`; whose draft has no
 `evidence.drafted.redrafted: true`); every other `entry` record is left out as `not redraftable`. The entries are ordinary
 draft entries (`engineReads` in the structure file, read as for an unruled record; `beyondEngine` when a reread found it),
@@ -1780,8 +1792,8 @@ then takes the new rule as above, with `evidence.drafted.redrafted: true`. It is
 `evidence.reading` again, and `batch review` cuts it for a blind review, as any new draft. A result that goes to a person
 (an outcome `person`, `code` or `engine`, a clash, a low confidence) is queued exactly as above, and the old rule is removed
 the same way (listed in `unruled`: the queue alone would leave a rule known to change the engine's reading in place). A
-rejected result leaves the record as it was. A redrafted rule that still changes the reading stays held `engine-changes`,
-and the mark keeps the next `--redraft` from cutting it again.
+rejected result leaves the record as it was. A redrafted rule that still changes the reading goes on as Ruling R58 says
+(a review, then a play), and the mark keeps the next `--redraft` from cutting it again.
 
 With `--reoffer` (Ruling R39; a batch cut with `batch draft --reoffer`, and only it: a reoffer batch without the flag, or a
 plain one with it, is refused, exit 2; never with `--redraft`) the record's drafts-queue entry must still be `reofferable`

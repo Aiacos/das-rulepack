@@ -168,9 +168,13 @@ export function currentReading(record) {
   return canonical(listed) === canonical(sorted(Object.keys(record.rule.entry))) ? reading : null;
 }
 
-/** What the pack registers for a rule whose reading stands: the keys of `delta`, taken from the rule's own entry. */
+/**
+ * What the pack registers for a rule whose reading stands: the keys of `delta`, and (Ruling R58) those of `changes`, which
+ * replace the engine's own reading of the key, taken from the rule's own entry.
+ */
 export const deltaEntry = (entry, reading) =>
-  Object.fromEntries(reading.delta.filter((k) => Object.hasOwn(entry, k)).map((k) => [k, structuredClone(entry[k])]));
+  Object.fromEntries([...reading.delta, ...reading.changes].filter((k) => Object.hasOwn(entry, k))
+    .map((k) => [k, structuredClone(entry[k])]));
 
 // Every string of a value with the identifier `from` written as `to` (a text-layer trigger names the item's identifier: "this
 // attack" conditions, the mark of an immunity), so that two readings under two identifiers compare by what they do.

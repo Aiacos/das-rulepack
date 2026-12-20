@@ -67,7 +67,7 @@ describe("emissionOf (Ruling R27): one function decides what is registered with 
       ["disagreement", "engine-already", "engine-changes", "engine-rebinding", "engine-text", "free-text", "low-confidence",
         "no-page", "not-played", "not-reviewed", "play-stale", "queued", "review-stale", "unexpressed"]);
     expect(HELD_REASONS["engine-rebinding"]).toBe("its identifier would drop engine behaviour");
-    expect(HELD_REASONS["engine-changes"]).toBe("changes the engine's reading: a person decides");
+    expect(HELD_REASONS["engine-changes"]).toBe("changes the engine's reading (Ruling R58): shipped once a play is recorded");
     expect(HELD_REASONS["engine-already"]).toBe("the engine already does it");
     expect(HELD_REASONS["not-reviewed"]).toBe("not reviewed yet");
     expect(HELD_REASONS.disagreement).toBe("review disagrees");
@@ -328,12 +328,37 @@ describe("emissionOf for monster rules (Ruling R29): the delta against the engin
     expect(source).not.toContain('"saveDamage"');
   });
 
-  it("holds a rule that changes the engine's reading, a trigger it drops included: a person decides", () => {
+  // Ruling R58: the engine's maintainer lets the pack ship a rule over a reading the engine has wrong or partial.
+  it("holds a rule that changes the engine's reading, a trigger it drops included, until its play is recorded (R58)", () => {
     const lost = { on: "failedSave", do: [{ type: "move", mode: "push", distance: 10 }] };
-    expect(emissionOf(monster({ triggers: [lost], halfOnMiss: true }, { triggers: [push] }), { queue: [] }))
-      .toEqual({ emitted: false, because: "engine-changes" });
+    const reviewed = monster({ triggers: [lost], halfOnMiss: true }, { triggers: [push] });
+    expect(emissionOf(reviewed, { queue: [] })).toEqual({ emitted: false, because: "engine-changes" });
+    expect(ruleFromRecord(reviewed, { queue: [] })).toBeNull();
     expect(emissionOf(monster({ blocksHealing: false }, { blocksHealing: true }), { queue: [] }))
       .toEqual({ emitted: false, because: "engine-changes" });
+  });
+
+  it("ships it once played, with the keys that replace the engine's reading beside its delta (R58)", () => {
+    const lost = { on: "failedSave", do: [{ type: "move", mode: "push", distance: 10 }] };
+    const r = monster({ saveDamage: { [ACT]: "half" }, triggers: [lost], halfOnMiss: true },
+      { saveDamage: { [ACT]: "half" }, triggers: [push] });
+    expect(r.evidence.reading.changes).toEqual(["triggers"]);
+    r.evidence.played = { scenario: "tst-glimmer", core: "9.9.9", world: "test", at: AT, rule: ruleFingerprint(r.rule) };
+    expect(emissionOf(r, { queue: [] })).toEqual({ emitted: true, because: "reviewed" });
+    expect(ruleFromRecord(r, { queue: [] }).entry).toEqual({ halfOnMiss: true, triggers: [lost] });
+    expect(ruleFromRecord(r, { queue: [] }).replaces).toEqual(["triggers"]);
+    // A play about an older rule is no play: held again.
+    r.evidence.played.rule = "0".repeat(64);
+    expect(emissionOf(r, { queue: [] })).toEqual({ emitted: false, because: "engine-changes" });
+  });
+
+  it("a play build registers a reviewed rule that changes the reading, so that it can be played; never one not reviewed", () => {
+    const r = monster({ blocksHealing: false }, { blocksHealing: true });
+    expect(emissionOf(r, { queue: [], unplayed: true })).toEqual({ emitted: true, because: "reviewed" });
+    expect(ruleFromRecord(r, { queue: [], unplayed: true }).entry).toEqual({ blocksHealing: false });
+    delete r.evidence.reviewed;
+    expect(emissionOf(r, { queue: [], unplayed: true })).toEqual({ emitted: false, because: "not-reviewed" });
+    expect(emissionOf(r, { queue: [] })).toEqual({ emitted: false, because: "not-reviewed" });
   });
 
   it("holds a rule the engine already reads in full: nothing to register", () => {

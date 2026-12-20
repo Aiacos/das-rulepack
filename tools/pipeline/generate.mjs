@@ -55,7 +55,7 @@ const STATUS_OF_STATE = { played: "played", reviewed: "validated", gated: "valid
  */
 export const HELD_REASONS = Object.freeze({
   "engine-text": "the engine already reads this feature's text: to be compared first",
-  "engine-changes": "changes the engine's reading: a person decides",
+  "engine-changes": "changes the engine's reading (Ruling R58): shipped once a play is recorded",
   "engine-already": "the engine already does it",
   "engine-rebinding": "its identifier would drop engine behaviour",
   "not-reviewed": "not reviewed yet",
@@ -102,7 +102,8 @@ function comparisonHeld(entry) {
  * HELD_REASONS: a gated rule never reviewed, queued as disagreement, low-confidence, free-text or unexpressed, or whose queue
  * entry is about an older rule. `queue`: review-queue.json (a list or a Map by key); left out, nothing can be confirmed
  * from it and a stamped rule is held. A monster rule (Rulings R28, R29) is first held by its stored comparison with the
- * engine's reading (`evidence.reading`): `engine-text` (none current), `engine-changes`, `engine-already`, `engine-rebinding`.
+ * engine's reading (`evidence.reading`): `engine-text` (none current), `engine-already`, `engine-rebinding`; one that changes
+ * the reading (Ruling R58) goes through the same decision and is then held `engine-changes` until its play is recorded.
  * An engineered rule (Ruling R43) is emitted as `played` only, or held as `not-played` / `play-stale`; reviews are not read.
  */
 export function emissionOf(record, options = {}) {
@@ -129,26 +130,41 @@ export function compendiumOf(record) {
   return official ? { package: pkg, id: official.docId } : null;
 }
 
-function emissionBeforePage(record, { legacy, queue, monsterRules = false, unplayed = false } = {}) {
+function emissionBeforePage(record, options = {}) {
+  const { legacy, monsterRules = false, unplayed = false } = options;
   if (!isObject(record) || !record.rule || !RULE_VERDICTS.includes(record.verdict)) return null;
   if (record.legacy === true) return hasLegacyStanding(record, legacy) ? { emitted: true, because: "legacy" } : null;
   // Rulings R28 and R29: DAS · Core derives entries for monster features from their English text by itself (its "text"
   // layer), and merges a pack rule over that reading key by key (`triggers` replaced whole). A monster rule is registered only
   // through the comparison stored on it (`evidence.reading`, about the rule and the item as they are; written by `npm run
-  // gates`): none current holds it ("engine-text"), a key that changes the reading holds it for a person (a superset
-  // `triggers` is no change), and nothing left to add holds it as done by the engine. What remains is its delta, then R27.
+  // gates`): none current holds it ("engine-text"), and nothing left to add or change holds it as done by the engine.
   // `monsterRules: true` lifts the hold: only the tests of the mechanics pass it.
+  let changes = false;
   if (record.kind === "monster" && monsterRules !== true) {
     const reading = currentReading(record);
     if (!reading) return { emitted: false, because: "engine-text" };
-    if (reading.changes.length) return { emitted: false, because: "engine-changes" };
-    if (!reading.delta.length) return { emitted: false, because: "engine-already" };
+    changes = reading.changes.length > 0;
+    if (!changes && !reading.delta.length) return { emitted: false, because: "engine-already" };
     // Fix round 1: binding the item to the rule's identifier (`sources`) drops the engine's own entry under the item's
     // original identifier and reads its text under the new one: what cannot be carried over holds the rule.
     if ((Array.isArray(reading.dropped) && reading.dropped.length) || reading.code === true) {
       return { emitted: false, because: "engine-rebinding" };
     }
   }
+  const emission = emissionByState(record, options);
+  // Ruling R58 (the engine's maintainer, Darshyne/dnd5e-combat#447, 2026-12-18): where the engine misreads or only partly
+  // reads an official feature, the pack may ship its own rule over that reading. Such a rule (a key in `changes`) is never
+  // shipped on its gates or its review alone: only once a play about the rule as it is is recorded (state `played`), and
+  // until then it is held "engine-changes". A play build registers it, since it must run on a test world to be played.
+  // (A rule not gated yet is held the same way, as it was before this ruling: its reading is already known to change.)
+  if (changes && (emission === null || emission.emitted === true) && stateOf(record) !== "played" && unplayed !== true) {
+    return { emitted: false, because: "engine-changes" };
+  }
+  return emission;
+}
+
+// The decision of Rulings R27 and R43 on a record's state, reviews and plays (emissionBeforePage: after the monster holds).
+function emissionByState(record, { queue, unplayed = false } = {}) {
   const state = stateOf(record);
   // Ruling R43: an engineered rule is emitted only through a recorded play about the rule as it is, never on its gates alone
   // nor by any review: `played`, or held as `not-played` (no play) or `play-stale` (a play about an older rule).
@@ -209,7 +225,8 @@ export function ruleFromRecord(record, { legacy, queue, monsterRules = false, un
   for (const f of ["catalog", "inCore"]) if (f in rule) out[f] = rule[f];
   out.adds = rule.adds;
   for (const f of ["code", "entry"]) if (f in rule) out[f] = structuredClone(rule[f]);
-  // Ruling R29: a monster rule registers only its delta against the engine's reading (emissionOf checked it stands).
+  // Ruling R29: a monster rule registers only its delta against the engine's reading (emissionOf checked it stands), and
+  // (Ruling R58) the keys by which it replaces that reading.
   if (record.kind === "monster" && monsterRules !== true && out.entry) {
     const reading = currentReading(record);
     out.entry = deltaEntry(rule.entry, reading);
@@ -218,6 +235,9 @@ export function ruleFromRecord(record, { legacy, queue, monsterRules = false, un
     if (Array.isArray(reading.carried) && reading.carried.length) {
       out.carries = { from: reading.original, keys: [...reading.carried] };
     }
+    // Ruling R58: the keys by which the rule replaces what the engine reads by itself, named for docs/RULES.md: with the
+    // rule's own `adds`, they say what the engine misses, which is what its maintainer asked the pack to keep noting.
+    if (reading.changes.length) out.replaces = [...reading.changes];
   }
   // Ruling R2: the other identifiers the entry is registered under (left out when there are none).
   const aliases = aliasesOf(record);

@@ -443,6 +443,16 @@ export function carriesNote(rule) {
 }
 
 /**
+ * Ruling R58: the keys by which a monster rule replaces the engine's own reading of the feature (the engine misreads or
+ * only partly reads it: the rule's `adds` says what), for its row of docs/RULES.md, or "".
+ */
+export function replacesNote(rule) {
+  const keys = Array.isArray(rule.replaces) ? rule.replaces : [];
+  if ( !keys.length ) return "";
+  return ` Replaces the engine's own reading of ${keys.length} key${keys.length === 1 ? "" : "s"} (${keys.join(", ")}).`;
+}
+
+/**
  * Ruling R25: what a partial rule leaves to the table, for its row of docs/RULES.md (its `partial` counts by reason), or "".
  */
 export function partialNote(rule) {
@@ -517,7 +527,7 @@ export function renderRules() {
       const gaps = [...(rule.uncovered ?? []).map(u => ` Not covered on ${u.origin}: ${u.because}.`),
         ...(unaccounted.get(`${rule.book}|${rule.identifier}`) ?? []).map(o => ` Not checked on ${o} (the rule predates it).`)]
         .join("");
-      const adds = `${rule.adds}${gaps}${partial}${carriesNote(rule)}`
+      const adds = `${rule.adds}${gaps}${partial}${carriesNote(rule)}${replacesNote(rule)}`
         + engineeredNote(engineered.get(`${rule.book}|${rule.identifier}`));
       out.push(`| ${name} | ${kindLabel(rule.kind)} | ${pages} | ${adds} | ${where} | ${statusOf(rule)} |`);
     }

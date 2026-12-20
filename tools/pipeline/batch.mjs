@@ -3,7 +3,7 @@
 import { groupBy, ruleFingerprint, stateOf } from "./registry.mjs";
 import { queueHolds, secondReviewSkipReason } from "./review.mjs";
 import { MAX_WHY } from "./intake.mjs";
-import { ADDS_MAX, ORIGIN_MAX, isEngineered, isReaderHandle } from "./schema.mjs";
+import { ADDS_MAX, ORIGIN_MAX, RULE_VERDICTS, isEngineered, isReaderHandle } from "./schema.mjs";
 import {
   CONDITION_SHAPE, DRAFT_KEYS, DRAFT_SHAPES, ENTRY_WORD_BUDGET, FIX_PATHS, MAX_FIXES, REACTION_DECLARATION, draftKeysFor,
   entryWords, isStructural, reactionProblemsOf, wardProblemsOf, zoneProblemsOf
@@ -27,7 +27,7 @@ import { ENDS_EXAMPLES, definitionsFor } from "./definitions.mjs";
 import { LEAVES_MAX, LEAVE_REASONS, UNEXPRESSED_MAX } from "./leaves.mjs";
 import { beyondOf } from "./reread.mjs";
 import { COVERED_BY_LEVELS, COVERED_BY_MEANINGS, LEVEL_MEANINGS, NO_DEFINITION } from "./reread-items.mjs";
-import { emissionOf } from "./generate.mjs";
+import { currentReading } from "./engine-reading.mjs";
 import { redraftableAgainst } from "./against.mjs";
 import * as sh from "./shapes.mjs";
 
@@ -188,7 +188,7 @@ const isPlainObject = (v) => v !== null && typeof v === "object" && !Array.isArr
 
 /**
  * Ruling R32: whether a ruled record is drafted again (`batch draft --redraft`, `ingest --draft --redraft`): a monster
- * feature, not legacy, with a rule whose emission (generate.mjs emissionOf) is held `engine-changes` (it drops or alters
+ * feature, not legacy, with a rule whose current reading (engine-reading.mjs currentReading) has a key in `changes` (it drops or alters
  * what the engine reads), that waits in neither drafts-queue.json (`draftsQueued`) nor review-queue.json (`reviewQueued`),
  * and whose draft does not carry the mark of a redraft (`evidence.drafted.redrafted`: once only). The reading decided on is
  * the stored one (`evidence.reading`, as CI decides), or, with `readingOf(record)`, the one computed now from the engine
@@ -204,7 +204,8 @@ export function redraftable(r, { draftsQueued = new Set(), reviewQueued = new Se
     if (!isPlainObject(reading)) return false;
     candidate = { ...r, evidence: { ...r.evidence, reading } };
   }
-  return emissionOf(candidate)?.because === "engine-changes";
+  // Ruling R58: such a rule may now reach a review or a play, so the reason emissionOf gives is no longer the test.
+  return RULE_VERDICTS.includes(candidate.verdict) && (currentReading(candidate)?.changes.length ?? 0) > 0;
 }
 
 /** Why a record is left out of a reoffer cut (Ruling R39): every record whose drafts-queue entry is not reofferable. */

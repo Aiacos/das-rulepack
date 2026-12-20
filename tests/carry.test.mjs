@@ -33,5 +33,10 @@ describe("docs/RULES.md says what a rule carries over", () => {
     expect(carriesNote({ carries: { from: "x", keys: ["usageLimits"] } })).toBe(" Carries over 1 engine key (usageLimits).");
     expect(carriesNote({ carries: { from: "x", keys: ["a", "b"] } })).toBe(" Carries over 2 engine keys (a, b).");
     expect(carriesNote({})).toBe("");
+    // Ruling R58: the keys by which a rule replaces the engine's own reading.
+    const { replacesNote } = await import("../tools/books-progress.mjs");
+    expect(replacesNote({ replaces: ["triggers"] })).toBe(" Replaces the engine's own reading of 1 key (triggers).");
+    expect(replacesNote({ replaces: ["targets", "triggers"] })).toBe(" Replaces the engine's own reading of 2 keys (targets, triggers).");
+    expect(replacesNote({})).toBe("");
   });
 });

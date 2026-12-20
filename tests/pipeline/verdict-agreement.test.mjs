@@ -47,7 +47,9 @@ describe.skipIf(!HAS_VERDICT)("the engine's verdict and the pack's comparison ag
 
     it(`${name}: what the pack registers (its delta) has no redundant key`, async () => {
       const core = await loadCore(process.env.DAS_CORE);
-      const delta = deltaEntry(rule, compareWithReading(rule, reading, core));
+      // Its delta alone: a key in `changes` is registered too (Ruling R58), and the engine, wider on field-by-field keys,
+      // may call such a key redundant (the last test of this file).
+      const delta = deltaEntry(rule, { ...compareWithReading(rule, reading, core), changes: [] });
       if (!Object.keys(delta).length) return;
       expect(await redundantOf(delta)).toEqual([]);
     });

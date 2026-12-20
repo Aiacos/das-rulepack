@@ -16,6 +16,11 @@
   Adventures in Faerûn and the Player's Handbook whose reading had changed: 52 entries, 15 closed by two agreeing
   readers (the engine or the data covers them), the others open again for the drafter.
 - Adventures in Faerûn: the text of two monster features corrected by the tag fix of 0.8.18 (dated as changed).
+- Monster rules over a reading the engine has wrong or partial may now ship (decided by the engine's maintainer,
+  Darshyne/dnd5e-combat#447): a rule that replaces what DAS · Core reads by itself is no longer held for a person, it is
+  shipped once a play of it is recorded, and its row of the rule list names the replaced keys. No rule ships by this
+  yet: the 23 concerned (20 of the Monster Manual 2024, 2 of World of Warcraft, 1 of Ravenloft) wait for their review
+  or their play.
 
 ## 0.8.18 — 2026-12-14 (beta)
 
