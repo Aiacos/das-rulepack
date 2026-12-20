@@ -11788,6 +11788,14 @@
           "items": {
             "official": "4881de2a45aa2aa8159aa062c18d482e3b5be897b68c4f07999bfc4af7487714"
           }
+        },
+        "played": {
+          "at": "2026-12-20T19:49:44.015Z",
+          "core": "0.306.0",
+          "world": "das-test",
+          "scenario": "wow/wow-monster-alleria-windrunner-reaction-spatial-rift",
+          "client": "gm",
+          "rule": "13ff8f29a6a1474481b406922d527465474fe8b87a0fbffb569d41fd5ac930eb"
         }
       },
       "why": "Engine reads the hit trigger and teleport but the damage halving is not read or carried.",
@@ -11823,7 +11831,7 @@
         },
         "origin": "Alleria Windrunner"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "wow:monster:alleria-windrunner/trait/legendary-resistance",

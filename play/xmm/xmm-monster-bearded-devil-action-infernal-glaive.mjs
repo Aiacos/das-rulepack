@@ -62,13 +62,14 @@ export default handWritten(json, async (h) => {
   h.expect(first.length === 1, "check 1: a failed save leaves one wound mark on the foe");
 
   // 2. The foe's own turn starts: the open wound costs it hit points (1 to 10).
-  await h.setHp(foe, 100);
+  // 40 hit points, under the foe's maximum: hit points written above it are cut back to it by the next damage.
+  await h.setHp(foe, 40);
   await h.pause(1000);
   await h.nextTurn();
-  await h.until(async () => (await hpOf()) < 100, 16);
+  await h.until(async () => (await hpOf()) < 40, 16);
   const left = await hpOf();
   h.log(`foe's turn start: hit points ${left}, marks ${(await marks()).length}`);
-  h.expect(left >= 90 && left < 100, "check 2: at the start of the foe's turn the wound costs it 1 to 10 hit points");
+  h.expect(left >= 30 && left < 40, "check 2: at the start of the foe's turn the wound costs it 1 to 10 hit points");
 
   // 3. Back on the devil's turn, another failed save while the wound is open: the same single mark stays (no new one).
   await h.casterTurn(creature);

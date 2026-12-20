@@ -47,8 +47,9 @@ export default handWritten(json, async (h) => {
   const newOnWisp = await h.fresh(wisp);
   const invisible = async () => (await newOnWisp()).some((e) => (e.statuses ?? []).includes("invisible"));
 
-  // The feature: a utility with nothing to resolve, used through ctx.use and read on the wisp.
-  await ctx.use({ tokenId: wisp.id, itemId: VANISH, activityId: VANISH_USE, targetTokenIds: [], consume: false });
+  // The feature: a utility with nothing to resolve, used on the wisp itself (with no target designated the engine leaves
+  // the effect to the card's buttons) and read on the wisp.
+  await ctx.use({ tokenId: wisp.id, itemId: VANISH, activityId: VANISH_USE, targetTokenIds: [wisp.id], consume: false });
   const hidden = await h.until(invisible, 16);
   h.log(`after the feature: ${JSON.stringify((await newOnWisp()).map((e) => ({ name: e.name, statuses: e.statuses })))}`);
   h.expect(hidden, "check 1: the feature places an Invisible effect on the wisp");

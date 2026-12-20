@@ -25960,6 +25960,14 @@
           "items": {
             "official": "3f4481b1d8cdb322307afd04df3e07c99ac8094f7d3a95ae0d26ae495358d523"
           }
+        },
+        "played": {
+          "at": "2026-12-20T19:49:44.015Z",
+          "core": "0.306.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-banshee-action-deathly-wail",
+          "client": "gm",
+          "rule": "9e650665abbeb138df71b3e591808f6f3e1c415704afbb4df9d988f59c54de11"
         }
       },
       "sources": {
@@ -26001,7 +26009,7 @@
         },
         "origin": "Banshee"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xmm:monster:banshee/action/horrify",
@@ -27799,6 +27807,14 @@
           "items": {
             "official": "75cc8844a37cdd760955281084dae1831db49de7f3c26d2d42d4aae5a15d8a68"
           }
+        },
+        "played": {
+          "at": "2026-12-20T19:49:44.789Z",
+          "core": "0.306.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-bearded-devil-action-infernal-glaive",
+          "client": "gm",
+          "rule": "950d7d374777690f160be97a4ab92779a188bf1ad64957e9d255c357d45c4bd1"
         }
       },
       "why": "Wound dealing damage at each turn start, ending on timing or stanching check, once per target; data lacks the ongoing part.",
@@ -27857,7 +27873,7 @@
         },
         "origin": "Bearded Devil"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xmm:monster:bearded-devil/action/multiattack",
@@ -79535,6 +79551,14 @@
           "items": {
             "official": "2b0e7d5ba6a413a51f6094b3f54deafe268cebd7d303cb20913b4df0ee460091"
           }
+        },
+        "played": {
+          "at": "2026-12-20T19:49:44.789Z",
+          "core": "0.306.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-goblin-hexer-reaction-jinx",
+          "client": "gm",
+          "rule": "da7f4831c5faeee19fecb2b23b586cefba248e22e127266487c58f5ef6571542"
         }
       },
       "why": "Reaction to a hit: on a failed save the attack misses instead; data has only a bare save activity.",
@@ -79575,7 +79599,7 @@
         },
         "origin": "Goblin Hexer"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xmm:monster:goblin-hexer/trait/spellcasting",
@@ -89938,6 +89962,14 @@
           "items": {
             "official": "076009a096dc3b2b6fc664081d88bd07080c786349ce3258adcfd2c8dc6ddda7"
           }
+        },
+        "played": {
+          "at": "2026-12-20T19:49:44.015Z",
+          "core": "0.306.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-horned-devil-action-infernal-tail",
+          "client": "gm",
+          "rule": "7255f69fbdf01c3094c70855b8c9af9f36e6fea5b33cba48e2f83af9cc6ecf85"
         }
       },
       "why": "Wound deals damage each turn and ends on several events; data lacks the ongoing handling.",
@@ -89996,7 +90028,7 @@
         },
         "origin": "Horned Devil"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xmm:monster:horned-devil/action/multiattack",
@@ -163383,6 +163415,14 @@
           "items": {
             "official": "7e10037d8fd4d761c8ec5fe33623facddb9872c35158406239a739b752f49d40"
           }
+        },
+        "played": {
+          "at": "2026-12-20T19:49:44.789Z",
+          "core": "0.306.0",
+          "world": "das-test",
+          "scenario": "xmm/xmm-monster-will-o-wisp-bonus-vanish",
+          "client": "gm",
+          "rule": "46ab08f8cb7afcdbe0ba820051c4eb234fc053005711257bccdb32c72f770e3b"
         }
       },
       "why": "Invisible until concentration ends, ending early after an attack roll or the other bonus action; data has only the condition",
@@ -163415,7 +163455,7 @@
         },
         "origin": "Will-o'-Wisp"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "xmm:monster:will-o-wisp/trait/ephemeral",

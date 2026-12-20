@@ -749,6 +749,95 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-banshee-deathly-wail",
+    "name": "Deathly Wail",
+    "page": 29,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Banshee",
+    "adds": "A Deafened creature in the area is left out of the wail, beside the Constructs and Undead the engine already spares.",
+    "entry": {
+      "targets": {
+        "unaffectedIf": {
+          "any": [
+            {
+              "target.creatureType": "construct"
+            },
+            {
+              "target.creatureType": "undead"
+            },
+            {
+              "target.hasStatus": "deafened"
+            }
+          ]
+        }
+      }
+    },
+    "replaces": [
+      "targets"
+    ],
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "xmm-bearded-devil-infernal-glaive",
+    "name": "Infernal Glaive",
+    "page": 33,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Bearded Devil",
+    "adds": "A failed Con save after a glaive hit leaves an engine wound mark (one minute) on a creature not already wounded; at each start of its turn the bearer takes the item's 1d10 wound activity.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "failedSave",
+          "if": {
+            "not": {
+              "target.hasMark": "xmm-bearded-devil-infernal-wound"
+            }
+          },
+          "do": [
+            {
+              "type": "mark",
+              "mark": "xmm-bearded-devil-infernal-wound",
+              "label": "Lecture.Mecanique.turnDamage",
+              "seconds": 60
+            }
+          ]
+        },
+        {
+          "on": "startOfTurn",
+          "via": "effect",
+          "fromMark": "xmm-bearded-devil-infernal-wound",
+          "do": [
+            {
+              "type": "damage",
+              "to": "bearer",
+              "activity": "IS4utGV80LpDrjvt"
+            }
+          ]
+        }
+      ]
+    },
+    "replaces": [
+      "triggers"
+    ],
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "xmm-black-pudding-dissolving-pseudopod",
     "name": "Dissolving Pseudopod",
     "page": 42,
@@ -1936,6 +2025,41 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "xmm-goblin-hexer-jinx",
+    "name": "Jinx",
+    "page": 143,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Goblin Hexer",
+    "adds": "When a visible attacker hits the hexer, its Reaction forces the attacker's Wisdom save; on a failure the hit is turned into a miss.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "if": {
+            "target.seesSource": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "02KFzL9fElzyHOIT",
+              "target": "source"
+            },
+            {
+              "type": "miss",
+              "ifSourceFails": true
+            }
+          ]
+        }
+      ]
+    },
+    "replaces": [
+      "triggers"
+    ]
+  },
+
+  {
     "identifier": "xmm-graveyard-revenant-suffocate",
     "name": "Suffocate",
     "page": 260,
@@ -2124,6 +2248,58 @@ export const RULES = book(BOOK, [
         }
       ]
     },
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
+    "identifier": "xmm-horned-devil-infernal-tail",
+    "name": "Infernal Tail",
+    "page": 174,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Horned Devil",
+    "adds": "A failed save gives an unwounded target a one-minute engine mark; while it lasts, each of its turns opens with the item's own 3d6 hit point loss activity.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "failedSave",
+          "if": {
+            "not": {
+              "target.hasMark": "xmm-horned-devil-infernal-wound"
+            }
+          },
+          "do": [
+            {
+              "type": "mark",
+              "mark": "xmm-horned-devil-infernal-wound",
+              "label": "Lecture.Mecanique.turnDamage",
+              "seconds": 60
+            }
+          ]
+        },
+        {
+          "on": "startOfTurn",
+          "via": "effect",
+          "fromMark": "xmm-horned-devil-infernal-wound",
+          "do": [
+            {
+              "type": "damage",
+              "to": "bearer",
+              "activity": "zZfCQ0IeJZCjPLzE"
+            }
+          ]
+        }
+      ]
+    },
+    "replaces": [
+      "triggers"
+    ],
     "uncovered": [
       {
         "origin": "ddb-importer",
@@ -3630,6 +3806,32 @@ export const RULES = book(BOOK, [
         "dc": 14
       }
     }
+  },
+
+  {
+    "identifier": "xmm-will-o-wisp-vanish",
+    "name": "Vanish",
+    "page": 333,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Will-o'-Wisp",
+    "adds": "The invisibility placed by this feature also ends right after the wisp uses an activity that imposes a saving throw, as its life-draining bonus action does.",
+    "entry": {
+      "breaksOn": [
+        "attack",
+        "forcesSave"
+      ]
+    },
+    "replaces": [
+      "breaksOn"
+    ],
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
   },
 
   {

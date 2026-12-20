@@ -200,6 +200,42 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "rhw-bodytaker-plant-transfer-harm",
+    "name": "Transfer Harm",
+    "page": 237,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Bodytaker Plant",
+    "adds": "Taking the reaction when struck cuts the plant's damage from that hit in two",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "do": [
+            {
+              "type": "use",
+              "activity": "MYpxFvLvGJwnLPfa"
+            },
+            {
+              "type": "halve"
+            }
+          ]
+        }
+      ]
+    },
+    "replaces": [
+      "triggers"
+    ],
+    "uncovered": [
+      {
+        "origin": "ddb-importer",
+        "because": "DDB Importer monster features: world ids and generic identifiers"
+      }
+    ]
+  },
+
+  {
     "identifier": "rhw-boneless-smother",
     "name": "Smother",
     "page": 238,

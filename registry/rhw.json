@@ -9004,6 +9004,14 @@
           "items": {
             "official": "164ad4bed1fb02ccd70b536aa9d6114c3cf8207d2933058bdc0743d4cfe51cf3"
           }
+        },
+        "played": {
+          "at": "2026-12-20T19:49:44.015Z",
+          "core": "0.306.0",
+          "world": "das-test",
+          "scenario": "rhw/rhw-monster-bodytaker-plant-reaction-transfer-harm",
+          "client": "gm",
+          "rule": "505f0464c12c7b2cbc6f2165653da135cfbb02899a438926669d30430c6cddad"
         }
       },
       "why": "Engine reads the on-hit reaction trigger only; halving the hit damage and dealing the other half to the podling is not in engineReads or data.",
@@ -9046,7 +9054,7 @@
         },
         "origin": "Bodytaker Plant"
       },
-      "state": "gated"
+      "state": "played"
     },
     {
       "key": "rhw:monster:bodytaker-plant/trait/podling-link",

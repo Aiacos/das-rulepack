@@ -655,6 +655,36 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "wow-alleria-windrunner-spatial-rift",
+    "name": "Spatial Rift",
+    "page": 217,
+    "kind": "monster",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Alleria Windrunner",
+    "adds": "Taking the reaction when struck cuts that attack's damage in half, on top of the hit window and short teleport the engine already reads.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "isHit",
+          "do": [
+            {
+              "type": "use",
+              "activity": "dfJudeVGQGnOyivh"
+            },
+            {
+              "type": "halve"
+            }
+          ]
+        }
+      ]
+    },
+    "replaces": [
+      "triggers"
+    ]
+  },
+
+  {
     "identifier": "wow-alzzin-the-wildshaper-multiattack",
     "name": "Multiattack",
     "page": 190,

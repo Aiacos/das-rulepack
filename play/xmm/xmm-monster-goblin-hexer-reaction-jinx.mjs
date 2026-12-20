@@ -51,17 +51,12 @@ export default handWritten(json, async (h) => {
   const asked = await ctx.engine("setting", { key: "reactionPrompts", value: "ask" });
   ctx.restore(() => ctx.engine("setting", { key: "reactionPrompts", value: asked?.before ?? "level" }).catch(() => {}));
   const maxOf = (token) => h.script(`return ${h.actorOf(token)}.system.attributes.hp.max;`);
-  // The foe's last saving throw message: its total and the DC it was rolled against.
-  const lastSave = (since) => h.script(`const m = game.messages.contents.filter((x) => x.timestamp >= ${Number(since)}
-    && x.speaker?.token === ${JSON.stringify(foe.id)} && x.flags?.dnd5e?.roll?.type === "save" && x.rolls?.length).at(-1);
-    const r = m?.rolls?.[0]; return r ? { total: r.total, dc: r.options?.target ?? null } : null;`);
 
   let offered = null;
   let jinxed = null;
   for (let n = 0; n < 40 && !jinxed; n++) {
     await h.setHp(creature, await maxOf(creature));
     const before = await h.hp(creature);
-    const since = await h.script("return Date.now();");
     const mark = (await ctx.engineLog()).length;
     // The scenario tool silences every reaction by default: this use lets them open.
     const running = ctx.use({ tokenId: foe.id, ...SCIMITAR, targetTokenIds: [creature.id], consume: false,
@@ -83,14 +78,18 @@ export default handWritten(json, async (h) => {
     await running;
     await h.pause(2500);
     if (!taken) continue;
-    const save = await lastSave(since);
     const lines = (await ctx.engineLog()).slice(mark).map((l) => l.replace(/^dnd5e-combat \| /, "").slice(0, 160));
-    const run = { tries: n + 1, save, lost: before - (await h.hp(creature)),
+    // The engine's own lines: the window opened on the hit, the attacker's saving throw, and what it made of the attack.
+    const run = { tries: n + 1, lost: before - (await h.hp(creature)),
+      window: lines.some((l) => /is hit: reaction window \(Jinx/.test(l)),
+      saved: lines.some((l) => /saving throw \d+ -> /.test(l)),
+      misses: lines.some((l) => /saving throw \d+ -> the attack misses/.test(l)),
       lines: lines.filter((l) => /reaction|reacts|Jinx|miss|save|hit/i.test(l)) };
     h.log(`the reaction taken: ${JSON.stringify(run)?.slice(0, 1000)}`);
     offered ??= run;
-    if (save && Number.isFinite(save.dc) && save.total < save.dc) jinxed = run;
+    if (run.misses) jinxed = run;
   }
-  h.expect(!!offered?.save, "check 1: hit by a foe it sees, the hexer is offered the reaction and the foe rolls a save");
+  h.expect(!!offered?.window && !!offered?.saved,
+    "check 1: hit by a foe it sees, the hexer is offered the reaction and the foe rolls a save");
   h.expect(!!jinxed && jinxed.lost === 0, "check 2: on a failed save the hit becomes a miss and the hexer loses no hit points");
 });

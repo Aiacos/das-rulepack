@@ -10,8 +10,12 @@
 - Fixed (Ruling R58): a key a monster rule replaces on purpose was counted as engine behaviour lost by the rule's
   identifier once its reading was refreshed, which held the rule for the wrong reason, and a shipped value could be
   carried back over the rule's own. Such a key is now neither dropped nor carried.
-- Hand-written scenarios for four engineered rules not played yet (Banshee Deathly Wail, Goblin Hexer Jinx, Bodytaker
-  Plant Transfer Harm, Alleria Windrunner Spatial Rift).
+- Seven monster rules that replace a reading of the engine (Ruling R58) are played on DAS · Core 0.306.0 and shipped:
+  Banshee Deathly Wail, Bearded Devil Infernal Glaive, Goblin Hexer Jinx, Horned Devil Infernal Tail, Will-o'-Wisp
+  Vanish (Monster Manual), Bodytaker Plant Transfer Harm (Ravenloft), Alleria Windrunner Spatial Rift (World of
+  Warcraft). Each scenario was also played with its rule taken out, and fails without it. Four of the scenarios are
+  new; the Glaive one no longer sets hit points above the target's maximum, and the Vanish one uses the feature on the
+  wisp itself.
 - Monster Manual (2024): all 162 played rules replayed and recorded on DAS · Core 0.304.0; every one held. For 32 of
   them the engine now does by itself what the rule added (the build does not emit them: the play proves the engine);
   three older rules still emitted were also played without the rule, and fail without it. 16 hand-written
