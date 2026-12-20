@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- DAS · Core 0.306.0: gate evidence and engine readings refreshed on the new release (engine view swept again: 84 of
+  3,400 entries changed, most of them data fixes the engine now ships for monster bites and readings of features of
+  the Monster Manual, World of Warcraft and Ravenloft). 624 rules are emitted, as before; rules whose item the engine
+  now fixes carry that key over. The closed readings the new view made stale are reopened (Monster Manual, one of World
+  of Warcraft) and wait for a new reading.
+- Fixed (Ruling R58): a key a monster rule replaces on purpose was counted as engine behaviour lost by the rule's
+  identifier once its reading was refreshed, which held the rule for the wrong reason, and a shipped value could be
+  carried back over the rule's own. Such a key is now neither dropped nor carried.
+- Hand-written scenarios for four engineered rules not played yet (Banshee Deathly Wail, Goblin Hexer Jinx, Bodytaker
+  Plant Transfer Harm, Alleria Windrunner Spatial Rift).
 - Monster Manual (2024): all 162 played rules replayed and recorded on DAS · Core 0.304.0; every one held. For 32 of
   them the engine now does by itself what the rule added (the build does not emit them: the play proves the engine);
   three older rules still emitted were also played without the rule, and fail without it. 16 hand-written

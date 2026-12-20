@@ -434,10 +434,27 @@ describe("engineComparison: before (original identifier, shipped entry) and afte
     expect(superset.comparison.triggers).toBe("superset");
     expect(superset.dropped).toEqual([]);
     expect(superset.after.triggers).toHaveLength(2);
-    // A list that leaves one of the engine's triggers out is not registered at all: the comparison holds it as a change.
+    // A list that leaves one of the engine's triggers out changes the reading: the comparison holds it as a change.
     const fewer = engineComparison(doc(), rec({ triggers: [extra] }), core());
     expect(fewer.comparison.triggers).toBe("drops");
     expect(fewer.comparison.held).toEqual(["triggers"]);
+  });
+
+  it("a key the rule changes on purpose (Ruling R58) is replaced, not counted as dropped nor carried back over the rule", () => {
+    const extra = { on: "startOfTurn", if: { "self.inSunlight": true }, do: [{ type: "damage", to: "self" }] };
+    const fewer = engineComparison(doc(), rec({ triggers: [extra] }), core());
+    expect(fewer.comparison.changes).toEqual(["triggers"]);
+    expect(fewer.dropped).toEqual([]);
+    expect(fewer.after.triggers).toEqual([extra]);
+    // A shipped key the rule changes keeps the rule's value: the shipped one is not carried over it.
+    const shipped = engineComparison(doc(), rec({ breaksOn: ["attack", "forcesSave"] }), core({ "gust-slam": { breaksOn: ["attack"] } }));
+    expect(shipped.comparison.changes).toEqual(["breaksOn"]);
+    expect(shipped.carried).toEqual([]);
+    expect(shipped.dropped).toEqual([]);
+    expect(shipped.after.breaksOn).toEqual(["attack", "forcesSave"]);
+    // Another shipped key, untouched by the rule and naming the identifier, is still dropped.
+    const named = core({ "gust-slam": { effectChanges: { "source.hasFeature": "gust-slam" } } });
+    expect(engineComparison(doc(), rec({ triggers: [extra] }), named).dropped).toEqual(["effectChanges"]);
   });
 
   it("drops (cannot carry) a shipped key whose value names the original identifier, or an identifier handled in code", () => {

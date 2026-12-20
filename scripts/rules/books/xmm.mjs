@@ -210,8 +210,24 @@ export const RULES = book(BOOK, [
     "entry": {
       "saveDamage": {
         "GQzr4EMMm6kkZVdC": "half"
-      }
+      },
+      "triggers": [
+        {
+          "on": "failedSave",
+          "do": [
+            {
+              "type": "move",
+              "mode": "push",
+              "distance": 20,
+              "units": "ft"
+            }
+          ]
+        }
+      ]
     },
+    "replaces": [
+      "triggers"
+    ],
     "partial": {
       "target-size": 1
     }
@@ -1606,6 +1622,7 @@ export const RULES = book(BOOK, [
     "carries": {
       "from": "bite",
       "keys": [
+        "dataFixes",
         "drain"
       ]
     },
@@ -1727,6 +1744,7 @@ export const RULES = book(BOOK, [
     "carries": {
       "from": "bite",
       "keys": [
+        "dataFixes",
         "drain"
       ]
     },
@@ -2684,6 +2702,7 @@ export const RULES = book(BOOK, [
     "carries": {
       "from": "bite",
       "keys": [
+        "dataFixes",
         "drain"
       ]
     },
@@ -3412,6 +3431,12 @@ export const RULES = book(BOOK, [
         }
       }
     },
+    "carries": {
+      "from": "bite",
+      "keys": [
+        "dataFixes"
+      ]
+    },
     "uncovered": [
       {
         "origin": "ddb-importer",
@@ -3442,6 +3467,12 @@ export const RULES = book(BOOK, [
           }
         }
       }
+    },
+    "carries": {
+      "from": "bite",
+      "keys": [
+        "dataFixes"
+      ]
     },
     "uncovered": [
       {
@@ -3648,6 +3679,7 @@ export const RULES = book(BOOK, [
     "carries": {
       "from": "bite",
       "keys": [
+        "dataFixes",
         "drain"
       ]
     },

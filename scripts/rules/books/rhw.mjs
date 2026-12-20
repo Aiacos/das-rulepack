@@ -692,6 +692,7 @@ export const RULES = book(BOOK, [
     "carries": {
       "from": "bite",
       "keys": [
+        "dataFixes",
         "drain"
       ]
     }
@@ -953,6 +954,7 @@ export const RULES = book(BOOK, [
     "carries": {
       "from": "bite",
       "keys": [
+        "dataFixes",
         "drain"
       ]
     },
@@ -1193,6 +1195,12 @@ export const RULES = book(BOOK, [
     "adds": "The swipe's damage, which the official item leaves without a type, is rolled as necrotic so resistances and immunities apply.",
     "entry": {
       "untypedDamage": "necrotic"
+    },
+    "carries": {
+      "from": "dreadful-swipe",
+      "keys": [
+        "dataFixes"
+      ]
     }
   },
 

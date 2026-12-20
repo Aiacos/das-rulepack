@@ -1795,6 +1795,7 @@ export const RULES = book(BOOK, [
     "carries": {
       "from": "bite",
       "keys": [
+        "dataFixes",
         "drain"
       ]
     }

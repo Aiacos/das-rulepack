@@ -240,7 +240,10 @@ export function engineComparison(item, record, core, { actorId, actorType = "npc
     const theirs = listOf(after).flatMap((t) => [canonical(t), canonical(renamed(t, target, original))]);
     return listOf(before.triggers).every((t) => theirs.includes(canonical(t)));
   };
-  const lostIn = (after) => Object.keys(before ?? {})
+  // Ruling R58: a key the rule changes is registered from the rule's own entry and replaces the engine's reading of it on
+  // purpose (the rule is held until played, and its row names the key): it is neither lost nor carried back over the rule.
+  const replaced = new Set(comparison.changes);
+  const lostIn = (after) => Object.keys(before ?? {}).filter((k) => !replaced.has(k))
     .filter((k) => !(k === "triggers" ? keptTriggers(after?.triggers) : same(after?.[k], before[k]))).sort();
   const lost = lostIn(merge([textAfter(!!delta.swallow), delta]));
   const carried = lost.filter((k) => shipped && Object.hasOwn(shipped, k) && !names(shipped[k], original));

@@ -321,7 +321,8 @@ The numbers 1, 2, 4, 7 are the stage numbers of the design
    recorded", until `npm run played` has recorded a play about the rule as it is: replacing a reading is never shipped
    on gates or a review alone. A play build (`generate --play-build`) registers it, so that it can be played. Once
    shipped, its module rule names the replaced keys (`replaces`), and its row of `docs/RULES.md` says "Replaces the
-   engine's own reading of N keys (…)" after the rule's own `adds`, which says what the engine misses. A key the pack
+   engine's own reading of N keys (…)" after the rule's own `adds`, which says what the engine misses. A replaced key is
+   not counted as lost by the rebinding (`dropped`) and the engine's shipped value is not carried back over the rule's. A key the pack
    calls a change may be one the engine would call redundant (the engine merges some keys field by field,
    `tests/pipeline/verdict-agreement.test.mjs`): harmless, the merged entry is the same. The module entry of a
    shipped monster rule is its **delta**, with the keys of `changes` beside it (`generate.mjs` `ruleFromRecord`, which `build:rules`, `tests/derived.mjs` and
