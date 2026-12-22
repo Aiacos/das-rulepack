@@ -107,7 +107,7 @@ describe("Ruling R34: the choice, barrier and ward keys a drafter may write", ()
       { globe: { radius: 10, units: "ft" } }, { globe: { radius: 10, units: "ft", maxLevel: 10 } },
       { globe: { radius: 10, units: "ft", maxLevel: 2.5 } }, { globe: { radius: 10, units: "ft", maxLevel: -1 } },
       { globe: { radius: 10, units: "ft", maxLevel: "5" } },
-      { wardsConditions: { types: ["undead"] } }, { wardsConditions: { statuses: ["charmed"] } },
+      { wardsConditions: { types: ["undead"] } }, { wardsConditions: { statuses: [] } },
       { wardsConditions: { types: [], statuses: ["charmed"] } },
       { wardsConditions: { types: ["undead"], statuses: ["charmed"], x: 1 } },
       { wardsAtZero: false }, { wardsAtZero: "true" },

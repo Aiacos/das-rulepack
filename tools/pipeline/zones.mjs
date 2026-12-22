@@ -89,8 +89,18 @@ export const EXCLUDED_ZONE = Object.freeze({
   "aura.within": "the aura is off while its summon is too far from its summoner: only with carrier, which is refused",
   "aura.copiesResistances": "the summon's damage resistances copied to those in the aura: only with carrier, which is refused",
   "aura.healingDiceMin": "healing dice below a number count as that number in the aura: no word for a healing floor",
+  "aura.pair": "only an ally that is not Incapacitated gets the copy, and the bearer's own holds only while one does (engine"
+    + " 0.307.0): no word says a copy that depends on another creature's",
+  "aura.chosenResistance": "the aura gives one Resistance among several, picked by the bearer through an activity (engine"
+    + " 0.307.0): a choice kept on the item, which no word says",
   "emanation.radiusFormula": "a formula read on the bearer's roll data (a class scale): a free formula, a person's to write",
   "emanation.atStart": "it also acts the moment the item's effect reaches the bearer (a transformation): no moment word",
+  "emanation.self": "the bearer is subjected too (engine 0.307.0): no assertion word stages the bearer as its own target yet",
+  "emanation.seen": "only the creatures the bearer sees (engine 0.307.0): no scenario stages what the bearer cannot see yet",
+  "emanation.affects.ally": "only the bearer's allies (engine 0.307.0): not offered to drafters until a rule of the pack is"
+    + " played with it",
+  "emanation.affects.choice": "the creatures the bearer picks each time (engine 0.307.0): a choice at the table, which no"
+    + " scenario stages yet",
   "emanation.on.death": "it acts when the bearer dies or drops to 0 hit points: a death trigger, which no moment names",
   "triggers.replay.on.moves": "once per square travelled inside: the number of times has no word, and it never acts when laid",
   "triggers.replay.if": "a condition that picks which activity a zone replays per creature: a person's to write"

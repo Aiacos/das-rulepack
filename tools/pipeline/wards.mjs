@@ -46,7 +46,7 @@ export const WARD_KEYS = Object.freeze({
     + " emanation of `radius` feet around it affects no creature inside it (each is unaffected).",
   "engine adapter/eligibility.mjs"),
   wardsConditions: key("The bearer of an effect of the item cannot be given those conditions (`statuses`) by a creature of"
-    + " those types (`types`).", "engine adapter/facts.mjs"),
+    + " those types (`types`); without `types`, by anyone or anything.", "engine adapter/facts.mjs"),
   wardsAtZero: key("The first time damage would drop the bearer of an effect of the item to 0 hit points, it drops to 1"
     + " instead and that effect is removed.", "engine adapter/ward.mjs"),
   blocksHealing: key("The bearer of an effect of the item (`true`: any of its effects; a list: those effects) regains no"

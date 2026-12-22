@@ -86,7 +86,10 @@ export function zoneFieldsOf({ steps, annex, entry, named = {} }) {
     aura: listAfter(steps, "export function validateAura",
       /\[(?:\.\.\.\[)?([^\]]*)\](?:,\s*\.\.\.([A-Z_]+)\])?\.includes\(key\)/, named),
     emanation: listAfter(annex, "export function validateEmanation", /\[([^\]]*)\]\.includes\(key\)/),
-    emanationAffects: listAfter(annex, "export function validateEmanation", /"affects" in e\) && !\[([^\]]*)\]/),
+    // An inline list up to engine 0.306.0; since 0.307.0 the validator reads EMANATION_AFFECTS of core/emanation.mjs.
+    emanationAffects: listAfter(annex, "export function validateEmanation", /"affects" in e\) && !\[([^\]]*)\]/)
+      ?? (annex.includes("!EMANATION_AFFECTS.includes(e.affects)") && Array.isArray(named.EMANATION_AFFECTS)
+        ? [...named.EMANATION_AFFECTS] : null),
     saveAutoSuccess: listAfter(entry, '"saveAutoSuccess" in entry', /const keys = \[([^\]]*)\]/),
     templateTypes: listAfter(entry, '"selfZone" in entry', /\[([^\]]*)\]\.includes\(t\.type\)/),
     zoneAffects: listAfter(entry, '("zoneAffects" in entry)', /\[([^\]]*)\]\.includes\(entry\.zoneAffects\)/)
@@ -322,6 +325,7 @@ export async function loadCore(dir) {
   const summonSource = existsSync(enginePath(dir, "core/summon-source.mjs"))
     ? await load(dir, "core/summon-source.mjs") : {};
   const named = Array.isArray(summonSource.CARRIED_AURA_KEYS) ? { CARRIED_AURA_KEYS: [...summonSource.CARRIED_AURA_KEYS] } : {};
+  if (Array.isArray(emanation.EMANATION_AFFECTS)) named.EMANATION_AFFECTS = [...emanation.EMANATION_AFFECTS];
   let zoneFields;
   const readZoneFields = () => {
     if (zoneFields === undefined) {

@@ -271,12 +271,6 @@ export const RULES = book(BOOK, [
     "origin": "Ancient Brass Dragon",
     "adds": "The sleep lasts ten minutes rather than the item's one, and a neighbour can spend its action to wake the sleeper.",
     "entry": {
-      "actionEnds": {
-        "eiPsvHBjVi4pRHqJ": {
-          "by": "other",
-          "verb": "wake"
-        }
-      },
       "effectDurations": {
         "eiPsvHBjVi4pRHqJ": {
           "seconds": 600
@@ -4011,31 +4005,6 @@ export const RULES = book(BOOK, [
           "fire"
         ],
         "effect": "DlLIQcFMyuDN66X0"
-      }
-    },
-    "uncovered": [
-      {
-        "origin": "ddb-importer",
-        "because": "DDB Importer monster features: world ids and generic identifiers"
-      }
-    ]
-  },
-
-  {
-    "identifier": "xmm-young-brass-dragon-sleep-breath",
-    "name": "Sleep Breath",
-    "page": 54,
-    "kind": "monster",
-    "status": "played",
-    "handledIn": "table",
-    "origin": "Young Brass Dragon",
-    "adds": "A neighbour can spend its action to wake a creature the breath put to sleep.",
-    "entry": {
-      "actionEnds": {
-        "eiPsvHBjVi4pRHqJ": {
-          "by": "other",
-          "verb": "wake"
-        }
       }
     },
     "uncovered": [

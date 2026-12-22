@@ -348,7 +348,7 @@ describe.skipIf(!CORE)("against the DAS_CORE clone", () => {
     expect([...zoneFields.saveAutoSuccess].sort()).toEqual([...Object.keys(auto.keys), ...Object.keys(auto.optional)].sort());
     expect([...zoneFields.templateTypes].sort()).toEqual([...TEMPLATE_TYPES].sort());
     expect(zoneFields.zoneAffects).toEqual(ZONE_AFFECTS);
-    expect(zoneFields.emanationAffects).toEqual(EMANATION_AFFECTS);
+    expect([...zoneFields.emanationAffects].sort()).toEqual([...EMANATION_AFFECTS, ...excludedValues("emanation.affects")].sort());
   });
 
   it("the engine's validator accepts every zone value and replay built from the shapes, and refuses others", async () => {

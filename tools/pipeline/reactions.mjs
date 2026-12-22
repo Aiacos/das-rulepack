@@ -123,12 +123,18 @@ export const EXCLUDED_REACTION = Object.freeze({
   "triggers.reaction.defends": "a preAttackRoll declaration of the target's item: not a hit or a miss",
   "triggers.reaction.distance": "how far the bearer must move of its own accord: for movesWillingly only, not a reaction",
   "triggers.reaction.fromMark": "a declaration that rides on a mark the engine places on a hit: needs via, which is refused",
+  "triggers.reaction.passive": "a reduction of one's own damage with no window and no Reaction (engine 0.307.0): not a"
+    + " reaction, and no word says an automatic reduction",
+  "triggers.reaction.silent": "a free use on the creature itself played without a window (engine 0.307.0): not a reaction"
+    + " offered to anyone",
   "triggers.reaction.reactor": "a summon of the item's actor takes the reaction instead: no summoned creature is staged, no word",
   "step.use.advantage": "the reaction's attack is rolled with advantage: no word for it",
   "step.use.consume": "the reaction uses nothing of itself (a pool pays): no word for what pays",
   "step.use.free": "the use costs no reaction: which reaction it belongs to has no word",
   "step.use.cost": "the use is paid with an action or a Bonus Action instead of a reaction: no word for that price",
   "step.use.approach": "the reactor first moves toward the attacker: a move no word says",
+  "step.use.choose": "the player picks which melee weapon at hand makes the attack (engine 0.307.0): a choice at the table, no"
+    + " word for it",
   "step.use.margin": "a margin of a failed save: for outcome steps, not a reaction",
   "step.penalty.margin": "a margin of a failed save: for outcome steps, not a reaction",
   "step.miss.margin": "a margin of a failed save: for outcome steps, not a reaction",

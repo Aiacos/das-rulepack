@@ -217,7 +217,8 @@ export const DRAFT_SHAPES = Object.freeze({
   barrier: oneOf(object({ ...AROUND, onlyTypes: list(word("creatureTypes")) }, BARRIER_OPTIONS),
     object({ ...AROUND, exceptTypes: list(word("creatureTypes")) }, BARRIER_OPTIONS), object(AROUND, BARRIER_OPTIONS)),
   globe: object({ ...AROUND, maxLevel: INT(SPELL_LEVELS.min, SPELL_LEVELS.max) }),
-  wardsConditions: object({ types: list(word("creatureTypes")), statuses: list(word("statuses")) }),
+  // `types` is optional since engine 0.307.0: without it the ward holds whatever the source.
+  wardsConditions: object({ statuses: list(word("statuses")) }, { types: list(word("creatureTypes")) }),
   wardsAtZero: TRUE,
   blocksHealing: WHOLE,
   blocksTempHp: WHOLE,

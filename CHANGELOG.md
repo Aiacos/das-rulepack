@@ -1,6 +1,36 @@
 # 📝 Changelog
 
-## Unreleased
+## 0.8.19 — 2026-12-22 (beta)
+
+A realignment release (principle 19): DAS · Core 0.307.0 ships Heroes of Faerûn, and the pack follows it. Checked against
+DAS · Core 0.307.0. Nothing new was played for this release: the plays recorded are those of 0.306.0 and before.
+
+- DAS · Core 0.307.0 ships entries for the abilities of Forgotten Realms: Heroes of Faerûn under the official module's
+  identifiers. By the rule agreed with the engine's maintainer (a companion pack registers nothing under an identifier the
+  engine ships), 45 rules are withdrawn: 42 of Heroes of Faerûn (the epic boons, the faction feats, the subclass features
+  and the spells the pack carried) and the three Bladesinging features of Tasha's Cauldron of Everything, whose
+  identifiers the engine's Bladesinger entries now hold. 587 rules are emitted (632 before), 529 of them played.
+  With 0.8.18 on DAS · Core 0.307.0 both the pack's entry and the engine's answer for those items: update the pack.
+- Known limitation, Tasha's Cauldron of Everything (2014) Bladesinging: on DAS · Core 0.307.0 the engine's entry for the
+  2024 Bladesong also answers for the 2014 feature, and ends the song when light armor is put on, which the 2014 rule
+  allows (seen in play; reported as Darshyne/dnd5e-combat#472). The pack's own 2014 rules for Bladesong, Song of Defense
+  and Song of Victory are among those withdrawn, until the maintainer says which side should tell the editions apart.
+- Before the withdrawal, the 42 scenarios of those rules that had one were played on DAS · Core 0.307.0 with the pack
+  taken out of the page: 20 hold as they are on the engine's entries alone; of the 22 that fail a check, the 14 looked at
+  fail because the scenario looks for the pack's own mechanism or staging, and the Tasha Bladesong one is the limitation
+  above. The other seven were not looked at one by one.
+- The engine's new vocabulary is known to the pipeline: five moments (`creatureStartsTurn`, `seesBloodied`, `dropsNear`,
+  `frightens`, `failsAgainst`) are defined; the new fields of emanations (`self`, `seen`, `affects: ally | choice`), auras
+  (`pair`, `chosenResistance`), reaction uses (`choose`) and declarations (`passive`, `silent`) are classified as not
+  offered to drafters, each with why; `wardsConditions` may leave out `types`. The engine view was swept again: 84 of
+  3,400 entries changed, 71 of them in Heroes of Faerûn.
+- Two Monster Manual rules follow an engine reading that changed: the engine now reads by itself that a neighbour can
+  wake a creature put to sleep by a brass dragon's Sleep Breath. The Young Brass Dragon rule adds nothing any more and
+  is no longer emitted; the Ancient Brass Dragon rule keeps only its duration.
+- Found, not changed: six rules grant a Resistance or a condition Immunity that the official item already grants through
+  a Trait advancement (Chemical Mastery of Forge of the Artificer, Inspiring Commander and Frigid Explorer of Heroes of
+  Faerûn, Soul of the Forge on the D&D Beyond Importer copy, Thought Shield of the Player's Handbook). They are
+  harmless at the table; whether to keep them is the owner's.
 
 - Haunting Revenant Haunted Zone (Monster Manual) is played on DAS · Core 0.306.0 and shipped: the engine release
   fixed what kept its save from being rolled (Darshyne/dnd5e-combat#443); it fails without the rule. Air Elemental

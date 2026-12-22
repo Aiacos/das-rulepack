@@ -112,7 +112,15 @@ const DEFINED = {
       MOMENT_FROM),
     helpsCheck: def("The creature has just used the Help action on an allied creature's ability check.", MOMENT_FROM),
     takesDamage: def("The creature itself is about to take damage the engine applies, the amount known, before it is applied.",
-      MOMENT_FROM)
+      MOMENT_FROM),
+    creatureStartsTurn: def("Another creature starts its turn.", MOMENT_FROM),
+    seesBloodied: def("A hostile creature that the creature can see has just taken damage and is Bloodied after it, without"
+      + " dropping to 0 Hit Points; it happens at every such wound, not only the first.", MOMENT_FROM),
+    dropsNear: def("Another creature has just dropped to 0 Hit Points, whatever the cause, whether the creature sees it or not.",
+      MOMENT_FROM),
+    frightens: def("The creature has just made another creature Frightened (an effect that comes from it carries the"
+      + " condition).", MOMENT_FROM),
+    failsAgainst: def("The creature has just failed a saving throw that an activity asks for, whoever its author.", MOMENT_FROM)
   },
   // `given.moment` beside the engine's MOMENTS (Ruling R33, zones.mjs AURA_MOMENTS): the moments of an aura that acts
   // (core/emanation.mjs EMANATION_MOMENTS; runtime/emanations.mjs: one use on every creature reached, at the bearer's turn).
