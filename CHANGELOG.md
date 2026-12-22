@@ -3,7 +3,8 @@
 ## 0.8.19 — 2026-12-22 (beta)
 
 A realignment release (principle 19): DAS · Core 0.307.0 ships Heroes of Faerûn, and the pack follows it. Checked against
-DAS · Core 0.307.0. Nothing new was played for this release: the plays recorded are those of 0.306.0 and before.
+DAS · Core 0.307.0. No rule the pack ships was played on 0.307.0: the plays recorded are those on 0.306.0 (the monster
+rules below, first released here) and on earlier releases.
 
 - DAS · Core 0.307.0 ships entries for the abilities of Forgotten Realms: Heroes of Faerûn under the official module's
   identifiers. By the rule agreed with the engine's maintainer (a companion pack registers nothing under an identifier the
