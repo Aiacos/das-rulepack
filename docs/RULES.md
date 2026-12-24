@@ -146,7 +146,6 @@ Published as an official Foundry VTT module (`dnd-players-handbook`).
 |---|---|---|---|---|---|
 | Psychic Veil (Soulknife 13) | Feature | p.135 | A missed attack no longer drops the invisibility; an attack that hits and deals damage still does. | code + table | Played |
 | Inspiring Smite (Oath of Glory 3) | Feature | p.114 | The Temporary Hit Points are divided among the chosen creatures as the paladin likes, where the engine splits them evenly. | table | Played |
-| Dreadful Strikes (Fey Wanderer 3) | Feature | p.124 | The extra Psychic die is once per turn for each target, not once per turn for the ranger. | code + table | Played |
 | Power of the Wilds (Wild Heart 14) | Feature | p.55 | The option taken lasts only while the barbarian rages, and a second option in the same Rage is warned against. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: The Lion's Disadvantage, the Ram's Prone on a hit and the Falcon's no-armor condition are applied by hand. | table | Played |
 | Rage of the Gods (Zealot 14) | Feature | p.57 | The divine form can only be taken while the barbarian rages (forceable warning otherwise) and its effect is removed when the barbarian falls to 0 HP. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Revivification (reaction setting a nearby creature's HP instead of dropping to 0) is by hand; taking the form later in a Rage than its start is not refused. | table | Played |
 | Inspiring Movement (Dance 6) | Feature | p.64 | The bard is offered this reaction as soon as a visible adjacent foe finishes a turn. Engineered (Ruling R43): proven by one recorded play of a hand-written scenario, not reviewed; for the owner's eye. Left to the table: Both half-Speed moves, the ally's reaction and their freedom from opportunity attacks are left to the players. | table | Played |
@@ -946,7 +945,7 @@ Not published on Foundry.
 |---|---|---|---|---|---|
 | Life Sense (Vampiric Mist) | Sense | p.250; MTF p.246 | The location of every creature within 60 ft, Constructs and Undead excepted; walls do not stop it. | table | Played |
 
-587 rules: 529 played, 58 validated. 19 of them reviewed with Ruling R24 tolerances (not an exact agreement). 3 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 63 of them partial (part of the entry left to the table). 479 of them engineered (Ruling R43): proven by a recorded play, not by a review. 195 more held for a person, not shipped (changes the engine's reading (Ruling R58): shipped once a play is recorded 2, the engine already does it 84, not reviewed yet 2, review disagrees 79, reviewer unsure 3, reviewer could not express it 22, engineered (Ruling R43): no recorded play yet 3).
+586 rules: 528 played, 58 validated. 19 of them reviewed with Ruling R24 tolerances (not an exact agreement). 3 of them settled by a second review (Ruling R40). 1 of them settled by a redraft that agrees with two reviews (Ruling R41). 63 of them partial (part of the entry left to the table). 479 of them engineered (Ruling R43): proven by a recorded play, not by a review. 195 more held for a person, not shipped (changes the engine's reading (Ruling R58): shipped once a play is recorded 2, the engine already does it 84, not reviewed yet 2, review disagrees 79, reviewer unsure 3, reviewer could not express it 22, engineered (Ruling R43): no recorded play yet 3).
 <!-- /auto:rules -->
 
 The spell rules that name an activity or an effect use the ids of the items imported by **DDB Importer**. The same spell
@@ -956,7 +955,8 @@ has.
 
 Shadow Blade and Green-Flame Blade are handled in code and recognised by their dnd5e identifier alone, so they work whatever
 tool imported the spell. Booming Blade was handled the same way until DAS · Core 0.298.0, which ships its own rule for it.
-Psychic Veil and Dreadful Strikes are completed in code too, on top of their entry.
+Psychic Veil is completed in code too, on top of its entry. Dreadful Strikes was, until the engine came to count its die
+once per turn for each target itself (read in DAS · Core 0.308.0).
 
 The module also declares Plutonium to DAS · Core's world diagnostic as an item importer (`scripts/importers.mjs`), on an
 engine that has `api.diagnostic.registerImporter`.

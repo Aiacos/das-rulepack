@@ -56,25 +56,6 @@ export const RULES = book(BOOK, [
     }
   },
 
-  // Dreadful Strikes (Fey Wanderer 3, PHB 2024 p.124): the extra damage is counted once per turn for each TARGET.
-  // The engine can only count per ranger, so its trigger is switched off here and scripts/dreadful-strikes.mjs
-  // adds the die itself.
-  {
-    "identifier": "dreadful-strikes",
-    "name": "Dreadful Strikes",
-    "page": 124,
-    "kind": "feature",
-    "status": "played",
-    "handledIn": "code",
-    "origin": "Fey Wanderer 3",
-    "inCore": true,
-    "adds": "The extra Psychic die is once per turn for each target, not once per turn for the ranger.",
-    "code": "scripts/dreadful-strikes.mjs",
-    "entry": {
-      "triggers": []
-    }
-  },
-
   {
     "identifier": "power-of-the-wilds",
     "name": "Power of the Wilds",

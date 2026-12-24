@@ -6,7 +6,6 @@ import { BOOKS, RULES, TABLE } from "../scripts/rules/index.mjs";
 import { KINDS, STATUSES, HANDLED_IN } from "../scripts/rules/book.mjs";
 import { BLADE_CANTRIPS } from "../scripts/core/blade-cantrips.mjs";
 import { SPELL_IDENTIFIER } from "../scripts/core/shadow-blade.mjs";
-import { DREADFUL_STRIKES } from "../scripts/core/dreadful-strikes.mjs";
 import { PSYCHIC_VEIL } from "../scripts/core/psychic-veil.mjs";
 import { HELD_REASONS } from "../tools/pipeline/generate.mjs";
 import { fromRegistry, newRulesByBook } from "./derived.mjs";
@@ -16,7 +15,7 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const root = resolve(HERE, "..");
 const byId = id => RULES.find(rule => rule.identifier === id);
 const derived = fromRegistry();
-// The 22 legacy rules (registry/legacy.json, with standing), by "<book>|<identifier>".
+// The 21 legacy rules (registry/legacy.json, with standing), by "<book>|<identifier>".
 const LEGACY = new Set(derived.emitted.filter(({ record }) => derived.isLegacy(record))
   .map(({ rule }) => `${rule.book}|${rule.identifier}`));
 const isLegacyRule = rule => LEGACY.has(`${rule.book}|${rule.identifier}`);
@@ -73,10 +72,10 @@ describe("per-book rule modules", () => {
     }
   });
 
-  // Legacy pin: the 22 hand-written rules keep every property they shipped with.
+  // Legacy pin: the 21 hand-written rules keep every property they shipped with.
   it("every rule has an identifier, a name, a page, a kind, a status, where it is handled and one line for the README", () => {
     const legacy = RULES.filter(isLegacyRule);
-    expect(legacy).toHaveLength(22);
+    expect(legacy).toHaveLength(21);
     for ( const rule of legacy ) expectShape(rule);
   });
 
@@ -93,7 +92,7 @@ describe("per-book rule modules", () => {
 
   // The one guard against silent growth: docs/RULES.md, written by `npm run books` and committed, states the rules of each
   // book and their status; the ones that are not legacy must be what registry/ emits. A new rule shows in that file's diff.
-  it("docs/RULES.md states, book by book, the rules registry/ emits beyond the 22 legacy ones", () => {
+  it("docs/RULES.md states, book by book, the rules registry/ emits beyond the 21 legacy ones", () => {
     const stated = rulesDocCounts();
     const legacy = newRulesByBook(derived.emitted, record => !derived.isLegacy(record));
     const beyond = {};
@@ -109,7 +108,7 @@ describe("per-book rule modules", () => {
       (expected[record.book] ??= {})[`held:${because}`] = (expected[record.book][`held:${because}`] ?? 0) + 1;
     }
     expect(beyond).toEqual(expected);
-    expect(Object.values(legacy).flatMap(Object.values).reduce((a, b) => a + b, 0)).toBe(22);
+    expect(Object.values(legacy).flatMap(Object.values).reduce((a, b) => a + b, 0)).toBe(21);
   });
 
   // Ruling R27: a rule held for a person is in no module and in the registered table under none of its identifiers.
@@ -142,11 +141,11 @@ describe("per-book rule modules", () => {
   });
 
   it("the identifiers the scripts recognise are rules handled in code", () => {
-    for ( const id of [...Object.keys(BLADE_CANTRIPS), SPELL_IDENTIFIER, DREADFUL_STRIKES, PSYCHIC_VEIL] ) {
+    for ( const id of [...Object.keys(BLADE_CANTRIPS), SPELL_IDENTIFIER, PSYCHIC_VEIL] ) {
       expect(byId(id)?.handledIn, id).toBe("code");
     }
     expect(RULES.filter(rule => rule.handledIn === "code").map(rule => rule.identifier).sort())
-      .toEqual([...Object.keys(BLADE_CANTRIPS), SPELL_IDENTIFIER, DREADFUL_STRIKES, PSYCHIC_VEIL].sort());
+      .toEqual([...Object.keys(BLADE_CANTRIPS), SPELL_IDENTIFIER, PSYCHIC_VEIL].sort());
   });
 });
 

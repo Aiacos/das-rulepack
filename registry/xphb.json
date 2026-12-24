@@ -11503,43 +11503,15 @@
       "edition": "2024",
       "text": null,
       "items": [],
-      "verdict": "code",
-      "rule": {
-        "handledIn": "code",
-        "adds": "The extra Psychic die is once per turn for each target, not once per turn for the ranger.",
-        "entry": {
-          "triggers": []
-        },
-        "code": "scripts/dreadful-strikes.mjs",
-        "origin": "Fey Wanderer 3",
-        "inCore": true,
-        "origins": [
-          "ddb-importer"
-        ]
-      },
-      "legacy": true,
-      "legacyStatus": "played",
+      "verdict": "core",
       "evidence": {
-        "gates": {
-          "at": "2026-12-24T20:03:38.037Z",
-          "core": "0.308.0",
-          "rule": "4142f17a5c95e1c97eec0e02d16abf2fe837200d629f0f4aec723189f8ab7d0a",
-          "emits": "c1e21fd47e8ca2fa0ca36341c731e35196f9ddeab5865ec071d4fcb28687342f",
-          "passed": [
-            "schema",
-            "validator",
-            "fixes",
-            "unique"
-          ],
-          "noted": [
-            "ids",
-            "text"
-          ]
+        "triaged": {
+          "by": "rule",
+          "at": "2026-12-24T20:18:43.710Z"
         }
       },
-      "order": 2,
-      "note": "Dreadful Strikes (Fey Wanderer 3, PHB 2024 p.124): the extra damage is counted once per turn for each TARGET.\nThe engine can only count per ranger, so its trigger is switched off here and scripts/dreadful-strikes.mjs\nadds the die itself.",
-      "state": "drafted"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:druid/1/druidic",

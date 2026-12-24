@@ -12,6 +12,10 @@ DAS · Core 0.308.0 with the pack on (test world, GM client): the eight scenario
   bonus, and Starfall's damage step, are removed. Played without them on 0.308.0 both deal the module's own formula.
 - Scenarios: Rebuke of the Talisman starts the foe at its own maximum when that is under 60; Arcane Bubble reads the placed
   token's maximum instead of the statblock's figure. Both failed on a token whose rolled Hit Points differed.
+- **Dreadful Strikes** (Fey Wanderer 3) is withdrawn: DAS · Core's own entry counts the extra die once per turn for each
+  target (`oncePerTurn: "target"`, read in 0.308.0 and pinned by the engine's own test), which is all the pack's code did
+  after switching the engine's trigger off. The engine's rule now answers alone; the pack's code, its test and its legacy
+  record are gone (21 legacy rules). Not played: a reading of the engine's source and tests.
 
 ## 0.8.20 — 2026-12-24 (beta)
 

@@ -51,7 +51,7 @@ After the pilot (`docs/pilot-xphb-spells.md`):
       imported items (Plutonium, or DDB Importer's monsters) before a reader can judge them.
 - [x] `batch` skips entries with no item in any origin by default (a flag to include them): reading them fills the
       queue with low-confidence verdicts.
-- [ ] The three XPHB feature rules (Dreadful Strikes, Inspiring Smite, Psychic Veil) and the rules of FTD, MPMM, AI and PHB
+- [ ] The two XPHB feature rules (Inspiring Smite, Psychic Veil; Dreadful Strikes withdrawn 2026-12-24) and the rules of FTD, MPMM, AI and PHB
       are still legacy records without item data: their keys carry no owner, or their book has no dump of that kind.
 - [x] A rule whose named origin has `identifierDiffers` (16 spells: the official module and DDB Importer name them
       differently) needs a second identifier before it can pass the ids gate: `rule.alsoAs` (Ruling R2), checked by the ids

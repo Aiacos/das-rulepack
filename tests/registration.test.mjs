@@ -21,10 +21,9 @@ beforeAll(async () => {
   once.get("dnd5e-combat.registerContent")((src, tbl, opts) => { calls++; source = src; table = tbl; options = opts; });
 });
 
-// The identifiers the 22 legacy rules (registry/legacy.json) register: 21, Green-Flame Blade being handled in code alone.
+// The identifiers the 21 legacy rules (registry/legacy.json) register: 20, Green-Flame Blade being handled in code alone.
 // A legacy rule lost, renamed or added by mistake fails here; this list is not extended for the rules of the pipeline.
 const LEGACY_IDENTIFIERS = [
-  "dreadful-strikes",
   "earth-tremor",
   "frostbite",
   "ghostly-gaze",
@@ -66,18 +65,18 @@ describe("what is registered with DAS · Core", () => {
     expect(source).toBe("das-rulepack");
   });
 
-  // Legacy pin: the identifiers of the 22 legacy rules, written out. Their registry records must emit exactly these.
+  // Legacy pin: the identifiers of the 21 legacy rules, written out. Their registry records must emit exactly these.
   it("is exactly this set of identifiers", () => {
-    expect(derived.legacyKeys).toHaveLength(22);
+    expect(derived.legacyKeys).toHaveLength(21);
     const legacy = derived.emitted.filter(({ record }) => derived.isLegacy(record)).map(({ rule }) => rule);
-    expect(legacy).toHaveLength(22);
+    expect(legacy).toHaveLength(21);
     expect(registeredBy(legacy)).toEqual(LEGACY_IDENTIFIERS);
     for (const id of LEGACY_IDENTIFIERS) expect(table, id).toHaveProperty([id]);
   });
 
   // Derived: the registered table is the table registry/ emits (ruleFromRecord: legacy with standing, or current gates), no
   // more, no less; whatever is not a legacy identifier comes from a rule of the pipeline.
-  it("is exactly what registry/ emits, the 22 legacy rules and the others", () => {
+  it("is exactly what registry/ emits, the 21 legacy rules and the others", () => {
     expect(Object.keys(table).sort()).toEqual(Object.keys(derived.table).sort());
     const others = derived.emitted.filter(({ record }) => !derived.isLegacy(record)).map(({ rule }) => rule);
     expect(Object.keys(table).filter((id) => !LEGACY_IDENTIFIERS.includes(id)).sort()).toEqual(registeredBy(others));

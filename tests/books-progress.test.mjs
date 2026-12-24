@@ -73,8 +73,8 @@ describe("progress by rulebook", () => {
     // this book.
     expect(figures(book("TCE"))).toMatchObject({ audit: 3 });
     expect(figures(book("TCE")).pack).toBeGreaterThanOrEqual(5);
-    // The pipeline keeps adding rules to this book: its three completed engine entries are pinned, its own rules counted.
-    expect(figures(book("XPHB"))).toMatchObject({ refined: 3 });
+    // The pipeline keeps adding rules to this book: its two completed engine entries are pinned, its own rules counted.
+    expect(figures(book("XPHB"))).toMatchObject({ refined: 2 });
     expect(figures(book("XPHB")).pack).toBeGreaterThanOrEqual(1);
     expect(figures(book("MPMM")).uncounted.map(rule => rule.identifier)).toEqual(["life-sense"]);
   });
