@@ -21,7 +21,7 @@ import { enginePath } from "../../tools/pipeline/engine-paths.mjs";
 // MOVE_MODES; core/triggers.mjs MOMENTS). A new engine word changes the clone's list: the DAS_CORE test below then fails.
 const COMMITTED = {
   ends: ["casterTurnStart", "casterTurnEnd", "bearerTurnStart", "bearerTurnEnd", "currentTurnEnd"],
-  moveMode: ["push", "pull", "random"],
+  moveMode: ["push", "pull", "choose", "random"],
   // core/recipes.mjs FACT_ARG_OPTIONS.size (Ruling R30: `given.targetSizeAtMost`, the argument of target.sizeAtMost).
   size: ["tiny", "sm", "med", "lg", "huge", "grg"],
   moment: ["isHit", "isDamaged", "leavesReach", "enemyDisengages", "enter", "turnStart", "turnEnd", "moves", "preDamageRoll",

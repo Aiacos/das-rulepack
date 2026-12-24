@@ -1,5 +1,28 @@
 # 📝 Changelog
 
+## 0.8.20 — 2026-12-24 (beta)
+
+A realignment release (principle 19): the pack follows DAS · Core 0.308.0. Checked against DAS · Core 0.308.0. The rules
+the pack ships are those of 0.8.19, unchanged: 587 emitted, 529 of them played, on 0.306.0 and earlier releases. On
+0.308.0 eight of its scenarios were played, one per book (Monster Manual, Tasha's, Xanathar's, World of Warcraft, the 2024
+Player's Handbook and Dungeon Master's Guide, Adventures in Faerûn, Arcana Unleashed): all eight hold. The others were
+not replayed, and no play on 0.308.0 is recorded in the registry.
+
+- DAS · Core 0.308.0 adds no entry under an identifier the pack registers: nothing is withdrawn. The engine view was
+  swept again: 2 of 3,400 entries changed, both the engine's own Bladesong entry (a new `weaponAbilityIfHigher`), which
+  the pack does not touch.
+- The engine's new move mode `choose` (the player picks push or pull, and how far) is defined in the pipeline's
+  vocabulary.
+- The engine's own Riposte now lets the player pick the weapon (`choose`, a field not offered to drafters), so the engine
+  ships no counterattack in a drafter's shape any more; the pipeline's contract test says so. The shape stays valid for
+  the pack's own counterattack rules.
+- Known defect, Eberron: Forge of the Artificer, Spell-Storing Item: the pack's data fix gives the stored spell twice the
+  Intelligence modifier in uses, without the minimum of two the item's description sets, so an artificer with a modifier
+  of 0 gets none. Corrected in the declarations proposed to the engine (Darshyne/dnd5e-combat#477), not yet in the pack.
+- The pack's Eberron: Forge of the Artificer and Ravenloft: The Horrors Within rules are proposed to DAS · Core
+  (Darshyne/dnd5e-combat#477 and #478), as the maintainer asked for content of official Foundry modules. They stay in the
+  pack until the engine ships them.
+
 ## 0.8.19 — 2026-12-22 (beta)
 
 A realignment release (principle 19): DAS · Core 0.307.0 ships Heroes of Faerûn, and the pack follows it. Checked against

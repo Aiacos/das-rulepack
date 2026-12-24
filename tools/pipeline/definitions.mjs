@@ -143,6 +143,8 @@ const DEFINED = {
     push: def("The target is moved straight away from the creature that used the item.", "engine runtime/engine-commands.mjs"),
     pull: def("The target is moved straight toward the creature that used the item (or toward the area or the summoned"
       + " creature the step names).", "engine runtime/engine-commands.mjs"),
+    choose: def("The creature that used the item picks, at the table, whether the target is pushed or pulled, and how far"
+      + " up to the distance (engine 0.308.0).", "engine runtime/engine-commands.mjs"),
     random: def("The target moves in a direction rolled on a die among the allowed directions, without provoking"
       + " opportunity attacks.", "engine runtime/engine-commands.mjs")
   },

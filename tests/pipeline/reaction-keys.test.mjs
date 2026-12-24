@@ -529,8 +529,12 @@ describe.skipIf(!CORE)("against the DAS_CORE clone", () => {
       expect(impliedAsserts({ triggers: [d] }).length, id).toBe(1);
       expect(unassertableKeys({ triggers: [d] }), id).toEqual([]);
     }
-    expect(new Set(fitting.map(([, d]) => reactionKind(d)))).toEqual(new Set(["acBonus", "hitBecomesMiss", "counterattack",
-      "retaliation"]));
+    // No counterattack among them since engine 0.308.0: its Riposte lets the player pick the weapon (`choose`), a field
+    // excluded with why; the shape itself stays valid for a draft (the reaction-shape tests above).
+    expect(new Set(fitting.map(([, d]) => reactionKind(d)))).toEqual(new Set(["acBonus", "hitBecomesMiss", "retaliation"]));
+    const riposte = [core.shipped.riposte?.triggers].flat().filter((d) => isReactionDeclaration(d));
+    expect(riposte.map((d) => reactionKind(d))).toEqual(["counterattack"]);
+    expect(riposte.every((d) => d.do.some((s) => s.choose === true))).toBe(true);
     // Every reactions, teleport and light entry the engine ships fits a drafter's shape or holds a field excluded with why.
     for (const k of NEW_KEYS) {
       const uses = shipped.filter(([, e]) => e && Object.hasOwn(e, k));
