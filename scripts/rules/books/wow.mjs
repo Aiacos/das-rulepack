@@ -2418,7 +2418,7 @@ export const RULES = book(BOOK, [
     },
     "handledIn": "table",
     "origin": "Tauren",
-    "adds": "The trample action's save now deals proficiency plus Strength bludgeoning on a failure and nothing on a success, knocks Prone, and frees the turn from Opportunity Attacks.",
+    "adds": "A failed save against the trample action leaves the target Prone, a success leaves nothing, and the use frees the turn from Opportunity Attacks.",
     "entry": {
       "noOpportunity": "afterUse",
       "saveDamage": {
@@ -2434,26 +2434,6 @@ export const RULES = book(BOOK, [
             {
               "type": "status",
               "status": "prone"
-            }
-          ]
-        }
-      ],
-      "dataFixes": [
-        {
-          "path": "system.activities.P4phBA7a93gt7XKG.damage.parts",
-          "from": [
-            {
-              "types": [
-                "bludgeoning"
-              ]
-            }
-          ],
-          "value": [
-            {
-              "bonus": "@prof+@abilities.str.mod",
-              "types": [
-                "bludgeoning"
-              ]
             }
           ]
         }
@@ -3097,44 +3077,11 @@ export const RULES = book(BOOK, [
               "activity": "0eslIFVTQGNcpHrT"
             }
           ]
-        },
-        {
-          "on": "preDamageRoll",
-          "if": {
-            "activity.id": "0eslIFVTQGNcpHrT"
-          },
-          "do": [
-            {
-              "type": "damage",
-              "formula": "@classes.druid.levels",
-              "damageType": "radiant"
-            }
-          ]
         }
       ],
       "zoneLasts": {
         "seconds": 6
-      },
-      "dataFixes": [
-        {
-          "path": "system.activities.0eslIFVTQGNcpHrT.damage.parts",
-          "from": [
-            {
-              "types": [
-                "radiant"
-              ]
-            }
-          ],
-          "value": [
-            {
-              "bonus": "0",
-              "types": [
-                "radiant"
-              ]
-            }
-          ]
-        }
-      ]
+      }
     }
   },
 

@@ -69,8 +69,10 @@ export default handWritten(json, async (h) => {
   const struck = async (victim) => {
     for (let n = 0; n < 25; n++) {
       await h.setHp(victim, 60);
-      await h.setHp(foe, FOE_HP);
-      // The foe's hit points as they stand (a maximum under FOE_HP caps them): the loss is measured from there.
+      // The foe starts at FOE_HP, or at its own maximum when that is lower (a placed token rolls its hit points, and a value
+      // above the maximum is brought back to it by the first damage applied): the loss is measured from there.
+      const top = Number(await h.script(`return ${h.actorOf(foe)}?.system.attributes.hp.max ?? null;`));
+      await h.setHp(foe, Number.isFinite(top) && top > 0 ? Math.min(FOE_HP, top) : FOE_HP);
       const start = Number(await h.hp(foe));
       const since = await h.script("return Date.now();");
       const mark = (await ctx.engineLog()).length;

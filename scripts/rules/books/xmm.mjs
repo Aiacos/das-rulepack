@@ -1736,7 +1736,7 @@ export const RULES = book(BOOK, [
       },
       "triggers": [
         {
-          "on": "dealsDamage",
+          "on": "attackHits",
           "free": true,
           "if": {
             "source.hasStatus": "bloodied"
@@ -1916,7 +1916,7 @@ export const RULES = book(BOOK, [
       },
       "triggers": [
         {
-          "on": "dealsDamage",
+          "on": "attackHits",
           "free": true,
           "if": {
             "source.hasStatus": "bloodied"
@@ -1950,7 +1950,7 @@ export const RULES = book(BOOK, [
       },
       "triggers": [
         {
-          "on": "dealsDamage",
+          "on": "attackHits",
           "free": true,
           "if": {
             "source.hasStatus": "bloodied"
@@ -2000,7 +2000,7 @@ export const RULES = book(BOOK, [
       },
       "triggers": [
         {
-          "on": "dealsDamage",
+          "on": "attackHits",
           "free": true,
           "if": {
             "source.hasStatus": "bloodied"

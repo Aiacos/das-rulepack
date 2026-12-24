@@ -5,8 +5,8 @@ const json = (await import("./wow-monster-arcanist-doan-trait-arcane-bubble.json
 // The monster is placed from its compendium actor; the trait is its own embedded item (the id at the end of the item uuid).
 const ACTOR = "Compendium.dnd-world-warcraft.actors.Actor.wowArcanistDoa7u";
 const ITEM = "bECWUZZ1orj4JE6O";
-// The figure the book gives for the reset, which the rule reaches through the sheet's hit point maximum.
-const RESET = 165;
+// The book's figure for the reset is 165, the statblock's maximum; a placed token may roll another maximum, and the rule
+// reaches the sheet's own, so the check reads that.
 
 // covers: damage drops the mage to 0; the engine asks, yes spends the use, he stands at his full 165 with both effects; a second drop asks nothing.
 export default handWritten(json, async (h) => {
@@ -33,8 +33,8 @@ export default handWritten(json, async (h) => {
   hp = await h.hp(doan);
   const statuses = await h.script(`return [...(${actor}?.statuses ?? [])].sort().join(",");`);
   h.log(`hit points after the trait ${hp}, uses spent ${await spent()}, statuses: ${statuses}, legendary resistance after: ${JSON.stringify(await legres())}`);
-  h.expect(hp === RESET && hp === top && (await spent()) === 1 && !/\bdead\b/.test(String(statuses)),
-    "check 2: the use is spent and the mage stands again at 165, his full maximum, not dead");
+  h.expect(hp === top && (await spent()) === 1 && !/\bdead\b/.test(String(statuses)),
+    "check 2: the use is spent and the mage stands again at his full maximum, not dead");
 
   const fresh = (await placed()).map((e) => e.name);
   h.log(`effects placed on him: ${fresh.join(" / ")}`);

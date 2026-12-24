@@ -1,5 +1,18 @@
 # 📝 Changelog
 
+## Unreleased
+
+Found while porting the pack's rules to DAS · Core (pull requests 477 to 486 of Darshyne/dnd5e-combat), played again on
+DAS · Core 0.308.0 with the pack on (test world, GM client): the eight scenarios below hold.
+
+- **Rampage** (Giant Hyena, Gnoll Demoniac, Gnoll Fang of Yeenoghu, Gnoll Pack Lord): the offer is raised at the hit
+  (`attackHits`) and no longer after the damage (`dealsDamage`), where a blow that took the foe under half its Hit Points
+  opened it too. The note that left that case to the GM is gone.
+- **Highmountain Tauren** and **Starfall** (World of Warcraft): the data fix that moved the module's damage formula to a
+  bonus, and Starfall's damage step, are removed. Played without them on 0.308.0 both deal the module's own formula.
+- Scenarios: Rebuke of the Talisman starts the foe at its own maximum when that is under 60; Arcane Bubble reads the placed
+  token's maximum instead of the statblock's figure. Both failed on a token whose rolled Hit Points differed.
+
 ## 0.8.20 — 2026-12-24 (beta)
 
 A realignment release (principle 19): the pack follows DAS · Core 0.308.0. Checked against DAS · Core 0.308.0. The rules
