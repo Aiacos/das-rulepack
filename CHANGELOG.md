@@ -16,6 +16,9 @@ DAS · Core 0.308.0 with the pack on (test world, GM client): the eight scenario
   target (`oncePerTurn: "target"`, read in 0.308.0 and pinned by the engine's own test), which is all the pack's code did
   after switching the engine's trigger off. The engine's rule now answers alone; the pack's code, its test and its legacy
   record are gone (21 legacy rules). Not played: a reading of the engine's source and tests.
+- **Summon Wildfire Spirit** (Tasha's): its data fix never applied on a live world. The stored value it compared held the
+  die size as text, as the dump does, where the created item holds a number; the fix now compares the fields that do not
+  differ. Found by a play on DAS · Core 0.308.0 (the blast dealt untyped damage); not yet replayed with the pack.
 
 ## 0.8.20 — 2026-12-24 (beta)
 

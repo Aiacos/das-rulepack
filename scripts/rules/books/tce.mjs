@@ -642,44 +642,6 @@ export const RULES = book(BOOK, [
   },
 
   {
-    "identifier": "summon-wildfire-spirit",
-    "name": "Summon Wildfire Spirit",
-    "page": 39,
-    "kind": "feature",
-    "status": "validated",
-    "handledIn": "table",
-    "origin": "Wildfire 2",
-    "adds": "The blast around the arriving spirit deals fire damage on a failed Dexterity save.",
-    "entry": {
-      "dataFixes": [
-        {
-          "path": "system.activities.7NjKxyElPM4EiH9P.damage.parts",
-          "from": [
-            {
-              "number": 2,
-              "denomination": "6",
-              "types": []
-            }
-          ],
-          "value": [
-            {
-              "number": 2,
-              "denomination": 6,
-              "types": [
-                "fire"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "partial": {
-      "no-key": 3,
-      "table-ruling": 1
-    }
-  },
-
-  {
     "identifier": "tce-bulwark-of-force",
     "name": "Bulwark of Force",
     "page": 42,
