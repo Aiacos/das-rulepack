@@ -3,8 +3,8 @@
 ## 0.8.21 — 2026-12-28 (beta)
 
 A realignment release (principle 19): the pack follows DAS · Core 0.309.0. Checked against DAS · Core 0.309.0 (suite, gates,
-generated modules). 583 rules emitted, 526 of them played on earlier releases. Played on 0.309.0 with this pack on (test world, GM client): ten of the pack's
-scenarios, all holding (Giant Hyena and Gnoll Pack Lord Rampage, Highmountain Tauren, Starfall, Rebuke of the Talisman,
+generated modules). 583 rules emitted, 526 of them played on earlier releases. Played on 0.309.0 with this pack on
+(test world, GM client): ten of the pack's scenarios, all holding (Giant Hyena and Gnoll Pack Lord Rampage, Highmountain Tauren, Starfall, Rebuke of the Talisman,
 Arcane Bubble, Power of the Wilds, Bountiful Luck, Ulcrun, Axe of the Dwarvish Lords; the first run of three of them failed
 on notice windows left open on the page, not on the rules). The other rules were not replayed, and no play on 0.309.0 is
 recorded in the registry.
