@@ -52,11 +52,11 @@ describe("senses table", () => {
     }
   });
 
-  // Legacy pin: the 21 legacy rules register spells, senses and features only, so their part of the table is those three.
+  // Legacy pin: the 19 legacy rules register spells, senses and features only, so their part of the table is those three.
   it("shares no identifier with the spell rules, and both are in the one table that is registered", () => {
     expect(Object.keys(SENSES).filter(id => id in SPELLS)).toEqual([]);
     const legacy = derived.emitted.filter(({ record }) => derived.isLegacy(record)).map(({ rule }) => rule);
-    expect(legacy).toHaveLength(21);
+    expect(legacy).toHaveLength(19);
     const legacyIds = legacy.filter(rule => rule.entry).flatMap(rule => [rule.identifier, ...(rule.alsoAs ?? [])]);
     const three = { ...SPELLS, ...SENSES, ...FEATURES };
     for ( const id of legacyIds ) expect(TABLE[id], id).toBe(three[id]);
@@ -102,10 +102,6 @@ describe("feature overrides", () => {
     }
   });
 
-  it("Psychic Veil no longer ends on an attack roll; Inspiring Smite lets the paladin divide", () => {
-    expect(FEATURES["psychic-veil"].breaksOn).toEqual(["damage", "forcesSave"]);
-    expect(FEATURES["inspiring-smite"].healPool.choose).toBe(true);
-  });
 });
 
 describe.skipIf(!CORE && !process.env.CI)("feature overrides: contract with DAS · Core", () => {

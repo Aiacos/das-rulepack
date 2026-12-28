@@ -73,8 +73,9 @@ describe("progress by rulebook", () => {
     // this book.
     expect(figures(book("TCE"))).toMatchObject({ audit: 3 });
     expect(figures(book("TCE")).pack).toBeGreaterThanOrEqual(5);
-    // The pipeline keeps adding rules to this book: its two completed engine entries are pinned, its own rules counted.
-    expect(figures(book("XPHB"))).toMatchObject({ refined: 2 });
+    // The pipeline keeps adding rules to this book: it completes no engine entry any more (the three it did were withdrawn
+    // as DAS · Core fixed its own), its own rules are counted.
+    expect(figures(book("XPHB"))).toMatchObject({ refined: 0 });
     expect(figures(book("XPHB")).pack).toBeGreaterThanOrEqual(1);
     expect(figures(book("MPMM")).uncounted.map(rule => rule.identifier)).toEqual(["life-sense"]);
   });

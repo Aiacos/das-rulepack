@@ -1,6 +1,30 @@
 # 📝 Changelog
 
-## Unreleased
+## 0.8.21 — 2026-12-28 (beta)
+
+A realignment release (principle 19): the pack follows DAS · Core 0.309.0. Checked against DAS · Core 0.309.0 (suite, gates,
+generated modules). 583 rules emitted, 526 of them played on earlier releases. Played on 0.309.0 with this pack on (test world, GM client): ten of the pack's
+scenarios, all holding (Giant Hyena and Gnoll Pack Lord Rampage, Highmountain Tauren, Starfall, Rebuke of the Talisman,
+Arcane Bubble, Power of the Wilds, Bountiful Luck, Ulcrun, Axe of the Dwarvish Lords; the first run of three of them failed
+on notice windows left open on the page, not on the rules). The other rules were not replayed, and no play on 0.309.0 is
+recorded in the registry.
+
+- **Psychic Veil** (Soulknife 13) and **Inspiring Smite** (Oath of Glory 3) are withdrawn: DAS · Core 0.309.0 fixed both in
+  its own entries (Darshyne/dnd5e-combat#487 and #488, reported from this pack). The pack's two overrides, the code that
+  ended the veil on a damage roll and its test are gone (19 legacy rules). Played on 0.309.0 without them, with the
+  engine's own scenarios: Inspiring Smite holds (6 checks); every check of Psychic Veil about the veil holds (a miss, a
+  hit that deals nothing and damage to oneself leave it; damage dealt, a forced save and Graze end it), and that scenario
+  still ends failed on its "no error in the GM's console" check, for an error thrown by another module on the test world
+  (the Tasha's Cauldron of Everything module, on an item's creation), not by the engine or this pack.
+- The engine view was swept again on 0.309.0: 4 of 3,400 entries changed (Psychic Veil twice, Inspiring Smite, a Shield
+  reaction of Ravenloft that gained the engine's new `acBonus`). No closed reading became stale.
+- The engine's new field of a reaction's `use` step, `acBonus` (the Armor Class the reaction gives, so that its window
+  says whether the hit will miss), is not offered to drafters: listed with why in the pipeline's contract.
+- Not checked by a play: the Spirit Guardians aura of World of Warcraft after the engine's fix of the halved Speed
+  (Darshyne/dnd5e-combat#476), which has no scenario; no rule of the pack adds Disadvantage on attacks for Poisoned on its
+  own (a reading of the rules' lines), which the engine now does (#491).
+
+Carried from the work after 0.8.20:
 
 Found while porting the pack's rules to DAS · Core (pull requests 477 to 486 of Darshyne/dnd5e-combat), played again on
 DAS · Core 0.308.0 with the pack on (test world, GM client): the eight scenarios below hold.

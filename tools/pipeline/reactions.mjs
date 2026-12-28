@@ -135,6 +135,8 @@ export const EXCLUDED_REACTION = Object.freeze({
   "step.use.approach": "the reactor first moves toward the attacker: a move no word says",
   "step.use.choose": "the player picks which melee weapon at hand makes the attack (engine 0.307.0): a choice at the table, no"
     + " word for it",
+  "step.use.acBonus": "the Armor Class the reaction gives, so that its window says whether this hit will miss (engine"
+    + " 0.309.0): the item's own effect gives the Armor Class; the forecast on the button is a display no assert stages",
   "step.use.margin": "a margin of a failed save: for outcome steps, not a reaction",
   "step.penalty.margin": "a margin of a failed save: for outcome steps, not a reaction",
   "step.miss.margin": "a margin of a failed save: for outcome steps, not a reaction",
