@@ -8,6 +8,10 @@
   does. Lightning Launcher: the extra Lightning die is offered on a hit, once per turn; at level 15 a glimmering creature
   takes Disadvantage on attacks against the wearer. Left to the table: Defensive Field's Bloodied condition, the level 15
   pull and flight, the glimmer's dim light; the module also places the glimmer from level 9.
+- **Armorer (Tasha's Cauldron of Everything, 2014): Thunder Gauntlets, Lightning Launcher and the perfected Infiltrator**
+  (engineered, played on DAS · Core 0.310.0). The same three behaviours on the 2014 items: Disadvantage against anyone but
+  the wearer after a gauntlet hit; the launcher's extra die once per turn; the glimmering creature's Disadvantage against
+  the wearer. Left to the table: the Advantage of the next attack against a glimmering creature and its extra die.
 - **Ruling R59**: `resolve --force --item-document` binds a feature record to a weapon, equipment or consumable document,
   for a class feature the module ships as an item of its own (`docs/PIPELINE.md`, "Settling matches").
 

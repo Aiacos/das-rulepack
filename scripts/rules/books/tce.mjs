@@ -191,6 +191,95 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "perfected-lightning-launcher",
+    "name": "Infiltrator",
+    "page": 15,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Armorer 15",
+    "adds": "The perfected launcher keeps its extra Lightning die once per turn; a glimmering creature attacks the wearer with Disadvantage until the wearer's next turn starts.",
+    "entry": {
+      "hitRider": {
+        "formula": "1d6",
+        "weaponDamage": true,
+        "oncePerTurn": true,
+        "item": "perfected-lightning-launcher"
+      },
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "fromEffect": "vP1ZlzkEmoeszfIK",
+          "if": {
+            "source.hasEffectFromTarget": "perfected-lightning-launcher"
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            }
+          ]
+        }
+      ],
+      "effectEnds": {
+        "vP1ZlzkEmoeszfIK": "casterTurnStart"
+      }
+    }
+  },
+
+  {
+    "identifier": "infiltrator-lightning-launcher",
+    "name": "Lightning Launcher",
+    "page": 15,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Armorer 3",
+    "adds": "On a hit with the launcher an extra Lightning die is offered, once per turn.",
+    "entry": {
+      "hitRider": {
+        "formula": "1d6",
+        "weaponDamage": true,
+        "oncePerTurn": true,
+        "item": "infiltrator-lightning-launcher"
+      }
+    }
+  },
+
+  {
+    "identifier": "guardian-thunder-gauntlets",
+    "name": "Thunder Gauntlets",
+    "page": 15,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Armorer 3",
+    "adds": "A creature hit by a gauntlet attacks with Disadvantage anyone but the wearer, until the wearer's next turn starts.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "if": {
+            "source.hasEffect": "guardian-thunder-gauntlets",
+            "not": {
+              "source.hasEffectFromTarget": "guardian-thunder-gauntlets"
+            }
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            }
+          ]
+        }
+      ],
+      "effectEnds": {
+        "WhCGdrWSQtEDRBdJ": "casterTurnStart"
+      }
+    }
+  },
+
+  {
     "identifier": "tce-eldritch-cannon",
     "name": "Eldritch Cannon",
     "page": 17,

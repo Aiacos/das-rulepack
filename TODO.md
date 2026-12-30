@@ -18,10 +18,12 @@ Data for every non-official spell imported by DDB Importer (activity and effect 
   (Lightning Launcher) bound to their weapon documents (Ruling R59), engineered, played on Core 0.310.0 (4 and 6 checks) and
   emitted. Seen while playing, not chased: a second monster placed for the run never "sees" the first one for the engine,
   in combat or out of it; the scenarios compare each roll before and after the hit instead.
+- [x] **2026-12-30 — Armorer (TCE, 2014), round `tce-r13`.** Thunder Gauntlets, Lightning Launcher and the level 15
+  Infiltrator bound to their weapon documents, engineered, played on Core 0.310.0 (4, 3 and 6 checks) and emitted.
 - [ ] Armorer, still by hand: Dreadnaught (push or pull by size, reach under Giant Stature: no engine key for either),
   Defensive Field while Bloodied, the level 15 pull reaction and flight. Other Artificer records with verdict `entry` and no
   rule: Magic Item Tinker, Experimental Elixir, Explosive Cannon, Fortified Position, Superior Atlas, Battle Smith's Extra
-  Attack (EFA); 16 of Tasha's (2014).
+  Attack (EFA); 13 of Tasha's (2014). Core issue #522 asks for the two keys.
 
 After the pilot (`docs/pilot-xphb-spells.md`):
 
