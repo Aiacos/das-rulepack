@@ -2681,7 +2681,13 @@ Word Pain (XGE) when DAS · Core shipped `power-word-pain` (the pack then checke
 when the engine's own entry came to count the extra die once per turn for each target (`oncePerTurn: "target"`, read in
 DAS · Core 0.308.0): the pack's entry only switched the engine's trigger off for its own code, which went with it. Psychic
 Veil and Inspiring Smite (XPHB) left with DAS · Core 0.309.0, which fixed both in its own entries (issues #487 and #488 of
-dnd5e-combat): the pack's two overrides, and the code that ended the veil on a damage roll, went with them.
+dnd5e-combat): the pack's two overrides, and the code that ended the veil on a damage roll, went with them. With DAS · Core 0.310.0
+the largest group left: 207 rules of six books (Monster Manual 111, Ravenloft 55, Player's Handbook 2024 26, Dungeon
+Master's Guide 2024 11, Arcana Unleashed 3, Heroes of Faerûn 1), which the engine now ships as its own entries after the
+pack's rules were ported to it (pull requests 478, 480 and 483 to 486 of dnd5e-combat), and two Tasha rules (Hand of Harm,
+Glorious Defense) whose items carry no identifier and so take the engine's new 2024 entries of the same name. The monster
+records among them keep the verdict `entry` (the pre-pass only hints a shared monster identifier) and wait for a reread
+against the engine's entries.
 
 **The tests and the legacy rules.** The tests that check what the module ships do it in two halves. The 19 legacy rules
 are pinned as they were: their registered identifiers (written out in `tests/registration.test.mjs`) and entries (its

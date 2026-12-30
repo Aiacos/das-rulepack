@@ -484,32 +484,40 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
-      "why": "Temp HP on casting an abjuration spell scales with the slot level; the heal activity has no amount and no trigger. Rider missing in data.",
+      "verdict": "core",
+      "why": "DAS · Core has an entry under this identifier",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-20",
-          "at": "2026-12-01T10:51:35.654Z",
-          "confidence": 0.7,
-          "reread": {
-            "by": "reader-u1a1",
-            "at": "2026-12-13T23:26:39.218Z",
-            "confidence": 0.72,
-            "view": {
-              "core": "0.303.0",
-              "sha": "157a1c6f45ff2e8080f58384ab077f3ddb24ae51500470afb0c2b5ad3f903890"
-            },
-            "covered": true,
-            "coveredBy": "engine",
-            "second": {
-              "by": "reader-u1b1",
-              "at": "2026-12-13T23:29:01.023Z",
-              "confidence": 0.65,
-              "view": {
-                "core": "0.303.0",
-                "sha": "157a1c6f45ff2e8080f58384ab077f3ddb24ae51500470afb0c2b5ad3f903890"
-              },
-              "outcome": "second-unsure"
+          "by": "rule",
+          "at": "2026-12-29T22:58:25.632Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Temp HP on casting an abjuration spell scales with the slot level; the heal activity has no amount and no trigger. Rider missing in data.",
+            "triaged": {
+              "by": "triage-w14-20",
+              "at": "2026-12-01T10:51:35.654Z",
+              "confidence": 0.7,
+              "reread": {
+                "by": "reader-u1a1",
+                "at": "2026-12-13T23:26:39.218Z",
+                "confidence": 0.72,
+                "view": {
+                  "core": "0.303.0",
+                  "sha": "157a1c6f45ff2e8080f58384ab077f3ddb24ae51500470afb0c2b5ad3f903890"
+                },
+                "covered": true,
+                "coveredBy": "engine",
+                "second": {
+                  "by": "reader-u1b1",
+                  "at": "2026-12-13T23:29:01.023Z",
+                  "confidence": 0.65,
+                  "view": {
+                    "core": "0.303.0",
+                    "sha": "157a1c6f45ff2e8080f58384ab077f3ddb24ae51500470afb0c2b5ad3f903890"
+                  },
+                  "outcome": "second-unsure"
+                }
+              }
             }
           }
         }
@@ -1683,32 +1691,40 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
-      "why": "Treats healing die results of 1 or 2 as 3 for allies in an emanation; no data at all and the roll changes.",
+      "verdict": "core",
+      "why": "DAS · Core has an entry under this identifier",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-20",
-          "at": "2026-12-01T10:51:35.654Z",
-          "confidence": 0.7,
-          "reread": {
-            "by": "reader-u1a1",
-            "at": "2026-12-13T23:26:39.218Z",
-            "confidence": 0.75,
-            "view": {
-              "core": "0.303.0",
-              "sha": "8dcca831e5c107595882f49cc82c30f9357754aae01cd5e89fa946e8c6c17366"
-            },
-            "covered": true,
-            "coveredBy": "engine",
-            "second": {
-              "by": "reader-u1b1",
-              "at": "2026-12-13T23:29:01.023Z",
-              "confidence": 0.6,
-              "view": {
-                "core": "0.303.0",
-                "sha": "8dcca831e5c107595882f49cc82c30f9357754aae01cd5e89fa946e8c6c17366"
-              },
-              "outcome": "second-unsure"
+          "by": "rule",
+          "at": "2026-12-29T22:58:25.632Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Treats healing die results of 1 or 2 as 3 for allies in an emanation; no data at all and the roll changes.",
+            "triaged": {
+              "by": "triage-w14-20",
+              "at": "2026-12-01T10:51:35.654Z",
+              "confidence": 0.7,
+              "reread": {
+                "by": "reader-u1a1",
+                "at": "2026-12-13T23:26:39.218Z",
+                "confidence": 0.75,
+                "view": {
+                  "core": "0.303.0",
+                  "sha": "8dcca831e5c107595882f49cc82c30f9357754aae01cd5e89fa946e8c6c17366"
+                },
+                "covered": true,
+                "coveredBy": "engine",
+                "second": {
+                  "by": "reader-u1b1",
+                  "at": "2026-12-13T23:29:01.023Z",
+                  "confidence": 0.6,
+                  "view": {
+                    "core": "0.303.0",
+                    "sha": "8dcca831e5c107595882f49cc82c30f9357754aae01cd5e89fa946e8c6c17366"
+                  },
+                  "outcome": "second-unsure"
+                }
+              }
             }
           }
         }
@@ -1785,32 +1801,40 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
-      "why": "Uses max is 0 instead of the ability modifier, and the dash and hide rider and invisibility keep rule are not carried: data fix needed.",
+      "verdict": "core",
+      "why": "DAS · Core has an entry under this identifier",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-20",
-          "at": "2026-12-01T10:51:35.654Z",
-          "confidence": 0.75,
-          "reread": {
-            "by": "reader-u1a1",
-            "at": "2026-12-13T23:26:39.218Z",
-            "confidence": 0.7,
-            "view": {
-              "core": "0.303.0",
-              "sha": "ad8606ac4b08e284bb0196750ae6a1e01255398777354a5c7168de2bec98a488"
-            },
-            "covered": true,
-            "coveredBy": "engine",
-            "second": {
-              "by": "reader-u1b1",
-              "at": "2026-12-13T23:29:01.023Z",
-              "confidence": 0.6,
-              "view": {
-                "core": "0.303.0",
-                "sha": "ad8606ac4b08e284bb0196750ae6a1e01255398777354a5c7168de2bec98a488"
-              },
-              "outcome": "second-unsure"
+          "by": "rule",
+          "at": "2026-12-29T22:58:25.632Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Uses max is 0 instead of the ability modifier, and the dash and hide rider and invisibility keep rule are not carried: data fix needed.",
+            "triaged": {
+              "by": "triage-w14-20",
+              "at": "2026-12-01T10:51:35.654Z",
+              "confidence": 0.75,
+              "reread": {
+                "by": "reader-u1a1",
+                "at": "2026-12-13T23:26:39.218Z",
+                "confidence": 0.7,
+                "view": {
+                  "core": "0.303.0",
+                  "sha": "ad8606ac4b08e284bb0196750ae6a1e01255398777354a5c7168de2bec98a488"
+                },
+                "covered": true,
+                "coveredBy": "engine",
+                "second": {
+                  "by": "reader-u1b1",
+                  "at": "2026-12-13T23:29:01.023Z",
+                  "confidence": 0.6,
+                  "view": {
+                    "core": "0.303.0",
+                    "sha": "ad8606ac4b08e284bb0196750ae6a1e01255398777354a5c7168de2bec98a488"
+                  },
+                  "outcome": "second-unsure"
+                }
+              }
             }
           }
         }
@@ -4379,96 +4403,58 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-22",
-          "at": "2026-12-01T10:51:36.766Z",
-          "confidence": 0.75,
-          "keys": [
-            "triggers"
-          ],
-          "reread": {
-            "by": "reader-u3a1",
-            "at": "2026-12-13T23:37:47.243Z",
-            "confidence": 0.8,
-            "view": {
-              "core": "0.303.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "beyond": [
-              {
-                "given": {},
-                "expect": {
-                  "condition": {
-                    "ended": "poisoned"
+          "by": "rule",
+          "at": "2026-12-29T22:58:25.632Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Panacea heal part has no value and does not end Poisoned or Petrified; Restore Youth exhaustion reset and stone-crumbling condition have no activity.",
+            "triaged": {
+              "by": "triage-w14-22",
+              "at": "2026-12-01T10:51:36.766Z",
+              "confidence": 0.75,
+              "keys": [
+                "triggers"
+              ],
+              "reread": {
+                "by": "reader-u3a1",
+                "at": "2026-12-13T23:37:47.243Z",
+                "confidence": 0.8,
+                "view": {
+                  "core": "0.303.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                },
+                "covered": false,
+                "beyond": [
+                  {
+                    "given": {},
+                    "expect": {
+                      "condition": {
+                        "ended": "poisoned"
+                      }
+                    }
+                  },
+                  {
+                    "given": {},
+                    "expect": {
+                      "condition": {
+                        "ended": "petrified"
+                      }
+                    }
                   }
-                }
-              },
-              {
-                "given": {},
-                "expect": {
-                  "condition": {
-                    "ended": "petrified"
-                  }
-                }
+                ],
+                "unexpressed": [
+                  "no-key"
+                ]
               }
-            ],
-            "unexpressed": [
-              "no-key"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-12-14T00:16:25.398Z",
-          "core": "0.303.0",
-          "world": "das-test",
-          "scenario": "au/au-feature-wizard-transmuter-14-master-transmuter",
-          "client": "gm",
-          "rule": "b4e7c8ca16eb1b65830da5a4246fcd466c005abcff8096f72a17c08bc5492d9d"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:32.308Z",
-          "core": "0.309.0",
-          "rule": "b4e7c8ca16eb1b65830da5a4246fcd466c005abcff8096f72a17c08bc5492d9d",
-          "emits": "f75fd90a9726f9bd555ab56875ffa7510e28b800330a77fbcbc9c2e497e10f8e",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "9c9172c38aafda0175cd3b90455f57ef5828380b8a3ad53db33ff681fb296036"
+            }
           }
         }
       },
-      "why": "Panacea heal part has no value and does not end Poisoned or Petrified; Restore Youth exhaustion reset and stone-crumbling condition have no activity.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "Using Panacea removes Poisoned or Petrified from the creature touched; the item's other activities remove nothing.",
-        "entry": {
-          "cures": [
-            "poisoned",
-            "petrified"
-          ],
-          "curesOn": "Rjy8ZFJwwAu7F7LO"
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-au-r5o-02",
-          "at": "2026-12-13T23:49:15.932Z",
-          "leavesNote": "Half-maximum healing (typed as Scaling), curses, contagions, a target with both conditions (one ends per use), the stone crumbling, Major Transformation and Restore Youth stay manual."
-        },
-        "origin": "Transmuter 14"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:feature:wizard/transmuter/3/transmutation-savant",
@@ -5533,35 +5519,43 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "sources": {
         "aunDissuader6CCG": "dissuader"
       },
-      "why": "Emanation aura that forces a save when creatures enter or end turns there, plus a reaction push; aura behaviour and triggers are missing from the data.",
+      "why": "DAS · Core has an entry under this identifier",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-23",
-          "at": "2026-12-01T10:51:37.308Z",
-          "confidence": 0.85,
-          "reread": {
-            "by": "reader-u1a1",
-            "at": "2026-12-13T23:26:39.218Z",
-            "confidence": 0.7,
-            "view": {
-              "core": "0.303.0",
-              "sha": "6c778264564074b98487721140a08ebeeae62dc5893e69b9ffa59e0fde8e5366"
-            },
-            "covered": true,
-            "coveredBy": "engine",
-            "second": {
-              "by": "reader-u1b1",
-              "at": "2026-12-13T23:29:01.023Z",
-              "confidence": 0.65,
-              "view": {
-                "core": "0.303.0",
-                "sha": "6c778264564074b98487721140a08ebeeae62dc5893e69b9ffa59e0fde8e5366"
-              },
-              "outcome": "second-unsure"
+          "by": "rule",
+          "at": "2026-12-29T22:58:25.632Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Emanation aura that forces a save when creatures enter or end turns there, plus a reaction push; aura behaviour and triggers are missing from the data.",
+            "triaged": {
+              "by": "triage-w14-23",
+              "at": "2026-12-01T10:51:37.308Z",
+              "confidence": 0.85,
+              "reread": {
+                "by": "reader-u1a1",
+                "at": "2026-12-13T23:26:39.218Z",
+                "confidence": 0.7,
+                "view": {
+                  "core": "0.303.0",
+                  "sha": "6c778264564074b98487721140a08ebeeae62dc5893e69b9ffa59e0fde8e5366"
+                },
+                "covered": true,
+                "coveredBy": "engine",
+                "second": {
+                  "by": "reader-u1b1",
+                  "at": "2026-12-13T23:29:01.023Z",
+                  "confidence": 0.65,
+                  "view": {
+                    "core": "0.303.0",
+                    "sha": "6c778264564074b98487721140a08ebeeae62dc5893e69b9ffa59e0fde8e5366"
+                  },
+                  "outcome": "second-unsure"
+                }
+              }
             }
           }
         }
@@ -6428,87 +6422,33 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14s-08",
-          "at": "2026-12-01T11:01:07.785Z",
-          "confidence": 0.68,
-          "first": {
-            "by": "triage-w14-23",
-            "confidence": 0.65
-          },
-          "second": {
-            "by": "triage-w14s-08",
-            "confidence": 0.68
-          },
-          "via": "bulk-unsure"
-        },
-        "played": {
-          "at": "2026-12-08T22:29:17.135Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "au/au-item-mages-manacle",
-          "client": "gm",
-          "rule": "b9d5bd0212d07644f75e1dfa1ac935d8e30bdc13817a238602988e34b47c652e"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:32.312Z",
-          "core": "0.309.0",
-          "rule": "b9d5bd0212d07644f75e1dfa1ac935d8e30bdc13817a238602988e34b47c652e",
-          "emits": "ced3321f6f9f18341c19beef94bc4fde15b12e520cd5ec41c0e7b55d859929c0",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "8f81da7acf7e74aa1b43db037db2b2dedc89c618eafe73bff31cd22589a3a137"
-          }
-        }
-      },
-      "why": "Restrained effect carries no 8-hour end or release event and binding movement; save and single use exist.",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The binding save only reaches a creature of size Large or below that is Grappled or Incapacitated; any other is left unaffected.",
-        "entry": {
-          "targets": {
-            "unaffectedIf": {
-              "any": [
-                {
-                  "not": {
-                    "target.sizeAtMost": "lg"
-                  }
-                },
-                {
-                  "not": {
-                    "target.hasStatus": [
-                      "grappled",
-                      "incapacitated",
-                      "paralyzed",
-                      "petrified",
-                      "stunned",
-                      "unconscious"
-                    ]
-                  }
-                }
-              ]
+          "by": "rule",
+          "at": "2026-12-29T22:58:25.632Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Restrained effect carries no 8-hour end or release event and binding movement; save and single use exist.",
+            "triaged": {
+              "by": "triage-w14s-08",
+              "at": "2026-12-01T11:01:07.785Z",
+              "confidence": 0.68,
+              "first": {
+                "by": "triage-w14-23",
+                "confidence": 0.65
+              },
+              "second": {
+                "by": "triage-w14s-08",
+                "confidence": 0.68
+              },
+              "via": "bulk-unsure"
             }
           }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-au-r2-02",
-          "at": "2026-12-08T22:18:09.623Z",
-          "leavesNote": "Spend the daily use by hand after a bind; move the bound creature along with the wearer; delete Restrained to release it; Disintegrate destroying the chain."
         }
       },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "au:item:magewrights-gloves",
@@ -7566,35 +7506,43 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "sources": {
         "aunScholarsAncLx": "scholars-anchoring-bangle"
       },
-      "why": "Reaction to turn a failed concentration save into a success exists; the Study-action floor of 10 on proficient Intelligence checks is missing",
+      "why": "DAS · Core has an entry under this identifier",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-24",
-          "at": "2026-12-01T10:51:37.878Z",
-          "confidence": 0.8,
-          "reread": {
-            "by": "reader-u1a1",
-            "at": "2026-12-13T23:26:39.218Z",
-            "confidence": 0.7,
-            "view": {
-              "core": "0.303.0",
-              "sha": "2ecd2c224293fca7fcfafdcbd94b3365df2e376b8e0367064aacbcee179e2361"
-            },
-            "covered": true,
-            "coveredBy": "engine",
-            "second": {
-              "by": "reader-u1b1",
-              "at": "2026-12-13T23:29:01.023Z",
-              "confidence": 0.65,
-              "view": {
-                "core": "0.303.0",
-                "sha": "2ecd2c224293fca7fcfafdcbd94b3365df2e376b8e0367064aacbcee179e2361"
-              },
-              "outcome": "second-unsure"
+          "by": "rule",
+          "at": "2026-12-29T22:58:25.632Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Reaction to turn a failed concentration save into a success exists; the Study-action floor of 10 on proficient Intelligence checks is missing",
+            "triaged": {
+              "by": "triage-w14-24",
+              "at": "2026-12-01T10:51:37.878Z",
+              "confidence": 0.8,
+              "reread": {
+                "by": "reader-u1a1",
+                "at": "2026-12-13T23:26:39.218Z",
+                "confidence": 0.7,
+                "view": {
+                  "core": "0.303.0",
+                  "sha": "2ecd2c224293fca7fcfafdcbd94b3365df2e376b8e0367064aacbcee179e2361"
+                },
+                "covered": true,
+                "coveredBy": "engine",
+                "second": {
+                  "by": "reader-u1b1",
+                  "at": "2026-12-13T23:29:01.023Z",
+                  "confidence": 0.65,
+                  "view": {
+                    "core": "0.303.0",
+                    "sha": "2ecd2c224293fca7fcfafdcbd94b3365df2e376b8e0367064aacbcee179e2361"
+                  },
+                  "outcome": "second-unsure"
+                }
+              }
             }
           }
         }
@@ -8171,8 +8119,8 @@
           "rule": "c05077f4c81501590655fee85ced74452d5c67eebe71cc3ef70c0ca8d3c0ba3a"
         },
         "gates": {
-          "at": "2026-12-28T22:14:32.315Z",
-          "core": "0.309.0",
+          "at": "2026-12-29T23:42:10.416Z",
+          "core": "0.310.0",
           "rule": "c05077f4c81501590655fee85ced74452d5c67eebe71cc3ef70c0ca8d3c0ba3a",
           "emits": "248d00285fe279d08ea85832a3e51ff4375d2aa331f889faf287c92346c88b4e",
           "passed": [
@@ -9413,8 +9361,8 @@
           "rule": "66647434398038f30f6bc4de2b9b8da81d7d4f696324daafe5bf995e3cc03710"
         },
         "reading": {
-          "at": "2026-12-28T22:14:32.339Z",
-          "core": "0.309.0",
+          "at": "2026-12-29T23:42:10.441Z",
+          "core": "0.310.0",
           "rule": "66647434398038f30f6bc4de2b9b8da81d7d4f696324daafe5bf995e3cc03710",
           "item": "610399f124982c885501d5e619f5e4fe2ed4e34ed3ada17681206c1a27f1d0f1",
           "delta": [],
@@ -9430,8 +9378,8 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-28T22:14:32.339Z",
-          "core": "0.309.0",
+          "at": "2026-12-29T23:42:10.441Z",
+          "core": "0.310.0",
           "rule": "66647434398038f30f6bc4de2b9b8da81d7d4f696324daafe5bf995e3cc03710",
           "emits": "6c2551f13e25265070315a799d6b649810761700fb1715ddfb04fde11acb6363",
           "passed": [
@@ -18299,32 +18247,40 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
-      "why": "no attack roll; the weapon's own damage must be added to the extra die and halved together on a save, which the data lacks",
+      "verdict": "core",
+      "why": "DAS · Core has an entry under this identifier",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-30",
-          "at": "2026-12-01T10:51:41.193Z",
-          "confidence": 0.75,
-          "reread": {
-            "by": "reader-u1a3",
-            "at": "2026-12-13T23:26:41.717Z",
-            "confidence": 0.7,
-            "view": {
-              "core": "0.303.0",
-              "sha": "7a59d25ccd24e2ed2695df8f6366465063b3ac6d1f2e77d41577db92869c4bb3"
-            },
-            "covered": true,
-            "coveredBy": "engine",
-            "second": {
-              "by": "reader-u1b2",
-              "at": "2026-12-13T23:29:02.286Z",
-              "confidence": 0.6,
-              "view": {
-                "core": "0.303.0",
-                "sha": "7a59d25ccd24e2ed2695df8f6366465063b3ac6d1f2e77d41577db92869c4bb3"
-              },
-              "outcome": "second-unsure"
+          "by": "rule",
+          "at": "2026-12-29T22:58:25.632Z",
+          "was": {
+            "verdict": "entry",
+            "why": "no attack roll; the weapon's own damage must be added to the extra die and halved together on a save, which the data lacks",
+            "triaged": {
+              "by": "triage-w14-30",
+              "at": "2026-12-01T10:51:41.193Z",
+              "confidence": 0.75,
+              "reread": {
+                "by": "reader-u1a3",
+                "at": "2026-12-13T23:26:41.717Z",
+                "confidence": 0.7,
+                "view": {
+                  "core": "0.303.0",
+                  "sha": "7a59d25ccd24e2ed2695df8f6366465063b3ac6d1f2e77d41577db92869c4bb3"
+                },
+                "covered": true,
+                "coveredBy": "engine",
+                "second": {
+                  "by": "reader-u1b2",
+                  "at": "2026-12-13T23:29:02.286Z",
+                  "confidence": 0.6,
+                  "view": {
+                    "core": "0.303.0",
+                    "sha": "7a59d25ccd24e2ed2695df8f6366465063b3ac6d1f2e77d41577db92869c4bb3"
+                  },
+                  "outcome": "second-unsure"
+                }
+              }
             }
           }
         }
@@ -19302,67 +19258,27 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-31",
-          "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.8
-        },
-        "played": {
-          "at": "2026-12-08T22:48:03.288Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "au/au-spell-illusory-dragon",
-          "client": "gm",
-          "rule": "0b27cb866998d399697fce7ed952a0d0b0f16b6ae1e3c71bdf973727ab9e54ca"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:32.357Z",
-          "core": "0.309.0",
-          "rule": "0b27cb866998d399697fce7ed952a0d0b0f16b6ae1e3c71bdf973727ab9e54ca",
-          "emits": "96750759c16bf543c73ac3cb3c84dc3d866173fb7e43f8693b84fcc142513a4a",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "946aa5e11fc797d604da6fdc2cbd978f60fb9f8a2857d69617a97621e2631a8a"
+          "by": "rule",
+          "at": "2026-12-29T22:58:25.632Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Summon with immunity, frightened save on appearance with repeat on losing sight, bonus action move and cone breath, damage type choice; data lacks these.",
+            "triaged": {
+              "by": "triage-w14-31",
+              "at": "2026-12-01T10:51:41.743Z",
+              "confidence": 0.8
+            }
           }
         }
       },
-      "why": "Summon with immunity, frightened save on appearance with repeat on losing sight, bonus action move and cone breath, damage type choice; data lacks these.",
+      "why": "DAS · Core has an entry under this identifier",
       "sources": {
         "aunIllusoryDralw": "au-illusory-dragon"
       },
-      "rule": {
-        "handledIn": "table",
-        "adds": "The illusion is a piloted summon with no turn of its own: for a Bonus Action on the caster's turn it moves up to 60 ft and uses one of its activities (the breath); its use in the cast turn is free.",
-        "entry": {
-          "summon": {
-            "initiative": "after",
-            "pilot": {
-              "cost": "bonus",
-              "distance": 60,
-              "units": "ft",
-              "onCast": "use"
-            }
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-au-r3-01",
-          "at": "2026-12-08T22:43:43.637Z",
-          "leavesNote": "The free use in the cast turn is meant for the appearance save, not the breath; moving again after the breath, and Advantage for a creature that saw through the illusion, stay with the table."
-        }
-      },
-      "state": "played"
+      "state": "triaged"
     },
     {
       "key": "au:spell:inflict-doubt",
@@ -19503,32 +19419,40 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
-      "why": "Cast removes paralyzed, petrified and poisoned, and exhaustion cannot increase; data has resistances and immunities but not the removal or the cap.",
+      "verdict": "core",
+      "why": "DAS · Core has an entry under this identifier",
       "evidence": {
         "triaged": {
-          "by": "triage-w14-31",
-          "at": "2026-12-01T10:51:41.743Z",
-          "confidence": 0.8,
-          "reread": {
-            "by": "reader-u1a3",
-            "at": "2026-12-13T23:26:41.717Z",
-            "confidence": 0.75,
-            "view": {
-              "core": "0.303.0",
-              "sha": "ea266055b073a4c2f03ed8d061c61ec8af49fc21d83f18e2b434664f35bdcc82"
-            },
-            "covered": true,
-            "coveredBy": "engine",
-            "second": {
-              "by": "reader-u1b2",
-              "at": "2026-12-13T23:29:02.286Z",
-              "confidence": 0.6,
-              "view": {
-                "core": "0.303.0",
-                "sha": "ea266055b073a4c2f03ed8d061c61ec8af49fc21d83f18e2b434664f35bdcc82"
-              },
-              "outcome": "second-unsure"
+          "by": "rule",
+          "at": "2026-12-29T22:58:25.632Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Cast removes paralyzed, petrified and poisoned, and exhaustion cannot increase; data has resistances and immunities but not the removal or the cap.",
+            "triaged": {
+              "by": "triage-w14-31",
+              "at": "2026-12-01T10:51:41.743Z",
+              "confidence": 0.8,
+              "reread": {
+                "by": "reader-u1a3",
+                "at": "2026-12-13T23:26:41.717Z",
+                "confidence": 0.75,
+                "view": {
+                  "core": "0.303.0",
+                  "sha": "ea266055b073a4c2f03ed8d061c61ec8af49fc21d83f18e2b434664f35bdcc82"
+                },
+                "covered": true,
+                "coveredBy": "engine",
+                "second": {
+                  "by": "reader-u1b2",
+                  "at": "2026-12-13T23:29:02.286Z",
+                  "confidence": 0.6,
+                  "view": {
+                    "core": "0.303.0",
+                    "sha": "ea266055b073a4c2f03ed8d061c61ec8af49fc21d83f18e2b434664f35bdcc82"
+                  },
+                  "outcome": "second-unsure"
+                }
+              }
             }
           }
         }

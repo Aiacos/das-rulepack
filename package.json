@@ -1,6 +1,6 @@
 {
   "name": "das-rulepack",
-  "version": "0.8.21",
+  "version": "0.8.22",
   "private": true,
   "type": "module",
   "scripts": {
@@ -17,5 +17,7 @@
     "scenarios": "node tools/pipeline/cli.mjs scenarios",
     "played": "node tools/pipeline/cli.mjs played"
   },
-  "devDependencies": { "vitest": "^3.0.0" }
+  "devDependencies": {
+    "vitest": "^3.0.0"
+  }
 }

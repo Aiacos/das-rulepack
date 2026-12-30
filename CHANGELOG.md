@@ -1,5 +1,35 @@
 # 📝 Changelog
 
+## 0.8.22 — 2026-12-30 (beta)
+
+A realignment release (principle 19): the pack follows DAS · Core 0.310.0. Checked against DAS · Core 0.310.0 (suite, gates,
+generated modules). 376 rules emitted, 319 of them played on earlier releases. Played on 0.310.0 with this pack on (test
+world, GM client): ten of the pack's scenarios, all holding (Ulcrun, Rebuke of the Talisman, Arcane Bubble, Highmountain
+Tauren, Starfall, Bountiful Luck, the Ancient Brass Dragon's Sleep Breath and Scorching Sands, the Faerie Dragon Youth's
+Euphoria Breath, the Shadow Demon's Light Sensitivity). The other rules were not replayed, and no play on 0.310.0 is
+recorded in the registry.
+
+- **207 rules are withdrawn because DAS · Core 0.310.0 now ships them** as its own entries (Ruling R50, approved by the
+  owner): Monster Manual 111, Ravenloft: The Horrors Within 55, Player's Handbook (2024) 26, Dungeon Master's Guide (2024)
+  11, Arcana Unleashed 3, Heroes of Faerûn 1. They are the rules of this pack that were ported to the engine
+  (Darshyne/dnd5e-combat#478, #480, #483 to #486), reviewed and in places corrected there by its maintainer. Their
+  scenarios leave the repository with them. A table on DAS · Core 0.310.0 loses nothing; a table on an older engine should
+  stay on 0.8.21.
+- **Hand of Harm** (Way of Mercy 3) and **Glorious Defense** (Oath of Glory 15) of Tasha's Cauldron of Everything are
+  withdrawn too, for another reason: the 2014 items carry no identifier, so they take the engine's new entries of the
+  same name, which are written for the Player's Handbook (2024) items and name activities the 2014 items do not have. The
+  pack may not rebind an item away from an engine entry. Until the engine tells the two printings apart (the same case as
+  Bladesong, Darshyne/dnd5e-combat#472), these two features of the 2014 subclasses are not automated.
+- In the progress block the Monster Manual and Ravenloft rows go down (87% to 82%, 83% to 75%): a monster record whose
+  rule left keeps the verdict `entry`, since a monster identifier shared with the engine is only hinted, and counts as
+  open until a reread against the engine's entries closes it. Nothing was lost at the table.
+- The engine view was swept again on 0.310.0: 233 of 3,400 entries changed, nearly all of them the features the engine
+  now covers. 17 records closed on an older reading were reopened for a new reread (Monster Manual 9, Ravenloft 6, World
+  of Warcraft 2).
+- Three kinds of rule of this pack stay although the engine's maintainer judged his own copy of them unnecessary (the
+  brass dragons' Sleep Breath, the Faerie Dragon's Euphoria Breath, the Shadow Demon's Light Sensitivity): they still hold
+  when played on 0.310.0, and whether they are still needed is not decided here.
+
 ## 0.8.21 — 2026-12-28 (beta)
 
 A realignment release (principle 19): the pack follows DAS · Core 0.309.0. Checked against DAS · Core 0.309.0 (suite, gates,

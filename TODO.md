@@ -51,6 +51,11 @@ After the pilot (`docs/pilot-xphb-spells.md`):
       imported items (Plutonium, or DDB Importer's monsters) before a reader can judge them.
 - [x] `batch` skips entries with no item in any origin by default (a flag to include them): reading them fills the
       queue with low-confidence verdicts.
+- [ ] After the realignment with DAS · Core 0.310.0 (2026-12-30): the monster records whose rule the engine now ships (Monster
+      Manual, Ravenloft) keep the verdict `entry`, since the pre-pass only hints a shared monster identifier, and count as open
+      in the README block. A reread round against the engine's entries is due before those books' figures are read as progress.
+- [ ] Hand of Harm and Glorious Defense of Tasha's (2014) are withdrawn until DAS · Core tells them apart from the 2024
+      features of the same name (same case as Bladesong, Darshyne/dnd5e-combat#472).
 - [ ] The rules of FTD, MPMM, AI and PHB (the three XPHB feature rules are withdrawn: Dreadful Strikes 2026-12-24, Inspiring Smite and Psychic Veil 2026-12-28)
       are still legacy records without item data: their keys carry no owner, or their book has no dump of that kind.
 - [x] A rule whose named origin has `identifierDiffers` (16 spells: the official module and DDB Importer name them

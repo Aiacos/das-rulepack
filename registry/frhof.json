@@ -3921,76 +3921,39 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-frhof-003",
-          "at": "2026-11-21T19:58:30.894Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-w12-14",
-            "at": "2026-12-01T09:24:43.274Z",
-            "confidence": 0.7,
-            "view": {
-              "core": "0.297.1",
-              "sha": "315c3ac6d583a54d1cc2bc3ff4c2168caef5ca26da49c3c64e8feace862c9ba4"
-            },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-12-07T10:28:13.986Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "frhof/frhof-feature-fighter-banneret-18-inspiring-commander",
-          "client": "gm",
-          "rule": "5be11c27d8251dd856344fe1ae613e8783ee46e628ef7004bfd2690f5fc61fb4"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:32.622Z",
-          "core": "0.309.0",
-          "rule": "5be11c27d8251dd856344fe1ae613e8783ee46e628ef7004bfd2690f5fc61fb4",
-          "emits": "e5868917d17fe1bf4969503100b11b0f08716beb59176d144153eb536bcb53c9",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "8a339fbc02748ae79d23c58ce2996d2d2539735da613cd9f107efa59269be672"
+          "by": "rule",
+          "at": "2026-12-29T22:58:28.174Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Data lacks the immunity to charmed and frightened, and the widened range of two other features.",
+            "triaged": {
+              "by": "reader-frhof-003",
+              "at": "2026-11-21T19:58:30.894Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-w12-14",
+                "at": "2026-12-01T09:24:43.274Z",
+                "confidence": 0.7,
+                "view": {
+                  "core": "0.297.1",
+                  "sha": "315c3ac6d583a54d1cc2bc3ff4c2168caef5ca26da49c3c64e8feace862c9ba4"
+                },
+                "covered": false,
+                "unexpressed": [
+                  "no-key"
+                ]
+              }
+            }
           }
         }
       },
-      "why": "Data lacks the immunity to charmed and frightened, and the widened range of two other features.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "Keeps immunity to Charmed and Frightened on the fighter while the feature is on the sheet.",
-        "entry": {
-          "grantsConditionImmunities": [
-            "charmed",
-            "frightened"
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-frhof-r2-04",
-          "at": "2026-12-07T10:19:12.995Z",
-          "leavesNote": "The larger 60-foot area of Group Recovery and Rallying Surge is not applied: those are other items and their area stays as their data says."
-        },
-        "origin": "Banneret 18"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "frhof:feature:fighter/banneret/3/banneret",

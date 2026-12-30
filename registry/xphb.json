@@ -5793,100 +5793,63 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-003",
-          "at": "2026-11-21T19:50:45.335Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i001",
-            "at": "2026-11-22T23:41:41.043Z",
-            "confidence": 0.8,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "beyond": [
-              {
-                "given": {},
-                "expect": {
-                  "roll": {
-                    "mode": "disadvantage",
-                    "on": "attack",
-                    "for": "enemy"
-                  }
-                }
-              },
-              {
-                "given": {
-                  "roll": "hit",
-                  "activity": "melee",
-                  "targetSizeAtMost": "lg"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Choice at rage start; Lion aura imposes disadvantage on enemies, Falcon needs no armor, Ram prone on hit; only Ram partly in data.",
+            "triaged": {
+              "by": "reader-xphb-003",
+              "at": "2026-11-21T19:50:45.335Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i001",
+                "at": "2026-11-22T23:41:41.043Z",
+                "confidence": 0.8,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
                 },
-                "expect": {
-                  "condition": {
-                    "applied": "prone"
+                "covered": false,
+                "beyond": [
+                  {
+                    "given": {},
+                    "expect": {
+                      "roll": {
+                        "mode": "disadvantage",
+                        "on": "attack",
+                        "for": "enemy"
+                      }
+                    }
+                  },
+                  {
+                    "given": {
+                      "roll": "hit",
+                      "activity": "melee",
+                      "targetSizeAtMost": "lg"
+                    },
+                    "expect": {
+                      "condition": {
+                        "applied": "prone"
+                      }
+                    }
                   }
-                }
+                ],
+                "unexpressed": [
+                  "no-key"
+                ]
               }
-            ],
-            "unexpressed": [
-              "no-key"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-11-23T05:11:10.140Z",
-          "core": "0.290.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-barbarian-wild-heart-14-power-of-the-wilds",
-          "client": "gm",
-          "rule": "8165dd68f16eabb3a34d2fd083650145147bcd01daf9eb91ee354f6a7943224b"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.006Z",
-          "core": "0.309.0",
-          "rule": "8165dd68f16eabb3a34d2fd083650145147bcd01daf9eb91ee354f6a7943224b",
-          "emits": "1b7c94b1dc2727b10f07db48685ea54eef9ecebb715055f3afb05505ca6aa02b",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "7c1d9ec8962291eb55f14360bb70fbb9efaaa0920b681c263737e48995b1b70c"
+            }
           }
         }
       },
-      "why": "Choice at rage start; Lion aura imposes disadvantage on enemies, Falcon needs no armor, Ram prone on hit; only Ram partly in data.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The option taken lasts only while the barbarian rages, and a second option in the same Rage is warned against.",
-        "entry": {
-          "duringRage": {
-            "copiesEnd": true,
-            "oneOption": true
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-main",
-          "at": "2026-11-23T02:46:32.462Z",
-          "leavesNote": "The Lion's Disadvantage, the Ram's Prone on a hit and the Falcon's no-armor condition are applied by hand."
-        },
-        "origin": "Wild Heart 14"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:barbarian/wild-heart/3/animal-speaker",
@@ -6420,80 +6383,39 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-003",
-          "at": "2026-11-21T19:50:45.335Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i001",
-            "at": "2026-11-22T23:41:41.043Z",
-            "confidence": 0.75,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "unexpressed": [
-              "death-trigger"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-12-07T09:01:37.478Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-barbarian-zealot-14-rage-of-the-gods",
-          "client": "gm",
-          "rule": "f92c8896f6eb083409dd4e63f4bc8402a6e1584a0ebd995b18ffa557e51152d9"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.007Z",
-          "core": "0.309.0",
-          "rule": "f92c8896f6eb083409dd4e63f4bc8402a6e1584a0ebd995b18ffa557e51152d9",
-          "emits": "44a7e764c4220f8bb9daa615ef7029412c5d85c3a03836a1ec0ae99a1e0f4e26",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "09999017ef1ca970137f80f450d3a36f4ee2ede5e8421455603ced90672b561a"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Rage-activated 1 minute form ending at 0 HP, once per long rest, plus reaction revive of an ally; data has resistances and flight only.",
+            "triaged": {
+              "by": "reader-xphb-003",
+              "at": "2026-11-21T19:50:45.335Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i001",
+                "at": "2026-11-22T23:41:41.043Z",
+                "confidence": 0.75,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                },
+                "covered": false,
+                "unexpressed": [
+                  "death-trigger"
+                ]
+              }
+            }
           }
         }
       },
-      "why": "Rage-activated 1 minute form ending at 0 HP, once per long rest, plus reaction revive of an ally; data has resistances and flight only.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The divine form can only be taken while the barbarian rages (forceable warning otherwise) and its effect is removed when the barbarian falls to 0 HP.",
-        "entry": {
-          "usageLimits": {
-            "L33U6oEzv0vPpPHj": {
-              "whileEffect": "rage"
-            }
-          },
-          "endsWhen": {
-            "zeroHp": "bearer"
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-xphb-r2-07",
-          "at": "2026-12-07T08:37:16.876Z",
-          "leavesNote": "Revivification (reaction setting a nearby creature's HP instead of dropping to 0) is by hand; taking the form later in a Rage than its start is not refused."
-        },
-        "origin": "Zealot 14"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:barbarian/zealot/3/divine-fury",
@@ -7923,98 +7845,47 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-004",
-          "at": "2026-11-21T19:50:45.648Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i001",
-            "at": "2026-11-22T23:41:41.043Z",
-            "confidence": 0.75,
-            "view": {
-              "core": "0.290.0",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
-            },
-            "covered": false,
-            "beyond": [
-              {
-                "given": {},
-                "expect": {
-                  "denies": "opportunityAttacks"
-                }
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Reaction triggered by an enemy ending its turn nearby, spends inspiration, moves self and one ally without opportunity attacks; data has only a generic reaction activity.",
+            "triaged": {
+              "by": "reader-xphb-004",
+              "at": "2026-11-21T19:50:45.648Z",
+              "confidence": 0.85,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i001",
+                "at": "2026-11-22T23:41:41.043Z",
+                "confidence": 0.75,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+                },
+                "covered": false,
+                "beyond": [
+                  {
+                    "given": {},
+                    "expect": {
+                      "denies": "opportunityAttacks"
+                    }
+                  }
+                ],
+                "unexpressed": [
+                  "no-key"
+                ]
               }
-            ],
-            "unexpressed": [
-              "no-key"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-11-23T15:04:51.899Z",
-          "core": "0.290.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-bard-dance-6-inspiring-movement",
-          "client": "gm",
-          "rule": "20fc07e345350aa6264c00b7809d612b8a7f16dccb2e2271b03bd69bb50043d8"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.008Z",
-          "core": "0.309.0",
-          "rule": "20fc07e345350aa6264c00b7809d612b8a7f16dccb2e2271b03bd69bb50043d8",
-          "emits": "9a42c5a7297a83e4c100f2b85ff906f98e396c90541b6a0776881f36c708b450",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "db162b44ea396498c48a4ec8d2968ebf19e0f96285e783f8561f0a43697ab503"
+            }
           }
         }
       },
-      "why": "Reaction triggered by an enemy ending its turn nearby, spends inspiration, moves self and one ally without opportunity attacks; data has only a generic reaction activity.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The bard is offered this reaction as soon as a visible adjacent foe finishes a turn.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "enemyTurnEnd",
-              "if": {
-                "source.nearSelf": {
-                  "distance": 5,
-                  "units": "ft"
-                },
-                "self.seesSource": true
-              },
-              "do": [
-                {
-                  "type": "use",
-                  "activity": "dnd5eactivity000"
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-main",
-          "at": "2026-11-23T15:00:49.398Z",
-          "leavesNote": "Both half-Speed moves, the ally's reaction and their freedom from opportunity attacks are left to the players."
-        },
-        "origin": "Dance 6"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:bard/dance/6/tandem-footwork",
@@ -8051,78 +7922,39 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-004",
-          "at": "2026-11-21T19:50:45.648Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i001",
-            "at": "2026-11-22T23:41:41.043Z",
-            "confidence": 0.75,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-12-07T08:25:00.210Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-bard-dance-6-tandem-footwork",
-          "client": "gm",
-          "rule": "0890ac90d120e8aff07557bbf30a1341e68ba7116739135455410a9886feacea"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.009Z",
-          "core": "0.309.0",
-          "rule": "0890ac90d120e8aff07557bbf30a1341e68ba7116739135455410a9886feacea",
-          "emits": "b3f306634bc0cd555060a0b865945ba8a4301633f44b68bd0016e1e4787bae92",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "856a90e4596cf18a536b1f045efada9ef4842cdb775678f089434284bcd16747"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Triggered on rolling initiative, spends a use, die roll becomes an initiative bonus for allies in range; data lacks the trigger and bonus.",
+            "triaged": {
+              "by": "reader-xphb-004",
+              "at": "2026-11-21T19:50:45.648Z",
+              "confidence": 0.85,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i001",
+                "at": "2026-11-22T23:41:41.043Z",
+                "confidence": 0.75,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                },
+                "covered": false,
+                "unexpressed": [
+                  "no-key"
+                ]
+              }
+            }
           }
         }
       },
-      "why": "Triggered on rolling initiative, spends a use, die roll becomes an initiative bonus for allies in range; data lacks the trigger and bonus.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "When the bard first gets an Initiative value, the engine offers the item's activity: it spends a Bardic Inspiration use, rolls the die and adds it to the bard's Initiative.",
-        "entry": {
-          "rollBonus": {
-            "activity": "dnd5eactivity000",
-            "on": [
-              "initiative"
-            ]
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-xphb-r1-01",
-          "at": "2026-12-06T21:19:59.154Z",
-          "leavesNote": "Adding the same rolled number to allies within 30 ft who can see or hear the bard, and refusing the offer while the bard is Incapacitated, stay with the table."
-        },
-        "origin": "Dance 6"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:bard/glamour/14/unbreakable-majesty",
@@ -8162,97 +7994,40 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-004",
-          "at": "2026-11-21T19:50:45.648Z",
-          "confidence": 0.9,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i001",
-            "at": "2026-11-22T23:41:41.043Z",
-            "confidence": 0.85,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "unexpressed": [
-              "no-key",
-              "use-limit"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-12-06T21:25:56.788Z",
-          "core": "0.297.1",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-bard-glamour-14-unbreakable-majesty",
-          "client": "gm",
-          "rule": "21991d7840f788cc2418986bc8941ea86abaf5b0921cc3738bd20a9902ca6b79"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.010Z",
-          "core": "0.309.0",
-          "rule": "21991d7840f788cc2418986bc8941ea86abaf5b0921cc3738bd20a9902ca6b79",
-          "emits": "0ce55b32c7a896563c54c23999efc5f29313d1cc337a01a76020ac5f775cec65",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "c5b7cd26896dc3d586bc2983a5f137ff5ed61294e3d64ab0161e71e386c85b1d"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "First hit on a turn forces a Charisma save or the attack misses, while the presence lasts; data lacks the miss-on-failed-save rider.",
+            "triaged": {
+              "by": "reader-xphb-004",
+              "at": "2026-11-21T19:50:45.648Z",
+              "confidence": 0.9,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i001",
+                "at": "2026-11-22T23:41:41.043Z",
+                "confidence": 0.85,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                },
+                "covered": false,
+                "unexpressed": [
+                  "no-key",
+                  "use-limit"
+                ]
+              }
+            }
           }
         }
       },
-      "why": "First hit on a turn forces a Charisma save or the attack misses, while the presence lasts; data lacks the miss-on-failed-save rider.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "While the presence is on the bard, a hit on the bard offers the Recoil Save to the attacker at no Reaction cost; a failed save turns the hit into a miss; Incapacitated ends the presence.",
-        "entry": {
-          "endsWhen": {
-            "incapacitated": "bearer"
-          },
-          "triggers": [
-            {
-              "on": "isHit",
-              "free": true,
-              "if": {
-                "target.hasEffect": "unbreakable-majesty"
-              },
-              "do": [
-                {
-                  "type": "use",
-                  "activity": "dnd5eactivity000",
-                  "target": "source",
-                  "free": true
-                },
-                {
-                  "type": "miss",
-                  "ifSourceFails": true
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-xphb-r1b-04",
-          "at": "2026-12-06T21:19:25.853Z",
-          "leavesNote": "The window opens on every hit while the presence lasts: only the first hit on the bard in a given turn should get it, so later hits that turn are declined at the table."
-        },
-        "origin": "Glamour 14"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:bard/glamour/3/beguiling-magic",
@@ -8729,82 +8504,39 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-004",
-          "at": "2026-11-21T19:50:45.648Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i001",
-            "at": "2026-11-22T23:41:41.043Z",
-            "confidence": 0.75,
-            "view": {
-              "core": "0.290.0",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
-            },
-            "covered": false,
-            "unexpressed": [
-              "follow-up-action"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-12-07T08:20:12.670Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-bard-valor-14-battle-magic",
-          "client": "gm",
-          "rule": "3a7d4f31193a410376be4cfa499714593571827196cf302e7c9b34506d6e8ff8"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.010Z",
-          "core": "0.309.0",
-          "rule": "3a7d4f31193a410376be4cfa499714593571827196cf302e7c9b34506d6e8ff8",
-          "emits": "c49cf55a6dc778f087648ea21ac9d4615ccf7e8449178c1e4ebafde1da973255",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "f3c88e166f0f7189c9d91784d7d38faf75eedba812598eed558a0fe2d9e0bf2b"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Bonus Action weapon attack after casting an action-time spell; trigger rule, data has no activity or effect.",
+            "triaged": {
+              "by": "reader-xphb-004",
+              "at": "2026-11-21T19:50:45.648Z",
+              "confidence": 0.85,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i001",
+                "at": "2026-11-22T23:41:41.043Z",
+                "confidence": 0.75,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+                },
+                "covered": false,
+                "unexpressed": [
+                  "follow-up-action"
+                ]
+              }
+            }
           }
         }
       },
-      "why": "Bonus Action weapon attack after casting an action-time spell; trigger rule, data has no activity or effect.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "Right after the bard casts a one-action spell on its turn, the feature's Bonus Action is offered; taken, it opens one free weapon attack.",
-        "entry": {
-          "flurry": {
-            "activity": "CDIUzE7hwD60Lwrl",
-            "strikes": 1,
-            "weapons": true
-          },
-          "afterCast": {
-            "activity": "CDIUzE7hwD60Lwrl",
-            "castTime": "action",
-            "ownTurn": true
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-xphb-r1b-05",
-          "at": "2026-12-06T21:19:15.297Z",
-          "leavesNote": "The item's Bonus Action can still be used by hand on a turn with no one-action spell cast; the table refuses it then."
-        },
-        "origin": "Valor 14"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:bard/valor/3/college-of-valor",
@@ -10641,85 +10373,47 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
-      "why": "Save activity lacks the Con save ability and the plus-level damage term, and darkness dispel; data lacks these.",
+      "verdict": "core",
+      "why": "DAS · Core has an entry under this identifier",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-005",
-          "at": "2026-11-21T19:50:45.954Z",
-          "confidence": 0.7,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i001",
-            "at": "2026-11-22T23:41:41.043Z",
-            "confidence": 0.75,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": true,
-            "coveredBy": "data",
-            "second": {
-              "by": "reread-j001",
-              "at": "2026-11-22T23:43:51.681Z",
-              "confidence": 0.62,
-              "view": {
-                "core": "0.290.0",
-                "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-              },
-              "outcome": "second-unsure"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Save activity lacks the Con save ability and the plus-level damage term, and darkness dispel; data lacks these.",
+            "triaged": {
+              "by": "reader-xphb-005",
+              "at": "2026-11-21T19:50:45.954Z",
+              "confidence": 0.7,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i001",
+                "at": "2026-11-22T23:41:41.043Z",
+                "confidence": 0.75,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                },
+                "covered": true,
+                "coveredBy": "data",
+                "second": {
+                  "by": "reread-j001",
+                  "at": "2026-11-22T23:43:51.681Z",
+                  "confidence": 0.62,
+                  "view": {
+                    "core": "0.290.0",
+                    "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                  },
+                  "outcome": "second-unsure"
+                }
+              }
             }
-          }
-        },
-        "played": {
-          "at": "2026-11-23T11:39:00.228Z",
-          "core": "0.290.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-cleric-light-3-radiance-of-the-dawn",
-          "client": "gm",
-          "rule": "4a231dd05661ae91575321de47a8795588d7d2f633db09ab386e0efca8801d79"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.012Z",
-          "core": "0.309.0",
-          "rule": "4a231dd05661ae91575321de47a8795588d7d2f633db09ab386e0efca8801d79",
-          "emits": "4151471b73dbd43b6fa135437f09aca69c04b2a9574c310439ce78ad8947cd6b",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "718240de5c8bf05b3ffd10725a005f34a80cac67c34e6bd471a8528b54b82d4c"
           }
         }
       },
-      "rule": {
-        "handledIn": "table",
-        "adds": "The flash dispels the magical darkness its area covers.",
-        "entry": {
-          "light": {
-            "on": "area",
-            "dim": 30,
-            "units": "ft",
-            "dispels": 9
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-main",
-          "at": "2026-11-23T11:35:03.576Z",
-          "leavesNote": "The flash is written as a dim light on its zone, lasting as long as the zone; whom the cleric chooses stays with the player; save and damage are the item's own."
-        },
-        "origin": "Light 3"
-      },
-      "state": "played"
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:cleric/light/3/warding-flare",
@@ -10863,111 +10557,61 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-005",
-          "at": "2026-11-21T19:50:45.954Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i001",
-            "at": "2026-11-22T23:41:41.043Z",
-            "confidence": 0.8,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "beyond": [
-              {
-                "given": {},
-                "expect": {
-                  "roll": {
-                    "mode": "advantage",
-                    "on": "attack",
-                    "for": "ally"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Advantage on attacks vs a creature near the illusion, plus healing when it ends; data only has a bare heal.",
+            "triaged": {
+              "by": "reader-xphb-005",
+              "at": "2026-11-21T19:50:45.954Z",
+              "confidence": 0.85,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i001",
+                "at": "2026-11-22T23:41:41.043Z",
+                "confidence": 0.8,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                },
+                "covered": false,
+                "beyond": [
+                  {
+                    "given": {},
+                    "expect": {
+                      "roll": {
+                        "mode": "advantage",
+                        "on": "attack",
+                        "for": "ally"
+                      }
+                    }
+                  },
+                  {
+                    "given": {},
+                    "expect": {
+                      "roll": {
+                        "mode": "advantage",
+                        "on": "attack",
+                        "for": "self"
+                      }
+                    }
                   }
-                }
-              },
-              {
-                "given": {},
-                "expect": {
-                  "roll": {
-                    "mode": "advantage",
-                    "on": "attack",
-                    "for": "self"
-                  }
-                }
+                ],
+                "unexpressed": [
+                  "no-key"
+                ]
               }
-            ],
-            "unexpressed": [
-              "no-key"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-12-07T08:26:11.926Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-cleric-trickery-17-improved-duplicity",
-          "client": "gm",
-          "rule": "67bf3048c945a4498de18340fd3e3087f2be6bfb6cec9b747ac72aa9995700e8"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.013Z",
-          "core": "0.309.0",
-          "rule": "67bf3048c945a4498de18340fd3e3087f2be6bfb6cec9b747ac72aa9995700e8",
-          "emits": "65229f7e7275f45c8d97b496688a10032e7b1c8ee7a3d64586d66db285c14ed2",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "ecbf96d40c2ee8047638d0a346a93f66e0a0542feca66b55b0e1049b807af527"
+            }
           }
         }
       },
-      "why": "Advantage on attacks vs a creature near the illusion, plus healing when it ends; data only has a bare heal.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The cleric's attacks get Advantage against a foe standing next to the Invoke Duplicity illusion, wherever the cleric is.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "preAttackRoll",
-              "if": {
-                "source.summonNearTarget": {
-                  "item": "invoke-duplicity",
-                  "distance": 5,
-                  "units": "ft"
-                }
-              },
-              "do": [
-                {
-                  "type": "advantage"
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-xphb-r1b-01",
-          "at": "2026-12-06T21:19:19.129Z",
-          "leavesNote": "Advantage for allies' attacks near the illusion, and the heal when the illusion ends (the item's heal activity, used by hand)."
-        },
-        "origin": "Trickery 17"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:cleric/trickery/3/blessing-of-the-trickster",
@@ -16409,84 +16053,47 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-007",
-          "at": "2026-11-21T19:50:46.560Z",
-          "confidence": 0.7,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i002",
-            "at": "2026-11-22T23:41:41.780Z",
-            "confidence": 0.75,
-            "view": {
-              "core": "0.290.0",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
-            },
-            "covered": false,
-            "beyond": [
-              {
-                "given": {},
-                "expect": {
-                  "teleports": "self"
-                }
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Teleport tied to Action Surge use; data lacks any activity or hook for it.",
+            "triaged": {
+              "by": "reader-xphb-007",
+              "at": "2026-11-21T19:50:46.560Z",
+              "confidence": 0.7,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i002",
+                "at": "2026-11-22T23:41:41.780Z",
+                "confidence": 0.75,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+                },
+                "covered": false,
+                "beyond": [
+                  {
+                    "given": {},
+                    "expect": {
+                      "teleports": "self"
+                    }
+                  }
+                ],
+                "unexpressed": [
+                  "table-ruling"
+                ]
               }
-            ],
-            "unexpressed": [
-              "table-ruling"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-11-23T05:11:10.140Z",
-          "core": "0.290.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-fighter-eldritch-knight-15-arcane-charge",
-          "client": "gm",
-          "rule": "e48531eb3dcdb01f975f6a653664be366f3b01c9ab8fc2eb94ed1dcaace44eeb"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.016Z",
-          "core": "0.309.0",
-          "rule": "e48531eb3dcdb01f975f6a653664be366f3b01c9ab8fc2eb94ed1dcaace44eeb",
-          "emits": "763a5f8b372da7206c30381fc631faace82cb05b8ce8a5eeac29c00ad35d9a1b",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "c955234433ac0cfaa7fa2b9015cf1299ee3870ce6fd32ee0c376e132df7b5a00"
+            }
           }
         }
       },
-      "why": "Teleport tied to Action Surge use; data lacks any activity or hook for it.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "Using the feature lets the fighter pick a destination at once and teleports them there, up to 30 feet away.",
-        "entry": {
-          "teleport": {
-            "distance": 30,
-            "units": "ft"
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-main",
-          "at": "2026-11-23T02:15:20.843Z",
-          "leavesNote": "The link with Action Surge is the player's: the feature is used by hand when the surge is."
-        },
-        "origin": "Eldritch Knight 15"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:fighter/eldritch-knight/18/improved-war-magic",
@@ -16890,75 +16497,39 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-007",
-          "at": "2026-11-21T19:50:46.560Z",
-          "confidence": 0.7,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i002",
-            "at": "2026-11-22T23:41:41.780Z",
-            "confidence": 0.7,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-11-23T05:11:10.140Z",
-          "core": "0.290.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-fighter-psi-warrior-15-bulwark-of-force",
-          "client": "gm",
-          "rule": "808bdbe6bcb3a4a3c821e5a060a7f136c782582cae5e83565cd16776c8a2fedd"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.016Z",
-          "core": "0.309.0",
-          "rule": "808bdbe6bcb3a4a3c821e5a060a7f136c782582cae5e83565cd16776c8a2fedd",
-          "emits": "92c7a9bdd5f255daa23a938b302af5a01674aad8ebac8140bc91842814d17fe7",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "54352559e0f32d3e4f9f2e5393b51e8cc87e3249082df5023726142c00671cb2"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Cover for a minute ending on incapacitation, restorable with a die; effect has no end condition.",
+            "triaged": {
+              "by": "reader-xphb-007",
+              "at": "2026-11-21T19:50:46.560Z",
+              "confidence": 0.7,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i002",
+                "at": "2026-11-22T23:41:41.780Z",
+                "confidence": 0.7,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                },
+                "covered": false,
+                "unexpressed": [
+                  "no-key"
+                ]
+              }
+            }
           }
         }
       },
-      "why": "Cover for a minute ending on incapacitation, restorable with a die; effect has no end condition.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The cover the feature gives ends at once when the psi warrior who gave it becomes Incapacitated.",
-        "entry": {
-          "endsWhen": {
-            "incapacitated": "caster"
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-main",
-          "at": "2026-11-23T00:30:36.717Z",
-          "leavesNote": "Restoring the use with a Psionic Energy Die is done by hand with the item's second activity."
-        },
-        "origin": "Psi Warrior 15"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:fighter/psi-warrior/18/telekinetic-master",
@@ -17384,8 +16955,8 @@
           "confidence": 0.8
         },
         "gates": {
-          "at": "2026-12-28T22:14:34.017Z",
-          "core": "0.309.0",
+          "at": "2026-12-29T23:42:11.874Z",
+          "core": "0.310.0",
           "rule": "97243cdffd9138db1e7cd88f5539cc329a81ad04187c1b74b09d6c29f77aaff8",
           "emits": "52c855f7b94b1ee556945a762e98e9424f11fec2af86aeb464d231f5df12ca84",
           "passed": [
@@ -19749,79 +19320,40 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-008",
-          "at": "2026-11-21T19:50:46.864Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i002",
-            "at": "2026-11-22T23:41:41.780Z",
-            "confidence": 0.7,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "unexpressed": [
-              "use-limit",
-              "trigger-filter"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-11-23T05:11:10.140Z",
-          "core": "0.290.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-monk-mercy-3-hand-of-harm",
-          "client": "gm",
-          "rule": "be9c89a08969acd5e8ff11200374cc24c562f357111983caee38988385d9fb36"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.019Z",
-          "core": "0.309.0",
-          "rule": "be9c89a08969acd5e8ff11200374cc24c562f357111983caee38988385d9fb36",
-          "emits": "b142912e07a249ebaa93542dfb4aa4f712cb75bcecd92fab1511d23c91d4315d",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "fbf32722cba706ade90875255e42de920dcd68249b0521a80f94ad061e1d6944"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Once per turn rider with focus cost; data has a damage activity but no once-per-turn limit.",
+            "triaged": {
+              "by": "reader-xphb-008",
+              "at": "2026-11-21T19:50:46.864Z",
+              "confidence": 0.85,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i002",
+                "at": "2026-11-22T23:41:41.780Z",
+                "confidence": 0.7,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                },
+                "covered": false,
+                "unexpressed": [
+                  "use-limit",
+                  "trigger-filter"
+                ]
+              }
+            }
           }
         }
       },
-      "why": "Once per turn rider with focus cost; data has a damage activity but no once-per-turn limit.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "On an Unarmed Strike that hits, the monk is offered the extra Necrotic damage for 1 Focus Point, once per turn.",
-        "entry": {
-          "hitRider": {
-            "pays": "monks-focus",
-            "damage": "3LBCmLni9BQUpgcv",
-            "unarmed": true,
-            "oncePerTurn": true
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-main",
-          "at": "2026-11-23T01:34:46.418Z",
-          "leavesNote": "The Poisoned rider a later Mercy feature adds to this strike is applied by hand."
-        },
-        "origin": "Mercy 3"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:monk/mercy/3/hand-of-healing",
@@ -20325,84 +19857,40 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-008",
-          "at": "2026-11-21T19:50:46.864Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i002",
-            "at": "2026-11-22T23:41:41.780Z",
-            "confidence": 0.8,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "unexpressed": [
-              "no-key",
-              "ongoing-effect"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-11-23T05:11:10.140Z",
-          "core": "0.290.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-monk-shadow-17-cloak-of-shadows",
-          "client": "gm",
-          "rule": "76bf2144d4df32884055f9224fbe6d7d3b3e3cfa5238cc069290b7a5a2861483"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.019Z",
-          "core": "0.309.0",
-          "rule": "76bf2144d4df32884055f9224fbe6d7d3b3e3cfa5238cc069290b7a5a2861483",
-          "emits": "484afa680d2e2e6811501899de835d5534fe09b77cb0fa3ba7ad9f0934d9fb9e",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "f213be81c14941cb47e78652a92ea884d54f3dce97522ebba1beb2056f75c944"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Ends on bright light at end of turn or incapacitation, free Flurry; effect has only a status and no end rule.",
+            "triaged": {
+              "by": "reader-xphb-008",
+              "at": "2026-11-21T19:50:46.864Z",
+              "confidence": 0.85,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i002",
+                "at": "2026-11-22T23:41:41.780Z",
+                "confidence": 0.8,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                },
+                "covered": false,
+                "unexpressed": [
+                  "no-key",
+                  "ongoing-effect"
+                ]
+              }
+            }
           }
         }
       },
-      "why": "Ends on bright light at end of turn or incapacitation, free Flurry; effect has only a status and no end rule.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The shroud can only be raised in Dim Light or Darkness, and it ends when the monk becomes Incapacitated.",
-        "entry": {
-          "usageLimits": {
-            "PCabpSdfoEUocWya": {
-              "light": [
-                "dim",
-                "dark"
-              ]
-            }
-          },
-          "endsWhen": {
-            "incapacitated": "bearer"
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-main",
-          "at": "2026-11-23T00:54:09.406Z",
-          "leavesNote": "Ending a turn in Bright Light, moving through occupied spaces and the free Flurry of Blows stay with the table."
-        },
-        "origin": "Shadow 17"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:monk/shadow/3/darkness",
@@ -20622,86 +20110,47 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-008",
-          "at": "2026-11-21T19:50:46.864Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i002",
-            "at": "2026-11-22T23:41:41.780Z",
-            "confidence": 0.8,
-            "view": {
-              "core": "0.290.0",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
-            },
-            "covered": false,
-            "beyond": [
-              {
-                "given": {},
-                "expect": {
-                  "teleports": "self"
-                }
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Teleport needs dim light at both ends and grants advantage on next melee attack; data lacks the advantage.",
+            "triaged": {
+              "by": "reader-xphb-008",
+              "at": "2026-11-21T19:50:46.864Z",
+              "confidence": 0.85,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i002",
+                "at": "2026-11-22T23:41:41.780Z",
+                "confidence": 0.8,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+                },
+                "covered": false,
+                "beyond": [
+                  {
+                    "given": {},
+                    "expect": {
+                      "teleports": "self"
+                    }
+                  }
+                ],
+                "unexpressed": [
+                  "no-key"
+                ]
               }
-            ],
-            "unexpressed": [
-              "no-key"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-11-23T05:11:10.140Z",
-          "core": "0.290.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-monk-shadow-6-shadow-step",
-          "client": "gm",
-          "rule": "67f4a6fd5a2ca202681cd0c5bd0245ce4a1b87195832dfcbb7058ed5267a8418"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.020Z",
-          "core": "0.309.0",
-          "rule": "67f4a6fd5a2ca202681cd0c5bd0245ce4a1b87195832dfcbb7058ed5267a8418",
-          "emits": "170eeede6027335abd874ceee1366047104d40531596dbc92c079d4dc9a0deff",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "029697272d9768a9fdc7a67261798aa30285b4aaec6667a32cc6941ee6b9df94"
+            }
           }
         }
       },
-      "why": "Teleport needs dim light at both ends and grants advantage on next melee attack; data lacks the advantage.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The teleport is only allowed from and to a space in Dim Light or Darkness, up to 60 feet away.",
-        "entry": {
-          "teleport": {
-            "distance": 60,
-            "units": "ft",
-            "activity": "Q1ZC1so4EDE9EyV7",
-            "maxLight": "dim"
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-main",
-          "at": "2026-11-23T02:01:34.611Z",
-          "leavesNote": "Advantage on the next melee attack this turn is applied by hand."
-        },
-        "origin": "Shadow 6"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:paladin/1/lay-on-hands",
@@ -21972,75 +21421,39 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-009",
-          "at": "2026-11-21T19:50:47.166Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i003",
-            "at": "2026-11-22T23:41:42.670Z",
-            "confidence": 0.85,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "unexpressed": [
-              "death-trigger"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-11-23T05:11:10.140Z",
-          "core": "0.290.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-paladin-ancients-15-undying-sentinel",
-          "client": "gm",
-          "rule": "298735adb169ebea0359fe7e951ae41491c914fe62a40b4433c7e9a8505b4f48"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.021Z",
-          "core": "0.309.0",
-          "rule": "298735adb169ebea0359fe7e951ae41491c914fe62a40b4433c7e9a8505b4f48",
-          "emits": "a958dbdcd46eb5ba091a5bc64df340ccfc49229ff7a9ac9f52f137ad7bc69d90",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "da20b645c23a199c061349e1cb70d1ae52b6caaaf6670e23e34f206ad93d14c8"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Reaction-like drop to 1 HP once per rest plus level-scaled healing; data has uses but empty heal and no trigger on reaching 0 HP.",
+            "triaged": {
+              "by": "reader-xphb-009",
+              "at": "2026-11-21T19:50:47.166Z",
+              "confidence": 0.85,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i003",
+                "at": "2026-11-22T23:41:42.670Z",
+                "confidence": 0.85,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                },
+                "covered": false,
+                "unexpressed": [
+                  "death-trigger"
+                ]
+              }
+            }
           }
         }
       },
-      "why": "Reaction-like drop to 1 HP once per rest plus level-scaled healing; data has uses but empty heal and no trigger on reaching 0 HP.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "At 0 Hit Points the paladin is asked whether to rise; the feature then spends its use and heals them.",
-        "entry": {
-          "atZero": {
-            "activity": "bRIROEIDYNYI8XFQ"
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-main",
-          "at": "2026-11-23T00:44:45.677Z",
-          "leavesNote": "The item heals from zero, one point short of the book: add 1 Hit Point by hand. Agelessness is narrative."
-        },
-        "origin": "Ancients 15"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:paladin/ancients/20/elder-champion",
@@ -22568,119 +21981,49 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-009",
-          "at": "2026-11-21T19:50:47.166Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i003",
-            "at": "2026-11-22T23:41:42.670Z",
-            "confidence": 0.75,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "beyond": [
-              {
-                "given": {
-                  "moment": "isMissed"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Reaction to an incoming hit adding an AC bonus that can turn it into a miss, then a conditional counterattack; data only has a bare reaction utility.",
+            "triaged": {
+              "by": "reader-xphb-009",
+              "at": "2026-11-21T19:50:47.166Z",
+              "confidence": 0.85,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i003",
+                "at": "2026-11-22T23:41:42.670Z",
+                "confidence": 0.75,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
                 },
-                "expect": {
-                  "counterattack": "meleeWeapon"
-                }
+                "covered": false,
+                "beyond": [
+                  {
+                    "given": {
+                      "moment": "isMissed"
+                    },
+                    "expect": {
+                      "counterattack": "meleeWeapon"
+                    }
+                  }
+                ],
+                "unexpressed": [
+                  "no-key"
+                ]
               }
-            ],
-            "unexpressed": [
-              "no-key"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-11-23T16:54:27.908Z",
-          "core": "0.290.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-paladin-glory-15-glorious-defense",
-          "client": "gm",
-          "rule": "cee8d5cadf2e8701bd6014a4b730d5c50ab43adcef3e0f38dc7ce9225eb7f1ba"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.022Z",
-          "core": "0.309.0",
-          "rule": "cee8d5cadf2e8701bd6014a4b730d5c50ab43adcef3e0f38dc7ce9225eb7f1ba",
-          "emits": "11d3809fa902c7aaf72099f42ef09f0661e95b09e31c786e1bd4263c95bd7b34",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "51ee1d1f7c70dbaab5ea80d88bbdc8f605ae9295d953cd270c2d180b54bd32cb"
+            }
           }
         }
       },
-      "why": "Reaction to an incoming hit adding an AC bonus that can turn it into a miss, then a conditional counterattack; data only has a bare reaction utility.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The paladin is offered this reaction on a hit against itself or a seen creature within 10 feet; the attack loses its Charisma modifier.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "isHit",
-              "do": [
-                {
-                  "type": "use",
-                  "activity": "PN4GTZbhMC6Qn20K"
-                },
-                {
-                  "type": "penalty",
-                  "formula": "max(1, @abilities.cha.mod)"
-                }
-              ]
-            },
-            {
-              "on": "allyIsHit",
-              "if": {
-                "target.nearSelf": {
-                  "distance": 10,
-                  "units": "ft"
-                },
-                "target.isSelf": false,
-                "self.seesTarget": true
-              },
-              "do": [
-                {
-                  "type": "use",
-                  "activity": "PN4GTZbhMC6Qn20K",
-                  "target": "target"
-                },
-                {
-                  "type": "penalty",
-                  "formula": "max(1, @abilities.cha.mod)"
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-main",
-          "at": "2026-11-23T16:26:56.835Z",
-          "leavesNote": "The weapon attack on the attacker after a resulting miss is left to the player."
-        },
-        "origin": "Glory 15"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:paladin/glory/20/living-legend",
@@ -23233,84 +22576,48 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-009",
-          "at": "2026-11-21T19:50:47.166Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i003",
-            "at": "2026-11-22T23:41:42.670Z",
-            "confidence": 0.75,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "beyond": [
-              {
-                "given": {},
-                "expect": {
-                  "denies": "opportunityAttacks"
-                }
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Triggers on an opportunity attack hit: speed to 0 until turn end and a half-speed move that does not provoke; data has a generic action with a speed effect.",
+            "triaged": {
+              "by": "reader-xphb-009",
+              "at": "2026-11-21T19:50:47.166Z",
+              "confidence": 0.85,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i003",
+                "at": "2026-11-22T23:41:42.670Z",
+                "confidence": 0.75,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                },
+                "covered": false,
+                "beyond": [
+                  {
+                    "given": {},
+                    "expect": {
+                      "denies": "opportunityAttacks"
+                    }
+                  }
+                ],
+                "unexpressed": [
+                  "trigger-filter",
+                  "follow-up-action"
+                ]
               }
-            ],
-            "unexpressed": [
-              "trigger-filter",
-              "follow-up-action"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-11-23T05:11:10.140Z",
-          "core": "0.290.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-paladin-vengeance-7-relentless-avenger",
-          "client": "gm",
-          "rule": "aaee56738e7a4bdd25193b3aea0360dd787bb35e840153c105c217b56d018eb5"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.022Z",
-          "core": "0.309.0",
-          "rule": "aaee56738e7a4bdd25193b3aea0360dd787bb35e840153c105c217b56d018eb5",
-          "emits": "56640782fc1d136d99a42a6b72b406cf831f5cb5f4f699346efd5cc5adc72be2",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "2f3e28976aaa803acf664096099e4d350402587f3e029e032e5919dc17e97297"
+            }
           }
         }
       },
-      "why": "Triggers on an opportunity attack hit: speed to 0 until turn end and a half-speed move that does not provoke; data has a generic action with a speed effect.",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "An Opportunity Attack of the paladin that hits puts the feature's Speed 0 effect on the creature hit.",
-        "entry": {
-          "haltOnReaction": {
-            "effect": "RZNe5HYKKOHYjJ3w"
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-main",
-          "at": "2026-11-23T02:23:22.910Z",
-          "leavesNote": "The paladin's own move of half their Speed within the same Reaction is made by hand."
-        },
-        "origin": "Vengeance 7"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:psychic-veil",
@@ -27549,91 +26856,39 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-011",
-          "at": "2026-11-21T19:50:47.770Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i003",
-            "at": "2026-11-22T23:41:42.670Z",
-            "confidence": 0.8,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-12-07T09:22:04.626Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-rogue-arcane-trickster-17-spell-thief",
-          "client": "gm",
-          "rule": "998104bfd45d73c4c3ff0a291b83e9b114fcbb1dfb34492f0b1b1845c3dcc5ee"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.025Z",
-          "core": "0.309.0",
-          "rule": "998104bfd45d73c4c3ff0a291b83e9b114fcbb1dfb34492f0b1b1845c3dcc5ee",
-          "emits": "673cd16f2d79e1235983e591c7aa00fc2c567929038710f9fedd3cfc0e0b1c11",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "045f4cfb6f0d59aab15b853cd4a9d09d6979c30af373fa69e4b580cbb0ad4809"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Reaction after a spell hits you: Int save, negate and steal spell for 8 hours; data has a save activity and use but no negation or steal effect",
+            "triaged": {
+              "by": "reader-xphb-011",
+              "at": "2026-11-21T19:50:47.770Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i003",
+                "at": "2026-11-22T23:41:42.670Z",
+                "confidence": 0.8,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                },
+                "covered": false,
+                "unexpressed": [
+                  "no-key"
+                ]
+              }
+            }
           }
         }
       },
-      "why": "Reaction after a spell hits you: Int save, negate and steal spell for 8 hours; data has a save activity and use but no negation or steal effect",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "When a spell attack hits the rogue, its reaction is offered: the caster rolls the feature's Intelligence save, and a failure turns the hit into a miss.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "isHit",
-              "if": {
-                "activity.isSpell": true
-              },
-              "do": [
-                {
-                  "type": "use",
-                  "activity": "7I3f9ys0j2gdTnMs",
-                  "target": "source"
-                },
-                {
-                  "type": "miss",
-                  "ifSourceFails": true
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-xphb-r3-03",
-          "at": "2026-12-07T09:16:22.051Z",
-          "leavesNote": "Spells that reach the rogue without an attack roll (saves, areas, automatic effects), learning the stolen spell for 8 hours and barring the caster from it stay at the table."
-        },
-        "origin": "Arcane Trickster 17"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:rogue/arcane-trickster/3/arcane-trickster",
@@ -27908,8 +27163,8 @@
           "because": "ignoresResistance"
         },
         "gates": {
-          "at": "2026-12-28T22:14:34.025Z",
-          "core": "0.309.0",
+          "at": "2026-12-29T23:42:11.879Z",
+          "core": "0.310.0",
           "rule": "a522c13b74e0a5f3274b43a52c0e1fa74c8ea131a9c236545776618b0378e263",
           "emits": "1443987c58587698512d7848fdbbaa25cbf7e6ac192f149914549c63e826b076",
           "passed": [
@@ -30078,124 +29333,51 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-012",
-          "at": "2026-11-21T19:50:48.071Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i003",
-            "at": "2026-11-22T23:41:42.670Z",
-            "confidence": 0.75,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "beyond": [
-              {
-                "given": {
-                  "roll": "failedSave"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "data lacks the save ability, the teleport, the pull effect and the once-per-rest use with a point-cost restore",
+            "triaged": {
+              "by": "reader-xphb-012",
+              "at": "2026-11-21T19:50:48.071Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i003",
+                "at": "2026-11-22T23:41:42.670Z",
+                "confidence": 0.75,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
                 },
-                "expect": {
-                  "move": {
-                    "mode": "pull"
+                "covered": false,
+                "beyond": [
+                  {
+                    "given": {
+                      "roll": "failedSave"
+                    },
+                    "expect": {
+                      "move": {
+                        "mode": "pull"
+                      }
+                    }
                   }
-                }
+                ],
+                "unexpressed": [
+                  "follow-up-action"
+                ]
               }
-            ],
-            "unexpressed": [
-              "follow-up-action"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-12-07T09:07:19.067Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-sorcerer-aberrant-18-warping-implosion",
-          "client": "gm",
-          "rule": "8900a4dab12f3009bf4edd544edbb8912e34c4232d4a8c67c48d68820c57ae4f"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.027Z",
-          "core": "0.309.0",
-          "rule": "8900a4dab12f3009bf4edd544edbb8912e34c4232d4a8c67c48d68820c57ae4f",
-          "emits": "65dda27025a9db747c27f1088b00370a90fcef2fdbfa8512f643237865622065",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "cdb32bc1090a4d09fb350693d82abe64f11965cb7dc48f5c5d966bf72ab8c1dd"
+            }
           }
         }
       },
-      "why": "data lacks the save ability, the teleport, the pull effect and the once-per-rest use with a point-cost restore",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "Using Implode teleports the sorcerer up to 120 ft, its area stays on the vacated space, foes failing the save are pulled toward it; it costs the action and the use.",
-        "entry": {
-          "teleport": {
-            "activity": "vzZYiRx2QTrcZ2gY",
-            "distance": 120,
-            "units": "ft",
-            "area": "left"
-          },
-          "usageLimits": {
-            "vzZYiRx2QTrcZ2gY": {
-              "cost": "action"
-            }
-          },
-          "triggers": [
-            {
-              "on": "failedSave",
-              "if": {
-                "activity.id": "vzZYiRx2QTrcZ2gY"
-              },
-              "do": [
-                {
-                  "type": "move",
-                  "mode": "pull",
-                  "distance": 30,
-                  "units": "ft",
-                  "toward": "area"
-                }
-              ]
-            }
-          ],
-          "dataFixes": [
-            {
-              "path": "system.activities.vzZYiRx2QTrcZ2gY.consumption.targets",
-              "from": [],
-              "value": [
-                {
-                  "type": "itemUses",
-                  "value": "1"
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-xphb-r2-03",
-          "at": "2026-12-07T08:37:18.194Z",
-          "leavesNote": "The pull stops beside the sorcerer if the save resolves before the jump; using Warp alone still teleports with no implosion; restoring the use with Sorcery Points stays as in the data."
-        },
-        "origin": "Aberrant 18"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:sorcerer/aberrant/3/aberrant-sorcery",
@@ -31202,107 +30384,53 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-012",
-          "at": "2026-11-21T19:50:48.071Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i004",
-            "at": "2026-11-22T23:41:43.472Z",
-            "confidence": 0.8,
-            "view": {
-              "core": "0.290.0",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
-            },
-            "covered": false,
-            "beyond": [
-              {
-                "given": {},
-                "expect": {
-                  "roll": {
-                    "mode": "advantage",
-                    "on": "attack",
-                    "for": "self"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Advantage on a d20 test chosen before rolling, recharged by a slot cast with a surge; data only tracks uses",
+            "triaged": {
+              "by": "reader-xphb-012",
+              "at": "2026-11-21T19:50:48.071Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i004",
+                "at": "2026-11-22T23:41:43.472Z",
+                "confidence": 0.8,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+                },
+                "covered": false,
+                "beyond": [
+                  {
+                    "given": {},
+                    "expect": {
+                      "roll": {
+                        "mode": "advantage",
+                        "on": "attack",
+                        "for": "self"
+                      }
+                    }
                   }
-                }
+                ],
+                "unexpressed": [
+                  "use-time-choice",
+                  "use-limit",
+                  "no-key"
+                ]
               }
-            ],
-            "unexpressed": [
-              "use-time-choice",
-              "use-limit",
-              "no-key"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-12-07T09:28:38.487Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-sorcerer-wild-magic-3-tides-of-chaos",
-          "client": "gm",
-          "rule": "af8f1b3a30b7d691a3b056ebff20b7d6d9cc3ca13004ff9f02a17153350844e8"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.028Z",
-          "core": "0.309.0",
-          "rule": "af8f1b3a30b7d691a3b056ebff20b7d6d9cc3ca13004ff9f02a17153350844e8",
-          "emits": "b87c485976094795fac3594efda9d18feca6c0cafdb8cd2eade15ddcbbb45125",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "72f4a0b66e045493f0102f1cfb60966ddf0d15533a8a5a1954b9df81031a1298"
+            }
           }
         }
       },
-      "why": "Advantage on a d20 test chosen before rolling, recharged by a slot cast with a surge; data only tracks uses",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "Before each of its own attack rolls the holder is offered the feature's use, costing no Reaction, for Advantage; a leveled spell cast with a slot then gives the spent use back.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "attacks",
-              "free": true,
-              "do": [
-                {
-                  "type": "use",
-                  "activity": "VwxyNnyFJvpQKxmx",
-                  "target": "self",
-                  "free": true
-                },
-                {
-                  "type": "advantage"
-                }
-              ]
-            }
-          ],
-          "afterCast": {
-            "regain": true,
-            "slot": true
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-xphb-r3-04",
-          "at": "2026-12-07T09:16:24.348Z",
-          "leavesNote": "Advantage on ability checks and saving throws, the forced Wild Magic Surge roll after the recharging cast, and the Sorcerer-spell limit on that cast stay with the table."
-        },
-        "origin": "Wild Magic 3"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:sorcerer/wild-magic/3/wild-magic-sorcery",
@@ -31435,108 +30563,40 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-012",
-          "at": "2026-11-21T19:50:48.071Z",
-          "confidence": 0.85,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i004",
-            "at": "2026-11-22T23:41:43.472Z",
-            "confidence": 0.8,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "unexpressed": [
-              "no-key",
-              "use-time-choice"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-12-07T09:25:23.929Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-sorcerer-wild-magic-6-bend-luck",
-          "client": "gm",
-          "rule": "29506c104d7b25a1a6a8e3a611e5bbba6b4318e3053bedff13d3bbcce88600dc"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.029Z",
-          "core": "0.309.0",
-          "rule": "29506c104d7b25a1a6a8e3a611e5bbba6b4318e3053bedff13d3bbcce88600dc",
-          "emits": "4a80f027b92377da7b0c8b5cc7b9bcd77c8edf26df8a96811793b1e5d0e222e0",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "358e60edb23c5b27903b972cd3c595647c06aca9b83a3fe5ad5aa3350a5dadf6"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "Reaction on another creature d20 roll adding or subtracting 1d4 for a point cost; data lacks the roll modification",
+            "triaged": {
+              "by": "reader-xphb-012",
+              "at": "2026-11-21T19:50:48.071Z",
+              "confidence": 0.85,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i004",
+                "at": "2026-11-22T23:41:43.472Z",
+                "confidence": 0.8,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                },
+                "covered": false,
+                "unexpressed": [
+                  "no-key",
+                  "use-time-choice"
+                ]
+              }
+            }
           }
         }
       },
-      "why": "Reaction on another creature d20 roll adding or subtracting 1d4 for a point cost; data lacks the roll modification",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "When a seen attacker hits the sorcerer or another creature, the reaction is offered: paid with a Sorcery Point, a d4 is subtracted and the hit rejudged.",
-        "entry": {
-          "triggers": [
-            {
-              "on": "isHit",
-              "if": {
-                "target.seesSource": true
-              },
-              "do": [
-                {
-                  "type": "use",
-                  "activity": "8Q7zyRRAkbJ1D7kl"
-                },
-                {
-                  "type": "penalty",
-                  "formula": "1d4"
-                }
-              ]
-            },
-            {
-              "on": "allyIsHit",
-              "if": {
-                "self.seesSource": true,
-                "target.isSelf": false
-              },
-              "do": [
-                {
-                  "type": "use",
-                  "activity": "8Q7zyRRAkbJ1D7kl"
-                },
-                {
-                  "type": "penalty",
-                  "formula": "1d4"
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-xphb-r3-05",
-          "at": "2026-12-07T09:16:13.634Z",
-          "leavesNote": "The d4 added as a bonus to another creature's roll, and the penalty on saves, ability checks or attacks that missed, stay with the table."
-        },
-        "origin": "Wild Magic 6"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:warlock/1/eldritch-invocation-options",
@@ -33355,91 +32415,39 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-013",
-          "at": "2026-11-21T19:50:48.383Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-k001",
-            "at": "2026-11-23T00:24:06.508Z",
-            "confidence": 0.8,
-            "view": {
-              "core": "0.290.0",
-              "sha": "48190ec357d6c09659021d52ea46cc231cee03153fa4fa6fa1917b75dd6ed8ad"
-            },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-11-23T16:23:49.810Z",
-          "core": "0.290.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-warlock-great-old-one-10-thought-shield",
-          "client": "gm",
-          "rule": "6627a0e6ff52436f83d62d8b48e5d30d362bb258dbca1dc52867b27bd35318da"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.030Z",
-          "core": "0.309.0",
-          "rule": "6627a0e6ff52436f83d62d8b48e5d30d362bb258dbca1dc52867b27bd35318da",
-          "emits": "68d71feaa21119dc3a18c8f89e0461e6044c00a8612e482cad8e7ef1a1ff16b6",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "33db3c08dc66efcdb62df642bc4412afc8a3252c72835dc7b01872394cc4556c"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "resistance is in data, but reflecting equal psychic damage back onto the attacker is a reaction to a trigger",
+            "triaged": {
+              "by": "reader-xphb-013",
+              "at": "2026-11-21T19:50:48.383Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-k001",
+                "at": "2026-11-23T00:24:06.508Z",
+                "confidence": 0.8,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "48190ec357d6c09659021d52ea46cc231cee03153fa4fa6fa1917b75dd6ed8ad"
+                },
+                "covered": false,
+                "unexpressed": [
+                  "no-key"
+                ]
+              }
+            }
           }
         }
       },
-      "why": "resistance is in data, but reflecting equal psychic damage back onto the attacker is a reaction to a trigger",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The bearer resists Psychic damage, and whoever deals it some takes as much as the bearer took.",
-        "entry": {
-          "grantsResistances": [
-            "psychic"
-          ],
-          "triggers": [
-            {
-              "on": "isDamaged",
-              "via": "effect",
-              "if": {
-                "damage.hasType": "psychic"
-              },
-              "do": [
-                {
-                  "type": "damage",
-                  "to": "source",
-                  "same": "resisted"
-                }
-              ]
-            }
-          ]
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-main",
-          "at": "2026-11-23T16:16:15.499Z",
-          "leavesNote": "Shielding thoughts from telepathy is left to the GM."
-        },
-        "origin": "Great Old One 10"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:warlock/great-old-one/14/create-thrall",
@@ -35053,78 +34061,39 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "reader-xphb-013",
-          "at": "2026-11-21T19:50:48.383Z",
-          "confidence": 0.7,
-          "keys": [],
-          "similar": [],
-          "reread": {
-            "by": "reread-i004",
-            "at": "2026-11-22T23:41:43.472Z",
-            "confidence": 0.7,
-            "view": {
-              "core": "0.290.0",
-              "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
-            },
-            "covered": false,
-            "unexpressed": [
-              "no-key"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-12-07T09:26:39.367Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-feature-wizard-diviner-6-expert-divination",
-          "client": "gm",
-          "rule": "36634a8e6f379dc4b75bfe5ccbb260df14b0b9eb80d3b6d95ada97e3ab3d4dd2"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.030Z",
-          "core": "0.309.0",
-          "rule": "36634a8e6f379dc4b75bfe5ccbb260df14b0b9eb80d3b6d95ada97e3ab3d4dd2",
-          "emits": "52c1867079287e07646ec8a4d7b338445714b04ffddcb6ed0220720904c2046e",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "d79036b6acc221b4863d9921210e598c991a5b8e2767408b50f672b9e52bb592"
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "slot regain only when casting a divination spell at level 2+, limited to lower slot; data has just a manual refund",
+            "triaged": {
+              "by": "reader-xphb-013",
+              "at": "2026-11-21T19:50:48.383Z",
+              "confidence": 0.7,
+              "keys": [],
+              "similar": [],
+              "reread": {
+                "by": "reread-i004",
+                "at": "2026-11-22T23:41:43.472Z",
+                "confidence": 0.7,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "366b31eff3f0b02d74c69aa5722d9b383d8faa53188970fb4cdfbe6152c41b54"
+                },
+                "covered": false,
+                "unexpressed": [
+                  "no-key"
+                ]
+              }
+            }
           }
         }
       },
-      "why": "slot regain only when casting a divination spell at level 2+, limited to lower slot; data has just a manual refund",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "After a Divination spell cast from a slot of level 2 or higher, the engine offers the item's slot-refund activity.",
-        "entry": {
-          "afterCast": {
-            "activity": "HZIR8HHHfIskUV5P",
-            "school": "div",
-            "slot": true,
-            "minLevel": 2
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-xphb-r3-07",
-          "at": "2026-12-07T09:16:17.681Z",
-          "leavesNote": "The offer always refunds a level 1 slot (the activity at its base); to recover a higher slot (still below the one spent, at most 5) answer No and use the activity by hand."
-        },
-        "origin": "Diviner 6"
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:feature:wizard/evoker/10/empowered-evocation",
@@ -48074,8 +47043,8 @@
           "because": "emanation"
         },
         "reading": {
-          "at": "2026-12-28T22:14:34.035Z",
-          "core": "0.309.0",
+          "at": "2026-12-29T23:42:11.886Z",
+          "core": "0.310.0",
           "rule": "890ef1be75d6aa8845f3e281e0f5e0949622de727ee8069354dd78d24536c72c",
           "item": "cd1da3b237087cd396ab44d936626904e3fb9be121abfa34dc7984880765b865",
           "delta": [
@@ -48089,8 +47058,8 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-28T22:14:34.035Z",
-          "core": "0.309.0",
+          "at": "2026-12-29T23:42:11.886Z",
+          "core": "0.310.0",
           "rule": "890ef1be75d6aa8845f3e281e0f5e0949622de727ee8069354dd78d24536c72c",
           "emits": "e62da9174e275c604c75442b4c82390685418273119a365ecca437a5b7c8ea87",
           "passed": [
@@ -48286,46 +47255,6 @@
               }
             ]
           }
-        },
-        "played": {
-          "at": "2026-12-07T13:30:12.775Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-monster-beast-of-the-land-action-beasts-strike",
-          "client": "gm",
-          "rule": "b2f12591bb7fcbbf423d25c31d4617ebc119e82c814c685e0186c2a603f89e6b"
-        },
-        "reading": {
-          "at": "2026-12-28T22:14:34.038Z",
-          "core": "0.309.0",
-          "rule": "b2f12591bb7fcbbf423d25c31d4617ebc119e82c814c685e0186c2a603f89e6b",
-          "item": "a474c6d90614586143b8b27f87950c937250903232c4582e97eedb57c471675b",
-          "delta": [
-            "effectsIf"
-          ],
-          "same": [],
-          "changes": [],
-          "triggers": "none",
-          "original": "beasts-strike",
-          "carried": [],
-          "dropped": []
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.038Z",
-          "core": "0.309.0",
-          "rule": "b2f12591bb7fcbbf423d25c31d4617ebc119e82c814c685e0186c2a603f89e6b",
-          "emits": "159331d0d19af54ef941d48846ea596702e3203f545637487a1eb72235a70b30",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "a474c6d90614586143b8b27f87950c937250903232c4582e97eedb57c471675b"
-          }
         }
       },
       "why": "Extra damage and prone only after a straight 20 ft move, size-limited; data carries the rider as unconditional effect.",
@@ -48333,34 +47262,7 @@
       "sources": {
         "VSfvWi5FOm2U6pfm": "xphb-beast-of-the-land-beasts-strike"
       },
-      "rule": {
-        "handledIn": "table",
-        "adds": "The Charge attack knocks a target Prone only when it is Large or smaller; Huge and Gargantuan targets keep standing.",
-        "entry": {
-          "effectsIf": {
-            "any": [
-              {
-                "target.sizeAtMost": "lg"
-              },
-              {
-                "not": {
-                  "activity.id": "YDTFH2Wfs5q1HOSu"
-                }
-              }
-            ]
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "engineered": {
-          "by": "engineer-opus-xphb-r4-01",
-          "at": "2026-12-07T13:24:40.807Z",
-          "leavesNote": "Whether the beast really closed 20 ft in a straight line before picking the Charge attack (extra die and Prone) is the player's call; damage type picked at summon."
-        },
-        "origin": "Beast of the Land"
-      },
-      "state": "played"
+      "state": "triaged"
     },
     {
       "key": "xphb:monster:beast-of-the-land/trait/primal-bond",
@@ -49822,8 +48724,8 @@
           "confidence": 0.75
         },
         "reading": {
-          "at": "2026-12-28T22:14:34.040Z",
-          "core": "0.309.0",
+          "at": "2026-12-29T23:42:11.889Z",
+          "core": "0.310.0",
           "rule": "9b5e2e86a9326f9729592c951ceec3304e37da334a76abeb521afb6536443ef7",
           "item": "b71d280edfd03e417fda051d4d592658a76d9257ba8bec628669950546f28a64",
           "delta": [
@@ -49837,8 +48739,8 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-28T22:14:34.040Z",
-          "core": "0.309.0",
+          "at": "2026-12-29T23:42:11.889Z",
+          "core": "0.310.0",
           "rule": "9b5e2e86a9326f9729592c951ceec3304e37da334a76abeb521afb6536443ef7",
           "emits": "6b20ea442cb8e768511af0cb273f75068fd6bd9c9cc4a8d9ab3f90b9046e9273",
           "passed": [
@@ -50004,8 +48906,8 @@
           "because": "emanation"
         },
         "reading": {
-          "at": "2026-12-28T22:14:34.043Z",
-          "core": "0.309.0",
+          "at": "2026-12-29T23:42:11.891Z",
+          "core": "0.310.0",
           "rule": "09d553d140a6d394550f690b18cfc83425dbffe329c03320ae17c65675b4437c",
           "item": "2bdb607dab249df03c8f93fe8efc348e70578c7f34d4fc383368b6b7601309a6",
           "delta": [
@@ -50019,8 +48921,8 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-28T22:14:34.043Z",
-          "core": "0.309.0",
+          "at": "2026-12-29T23:42:11.892Z",
+          "core": "0.310.0",
           "rule": "09d553d140a6d394550f690b18cfc83425dbffe329c03320ae17c65675b4437c",
           "emits": "559f5d81fb3f6fb68e60e8fdc0a8ba6cf3906d6d6fc3a4e2cdc4672ee7d2ffea",
           "passed": [
@@ -52528,8 +51430,8 @@
           "because": "emanation"
         },
         "reading": {
-          "at": "2026-12-28T22:14:34.047Z",
-          "core": "0.309.0",
+          "at": "2026-12-29T23:42:11.897Z",
+          "core": "0.310.0",
           "rule": "345576138ae3c1c66b3f697190e9dfa30fa496ef4c92e9dd327a2f05f3c40c13",
           "item": "7ff9a799899df7b616b77658e22724c00396c1245af044d89299cfbbdb7b4e49",
           "delta": [
@@ -52543,8 +51445,8 @@
           "dropped": []
         },
         "gates": {
-          "at": "2026-12-28T22:14:34.047Z",
-          "core": "0.309.0",
+          "at": "2026-12-29T23:42:11.897Z",
+          "core": "0.310.0",
           "rule": "345576138ae3c1c66b3f697190e9dfa30fa496ef4c92e9dd327a2f05f3c40c13",
           "emits": "33c4e43c6e311c39aa10945ec47da42f247fedc0c5fe5c785c306c332a3a94d5",
           "passed": [
@@ -70145,100 +69047,56 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "third-t9",
-          "at": "2026-11-21T23:14:45.659Z",
-          "confidence": 0.7,
-          "keys": [],
-          "similar": [],
-          "first": {
-            "by": "reader-xphb-022",
-            "confidence": 0.55
-          },
-          "second": {
-            "by": "second-s50",
-            "confidence": 0.55
-          },
-          "via": "third-reading",
-          "reread": {
-            "by": "reread-i004",
-            "at": "2026-11-22T23:41:43.472Z",
-            "confidence": 0.8,
-            "view": {
-              "core": "0.290.0",
-              "sha": "05dc3644e49cf8846cb84e091af9585c4c022a7030311d3731004714468dc2eb"
-            },
-            "covered": false,
-            "beyond": [
-              {
-                "given": {},
-                "expect": {
-                  "bars": "entry"
-                }
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "entry: ends early if caster leaves or recasts, and blocks low-level spells; utility activity has no effect or end event",
+            "triaged": {
+              "by": "third-t9",
+              "at": "2026-11-21T23:14:45.659Z",
+              "confidence": 0.7,
+              "keys": [],
+              "similar": [],
+              "first": {
+                "by": "reader-xphb-022",
+                "confidence": 0.55
+              },
+              "second": {
+                "by": "second-s50",
+                "confidence": 0.55
+              },
+              "via": "third-reading",
+              "reread": {
+                "by": "reread-i004",
+                "at": "2026-11-22T23:41:43.472Z",
+                "confidence": 0.8,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "05dc3644e49cf8846cb84e091af9585c4c022a7030311d3731004714468dc2eb"
+                },
+                "covered": false,
+                "beyond": [
+                  {
+                    "given": {},
+                    "expect": {
+                      "bars": "entry"
+                    }
+                  }
+                ],
+                "unexpressed": [
+                  "no-key"
+                ]
               }
-            ],
-            "unexpressed": [
-              "no-key"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-12-07T09:05:08.542Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-spell-leomunds-tiny-hut",
-          "client": "gm",
-          "rule": "11139ba112bab1d0ed80151e36d47432b823d844bdc78b9034778ef5b01670e6"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.051Z",
-          "core": "0.309.0",
-          "rule": "11139ba112bab1d0ed80151e36d47432b823d844bdc78b9034778ef5b01670e6",
-          "emits": "dd9e835035804b83ece47b3fd936977727cfbd2b37cf02a2ea4b42404a58752f",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "c8e160aade0783dc2f9fc7e950388592719394d7d3b3818aa9f0cc8bb1bd283d"
+            }
           }
         }
       },
-      "why": "entry: ends early if caster leaves or recasts, and blocks low-level spells; utility activity has no effect or end event",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "Casting leaves a timed mark on the caster; while it lasts, spells of level 3 or lower cast from outside 10 feet of the caster cannot affect anyone within that radius.",
-        "entry": {
-          "trace": true,
-          "globe": {
-            "radius": 10,
-            "units": "ft",
-            "maxLevel": 3
-          }
-        },
-        "origins": [
-          "official"
-        ],
-        "uncovered": [
-          {
-            "origin": "ddb-importer",
-            "because": "engineered against the official item only (Ruling R43)"
-          }
-        ],
-        "engineered": {
-          "by": "engineer-opus-xphb-r2-06",
-          "at": "2026-12-07T08:37:15.528Z",
-          "leavesNote": "Barring outsiders, one-way opacity, interior light and weather, failing when too small, and ending when the caster steps out or recasts stay with the GM."
-        }
-      },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:spell:lesser-restoration",
@@ -70997,113 +69855,58 @@
           "match": "unchecked"
         }
       ],
-      "verdict": "entry",
+      "verdict": "core",
       "evidence": {
         "triaged": {
-          "by": "third-t9",
-          "at": "2026-11-21T23:14:45.659Z",
-          "confidence": 0.8,
-          "keys": [],
-          "similar": [],
-          "first": {
-            "by": "srd-classification-2026-11",
-            "confidence": 0.5
-          },
-          "second": {
-            "by": "second-s50",
-            "confidence": 0.6
-          },
-          "via": "third-reading",
-          "reread": {
-            "by": "reread-i004",
-            "at": "2026-11-22T23:41:43.472Z",
-            "confidence": 0.8,
-            "view": {
-              "core": "0.290.0",
-              "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
-            },
-            "covered": false,
-            "beyond": [
-              {
-                "given": {},
-                "expect": {
-                  "denies": "reactions"
-                }
+          "by": "rule",
+          "at": "2026-12-29T22:58:40.164Z",
+          "was": {
+            "verdict": "entry",
+            "why": "entry: possession save, soul trapping, incapacitated host, ending on death and return rules need timing beyond the activities",
+            "triaged": {
+              "by": "third-t9",
+              "at": "2026-11-21T23:14:45.659Z",
+              "confidence": 0.8,
+              "keys": [],
+              "similar": [],
+              "first": {
+                "by": "srd-classification-2026-11",
+                "confidence": 0.5
+              },
+              "second": {
+                "by": "second-s50",
+                "confidence": 0.6
+              },
+              "via": "third-reading",
+              "reread": {
+                "by": "reread-i004",
+                "at": "2026-11-22T23:41:43.472Z",
+                "confidence": 0.8,
+                "view": {
+                  "core": "0.290.0",
+                  "sha": "41f77e1db06065ff6d991967b30ce2e83337d1d040bf6d543939eaaa91e472cf"
+                },
+                "covered": false,
+                "beyond": [
+                  {
+                    "given": {},
+                    "expect": {
+                      "denies": "reactions"
+                    }
+                  }
+                ],
+                "unexpressed": [
+                  "no-key",
+                  "immunity-after-save",
+                  "death-trigger"
+                ]
               }
-            ],
-            "unexpressed": [
-              "no-key",
-              "immunity-after-save",
-              "death-trigger"
-            ]
-          }
-        },
-        "played": {
-          "at": "2026-12-07T08:28:43.612Z",
-          "core": "0.301.0",
-          "world": "das-test",
-          "scenario": "xphb/xphb-spell-magic-jar",
-          "client": "gm",
-          "rule": "6358bbfc04c84662a0ec293553480be6bebe81a472b91b6a9ce8364c16a3f2d1"
-        },
-        "gates": {
-          "at": "2026-12-28T22:14:34.051Z",
-          "core": "0.309.0",
-          "rule": "6358bbfc04c84662a0ec293553480be6bebe81a472b91b6a9ce8364c16a3f2d1",
-          "emits": "5c26a9265906fb9bf6fd4756aaa4d76fa350e396c39bea8dc98d1195334371cb",
-          "passed": [
-            "schema",
-            "validator",
-            "ids",
-            "fixes",
-            "text",
-            "unique"
-          ],
-          "items": {
-            "official": "b7efb4dea974fab64848d278dd93d7cb23d4375eaed8de3226f41cea90c8779e"
-          }
-        }
-      },
-      "why": "entry: possession save, soul trapping, incapacitated host, ending on death and return rules need timing beyond the activities",
-      "hint": "beyond-engine",
-      "rule": {
-        "handledIn": "table",
-        "adds": "The casting activity puts the Catatonic effect on the caster with no target picked; while it lasts the caster has Speed 0 and cannot react.",
-        "entry": {
-          "ranges": {
-            "rWrSlmlxvdtAcieq": {
-              "units": "self"
             }
-          },
-          "noReactions": [
-            "JUeiirjbzslhBtNL"
-          ],
-          "effectChanges": {
-            "JUeiirjbzslhBtNL": [
-              {
-                "key": "system.attributes.movement.multiplier",
-                "type": "override",
-                "value": "0"
-              }
-            ]
           }
-        },
-        "origins": [
-          "official"
-        ],
-        "uncovered": [
-          {
-            "origin": "ddb-importer",
-            "because": "engineered against the official item only (Ruling R43)"
-          }
-        ],
-        "engineered": {
-          "by": "engineer-opus-xphb-r1b-03",
-          "at": "2026-12-06T21:19:20.906Z",
-          "leavesNote": "Possession and control of the host, swapped hit points and physical scores, the 24-hour immunity, range checks, the return, host death and the container's fate stay with the table."
         }
       },
-      "state": "played"
+      "why": "DAS · Core has an entry under this identifier",
+      "state": "triaged"
     },
     {
       "key": "xphb:spell:magic-missile",
