@@ -1752,16 +1752,17 @@ function settleUnsureCommand(min) {
   if (out.problems.length) process.exitCode = 1;
 }
 
-// `resolve <key> <origin> --doc <docId> | --absent | --exclude-reprint <package>  --because "<one line>" [--by <handle>] [--force]`
+// `resolve <key> <origin> --doc <docId> | --absent | --exclude-reprint <package>  --because "<one line>" [--by <handle>] [--force [--item-document]]`
 async function resolveCommand(args) {
   const usage = "Usage: resolve <key> <origin> (--doc <docId> | --absent | --exclude-reprint <package>) --because \"<one line>\" "
-    + "[--by <handle>] [--force]";
+    + "[--by <handle>] [--force [--item-document]]";
   const flags = { force: false };
   const positional = [];
   const valued = ["--doc", "--because", "--by", "--exclude-reprint"];
   for (let i = 0; i < args.length; i += 1) {
     const a = args[i];
     if (a === "--force" || a === "--absent") flags[a.slice(2)] = true;
+    else if (a === "--item-document") flags.itemDocument = true;
     else if (valued.includes(a)) {
       if (args[i + 1] === undefined) throw new UsageError(usage);
       flags[a.slice(2)] = args[(i += 1)];
@@ -1796,7 +1797,7 @@ async function resolveCommand(args) {
       const officials = record.kind === "monster" ? poolOf(dumps, "official", "monster", record.owner) : dumps.official;
       const reference = origin !== "official" ? officials.find((c) => c.docId === officialDocId) : undefined;
       next = resolveItem(record, {
-        origin, docId: flags.doc, at: new Date().toISOString(), force: flags.force,
+        origin, docId: flags.doc, at: new Date().toISOString(), force: flags.force, itemDocument: flags.itemDocument === true,
         pool: poolOf(dumps, origin, record.kind, record.owner), reprints: dumps.reprints, reference, ...who
       });
     }

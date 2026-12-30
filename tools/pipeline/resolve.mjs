@@ -4,6 +4,9 @@ import { differencesOf, fittingDocTypes } from "./match.mjs";
 import { itemOf, bindSources, canonicalIdentifier, reprintsOf } from "./settle.mjs";
 import { BY, MAX_WHY, ONE_LINE, clip } from "./triage.mjs";
 
+/** Ruling R59: the document types a feature record may be bound to by hand, beside its own (`resolve --force --item-document`). */
+export const FEATURE_ITEM_TYPES = Object.freeze(["weapon", "equipment", "consumable"]);
+
 export class ResolveError extends Error {}
 
 // The origins whose items a person can settle. Plutonium is matched only for a book that has a Plutonium dump, and never for a
@@ -49,7 +52,8 @@ function refresh(record, items, origin, before) {
  * Settles the `origin` item of `record`.
  * - `docId`: the item becomes `matched` to that document of `pool` (the item summaries the origin offers), which must be one of
  *   the item's listed candidates, whatever its type (inventory listed it); with `force`, any document of the pool whose type fits
- *   the kind (a feature that names its subclass may also take the subclass document). The item keeps the `differences` of the
+ *   the kind (a feature that names its subclass may also take the subclass document). Ruling R59: with `force` and `itemDocument`, a feature record also takes a weapon, equipment or
+ *   consumable document (a class feature the module ships as an item of its own: an armor model's weapon). The item keeps the `differences` of the
  *   document against the entry (`reference`: the official summary, when a ddb-importer or plutonium item is compared against
  *   it).
  *   `reprints` (the reprint index of the dumps, for an official item of a kind other than monster) refills the reprints.
@@ -58,7 +62,7 @@ function refresh(record, items, origin, before) {
  * Both record who, when and why. Throws ResolveError for anything that cannot be done.
  */
 export function resolveItem(record, options) {
-  const { origin, docId, absent = false, because, by = "maintainer", at, pool = [], force = false, reprints, reference } = options;
+  const { origin, docId, absent = false, because, by = "maintainer", at, pool = [], force = false, reprints, reference, itemDocument = false } = options;
   checkOrigin(origin, record);
   checkWho({ because, by });
   if (Boolean(docId) === Boolean(absent)) throw new ResolveError("give exactly one of --doc and --absent");
@@ -88,7 +92,12 @@ export function resolveItem(record, options) {
   const doc = pool.find((c) => c.docId === docId);
   if (!doc) throw new ResolveError(`${clip(docId)} is not in the ${origin} dumps`);
   const fits = fittingDocTypes(record);
-  if (!listed && !fits.includes(doc.type)) {
+  // Ruling R59: a class feature the module ships as an item of its own (an armor model's weapon) takes that document.
+  const asItem = itemDocument === true && force && record.kind === "feature" && FEATURE_ITEM_TYPES.includes(doc.type);
+  if (itemDocument === true && !asItem) {
+    throw new ResolveError(`--item-document needs --force, a feature record and a document of type ${FEATURE_ITEM_TYPES.join(", ")}`);
+  }
+  if (!listed && !asItem && !fits.includes(doc.type)) {
     throw new ResolveError(`${clip(docId)} is a ${doc.type} document; a ${record.kind} is one of ${fits.join(", ")}`);
   }
   const subject = { edition: record.edition, rarity: record.rarity, reference };

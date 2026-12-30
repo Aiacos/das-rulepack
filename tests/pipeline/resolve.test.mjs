@@ -113,6 +113,19 @@ describe("resolveItem: documents of any type that inventory listed, differences,
     expect(() => resolveItem(other, { ...base, pool, docId: A, force: true })).toThrow(/subclass document/);
     expect(itemOf(resolveItem(record, { ...base, pool, docId: A, force: true }))).toMatchObject({ docId: A });
   });
+  it("Ruling R59: --item-document lets a forced feature take a weapon, equipment or consumable document, and nothing else", () => {
+    const W = "Ww00Ww11Ww22Ww33";
+    const S = "Ss00Ss11Ss22Ss33";
+    const pool = [sub(A), sub(B), sub(W, { type: "weapon", identifier: "model-weapon" }), sub(S, { type: "spell" })];
+    const record = featureRecord([sub(A), sub(B)]);
+    expect(() => resolveItem(record, { ...base, pool, docId: W, force: true })).toThrow(/weapon document/);
+    expect(itemOf(resolveItem(record, { ...base, pool, docId: W, force: true, itemDocument: true })))
+      .toMatchObject({ match: "matched", docId: W, identifier: "model-weapon" });
+    expect(() => resolveItem(record, { ...base, pool, docId: W, itemDocument: true })).toThrow();
+    expect(() => resolveItem(record, { ...base, pool, docId: S, force: true, itemDocument: true })).toThrow(/--item-document needs/);
+    const item = { ...record, kind: "item" };
+    expect(() => resolveItem(item, { ...base, pool, docId: W, force: true, itemDocument: true })).toThrow(/--item-document needs/);
+  });
   it("keeps the differences of the chosen document: a 2014 document for a 2024 entry is edition", () => {
     const pool = [doc(A, { rules: "2014" }), doc(B, { rules: "2014" })];
     const record = run({ official: [doc(A, { rules: "2014" }), doc(B, { rules: "2014" })] }).records[0];

@@ -333,6 +333,95 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "thunder-pulse",
+    "name": "Guardian",
+    "page": 15,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Armorer 3",
+    "adds": "A creature hit by the pulse attacks with Disadvantage anyone but the wearer, until the wearer's next turn starts; the two higher-level attacks place the effect too.",
+    "entry": {
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "if": {
+            "source.hasEffect": "thunder-pulse",
+            "not": {
+              "source.hasEffectFromTarget": "thunder-pulse"
+            }
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            }
+          ]
+        }
+      ],
+      "effectEnds": {
+        "HzXl6XoPn0VqbCC7": "casterTurnStart"
+      },
+      "dataFixes": [
+        {
+          "path": "system.activities.vrAxhGWSrzFcQ6Zz.effects",
+          "from": [],
+          "value": [
+            {
+              "_id": "HzXl6XoPn0VqbCC7"
+            }
+          ]
+        },
+        {
+          "path": "system.activities.LlsB2eSDtW9SN3VZ.effects",
+          "from": [],
+          "value": [
+            {
+              "_id": "HzXl6XoPn0VqbCC7"
+            }
+          ]
+        }
+      ]
+    }
+  },
+
+  {
+    "identifier": "lightning-launcher",
+    "name": "Infiltrator",
+    "page": 15,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Armorer 3",
+    "adds": "On a hit with the launcher the extra Lightning die is offered once per turn; a glimmering creature attacks the wearer with Disadvantage until the wearer's next turn starts.",
+    "entry": {
+      "hitRider": {
+        "damage": "uxudI0LG3hnJbJkN",
+        "oncePerTurn": true,
+        "item": "lightning-launcher"
+      },
+      "triggers": [
+        {
+          "on": "preAttackRoll",
+          "via": "effect",
+          "fromEffect": "jY1fOn8NeIJy51Q2",
+          "if": {
+            "source.hasEffectFromTarget": "lightning-launcher"
+          },
+          "do": [
+            {
+              "type": "disadvantage"
+            }
+          ]
+        }
+      ],
+      "effectEnds": {
+        "jY1fOn8NeIJy51Q2": "casterTurnStart"
+      }
+    }
+  },
+
+  {
     "identifier": "eldritch-cannon",
     "name": "Eldritch Cannon",
     "page": 16,

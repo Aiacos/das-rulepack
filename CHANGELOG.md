@@ -1,5 +1,16 @@
 # 📝 Changelog
 
+## Unreleased
+
+- **Armorer (Forge of the Artificer, 2024): the Guardian and Infiltrator armor models** (engineered, Ruling R43; played on
+  DAS · Core 0.310.0, test world, GM client). Thunder Pulse: the creature hit takes Disadvantage on attacks against anyone
+  but the wearer until the wearer's next turn starts, and the two higher-level attacks place the effect as the first one
+  does. Lightning Launcher: the extra Lightning die is offered on a hit, once per turn; at level 15 a glimmering creature
+  takes Disadvantage on attacks against the wearer. Left to the table: Defensive Field's Bloodied condition, the level 15
+  pull and flight, the glimmer's dim light; the module also places the glimmer from level 9.
+- **Ruling R59**: `resolve --force --item-document` binds a feature record to a weapon, equipment or consumable document,
+  for a class feature the module ships as an item of its own (`docs/PIPELINE.md`, "Settling matches").
+
 ## 0.8.22 — 2026-12-30 (beta)
 
 A realignment release (principle 19): the pack follows DAS · Core 0.310.0. Checked against DAS · Core 0.310.0 (suite, gates,

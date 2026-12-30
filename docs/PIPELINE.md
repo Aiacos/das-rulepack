@@ -2859,12 +2859,16 @@ never from a world:
 ## 🤝 Settling matches, sources and reprints
 
 - **`resolve`** settles an item that matching left `ambiguous`:
-  `npm run resolve -- <key> <origin> --doc <docId> --because "<one line>" [--by <handle>] [--force]`, or `--absent` instead of
+  `npm run resolve -- <key> <origin> --doc <docId> --because "<one line>" [--by <handle>] [--force [--item-document]]`, or `--absent` instead of
   `--doc`. `<origin>` is `official`, `ddb-importer` or `plutonium` (never `plutonium` for a monster feature, whose Plutonium
   item is not read; a Plutonium item is ambiguous only for a book with a Plutonium dump). `--doc` needs `RULEPACK_DUMPS` (it
   reads the document's ids and data
   fingerprint from the book's dumps). The docId must be one of the item's listed `candidates`; with `--force`, any document of
-  the origin's dumps whose type fits the kind (and an item that is not ambiguous can be re-settled). `--because` is mandatory:
+  the origin's dumps whose type fits the kind (and an item that is not ambiguous can be re-settled). **Ruling R59**: with
+  `--force --item-document`, a `feature` record also takes a `weapon`, `equipment` or `consumable` document: a class feature
+  the module ships as an item of its own (an armor model is a weapon document plus one or two feature documents; the weapon
+  carries the model's combat rule). Matching never offers such a document by itself, and no other kind takes the flag.
+  `--because` is mandatory:
   one printable line of at most 200 characters. `--by` is a handle like ingest's (default `maintainer`). It writes the item as
   `matched` (ids, `data`) with `resolved: { by, at, because }`; `--absent` removes the item and records
   `{ origin, absent: true, by, at, because, candidates }` in the record's `resolutions`, so inventory does not add it again.

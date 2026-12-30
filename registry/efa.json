@@ -4613,7 +4613,7 @@
       "edition": "2024",
       "owner": "Artificer/Armorer",
       "level": 3,
-      "identifier": "guardian",
+      "identifier": "thunder-pulse",
       "page": 15,
       "srd": false,
       "text": {
@@ -4623,40 +4623,28 @@
       },
       "items": [
         {
-          "origin": "plutonium",
-          "match": "unchecked"
-        }
-      ],
-      "verdict": "entry",
-      "evidence": {
-        "triaged": {
-          "by": "reader-efa-003",
-          "at": "2026-11-21T19:58:28.245Z",
-          "confidence": 0.75,
-          "keys": [],
-          "similar": []
-        }
-      },
-      "why": "no item data. Thunder weapon imposing disadvantage on attacks vs others, plus temp HP bonus action while bloodied.",
-      "state": "triaged"
-    },
-    {
-      "key": "efa:feature:artificer/armorer/3/infiltrator",
-      "name": "Infiltrator",
-      "kind": "feature",
-      "book": "EFA",
-      "edition": "2024",
-      "owner": "Artificer/Armorer",
-      "level": 3,
-      "identifier": "infiltrator",
-      "page": 15,
-      "srd": false,
-      "text": {
-        "sha256": "c142bb789c334e608614f2d3b3a59de290422cf517211fac4ae33f5f90bd2d54",
-        "source": "5etools",
-        "chars": 686
-      },
-      "items": [
+          "origin": "official",
+          "match": "matched",
+          "identifier": "thunder-pulse",
+          "docId": "efaThunderPulse0",
+          "activities": [
+            "KSeiG9HFCLqJvM3N",
+            "vrAxhGWSrzFcQ6Zz",
+            "Il86cEdXhP1dNi0e",
+            "LlsB2eSDtW9SN3VZ"
+          ],
+          "effects": [
+            "HzXl6XoPn0VqbCC7"
+          ],
+          "data": {
+            "sha256": "5aa9c77a0a5b97f9b5620bdd4d8ba2bea04ceba162e2d3d81a7a72814da2f8fe"
+          },
+          "resolved": {
+            "by": "matcher-main",
+            "at": "2026-12-30T04:39:12.210Z",
+            "because": "The module ships this model as a weapon document plus feature documents; the weapon carries its combat rule"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "unchecked"
@@ -4670,10 +4658,212 @@
           "confidence": 0.75,
           "keys": [],
           "similar": []
+        },
+        "gates": {
+          "at": "2026-12-30T04:39:48.905Z",
+          "core": "0.310.0",
+          "rule": "984c5178adff4154e5d7954070ce1dc3cfbdd220e1feec70879221b740d1f5b6",
+          "emits": "f8f7d3502af7b889893621fe51e4d6177f75b30cebf7d70cd7a45292e9013fdd",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "5aa9c77a0a5b97f9b5620bdd4d8ba2bea04ceba162e2d3d81a7a72814da2f8fe"
+          }
+        },
+        "played": {
+          "at": "2026-12-30T05:10:57.813Z",
+          "core": "0.310.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-armorer-3-guardian",
+          "client": "gm",
+          "rule": "984c5178adff4154e5d7954070ce1dc3cfbdd220e1feec70879221b740d1f5b6"
+        }
+      },
+      "why": "no item data. Thunder weapon imposing disadvantage on attacks vs others, plus temp HP bonus action while bloodied.",
+      "rule": {
+        "handledIn": "table",
+        "adds": "A creature hit by the pulse attacks with Disadvantage anyone but the wearer, until the wearer's next turn starts; the two higher-level attacks place the effect too.",
+        "entry": {
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "via": "effect",
+              "if": {
+                "source.hasEffect": "thunder-pulse",
+                "not": {
+                  "source.hasEffectFromTarget": "thunder-pulse"
+                }
+              },
+              "do": [
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            }
+          ],
+          "effectEnds": {
+            "HzXl6XoPn0VqbCC7": "casterTurnStart"
+          },
+          "dataFixes": [
+            {
+              "path": "system.activities.vrAxhGWSrzFcQ6Zz.effects",
+              "from": [],
+              "value": [
+                {
+                  "_id": "HzXl6XoPn0VqbCC7"
+                }
+              ]
+            },
+            {
+              "path": "system.activities.LlsB2eSDtW9SN3VZ.effects",
+              "from": [],
+              "value": [
+                {
+                  "_id": "HzXl6XoPn0VqbCC7"
+                }
+              ]
+            }
+          ]
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-main",
+          "at": "2026-12-30T04:39:29.937Z",
+          "leavesNote": "Defensive Field's Bloodied condition and the level 15 pull reaction are played by hand."
+        },
+        "origin": "Armorer 3"
+      },
+      "state": "played"
+    },
+    {
+      "key": "efa:feature:artificer/armorer/3/infiltrator",
+      "name": "Infiltrator",
+      "kind": "feature",
+      "book": "EFA",
+      "edition": "2024",
+      "owner": "Artificer/Armorer",
+      "level": 3,
+      "identifier": "lightning-launcher",
+      "page": 15,
+      "srd": false,
+      "text": {
+        "sha256": "c142bb789c334e608614f2d3b3a59de290422cf517211fac4ae33f5f90bd2d54",
+        "source": "5etools",
+        "chars": 686
+      },
+      "items": [
+        {
+          "origin": "official",
+          "match": "matched",
+          "identifier": "lightning-launcher",
+          "docId": "efaLightningLaun",
+          "activities": [
+            "cHgbQC54tDFe1wHy",
+            "uxudI0LG3hnJbJkN",
+            "AXDOBM9DFZlK5Wxg",
+            "M5DXBVrKHFDo6KNe",
+            "Ws9HTxg9CO7P8S9n"
+          ],
+          "effects": [
+            "jY1fOn8NeIJy51Q2"
+          ],
+          "data": {
+            "sha256": "8f8969b9d65a9cf19055184967c090be90592f1f77f63d22bbddf9bbac39c85f"
+          },
+          "resolved": {
+            "by": "matcher-main",
+            "at": "2026-12-30T04:39:16.709Z",
+            "because": "The module ships this model as a weapon document plus feature documents; the weapon carries its combat rule"
+          }
+        },
+        {
+          "origin": "plutonium",
+          "match": "unchecked"
+        }
+      ],
+      "verdict": "entry",
+      "evidence": {
+        "triaged": {
+          "by": "reader-efa-003",
+          "at": "2026-11-21T19:58:28.245Z",
+          "confidence": 0.75,
+          "keys": [],
+          "similar": []
+        },
+        "gates": {
+          "at": "2026-12-30T04:39:48.906Z",
+          "core": "0.310.0",
+          "rule": "ed39607a857dde26d8d76a6bb7a5f6cde3dd93f97a5fe9e9e0ab927f0013fbd2",
+          "emits": "109b9148fd772ca67d8a409025a201cc2d61aa12b3a6e3c0340633075723f21b",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "8f8969b9d65a9cf19055184967c090be90592f1f77f63d22bbddf9bbac39c85f"
+          }
+        },
+        "played": {
+          "at": "2026-12-30T05:10:57.813Z",
+          "core": "0.310.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-armorer-3-infiltrator",
+          "client": "gm",
+          "rule": "ed39607a857dde26d8d76a6bb7a5f6cde3dd93f97a5fe9e9e0ab927f0013fbd2"
         }
       },
       "why": "no item data. Once per turn extra lightning damage, speed bonus, stealth advantage conditional on armor.",
-      "state": "triaged"
+      "rule": {
+        "handledIn": "table",
+        "adds": "On a hit with the launcher the extra Lightning die is offered once per turn; a glimmering creature attacks the wearer with Disadvantage until the wearer's next turn starts.",
+        "entry": {
+          "hitRider": {
+            "damage": "uxudI0LG3hnJbJkN",
+            "oncePerTurn": true,
+            "item": "lightning-launcher"
+          },
+          "triggers": [
+            {
+              "on": "preAttackRoll",
+              "via": "effect",
+              "fromEffect": "jY1fOn8NeIJy51Q2",
+              "if": {
+                "source.hasEffectFromTarget": "lightning-launcher"
+              },
+              "do": [
+                {
+                  "type": "disadvantage"
+                }
+              ]
+            }
+          ],
+          "effectEnds": {
+            "jY1fOn8NeIJy51Q2": "casterTurnStart"
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-main",
+          "at": "2026-12-30T04:39:29.937Z",
+          "leavesNote": "The module also places the glimmer from level 9, six levels early; the dim light it sheds and the level 15 flight are played by hand."
+        },
+        "origin": "Armorer 3"
+      },
+      "state": "played"
     },
     {
       "key": "efa:feature:artificer/armorer/3/tools-of-the-trade",

@@ -14,6 +14,15 @@ Data for every non-official spell imported by DDB Importer (activity and effect 
 
 ## Rulebook pipeline
 
+- [x] **2026-12-30 — Armorer models (EFA), engineered round `efa-r13`.** Guardian (Thunder Pulse) and Infiltrator
+  (Lightning Launcher) bound to their weapon documents (Ruling R59), engineered, played on Core 0.310.0 (4 and 6 checks) and
+  emitted. Seen while playing, not chased: a second monster placed for the run never "sees" the first one for the engine,
+  in combat or out of it; the scenarios compare each roll before and after the hit instead.
+- [ ] Armorer, still by hand: Dreadnaught (push or pull by size, reach under Giant Stature: no engine key for either),
+  Defensive Field while Bloodied, the level 15 pull reaction and flight. Other Artificer records with verdict `entry` and no
+  rule: Magic Item Tinker, Experimental Elixir, Explosive Cannon, Fortified Position, Superior Atlas, Battle Smith's Extra
+  Attack (EFA); 16 of Tasha's (2014).
+
 After the pilot (`docs/pilot-xphb-spells.md`):
 
 - [x] Triage of the 114 XPHB spells left by the rule: 97 verdicts applied (95 from the SRD 5.2 reading of November 2026, 2

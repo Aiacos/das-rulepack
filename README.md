@@ -42,7 +42,7 @@ Install and enable DAS · Core (`dnd5e-combat`) first: the pack only adds rules 
 ## ✨ What it covers
 
 <!-- auto:summary -->
-**376 rules** from **13 rulebooks**: 319 played in a running world, 57 validated by the engine's
+**378 rules** from **13 rulebooks**: 321 played in a running world, 57 validated by the engine's
 validator but not played.
 The full list, book by book — what each rule adds, where it is handled, how far it was checked: **[docs/RULES.md](https://github.com/Aiacos/das-rulepack/blob/master/docs/RULES.md)**.
 <!-- /auto:summary -->
@@ -70,8 +70,8 @@ The counts and their methods are in `docs/books.json`; the "This pack" column is
 
 | | Books | Entries | DAS · Core | This pack | Core + pack | Monsters resolved |
 |---|---:|---:|---:|---:|---|---:|
-| **All rulebooks** | **43** | **8022** | **2465** | **372 (+1)** | `███████░░░░░░░░░░░░░` 35% | **1232 / 2620** |
-| A. Official Foundry module | 10 | 3754 | 1266 | 277 | `████████░░░░░░░░░░░░` 41% | 546 / 841 |
+| **All rulebooks** | **43** | **8022** | **2465** | **374 (+1)** | `███████░░░░░░░░░░░░░` 35% | **1232 / 2620** |
+| A. Official Foundry module | 10 | 3754 | 1266 | 279 | `████████░░░░░░░░░░░░` 41% | 546 / 841 |
 | B. Not on Foundry | 33 | 4268 | 1199 | 95 (+1) | `██████░░░░░░░░░░░░░░` 30% | 686 / 1779 |
 
 Entries are spells, class and subclass features, feats, species traits, options, items and monsters. A monster is one entry, counted under DAS · Core when it is fully resolved (no feature of its stat block left open); the last column repeats that share, which is already in the totals and the bars.
@@ -85,14 +85,14 @@ A book reaches 100% here when none of its records is open: each one is automated
 | TCE | Tasha's Cauldron of Everything | 608 | 9 | 70 | 232 | 297 | `█████░░░░░` 51% |
 | XDMG | Dungeon Master's Guide (2024) | 596 | 181 | 0 | 329 | 86 | `█████████░` 86% |
 | XPHB | Player's Handbook (2024) | 1464 | 621 | 0 | 713 | 130 | `█████████░` 91% |
-| EFA | Eberron: Forge of the Artificer | 258 | 13 | 42 | 154 | 49 | `████████░░` 81% |
+| EFA | Eberron: Forge of the Artificer | 258 | 13 | 44 | 154 | 47 | `████████░░` 82% |
 | FRAIF | Forgotten Realms: Adventures in Faerûn | 277 | 28 | 14 | 162 | 73 | `███████░░░` 74% |
 | FRHOF | Forgotten Realms: Heroes of Faerûn | 153 | 45 | 0 | 70 | 38 | `████████░░` 75% |
 | XMM | Monster Manual (2025) | 2147 | 307 | 57 | 1388 | 395 | `████████░░` 82% |
 | AU | Arcana Unleashed | 369 | 99 | 1 | 196 | 73 | `████████░░` 80% |
 | RHW | Ravenloft: The Horrors Within | 599 | 79 | 2 | 364 | 154 | `███████░░░` 74% |
 | WOW | Dungeons & Dragons: World of Warcraft | 1028 | 70 | 101 | 639 | 218 | `████████░░` 79% |
-| **Total** | 10 books | **7499** | **1452** | **287** | **4247** | **1513** | `████████░░` 80% |
+| **Total** | 10 books | **7499** | **1452** | **289** | **4247** | **1511** | `████████░░` 80% |
 
 ### A. Published as an official Foundry VTT module
 
@@ -103,14 +103,14 @@ DAS · Core itself automates the official modules it was written against (see th
 | TCE | Tasha's Cauldron of Everything | 2020 | supplement | `dnd-tashas-cauldron` | 463 | 59 | 76 | `███░░░░░░░` 29% | 5 / 20 |
 | XDMG | Dungeon Master's Guide (2024) | 2024 | core | `dnd-dungeon-masters-guide` | 586 | 117 | 0 | `██░░░░░░░░` 20% | 1 / 2 |
 | XPHB | Player's Handbook (2024) | 2024 | core | `dnd-players-handbook` | 1119 | 519 | 4 | `█████░░░░░` 47% | 7 / 15 |
-| EFA | Eberron: Forge of the Artificer | 2025 | setting | `dnd-forge-artificer` | 114 | 15 | 42 | `█████░░░░░` 50% | 15 / 27 |
+| EFA | Eberron: Forge of the Artificer | 2025 | setting | `dnd-forge-artificer` | 114 | 15 | 44 | `█████░░░░░` 52% | 15 / 27 |
 | FRAIF | Forgotten Realms: Adventures in Faerûn | 2025 | setting | `dnd-adventures-faerun` | 60 | 23 | 23 | `████████░░` 77% | 23 / 42 |
 | FRHOF | Forgotten Realms: Heroes of Faerûn | 2025 | setting | `dnd-heroes-faerun` | 133 | 0 | 0 | `░░░░░░░░░░` 0% | — |
 | XMM | Monster Manual (2025) | 2025 | core | `dnd-monster-manual` | 504 | 369 | 15 | `████████░░` 76% | 369 / 503 |
 | AU | Arcana Unleashed | 2026 | — | `dnd-arcana-unleashed` | 238 | 20 | 1 | `█░░░░░░░░░` 9% | 20 / 38 |
 | RHW | Ravenloft: The Horrors Within | 2026 | — | `dnd-ravenloft-horrors-within` | 132 | 71 | 3 | `██████░░░░` 56% | 37 / 69 |
 | WOW | Dungeons & Dragons: World of Warcraft | 2026 | — | `dnd-world-warcraft` | 405 | 73 | 113 | `█████░░░░░` 46% | 69 / 125 |
-| **Total** | 10 books |  |  |  | **3754** | **1266** | **277** | `████░░░░░░` 41% | **546 / 841** |
+| **Total** | 10 books |  |  |  | **3754** | **1266** | **279** | `████░░░░░░` 41% | **546 / 841** |
 
 Not in the rulebook catalogue, measured from the module itself and counted like any other book: Ravenloft: The Horrors Within (RHW; version 2.0.0, the module's own compendia, read from the test world, 2026-11-20); Arcana Unleashed (AU; version 1.0.2, the module's own compendia, read from the files of the installed package, 2026-11-20); Dungeons & Dragons: World of Warcraft (WOW; version 1.1.0, the module's own compendia, read from the files of the installed package, 2026-11-20).
 
@@ -205,12 +205,12 @@ One block per rulebook, to open: its spells, class and subclass features, feats,
 </details>
 
 <details>
-<summary><b>EFA</b> · Eberron: Forge of the Artificer — <code>█████░░░░░</code> 50%</summary>
+<summary><b>EFA</b> · Eberron: Forge of the Artificer — <code>█████░░░░░</code> 52%</summary>
 
 | Part | Entries | DAS · Core | This pack | Core + pack |
 |---|---:|---:|---:|---|
 | Spells | 1 | 0 | 1 | `██████████` 100% |
-| Class and subclass features | 48 | 0 | 14 | `███░░░░░░░` 29% |
+| Class and subclass features | 48 | 0 | 16 | `███░░░░░░░` 33% |
 | Feats | 28 | 0 | 5 | `██░░░░░░░░` 18% |
 | Options (invocations, metamagic, manoeuvres…) | 4 | 0 | 0 | `░░░░░░░░░░` 0% |
 | Items | 6 | 0 | 2 | `███░░░░░░░` 33% |
