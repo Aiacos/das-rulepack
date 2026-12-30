@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **The play log is read in the runner's two wordings.** The engine's scenario runner prints in English after 0.310.0
+  (`✓ scenario held (<n> checks)`, `✗ <n> check(s) failed`); `npm run played` reads those verdicts and the French ones of
+  the releases up to 0.310.0. Checked by playing one scenario with the new runner on the test world (engine 0.310.0).
 - **Armorer (Forge of the Artificer, 2024): the Guardian and Infiltrator armor models** (engineered, Ruling R43; played on
   DAS · Core 0.310.0, test world, GM client). Thunder Pulse: the creature hit takes Disadvantage on attacks against anyone
   but the wearer until the wearer's next turn starts, and the two higher-level attacks place the effect as the first one

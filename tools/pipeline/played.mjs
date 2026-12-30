@@ -1,7 +1,9 @@
 // Stage 6, played evidence (Ruling R10): `evidence.played` is read from the log of the engine's runner, never typed and never
 // taken from a results file. The runner (DAS_CORE tools/scenario.mjs) prints text only: per scenario a block that opens with
-// `▶ <name>`, one line per check (`✓ …` / `✗ …`), and a verdict, `✓ scénario tenu (<n> vérification(s))`, `✓ scénario tenu —
-// rien vérifié …` or `✗ <n> vérification(s) en défaut`. A generated scenario (play/lib/steps.mjs) prints in its block, last
+// `▶ <name>`, one line per check (`✓ …` / `✗ …`), and a verdict. The verdict is read in both wordings of the runner: the
+// French one of the engine up to 0.310.0 (`✓ scénario tenu (<n> vérification(s))`, `✓ scénario tenu — rien vérifié …`,
+// `✗ <n> vérification(s) en défaut`) and the English one that follows it (`✓ scenario held (<n> check(s))`, `✓ scenario held
+// — nothing checked …`, `✗ <n> check(s) failed`). A generated scenario (play/lib/steps.mjs) prints in its block, last
 // of its own lines, the stamp line
 //   das-rulepack: <scenario> core=<engine version> rule=<rule fingerprint> checks=<checks played>
 // A play is recorded for a scenario only when every block of the log that names it passed with the same number of checks
@@ -24,9 +26,10 @@ export const ENGINEERED_PLAY_STATES = Object.freeze(["gated", "played"]);
 export const STAMP = /^das-rulepack: (\S+) core=(\S+) rule=([0-9a-f]{64}) checks=(\d{1,6})$/;
 const MARK = "das-rulepack:";
 const START = /^▶ (.+)$/;
-const PASSED = /^✓ scénario tenu \((\d+) vérifications?\)$/;
-const EMPTY = /^✓ scénario tenu — rien vérifié/;
-const FAILED = /^✗ (\d+) vérification\(s\) en défaut$/;
+// Each verdict in the runner's two wordings (French up to engine 0.310.0, English after it).
+const PASSED = /^✓ (?:scénario tenu \((\d+) vérifications?\)|scenario held \((\d+) checks?\))$/;
+const EMPTY = /^✓ (?:scénario tenu — rien vérifié|scenario held — nothing checked)/;
+const FAILED = /^✗ (?:\d+ vérification\(s\) en défaut|\d+ check\(s\) failed)$/;
 const CHECK_FAILED = /^✗ /;
 // Terminal colour and cursor codes (CSI and OSC sequences): stripped from every line before it is read.
 const ANSI = /\u001b\[[0-9;?]*[ -/]*[@-~]|\u001b\][^\u0007\u001b]*(?:\u0007|\u001b\\)/g;
@@ -57,7 +60,7 @@ export function parseRunnerLog(text) {
       continue;
     }
     const passed = PASSED.exec(line);
-    if (passed) block.verdict = { passed: true, checks: Number(passed[1]) };
+    if (passed) block.verdict = { passed: true, checks: Number(passed[1] ?? passed[2]) };
     else if (EMPTY.test(line)) block.verdict = { passed: true, checks: 0 };
     else if (FAILED.test(line)) block.verdict = { passed: false, checks: null };
     else if (CHECK_FAILED.test(line)) block.failedChecks += 1;

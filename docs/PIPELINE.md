@@ -2400,7 +2400,8 @@ das-rulepack: <book>/<slug> core=<engine version> rule=<64-hex rule fingerprint>
 each block named like a scenario id (terminal colour codes are stripped from every line first; a log with stamp lines but no
 block it can read exits 2, "no runner block recognised (colour codes on the header lines?)"; the engine's own scenarios in the
 same log are ignored), writes `evidence.played = { at, core, world, scenario, client, rule }` only when every block of that
-scenario in the log passed (`✓ scénario tenu (<n> vérifications)`, no `✗` line) with `n` equal to the stamp's `checks`, at least
+scenario in the log passed (`✓ scénario tenu (<n> vérifications)` from the engine's runner up to 0.310.0, `✓ scenario held (<n> checks)`
+from the one after it; no `✗` line) with `n` equal to the stamp's `checks`, at least
 1, and equal to the `checks` its scenario file declares (a run that played fewer is refused); its stamp is that whole line,
 nothing before or after it on the line, one per block, naming the block's scenario; its `rule` is the record's rule fingerprint
 today and the one `play/<book>/<slug>.json` was made for; the record is `reviewed` (or `played`: played again) and its scenario

@@ -116,6 +116,25 @@ describe("playedFrom: evidence.played from the runner's log", () => {
     expect(out.skipped).toEqual([{ scenario: id, reason: expect.stringMatching(/failed/) }]);
   });
 
+  it("reads the runner's English verdicts as it reads the French ones (engine after 0.310.0)", () => {
+    const id = "tst/tst-spell-frost-glimmer";
+    const verdicts = (text) => parseRunnerLog(text).map((b) => b.verdict);
+    expect(verdicts([`▶ ${id}`, "  ✓ scenario held (1 check)", `▶ ${id}`, "  ✓ scenario held (3 checks)",
+      `▶ ${id}`, "  ✓ scenario held — nothing checked (0 checks played: not applicable)",
+      `▶ ${id}`, "    ✗ interrupted: the use was refused", "  ✗ 1 check(s) failed"].join("\n")))
+      .toEqual([{ passed: true, checks: 1 }, { passed: true, checks: 3 }, { passed: true, checks: 0 },
+        { passed: false, checks: null }]);
+    // A half-translated line is no verdict.
+    expect(verdicts([`▶ ${id}`, "  ✓ scenario held (1 vérification)"].join("\n"))).toEqual([null]);
+
+    const r = reviewed();
+    const english = [`\n▶ ${id}`, "    ✓ check 1: savedSave", stamp(id, ruleFingerprint(r.rule)),
+      "    ✓ no error in the GM's console", "  ✓ scenario held (1 check)"].join("\n");
+    expect(run([r], english).played).toEqual([r.key]);
+    const failed = english.replace("  ✓ scenario held (1 check)", "    ✗ check 2: no\n  ✗ 1 check(s) failed");
+    expect(run([r], failed).skipped).toEqual([{ scenario: id, reason: expect.stringMatching(/failed/) }]);
+  });
+
   it("skips a log played for another record: the stamp's rule is that record's", () => {
     const a = reviewed("Frost Glimmer");
     const b = reviewed("Ember Glow", { assert: [HALF, { given: { roll: "failedSave" }, expect: { damage: { fraction: 1 } } }] });
