@@ -20,10 +20,23 @@ Data for every non-official spell imported by DDB Importer (activity and effect 
   in combat or out of it; the scenarios compare each roll before and after the hit instead.
 - [x] **2026-12-30 — Armorer (TCE, 2014), round `tce-r13`.** Thunder Gauntlets, Lightning Launcher and the level 15
   Infiltrator bound to their weapon documents, engineered, played on Core 0.310.0 (4, 3 and 6 checks) and emitted.
-- [ ] Armorer, still by hand: Dreadnaught (push or pull by size, reach under Giant Stature: no engine key for either),
-  Defensive Field while Bloodied, the level 15 pull reaction and flight. Other Artificer records with verdict `entry` and no
-  rule: Magic Item Tinker, Experimental Elixir, Explosive Cannon, Fortified Position, Superior Atlas, Battle Smith's Extra
-  Attack (EFA); 13 of Tasha's (2014). Core issue #522 asks for the two keys.
+- [x] **2026-12-30 — Artificer, round `tce-r14`.** Flash of Genius (TCE, 2014): engineered (`rollBonus` with a formula of
+  its own, the module's activity carrying no roll), played on Core 0.310.0 (3 checks), emitted. Guardian (EFA, 2024): the
+  level 15 pull reaction added to the Thunder Pulse rule (a turn-end reaction window and a pull on a failed save), its
+  scenario replayed (8 checks). Seen while playing: a reaction taken as a foe's turn ends is spent after the next turn has
+  started, so in a fight of two the reactor loses the Reaction it had just regained (to report upstream); the arena's
+  player character stands in the scene's padding, where the engine moves no creature (the scenario moves it inside).
+- [ ] Artificer, what is left and why (read against the items on 2026-12-30):
+  - a person's: Dampening Field (TCE): the module's item has no effect; a created effect is needed, which the pipeline
+    leaves to a person (`create is not for a drafter`). The record is bound to its document (Ruling R59).
+  - no way through the content API: Guardian's level 15 reaction (TCE): the module ships it as a rider *activity* of an
+    enchantment, copied onto whatever armor is enchanted, and a rule is keyed on an item's identifier; Dreadnaught (push or
+    pull by size, reach under Giant Stature; Core issue #522); Soul of Artifice's drop to 1 hit point (TCE: no activity, no
+    uses); Restorative Reagents' temporary hit points (the drinker lacks the feature); Fortified Position and Explosive
+    Cannon (the aura and the blast belong to the cannon, another actor); Improved Defender, Spell-Storing Item, Magic Item
+    Tinker, Superior Atlas, Battle Smith's Extra Attack; Perfected Armor (TCE: the activity names an effect the item lacks).
+  - the data already does it: Defensive Field and Powered Steps (TCE), Experimental Elixir (both): a reread matter.
+  - not tried: the Infiltrator's level 15 flight and Defensive Field while Bloodied (EFA).
 
 After the pilot (`docs/pilot-xphb-spells.md`):
 

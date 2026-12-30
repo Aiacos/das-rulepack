@@ -1,8 +1,8 @@
 {
   "scenario": "efa/efa-feature-artificer-armorer-3-guardian",
   "key": "efa:feature:artificer/armorer/3/guardian",
-  "rule": "984c5178adff4154e5d7954070ce1dc3cfbdd220e1feec70879221b740d1f5b6",
+  "rule": "0fe584999e771c5ae1ab42bd1879ab2c4713a4424c69bad244b70db7f440954c",
   "handWritten": true,
-  "checks": 4,
-  "covers": "A creature hit by the pulse takes a Disadvantage against another creature, none against the wearer, and is free again at the wearer's next turn."
+  "checks": 8,
+  "covers": "Struck by the pulse, a creature rolls worse against others till the wearer's turn. At level 15 the pull opens as it finishes 20 ft off: failed save, it lands adjacent; success, it stays."
 }

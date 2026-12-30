@@ -15,6 +15,13 @@
   (engineered, played on DAS · Core 0.310.0). The same three behaviours on the 2014 items: Disadvantage against anyone but
   the wearer after a gauntlet hit; the launcher's extra die once per turn; the glimmering creature's Disadvantage against
   the wearer. Left to the table: the Advantage of the next attack against a glimmering creature and its extra die.
+- **Artificer: Flash of Genius (Tasha's Cauldron of Everything, 2014) and the Guardian's level 15 pull (Forge of the
+  Artificer, 2024)** (engineered, Ruling R43; played on DAS · Core 0.310.0, test world, GM client). Flash of Genius: after a
+  failed save or check of the artificer or of a creature within 30 ft, the Reaction is offered and adds the Intelligence
+  modifier, one use spent. Guardian: from artificer level 15, when a foe the wearer sees ends its turn within 30 ft, the
+  Reaction is offered; on a failed Strength save the foe is pulled up to 25 ft toward the wearer. Left to the table: the
+  melee attack after the pull and a Gargantuan foe; in a fight of two creatures the engine spends the Reaction after the
+  wearer's own turn has started.
 - **Ruling R59**: `resolve --force --item-document` binds a feature record to a weapon, equipment or consumable document,
   for a class feature the module ships as an item of its own (`docs/PIPELINE.md`, "Settling matches").
 

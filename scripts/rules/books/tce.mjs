@@ -136,6 +136,31 @@ export const RULES = book(BOOK, [
   },
 
   {
+    "identifier": "tce-flash-of-genius",
+    "name": "Flash of Genius",
+    "page": 9,
+    "kind": "feature",
+    "status": "played",
+    "handledIn": "table",
+    "origin": "Artificer 7",
+    "adds": "After a failed save or check of its own, or of a creature within 30 ft, the artificer is offered the feature's Reaction, which adds its Intelligence modifier to the total and spends one use.",
+    "entry": {
+      "rollBonus": {
+        "activity": "5TBqv5mdncsfC0PO",
+        "on": [
+          "save",
+          "check"
+        ],
+        "formula": "@abilities.int.mod",
+        "others": {
+          "range": 30,
+          "units": "ft"
+        }
+      }
+    }
+  },
+
+  {
     "identifier": "tce-chemical-mastery",
     "name": "Chemical Mastery",
     "page": 14,

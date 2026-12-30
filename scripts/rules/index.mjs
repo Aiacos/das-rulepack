@@ -155,6 +155,7 @@ export const SOURCES = Object.freeze({
   "tcoealcChemicalM": "tce-chemical-mastery",
   "tcoeartArcaneFir": "tce-arcane-firearm",
   "tcoeartEldritchC": "tce-eldritch-cannon",
+  "tcoeartFlashOfGe": "tce-flash-of-genius",
   "tcoebatArcaneJol": "tce-arcane-jolt",
   "tcoebatSteelDefe": "tce-steel-defender",
   "tcoecreAnimating": "animating-performance",

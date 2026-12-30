@@ -4659,10 +4659,18 @@
           "keys": [],
           "similar": []
         },
-        "gates": {
-          "at": "2026-12-30T04:39:48.905Z",
+        "played": {
+          "at": "2026-12-30T15:29:53.075Z",
           "core": "0.310.0",
-          "rule": "984c5178adff4154e5d7954070ce1dc3cfbdd220e1feec70879221b740d1f5b6",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-armorer-3-guardian",
+          "client": "gm",
+          "rule": "0fe584999e771c5ae1ab42bd1879ab2c4713a4424c69bad244b70db7f440954c"
+        },
+        "gates": {
+          "at": "2026-12-30T15:12:21.983Z",
+          "core": "0.310.0",
+          "rule": "0fe584999e771c5ae1ab42bd1879ab2c4713a4424c69bad244b70db7f440954c",
           "emits": "f8f7d3502af7b889893621fe51e4d6177f75b30cebf7d70cd7a45292e9013fdd",
           "passed": [
             "schema",
@@ -4675,20 +4683,12 @@
           "items": {
             "official": "5aa9c77a0a5b97f9b5620bdd4d8ba2bea04ceba162e2d3d81a7a72814da2f8fe"
           }
-        },
-        "played": {
-          "at": "2026-12-30T05:10:57.813Z",
-          "core": "0.310.0",
-          "world": "das-test",
-          "scenario": "efa/efa-feature-artificer-armorer-3-guardian",
-          "client": "gm",
-          "rule": "984c5178adff4154e5d7954070ce1dc3cfbdd220e1feec70879221b740d1f5b6"
         }
       },
       "why": "no item data. Thunder weapon imposing disadvantage on attacks vs others, plus temp HP bonus action while bloodied.",
       "rule": {
         "handledIn": "table",
-        "adds": "A creature hit by the pulse attacks with Disadvantage anyone but the wearer, until the wearer's next turn starts; the two higher-level attacks place the effect too.",
+        "adds": "A creature hit by the pulse attacks anyone but the wearer with Disadvantage until the wearer's next turn; from level 15 the pull Reaction is offered when a foe ends its turn within 30 ft.",
         "entry": {
           "triggers": [
             {
@@ -4703,6 +4703,38 @@
               "do": [
                 {
                   "type": "disadvantage"
+                }
+              ]
+            },
+            {
+              "on": "enemyTurnEnd",
+              "if": {
+                "source.nearSelf": {
+                  "distance": 30,
+                  "units": "ft"
+                },
+                "self.seesSource": true
+              },
+              "do": [
+                {
+                  "type": "use",
+                  "activity": "Il86cEdXhP1dNi0e",
+                  "target": "source"
+                }
+              ]
+            },
+            {
+              "on": "failedSave",
+              "if": {
+                "activity.id": "Il86cEdXhP1dNi0e"
+              },
+              "do": [
+                {
+                  "type": "move",
+                  "mode": "pull",
+                  "distance": 25,
+                  "units": "ft",
+                  "upTo": true
                 }
               ]
             }
@@ -4737,7 +4769,7 @@
         "engineered": {
           "by": "engineer-main",
           "at": "2026-12-30T04:39:29.937Z",
-          "leavesNote": "Defensive Field's Bloodied condition and the level 15 pull reaction are played by hand."
+          "leavesNote": "Defensive Field's Bloodied condition, the melee attack after the pull and a Gargantuan foe are played by hand."
         },
         "origin": "Armorer 3"
       },
@@ -4798,6 +4830,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-30T05:10:57.813Z",
+          "core": "0.310.0",
+          "world": "das-test",
+          "scenario": "efa/efa-feature-artificer-armorer-3-infiltrator",
+          "client": "gm",
+          "rule": "ed39607a857dde26d8d76a6bb7a5f6cde3dd93f97a5fe9e9e0ab927f0013fbd2"
+        },
         "gates": {
           "at": "2026-12-30T04:39:48.906Z",
           "core": "0.310.0",
@@ -4814,14 +4854,6 @@
           "items": {
             "official": "8f8969b9d65a9cf19055184967c090be90592f1f77f63d22bbddf9bbac39c85f"
           }
-        },
-        "played": {
-          "at": "2026-12-30T05:10:57.813Z",
-          "core": "0.310.0",
-          "world": "das-test",
-          "scenario": "efa/efa-feature-artificer-armorer-3-infiltrator",
-          "client": "gm",
-          "rule": "ed39607a857dde26d8d76a6bb7a5f6cde3dd93f97a5fe9e9e0ab927f0013fbd2"
         }
       },
       "why": "no item data. Once per turn extra lightning damage, speed bonus, stealth advantage conditional on armor.",

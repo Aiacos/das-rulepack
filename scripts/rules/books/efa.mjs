@@ -340,7 +340,7 @@ export const RULES = book(BOOK, [
     "status": "played",
     "handledIn": "table",
     "origin": "Armorer 3",
-    "adds": "A creature hit by the pulse attacks with Disadvantage anyone but the wearer, until the wearer's next turn starts; the two higher-level attacks place the effect too.",
+    "adds": "A creature hit by the pulse attacks anyone but the wearer with Disadvantage until the wearer's next turn; from level 15 the pull Reaction is offered when a foe ends its turn within 30 ft.",
     "entry": {
       "triggers": [
         {
@@ -355,6 +355,38 @@ export const RULES = book(BOOK, [
           "do": [
             {
               "type": "disadvantage"
+            }
+          ]
+        },
+        {
+          "on": "enemyTurnEnd",
+          "if": {
+            "source.nearSelf": {
+              "distance": 30,
+              "units": "ft"
+            },
+            "self.seesSource": true
+          },
+          "do": [
+            {
+              "type": "use",
+              "activity": "Il86cEdXhP1dNi0e",
+              "target": "source"
+            }
+          ]
+        },
+        {
+          "on": "failedSave",
+          "if": {
+            "activity.id": "Il86cEdXhP1dNi0e"
+          },
+          "do": [
+            {
+              "type": "move",
+              "mode": "pull",
+              "distance": 25,
+              "units": "ft",
+              "upTo": true
             }
           ]
         }

@@ -1837,7 +1837,7 @@
       "edition": "2014",
       "owner": "Artificer",
       "level": 7,
-      "identifier": "flash-of-genius",
+      "identifier": "tce-flash-of-genius",
       "page": 9,
       "srd": false,
       "text": {
@@ -1888,11 +1888,66 @@
               "no-key"
             ]
           }
+        },
+        "gates": {
+          "at": "2026-12-30T14:58:58.572Z",
+          "core": "0.310.0",
+          "rule": "49358511b2e4bd70adb8d357a8208ada0aaab775d320683548c2d60063bde30d",
+          "emits": "18f3e7c095abaa847712456f96e218984a721dcc714f977a804f68b0794d6681",
+          "passed": [
+            "schema",
+            "validator",
+            "ids",
+            "fixes",
+            "text",
+            "unique"
+          ],
+          "items": {
+            "official": "1cc316330c0422e1476411d7b7973874374710581a4e2deefcef11b7ca8d4a8e"
+          }
+        },
+        "played": {
+          "at": "2026-12-30T15:29:52.439Z",
+          "core": "0.310.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-artificer-7-flash-of-genius",
+          "client": "gm",
+          "rule": "49358511b2e4bd70adb8d357a8208ada0aaab775d320683548c2d60063bde30d"
         }
       },
       "why": "Reaction to add Intelligence to another creature's check or save, limited uses; data has only a reaction utility.",
       "hint": "beyond-engine",
-      "state": "triaged"
+      "sources": {
+        "tcoeartFlashOfGe": "tce-flash-of-genius"
+      },
+      "rule": {
+        "handledIn": "table",
+        "adds": "After a failed save or check of its own, or of a creature within 30 ft, the artificer is offered the feature's Reaction, which adds its Intelligence modifier to the total and spends one use.",
+        "entry": {
+          "rollBonus": {
+            "activity": "5TBqv5mdncsfC0PO",
+            "on": [
+              "save",
+              "check"
+            ],
+            "formula": "@abilities.int.mod",
+            "others": {
+              "range": 30,
+              "units": "ft"
+            }
+          }
+        },
+        "origins": [
+          "official"
+        ],
+        "engineered": {
+          "by": "engineer-main",
+          "at": "2026-12-30T14:58:27.065Z",
+          "leavesNote": "Own checks are offered at once, even when the DC is unknown or already met; other creatures' checks only with a known DC. Decline it for foes."
+        },
+        "origin": "Artificer 7"
+      },
+      "state": "played"
     },
     {
       "key": "tce:feature:artificer/8/ability-score-improvement",
@@ -2589,6 +2644,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-30T05:23:57.479Z",
+          "core": "0.310.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-artificer-armorer-15-infiltrator",
+          "client": "gm",
+          "rule": "bf5ddbf21084880106c468d0d17aacd2f4f923a73371867a26b328234b75e266"
+        },
         "gates": {
           "at": "2026-12-30T05:16:18.051Z",
           "core": "0.310.0",
@@ -2605,14 +2668,6 @@
           "items": {
             "official": "84bdb03d2a342bdbc6f75046b8db34bb847c9c2ad5417f82dd254636a0e1145d"
           }
-        },
-        "played": {
-          "at": "2026-12-30T05:23:57.479Z",
-          "core": "0.310.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-artificer-armorer-15-infiltrator",
-          "client": "gm",
-          "rule": "bf5ddbf21084880106c468d0d17aacd2f4f923a73371867a26b328234b75e266"
         }
       },
       "why": "Marks a creature hit by a specific weapon: disadvantage on attacks against you, then extra damage on next hit; no item data.",
@@ -2957,7 +3012,7 @@
       "edition": "2014",
       "owner": "Artificer/Armorer",
       "level": 3,
-      "identifier": "dampening-field",
+      "identifier": "infiltrator-dampening-field",
       "page": 15,
       "srd": false,
       "text": {
@@ -2966,6 +3021,22 @@
         "chars": 169
       },
       "items": [
+        {
+          "origin": "official",
+          "match": "matched",
+          "identifier": "infiltrator-dampening-field",
+          "docId": "tcoeDampeningFie",
+          "activities": [],
+          "effects": [],
+          "data": {
+            "sha256": "67e4226d55376858e3cabc862269dc1bb32887baa558aa148bfd9c4b65e9554a"
+          },
+          "resolved": {
+            "by": "matcher-main",
+            "at": "2026-12-30T15:30:07.814Z",
+            "because": "The module ships this armor feature as an equipment document of its own, lent by the Infiltrator enchantment"
+          }
+        },
         {
           "origin": "plutonium",
           "match": "unchecked"
@@ -3068,6 +3139,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-30T05:23:57.479Z",
+          "core": "0.310.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-artificer-armorer-3-lightning-launcher",
+          "client": "gm",
+          "rule": "2c89da2f6e4f2e68fdd4649a57b3c7e592f6213aed98c647000aaf130cb55056"
+        },
         "gates": {
           "at": "2026-12-30T05:16:18.052Z",
           "core": "0.310.0",
@@ -3084,14 +3163,6 @@
           "items": {
             "official": "b08bd46fc5eaf0e9c508ffb93c9e0b4fb63a22aa405222bf6eff170fa473e27d"
           }
-        },
-        "played": {
-          "at": "2026-12-30T05:23:57.479Z",
-          "core": "0.310.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-artificer-armorer-3-lightning-launcher",
-          "client": "gm",
-          "rule": "2c89da2f6e4f2e68fdd4649a57b3c7e592f6213aed98c647000aaf130cb55056"
         }
       },
       "why": "Ranged weapon option with once-per-turn extra lightning damage; data lacks it.",
@@ -3203,6 +3274,14 @@
           "keys": [],
           "similar": []
         },
+        "played": {
+          "at": "2026-12-30T05:23:57.479Z",
+          "core": "0.310.0",
+          "world": "das-test",
+          "scenario": "tce/tce-feature-artificer-armorer-3-thunder-gauntlets",
+          "client": "gm",
+          "rule": "675f9039ad37203a5f8ef732eb522d739190d991c1927955b9d6bb00501e7897"
+        },
         "gates": {
           "at": "2026-12-30T05:16:18.053Z",
           "core": "0.310.0",
@@ -3219,14 +3298,6 @@
           "items": {
             "official": "7d993a2fa80f2c5211a57afd32ac0b7c51e60500bb77a2805496fda8de823ecd"
           }
-        },
-        "played": {
-          "at": "2026-12-30T05:23:57.479Z",
-          "core": "0.310.0",
-          "world": "das-test",
-          "scenario": "tce/tce-feature-artificer-armorer-3-thunder-gauntlets",
-          "client": "gm",
-          "rule": "675f9039ad37203a5f8ef732eb522d739190d991c1927955b9d6bb00501e7897"
         }
       },
       "why": "Melee weapon whose hit imposes disadvantage on attacks against others until next turn; data lacks it.",
